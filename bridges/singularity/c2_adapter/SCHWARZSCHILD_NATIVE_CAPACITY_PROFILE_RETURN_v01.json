@@ -1,0 +1,67 @@
+{
+  "after": "Derived actual native curve regularity sandwich, constructed cofinal precompact causal windows, proved joint causal-frontier nullity, same-family kernel and selector limits with original whole-cell/whole-path support, and returned fixed-query full-minimum convergence and the three-context product profile. Separate exact finite cover/in-patch density/local L1 patch-and-overlap returns are proved.",
+  "artifacts_sha256": {
+    "bridges/singularity/c2_adapter/SCHWARZSCHILD_FINITE_NATIVE_CAPACITY_RETURN_v01.json": "90ce520c81ee6a2bb39fa0112c574ff93853eff8eb3c34f1354f19a33b382ab8",
+    "bridges/singularity/c2_adapter/SCHWARZSCHILD_MAXIMAL_ANALYTIC_RECOGNITION_v01.json": "527d392612383b84a13b18f91d4ec28c6104dd3cf7b36ebfe8de553a3615fee4",
+    "bridges/singularity/c2_adapter/SCHWARZSCHILD_PHYSICAL_HORIZON_RETURN_v01.json": "89ec63521124045123546eeb93344fdd3634e9cf9e11b627bfca6586811077f2",
+    "bridges/singularity/c2_adapter/SCHWARZSCHILD_SOURCE_RETURN_v01.json": "e52b13585107fb78e374f44b26a5957433963b7a7a836c3e922368fb501cd6f6",
+    "lean/SixBirdsBH/Singularity/C2/SchwarzschildCapacity.lean": "cbcacda682973e0dacd69a854e4896d76e4ea10c8cc1a8b6a825c8a210392e7d",
+    "review/work/P7_C2/SchwarzschildCapacityConstruction_20261110_v01.md": "027bfc7dfe83806e388e7d40ccbe5a6166228f9d13e2c7749f431c9685455ec7",
+    "review/work/P7_C2/schwarzschild_capacity_sources_20261110/SOURCE_RECEIPTS.json": "b33af5800b12f528b8e62359c6c2c2d87e1102cbd48975f2e278e911953a2f95"
+  },
+  "before": "Actual finite whole-path minimum/step-infimum equality was checked, but native causal-kernel L1, whole-cell diagonal/support control, actual selectors, cofinal windows and final capacity/cover profile return remained unpaid.",
+  "checked_finite_component": {
+    "path": "bridges/singularity/c2_adapter/SCHWARZSCHILD_FINITE_NATIVE_CAPACITY_RETURN_v01.json",
+    "sha256": "90ce520c81ee6a2bb39fa0112c574ff93853eff8eb3c34f1354f19a33b382ab8"
+  },
+  "counterexample": {
+    "claim_refuted": "Full-minimum convergence for every fixed Borel source/sink query with literal original site evaluation.",
+    "construction": "C is the countable union of ALL original sampled sites; choose positive-volume strictly chronological open A,B in one window and S=A minus C,T=B minus C.",
+    "continuum_readout": "Every lawful target cut costs at least mu(A)*mu(B)>0.",
+    "finite_readout": "Every original source/sink label set is empty at every n, hence finiteMinimum=0.",
+    "scope": "The null-frontier query condition is sufficient, not claimed necessary for each individual query. No broader required duty is silently deleted or credited."
+  },
+  "finite_Lean_proofs_reused_from_component": 20,
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "target_gain_on_original_Schwarzschild_cofinal_capacity_and_causal_patch_readout_convergence",
+  "independent_acceptance_review": false,
+  "literature_novelty": "Not claimed; independent classical laws and generic cut stability now return to this experiment actual original source family.",
+  "mechanization_scope": "Finite whole-path construction and exact all-measurable-step-infimum descent have20checked public Lean proofs. The native regularity sandwich, cofinal windows, L1/selector/collision limits, cover readout and continuum profile return are written mathematical proofs using verified classical imports; no new Lean continuum theorem or axiom is claimed.",
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 0,
+  "not_proved": [
+    "A new Lean proof of the written Lorentzian/continuum limits.",
+    "Complete original C2, maximal/global Kerr event/Cauchy recognition, or genuinely evaporating return.",
+    "A uniform/moving-query/unbounded-context minimum theorem or all-Borel literal-site selector convergence.",
+    "Quantum/Hawking/observer-resource/area identification, C4, broad physical replica atoms or full closure."
+  ],
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "primary_source_and_applicability_pins_checked": 20,
+  "proof": {
+    "path": "review/work/P7_C2/SchwarzschildCapacityConstruction_20261110_v01.md",
+    "sha256": "027bfc7dfe83806e388e7d40ccbe5a6166228f9d13e2c7749f431c9685455ec7"
+  },
+  "recorded_utc": "2026-11-10T13:05:05.953162+00:00",
+  "review": "Author and root focused mathematical self-review of actual primary source statements/proofs and exact original-family return. Accepted parent evidence carries; no independent whole-milestone acceptance or old suite replay.",
+  "schema": "bh-schwarzschild-native-capacity-profile-written-return-v1",
+  "scope": "Every fixed positive mass, full original Kruskal UV<1 times genuine S2 sampler and measure, each actual ext/infall/rad context and every open-neighborhood request. Earned cofinal precompact causal windows. Source/sink queries fixed before n, Borel with native-null frontier; all lawful native measurable target cuts. Local patch/overlap indicator L1 and product capacity topology, without a global unbounded-context minimum or uniform/moving-query estimate.",
+  "six_birds_return": {
+    "actual_return": "For each request/window and fixed disjoint native Borel null-frontier S,T inside it, the SAME original finiteMinimum converges to the literal native causal-kernel infimum over ALL lawful measurable cuts. All profile coordinates converge in ordinary real product topology. Original named cover pulls back exactly at every stage and converges via in-patch sites/local L1 indicators.",
+    "constructed_applicability": "Original everywhere-differentiable native arcs factor through local temporal coordinates as Lipschitz actual-cone curves using MVT and support ellipsoids. Strong causality constructs O/V/U/W windows and compact support; the normal null graph is product-volume-null. Original quantization, diagonal and null-frontier selectors then pay the actual L1/boundary estimates.",
+    "currency": "Unchanged native spacetime-volume squared; no fitted multiplier or identification with quantum record/entropy/area capacity.",
+    "independent_laws": [
+      "Generic zero-diagonal finite-cell minimum equals all-measurable-cut step infimum.",
+      "Generic uniform-in-cut L1 and boundary-repair estimate, plus continuumMinimum_tendsto_of_L1_and_selectors.",
+      "Exact cited classical local Lorentzian causal/normal/AC-return and temporal-to-strong-causality laws."
+    ],
+    "target": "Unchanged original Schwarzschild/Kruskal discrete causal-patch and native capacity-profile matching, separate from rotating Kerr."
+  },
+  "source_receipts": {
+    "path": "review/work/P7_C2/schwarzschild_capacity_sources_20261110/SOURCE_RECEIPTS.json",
+    "sha256": "b33af5800b12f528b8e62359c6c2c2d87e1102cbd48975f2e278e911953a2f95"
+  },
+  "status": "written_proved_actual_original_family_regular_query_capacity_profile_limit_with_kernel_checked_finite_descent"
+}

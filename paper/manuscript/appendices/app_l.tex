@@ -1,0 +1,475 @@
+% Declaration names and paths appear only inside the lean-table region.
+\begingroup\let\texttt\breakabletexttt % long paths may break after / and _
+\section{Lean correspondence, axioms and rerun commands}\label{app:l}
+
+This appendix connects the paper's results to their evidence. The evidence is the Lean development and
+the code in the public repository, together with published theorems that some Lean proofs take as
+cited inputs, and the written proofs of the continuum steps in the proof supplement.
+Appendix~\ref{app:l-1} says what each grade means in terms of the Lean audits and the code. Appendix~\ref{app:l-2} gives
+the commands and entry points that rerun the evidence (Table~\ref{tab:rerun}). Appendix~\ref{app:l-3} lists, for each result, the grade of each clause and
+what carries it: Lean modules and declarations, verifier families, certificates, published inputs, or
+the proof supplement. An evidence index, described in Appendix~\ref{app:l-3}, gives the path and SHA-256 of each
+file behind each row. Appendix~\ref{app:l-4} gives the audit counts and the record of the public verification
+run. Appendix~\ref{app:l-5} says what Lean, exact code and the proof supplement each contribute to the
+four-dimensional history and to the Dirac/JT comparisons.
+
+% lint: lean-table begin
+% Declaration names appear only between these markers.
+\subsection{Grades, audits and axioms}\label{app:l-1}
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Lean-core.} Reachable from the root \texttt{SixBirdsBH}. The audit
+\texttt{lean/AxiomAudit.lean} selects as roots every declaration of the built environment whose name
+carries the prefix of the development or of one of the vendored project libraries. It collects the
+axioms of these roots and of all their transitive dependencies, and it rejects anything beyond
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, including \texttt{sorryAx}. It does not
+select the declarations of Mathlib or Lean core as roots; they are checked only where a selected root
+depends on them.
+\item \emph{Lean-theory.} Reachable from the wider root \texttt{SixBirdsBH.Theory}, with the same selection and rejection in \texttt{lean/AxiomAuditTheory.lean}. Its owned roots also
+include the Petz recovery components of the development, which sit in their own namespaces with the
+prefix \texttt{P2Original} (for example \texttt{lean/SixBirdsBH/Recovery/PetzComponents/PauliCoset.lean}).
+\item \emph{Lean-focused.} Modules outside the two roots. The verifier builds them and runs a
+focused audit for each. An audit file queries the axioms of the module's named declarations with
+\texttt{\#print axioms}. The check fails on any axiom beyond the three below, on \texttt{sorryAx}, or on a
+change in the number of declarations queried.
+\item \emph{Standalone Lean.} The five-qubit development \texttt{lean/SixBirdsBH/AllSixFinite/},
+built separately. Its file \texttt{lean/AxiomAuditAllSixFinite.lean} is a focused audit in the sense
+above: it queries the axioms of 46 named declarations, and the verifier rejects anything beyond the
+three axioms below. It does not enumerate the other declarations of the development; they enter only
+as dependencies of the 46.
+\item \emph{Exact code.} A family of the verifier \texttt{scripts/verify\_claims.py}, written
+\texttt{verify: NAME} in \ref{app:l-3}, that recomputes the stated calculation in exact rational,
+finite-field or symbolic arithmetic from the public code and certificates.
+\item \emph{Published input.} A theorem from the literature, cited with the result. The Lean proof
+takes its statement as a hypothesis, and the paper does not reprove it. That the theorem applies to
+the object at hand is proved in Lean, except in two places where the work is shared. For
+Proposition~\ref{prop:iid}, exact code checks the finite matrix and generator facts about the comparison
+gates; from them Lean proves that the products of the gates are dense in \(SU(4)\) and applies the
+spectral-gap theorem. For the
+comparison with Penrose's theorem in Section~\ref{sec:s04}, Lean proves the trapped band, the logical
+step and its transfer to the total stress. The physical identification of the metric and its
+completeness include continuum steps. The published inputs include the one-cut expansion of
+Borot and Guionnet~\cite[Prop.~1.1 and Eq.~(1-5)]{borot2013asymptotic}.
+\item \emph{Continuum steps.} Steps that a Lean proof takes as hypotheses because Mathlib has no theory
+for them. They concern:
+\begin{itemize}[itemsep=1pt]
+\item evolution of four-dimensional partial differential equations and the geometry of the resulting
+spacetimes;
+\item quantum fields on curved spacetime;
+\item infinite-dimensional operator algebras, including the sewing of JT disks;
+\item the limiting point process and contour expansions of the matrix models;
+\item the moduli of hyperbolic surfaces, with the Weil--Petersson measure as used by Saad, Shenker and
+Stanford~\cite[Eq.~(59), note~18 and Eq.~(67) of version~1]{saad2019jt}.
+\end{itemize}
+The proof supplement proves them in writing, citing the literature where a step is published.
+\end{itemize}
+The two rejecting audits admit exactly the three axioms above. The toolchain is \texttt{leanprover/lean4:v4.28.0}
+(\texttt{lean/lean-toolchain}), with the mathlib revision pinned in \texttt{lean/lakefile.toml}.
+
+\subsection{Rerun commands}\label{app:l-2}
+
+All commands below run from the repository root with Python~3.11 or later, \texttt{sympy>=1.12}, and
+\texttt{pytest} for the full test suite; the Lean steps require \texttt{elan} and \texttt{lake}.
+Table~\ref{tab:rerun} lists every verification entry point, the pinned toolchain, and the public
+receipts.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Entry points and pinned toolchain for rerunning the evidence from the repository root.}
+\label{tab:rerun}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.69\linewidth}}
+\toprule
+Item & Command or record \\
+\midrule
+Full verification run (1,325 checks: Lean build, all axiom audits, all exact-code families and test suite) & \texttt{python3 -B scripts/verify\_claims.py -{}-claim all -{}-json verify\_claims\_rerun.json}; receipts and SHA-256 sums of the 27 December 2026 run in \texttt{paper/prep/verification/public\_run\_00057b337/} \\
+\rowrule
+Lean tier (every cited target and all audits of Appendix~\ref{app:l-1}) & \texttt{python3 -B scripts/verify\_claims.py -{}-claim lean-axioms} (append \texttt{-{}-no-lean-build} with an existing build) \\
+\rowrule
+Quick tier (finite-model spot checks and 4D component calculations) & \texttt{python3 -B scripts/verify\_claims.py -{}-claim quick} \\
+\rowrule
+Single verifier families & \texttt{python3 -B scripts/verify\_claims.py -{}-claim NAME} (with \texttt{NAME} from Appendix~\ref{app:l-3}; \texttt{-{}-list} prints all families) \\
+\rowrule
+Standalone five-qubit build & \texttt{cd lean \&\& lake build SixBirdsBH.AllSixFinite.Main} \\
+\rowrule
+Standalone axiom audit (46 declarations) & \texttt{cd lean \&\& lake env lean AxiomAuditAllSixFinite.lean} \\
+\rowrule
+Test suite alone & \texttt{python3 -m pytest -q} \\
+\rowrule
+Axioms used in all audits & \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} \\
+\rowrule
+Lean toolchain & \texttt{leanprover/lean4:v4.28.0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Correspondence}\label{app:l-3}
+
+Lean module paths are relative to \texttt{lean/SixBirdsBH/}; other paths are relative to the
+repository root. \texttt{verify: NAME} names a family of the verifier, run with
+\texttt{-{}-claim NAME}. ``Proof supplement'' marks the continuum steps that the supplement proves in
+writing. The evidence index \texttt{paper/prep/verification/EVIDENCE\_INDEX.tsv} lists, for each row,
+every Lean module and file the row names, with its SHA-256. The script
+\texttt{paper/prep/tools/evidence\_index.py} writes the index. It fails if a named module or file is
+missing, if a declaration named below is not declared in its module, if a named verifier family does
+not exist, or if a row names a file outside the public repository. It checks that each declaration
+exists, not what it states or its grade; the assignment of declarations to clauses is ours. The
+verifier, not the index, checks that each module builds and passes its audit.
+
+Two further files in the public repository are cited in the appendices. Section~3.1 of the
+companion specification, \texttt{proposal\_black\_holes\_six\_birds/DICTIONARY\_AND\_DEMARCATIONS.md},
+states the hypotheses H0--H9 in full (Appendix~\ref{app:b-1}). The file
+\texttt{paper/prep/verification/STRUCTURAL\_NUMERALS.md}, written by
+\texttt{paper/prep/tools/constants\_check.py}, lists the structural numerals of the statements
+(Appendix~\ref{app:k}).
+
+\begin{landscape}
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.50\linewidth}}
+\caption{The evidence correspondence: for each result, its clauses with their grades and the evidence that carries them (Lean modules and declarations, verifier families, certificates, published inputs and the proof supplement). \texttt{evidence\_index.py} checks that each named Lean module, declaration and verifier family exists.}\label{tab:lean}\\
+\toprule
+Result & Clauses and grades & Lean modules and declarations; code; inputs\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\ref{tab:lean}, continued.}}\\
+\toprule
+Result & Clauses and grades & Lean modules and declarations; code; inputs\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s02} and its results in Appendix~\ref{app:o}}}\\*
+Theorem~\ref{thm:one} & Standalone Lean & \texttt{AllSixFinite/Main.lean}: \texttt{all\_six\_five\_wire\_unified\_closure}, \texttt{all\_six\_finite\_unification\_master}\\
+\rowrule
+Remark~\ref{rem:threeslice} & Standalone Lean (three-slice sweep costs) & \texttt{AllSixFinite/SectorsT7T8T9.lean}: \texttt{t8\_actual\_spt6}, \texttt{t8\_actual\_spt6\_perturbation}; \texttt{AllSixFinite/Main.lean}: \texttt{all\_six\_five\_wire\_unified\_closure}\\
+\rowrule
+Prop.~\ref{prop:samecut} & Standalone Lean & \texttt{AllSixFinite/Obstructions.lean}: \texttt{no\_classical\_shared\_center}, \texttt{classical\_cut\_maximally\_mixed}, \texttt{full\_support\_gamma\_cut\_maximally\_mixed}; \texttt{AllSixFinite/Main.lean}: \texttt{all\_six\_obstructions\_and\_minimality}\\
+\rowrule
+Prop.~\ref{prop:rankdeficit} & Standalone Lean & \texttt{AllSixFinite/Obstructions.lean}: \texttt{renyi\_two\_bits\_le\_log\_rank}, \texttt{balanced\_sector\_entropy\_deficit}\\
+\rowrule
+Prop.~\ref{prop:wireminima} & Standalone Lean & \texttt{AllSixFinite/Minimality.lean}: \texttt{early\_bell\_catalog\_minimality}, \texttt{scheduled\_fixed\_bell\_partner\_minimality}\\
+\rowrule
+Prop.~\ref{prop:companions} & Standalone Lean, by item & in \texttt{AllSixFinite/Obstructions.lean}: (i)~\texttt{full\_support\_gamma\_excludes\_shared\_native};\newline (ii)~\texttt{closed\_suffix\_law\_eq\_iff};\newline (iii)~\texttt{tropical\_no\_strict\_valley};\newline (iv)~\texttt{fixed\_wire\_no\_vanishing\_localization};\newline (v)~\texttt{AllSixFinite/LateAccessC5.lean}: \texttt{c5\_record\_has\_no\_all\_late\_clock\_preserving\_cover}, with the idle-record witness \texttt{c5\_idle\_record\_any\_cap}\\
+\rowrule
+Prop.~\ref{prop:companions-models} & Standalone Lean, by item & in \texttt{AllSixFinite/Obstructions.lean}: (i)~\texttt{p37\_no\_storage\_isometric\_intertwiner};\newline (ii)~\texttt{placed\_word\_excludes\_p41\_probability}, \texttt{native\_word\_excludes\_p41\_probability}\\
+\rowrule
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s03} and its results in Appendix~\ref{app:o}}}\\*
+Theorem~\ref{thm:closure} & Lean-core; padded rainbow family (\(n=2b+1\) wires, \(b\ge2\) Bell pairs): exact code for every \(b\), with a Lean-core design test & theorem \texttt{Closure/Exact.lean}: \texttt{conditional\_closure}, \texttt{resource\_return}; five-qubit instance \texttt{original\_complete\_instance} in the same file;\newline rainbow instance \texttt{Closure/SourceIndependence/RainbowFiveLaw.lean}: \texttt{classical\_law\_zero}, \texttt{quantum\_law\_zero}, \texttt{Closure/SourceIndependence/RainbowFivePair.lean}: \texttt{original\_threshold}, \texttt{Closure/SourceIndependence/RainbowFiveNative.lean}: \texttt{minimum\_depth\_one};\newline padded rainbow family (padding width \(b\ge2\)): design test \texttt{Closure/SourceIndependence/DesignFailure.lean}: \texttt{point\_not\_quarter\_design}; laws, Bell readout and diamond-norm gap for every \(b\): \texttt{verify: approximate-closure-components}, script \texttt{scripts/check\_padded\_rainbow.py}
+\\
+\rowrule
+Prop.~\ref{prop:terminal} & Lean-theory: completeness and strictness & completeness \texttt{Architecture/CurrentNativeLaw/Original.lean}: \texttt{original\_terminal\_laws\_iff\_current\_density};\newline strictness \texttt{Architecture/CurrentNativeLaw/Strict.lean}: \texttt{complete\_lower\_view\_strict}, \texttt{original\_phase\_terminal\_laws\_differ}\\
+\rowrule
+Prop.~\ref{prop:approx} & Lean-core & \texttt{Closure/Approximate.lean}: \texttt{classical\_mean\_to\_law}, \texttt{quantum\_mean\_to\_law}\\
+\rowrule
+Prop.~\ref{prop:instance} (i) & Lean-focused & \texttt{Closure/Approximate/SelectedNativeHistory.lean}: \texttt{selected\_gaussian\_history\_law}, \texttt{Closure/Approximate/SelectedEntropy127.lean}: \texttt{selected\_classical\_TV}, \texttt{selected\_quantum\_TV}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:instance} (ii) & Lean-focused, with a published concentration input & \texttt{Closure/Approximate/SelectedEntropy127.lean}: \texttt{selected\_entropy\_failure}, \texttt{Closure/Approximate/MeckesConcentration.lean}: \texttt{selected\_haar\_concentration}, \texttt{six\_checks\_from\_cor17}, \texttt{Closure/Approximate/SelectedReceiver127.lean}: \texttt{selected\_first\_receiver\_test}, \texttt{Closure/Approximate/SelectedZeroCode127.lean}: \texttt{selected\_zero\_code\_failure}, \texttt{Closure/Approximate/SelectedExactRecovery127.lean}: \texttt{selected\_exact\_recovery\_failure}, \texttt{selected\_exact\_budget\_failure}, \texttt{Closure/Approximate/SelectedLateDefect.lean}: \texttt{selected\_late\_defect\_failure\_127}, \texttt{Closure/Approximate/SelectedEarlyFailure.lean}: \texttt{selected\_early\_failure\_127}, the six checks \texttt{Closure/Approximate/SelectedInstanceChecks.lean}: \texttt{selected\_six\_checks\_pass}; published input: Meckes and Meckes, Corollary~17~\cite{meckes2013spectral}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:instance} (iii) & Lean-focused, with exact code, for a stated allowance on the receiver's physical operation & \texttt{Closure/Approximate/PolarReceiverChannel.lean}: \texttt{source\_choi}, \texttt{first\_cell\_uniform\_channel}, \texttt{Closure/Approximate/PolarReceiverCalibration.lean}: \texttt{calibrated\_receiver\_channel}, \texttt{Closure/Approximate/PolarReceiverNativeSynth.lean}: \texttt{calibrated\_receiver\_native\_synth}, \texttt{calibrated\_receiver\_completed\_bell\_floor}, \texttt{Closure/Approximate/ReceiverNumericCap.lean}: \texttt{calibrated\_receiver\_explicit\_cap\_127}, its clock, gates and score on one word \texttt{Closure/Approximate/ReceiverSlotReturn.lean}: \texttt{selected}, with \texttt{verify: approximate-closure-components}\\
+\rowrule
+Constructed finite layer and translation (text of Section~\ref{sec:s03}) & Lean-core & handler laws \texttt{Closure/Layer.lean}: \texttt{whole\_history\_return}; residual equivalence \texttt{Closure/Translation.lean}: \texttt{core\_translation}; gate, output, reference-block and bill transport \texttt{Closure/Translation/CodeTransport.lean}: \texttt{transport\_run}, \texttt{transport\_bill}, \texttt{output\_reference}\\
+\rowrule
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s05} and its results in Appendix~\ref{app:o}}}\\*
+Theorem~\ref{thm:repair} & Lean-core, with exact code & (i)~\texttt{Closure/Exact/Law.lean}: \texttt{loss\_decomposition}, \texttt{predictive\_minimum\_iff};\newline (ii)~\texttt{Prediction/ScheduleCatalogs.lean}: \texttt{classical\_schedule\_intrinsic\_zero}, \texttt{quantum\_schedule\_intrinsic\_zero};\newline (iii)~\texttt{Prediction/ScheduleSaturation.lean}: \texttt{schedule\_saturation\_tail\_mismatch};\newline (iv)~\texttt{Recovery/TwoCoordinateRepair.lean}: \texttt{original\_classical\_two\_coordinate}, \texttt{original\_coherent\_two\_coordinate}; exact code \texttt{verify: theorem-b}\\
+\rowrule
+Theorem~\ref{thm:island} & By item: Lean-core, Lean-theory, Lean-focused & (i)~\texttt{Prediction/IslandRows.lean}: \texttt{classical\_island\_all\_zero\_iff}, \texttt{path\_island\_all\_zero\_iff};\newline (ii)~averaged-source TV and KL \texttt{Limits/AveragedIsland/Rate.lean}: \texttt{original\_classical\_average\_rate}, \texttt{original\_quantum\_average\_rate};\newline (iii)~entropy history \texttt{Limits/IslandRadiationHistory.lean}: \texttt{original\_quantum\_entropy\_history\_factorization}, critical success and product error \texttt{Limits/IslandCriticalReturn.lean}: \texttt{original\_quantum\_critical\_success}, \texttt{original\_quantum\_critical\_product\_error}, the limits \texttt{Limits/IslandCriticalLimit.lean}: \texttt{critical\_error\_uniform\_limit}, \texttt{critical\_error\_limit\_pos}
+\\
+\rowrule
+Prop.~\ref{prop:iid} & Lean-focused, with published inputs and exact code & whole statement \texttt{Limits/Hiddenness/HaarFourthMomentReturn.lean}: \texttt{native\_iid\_selected\_without\_variance}, with Haar fourth moment \texttt{haar\_fourth\_moment} in the same file and conclusion \texttt{Limits/Hiddenness/NativeIidConclusion.lean}: \texttt{Conclusion};\newline steps: centered squares to deficits \texttt{Limits/Hiddenness/CriticalMomentReturn.lean}: \texttt{classical\_original\_from\_centered\_squares}, \texttt{quantum\_original\_from\_centered\_squares}; zero outside the window \texttt{Limits/Hiddenness/NativeWindowReturn.lean}: \texttt{outside\_zero\_of\_no\_bad\_cut}; moments to window probability \texttt{Limits/Hiddenness/NativeHighMomentTail.lean}: \texttt{positive\_outside\_of\_centered\_moments}; native gap and moment transfer \texttt{Limits/Hiddenness/NativeGapMomentReturn.lean}: \texttt{native\_gap\_from\_comparison\_gap}, \texttt{native\_fixed\_suffix\_centered\_purity\_moment\_transfer}, \texttt{all\_clock\_magnitude\_from\_comparison\_gap}; vanishing bounds \texttt{Limits/Hiddenness/CriticalRates.lean}: \texttt{entropyBill\_limit}, \texttt{failureBill\_limit};\newline comparison gates \texttt{verify: bridges}, script \texttt{scripts/check\_bhh\_comparison\_gates.py}; published inputs: Brand\~ao, Harrow and Horodecki, Theorem~5 with Eqs.~(127)--(128)~\cite{brandao2016local}, and Meckes and Meckes, Corollary~17~\cite{meckes2013spectral}
+\\
+\rowrule
+Prop.~\ref{prop:lastemission} & Lean-theory; Lean-focused for the matching losses and their limits & last clock \texttt{Prediction/GridMargins/Original.lean}: \texttt{original\_classical\_last\_KL}; last-clock predictive loss \texttt{Prediction/GridMargins/Predictive.lean}: \texttt{classical\_last\_predictive}; general formulas \texttt{Prediction/RegularizedIsland/Law.lean}: \texttt{regularized\_predictive\_formula}, \texttt{regularized\_conditional\_formula}; baseline loss equality and positivity \texttt{Prediction/RegularizedIsland/Control.lean}: \texttt{matching\_baseline\_retained}, \texttt{matching\_baseline\_positive}, \texttt{original\_clock\_terminal\_losses};\newline matching losses and limits \texttt{Prediction/GridMargins/LastEmission.lean}: \texttt{classical\_last\_matching\_losses}, \texttt{classical\_terminal\_matching\_losses}, \texttt{last\_loss\_size\_tendsto}, \texttt{last\_loss\_grid\_tendsto}
+\\
+\rowrule
+Prop.~\ref{prop:twotime} & By item: Lean-theory; Lean-focused with exact code & (i)~\texttt{Prediction/EntropyAmbiguity/Source/Return.lean}: \texttt{actual\_every\_clock\_marginal\_equal}, \texttt{actual\_joint\_TV\_one}, \texttt{actual\_supported\_row\_TV\_one};\newline (ii)~\texttt{Replica/QuantumAmbiguity/Return.lean}: \texttt{actual\_every\_clock\_marginal\_equal}, \texttt{actual\_joint\_TV\_one}, \texttt{actual\_supported\_row\_TV\_one};\newline (iii)~the two TV values \texttt{Replica/QuantumAmbiguity/Law.lean}: \texttt{resampling\_changes\_both}, the five one-time laws under resampling \texttt{verify: quantum-two-time} on \texttt{certificates/quantum\_two\_time\_v1.json};\newline (iv)~schedules \texttt{Replica/QuantumAmbiguity/Preparation.lean}: \texttt{qA}, \texttt{qB}, entropies \texttt{Replica/QuantumAmbiguity/Entropy.lean}: \texttt{original\_A\_entropy}, \texttt{original\_B\_entropy}, with \texttt{verify: quantum-two-time}
+\\
+\rowrule
+Prop.~\ref{prop:codes} & By item: Lean-theory for the specified four-wire encoder, source, entropy paths and rows, with exact code where stated (i); exact code (ii); Lean-core with exact code (iii)--(iv) & (i)~encoder and source \texttt{Replica/PerfectTensor/OriginalSource.lean}: \texttt{original\_coordinates}, \texttt{full\_source\_prefix}; rows and spectra \texttt{classical\_law\_zero}, \texttt{quantum\_law\_zero}, \texttt{classical\_supported\_row}, \texttt{quantum\_supported\_row}, \texttt{classical\_rank}, \texttt{quantum\_rank} in the same file; replica continuation, graph match and decoder \texttt{verify: perfect-tensor}, script \texttt{scripts/check\_perfect\_tensor.py};\newline (ii)~\texttt{verify: perfect-tensor}, script \texttt{scripts/check\_double\_perfect\_tensor.py};\newline (iii)~\texttt{Closure/SourceIndependence/ZeroCodeScope.lean}: \texttt{zero\_code\_reference\_scope};\newline (iv)~\texttt{Closure/SourceIndependence/DesignFailure.lean}: \texttt{point\_test\_error}, \texttt{dimension\_error\_quarter}, \texttt{point\_not\_quarter\_design}; diamond-norm gap of the 56-gate word in dimension~16 \texttt{verify: perfect-tensor}, script \texttt{scripts/check\_double\_perfect\_tensor.py}
+\\
+\rowrule
+Prop.~\ref{prop:replica} (i) & Lean-focused, with exact code & \texttt{Replica/Scrambling/SelectedFirstEmission.lean}: \texttt{selected\_first\_row\_conditioning}, \texttt{selected\_first\_row\_discrepancy}, \texttt{Replica/Scrambling/HaarSmallBall.lean}: \texttt{haar\_identity\_ball\_source\_bound}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:replica} (ii) & Lean-focused, with exact code & \texttt{Replica/Gravitational/TopologyReadout.lean}: \texttt{mm\_nested\_matrix\_law}, \texttt{mm\_nested\_renyi\_law}, \texttt{eow\_nested\_continuation\_ae}, \texttt{Replica/Gravitational/TopologyReplicaInterchange.lean}: \texttt{mm\_nested\_multi\_replica\_interchange}, \texttt{mm\_nested\_multi\_replica\_cutoff\_independent}, \texttt{Replica/Gravitational/WishartTransform.lean}: \texttt{wishart\_full\_transform}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:replica} (iii) & Lean-focused, with exact code & \texttt{Replica/Wedge/Rows.lean}: \texttt{selected\_island\_discrepancy}, \texttt{selected\_weighted\_island\_discrepancy}, \texttt{verify: matched-wedge}, \texttt{verify: perfect-tensor}, \texttt{verify: bridges} with script \texttt{scripts/check\_replica\_gravity.py}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:replica} (iv) & Lean-focused, with published inputs; continuum steps in the proof supplement & \texttt{Replica/Gravitational/CanonicalJtSourceReturn.lean}: \texttt{prop\_replica\_iv\_four\_requirements\_master\_return}, \texttt{Replica/Gravitational/JtDysonAndEnsembleReturn.lean}: \texttt{canonical\_concrete\_window\_ensemble\_and\_all\_measures\_return}, the four requirements with the current-bin readout \texttt{Replica/Gravitational/CanonicalCurrentReturn.lean}: \texttt{exact\_current\_bin\_and\_canonical\_master\_return}, \texttt{Replica/Gravitational/PacketOperationalReturn.lean}: \texttt{operational\_and\_canonical\_master\_return}; published inputs: Bourgade, Erd\H{o}s and Yau, Theorem~2.4~\cite{bourgade2014edge}, and Borot and Guionnet, Proposition~1.1 with Eq.~(1-5)~\cite{borot2013asymptotic}; continuum steps: proof supplement\\
+\addlinespace[3pt]
+Prop.~\ref{prop:replica} (v) & Lean-focused, with published inputs; continuum steps in the proof supplement & first Euler term on the specified source \texttt{Replica/Gravitational/PacketEulerReturn.lean}: \texttt{euler\_native\_return}, general form \texttt{Replica/Gravitational/JtEowEulerQuotient.lean}: \texttt{jt\_eow\_normalized\_observable\_first\_euler\_return}, \texttt{jt\_eow\_uniform\_large\_kappa\_family\_return}; published inputs: Bourgade, Erd\H{o}s and Yau, Theorem~2.4~\cite{bourgade2014edge}, and Borot and Guionnet, Proposition~1.1 with Eq.~(1-5)~\cite{borot2013asymptotic}; continuum steps: proof supplement\\
+\addlinespace[3pt]
+Prop.~\ref{prop:replica} (vi) & Lean-focused; continuum steps in the proof supplement & \texttt{Replica/Gravitational/JtCoupledTfdReplica.lean}: \texttt{jt\_tfd\_physical\_disk\_cycle\_entropy\_return}, \texttt{Replica/Gravitational/JtDysonAndEnsembleReturn.lean}: \texttt{jt\_tfd\_product\_coupled\_disk\_cycle\_entropy\_return}, on the infinite-dimensional standard form \texttt{Replica/Gravitational/ReplicaContinuumReturn.lean}: \texttt{canonical\_standard\_form\_disk\_sewing\_return}; continuum steps: proof supplement\\
+\rowrule
+Remark~\ref{rem:dirac-jt} & Lean-focused, with exact code; continuum steps in the proof supplement & the two Dirac/JT comparisons \texttt{Replica/Gravitational/ReplicaDiracReturn.lean}: \texttt{dirac\_independent\_receiving\_master\_return}, \texttt{Replica/Gravitational/ReplicaQJTSourceReturn.lean}: \texttt{literal\_qjt\_original\_f22\_no\_open\_window\_agreement}, with \texttt{scripts/check\_dirac\_own\_coefficient.py} (\texttt{verify: bridges}); continuum steps: proof supplement\\
+\rowrule
+Prop.~\ref{prop:gram} & Lean-focused & \texttt{Replica/Scrambling/GaussianFrames.lean}: \texttt{framePolar\_map\_eq\_haar}, \texttt{fullGramUnitary\_gaussian\_haar}, \texttt{Replica/Scrambling/NativeGramReturn.lean}: \texttt{nativeGram\_finite\_net}, \texttt{nativeGram\_moment\_diamond}, \texttt{Replica/Scrambling/NativeDensity.lean}: \texttt{native\_projective\_density}
+\\
+\rowrule
+Prop.~\ref{prop:emission} & Lean-focused; continuum steps in the proof supplement (ii)--(v) & (i)--(iii)~\texttt{Replica/Gravitational/LogicalEmission.lean}: \texttt{orthogonal\_stage\_radiation\_purity\_identity}, \texttt{logical\_emission\_master\_return}, controlled transfer \texttt{Replica/Gravitational/ControlledMMComplete.lean}: \texttt{controlled}; autonomous source \texttt{Replica/Gravitational/LaunchClocks.lean}: \texttt{launch}, \texttt{Replica/Gravitational/LaunchTerminal.lean}: \texttt{terminal}, \texttt{positive};\newline (iv)~direct weak-coupling limit \texttt{Replica/Gravitational/FullLeadWaveReturn.lean}: \texttt{wave\_return}, \texttt{Replica/Gravitational/FullLeadAllSectors.lean}: \texttt{overlap}, \texttt{whole}, \texttt{Replica/Gravitational/FullLeadPhysicalCode.lean}: \texttt{weakCoupling}, \texttt{emitted}, \texttt{dates}; continuum steps, among them the exact field equations and the physical picture that \texttt{Replica/Gravitational/FullLeadExactField.lean} and \texttt{Replica/Gravitational/FullLeadBarePicture.lean} take as structures: proof supplement;\newline (v)~\texttt{Replica/Gravitational/SharpEnergyContinuum.lean}: \texttt{sharpEnergyProjection\_singleton}, \texttt{sharp\_body\_remains\_vacuum}, \texttt{emitFrequency\_intertwines}
+\\
+\rowrule
+Prop.~\ref{prop:collapse} & Lean-focused, with exact code; continuum steps in the proof supplement & \texttt{Singularity/ConformalCollapse.lean}: \texttt{collapse\_ray\_map\_bijection}, \texttt{collapse\_outgoing\_flux\_and\_energy}, \texttt{collapse\_radiation\_entropy\_no\_page\_maximum}, \texttt{collapse\_missed\_incoming\_weyl\_algebra}, \texttt{conformal\_collapse\_master\_return}; ray map, entropy and flux \texttt{verify: conformal-collapse}, script \texttt{scripts/check\_conformal\_collapse.py}; identifications of the continuum vacuum state, its renormalized stress, the physical entropy and the represented incoming and outgoing algebras: proof supplement
+\\
+\rowrule
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s07} and its results in Appendix~\ref{app:o}}}\\*
+Prop.~\ref{prop:decoding-compilers} & Lean-core & (i)~\texttt{Decoding/Statuses.lean}: \texttt{actual\_status\_partition}, \texttt{every\_status\_realized};\newline (ii)~\texttt{Decoding/PartialCut/SingleBit/Native.lean}: \texttt{nativeWord\_bill}, \texttt{Decoding/PartialCut/SingleBit/Source.lean}: \texttt{original\_operational\_single\_bit\_native}; terminal-\(Z\) \texttt{Decoding/PartialCut/TerminalBit/Native.lean}: \texttt{terminalWord\_bill}, \texttt{Decoding/PartialCut/TerminalBit/Source.lean}: \texttt{original\_operational\_terminal\_single\_bit};\newline (iii)~\texttt{Decoding/ClassicalNativeWord.lean}: \texttt{classicalWord\_bound}, \texttt{Decoding/MultiAncilla/Sequence.lean}: \texttt{decoderWord\_bound}, \texttt{Decoding/PartialCutCoherentCompiler.lean}: \texttt{original\_coherent\_native\_compiler}\\
+\rowrule
+Theorem~\ref{thm:decoding} & Lean-focused, with published inputs & quartic escape and decoder failure \texttt{Limits/NativeEscapeFinite.lean}: \texttt{quartic}, \texttt{decoder}, depth endpoint \texttt{Limits/Depth/NativeDepthReturn.lean}: \texttt{terminal\_joint\_length\_probability}, the exact decoder at full emission \texttt{Limits/Depth/NativeDepthMinimum.lean}; published inputs: Becker and Breuillard, Theorem~1.3 with Sections~3 and~7~\cite{becker2025uniform}, and the affine B\'ezout degree bound\\
+\rowrule
+Prop.~\ref{prop:decoding-controls} & Lean-core, with exact code & (i)~lower bound \texttt{Decoding/Address.lean}: \texttt{actual\_source\_charged\_memory\_bound}, lookup \texttt{Decoding/AddressWitness.lean}: \texttt{actual\_lookup\_basis\_output}, sweep \texttt{Decoding/Sweep.lean}: \texttt{positive\_sharp\_sweep};\newline (ii)~\texttt{Decoding/Counting.lean}: \texttt{actual\_classical\_counts}, \texttt{original\_unit\_fidelity\_classical\_return};\newline (iii)~\texttt{Decoding/SynthesisOracle.lean}: \texttt{native\_decision\_two\_queries}, \texttt{native\_find\_or\_none\_two\_queries}, \texttt{native\_certificate\_optimal}; exact code \texttt{verify: theorem-c}, \texttt{verify: dictionary}\\
+\rowrule
+Prop.~\ref{prop:petz} & (i)--(ii) Lean-core; (iii)--(v) Lean-theory & (i)--(ii)~\texttt{Recovery/SubsetBudgets.lean}, \texttt{Adequacy/PrimaryConverse.lean}: \texttt{physicalXi\_zero\_iff\_coherent\_success}, \texttt{Adequacy/RecoveryBridge.lean}: \texttt{physicalXi\_zero\_iff\_kernel}, \texttt{coherent\_recovery\_zero\_physicalXi};\newline (iii)--(v)~\texttt{Adequacy/Petz.lean}: \texttt{original\_P2\_Petz\_public\_return}, \texttt{Recovery/PetzComponents/CanonicalAffineRecovery.lean}\\
+\rowrule
+Prop.~\ref{prop:clocks} (i) & Lean-theory & \texttt{Limits/RecoveryTime/Profile.lean}: \texttt{original\_classical\_joint\_normalized}, \texttt{original\_quantum\_joint\_normalized}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:clocks} (ii) & Lean-focused & \texttt{Limits/OptimizedBudget/FixedDiaryGeneralProfile.lean}: \texttt{original\_fixed\_diary\_classical\_profile\_in\_probability}, \texttt{original\_fixed\_diary\_coherent\_profile\_in\_probability}, \texttt{Limits/OptimizedBudget/FixedDiaryProfile.lean}: \texttt{original\_fixed\_diary\_classical\_highformation\_profile}, \texttt{original\_fixed\_diary\_coherent\_highformation\_profile}, \texttt{Limits/OptimizedBudget/CounterLimit.lean}: \texttt{coherent\_deviation\_limit}, \texttt{not\_linear\_quarter\_convergence}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:clocks} (iii) & Lean-core & \texttt{Limits/EarlyClassical/Return.lean}: \texttt{original\_early\_classical\_explicit\_error}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:clocks} (iv) & Lean-focused & \texttt{Limits/OrderingStrictFinite.lean}: \texttt{finiteStrictTerm}, \texttt{Limits/OrderingStrictLimit.lean}: \texttt{original\_strict\_parity\_limit}\\
+\addlinespace[3pt]
+Prop.~\ref{prop:clocks} (v) & Lean-focused, with published inputs & \texttt{Limits/NativeBudgetReturn.lean}: \texttt{good\_positive\_budget\_profile}, \texttt{Limits/NativeTimeReturn.lean}: \texttt{good\_collapse\_times}, \texttt{Limits/NativeEscapeBudget.lean}: \texttt{native\_physical\_failure\_bound}, \texttt{Limits/NativeEscapeApplicability.lean}: \texttt{native\_SU\_dense}, the event of all clocks from the published theorem \texttt{Limits/NativeEscapeFinite.lean}: \texttt{quartic}, \texttt{clocks}; published inputs: Becker and Breuillard, Theorem~1.3 with Sections~3 and~7~\cite{becker2025uniform}, and the affine B\'ezout degree bound\\
+\addlinespace[3pt]
+Prop.~\ref{prop:clocks} (vi) & Lean-focused, with published input & \texttt{Closure/Approximate/SelectedExactRecovery.lean}: \texttt{selected\_exact\_budgets}, \texttt{selected\_exact\_budget\_failure\_limit}, \texttt{Closure/Approximate/SelectedLateClassical.lean}: \texttt{selected\_late\_schedule}, \texttt{selected\_late\_schedule\_failure}, \texttt{Closure/Approximate/SelectedEarlyOperational.lean}: \texttt{selected\_early\_budget\_floor}, \texttt{selected\_operational\_budget\_failure}, \texttt{Closure/Approximate/SelectedBudgetLimit.lean}: \texttt{normalized\_error\_limit}, \texttt{selected\_bracket\_probability\_limit}; status interfaces \texttt{Closure/Approximate.lean}: \texttt{original\_zero\_over\_budget}, \texttt{original\_conditional\_return}; published input: Meckes and Meckes, Corollary~17~\cite{meckes2013spectral}\\
+\rowrule
+Prop.~\ref{prop:countermodels} & Lean-theory (i)--(ii); Lean-core (iii) & (i)~\texttt{Resolutions/ReplacementHistory.lean}: \texttt{original\_history\_entropy}, \texttt{original\_catalog\_hawking\_zero\_terms};\newline (ii)~\texttt{Recovery/RankCountercontrol.lean}: \texttt{baseline\_every\_clock\_cut}, \texttt{different\_actual\_budgets\_at\_one};\newline (iii)~source \texttt{Decoding/Noisy/NoisySource.lean}: \texttt{noisyWord}, \texttt{noisyQ}, optimum \texttt{Decoding/Noisy/ClockProfile.lean}: \texttt{actual\_clock\_optimum}\\
+\rowrule
+Prop.~\ref{prop:forecast} & Exact code & conditioned entropies, recovery budgets and scores for all held-out labels \texttt{verify: held-out-forecasts}, script \texttt{scripts/check\_frozen\_forecasts.py}, on \texttt{certificates/scoreboard/table\_returns\_v1.json} and \texttt{certificates/scoreboard/freeze\_registry\_v1.json}; original entropies \texttt{Evaporation/OriginalCircuitReturn/Entropy.lean}: \texttt{original\_classical\_entropy}, \texttt{original\_quantum\_entropy}; budgets \texttt{Recovery/InputKernel/CosetOptimization.lean}: \texttt{original\_classical\_budgets}, \texttt{original\_coherent\_budget}; input proofs per cell, Appendix~\ref{app:f-4}
+\\
+\rowrule
+Prop.~\ref{prop:thermal} & Lean-focused; continuum steps in the proof supplement & (i)~\texttt{Replica/Gravitational/ThermalWindowReturn.lean}: \texttt{joint};\newline (ii)~entropy \texttt{Replica/Gravitational/ThermalOrdinaryReturn.lean}: \texttt{one\_bit}, channel comparison \texttt{Replica/Gravitational/ThermalMarkNative.lean}: \texttt{native};\newline (iii)~\texttt{Replica/Gravitational/HardFilterReturn.lean}: \texttt{native};\newline (iv)~\texttt{Access/ThermalAnalyticWitness.lean}: \texttt{thermal\_analytic\_witness\_locally\_finite\_zeros}; continuum steps: proof supplement
+\\
+\rowrule
+Prop.~\ref{prop:normalflux} & Lean-focused, with exact code; continuum steps in the proof supplement & \texttt{Closure/Smoothness/NormalFluxProgramme.lean}: \texttt{normalflux\_k39\_bell\_and\_page\_prefix\_return}, \texttt{normal\_flux\_programme\_master\_return}, \texttt{Closure/Smoothness/UnifiedFourDMatchedHistory.lean}: \texttt{normalflux\_multibank\_dual\_rail\_input\_independence}, \texttt{normalflux\_two\_stage\_timelike\_bracket\_budget\_return}, \texttt{Closure/Smoothness/NormalProgrammeJointInput.lean}: \texttt{original}, with \texttt{scripts/check\_normal\_readout\_execution.py} and \texttt{scripts/check\_normal\_context\_execution.py} (\texttt{verify: analytic-constants}); continuum steps: proof supplement
+\\
+\rowrule
+Prop.~\ref{prop:normalflux-cont} & Lean-focused per clause, with exact code; continuum steps in the proof supplement & (i)--(ii), (iv)~\texttt{Closure/Smoothness/NormalFluxProgramme.lean}: \texttt{normalflux\_cont\_i\_future\_weighted\_energy\_and\_null\_flux}, \texttt{normalflux\_cont\_ii\_held\_memory\_monogamy\_k40}, \texttt{normalflux\_cont\_iv\_field\_off\_operator\_bound\_entropy\_separation};\newline (iii)~\texttt{Closure/Smoothness/UnifiedFourDMatchedHistory.lean}: \texttt{normalflux\_cont\_iii\_cook\_dense\_range\_bijectivity}, \texttt{normalflux\_cont\_iii\_affine\_weyl\_phase\_preservation};\newline (iv)~\texttt{Closure/Smoothness/NormalFluxSqueeze.lean}: \texttt{terminal\_entropy}; (iii)--(iv)~\texttt{scripts/check\_normal\_flux\_outlet.py} (\texttt{verify: analytic-constants}); continuum steps: proof supplement
+\\
+\rowrule
+Prop.~\ref{prop:retimed} & Lean-focused, with exact code; continuum steps in the proof supplement & \texttt{Closure/Smoothness/RetimedRegulatedHistory.lean}: \texttt{retimed\_bondi\_mass\_zero\_and\_remnant\_control}, \texttt{retimed\_regulated\_history\_master\_return}, \texttt{Closure/Smoothness/UnifiedFourDMatchedHistory.lean}: \texttt{retimed\_asymptotic\_bondi\_mass\_discharge}, \texttt{retimed\_multistage\_shield\_slot\_master\_return};\newline physical exchange \texttt{Closure/Smoothness/RetimedMounted.lean}: \texttt{literal}, \texttt{Closure/Smoothness/RetimedImageSwap.lean}: \texttt{cut}, \texttt{Closure/Smoothness/RetimedTwinReplay.lean}: \texttt{chronology}; enlarged reader and legal cuts \texttt{Closure/Smoothness/RetimedIssuedMasterInput.lean}: \texttt{issued\_price}, \texttt{Closure/Smoothness/RetimedPreparedCuts.lean}: \texttt{prepare}; \texttt{scripts/retimed\_source\_moments.py}, \texttt{scripts/check\_retimed\_calendar.py} (\texttt{verify: analytic-constants}); continuum steps: proof supplement
+\\
+\rowrule
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s08} and its results in Appendix~\ref{app:o}}}\\*
+Prop.~\ref{prop:fibre} & Lean-core, with exact code on the stated finite instances & (i)~\texttt{Horizon/SharedNative.lean}: \texttt{shared\_native\_fiber\_card}, \texttt{Horizon/FiberEntropy.lean};\newline (ii)~\texttt{Thermodynamics/GibbsVariational.lean}: \texttt{gibbs\_budget\_unique}, \texttt{Thermodynamics/GibbsRegimes.lean}: \texttt{maxEntropy\_hasDerivAt\_active}, \texttt{price\_hasDerivAt\_active}; exact code on the stated finite instances \texttt{verify: dictionary}\\
+\rowrule
+Prop.~\ref{prop:midpoint} & Lean-core, with exact code & \texttt{Thermodynamics/Midpoint.lean}; exact code \texttt{verify: dictionary}\\
+\rowrule
+Prop.~\ref{prop:gibbs-deficit} & Lean-core, with exact code & \texttt{Dictionary/ThermalPackaging.lean}: \texttt{actual\_native\_thermal\_return}, \texttt{Dictionary/ThermalNative.lean}: \texttt{native\_physical\_return}; exact code \texttt{verify: dictionary}\\
+\rowrule
+Prop.~\ref{prop:shells} & Lean-core (i)--(vi), with exact code; Lean-focused (vii) & (i)~\texttt{Thermodynamics/Shells/JointFibers.lean}: \texttt{joint\_fiber\_card}, \texttt{Thermodynamics/Shells/Code.lean}: \texttt{entropy\_area\_scaled};\newline (ii)~\texttt{Thermodynamics/Work/Finite.lean}: \texttt{finite\_first\_law}; (iii)~\texttt{Thermodynamics/Sign/Charged.lean}: \texttt{shell\_beta\_sign}; (iv)~\texttt{Thermodynamics/Sign/Neutral.lean}: \texttt{neutral\_beta\_exact};\newline (v)~\texttt{Thermodynamics/Sign/Cavity.lean}: \texttt{heatCapacity\_pos\_stable}, \texttt{heatCapacity\_neg\_small}; (vi)~\texttt{Thermodynamics/Norm/ShellCoefficient.lean};\newline (vii)~focused continuum law \texttt{Thermodynamics/Work/Continuum.lean}: \texttt{firstLaw\_curve}; exact code \texttt{verify: bridges}\\
+\rowrule
+Prop.~\ref{prop:normalization} & Lean-core, with exact code & \texttt{Thermodynamics/Norm/Units.lean}: \texttt{recognized\_normalization\_return}, \texttt{physicalBeta\_hawking\_iff}; \texttt{Thermodynamics/Norm/EntropyConstant.lean}; \texttt{Thermodynamics/Norm/PhysicalCurve.lean}: \texttt{actual\_source\_curve\_return}; exact code \texttt{verify: bridges}\\
+\rowrule
+Prop.~\ref{prop:catalan} & Lean-focused & Dyck sources \texttt{FusionShell/Geometry.lean}: \texttt{entropy\_second\_difference\_pos}, \texttt{finite\_area\_law\_error\_lower\_bound} and \texttt{FusionShell/Normalization.lean}: \texttt{catalan\_ratio\_bounds}, \texttt{beta\_over\_mass\_tendsto}, \texttt{no\_fixed\_level\_for\_admission}
+\\
+\rowrule
+Prop.~\ref{prop:cooling} (i) & Lean-focused, with published input; continuum steps in the proof supplement & \texttt{Replica/Gravitational/HawkingDropKernel.lean}: \texttt{emission\_source\_drop\_density}, \texttt{emission\_frequency\_pushforward}, \texttt{Replica/Gravitational/BohrRetainedHistory.lean}: \texttt{retained\_emission\_sequence\_isometry}, \texttt{Replica/Gravitational/BohrKernelAndMomentReturn.lean}: \texttt{bohr\_quantum\_vs\_classical\_record\_bound}, limits of records and populations \texttt{Replica/Gravitational/RowLawCooling.lean}: \texttt{recorded}, \texttt{populations}; published input: Bourgade, Erd\H{o}s and Yau, Theorem~2.4~\cite{bourgade2014edge}; continuum steps: proof supplement\\
+\addlinespace[3pt]
+Prop.~\ref{prop:cooling} (ii) & Lean-focused, with exact code; continuum steps in the proof supplement & all three estimates on the original law \texttt{Replica/Gravitational/TimedCoolingReturn.lean}: \texttt{cooling\_prices}, \texttt{Replica/Gravitational/HawkingCoolingLimit.lean}: \texttt{eventual\_emission\_energy\_uniform\_bound}, mean-drop coefficient \texttt{verify: analytic-constants}, \texttt{Replica/Gravitational/HawkingFirstPassage.lean}: \texttt{eventual\_emission\_first\_passage\_bound}; continuum steps: proof supplement\\
+\addlinespace[3pt]
+Prop.~\ref{prop:cooling} (iii) & Lean-focused, with published inputs; continuum steps in the proof supplement & \texttt{Replica/Gravitational/BohrTaggedEnsemble.lean}: \texttt{bohr\_tagged\_ensemble\_rate\_limits}, \texttt{Replica/Gravitational/BohrHaarBlockRate.lean}: \texttt{bohr\_haar\_two\_emission\_block}, selected emitter \texttt{Replica/Gravitational/WallEmitterReturn.lean}: \texttt{m5\_cooling\_tagged\_emitter\_return}; published inputs: Bourgade, Erd\H{o}s and Yau, Theorem~2.4~\cite{bourgade2014edge}, and Meckes and Meckes, Corollary~17~\cite{meckes2013spectral}; continuum steps: proof supplement\\
+\addlinespace[3pt]
+Prop.~\ref{prop:cooling} (iv) & Lean-focused, with published random-matrix inputs; continuum steps in the proof supplement & full draw \texttt{Replica/Gravitational/BohrWardFullDraw.lean}: \texttt{full\_draw}, \texttt{Replica/Gravitational/BohrHardClipReturn.lean}: \texttt{hard\_bohr\_latent\_clipping\_return}, \texttt{Replica/Gravitational/BohrHardClipEdge.lean}: \texttt{hard\_bohr\_clipping\_liminf}, \texttt{hard\_bohr\_fidelity\_limsup}, \texttt{Replica/Gravitational/BohrThermalEmissionContinuumReturn.lean}: \texttt{bohr\_hard\_clip\_published\_rmt\_fidelity\_return}, \texttt{bohr\_cooling\_published\_rmt\_draw\_return}; published inputs: Bourgade, Erd\H{o}s and Yau, Theorems~2.1 and~2.4 with their Gaussian edge specialization~\cite{bourgade2014edge}, and Ram\'irez, Rider and Vir\'ag, Theorem~1.1 with their second variational characterization~\cite{ramirez2011beta}, with the Weil--Petersson measure of Saad, Shenker and Stanford~\cite[Eq.~(59), note~18 and Eq.~(67) of version~1]{saad2019jt} as a continuum input; continuum steps: proof supplement\\
+\addlinespace[3pt]
+Prop.~\ref{prop:cooling} (v) & Lean-focused, with exact code; continuum steps in the proof supplement & one clock before the draw \texttt{Replica/Gravitational/SoftClockNative.lean}: \texttt{native\_clock}, \texttt{Replica/Gravitational/BohrSoftRecoveryReturn.lean}: \texttt{soft\_bohr\_high\_probability\_ideal\_recovery}, \texttt{Replica/Gravitational/BohrStreamingDecoder.lean}: \texttt{bohr\_streaming\_padded\_receiver}, \texttt{Replica/Gravitational/BohrNativeSoftReturn.lean}: \texttt{bohr\_native\_soft\_ideal\_recovery}, \texttt{verify: streaming-native-primitives}; continuum steps: proof supplement\\
+\addlinespace[3pt]
+Prop.~\ref{prop:cooling} (vi) & Lean-focused; continuum steps in the proof supplement & DARK decoder bound \texttt{Replica/Gravitational/BohrDarkRecovery.lean}: \texttt{bohr\_dark\_radiation\_decoder\_fidelity}, DARK and PLUS records \texttt{Replica/Gravitational/BohrThermalEmissionContinuumReturn.lean}: \texttt{bohr\_dark\_plus\_published\_rmt\_draw\_return}; continuum steps: proof supplement\\
+\rowrule
+Prop.~\ref{prop:spectral} & Lean-focused & (i)~\texttt{Replica/SpectralMass.lean}: \texttt{spectral\_trace\_mass\_two\_atom\_bound}, \texttt{Replica/PhysicalReplicaSpectralLimit.lean}: \texttt{physical\_syk\_trace\_weighted\_spectral\_convergence};\newline (ii)~\texttt{Replica/PhysicalReplicaEntropyLower.lean}: \texttt{physical\_syk\_replica\_price\_integral}, \texttt{physical\_syk\_entropy\_loglog\_lower}, \texttt{Replica/PhysicalEntropyUpper.lean}: \texttt{physical\_syk\_compact\_entropy\_asymptotic\_bound}, \texttt{Replica/PhysicalReplicaMomentComparison.lean}: \texttt{physical\_syk\_compact\_moment\_convergence};\newline (iii)~\texttt{Replica/CanonicalHalfHeatReturn.lean}: \texttt{canonical\_half\_second\_eq\_physical\_duhamel}, \texttt{canonical\_half\_edge\_diverges}, \texttt{Replica/CanonicalMassTwoHeat.lean}: \texttt{canonical\_mass\_two\_edge\_lower}, \texttt{canonical\_mass\_two\_edge\_diverges}, \texttt{Replica/CanonicalHeatOperatorReadout.lean}: \texttt{canonical\_edge\_heat\_eq\_gibbs}
+\\
+\rowrule
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s09}}}\\*
+Prop.~\ref{prop:memory} & Lean-core & \texttt{SoftHair/MemoryReturn.lean}: \texttt{open\_terminal\_original\_return}, \texttt{exterior\_future\_iff}, \texttt{Horizon/SharedNative.lean}: \texttt{shared\_native\_current\_iff}\\
+\rowrule
+Prop.~\ref{prop:memory-taxonomy} & Lean-core, including the stated open-memory, scan and acquisition examples & (i)~compiler \texttt{SoftHair/MemoryCompiled.lean}: \texttt{compiled\_all\_five\_interfaces}, \texttt{compiled\_realizes};\newline (ii)~scan \texttt{SoftHair/Protocol.lean}: \texttt{scan\_mechanism\_return}, \texttt{autonomous\_EPR\_zero};\newline (iii)~protected purchase \texttt{SoftHair/Acquisition.lean}: \texttt{actual\_acquisition\_runs}, \texttt{SoftHair/Purchase.lean}: \texttt{actual\_distinct\_purchases\_after\_any\_presentation}\\
+\rowrule
+Prop.~\ref{prop:memory-sixwire} & Lean-core & six-wire specialization \texttt{Dictionary/ThermalNative.lean}: \texttt{native\_cut\_four}, \texttt{native\_current\_equal}, \texttt{native\_cut\_six}, \texttt{native\_cut\_six\_energy}\\
+\rowrule
+Prop.~\ref{prop:bms} & Lean-core; Lean-focused for the zero shear and news of Section~\ref{sec:s11} & zero shear and news \texttt{Singularity/SphericalBondiNews.lean}: \texttt{shear\_and\_news}, from spherical symmetry (that each of the three metrics has the required exterior chart: proof supplement);\newline truncation assembly \texttt{SoftHair/Truncation.lean}: \texttt{actual\_BMS\_truncation\_return}, \texttt{actual\_current\_predictive\_split}, \texttt{finite\_memory\_vacuum\_return}; lifted protocol \texttt{SoftHair/Truncation.lean}: \texttt{stage\_protocol\_return}, \texttt{SoftHair/BMS/}; exact code \texttt{verify: bridges}\\
+\rowrule
+Prop.~\ref{prop:scalar} & By item: Lean-focused with exact code (i)--(ii); Lean-focused (iii); Lean-focused action, Lean-core convergence, exact-code identification (iv) & (i)~\texttt{SoftHair/Greybody/JostSchwarzschild.lean}: \texttt{schwarzschild\_jost\_exists}, \texttt{schwarzschild\_jost\_flux}, \texttt{schwarzschild\_jost\_normalized\_wave}, \texttt{SoftHair/Greybody/JostVolterra.lean}: \texttt{outgoing\_volterra\_scattering}, \texttt{radial\_wronskian\_constant};\newline (ii)~\texttt{SoftHair/Greybody/JostSchwarzschild.lean}: \texttt{schwarzschild\_transmission\_enclosures}, enclosure arithmetic \texttt{verify: analytic-constants}; separation and prepared covariance \texttt{verify: stationary-scalar};\newline (iii)~\texttt{SoftHair/Greybody.lean}: \texttt{declared\_greybody\_return}, \texttt{finite\_character\_kernel\_return}, \texttt{finiteMatrixAction\_physical\_sample}, \texttt{SoftHair/Greybody/JostSchwarzschild.lean}: \texttt{schwarzschild\_jost\_band\_return};\newline (iv)~phase action \texttt{SoftHair/Greybody.lean}: \texttt{finiteMatrixAction\_physical\_sample}, convergence \texttt{SoftHair/Greybody/Phase.lean}: \texttt{quantized\_kernel\_uniform\_return}, specialized by \texttt{SoftHair/Greybody/Kernel.lean}: \texttt{bandKernel\_quantized\_return}; outgoing covariance \texttt{verify: stationary-scalar}
+\\
+\rowrule
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s06} and its results in Appendix~\ref{app:o}}}\\*
+Prop.~\ref{prop:sharedqubit} & By item: Lean-core; exact code & (i)~\texttt{Access/Quantum/FlaggedPortBound.lean}, \texttt{Access/Quantum/FlaggedPortCompatibility.lean}: \texttt{original\_port\_bound}, \texttt{original\_source\_port\_bound}, \texttt{uniform\_original\_source\_channel\_bound};\newline (ii)--(iv)~attainment, robustness and the weaker-port control \texttt{verify: flagged-bell-port}, script \texttt{scripts/check\_flagged\_bell\_port.py}
+\\
+\rowrule
+Prop.~\ref{prop:chronology} & (i) Lean-core; (ii) Lean-theory; (iii) code Lean-core, application Lean-theory; (iv), (v) Lean-theory & (i)~\texttt{Access/Partner/OriginalLudersG0History.lean}: \texttt{original\_cut2\_record\_law\_return}, \texttt{original\_target\_law\_return}, \texttt{history\_target\_probability};\newline (ii)~\texttt{Access/Partner/UniversalPartnerSplit.lean}: \texttt{every\_admitted\_partner\_split}, \texttt{original\_partner\_positive\_split}, \texttt{Access/Partner/OriginalLudersG0History.lean}: \texttt{positive\_partner\_split};\newline (iii)~code \texttt{Access/Partner/NamedXX.lean}: \texttt{exact\_exterior\_bill}, \texttt{parity\_effect}, \texttt{actual\_target\_readout}, application to the actual cut-two source \texttt{Access/Partner/Source.lean}: \texttt{actual\_cut\_registers}, \texttt{Access/Partner/Cut.lean}: \texttt{original\_actual\_cut\_density};\newline (iv)~\texttt{Access/Quantum/OriginalCoherentPartner.lean}: \texttt{exact\_code\_bill}, \texttt{code\_reference\_return}, \texttt{code\_original\_cut2\_return};\newline (v)~requested ports \texttt{Access/Quantum/OriginalCoherentPartner.lean}: \texttt{actual\_bare\_AB\_record}, \texttt{code\_false\_Bell}, \texttt{Access/Quantum/SharedBCompatibility.lean}: \texttt{no\_shared\_channel\_returns}; disjoint factors \texttt{Access/Quantum/LocalQuantumCompatibility.lean}: \texttt{local\_quantum\_compatibility}
+\\
+\rowrule
+Prop.~\ref{prop:cech} & Lean-core, with exact code for the adapter in (ii) & \texttt{Access/Cech.lean}: \texttt{actual\_finite\_cech\_return}; \texttt{Access/CechLinearGluing.lean}; exact code \texttt{verify: dictionary}\\
+\rowrule
+Prop.~\ref{prop:sumbound} & Lean-core & \texttt{Access/MonogamyBound.lean}: \texttt{all\_density\_monogamy}; \texttt{Access/MonogamySharp.lean}: \texttt{monogamy\_bound\_is\_sharp}\\
+\rowrule
+Prop.~\ref{prop:passive} & Exact code, with a Lean-focused causal witness & retained histories and exterior simulation bound \texttt{verify: passive-records}, script \texttt{scripts/check\_passive\_records.py}; causal witness \texttt{Closure/Smoothness/CausalBellBoundary.lean}: \texttt{binary\_channel\_return}, \texttt{not\_outside\_marginal\_factor}
+\\
+\rowrule
+Prop.~\ref{prop:interior} & Lean-core, with exact code & \texttt{Interior/FiniteReturn.lean}: \texttt{actual\_finite\_interior\_return}; \texttt{Interior/NonIsometric.lean}; exact code \texttt{verify: dictionary}\\
+\rowrule
+Prop.~\ref{prop:terminal-field} & Lean-focused on the three families; continuum steps in the proof supplement & (i)--(ii)~\texttt{Access/TerminalDecoderOperator.lean}: \texttt{terminal\_reference\_preserving\_decoder\_floors}, \texttt{Access/TerminalDecoderFloor.lean}: \texttt{terminal\_two\_dimensional\_floor}, \texttt{terminal\_four\_dimensional\_floor}, \texttt{Access/TerminalFieldPreservation.lean}: \texttt{terminal\_full\_catalogue\_cq\_ledger\_and\_spectator\_cap}, \texttt{terminal\_field\_master\_return};\newline (iii)~\texttt{Access/TerminalSixClockProtocol.lean}: \texttt{six\_clock\_words\_admissible}, \texttt{terminal\_six\_clock\_protocol\_master\_return}; continuum steps: proof supplement
+\\
+\rowrule
+Remark~\ref{rem:compensated-idle} & Lean-focused; continuum identification in the proof supplement & \texttt{Access/TerminalFieldPreservation.lean}: \texttt{terminal\_compensated\_idle\_joint\_bell\_control}; continuum identification at future null infinity: proof supplement\\
+\rowrule
+Prop.~\ref{prop:realizations} & Lean-focused, at the level in each clause; continuum steps in the proof supplement & (i)~comparison purities \texttt{Closure/Smoothness/FilteredPortSource.lean}: \texttt{b\_block\_purity}, \texttt{late\_B\_purity}, \texttt{all\_B\_subprefix\_purity}; stopped state \texttt{Closure/Smoothness/StoppedContexts.lean}: \texttt{six}, \texttt{Closure/Smoothness/StoppedEndpoints.lean}: \texttt{margins}, \texttt{early\_late}, \texttt{measured}; finite models \texttt{Closure/Smoothness/ThreePhysicalRealizations.lean}: \texttt{realization1\_bell\_yes\_and\_purity\_return}, \texttt{three\_physical\_realizations\_master\_return}; chronology \texttt{certificates/port\_chronology\_v1.json}; geometry and clocks \texttt{Closure/Smoothness/PhysicalRealizationGeometry.lean}: \texttt{realization1\_schwarzschild\_proper\_clock\_and\_k10}, \texttt{realization1\_six\_wire\_protocol\_and\_comparison\_return};\newline (ii)~held-memory bound \texttt{Closure/Smoothness/ThreePhysicalRealizations.lean}: \texttt{realization2\_jt\_held\_memory\_monogamy\_ceiling}, with \texttt{scripts/verify\_jt\_realization\_finite.py} (\texttt{verify: analytic-constants});\newline (iii)~trapping and positive kinetic form \texttt{Closure/Smoothness/PhysicalRealizationGeometry.lean}: \texttt{realization3\_esu\_trapping\_pulse\_and\_foth}, \texttt{realization3\_esu\_five\_field\_kinetic\_positivity\_and\_ward}, \texttt{realization3\_static\_reserve\_stress\_bound\_all\_time}; continuum steps: proof supplement
+\\
+\rowrule
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s10} and its results in Appendix~\ref{app:o}}}\\*
+Prop.~\ref{prop:lifetime} & Lean-core, with exact code control & \texttt{Singularity/LifetimeExit.lean}: \texttt{target\_absent}, \texttt{no\_target\_output\_after\_area}; exact code \texttt{verify: bridges}
+\\
+\rowrule
+Prop.~\ref{prop:localization} & Lean-core; Lean-focused for the fixed-size example in (iii) & (i)~\texttt{Singularity/Localization/Balanced.lean}: \texttt{balanced\_localization\_exact}, \texttt{balanced\_capacity\_exact};\newline (ii)~\texttt{Singularity/Localization/Ladder.lean}: \texttt{shifted\_route\_localization\_limit}, \texttt{same\_source\_coherent\_union\_failure}, \texttt{Singularity/Localization/Closeness.lean}: \texttt{actual\_source\_distance\_delta};\newline (iii)~growing carrier \texttt{Singularity/Localization/Ladder.lean}: \texttt{same\_source\_density\_target}, \texttt{same\_source\_target\_obstruction}, \texttt{Singularity/TheoryReturn.lean}: \texttt{actual\_finite\_theory\_return}; fixed-size example \texttt{Singularity/FixedContrast.lean}: \texttt{contrast\_field}, \texttt{fields\_tendsto\_ones}, \texttt{constant\_two\_contrast}, \texttt{no\_contrast\_from\_limit}, \texttt{Singularity/Completion/History.lean}: \texttt{actual\_padded\_coordinate\_limit}, \texttt{raw\_signature\_not\_removable}, \texttt{Singularity/Completion/Density.lean}: \texttt{actual\_density\_signature\_return}; exact code \texttt{verify: bridges}
+\\
+\rowrule
+Prop.~\ref{prop:sampling} & Lean-core on the calibrated Schwarzschild source, with exact code & \texttt{Singularity/Calibration.lean}: \texttt{calibrated\_exit\_limit}; \texttt{Singularity/CurvatureReturn.lean}: \texttt{actual\_curvature\_return}; exact code \texttt{verify: schwarzschild-sampling}\\
+\rowrule
+Prop.~\ref{prop:stationary} & Lean-theory and Lean-focused, with a published input in (i); continuum steps in the proof supplement & (i)~\texttt{Singularity/C2/SchwarzschildSource.lean}: \texttt{full\_metric\_return}, \texttt{named\_cover\_return}, \texttt{Singularity/C2/GlobalCausalBridges.lean}: \texttt{kruskalToSbierski\_metric\_isometry}, \texttt{transportExtensionToSbierski}, \texttt{kruskal\_C0\_inextendible\_of\_sbierski}; published input: \(C^0\)-inextendibility theorem of Sbierski~\cite{sbierski2018inextendibility};\newline (ii)~\texttt{Singularity/C2/FullKerrCapacity.lean}: \texttt{all\_bifurcation\_spheres\_in\_infall}, \texttt{Singularity/C2/KerrCurvatureAndCarterODE.lean}: \texttt{allCoordRicci\_eq\_zero}, \texttt{Singularity/C2/GlobalCausalBridges.lean}: \texttt{kerr\_two\_invariant\_identity}, \texttt{kerr\_ring\_avoidance\_of\_bounded\_invariants}, \texttt{kerr\_global\_confinement\_and\_C2\_inextendibility\_bridge}, \texttt{kerr\_no\_proper\_C2\_extension\_of\_confined\_endpoint}; producing a confined first-exit curve from a putative extension: proof supplement;\newline (iii)~\texttt{Singularity/C2/KerrFutureInfinity.lean}: \texttt{boundary\_raised\_R}, \texttt{boundary\_generator\_future} (metric dual in the chosen Kerr collar, its contraction with every sphere tangent and its future orientation, Lean-theory);\newline (iv)~\texttt{Singularity/C2/SchwarzschildCapacity.lean}: \texttt{finiteMinimum\_eq\_all\_measurable\_step\_infimum}, \texttt{Singularity/C2/SchwarzschildCapacityLimit.lean}: \texttt{schwarzschild\_L1\_kernel\_tendsto}, \texttt{Singularity/C2/FullKerrCapacity.lean}: \texttt{native\_capacity\_profile\_tendsto}; continuum steps: proof supplement
+\\
+\rowrule
+Prop.~\ref{prop:typea} & Lean-focused; continuum steps in the proof supplement & \texttt{Singularity/TypeAEndpoint.lean}: \texttt{typeA\_centre\_line\_endpoint}, \texttt{typeA\_same\_ray\_endpoint}, \texttt{typeA\_coframe\_forcing}, \texttt{Singularity/TypeAHighArmWedge.lean}: \texttt{typeA\_entering\_wedge\_drift\_ode}, \texttt{typeA\_high\_arm\_and\_wedge\_master\_return}, \texttt{Closure/Smoothness/UnifiedFourDMatchedHistory.lean}: \texttt{typeA\_entering\_wedge\_dominance\_discharge}, \texttt{typeA\_entering\_wedge\_zero\_unpaid\_dominance\_return}; continuum steps: proof supplement
+\\
+\rowrule
+Remark~\ref{rem:subcritical} & Lean-focused for the residual mass; spacetime construction in the proof supplement & residual mass of the separate subcritical construction \texttt{Singularity/SubcriticalBondiMass.lean}: \texttt{subcritical\_bondi\_residual}; spacetime construction: proof supplement\\
+\rowrule
+\multicolumn{3}{@{}l}{\emph{Section~\ref{sec:s04}}}\\*
+Prop.~\ref{prop:source} & Lean-focused, with exact code; continuum steps in the proof supplement & weak equations \texttt{Singularity/MatchedSourceSelected.lean}: \texttt{equations}, \texttt{selected}, with shell identity \texttt{scripts/check\_matched\_source\_rows.py} and main-history source/stress controls \texttt{scripts/verify\_actual\_main\_lab\_stress\_finite.py} (\texttt{verify: analytic-constants});\newline source and assembly \texttt{Singularity/MatchedHistoryAssembly.lean}: \texttt{matched\_conformal\_wave\_and\_symplectic\_cocycle}, \texttt{matched\_ward\_connection\_divergence\_and\_trace\_reversal}, \texttt{matched\_stock\_collar\_positive\_ricci\_and\_early\_schedule}, \texttt{matched\_history\_assembly\_master\_return}, \texttt{Singularity/MatchedHistoryCoframeAndStock.lean}, \texttt{Singularity/MatchedHistoryRetardedAndForming.lean}, \texttt{Singularity/EarlyRetardedSource.lean}, \texttt{Singularity/EarlyRetardedCap.lean}; continuum steps: proof supplement
+\\
+\rowrule
+Theorem~\ref{thm:history} & Lean-focused, with exact code; continuum steps in the proof supplement & shared inputs and joint theorem \texttt{Closure/Smoothness/UnifiedFourDMatchedHistory.lean}: \texttt{UnifiedFourDContinuumInputs}, \texttt{nonemptyUnifiedFourDInputs}, \texttt{unified\_fourD\_matched\_history\_master\_return}, \texttt{unified\_fermi\_geodesic\_strip\_exit} (see Appendix~\ref{app:l-5});\newline strip exit \texttt{Closure/Smoothness/FermiEdge.lean}: \texttt{history}; stock collar \texttt{Singularity/RetirementRicci.lean}: \texttt{ricci}; completeness and horizon \texttt{Singularity/RetirementEndpoint.lean}: \texttt{endpoint}, \texttt{Singularity/RetirementPassage.lean}: \texttt{passage}, \texttt{waiting}; Penrose comparison \texttt{Singularity/MatchedNullEnergy.lean}: \texttt{matched\_penrose\_null\_energy\_disjunction};\newline formation, infaller energy and late chart \texttt{Singularity/JordanFormationBand.lean}, \texttt{Singularity/FormationFilled.lean}: \texttt{window\_sharp}, \texttt{axis\_sharp}, \texttt{marginal\_infaller\_energy}, \texttt{Singularity/FormationFunded.lean}: \texttt{funded\_infaller}, \texttt{Singularity/FormingRayExistence.lean}, \texttt{Singularity/BondiRetirement.lean}, \texttt{Singularity/LateRadialEscape.lean}, \texttt{Singularity/LateGeodesicEnergy.lean}, \texttt{Singularity/PreRetirementGeodesicEnergy.lean}; exact component calculations \texttt{verify: matched-history-components}; continuum steps: proof supplement
+\\
+\rowrule
+Theorem~\ref{thm:bell}, Prop.~\ref{prop:priorread} & Lean-focused, with exact code; continuum steps in the proof supplement (Prop.~\ref{prop:priorread} ideal form: Lean-focused with exact code) & readouts \texttt{Closure/Smoothness/FourDHistoryReadouts.lean}: \texttt{fourD\_early\_bell\_k10\_and\_proper\_time}, \texttt{fourD\_ideal\_prior\_z\_read\_projection\_k12}, \texttt{four\_d\_history\_readouts\_master\_return}; receiver schedule \texttt{Closure/Smoothness/ExecutedReplayTransfer.lean}: \texttt{installed\_from\_derived\_word}, with \texttt{scripts/check\_matched\_readout\_execution.py} (\texttt{verify: matched-history-components}); serial prior read \texttt{Closure/Smoothness/RegisteredBothRecords.lean}: \texttt{serial\_full}; ideal prior read \texttt{verify: ideal-prior-measurement}; continuum steps: proof supplement
+\\
+\rowrule
+Prop.~\ref{prop:prefix}, Theorem~\ref{thm:entropy} & Lean-focused, with exact code on prefix margins; continuum steps in the proof supplement & prefix purities and entropy \texttt{Closure/Smoothness/FourDHistoryReadouts.lean}: \texttt{fourD\_ordered\_prefix\_purities\_and\_floored\_entropy\_k11}, \texttt{fourD\_compact\_reader\_entropy\_and\_umegaki\_relative\_entropy}; entropy bounds \texttt{Closure/Smoothness/TrainReturn.lean}: \texttt{native}; protected records \texttt{Closure/Smoothness/ArrivingSignalReturn.lean}: \texttt{released}; continuum steps: proof supplement
+\\
+\end{longtable}
+}
+\end{landscape}
+% lint: lean-table end
+
+\subsection{Audit counts and the public verification run}\label{app:l-4}
+
+\paragraph*{Axioms and audits.}
+The core audit selects 31,559 declarations (21,017 owned, 10,542 imported) and the theory audit
+selects 50,329 declarations (24,692 owned, 25,637 imported), each admitting only the three standard
+axioms of Table~\ref{tab:rerun}. A third rejecting audit covers the fusion-shell modules by namespace,
+and 1,206 focused audits query named declarations, including the standalone five-qubit audit (eleven
+modules, 46 queried declarations: three main theorems and 43 key constituents). Together, the 1,209
+axiom checks make 97,742 declaration examinations (counting repeats across audits), every one resting
+solely on the three standard axioms with zero unproved steps under Lean~4 version 4.28.0.
+
+\paragraph*{The public verification run.}
+On 27 December 2026 the verifier ran on a fresh copy of the public repository holding only published
+files and no prebuilt Lean output. All 1,325 checks passed in 29,302 seconds (18,581 seconds for the
+verifier's Lean build, after an initial cold build of the default Lean target), as tabulated in
+Table~\ref{tab:constants} (K54--K59). Those checks cover
+every cited Lean target, all 1,209 axiom checks, every exact-code family, and the test suite. A separate test-suite
+run gave the same counts: 2,750 tests passed and 136 were skipped (the skipped tests require non-public
+process records; some also make scientific assertions not counted here). Table~\ref{tab:rerun} in
+Appendix~\ref{app:l-2} locates the run receipts and rerun commands.
+\endgroup
+
+\subsection{Division of the evidence for two results}\label{app:l-5}
+
+\paragraph*{The four-dimensional history.}
+Theorem~\ref{thm:history} has one joint Lean theorem. Table~\ref{tab:joint} states, for each item, what that
+Lean theorem takes as given, what it returns, and what supplies the rest. Two calculations rest on exact
+code. The first is an algebraic identity for a model of the leading curvature of the source's outer shell. A
+Lean theorem uses this identity to prove the positivity condition on that shell. The hypotheses of this Lean
+theorem separately bound the differences between the model and the actual curvature, and contain the other
+conditions on the shell. The second calculation is the receiver's finite gate schedule, which exact code
+constructs and executes; Lean carries the result to the readouts. In addition, exact code rechecks the
+identities listed in Appendix~\ref{app:c-3}.
+
+\paragraph*{The Dirac/JT comparisons.}
+For the two comparisons in Remark~\ref{rem:dirac-jt} (Appendix~\ref{sec:s05-replica}), Lean proves the finite and scalar steps,
+the first coefficient, the short-arc limits, and the failure of the match on every open time window. The
+proof supplement supplies the geometric JT inputs to these comparisons. Exact code rechecks four finite
+steps: the quotient algebra, the cancellation giving the short-arc value once the limits are known, the
+derivative identities for the primitive evaluating the double integral, and the sign of the comparison's
+prefactor. Lean proves that, under the stated holomorphy, the double integral has this primitive.
+
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.11\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}}
+\caption{The joint Lean theorem of the four-dimensional history, by item of
+Theorem~\ref{thm:history}.}\label{tab:joint}\\
+\toprule
+Item & The joint theorem takes & It returns & Supplied elsewhere \\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{Table~\ref{tab:joint}, continued.}}\\
+\toprule
+Item & The joint theorem takes & It returns & Supplied elsewhere \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+1. Source & \emph{For each variation:} the weak Einstein equation with the completion included, and the weak
+Bianchi identity.\newline \emph{For an integration by parts across a front:} a continuous function whose derivatives are
+continuous on each side of the front, and a test function that vanishes at the ends.\newline \emph{For the algebraic
+identities:} nonzero conformal factors, a symmetric stress, a symmetric metric variation, a nonzero
+gravitational coupling, and a radial-block parameter between zero and one.\newline \emph{For the scaling:} a positive train
+scale and a positive constant of proportionality & the cancellation of the known source's force by the
+completion's force; the integral identity across the front; the algebraic identities of the source; the
+scaling that ties the mass to the train, with the limits of that scaling; an acyclic order of the eleven
+stages of choice & \emph{Lean:} the pointwise and weak Einstein equations and the positive kinetic form, from
+regions that cover the spacetime, a certificate of positivity in each region, and continuous weighted
+potentials; the force law, which also uses the Ward pairing of the known stress and the weak Bianchi
+identity.\newline \emph{Supplement:} the physical fields that meet these hypotheses \\
+\rowrule
+2. Trapped band & on the formation region, the metric coefficients with their continuity and signs, the sign of an
+optical derivative, and the calibration of the ray at the band's edge & the trapped band for times near formation & \emph{Supplement:} the
+constrained initial data, their evolution into that region, and the later end of the trapping \\
+\rowrule
+3. Curvature event & \emph{Calibration:} the Planck calibration.\newline \emph{Trajectory:} a twice differentiable trajectory that starts inside the strip
+with positive displacement and zero velocity, and obeys the tidal inequality while it is in the strip.\newline \emph{Interval:} a
+time interval no shorter than the length stated in terms of the initial displacement, the strip width and
+the tidal coefficient & the normalized curvature; the trajectory's exit from the strip within the time
+interval & \emph{Lean:} the calibration and a positive lower bound on the tidal coefficient, from the curvature
+amplitude and the error bounds; the exit of a radial geodesic given in the actual chart, under a
+corresponding condition on the interval length.\newline \emph{Supplement:} the geodesic and the bounds on it.\newline \emph{Conditions of
+the theorem:} the initial displacement, the zero initial velocity and the interval length \\
+\rowrule
+4. Endpoint & \emph{For the mass:} a nonnegative radial density bounded by a multiple of \(r^{-1-k}\), with \(k\)
+larger than the growth exponent of the radial weight, a cutoff of at most one, a saturation function with
+values between zero and one that is the identity near zero, a positive loss factor that tends to zero, and a
+multiplier with a positive limit.\newline \emph{For the escape:} a nonnegative, continuous and integrable lapse slope, a
+continuous switch that equals one outside a tube, continuous fractions between zero and one, and a late-time
+bound on the compactness.\newline \emph{For the early loss:} its positive scale and its times & the convergence of the
+Bondi mass to zero; an outgoing escape curve of infinite affine length; the integral of the early loss and
+the order of its rates; the logical step of the comparison with Penrose's theorem, with that theorem and
+completeness in every direction as premises & Lean estimates on the late geometry, together with the
+supplement: that the metric meets these hypotheses, that it is complete in every direction, and that there
+is no permanent horizon \\
+\rowrule
+5. Bell event & the probability of YES up to its error budget, and the deadline in normalized time & the
+stated probability bound, and the deadline in units of \(M\) & \emph{Lean:} the probability bound, from the executed
+schedule and the physical approximations of the supplement; the deadline, from the step and
+synchronization bounds of the clocks \\
+\rowrule
+6. Prefixes & the sharp purity bounds & the thresholds \(2/3\) and \(15/32\), the floored early entropy
+zero and the late one at least one bit & \emph{Lean:} the sharp purity bounds, in the theorem that serves
+item 5 \\
+\rowrule
+7. Records and state & \emph{For the retrieval:} an isometry.\newline \emph{For the spectators:} equal guarded states, the
+positivity and normalization of these states, a bound on the probability outside the vacuum, the baseline
+comparison and the allowance.\newline \emph{For the algebras:} a symplectic equivalence and unitaries that satisfy the Weyl
+relations & from the isometry, the finite retrieval identities; from the spectator hypotheses, the spectator
+estimate; from the symplectic equivalence, the equality of the generators of the represented algebras &
+\emph{Lean:} the guarded readout.\newline \emph{Supplement:} the physical outgoing equivalence; the forming state, with its
+switched propagation and every angular mode \\
+\rowrule
+8. Collar & a positive radius and a positive lapse; a lower bound on the logarithmic slope of the lapse,
+consisting of a positive leading term and a remainder that decays faster; a radius beyond the threshold at
+which the leading term dominates & the Ricci identity and its positive sign & \emph{Lean:} the Ricci identity and
+its positive sign for the shielded lapse of the construction, at every sufficiently large radius inside the
+shield \\
+\end{longtable}
+}

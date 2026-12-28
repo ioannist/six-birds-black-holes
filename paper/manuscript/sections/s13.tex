@@ -1,0 +1,88 @@
+\section{Evidence and reproducibility}\label{sec:s13}
+
+This section defines the evidence grades used throughout the paper (Table~\ref{tab:grades}). It then
+says what a Lean kernel check certifies and what it leaves open, and summarizes the axioms and the
+public verification run.
+
+\paragraph*{Evidence grades.}
+Every result carries a grade, or one grade for each clause. Table~\ref{tab:grades} defines the grades;
+the one-line summaries in Section~\ref{sec:s01} abbreviate it. For each grade the table gives what it
+certifies and what it leaves to other evidence. A claim's status is distinct from its grade: the paper
+separates proved or computed scoped claims (each carrying a grade from Table~\ref{tab:grades}) from
+the open problems listed in Section~\ref{sec:s11-open}. The four-dimensional history carries one
+further label, the construction status Constructed Matched-Smooth Realization, which names the kind of
+object built rather than how firmly a claim holds. Its joint construction and its bounds on radiation
+entropy are Lean-focused, with exact code, and their continuum steps are written analysis in the proof
+supplement (Section~\ref{sec:s04}).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{The evidence grades: what each certifies and what it does not. No grade certifies that a
+definition captures the physical system it models; that is a scientific question (see the text).
+The public verification run replays every Lean audit and every exact-code family.}
+\label{tab:grades}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.39\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}}
+\toprule
+Grade & Certifies & Does not certify \\
+\midrule
+Lean-core & The Lean kernel checks the stated theorem in the main core audit. It follows from its definitions and stated hypotheses, with no unproved step and only the three axioms listed below. & That the definitions capture the physical model; any premise the theorem assumes; any identification of model objects with physical ones. \\
+\rowrule
+Lean-theory & As for Lean-core, but in the theory audit, the second audited build of the main Lean development. & As for Lean-core. \\
+\rowrule
+Lean-focused & As for Lean-core, for modules outside the two main builds: the verifier builds them and audits the axioms of their named declarations. & As for Lean-core. \\
+\rowrule
+Standalone Lean & As for Lean-focused, in the separate five-qubit build with its own audit. & As for Lean-core; any map to the four-dimensional history. \\
+\rowrule
+Exact code & A stated finite quantity or identity is recomputed exactly, without rounding, by a family of the verification script from the public code and certificates. & The inputs, which carry their own grades; any case or parameter value not computed. \\
+\rowrule
+Published input & A theorem from the cited literature, which a Lean proof takes as a hypothesis. & A proof in this paper; the paper relies on the cited publication. \\
+\rowrule
+Written analysis & A written proof in the proof supplement. It is used only for continuum steps, which a Lean proof takes as hypotheses because Mathlib has no theory for them; Appendix~\ref{app:l-1} lists the subjects. & A kernel check of those steps. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph*{Compound tags.}
+When the parts of a result rest on different evidence, the result carries a compound tag. Each clause
+or named part then has the grade the tag gives it, and a qualifier introduced by ``with'' applies only
+to the part it names. Three qualifiers recur. \emph{With exact code} means that a family of the
+verification script recomputes the calculations the tag names; it does not carry the result's
+conclusion. \emph{With a published input} means that the Lean proof takes the cited theorem as a
+hypothesis. \emph{Continuum steps in the proof supplement} means that the Lean proof takes those steps
+as hypotheses and the supplement proves them in writing; Appendix~\ref{app:l} lists, for each result,
+which steps these are.
+
+\paragraph*{What a kernel check certifies.}
+We adopt the distinction drawn by Krippendorf, Sarra and Tooby-Smith for formal proofs in
+physics~\cite{krippendorf2026future}. The proof assistant guarantees that each stated theorem follows
+from its definitions and hypotheses. Whether those definitions capture the intended physical model
+is a question of scientific judgment.
+
+\Needspace{7\baselineskip}
+Three things therefore lie outside every Lean grade in
+Table~\ref{tab:grades}:
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item whether a definition, such as a legal schedule or an admitted context, models the physical
+situation correctly;
+\item any premise that a theorem takes as a hypothesis. Examples are the published theorems that some
+proofs take as cited inputs, and the continuum steps proved in the proof supplement;
+\item any identification of a model object with a physical one.
+\end{enumerate}
+
+\paragraph*{Axioms, the verification run and rerunning.}
+Each of the two audits of the main Lean development selects declarations by name, those of the
+development and of the named developments it imports, and follows all their dependencies. The selected
+declarations depend only on propositional extensionality, the axiom of choice and quotient soundness,
+with no unproved step and no axiom added by the project. The same holds for the declarations that the
+focused audits and the standalone development's audit query.
+
+On 27 December 2026 the verification script ran on a fresh copy of the public repository. All 1,325
+checks passed: the Lean build, the 1,209 axiom checks, which make 97,742 declaration examinations, the
+exact-code families and the test suite, with 2,750 tests passing. Appendix~\ref{app:l} gives the audit
+counts, run details, entry points (Appendix~\ref{app:l-4}), and full rerun commands
+(Appendix~\ref{app:l-2}); the use of AI tools in this work is disclosed in the statement at the end of
+the paper.
+
+

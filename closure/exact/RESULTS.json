@@ -1,0 +1,93 @@
+{
+  "schema": "bh-exact-conditional-claim-map-v1",
+  "milestone": "P9.EXACT",
+  "status": "accepted_proved_original_finite_conditional_exact_criterion",
+  "original_milestone_complete": true,
+  "original_milestones_complete": 81,
+  "full_goal_complete": false,
+  "contract": "closure/exact/CONTRACT.json",
+  "return": "review/work/P9_EXACT/ExactClosureReturn.md",
+  "claims": [
+    {
+      "target": "Exact supported source payload to actual microscopic successors and zero hiddenness",
+      "kernel": [
+        "Exact.Law.gamma_iff_supported_successor",
+        "Exact.Law.hiddenness_zero",
+        "Exact.Law.lawError_zero"
+      ],
+      "input": "Explicit exact supported-row premise, or independently calculated actual raw path; not approximate design"
+    },
+    {
+      "target": "Finite attained optimum and supported uniqueness",
+      "kernel": [
+        "Exact.Law.true_finite_minimizer",
+        "Exact.Law.predictive_minimum_iff",
+        "Exact.Law.conditional_minimum_iff",
+        "Exact.Law.minimizers_agree_supported"
+      ],
+      "scope": "All total stochastic tables, unique modulo positive current support"
+    },
+    {
+      "target": "Null/terminal conventions and genuine non-global uniqueness",
+      "kernel": [
+        "Exact.Law.arbitrary_null_row",
+        "Exact.Law.actual_null_row",
+        "Exact.Law.actual_terminal_row"
+      ],
+      "model": "Four actual-law hosts have different total zero-loss kernels after a null-row change; supported hard change has infinite KL, soft change positive finite KL"
+    },
+    {
+      "target": "Original full core and same-language resource assembly",
+      "kernel": [
+        "Exact.resource_return",
+        "Exact.conditional_closure"
+      ],
+      "input": "Actual source recovery minima and actual reference-bearing Born Bell readout; sufficient actual ancillary cap; no assumed CoreTargets/residual zero"
+    },
+    {
+      "target": "Constructed nonempty exact original finite instance",
+      "kernel": [
+        "Exact.original_quantum_gamma",
+        "Exact.original_classical_gamma",
+        "Exact.original_Born_input",
+        "Exact.original_complete_instance"
+      ],
+      "input": "Accepted original raw entropy/state/physical pair/native source proofs, unchanged; uniform full-support clocks/catalog",
+      "scope": "Finite exact rainbow source, different from MM; full gravitational Gamma_wedge not exposed"
+    },
+    {
+      "target": "Exact failure on the unchanged selected MM/native source",
+      "written": "review/work/P9_EXACT/MMExactObstructionReturn.md",
+      "input": "Same Haar/native coupling and independently positive identity-neighborhood support, original first blankB0 and original Ref",
+      "return": "Actual supported-rowTV>=qN>0, weighted jointTV>=qN/(n+1)>0, deterministic KL infinity; approximate theorem compatible"
+    }
+  ],
+  "optional_consumers": "ExactClosureReturn.md5 and CONTRACT optional_certificate_gates retain original C5/temperature/singularity/soft-hair source/class/readout/time/units matching; absent certificates remain unvalued",
+  "recognition_source_boundary": "Row Gamma is target-equivalent at the law coordinate, not an independent named source. Gamma_scr independence does not establish a different Gamma_wedge candidate's independence. Full exact wedge consumption still needs its own independence/exposure and actual recognition/matching; raw-path finite witness proves none of those stronger duties.",
+  "carried_acceptances": [
+    "review/execution/P9_LAYER_ACCEPTANCE_v01.json",
+    "review/execution/P9_TRANSLATION_ACCEPTANCE_v01.json",
+    "review/execution/P9_SMOOTHNESS_ACCEPTANCE_v01.json",
+    "review/execution/P9_INDEPENDENCE_ACCEPTANCE_v01.json",
+    "review/execution/P9_APPROX_ACCEPTANCE_v01.json"
+  ],
+  "new_proof_modules": 2,
+  "supporting_public_theorems": 25,
+  "queried_roots": 25,
+  "new_model": "certificates/exact_closure_v1.json",
+  "old_model_runs": 0,
+  "accepted_parent_reviews_repeated": false,
+  "not_claimed": [
+    "Selected MM exact island rows",
+    "Arbitrary design-to-exact implication",
+    "Full exact gravitational WCE source",
+    "Global total-kernel or microscopic-unitary uniqueness",
+    "Absent optional physical certificates valued zero",
+    "New coupled4D/material/observer recognition or singularity resolution"
+  ],
+  "independent_review": "review/P9_EXACT_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_review_sha256": "1244917c6c99c11c18616610f4a1d3229eb764861cdeb36e14d5fa3fc8f059bc",
+  "root_acceptance": "review/execution/P9_EXACT_ACCEPTANCE_v01.json",
+  "accepted_scope": "Original finite conditional exact criterion: explicit statistical row payload -> actual supported uniqueness/core/resource return, constructed original n5 exact instance, and positive exact-law obstruction on unchanged selected MM. Statistical Gamma is law-coordinate-equivalent, not a full independent named wedge source. Full Gamma_wedge requires its OWN independence/exposure and actual recognition/matching; all optional physical gates remain explicit.",
+  "historical_candidate_metadata": "Frozen prereview candidate flags/count80 record their actual preacceptance state; root acceptance authoritative, no science rerun for metadata."
+}

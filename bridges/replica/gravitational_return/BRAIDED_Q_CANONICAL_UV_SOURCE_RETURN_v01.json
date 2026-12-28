@@ -1,0 +1,54 @@
+{
+  "actual_return": {
+    "canonical_return": "Actual native particle-graded KL/CG/Bose/Wick identification atlambda0; raw finite representatives and sqrtP_m give ALL fixed positive-gap source words. Auxiliaryheat split gives unnormalized moments; Cauchy/finite-net gives localuniformity.",
+    "coupling": "B_lambda=clip_2(X_lambda), fixed threshold2 after SAME nativeC_e. ALL fixed even trace moments and canonical||B||<=1 earn every finiteLp clipping error->0, with no tau(I) bound.",
+    "error": "halfdiamond<=2delta/(1-delta)+2d_N(x)+d_N(x)^2+(d/2)Delta_N(lambda;T)S_N(x)^2, d=2,x=4|eta_mu|||g||T. Choose original-source delta, thenN, thenlambda.",
+    "family": "One predeclared diagonal regulated preparation family covers every fixed finite physical time window. No during-run adaptation to unknowninput/outcomes.",
+    "original_code": "Accepted strong heat/B density approximates SAME fixed native C_i xi columns; finite Gram corrections give actualUV finite-input isometries retaining arbitraryRef. No new source chosen at observation time.",
+    "positive_source": "Actual gamma-weighted relative correspondence; selfadjoint T=q^4 physicalR contraction, YB plus quarter-turn/cup LOCAL compatibility. Exact Kumar-Wirth theorem supplies positive Fock carrier, normal faithful trace and own HH source.",
+    "radiation": "SAME fullOhmic bath g=2sqrtomega e^-omega, prescribed eta_mu and physical clocks. Uniform norm2 vacuumDyson factorialtails plus bodyGram/rankone trace-class DCT return complete radiation channel on[0,T].",
+    "replicas": "Radiation halftrace e -> integern replica error<=2n e; same-label two-time purity product<=8e, unchanged fixed catalogue weights. Fixednormalreceiver postcomposition iscontractive."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "independent_reviews_sha256": {
+    "review/P6_REPLICA_BRAIDED_Q_RECEIVING_REVIEW_v01.md": "676550bd0376921ae9151405dcbbc84910d6d1b043a729d31ea03abff9f922a5",
+    "review/P6_REPLICA_BRAIDED_Q_SOURCE_REVIEW_v01.md": "f01c440e2c569ea28e77af284256d8ec4a7f826ef1b2d21cc15e2fc6e1ce5556"
+  },
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "next_construction": "Actual gravitational topology/saddle applicability for the SAME selected matter/source/radiation and normalized two-observation replica, with a controlled remainder or a proved scoped failure. No further generic source-regulator/receiver/entropy wrappers in place of that identification.",
+  "not_proved": [
+    "NEW declared positive braided-q canonical regulator. Original DSSYK higher-word equality is NOT proved; the actual original-DSSYK return stops at2/4-point source words plus bounded-prefix clipping.",
+    "No microscopic finite-N/SYK realization or full-topology/genus/finite-S0 gravity completion. The finite trace scale edge B_lambda is not a calibrated S0/area coefficient.",
+    "Canonical target is the specified mass-two scalar JT fixed-topology model with its native nonlocal heat-primary coupling and original Cuntz source; no transparent PSSY/Einstein/real-BH identification.",
+    "Source/channel return at fixed beta,Phi,epsilon,mu and every fixed finite physical window. No uniform growing time/mu/degree or vanishing heat-filter claim and no efficient numerical lambda schedule.",
+    "Exact UV code is a finite Gram-corrected isometry, not impossible proper Cuntz isometries in a finite tracial UV algebra. Preparation is mathematical, not a free material/energy controller.",
+    "Original source/formation/emission clock/geometric mass/temperature/proper-time/material/horizon/collapse, source independence/exposure and external C2/C4 duties remain at their original scopes.",
+    "Exact bins/rows, normalized heralded outputs, ordinary entropy and energy/work returns require their actual margins, success prices or moments. Only state/channel and stated continuous replica returns are paid here.",
+    "Both new helpers are finite exact/sampled diagnostics: the Fock example is a scalar mixed-q twist, not the continuous physical q6j; no native continuum quadrature certificate or all-grade computation.",
+    "No original requirement waived, no new Lean theorem credit and no original85-row count change."
+  ],
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_source_sha256": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "proofs_sha256": {
+    "review/work/P6_REPLICA/CanonicalJTBraidedQReceivingReturn.md": "5246459c99b3f5fe5d306d10a7044b508d7ec74fdccbf183020f3c9d11adae5f",
+    "review/work/P6_REPLICA/CanonicalJTBraidedQSourceConstruction.md": "dcdf2ad654a414b3bce1b37c656fc8a62bda1275a1ef7b73ce0c6f76729bfdc7",
+    "review/work/P6_REPLICA/CanonicalJTBraidedQUVSourceReturn.md": "03a3c6ccd23e62818cff7be40b00da17fbd002bf4dd3f7ab14ffbfe115732ab8",
+    "review/work/P6_REPLICA/CanonicalJTDSSYKBoundedPrimaryReturn.md": "d8c1145fc0e02ba92549edd5913935637a46d304a010286bcc3067062ebc4c85",
+    "review/work/P6_REPLICA/CanonicalJTDSSYKFiniteWordSourceReturn.md": "3dec65b76c0db227499f9545f93fc8ceb9274bb7404104b30ba58f049578a343",
+    "review/work/P6_REPLICA/CanonicalJTDSSYKPrimarySourceReturn.md": "9600ab18067d8698a2acef581776b252c51c21a1dd92c0208a11055bd9cd5cb6",
+    "review/work/P6_REPLICA/CanonicalJTDSSYKThermalEdgeReturn.md": "393b15b849355a82f0cf24c083d7f5ea28645e0847c3f21c9595265128d6aaeb"
+  },
+  "proved_component": "Compatible positive operator/source ultraviolet regulator and actual original-code full-radiation return for selected FIXED-TOPOLOGY canonical scalar JT; gravity topology/saddle/Einstein recognition unproved.",
+  "recorded_utc": "2026-11-06T04:43:48.512729+00:00",
+  "return_evidence": "review/execution/P6_REPLICA_BRAIDED_Q_CANONICAL_UV_SOURCE_RETURN_v01.json",
+  "schema": "bh-braided-q-canonical-UV-source-return-v1",
+  "status": "component_accepted"
+}

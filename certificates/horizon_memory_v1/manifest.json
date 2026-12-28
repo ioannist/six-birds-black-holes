@@ -1,0 +1,15 @@
+{
+  "artifacts": {
+    "certificates/horizon_memory_v1/models.json": "b359631047e22dac2e0c8eb158b08ab1001249b178aef9ee295fbcbfe78930cd"
+  },
+  "sources": {
+    "scripts/check_horizon_memory_models.py": "efb15da01d7a64a27fe8d3d6ca681937d5eaad5ccb1e888566b888c80ecbdde8",
+    "scripts/run_horizon_memory_models.py": "3da3d59ddd8058e84fb49c738977d03c0c971ba421420eeb0eba61fd1feaff1e",
+    "src/six_birds_bh/__init__.py": "15b10be2e6920d1f086221fc93d3842b374e5df6743406720ed2eaa35afebf5a",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/horizon_memory.py": "c31a947a355b5b7507d0e24a182c4fcc91f7bd3383da24c8b89e284397400601",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9",
+    "src/six_birds_bh/stabilizer.py": "80bb65b73df3e09e8fc051bbf5f5dcaed5fd87fc549bddc8d971991fe8cbb8bd",
+    "tests/test_horizon_memory.py": "eb087687cf0f4035c289e9f47c6afc062db18b23decc27a2f3957563166d4b77"
+  }
+}

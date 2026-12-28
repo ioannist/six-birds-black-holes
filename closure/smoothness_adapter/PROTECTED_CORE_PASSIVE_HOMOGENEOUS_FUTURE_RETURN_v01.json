@@ -1,0 +1,77 @@
+{
+  "schema": "six-birds-bh-protected-core-passive-homogeneous-future-obstruction-v01",
+  "id": "PROTECTED_CORE_ACTUAL_PASSIVE_HOMOGENEOUS_FUTURE_OBSTRUCTION",
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_INHERITED_STATE_PASSIVE_HOMOGENEOUS_SOURCE_ENDPOINT_OBSTRUCTION",
+  "accepted_utc": "2026-11-18T11:26:27.296994+00:00",
+  "parent_obligations": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION"
+  ],
+  "accepted_attained_core_parent": {
+    "path": "closure/smoothness_adapter/PROTECTED_CLOSED_CORE_ACTUAL_4D_PLANCK_CUT_RETURN_v01.json",
+    "sha256": "78357688af13ac6e8132e547b63453cd3afd82c7f1a13397914cfbfa3db41202"
+  },
+  "statement": "For the selected independently attained protected closed-core Planck-curvature cut and its actual inherited two-leg state, sufficiently large admitted final M admit NO matching all-future regular passive homogeneous fixed-prescription strictly positive-coframe continuation. EVERY such regular continuation retains strictly negative acceleration and nonvanishing collapse speed, cannot cross q=1 regularly or turn around, and lasts less than the stated finite proper-time ceiling. No sign assumption on actual seed energy is required.",
+  "quantifiers": {
+    "starting_data": "Same attained central a*^3=3k epsilon and first derivative -v*, v*^2=k(1-a*)/a*, of the accepted complete Cauchy cut. Future acceleration unrestricted.",
+    "family": "All matching C2 homogeneous a(t) on the declared protected central future diamond with a>0, same free conformal equations/actual inherited state, fixed zero-Box-R prescription, displayed passive nonquantum P>=0 and ordinary strictly positive coframe residual. No claim that every physical continuation belongs to this class.",
+    "state": "Original full all-angular inherited covariance, both legs; regular seed bound |E_seed|<=L on ONE fixed neighborhood, including negative energy. Fixed polynomial-in-Z bounds admitted. No replacement M-dependent highly excited state.",
+    "order": "Fix seed neighborhood, original programme/source and L before final sufficiently large M; then pay A(v*)>L and short conformal duration together. No future vacuum/preparation/energy-sign premise.",
+    "regularity": "Smooth physical continuations on which the carried conformal Hadamard source is defined; the barrier and regular-crossing argument use only C2 kinematics. No construction of Hadamard states on arbitrary rough C2 metrics is claimed."
+  },
+  "exact_payload": {
+    "q0": "N/(540*pi)=1/(135*pi) for actual N4",
+    "residual": "K00=(3/kappa)(q-1)B-hbar[A(v)+E_seed]/(M^4 a^4)-P; A(v)=3c v^2(v^2+2k), c=N/(2880*pi^2)",
+    "actual_comparison": "A(v*)=3c k^2(a*^-2-1)>L in the allowed final-M order.",
+    "invariant": "q<1 and actual K00>0 force B<0 and v_t>0. First exit preserves v>=v*. At a regular q1, K00<0.",
+    "proper_duration": "Delta_s < sqrt(3)*ell_p*(1-sqrt(q0))/sqrt(1-a*); asymptotic coefficient1.6479463901682 Planck times (c1).",
+    "conformal_duration": "Delta_zeta < log(1/q0)/(2v*) ->0, preserving the actual free protected past and seed bound.",
+    "critical_alternative": "If q approaches1 while the other regime hypotheses and positive support persist, B->-infinity and R=6(B+X)->-infinity; earlier exits are not classified as singularities."
+  },
+  "original_return": "Actual model/source endpoint restriction rules out the whole passive homogeneous bounce route, including bounded negative inherited seed energy. It does not complete a global positive physical construction or a universal original-domain obstruction.",
+  "classification": "STRATEGY_CHANGING_ACTUAL_SOURCE_ENDPOINT_EVIDENCE; ONE_SCOPED_ACCEPTED_RESULT; NO_ORIGINAL_MILESTONE_COMPLETION",
+  "novelty": "New actual-source application in this campaign; no literature novelty claim. Uses carried conformal-source law and elementary kinematic barrier.",
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/ProtectedCorePassiveFutureObstruction_WORKING.md",
+      "sha256": "7bc9bf92b4510ab7250c8116bb9b147eaf9050e0e35e7f65acc2ed8d9191f006"
+    }
+  ],
+  "independent_review": {
+    "path": "review/P9_PROTECTED_CORE_PASSIVE_FUTURE_HINGE_REVIEW_20261118_v01.md",
+    "sha256": "2cb2eb47e9ac23455bbdae540da684989f44756c9270a4e588ae040df6a2e375"
+  },
+  "review_pins": {
+    "path": "review/P9_PROTECTED_CORE_PASSIVE_FUTURE_HINGE_REVIEW_20261118_v01_SOURCE_PINS.json",
+    "sha256": "e6e021222022110c58b3ba9fc04f6364b76fce863e4d066c25c0de772f6e6168"
+  },
+  "reviewer": {
+    "owner": "/root/normal_flux_finite_programme_acceptance_20261118",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "scope": "ONE new mathematical residual/velocity/causal-domain hinge; unchanged parent acceptances carried."
+  },
+  "root_intake": "Complete683word report read; all6actual input+1report pins match. Exact residual/seed constant, initialq, A(v*) growth, proper-time conversion and A derivative checks PASS. Distinct author self-review in proof. No repair, full parent re-review, suite/build, compiler, new source lookup or adviser.",
+  "counts": {
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_full_model_families": 0,
+    "new_accepted_core_physical_children": 0,
+    "new_partial4D_children": 1,
+    "new_accepted_mathematical_inputs": 1,
+    "new_independent_acceptances": 1,
+    "new_Lean_exports": 0,
+    "count_interpretation": "ONE accepted actual4D source/endpoint restriction; partial4D11->12. Original85/core12/threefullfamilies/threefullphysicalduties/C4 unchanged. Not a positive-model family or an additional original milestone."
+  },
+  "mechanization": "Written analytical proof and exact algebra checks; no new Lean/PDE formalization or quantum-gravity/stability claim.",
+  "not_paid": [
+    "inhomogeneous or anisotropic future",
+    "active signed contacts or genuinely leading new quantum source",
+    "changed support theory or fixed-prescription replacement",
+    "full physical evaporation/global endpoint",
+    "late original A/flagA/F/D owner and whole-radiation return",
+    "microscopic/astrophysical recognition or externalC4"
+  ],
+  "next_action": "FREEZE passive homogeneous bounce/seed-sign/critical-q/profile helper route. Any regular candidate must leave this regime and earn actual source/state/late/endpoint applicability. Carry early and Planck-cut proofs/reviews; no automatic reviewer or adviser follow-up.",
+  "full_goal_complete": false
+}

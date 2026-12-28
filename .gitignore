@@ -1,0 +1,117 @@
+# =============================================================================
+# Public Release .gitignore — Six Birds Black-Hole Research Repository
+# =============================================================================
+# Excludes all private research audits, agentic skills/memories/prompts/threads,
+# internal planning/handoff notes, local credentials/environments, Lean/Python/
+# LaTeX build artifacts, and private-checkout governance scripts so that the
+# public repository contains only the clean, self-verifying release.
+
+# --- Agentic tools, skills, memories, prompts, threads, and logs ---
+/.agents/
+/.codex/
+/.claude/
+/.gemini/
+/AGENTS.md
+/GEMINI.md
+/CLAUDE.md
+/dispatches/
+/handoffs/
+
+# --- Private audits, internal docs, scratch experiments, and paper-prep ---
+/review/
+/docs/
+/experiments/
+/paper/interim/
+/paper/submission/
+/PROPOSAL_BLACK_HOLES_SIX_BIRDS.md
+/proposal_black_holes_six_birds/reviews/
+/proposal_black_holes_six_birds/SIBLING_INTERFACES.md
+
+# Keep ONLY the cited public paper-checking scripts and verification receipts
+/paper/prep/*
+!/paper/prep/tools/
+/paper/prep/tools/*
+!/paper/prep/tools/constants_check.py
+!/paper/prep/tools/evidence_index.py
+!/paper/prep/tools/glossary_index.py
+!/paper/prep/verification/
+/paper/prep/verification/*
+!/paper/prep/verification/EVIDENCE_INDEX.tsv
+!/paper/prep/verification/STRUCTURAL_NUMERALS.md
+!/paper/prep/verification/public_run_00057b337/
+!/paper/prep/verification/verify_claims_all_20261130.json
+!/paper/prep/verification/verify_claims_all_20261130.log
+
+# --- Private-checkout agent-governance scripts, systemd timers, and Makefile ---
+/Makefile
+/scripts/audit_proof_tree.py
+/scripts/process_review_reminder.py
+/scripts/check_research_records.py
+/scripts/check_plan.py
+/scripts/systemd/
+/tests/test_audit_proof_tree.py
+/tests/test_process_review_reminder.py
+
+# --- Untracked experimental Lean drafts ---
+/lean/SixBirdsBH/Replica/Gravitational/WallChartResponseFast.lean
+/lean/SixBirdsBH/Replica/Gravitational/WallChartResponseFlat.lean
+/lean/SixBirdsBH/Replica/Gravitational/WallChartResponseHessCancel.lean
+/lean/SixBirdsBH/Replica/Gravitational/WallChartResponseHessCore.lean
+/lean/SixBirdsBH/Replica/Gravitational/WallChartResponseHessSmooth.lean
+/lean/SixBirdsBH/Replica/Gravitational/WallChartResponseHessSwitch.lean
+
+# --- Local credentials, secrets, and environment files ---
+/.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*.token
+
+# --- Python, Lean, and general build artifacts / caches ---
+/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.lake/
+/lean/.lake/
+*.olean
+*.ilean
+/build/
+/dist/
+/release_artifacts/
+*.egg-info/
+.DS_Store
+Thumbs.db
+/verify_claims_rerun.json
+
+# --- LaTeX build outputs and figure intermediate logs ---
+/paper/manuscript/build*/
+/paper/manuscript/figures/build/
+/paper/manuscript/**/*.aux
+/paper/manuscript/**/*.log
+/paper/manuscript/**/*.fls
+/paper/manuscript/**/*.fdb_latexmk
+/paper/manuscript/**/*.synctex.gz
+/paper/manuscript/**/*.bbl
+/paper/manuscript/**/*.blg
+/paper/manuscript/**/*.out
+/paper/manuscript/**/*.toc
+/paper/supplement/build*/
+/paper/supplement/figures/build/
+/paper/supplement/**/*.aux
+/paper/supplement/**/*.log
+/paper/supplement/**/*.fls
+/paper/supplement/**/*.fdb_latexmk
+/paper/supplement/**/*.synctex.gz
+/paper/supplement/**/*.bbl
+/paper/supplement/**/*.blg
+/paper/supplement/**/*.out
+/paper/supplement/**/*.toc

@@ -1,0 +1,109 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/PAIR_TRANSFER_JOINT_SOURCE_RETURN_v01.json": "248e0b1f6080a65d20a763604a0170ba7b7ab69b0946bc62a1f42661656db8ba",
+    "review/P6_REPLICA_PAIR_TRANSFER_JOINT_SOURCE_REVIEW_v01.md": "ff8d20afc755103b775a1e83fe56521dc7623f3fa562571f5b852503a801ea6a",
+    "review/work/P6_REPLICA/source_selection_non_simple_winding_spectral_kernel_v01.md": "61efa7e1c8c17157a45e39f4506618eca96c24b008b1eb2b75e8f9303a4c6982",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_gaussian_kernel_v01.md": "13169e02b1182683a5eac4a39de015ac6e6ed630d52dbb6019323af647832522",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_regulated_two_B_mixed_covariance_v01.md": "25fb6efc1ae85d2478e6410d8ef9b1a87da56138d51029b62c6717288affa142",
+    "review/work/P6_REPLICA/source_selection_two_B_source_trumpet_profile_v01.md": "6aa35f66ad28d69ae2a313fb3f98437bb5add4d2154a9ef92b670bfb9d7755fb",
+    "review/work/P6_REPLICA/source_selection_two_boundary_pair_transfer_gap_v01.md": "3cb570f42e25a6c317618e0ceca62e860ecc157c49b24449f1ab87b6c69c942e",
+    "review/work/P6_REPLICA/source_selection_two_mark_sewing_orientation_erratum_v01.md": "c96b61bd96f5dac7fa62c935409becb7da89931b42ed3d9bc290cb698f508d0f",
+    "review/work/P6_REPLICA/source_selection_two_mark_sewing_return_v01.md": "0d46369428e271596671af9b9aa3139019d91139166dbdd18f2af3d79c1c3ea9",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5",
+    "review/work/P6_REPLICA/source_selection_winding_repaired_two_B_covariance_v01.md": "b507f91ae2eaa114b3e8608e7c4c0734dc64257dec0d238b2589521ec4b9cec5"
+  },
+  "accepted_results": {
+    "actual_complex_source_and_domain": "S_w=beta+2epsilon+i w,T_w=2epsilon-i w in the SAME before-input source. Natural strip -2epsilon<Imw<beta+2epsilon is exactly positive real parts of both arcs. The cap remains at real original beta; no new field, state preparation, regulator or clock.",
+    "actual_full_same_source_covariance": "Actual complex isonormal coefficient convergence occurs in L2(t;H_lambda), with exact physical normalization, zero conditional leading mean and priced winding/pair and pair-square remainders. lim_lambda lim_D Cov_b(Bcal Qnew(w),Bcal Qnew_prime(wprime))=integral b db Zsc T_Q,w^ALL T_Qprime,wprime^ALL + C_pair,b(w,wprime). Cov_h conjugates the ENTIRE second profile/feature. Pair uses db with twist already included and ONE determinant; geometry uses b db.",
+    "actual_geometry_conditional_readout": "F_D=E_pair Qnew_D differs from winding-source Q by O_L2(D^-1), including its actual square mean. Complex native grade-two/quantile and scalar Fourier reduction is proved uniformly on compact time sets with both full kernel derivatives and HH cap term.",
+    "conjugation_KMS_domains": "Exact finite-D conjugation Q(w)*=Q(-barw) and cyclic reflection Q(w)=Q(i beta-w) preserve the full natural strip. Shift form Q(w+i beta)=Q(-w) has maximal common parameter strip -beta-2epsilon<Imw<2epsilon; also requiring originalw gives -2epsilon<Imw<2epsilon. Identities carry to proved centered covariances/profiles; no raw uncentered mean limit is inferred.",
+    "direct_complex_packet_geometric_return": "A genuine K/I reflection formula and pole-free k->x+i/2 shift yield C_packet exp(-ell/2) on the positive-ell side. A populated weighted psi0 endpoint integral pays KL/Macdonald exchanges and the normalized actual simple-image cut for complex packets. The nonsimple kernel bound supplies ALL remaining images. This is not an assertion from real-valued identities alone.",
+    "full_complex_pair_tail": "For every compact K in the natural strip, |nu_b H_n|<=C_K b^4 exp(-kappa_K b\u00b2), ALL n and ALL b>=b0. Its explicit Gamma9/2 selector pays the full conjugate norm and both bilinear/Hermitian two-boundary tails. Holomorphy is proved in the actual weighted feature Hilbert space, with local Cauchy derivative prices.",
+    "original_target_gain": "A genuine continuum continuation estimate is now supplied for the original regulated two-B placement of the chosen model. This is a direct partial continuum-source return, while full mixed/all-genus/physical recognition remains unpaid.",
+    "pair_two_constants_law": "For the SAME holomorphic raw F_n=nu_b H_n(u+z,v-z;b), a global spectral M_b and accepted REAL-loop A_b are combined with exact half-strip harmonic measure. The finite-rectangle top excess tends0 at infinite height. Positive compact theta and a direct coefficient/power/exponent bound remain valid even if A_b>M_b at smallb.",
+    "physical_window_return": "The unchanged global q-density/energy/cap rate extends using ReS/ReT and |S/T|. Original finite-q common upper window has O_K(lambda^(3/4)(1+log\u00b2lambda)) error; the NEW complex pair tail removes the rest. D is taken first at each fixedq, then lambda->0; compacts stay strictly inside the original positive-gap strip.",
+    "whole_energy_complex_response": "An explicit Dcal_w,lambda and sum-of-u-Gaussians M_K use inf ReS/ReT for decay and sup|S/T| for derivative coefficients. Evaluated L1/L2 norms pay whole-energy limits; complex sine Parseval uses absolute squares and exact1/(8pi). The old-response1/B and winding b exp(-3b/2) tails give complete discrete/continuous geometry length selectors."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T09:54:49.572942+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_REAL_TIME_FOUR_MARK_REVIEW_v01.md": "b29ebc7f23be135315728d8b97bfd2eb8b1317d3c86f5bae3cbd5ce33fa61db5",
+    "review/execution/P6_REAL_TIME_FOUR_MARK_ACCEPTANCE_INPUT_20261107_v01.json": "d2e789e54140fe1fa6558656bc79b3f9396f4f26f0935a7b58b76cbb546926fa",
+    "review/work/P6_REPLICA/source_selection_geometry_real_time_continuation_v01.md": "bdc6b69a91efe7005af1d157c57958224c634496b554383078b811871428e272",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_real_time_continuation_v01.md": "664f066fa537a0524e8116f0e9048a4fad88a691560de771c842f35982fd44c6",
+    "review/work/P6_REPLICA/source_selection_real_time_controls_v01.json": "a6ec5957a3d0d75fcf89cf848a8e08a9ac7587a0424424f18407fcd2f7a0dc3a",
+    "review/work/P6_REPLICA/source_selection_real_time_controls_v01.py": "a2ed8cedfccee89b10db8f5cda7f22dd2712dccd9bf173dd14ed666c3949c33a"
+  },
+  "before_after": {
+    "after": "The SAME source has a proved locally uniform complex-time centered covariance return with complete energy/length/channel control and exact conjugation/KMS domains.",
+    "before": "Real-positive thermal four-mark covariance was proved in one chosen source; a full-b real-time continuation was not justified."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "4 exact rational-complex finite-matrix two-slot/conjugation/KMS and sesquilinear-norm controls;9 independent half-strip formula-versus-odd-Fourier-series controls with analytic omitted-series tail",
+      "execution": "89f70f",
+      "exit_code": 0,
+      "negative_controls": [
+        "Bilinear coefficient squares fail both nonreal-phase conjugate norms"
+      ],
+      "scope": "Finite synthetic complex matrices and floating analytic corroboration; not native/continuation/full-tail proof",
+      "session": 21380,
+      "status": "PASS",
+      "terminal_poll": "11de08"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Actual SAME-source full separated four-mark CENTERED covariance/profile continuation now holds throughout the natural complex-time strips, locally uniformly and at every prescribed real time, with complete geometry and pair tails and original regulators/caps/clock.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_REAL_TIME_FOUR_MARK_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "b29ebc7f23be135315728d8b97bfd2eb8b1317d3c86f5bae3cbd5ce33fa61db5",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Construct a genuine energy-conserving retained-radiation instrument for the SAME accepted H_D=E(Ap), physical O_D=a_lambda Bp and original Phi clock; collective Bohr-frequency operators must handle exact degeneracies and one source/unitary must precede all thermal/readout inputs. Derive actual Born emission/population rows and their fixed-q native Mehler and original physical kinetic return, including finite-horizon semigroup stability, clipping-block effects and removal of thermal energy tails. Keep degenerate finite-D energy-only populations quantum/non-Markov where appropriate; do not introduce individual-transition radiation labels, assume simple spectra, reveal an external register instead of emitting, fit rates or rescale time. Bath coupling data are explicit model choices. Preserve all original physical recognition, finite/island row comparison, source independence/exposure, full mixed/all-genus/Einstein and external C2/C4 obligations as unfinished. No paper writing.",
+  "not_proved": [
+    "Raw uncentered Q limit",
+    "Zero-real-gap boundary, uniform infinite-time, simultaneous D/UV regime",
+    "Actual radiation extraction/physical evaporation (next construction)",
+    "Material detector/proper-time infaller or observer identification",
+    "Physical source/regulator selection, Einstein/higher degree/all genus",
+    "Original finite/island/source-independence duties and C2/C4",
+    "Any new original-row or Lean credit"
+  ],
+  "novelty": "No literature novelty claim; exact new source/target applicability and continuation scope recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; actual chosen-model regulated two-B centered complex-time/full-tail continuation now proved, full mixed/all-genus/Einstein and physical recognition remain open",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-same-source-real-time-four-mark-return-v1",
+  "scope": "ACTUAL SAME-source separated four-mark covariance at original complex arcs, with proved geometry/native/complex sine-Parseval and direct complex packet returns plus a genuine all-n/full-b canonical pair tail from a two-constants estimate. Original regulator/caps/clock, D-first then UV; bilinear and Hermitian covariance conventions explicit.",
+  "status": "accepted_component"
+}

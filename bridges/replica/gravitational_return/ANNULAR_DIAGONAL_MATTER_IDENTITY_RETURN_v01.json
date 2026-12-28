@@ -1,0 +1,120 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/ACTUAL_FERMION_SOURCE_AND_FLUCTUATION_RETURN_v01.json": "78d5d8e26965ad92687abcfa5e570f74debd479ab797e69f8ea9f5779d1804c4",
+    "bridges/replica/gravitational_return/COVARIANT_ORBITAL_DENSITY_CUT_RETURN_v01.json": "1c3f829f5093e8caa8107ac26de736237fd8dd447f522d5e28c78c252d1bc1ef",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_joint_return_v01.md": "e0ac1e0eaa1b90f27b0a6adbf41a5219e68429b6532c7bac69dbab56da959153",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_mixed_thermal_return_v01.md": "666c8852842044d2ddb6e29f458f14357596367bc35be9bdc37eff151d734a14",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_ward_covariance_v01.md": "97e935795a9982666064f17c216521146d65eed3fed50f16469bcb155c8530c1"
+  },
+  "accepted_results": {
+    "actual_published_identity_channel": "New one-primary filtered boundaries are EXACT conditional centered Gaussian vectors. Actual fixedq covariance is a_lambda\u00b2/(Ceps Ceps_prime) mu[Kdiag heat_L], L=beta+gamma+2eps+2eps_prime. Full-energy physical UV is integral rho Gamma2(u,u)exp[-L u\u00b2/(4Phi)]du/(Ceps Ceps_prime)>0, EXACTLY JKMS2.35 identity closed-geodesic delta/rho term.",
+    "all_fixed_mixed_variance": "Actual O1 unnormalized mixed variances follow from conditional GaussianPoincare with rank-one1/sqrtD eta derivative, paid Gaussian-max moment prices and scalar association on Eeta F. The new amplitude and per-draw cap derivatives are included; no false deterministic Gaussian norm bound.",
+    "earlier_two_B_pure_retained": "Offbaseline same Kcut follows by GENERIC Ward with updated4b bounds and same native coupled-gradient return, not a centeredL2 deletion claim. Added diagonal-noise cross terms vanish EXACTLY; only its noise-square centered part is O(D^-1/2) inL2. The nonzero order1 mean remains explicit. Thus actual two-B/pure Kcov=Kcut and physical UV carry.",
+    "explicit_kernel": "With chi=L/(4Phi), identity covariance=[1/(12sqrtpi chi^(3/2))+1/(2sqrtpi chi^(5/2))]/(Ceps Ceps_prime). GammaLL/6, both heat filters and fixedPhi clock retained. No extra Bcal in raw one-primary traces; edge-HH caps use Bcal per boundary.",
+    "full_native_retention": "Coff deletion is normalizedHS, NOT opnorm; reference norm updates to4b and its Schur/coupled-gradient prices update accordingly. Independent Gaussian maxima give added diagonal opnorm->0 almost surely/allfiniteLp. Every original native mixed/heat/HH leading word and q4 crossing returns.",
+    "old_source_actual_one_primary_zero": "Fixed-T native two-B pinching gives tr_D|diagC|\u00b2->0 without ETH/MASA/growingT(D). Exact scalar Ward yields uniform-index Cov(t_i,sum t)<=Cq/D; weighted association proves actual old one-primary/HH variances and every covered centered cross covariance tend0.",
+    "one_primary_sector_CLT": "Conditional covariance matrices converge to deterministic native matrices, so finite one-primary families have joint Gaussian limits. This is not a CLT for arbitrary mixed readouts."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T06:23:34.989631+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_ANNULAR_DIAGONAL_MATTER_IDENTITY_REVIEW_v01.md": "1f508ed2d44e0bc1e79780da4bffd4b6c2d007ef004eee848a9c806d033e9f64",
+    "review/execution/P6_ANNULAR_DIAGONAL_MATTER_IDENTITY_ACCEPTANCE_INPUT_20261107_v01.json": "93d1f85784103c8e23eb35323abf18f436a6fe6bdf2b1a7af7193262ee1d9ecf",
+    "review/work/P6_REPLICA/source_selection_annular_diagonal_matter_field_return_v01.md": "da23d5be0a7a2a3a69e5b530d7933a4b2153fc295ba529df1e69633aa4ef1976",
+    "review/work/P6_REPLICA/source_selection_annular_matter_field_controls_v01.json": "1232fef802203e78d7353a60a56e7b60d2b97bcd484d39482dd4af46b50a68d5",
+    "review/work/P6_REPLICA/source_selection_annular_matter_field_controls_v01.py": "b4d7724569fe9eb1ab6df5e7ddb830eed3f07908e9cdac81e06f11a1afe7d7b1",
+    "review/work/P6_REPLICA/source_selection_covariant_one_primary_obstruction_v01.md": "363cd2613e232be0596b9dec75bac9b26aef8cb06696524a50daa658b11ed8bf",
+    "review/work/P6_REPLICA/source_selection_primary_identity_channel_controls_v01.json": "728a926430acdf88751ac4ee4951dc231546a53497a9577f6ff8712217746a90",
+    "review/work/P6_REPLICA/source_selection_primary_identity_channel_controls_v01.py": "5d79ce13497f047b7d0a596bc68b1496c5a664ae6e697b56ed4e564a350aa930"
+  },
+  "before_after": {
+    "after": "Additional explicit native-variance diagonal field realizes the published nonzero identity contribution with exact normalization/fullUV, while the native leading source and paid cut law survive. Full channel sum is not claimed.",
+    "before": "Positive covariant source retained native disk and the conditional two-B/pure cut law, but actual one-primary-per-boundary covariance was0."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "exact_Gaussian_matrix": {
+      "D_scaling_cases": 4,
+      "arithmetic": "exact rational Gaussian Wick moments, no sampling",
+      "conditional_Gaussian_Poincare_cases": 16,
+      "execution": "e03d1f",
+      "matrix_Gaussian_HH_cases": 4,
+      "negative_control": "v_i/D\u00b2 loses order1 one-primary covariance",
+      "status": "PASS"
+    },
+    "identity_normalization": {
+      "Gamma_diagonal_point_cases": 5,
+      "arithmetic": "65-digit numerical coefficient checks; analytic full-energy theorem separate",
+      "direct_closed_kernel_cases": 4,
+      "execution": "515190",
+      "exit_code": 0,
+      "negative_control": "extra factor2 fails",
+      "session": 83472,
+      "status": "PASS"
+    }
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Actual prescribed one-primary identity channel gained through independent source field with native Kdiag/D, beyond the previous conditional density-cut placement. Full original gravitational atoms stay incomplete.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_ANNULAR_DIAGONAL_MATTER_IDENTITY_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "1f508ed2d44e0bc1e79780da4bffd4b6c2d007ef004eee848a9c806d033e9f64",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Derive the COMPLETE correctly typed one-primary-per-boundary gravitational target at the primary fixed geodesic length b>0, with its source/clock/normalization and regulator explicit; then identify the first nonidentity closed-primary term and its operator/covariance return. Current diagonal Gaussian field realizes ONLY JKMS2.35 identity delta/rho contribution. The primary full scalar determinant has small-b divergence: do not sum channels/remove a b regulator and call the result finite without proof. Seek an actual bounded positive covariance representation or a precise scoped obstruction at fixed b/regulator, with a paid finite-q/native adapter before designing another source field. A native source braid Gram is NOT automatically its annular connected-cut transfer. No generic kernel placeholder or norm-only ladder. After the full target is fixed, construct needed additional before-input fields while retaining ALL native mixed words and paid two-B/pure/identity channels. Keep all-genus/replica/saddle/Einstein, mean-bias and simultaneous limits, physical formation/evaporation/clock/radiation/observer, matched finite/island rows, source independence/exposure and external C2/C4 obligations. No paper writing.",
+  "not_proved": [
+    "Full one-primary cylinder including nonidentity closed primaries/winding/scalar determinant",
+    "Small-geodesic regulator removal or all-channel UV control",
+    "Other mixed/mixed kernels and a general mixed CLT",
+    "Higher genus, native mean-bias rate and full saddle/continuation",
+    "Simultaneous D/q limit",
+    "Original compact mixed-MS selection or literal annealed source gravity",
+    "Physical formation/evaporation/clock/radiation/observer/operation return",
+    "Matched finite/island rows",
+    "Source independence/exposure",
+    "External C2/C4",
+    "Full original goal"
+  ],
+  "novelty": "Unverified against literature; Gaussian fields/Poincare and the primary identity amplitude are standard/known inputs, not claimed discoveries.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; actual published identity annular and conditional density-cut children only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-annular-diagonal-matter-identity-return-v1",
+  "scope": "Actual zero one-primary/mixed-mixed kernel of preceding covariant source; NEW before-input shared diagonal Gaussian field preserves all native leading words, retains 2B/pure cut return, and realizes the EXPLICIT published identity closed-geodesic one-O-per-boundary contribution with original scales/caps/full-energy UV. General fixed mixed variances O1; no full cylinder/genus claim.",
+  "source": {
+    "dimension": "SAME physical D_N=2^(N/2)",
+    "extra_source_datum": "The Gaussian diagonal field is explicit NEW annular source data; it is not inferred from leading disk moments or literal annealed fermions.",
+    "finite_ensemble": "NEW positive Hermitian matrix-pair law; not compact mixed-MS equilibrium or literal Gaussian fermion disorder.",
+    "law": "ONE frozen good original reference; C_off=C-diagC before source draws; same native covariant G/H transport; ONE independent scalar spectrum and ONE Gaussian vector eta shared across all inputs/boundaries/replicas; Bnew=Boff+diag[eta_i sqrt(K(h_i,h_i)/D)].",
+    "parameters": "Original q,q\u00b2,q\u2074, E=c(1-A/a), a_lambda,Bcal,Cepsilon, clocks retained; no fitted amplitude or hard rejection."
+  },
+  "status": "accepted_component"
+}

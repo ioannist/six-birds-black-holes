@@ -1,0 +1,14 @@
+{
+  "artifacts": {
+    "certificates/classical_converse_v1/models.json": "5dc23db30616a55dd067b6cdbdf0441193568832cd0872121d25ccb98d141ed7"
+  },
+  "sources": {
+    "scripts/run_classical_converse_models.py": "c4b3a06259fbee88567cd84a526a2728a25f4fd0ba059400789fece19aaa45d1",
+    "src/six_birds_bh/adequacy.py": "9f57ebc433f2defee8d630c36b9d982f36384c0ff3d75cbaf1b0581ff6cacfea",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/classical_converse.py": "db4994903d094598d87778f8bacea12d3a9168b5a2f38f114b019c117a6c8f05",
+    "src/six_birds_bh/coherent.py": "fd73e2fa65aa72b4e85992aa0f9a8dcfaab1d625598401ab0d8e3c3b01ce6d81",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9",
+    "src/six_birds_bh/stabilizer.py": "80bb65b73df3e09e8fc051bbf5f5dcaed5fd87fc549bddc8d971991fe8cbb8bd"
+  }
+}

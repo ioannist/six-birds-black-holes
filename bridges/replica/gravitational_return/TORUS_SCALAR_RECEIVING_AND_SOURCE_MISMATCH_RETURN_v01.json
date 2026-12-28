@@ -1,0 +1,131 @@
+{
+  "acceptance_input": "review/execution/P6_TORUS_SCALAR_RECEIVING_ACCEPTANCE_INPUT_20261107_v01.json",
+  "acceptance_input_sha256": "05b25a9bd8a1346d7dc2578eab563dd069dc0f9e42fc3c949818b5be457e6020",
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/ANALYTIC_PRIMARY_AND_LARGE_CUT_SIGN_RETURN_v01.json": "89e2c298efb8f8828310d5a31ce11aac3abb5434c6acbe7ec1dc166dd429555e",
+    "bridges/replica/gravitational_return/UNCUT_POSITIVE_REFERENCE_AND_FIRST_GENUS_RETURN_v01.json": "177374e83375585f436e4902870f3f883d02f2139450939d94f0241947638a49",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.pdf": "74f8f1819e214134c0a9463dda95a0b947a7db0edd343b38368caf33f71f541c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "docs/sources/external/saad_shenker_stanford_1903_11115v1.pdf": "331e0d25fdb32da9c9c7e805d74eb3671f528bec3c8a814d719a1acc06ba1a2d",
+    "docs/sources/external/saad_shenker_stanford_1903_11115v1.txt": "c4abeeb0604bbbc768c7400b232669fffff8f80942ef079306714216c43978a3",
+    "review/P6_REPLICA_ANALYTIC_PRIMARY_LARGE_CUT_SIGN_REVIEW_v01.md": "64c7b6cb0ca4536c774a035974a5e982a07cb29e1992365296abb4952ab90452",
+    "review/P6_REPLICA_UNCUT_REFERENCE_FIRST_GENUS_REVIEW_v01.md": "3c2aeacb2c628e88df19663920dc93b213709862798223040b2c2c08e7dcc657",
+    "review/work/P6_REPLICA/source_selection_large_cut_first_genus_sign_v01.md": "e5d03792383e39d441aa41482e00540d9055daa005cd8c8d11b89fed98b024e6",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_uncut_first_genus_heat_return_v01.md": "7fe78d19e612927ebe21889eeaff28cffd11bedfb73990ec9521a58e75e27d73"
+  },
+  "accepted_results": {
+    "absolute_reference": "Both absolute total-energy coefficients gain exp(-beta/(2Phi)); strict positivity and mismatch persist with that factor. A scalar energy reference cannot fix the sign mismatch.",
+    "actual_mismatch": "For each fixed beta,Phi>0 and every predeclared B>=accepted Bstar(beta,Phi), Z1_geom-Z1_source>beta*B/(32Phi)>0, with the ORIGINAL source normalization and no cutoff/Euler retuning. The actual scalar law, including its analytic-primary completion, therefore fails this target at that order.",
+    "cylinder_and_disk": "The SAME scheme gives Zsc(b)=product_{j>=2}(1-exp(-jb))^-1 on the cylinder and D_disk=1. All-primitive systole>=B reduces to the existing length cutoff b>=B there; the new higher-genus prescription is not uniquely forced by cylinder data.",
+    "finite_target": "Z1_geom=(1/2)integral_{L>=B} LdL sqrt(Phi/(pi beta))*exp(-Phi L^2/beta)*integral_{M11(L),sys>=B}D_X dV_WP obeys 0<Z1_geom<infinity for EVERY beta,Phi,B>0. Total WP-volume domination and populated incomplete-Gamma tails pay the full unbounded L/moduli carrier; every fixed parameter derivative is locally dominated.",
+    "full_moduli_bound": "For all primitive lengths>=B including boundary L, N_X(T)<=C_B(1+L)exp(T), C_B=exp(3B/4)*(2pi+sinh(B/16))/(2pi*(cosh(B/16)-1)*(cosh(B/2)-1)). K_B=2C_B exp(-B)/((1-exp(-B))*(1-exp(-2B))); 1<D_X<=exp(K_B(1+L)); all primitive-length tails have an explicit exp(-R) log bound.",
+    "nonempty_regulator": "For each B>0, pants lengths ell=B+1,L0=4(B+1) have seam d>B. Torus slopes/cut arcs and nonsimple shortening imply every primitive length>B; open length/twist and outer-L neighborhoods have positive WP measure.",
+    "normalization": "Positive SSS WP orbifold Vtilde11=(L^2+4pi^2)/48 already includes its universalZ2; gluing gives exactly one LdL. gamma=2Phi matches the fixed trumpet. DISK density gives source rho=2rho_SSS, hence eS0_geom=2M, M=D Bcal, and normalized genus-one topology factor1/2, fixed without a genus-one fit.",
+    "scalar_dictionary": "For Delta_X+2 on the complete one-funnel surface, subtract the entire identity heat orbit before the radial limit. Primitive centralizers and two orientations, with the real-Gaussian half, give product over unoriented primitive gamma and n>=0 of (1-exp(-(2+n)ell_gamma))^-1. The core boundary has a full factor. The independent local convention is explicit, not identified with every absolute zeta determinant.",
+    "subsequent_control": "Only after disk normalization is fixed, the bare no-matter/no-cutoff integral independently reproduces G=beta^1.5/(192sqrt(pi)Phi^1.5)+pi^2sqrt(beta)/(48sqrt(pi)sqrt(Phi)); this is not removal of the full scalar cutoff."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T14:09:08.308020+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/ANALYTIC_PRIMARY_AND_LARGE_CUT_SIGN_RETURN_v01.json": "89e2c298efb8f8828310d5a31ce11aac3abb5434c6acbe7ec1dc166dd429555e",
+    "bridges/replica/gravitational_return/UNCUT_POSITIVE_REFERENCE_AND_FIRST_GENUS_RETURN_v01.json": "177374e83375585f436e4902870f3f883d02f2139450939d94f0241947638a49",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.pdf": "74f8f1819e214134c0a9463dda95a0b947a7db0edd343b38368caf33f71f541c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "docs/sources/external/saad_shenker_stanford_1903_11115v1.pdf": "331e0d25fdb32da9c9c7e805d74eb3671f528bec3c8a814d719a1acc06ba1a2d",
+    "docs/sources/external/saad_shenker_stanford_1903_11115v1.txt": "c4abeeb0604bbbc768c7400b232669fffff8f80942ef079306714216c43978a3",
+    "review/P6_REPLICA_ANALYTIC_PRIMARY_LARGE_CUT_SIGN_REVIEW_v01.md": "64c7b6cb0ca4536c774a035974a5e982a07cb29e1992365296abb4952ab90452",
+    "review/P6_REPLICA_TORUS_SCALAR_RECEIVING_REVIEW_v01.md": "58bc41755a583af88786012844bdc67949001f89c701142a1683d37f9e9a1107",
+    "review/P6_REPLICA_UNCUT_REFERENCE_FIRST_GENUS_REVIEW_v01.md": "3c2aeacb2c628e88df19663920dc93b213709862798223040b2c2c08e7dcc657",
+    "review/execution/P6_TORUS_SCALAR_PRIMARY_PROVENANCE_20261107_v01.json": "33f15e2fcf472b5cd381b3a0a5a1c829805bfd732b39b33fa9d551b3864cf965",
+    "review/execution/P6_TORUS_SCALAR_RECEIVING_ACCEPTANCE_INPUT_20261107_v01.json": "05b25a9bd8a1346d7dc2578eab563dd069dc0f9e42fc3c949818b5be457e6020",
+    "review/work/P6_REPLICA/source_selection_large_cut_first_genus_sign_v01.md": "e5d03792383e39d441aa41482e00540d9055daa005cd8c8d11b89fed98b024e6",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_torus_WP_receiving_amplitude_v01.md": "30def48255a669fa21474d79c72082daff20a3a9be85a7970f49918a47eb3cd8",
+    "review/work/P6_REPLICA/source_selection_torus_receiving_controls_v01.json": "62541d1880eb3c7ae7ca2b9e69169513e71243e433358ec6e3ea30a591f5bf96",
+    "review/work/P6_REPLICA/source_selection_torus_receiving_controls_v01.py": "6fe0e4e96b28b318ca675a865288a464aee883e344c60c98936c746422c29343",
+    "review/work/P6_REPLICA/source_selection_torus_receiving_prescription_v01.json": "91861e6cc02797c4747e4aa2b5387c06f4992ad9615bed3a23175b958e32a5e6",
+    "review/work/P6_REPLICA/source_selection_torus_scalar_bjp0111211_primary_v01.pdf": "4ef4761433c5044bf57491961309135838659f99260a9e6d17cd755887023b9e",
+    "review/work/P6_REPLICA/source_selection_torus_scalar_bjp0111211_primary_v01.txt": "251c9dde2bbcbaf5baeeb8759b07b32e63419f46fec8e05c332c0ad7641506cc",
+    "review/work/P6_REPLICA/source_selection_torus_scalar_determinant_v01.md": "7c00977c0d940bc20c6d2bebe66d4f470ff08c22a0d59373525437d644efc269",
+    "review/work/P6_REPLICA/source_selection_torus_tail_controls_v01.json": "4493ec1e5cd12199d3626d2851d13693665095bba0529ba14f617e04fc6e74fb",
+    "review/work/P6_REPLICA/source_selection_torus_tail_controls_v01.py": "8443bee4ddf5994f911bf63576b6b92b24ba40323a5cc251b9bd06fe02e4af5d",
+    "review/work/P6_REPLICA/source_selection_uncut_first_genus_heat_return_v01.md": "7fe78d19e612927ebe21889eeaff28cffd11bedfb73990ec9521a58e75e27d73"
+  },
+  "consumer_scope": "Instantiates the formerly conditional nonnegative target and proves mismatch with the ACTUAL source in this prescription; full physical/source and all-genus correspondence remain unpaid.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "9 nonidentity orbital heat/orientation;3 cylinder winding tails;3 disk-only source/SSS normalization;9 bare WP Gaussian integrals;4 strict pants seam examples; exact Gaussian identities",
+      "execution": "8b161b",
+      "exit_code": 0,
+      "scope": "New finite coefficient/normalization corroboration. Not actual moduli sampling, full systole proof or the matter-weighted torus integral.",
+      "session": 78019,
+      "status": "PASS",
+      "terminal_poll": "d56a8a"
+    },
+    {
+      "cases": "Exact derivative of full-length Gaussian incomplete-Gamma primitive;4 scaled tail integral/Young-majorant examples inclR12",
+      "execution": "f31a47",
+      "exit_code": 0,
+      "scope": "New bound-control only; analytic companion supplies full-moduli applicability.",
+      "status": "PASS"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "The previously conditional geometric receiving class is now instantiated by an independently frozen, normalized, strictly positive finite once-bordered-torus JT-plus-real-Delta2-scalar model, with exact cylinder return and paid full-moduli/all-length tails. Composing its proved positivity with the accepted actual source sign gives a strict quantitative mismatch for every sufficiently large fixed cutoff. This changes the source-construction strategy; it does not identify a unique gravity regulator or prove any original physical atom.",
+  "impact_classification": "direct_receiving_applicability_gain_and_strategy_changing_actual_source_obstruction",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_TORUS_SCALAR_RECEIVING_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "58bc41755a583af88786012844bdc67949001f89c701142a1683d37f9e9a1107",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 1,
+  "next_construction": "Repair the ACTUAL scalar source/gravity correspondence, now respecting the independently frozen finite positive torus target and the strict first-coefficient mismatch at its large predeclared B. Construct a single positive before-input joint source law whose WHOLE positive-temperature heat family earns the normalized first receiving coefficient while retaining the actual annular/cylinder, primary/readout and declared kinetic interfaces, or derive a precise obstruction to the selected source/action class. Specify the finite-q/native regularization and actual D-first then UV return; do not fit per beta/draw, rename the disk coefficient, or infer all-genus from first-order success. The existing analytic-primary change, common energy reference and smaller-than-all-orders connectivity leave the scalar coefficient/sign unchanged and cannot repair this mismatch. Prefer an actual source/action construction or independently justified higher-genus prescription over more limited-fingerprint examples or stopped raw Fstar/MS heads. Preserve the original full mixed/all-genus/Einstein, physical source/formation/observer/island/finite-host/WCE and external C2/C4 obligations. No paper writing.",
+  "not_proved": [
+    "Unique higher-genus regulator or all-gravity/counterterm rejection",
+    "A positive microscopic law reproducing this torus target, physical source selection, full A-and-X_BH/WCE independence",
+    "Full mixed/all-genus/Einstein and joint D/UV/late-time return",
+    "Original finite/island/observer/formation/evaporation spacetime/infall recognition or external C2/C4",
+    "Cutoff removal B->0, actual numeric matter-weighted moduli evaluation or real-black-hole applicability",
+    "New Lean or original-row completion"
+  ],
+  "novelty": "No literature novelty claim. Classical determinant/WP inputs are imported with exact conventions; the chosen-source comparison is the campaign-specific return.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model quantum clock/radiation and kinetic subreturn carried, physical applicability remains open",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved; covered asymptotic regular means/covariances/coarse kinetics do not imply full original A-and-X_BH/WCE independence"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-torus-scalar-receiving-and-source-mismatch-return-v1",
+  "scope": "Actual real scalar determinant in specified local scheme, exact cylinder, positive normalized full torus integral and source incompatibility for sufficiently large predeclared cutoff in this independently prescribed higher-genus model.",
+  "status": "accepted_component"
+}

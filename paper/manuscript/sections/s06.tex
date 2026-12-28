@@ -1,0 +1,135 @@
+% Sources: CLAIMS C-20-C-24, C-35, C-05b-d; OUTLINE U6.0-U6.6; FIGURES section 6.3.
+\section{The AMPS firewall}\label{sec:s06}
+
+% --- U6.0: the AMPS question, what a finite answer is, the circuit and history recalled, the plan. Rows: --.
+The AMPS argument~\cite{almheiri2013black} runs as follows. Suppose a black hole forms in a pure state
+and evaporates completely, so that its complete radiation, late part included, is pure, and suppose
+exterior evolution is semiclassical. Then, under the argument's assumptions about the hole after its
+Page time, an exterior observer can measure the early radiation and predict the occupation of a late
+outgoing mode. That prediction clashes with the vacuum seen by an infalling
+observer.
+
+This section asks a finite version of the question: on a specified carrier, which joint
+laws, joint states and later reconstructions do the stated tests, orders of operation and access
+rules allow, and at which cut? Each answer is a proved bound, obstruction or attained construction on
+its own carrier. None proves or refutes a firewall for a black hole (Section~\ref{sec:s11}). Taken
+together, they show where the tension sits on these carriers: in which outputs a test fixes, in the
+order of noncommuting operations, and in who can act on a shared qubit and when.
+
+In the terms of the opening question of Section~\ref{sec:s01}, the five-qubit circuit places the AMPS
+tension in joint access (Theorem~\ref{thm:one}, item~5). The rest of the section tests that tension on
+other carriers and instruments.
+
+Several experiments below come from the \defterm{original protocol}, the operational protocol that the
+programme's original research proposal specified. It fixes the admitted words of operations, the
+source releases, the context operations, the records and the failure branches. Its \defterm{bounded
+six-wire realization} releases six logical ports in order: outer capture \(B\), its capture-success
+flag \(\mathrm{flagB}\), formation system \(F\), diary \(D\), inner capture \(A\), and its flag
+\(\mathrm{flagA}\). It uses one formation qubit, at most one fresh ancilla, and words of length at most
+sixteen; the \(1+1\) mixed source of Appendix~\ref{sec:s06-realizations} implements these ports
+physically (Appendix~\ref{app:j}). The \defterm{original four-qubit source} of
+Section~\ref{sec:s06-shared} and Appendix~\ref{sec:s06-order} is a separate carrier, with wires
+\(C,D,B,A\).
+
+The four-dimensional history gives a firewall readout of its own, a completed early Bell test on
+field data captured on the two sides of the marginal surface (Section~\ref{sec:s04-bell}), where
+operation order also matters. Each Bell score belongs to its own test and carrier, and numbers across
+carriers are compared only where stated explicitly—such as the two tests on one model in
+Section~\ref{sec:s06-shared} and the fixed JT member of Appendix~\ref{sec:s06-realizations}.
+
+Section~\ref{sec:s06-shared} below presents the body's main firewall test, the sharp \(5/8\)
+flagged-output overlap bound and its weaker-test control. Complementary AMPS-type tests live in Appendix~\ref{app:o}, indexed in Table~\ref{tab:s06-further}
+alongside the six interior-map surrogate problems in Table~\ref{tab:surrogates}. They cover
+chronological partner-first records (Appendix~\ref{sec:s06-order}), the three-edge Čech and positivity
+obstructions (Appendix~\ref{sec:s06-cech}), Bell-sum bounds (Appendix~\ref{sec:s06-kkr}), passive
+records, collisions of a non-isometric interior map, terminal-field decoding, and three further
+physical carriers.
+
+% --- U6.3: the shared-qubit test, the weaker-test control and the 3/2 sum bound. Rows: C-22.
+
+
+\subsection{The shared-qubit test}\label{sec:s06-shared}
+
+AMPS asks whether the late mode \(B\) can be maximally entangled both with a partner in the hole and
+with a partner in the early radiation. The \defterm{shared-qubit test} poses a finite version on the
+original four-qubit preparation (wires \(C,D,B,A\), separate from the five-qubit circuit;
+Figure~\ref{fig:sharedqubit} and Appendix~\ref{sec:s06-order}). At cut~2, \(C\) and \(D\) are out in
+the radiation while \(B\) and \(A\) remain in the hole; the bare Bell test acts on the maximally mixed
+pair \(AB\). The exterior partner \(\Cdec\) is decoded solely from the old radiation \(C,D\) (without
+wire \(\wire{L}\)), and the quantity scored is the Bell overlap on \(B\Cdec\) with the same physical
+\(B\).
+
+\begin{definition*}[Terms of Proposition~\ref{prop:sharedqubit}]\leavevmode
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \(E\) is the YES projector of the bare Bell test on \(AB\) and \(I_4\) is the identity on
+\(AB\). The unnormalized YES and NO output blocks are \(E/4\) and \((I_4-E)/4\), with probabilities
+\(1/4\) and \(3/4\).
+\item The \defterm{full flagged output} of the test is the pair of these blocks, fixing each outcome
+with its probability and resulting \(AB\) state.
+\item The diary input fixes the phase of the target Bell state on \(B\Cdec\); for a density \(\rho\)
+and target projector \(P_{\rm Bell}\), the Bell overlap is \(\operatorname{tr}(\rho P_{\rm Bell})\).
+\item A \defterm{completion} is any joint density on the outcome register and \(AB\Cdec\) whose two
+\(AB\) blocks, read by flag, are the specified ones.
+\item For robustness, \(\epsilon_{AB}\in[0,1]\) bounds the half-trace distance between a candidate's
+full flagged \(AB\) output and the specified one.
+\end{itemize}
+\end{definition*}
+
+\begin{proposition}[The shared-qubit test]\label{prop:sharedqubit}
+\leavevmode
+\begin{enumerate}
+\item[(i)] \textbf{Lean-core, with the outcome supports, masses and witness data.} With the same
+physical \(B\) and the original full flagged \(AB\) output, for either diary
+input, every completion has Bell overlap on \(B\Cdec\) at most \(5/8\), counting both flags.
+\item[(ii)] \textbf{Exact code, (ii)--(iii).} Among channels that do not
+depend on the input and match both flagged blocks for both
+inputs, the best worst-input overlap and the best average overlap under any fixed prior are both
+\(5/8\). One native channel reaches \(5/8\) on both inputs, each at its own target phase. The least half-trace distance between the resulting \(B\Cdec\) state and its diary-dependent Bell target is
+\(3/8\), and the same channel reaches it.
+\item[(iii)] If the full flagged \(AB\) output is matched only to within \(\epsilon_{AB}\), the overlap with the diary-dependent target on \(B\Cdec\) is at most \(5/8+\epsilon_{AB}+\sqrt{3\epsilon_{AB}}/2\),
+and the half-trace distance from it is at least \(3/8-\epsilon_{AB}-\sqrt{3\epsilon_{AB}}/2\).
+\item[(iv)] \textbf{Exact code.} If only the unflagged \(AB\) marginal and the flag frequencies are fixed, overlap one is
+possible; an independent flag on the original decoded state is a witness.
+\end{enumerate}
+\end{proposition}
+
+The bound in (i) comes from the blocks themselves. Each exact block forces its support. On the YES
+branch \(AB\) is a pure Bell state, so \(B\) factorizes from \(\Cdec\) with reduced state \(I/2\). Its
+overlap with the prescribed maximally entangled target on \(B\Cdec\) is then \(1/4\), and the YES
+block contributes \(1/16\) and the NO block at most \(9/16\), and the native channel of (ii) achieves
+both. Because one channel is optimal at each input's own phase, the worst-input and fixed-prior optima
+coincide, and under tolerance \(\epsilon_{AB}\) part~(iii) gives the robust margins
+\begin{equation}
+\operatorname{tr}(\rho P_{\rm Bell})\ \le\ \frac58+\epsilon_{AB}+\frac{\sqrt{3\epsilon_{AB}}}{2},
+\qquad
+\frac12\bigl\lVert\rho_{B\Cdec}-P_{\rm Bell}\bigr\rVert_1\ \ge\ \frac38-\epsilon_{AB}-\frac{\sqrt{3\epsilon_{AB}}}{2}.
+\end{equation}
+
+Part (iv) is the \defterm{weaker-test control}, showing what the hypothesis of (i) does: fixing both
+full flagged blocks caps the overlap at \(5/8\), whereas fixing only the unflagged state and outcome
+frequencies allows overlap one. These are two different tests on one model, not a loophole in AMPS or
+a general monogamy bound (elementary monogamy is Proposition~\ref{prop:cech}(ii),
+Appendix~\ref{sec:s06-cech}). The five-qubit circuit has its own \(5/8\) result
+(Section~\ref{sec:s02}), using the same inequality on its own flagged blocks, while
+Appendix~\ref{sec:s06-kkr} separately bounds sums of two Bell overlaps without a joint instrument.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.78\linewidth]{figures/fig6_sharedqubit.pdf}
+\caption{\textbf{Fixing both flagged \(AB\) blocks caps the \(B\Cdec\) Bell overlap at \(5/8\);
+weaker constraints allow 1.} (a) Cut~2 of the four-qubit source: the bare \(AB\) Bell test produces
+unnormalized blocks \(E/4\) (YES, probability \(1/4\)) and \((I_4-E)/4\) (NO, probability \(3/4\)).
+(b) Fixing both blocks caps the summed overlap on \(B\Cdec\) at \(5/8\) (attained by one native
+channel); fixing only the unflagged marginal and frequencies permits overlap~1. Grades: upper bound
+and supports Lean-core; attainment and overlap-1 witness exact code.}
+\label{fig:sharedqubit}
+\end{figure}
+
+Every result in this section and its Appendix~\ref{app:o} companions holds only on its stated carrier
+and neither proves nor refutes a firewall for a black hole (Section~\ref{sec:s11}). Appendix~\ref{app:e}
+gives the finite proofs for Proposition~\ref{prop:sharedqubit} and its Appendix~\ref{app:o} companions
+(with the continuum steps for the complete terminal outgoing field supplied in the proof supplement),
+while Appendix~\ref{app:j-1} outlines the three physical realizations of Appendix~\ref{sec:s06-realizations}.
+
+\paragraph*{Where this section leads.}
+Section~\ref{sec:s10} turns to the endpoint of the history and to the singularity.

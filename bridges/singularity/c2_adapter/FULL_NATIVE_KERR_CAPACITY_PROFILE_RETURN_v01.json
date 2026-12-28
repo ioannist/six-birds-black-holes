@@ -1,0 +1,98 @@
+{
+  "after": "Explicit geometric infall-extension completes the same three-context cover to all Attached points. Every native point/open neighborhood admits an earned local window; full regular boundary-query profiles converge in the same real product topology/native volume-squared units. Exact restriction recovers each old positive-sector context.",
+  "artifacts_sha256": {
+    "bridges/singularity/c2_adapter/KERR_NATIVE_CAPACITY_PROFILE_RETURN_v01.json": "6d3b30b834eef843ffa6db869036e14ad9432354af2ca55b10190c815c8236ce",
+    "lean/SixBirdsBH/Singularity/C2/FullKerrCapacity.lean": "5e57b71fe63c4dede3d6e0623eab9cd0fbe9431fc9cb0af24f156736290d9b10",
+    "lean/SixBirdsBH/Theory.lean": "02ac83093e57315db7608bb9eaf97fb4c0606ae8eb245130a9f5b448ba85bbcb",
+    "lean/vendor/c2_kerr_capacity_manifest.json": "1f1dbd1b49c053374fb130a5a04434b3883b125c693a3a0bf2846d25e3fd27d0",
+    "review/execution/P7_C2_FULL_KERR_CAPACITY_20261110_v01/AXIOM_CHECK_a1.log": "0d5c7ea472ce24ab4ebb2648e786a3eb40cfa7a37e43427e62c051776537a644",
+    "review/execution/P7_C2_FULL_KERR_CAPACITY_20261110_v01/FullKerrAxioms.lean": "eb9e4bf7b3410072bc50a4797d6075a62148e1b153ac8fb7fb5f0b1bf0aff337",
+    "review/execution/P7_C2_FULL_KERR_CAPACITY_20261110_v01/SOURCE_AND_AXIOM_CHECK_a1.json": "1c8dde2deec025e50e78ff351c7663514bb70171b03d509ec0021ce93f241c3c",
+    "review/execution/P7_C2_FULL_KERR_CAPACITY_20261110_v01/UMBRELLA_JOIN.json": "ececf8fed6e74c76bf0f4a1c968cea6b0544dce5b86ff86439040f8cd94d7f59",
+    "review/work/P7_C2/FullKerrCapacityReturn_20261110_v01.md": "ff6deda4011e129b1161c75df4a26ff44e881b84e1d4ba12536899087ded9ff5"
+  },
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 53517,
+    "roots": 89
+  },
+  "before": "Paid stationary rotating-Kerr native contexts and profile covered only positive radius; the actual native target also has regular negative radius, zero radius off ring, both corner families and all integer/sphere points.",
+  "controls": [
+    "Each new context restricted to old positive-radius sector equals the old context; independent choice coherence is not assumed.",
+    "Every original EF branch admits all negative radii and regular r=0 off-ring points; north zero is a concrete witness.",
+    "The excised equatorial ring is not inserted.",
+    "Both whole root-corner families/all integer labels/all angles are admitted.",
+    "All regular boundary queries in every earned window are included, with choices fixed before n.",
+    "Stationary flow preserves full ext/infall and transports the actual receiver cutoff."
+  ],
+  "current_umbrella_join": {
+    "path": "review/execution/P7_C2_FULL_KERR_CAPACITY_20261110_v01/UMBRELLA_JOIN.json",
+    "sha256": "ececf8fed6e74c76bf0f4a1c968cea6b0544dce5b86ff86439040f8cd94d7f59"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "actual_full_native_carrier_cover_and_capacity_applicability_gain_with_classical_global_recognition_still_unpaid",
+  "independent_acceptance_review": false,
+  "literature_novelty": "Not claimed; existing independent all-point law now applied to the actual full native context family.",
+  "new_import_modules_compiled": 0,
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 20,
+  "not_proved": [
+    "Native global classical-Carter identity, actual chosen-end event horizon/Cauchy development or analytic maximality from this cover alone.",
+    "A single global causal-order reconstruction or macroscopic/uniform capacity minimum.",
+    "Genuine evaporation, physical Hawking/quantum/observer-resource matching, C4 normalization or broad physical replica atoms."
+  ],
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "proof": {
+    "path": "review/work/P7_C2/FullKerrCapacityReturn_20261110_v01.md",
+    "sha256": "ff6deda4011e129b1161c75df4a26ff44e881b84e1d4ba12536899087ded9ff5"
+  },
+  "public_theorem_names": [
+    "context_open",
+    "exact_full_cover",
+    "every_point_covered",
+    "old_context_subset",
+    "positive_context_restriction",
+    "original_site_cover",
+    "all_bifurcation_spheres_in_infall",
+    "negative_radius_admitted",
+    "off_ring_zero_admitted",
+    "north_zero_admitted",
+    "request_window_exists",
+    "request_window_geometry",
+    "windows_cofinal",
+    "every_point_windows_cofinal",
+    "every_boundary_query_admitted",
+    "native_capacity_profile_tendsto",
+    "exterior_stationary",
+    "infall_stationary",
+    "receiver_clock_transport",
+    "full_stationary_capacity_return"
+  ],
+  "recorded_utc": "2026-11-10T13:28:44.263015+00:00",
+  "review": "Author and root focused mathematical self-review of changed full-native applicability; first source/axiom check passes without repair. Accepted parent proofs/reviews carry. No independent whole-C2 acceptance.",
+  "schema": "bh-full-native-kerr-capacity-profile-return-v1",
+  "scope": "Every positive mass/nonzero subextremal spin, entire actual Attached carrier, ordinary product topology of all frozen local-window regular source/sink queries. Full infall-extension is a declared geometric completion context, not a claim one infaller physically visits every point. All-stage Finset.univ cover is for each original local base SiteIndex; no global causal partial order or unbounded-context minimum is inferred.",
+  "six_birds_return": {
+    "actual_return": "full_stationary_capacity_return; native_capacity_profile_tendsto; every_point_windows_cofinal; positive_context_restriction.",
+    "constructed_applicability": "Same raw Source/mass/spin/observer; ext/rad unchanged, new geometric infall sublevel r<infallRadius. Exact full cover, original base-site cover, explicit signed-radius membership, all-point requests/windows and all Region boundary queries.",
+    "currency": "Identical native volume, original local base sampling labels, zero weights, whole cell weights and whole chosen paths; no fitted area/entropy/quantum budget.",
+    "independent_laws": "Accepted all_point_local_temporal_cover for EVERY Attached point, plus original_full_continuum_minimum_basis on each earned actual local base. Neither requires radius positivity.",
+    "target": "Original full-native rotating-Kerr causal-context/profile applicability, including actual points omitted by the earlier positive-radius cover."
+  },
+  "source": {
+    "path": "lean/SixBirdsBH/Singularity/C2/FullKerrCapacity.lean",
+    "sha256": "5e57b71fe63c4dede3d6e0623eab9cd0fbe9431fc9cb0af24f156736290d9b10"
+  },
+  "source_and_axioms": {
+    "path": "review/execution/P7_C2_FULL_KERR_CAPACITY_20261110_v01/SOURCE_AND_AXIOM_CHECK_a1.json",
+    "sha256": "1c8dde2deec025e50e78ff351c7663514bb70171b03d509ec0021ce93f241c3c"
+  },
+  "status": "kernel_checked_full_native_Attached_cover_and_cofinal_capacity_profile"
+}

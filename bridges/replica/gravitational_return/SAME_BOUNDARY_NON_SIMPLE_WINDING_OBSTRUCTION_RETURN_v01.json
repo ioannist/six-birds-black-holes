@@ -1,0 +1,119 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/REGULATED_JOINT_EMPTY_AND_PRIMARY_RETURN_v01.json": "451a6cd54430e5343e1f1eb9339deba74ebbd850bc45327dafabb50bc6082ea1",
+    "bridges/replica/gravitational_return/REGULATED_MATTER_CYLINDER_TARGET_AND_UV_OBSTRUCTION_RETURN_v01.json": "89f901752cce6f9b13ee5fdcc063b9b9922365668a303214ddc8d31febe5b7ba",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "review/P6_REPLICA_REGULATED_JOINT_EMPTY_AND_PRIMARY_REVIEW_v01.md": "bcf404945924666b3e8a3cbaabac6d4274c08d25d8e4c0f19c8d5dc8482cac8d",
+    "review/work/P6_REPLICA/source_selection_complete_one_primary_target_v01.md": "1ab947730c596a560b09d664f33836f6eed7ab2389e7329c959629931403bf9c",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d"
+  },
+  "accepted_results": {
+    "absolute_packet_simple_cut": "psi_u(ell)=2K_(2iu)(2exp(-ell/2)) has exact Mellin Gamma2 leg normalization. Liouville positivity, psi0 heat domination, KL unitarity/continuity and int psi0 W_t=1 justify absolute heat-packet Macdonald exchange. The normalized radial change has coefficient TWO dr/r. Each simple image n=0 or n=-1 gives exactly ONE source cosine face; no illegal individual-eigenmode exchange or extra factor2.",
+    "actual_source_profile": "DIRECT integration by parts in the ACCEPTED actual mixed R-J-cap response gives T_N_source(b)=1/(pi Cepsilon\u00b2) int cos(bu)[exp(-S E(u)) int rho(v)Gamma2(u,v)exp(-T E(v))dv + S/T swap]du. Its actual HH profile is T_Q_source=T_N_source/Z_beta - N T_beta/Z_beta\u00b2=2a_Q(b)/b. No broader Q,Q theorem is consumed.",
+    "all_b_residual_bill": "For fixed positive gaps/b0, delta_Q(b)<=A_Q b exp(-3b/2) on b>=b0. The explicit weighted L2 bill is <=Zsc(b0) A_Q\u00b2 exp(-3b0)[b0\u00b3/3+b0\u00b2/3+2b0/9+2/27]. It and the original positive trumpet bounds pay the entire mixed-gap integral, not a finite image sample.",
+    "complete_same_side_images": "The chosen limiting-model same-boundary propagator includes sum_(n in Z)csch^4((d+nb)/2), 0<d<b. The source contains precisely its TWO simple classes n=0,-1. All other images define a strictly positive remainder M_b with its original external legs and nu_b.",
+    "exact_limiting_sewing_normalization": "Yang normalized limiting kernel, invariant endpoint measure, g_u=2exp(Z1-Z2)K_(2u) and ONE global JKMS FP factor prove mu=(1/2)exp(w)dtaudw and nu_b=sinh(b/2)/2. Proper arcs are (beta+2epsilon)/(4Phi) and 2epsilon/(4Phi). Named limiting JT/Schwarzian model identification is explicit; no one-mark normalization fit or coincident Delta4 surrogate.",
+    "limited_four_mark_support": "Only the radial/positive-gap/measure interface from the four-mark supporting note is accepted here. Geometry-only two-boundary gluing uses b db; the cross-Wick feature Gram has its own integrated twist and no extra b. Broader Q,Q or full four-cross target acceptance is deliberately deferred.",
+    "optional_charge_regulator_obstruction": "For EACH finite auxiliary charge Q, using LIMITING Delta2 legs in the finite-Q radial trace gives an infinite result: positivity plus dilation yield a positive constant on large-radial shells, whose weighted mass grows at least c_Q R\u00b2. This rules out that naive interchange, not the chosen normalized limiting model or every physical finite-Q vertex prescription.",
+    "scoped_orientation_correction": "The frozen sewing note is consumed WITH its local orientation erratum: first kernel argument final, forward generator has -z partial_x and the displayed SDE backward generator has +z partial_x. The mu-adjoint integration-by-parts verifies this. All limiting g/measure/nu/profile/gap statements carry unchanged.",
+    "strict_full_target_gap": "T_N_gravity=T_N_source+M_b/Cepsilon\u00b2 and T_Q_gravity=T_Q_source+delta_Q(b), delta_Q=M_b/(Cepsilon\u00b2 Z_beta)>0. The identical HH subtraction cancels in this difference. Thus the CURRENT source actual physical mixed covariance misses Delta= int_b0^infty b db Zsc(b)delta_Q(b)T_gamma(b)>0 for EVERY beta,epsilon,gamma,Phi,b0>0.",
+    "what_is_decided": "The current chosen joint source cannot be identified with the COMPLETE all-winding JT mixed amplitude even though its EMPTY and one-primary targets match. Its accepted K_cut^W covariance theorem remains correct for the defined simple contribution. The FULL identification is refuted for this source, not merely assumed unpaid."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T08:06:43.578304+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_SAME_BOUNDARY_WINDING_OBSTRUCTION_REVIEW_v01.md": "230e6587ae471a0344c95d270c1fa3e376c48871c2ebc6eaec13671789139860",
+    "review/execution/P6_SAME_BOUNDARY_WINDING_OBSTRUCTION_ACCEPTANCE_INPUT_20261107_v01.json": "d02076b45cb77b82972bf40632cba30d54d4dd1db5286d7c39395457b953b143",
+    "review/execution/P6_SAME_BOUNDARY_WINDING_OBSTRUCTION_ACCEPTANCE_INPUT_20261107_v02.json": "4e9cffc1c5f14be177092bec9e65c1ab982fee8380909d42d1ed0fa3f1e99d9c",
+    "review/work/P6_REPLICA/source_selection_same_boundary_two_primary_trumpet_comparison_v01.md": "888905cc9d390a9381363a27e4c89da5f36920faa40a69af4351e89466005689",
+    "review/work/P6_REPLICA/source_selection_same_boundary_winding_controls_v01.json": "8e33b61023b655d52d4e7234a539d63078b7e18ae2ef13d15f8d81de0da82d13",
+    "review/work/P6_REPLICA/source_selection_same_boundary_winding_controls_v01.py": "9cb9ce477ef8a043a408923702767e3cca61e64c2cc4a61a9c298d2da78564d6",
+    "review/work/P6_REPLICA/source_selection_two_B_source_trumpet_profile_v01.md": "6aa35f66ad28d69ae2a313fb3f98437bb5add4d2154a9ef92b670bfb9d7755fb",
+    "review/work/P6_REPLICA/source_selection_two_mark_sewing_kitaev_suh_primary_excerpt_v01.txt": "3287625f3211e293b7170341fb5dc540122a5fe8eb1fabdf95b9a1bffeaf8be9",
+    "review/work/P6_REPLICA/source_selection_two_mark_sewing_orientation_erratum_v01.md": "c96b61bd96f5dac7fa62c935409becb7da89931b42ed3d9bc290cb698f508d0f",
+    "review/work/P6_REPLICA/source_selection_two_mark_sewing_return_v01.md": "0d46369428e271596671af9b9aa3139019d91139166dbdd18f2af3d79c1c3ea9",
+    "review/work/P6_REPLICA/source_selection_two_mark_sewing_yang_primary_v01.txt": "e7e86c6c1fa5e76a1308641cf0012d933a238f4a61ccfc54f61ff43a4163a7e4",
+    "review/work/P6_REPLICA/source_selection_two_primary_per_boundary_target_v01.md": "7e6c6f28b2f800301fe4bba7e8406ae4042f813f106524d2653f1e8bfe9b89fa"
+  },
+  "before_after": {
+    "after": "Exact normalized simple-geodesic identification and an all-image positive remainder prove a strict finite physical mixed mismatch for this chosen source. The exact sector and universal target for the necessary repair are now fixed.",
+    "before": "The current positive source matched complete regulated EMPTY/one-primary amplitudes, while physical identification of its defined mixed density-cut return was unresolved."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "3 independent Mellin/Bessel Gamma2 legs,3 spectral-cos vs positive Gaussian heat faces with tails,12 strict non-simple image sums/bounds,3 EXACT gauge/half-measure semigroup compositions",
+      "execution": "eb6e68",
+      "exit_code": 0,
+      "negative_controls": [
+        "extra factor2",
+        "omitting half endpoint measure",
+        "omitting all non-simple images"
+      ],
+      "session": 49576,
+      "status": "PASS",
+      "terminal_execution": "d2eada"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Strategy-changing SAME-source physical mixed-amplitude exclusion with an exact positive missing-winding repair target. No generic norm asset or completed original physical atom.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "bounded_local_corrections": 1,
+    "correction": "Section2 forward/backward kernel orientation only; completed substantive checks carried",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_SAME_BOUNDARY_WINDING_OBSTRUCTION_REVIEW_v01.md",
+    "reasoning": "high",
+    "sha256": "230e6587ae471a0344c95d270c1fa3e376c48871c2ebc6eaec13671789139860",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "limited_supporting_scope": {
+    "review/work/P6_REPLICA/source_selection_two_primary_per_boundary_target_v01.md": "Review ONLY its radial/heat bound and precise positive-gap/measure interface used by the comparison. Do not broadly accept/review its unrelated four-cross Wick/Fourier amplitude or seek a full four-point closure."
+  },
+  "model_imports": {
+    "chosen_target": "Normalized limiting Schwarzian/JT boundary-particle model identified in exact Yang5.34-44,6.72-74 and JKMS AppendixE/footnote81. This is not a proved astrophysical or original-source identification.",
+    "primary_workflow": "Paperclip FIRST; exact returned Yang and Kitaev-Suh texts cached/pinned, no fallback/reviewer refetch. Text pins are explicitly not PDF-version hashes."
+  },
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "next_construction": "Construct an ACTUAL before-input coupled offdiagonal B repair for the EXACT missing non-simple winding sector, using the frozen universal spectral kernel mathcal M_b and the SAME exact-centered/clipped old scalar modes. Retain the accepted complete EMPTY and one-primary targets, all native leading laws, original a_lambda/Bcal/Cepsilon/Phi/HH scales and mixed-variance bills; derive rather than fit the lambda/Bcal coefficient. Prove the extra actual mixed covariance returns the accepted positive winding gap for ALL prescribed temperatures. No new source is yet accepted. Keep broad Q,Q/four-cross acceptance deferred until needed; do not require an optional auxiliary-charge regulator comparison or claim physical source selection. Full mixed/all-genus/Einstein/formation/evaporation/observer/island/independence and external C2/C4 remain unfinished. No paper writing.",
+  "not_proved": [
+    "all possible sources excluded",
+    "full-gravity or astrophysical black-hole theory disproved",
+    "independent microscopic/physical source selection",
+    "physical regulator justification/removal",
+    "original physical atoms/finite-island rows/external C2C4 completed",
+    "any new original-row/Lean credit",
+    "Actual winding-coupled repaired B source (next live construction)",
+    "Full Q,Q/four-cross gravitational target and matching",
+    "Native/physical independently supported source exposure or selection"
+  ],
+  "novelty": "No literature novelty claim; exact current-source comparison and scoped obstruction are recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; CURRENT chosen source refuted for full all-winding mixed amplitude, exact repair sector fixed",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-current-source-non-simple-winding-obstruction-return-v1",
+  "scope": "Exact chosen-limiting-Schwarzian two-mark normalization, actual accepted-source two-face profile, rigorous heat-packet/simple-geodesic identification and STRICT positive finite ALL-winding mixed-Q/thermal gap. This decides full JT recognition of the CURRENT source; no new field or universal no-go.",
+  "status": "accepted_component"
+}

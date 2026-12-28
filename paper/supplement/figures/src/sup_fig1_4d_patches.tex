@@ -1,0 +1,110 @@
+% Proof Supplement Figure 1: 4D history regions and ten-patch cover (P1)-(P10).
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,patterns}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[
+  ax/.style={-{Stealth[length=6pt]},thick},
+  dashline/.style={dashed,black!75,semithick},
+  patch/.style={draw=black!85,rounded corners=2pt,inner sep=2.2pt,fill=white,font=\scriptsize\bfseries},
+  lbl/.style={font=\scriptsize,align=left}
+]
+% Axes (schematic (r,t) plane, not to scale)
+\draw[ax] (0,0) -- (12.6,0) node[right] {\(r\) (not to scale)};
+\draw[ax] (0,0) -- (0,8.3) node[above] {\(t\)};
+
+% Radial tick guides
+\foreach \x/\lab in {1.6/{\(R_{\rm sp}\)}, 2.8/{\(\Lambda R_{\rm sp}\)}, 4.3/{\(R_{\rm sh}\)}, 5.8/{\(b\)}, 7.3/{\(R_K\)}} {
+  \draw[dotted,black!38] (\x,0) -- (\x,7.6);
+  \draw (\x,0.08) -- (\x,-0.08) node[below,font=\scriptsize] {\lab};
+}
+\node[below,font=\scriptsize] at (0,-0.08) {\(0\)};
+\node[below,font=\scriptsize] at (11.8,-0.08) {\(r\to\infty\)};
+
+% Time markers on left axis (S_off sits strictly below u = u_d on r >= b: T_off < u_d + x_+(b) <= u_d + x_+(r)!)
+\foreach \y/\lab in {2.10/{\(v_0\)}, 4.05/{\(t_{\rm guard}\)}, 4.70/{\(S_{\rm off}\)}, 5.55/{\(t_{\rm int}\)}} {
+  \draw (0.08,\y) -- (-0.08,\y) node[left,font=\scriptsize] {\lab};
+}
+
+% Static past seed below Sigma_b: flat inside static core, sloping DOWNWARD (t = -r + O(r^alpha + log r) -> -infty)
+\fill[black!5] (0,0) -- (12.1,0) -- (12.1,0.52) .. controls (8.5,1.02) and (5.0,1.72) .. (2.6,2.10) -- (0,2.10) -- cycle;
+\draw[very thick,black] (0,2.10) -- (2.6,2.10) .. controls (5.0,1.72) and (8.5,1.02) .. (12.1,0.52);
+\node[lbl,fill=white,inner sep=1.2pt,rotate=-9] at (8.7,0.70) {\(\Sigma_b\): \(t=-r+O(r^\alpha+\log r)\to-\infty\)};
+
+% Incoming formation pulse H(v) (fixed advanced time v: slopes DOWNWARD to the right, clearly right of P2)
+\draw[semithick,black!80,densely dotted] (2.65,2.55) -- (6.05,1.68);
+\node[font=\tiny,rotate=-14,fill=white,inner sep=0.8pt] at (4.55,2.30) {incoming pulse \(H(v)\) (\(v\approx\text{const}\))};
+
+% Smooth join hypersurface y=2 (t_{y=2} = -r + O(r^alpha + log r) -> -infty, strictly above Sigma_b)
+\draw[very thick,dash dot,black] (2.8,3.48) .. controls (5.6,2.85) and (8.8,2.12) .. (12.1,1.48);
+\node[lbl,rotate=-11,fill=white,inner sep=1pt] at (9.25,2.40) {\(y=2\) (advanced / retarded join, \(t\to-\infty\))};
+
+% Quiet hull H_ax (near r=0 below t_guard)
+\fill[black!10] (0,2.24) rectangle (1.38,3.96);
+\draw[thick,dashed,black!85] (0,2.24) -- (1.38,2.24) -- (1.38,3.96) -- (0,3.96);
+\node[font=\tiny\bfseries,fill=white,inner sep=0.6pt,anchor=north east] at (1.30,3.86) {\(H_{\rm ax}\)};
+% E_Pl detached from r=0 (optical shell excludes axis!)
+\fill[black!30] (0.30,3.16) rectangle (1.04,3.68);
+\draw[thick] (0.30,3.16) rectangle (1.04,3.68);
+\node[font=\tiny\bfseries] at (0.67,3.42) {\(E_{\rm Pl}\)};
+% E_tr flush against r=0 (closed ball \overline{B_{r_0}} includes axis!)
+\fill[pattern=north east lines,pattern color=black!65] (0,2.38) rectangle (0.98,2.92);
+\draw[thick] (0,2.38) rectangle (0.98,2.92);
+\node[fill=white,inner sep=0.8pt,font=\tiny\bfseries] at (0.49,2.65) {\(E_{\rm tr}\)};
+
+% Horizontal core transitions (inside r < R_K) and terminal field-off slice S_off (STRICTLY BELOW u = u_d on r >= b!)
+\draw[dashline] (0,4.05) -- (7.3,4.05);
+\draw[thick,black!85] (0,4.70) -- (12.1,4.70);
+\node[lbl,fill=white,inner sep=1pt] at (9.65,4.96) {\(S_{\rm off}=\{t=T_{\rm off}\}\) (below \(u=u_d\) on \(r\ge b\))};
+\draw[dashline] (0,5.55) -- (7.3,5.55);
+
+% Late exterior onset u = u_d (t = u_d + x_+(r) -> +infty, STRICTLY ABOVE S_off on r >= b!)
+% Positive-width overlap strip u_d < u < u_d + delta_u between P10 (u < u_d + delta_u) and P7-P9 (u > u_d)
+\fill[black!12] (5.8,5.08) .. controls (7.8,5.64) and (9.7,6.44) .. (11.6,7.55)
+  -- (10.62,7.55) .. controls (9.02,6.60) and (7.25,5.96) .. (5.8,5.58) -- cycle;
+\draw[very thick,dashed,black] (5.8,5.08) .. controls (7.8,5.64) and (9.7,6.44) .. (11.6,7.55);
+\draw[semithick,dotted,black] (5.8,5.58) .. controls (7.25,5.96) and (9.02,6.60) .. (10.62,7.55);
+\node[lbl,rotate=28,fill=white,inner sep=0.8pt] at (10.50,6.28) {\(u=u_d\)};
+\node[font=\tiny,rotate=28,fill=white,inner sep=0.8pt] at (10.10,6.92) {\(u=u_d+\delta_u\) (overlap)};
+
+% Late exterior sub-region boundaries r ~ t^{gamma_grow} and r ~ A_0 T inside u > u_d
+\draw[semithick,dotted,black] (6.40,5.32) -- (7.05,7.55);
+\draw[semithick,dotted,black] (7.40,5.65) -- (8.55,7.55);
+\node[font=\tiny,rotate=73,fill=white,inner sep=0.5pt] at (6.48,6.52) {\(r\sim t^{\gamma_{\rm grow}}\)};
+\node[font=\tiny,rotate=58,fill=white,inner sep=0.5pt] at (7.68,6.62) {\(r\sim A_0 T\)};
+
+% Patch badges P1-P10
+\node[patch] (p1) at (2.05,3.42) {P1};
+\draw[-{Stealth[length=4pt]},semithick] (p1.west) -- (1.07,3.42);
+\node[patch] (p2) at (2.05,2.65) {P2};
+\draw[-{Stealth[length=4pt]},semithick] (p2.west) -- (1.01,2.65);
+\node[patch] (p3) at (0.68,4.44) {P3};
+\draw[-{Stealth[length=4pt]},semithick] (p3.south) -- (0.68,3.99);
+
+\node[patch] (p4) at (4.35,3.70) {P4};
+\node[font=\tiny,fill=white,inner sep=1.0pt,anchor=west] at (4.72,3.70) {\(U_{3,\rm adv},\,U_{3,\rm form},\,U_{3,\rm old}\)};
+
+\node[patch] (p5) at (3.55,5.18) {P5};
+\node[font=\tiny,fill=white,inner sep=0.8pt] at (3.55,4.28) {post-guard \& Stage 6 join};
+
+\node[patch] (p6) at (3.55,6.85) {P6};
+\node[font=\tiny,fill=white,inner sep=0.8pt] at (3.55,6.35) {late core, floor \(c\,q(u)\)};
+
+\node[patch] (p7) at (6.05,7.12) {P7};
+\node[patch] (p8) at (7.48,7.22) {P8};
+\node[patch] (p9) at (8.95,7.28) {P9};
+
+\node[patch] (p10) at (10.75,3.75) {P10};
+\node[font=\tiny,fill=white,inner sep=0.8pt,align=center] at (10.75,3.18) {\(r>b,\ u<u_d+\delta_u\)\\pasted across \(y=2\)};
+
+% Key box at top
+\node[draw=black!65,rounded corners=2pt,fill=white,text=black,font=\scriptsize,align=left,anchor=north west] at (0.25,8.22) {
+  \textbf{Ten-patch cover:} P1--P3 in \(H_{\rm ax}\) (\(E_{\rm tr}\) hits \(r=0\), \(E_{\rm Pl}\) excludes it); P4--P6 tube \(r<R_K\); P7--P9 (\(u>u_d\)) overlap P10 (\(u<u_d+\delta_u\)).
+};
+\end{tikzpicture}
+\end{document}

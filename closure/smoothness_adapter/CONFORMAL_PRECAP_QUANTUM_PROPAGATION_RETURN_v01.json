@@ -1,0 +1,70 @@
+{
+  "schema": "bh-conformal-precap-quantum-propagation-return-v1",
+  "id": "ORIGINAL_GEOMETRY_CONFORMAL_PRECAP_TEST_SECTOR_QUANTUM_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_SAME_INCOMING_DATA_ACTUAL_PRECAP_GEOMETRY_GRADE",
+  "accepted_utc": "2026-11-13T18:07:03.845745+00:00",
+  "parent_obligation": "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION",
+  "parent_full_obligation_complete": false,
+  "statement": "On compact reflected-core characteristic rectangles of the ACTUAL original solution before its FIRST mass cap, corrected xi=1/6 l=0 scalar propagation relative to the SAME incoming characteristic data has finite quantum rms O(eta^(1/4)log^(3/2)(1/eta)). The stated raw-covariance and complete gapless-pointer/field/arbitrary-reference halftrace returns follow. Input data may be the actual original CFT graph class; this does NOT identify the physical prepared4D formation data with it.",
+  "quantifiers": "Fix original physical resources/IDs and gamma>0 before eta. D=[p0,p1]x[v0,v1] lies in actual regular pre-first-cap free reflected core, 0<=p0<p1<v0<v1<=Vcap<H0. Uniform L1 bounds and, for covariance, original free second-moment bounds are required of the finite tests; fixed-shape scale-adapted derivative-current tests satisfy them. OriginalAB outer profiles are not presumed to be these tests.",
+  "actual_geometry_gain": "Conformal coupling cancels the leading MINIMAL4D radial potential. Actual whole-y measure and first-cap mass/time earn kappa_cap=int|q|<=Mstar Vcap[384L^4+512(alpha/C)L^2]->0. New native U/f transport and axis factor4B earn uniform h upper and Qcap<=C_Q eta^(-5/4), without future norm or mass/B/radius monotonicity.",
+  "quantum_gain": "Adjoint Volterra gives compact bounded zero-mean chiral marginal; exact L1/L-infinity logarithmic Segal estimate handles vacuum UV/IR distributions. Actual A8 graph yields rms e_F<=4sqrt(hbar S8)||F||1*kappa/(1-kappa)*sqrt[1+log(1+ell^2 Qcap/kappa)]. Correct relative U0*Uq has only a global scalar BCH phase; complete output halftrace<=|g_c|e_F/2.",
+  "state_construction": "Real local retarded potential evolution preserves KG symplectic form and defines a lawful local same-data state. Same actual unfiltered geometry per input; no autonomous quantum-gravity channel or future vacuum selection.",
+  "geometric_lift_scope": "Direct spherical-lift Weyl²=12U_conf,0² and core6<=R4/R2<=25/4 where defined are geometric identities. They do not prove4D Einstein/source/state recognition.",
+  "new_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/early_4d_state_propagation_20261113/ActualConformalCoreQuantumSmearingReturn_v01.md",
+      "sha256": "ee331056227e7f0c1bbaddddaf5ae33d7d21f008a372359c9d058fdc0ebb21d9"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/early_4d_state_propagation_20261113/ConformalRadialShellPropagationAndActualStateGap_v01.md",
+      "sha256": "1ee3937aa99ab252438396ba4e2b3aea23aaeea05f10ac516e267dfbf80875af"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/early_4d_state_propagation_20261113/ActualPreCapPotentialSupremumReturn_v01.md",
+      "sha256": "3950d89c4ea4224de8f291493caaa311af8d602db918668ba51fd64a7bb94a05"
+    }
+  ],
+  "independent_acceptance": {
+    "path": "review/P9_CONFORMAL_PRECAP_QUANTUM_PROPAGATION_ACCEPTANCE_20261113_v01.md",
+    "sha256": "645e6b9c74355edd5b2e58f1dc35e3ba1a9f9d41766c8ff06e8b4509ca0f9c7f"
+  },
+  "accepted_evidence_reused": [
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_RADIAL_CURVATURE_EVENT_RETURN_v01.json",
+      "sha256": "22454560fded16644ce609b4347a17267d429ab8e1bd1690db04dcbc7749a851"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_RADIAL_POST_THRESHOLD_CONTINUATION_v01.json",
+      "sha256": "4fca8c3717b98bcb4c7d005bfbbcbcc735411b9ff368136155fe40e74c7424cf"
+    },
+    {
+      "path": "closure/smoothness_adapter/INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "24ca7b0d5b34fb9aec30496c09b52cf502bb61943ce97d32f05be42003495248"
+    }
+  ],
+  "root_transverse_comparison_law": {
+    "status": "ROOT_CHECKED_INDEPENDENT_FLAT_LAW_ONLY; FROZEN_UNTIL_ACTUAL_STATE_APPLICATION",
+    "artifact": {
+      "path": "review/work/P9_SMOOTHNESS/actual_4d_early_return_20261113/FiniteTransverseCurrentCovarianceLaw_v01.md",
+      "sha256": "5614806dad6d7a4be6879f021e4e656be83e31fe2bc90af5ad8c701a2772808a"
+    },
+    "scope": "Exact finite flat4D outgoing current CCR, positive transverse covariance increment O(delta/sigma), finite Gaussian/noise-channel and energy prices. No actual prepared/collapse-state or causal apparatus return inferred; no separate independent review."
+  },
+  "checks": "New exact radial/scalar curvature identities, ratio constant, transverse Fourier weight and logarithmic monotonicity formula checked symbolically; whole-y integrals/native transport/log UV-IR/state/pointer arguments are analytic. No old model/build/suite repeated.",
+  "not_claimed": [
+    "Matched actual static prepared4D/all-angular/material formation state",
+    "Original finite A/B acquisition or proper-clock/Bell tolerance",
+    "Full-pause/late/global propagation",
+    "4D Einstein solution or full-stress recognition",
+    "Full original physical duty or original85 closure"
+  ],
+  "mechanization": "Written analytic theorem plus exact algebra controls and ONE independent new-theorem acceptance; no new Lean export.",
+  "next_action": "STOP further potential, smearing, flat-profile or static-regularity refinements: the same-data quantum propagation return is accepted, but actual4D source/initial-state applicability is unpaid. Construct ONE matched EARLY4D initial-data/field realizer returning the original source/Ref/finite-observable and actual material couplings, without claiming an arbitrary spherical lift solves4D Einstein. Check an exact physical carrier route before another perturbative estimate: Maxwell transverse harmonic1-form (TEM) sector on a warped annular guide may reduce to the SAME1plus1 conformal scalar independently of r(t,x); derive actual bulk action, physical/non-gauge symplectic state, boundary/wall/higher-mode sources and original current coupling together. Any such carrier is an EXPLICIT unaccepted4D realizer variant, not a silent replacement of the fixed scalar prepared source; named original scalar and global physical duties remain unpaid until their actual return exists. Exact mode algebra alone is enabling, not source recognition. Stop at a concrete original-source/finite-wall/state mismatch instead of a guide/device obligation ladder. No Fable or repeated accepted reviews.",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_physical_children": 1,
+  "new_models": 0,
+  "new_Fable_calls": 0,
+  "accepted_reviews_repeated": 0
+}

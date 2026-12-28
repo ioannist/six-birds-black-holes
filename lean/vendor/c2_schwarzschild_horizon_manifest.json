@@ -1,0 +1,215 @@
+{
+  "copied_utc": "2026-11-10T12:01:33.445809+00:00",
+  "files": [
+    {
+      "imports": [
+        "Mathlib",
+        "Lean.Util.CollectAxioms"
+      ],
+      "module": "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/AnalyticBorelVolume.lean",
+      "sha256": "b6ebb3c64254151ea6457df5bb6afcc13212c173c4b764f785d743dc56f3f703",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/AnalyticBorelVolume.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "Lean.Util.CollectAxioms",
+        "SixBirdsQGGR.Continuum.AnalyticBorelVolume"
+      ],
+      "module": "SixBirdsQGGR.Continuum.LorentzianTargets",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/LorentzianTargets.lean",
+      "sha256": "b25fe0a2bb9c79eed9a462614788fabc819842121281f909de3f4abfedeafc3a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/LorentzianTargets.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.LorentzianTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTargets",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTargets.lean",
+      "sha256": "cad6461e03d8a1e8cdfab7e895927c87b8c97c7c85e0e280d4dcdfb2885a95dd",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTargets.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "Mathlib.Geometry.Manifold.Instances.Sphere",
+        "SixBirdsQGGR.Continuum.KruskalTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.GlobalSphereKruskal",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/GlobalSphereKruskal.lean",
+      "sha256": "8ae7214f458be555d7de8d7b2c51a098911489e8589fd2156619cb3b90d46ba3",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/GlobalSphereKruskal.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.GlobalSphereKruskal"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalCausalBridges.lean",
+      "sha256": "04b7f3b016052fd8941f46e890f8d3235059b8a3d62a2d31b858bdec08f9ea60",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalCausalBridges.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalCausalBridges"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalConformalEnd",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalConformalEnd.lean",
+      "sha256": "9ef84ab2bddb8e3bcd020af5fb3da6187c0136681d7bb68f79699a268eb2c766",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalConformalEnd.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalConformalEnd",
+        "Mathlib.Topology.Maps.OpenQuotient",
+        "Mathlib.Topology.Separation.Hausdorff"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalGluedConformalEnd",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalGluedConformalEnd.lean",
+      "sha256": "74c96eb5d462554200ce92581d97773351dc38ffd68f503ecbdb2dfc6feb42ae",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalGluedConformalEnd.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalGluedConformalEnd",
+        "Mathlib.Topology.Constructions",
+        "Mathlib.Topology.Homeomorph.Lemmas"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTwoEndOverlap",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTwoEndOverlap.lean",
+      "sha256": "f29f5d264ed3a76c723eba9d1c857485debb33c65da220975dd46e574aa2fbec",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTwoEndOverlap.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalTwoEndOverlap",
+        "SixBirdsQGGR.Continuum.KruskalGluedConformalEnd",
+        "Mathlib.Topology.Maps.OpenQuotient",
+        "Mathlib.Topology.Separation.Hausdorff",
+        "Mathlib.Topology.Constructions.SumProd"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTwoEndQuotient",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTwoEndQuotient.lean",
+      "sha256": "4130385c3b79e38aa64a9252748d25dd67083bccdadd6a1a3a23879635dfa06a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTwoEndQuotient.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalTwoEndQuotient",
+        "SixBirdsQGGR.Continuum.KruskalTwoEndOverlap",
+        "Mathlib.Topology.Clopen",
+        "Mathlib.Topology.Homeomorph.Defs"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTwoEndDefiningFunction",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTwoEndDefiningFunction.lean",
+      "sha256": "e2b8afe42691cd4316f6cf19cf47fc73f6ddc108105d33a1c32e4c3cb0f40aa7",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTwoEndDefiningFunction.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalGluedConformalEnd",
+        "Mathlib.Geometry.Manifold.ContMDiff.Atlas",
+        "Mathlib.Geometry.Manifold.MFDeriv.Atlas",
+        "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalConformalAnalyticDescent",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalConformalAnalyticDescent.lean",
+      "sha256": "778de44a9774695851e5a5d6d03827c3dd68910706b33fdef6c809dffacc4e76",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalConformalAnalyticDescent.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalTwoEndDefiningFunction",
+        "SixBirdsQGGR.Continuum.KruskalConformalAnalyticDescent",
+        "Mathlib.Geometry.Manifold.ContMDiff.Atlas",
+        "Mathlib.Geometry.Manifold.MFDeriv.Atlas",
+        "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTwoEndAnalyticDescent",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTwoEndAnalyticDescent.lean",
+      "sha256": "f1fd8aa33ea3834ea6e07a6dfcf211436855c19ff1627a319b7249e35d17a63a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTwoEndAnalyticDescent.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalTwoEndAnalyticDescent",
+        "Mathlib.Geometry.Manifold.MFDeriv.Atlas",
+        "Mathlib.Analysis.Calculus.FDeriv.Congr"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTwoEndMetricDescent",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTwoEndMetricDescent.lean",
+      "sha256": "d40abda90069cbf22195fb74052c9a16f27b187e9f584abbc33631b79070144a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTwoEndMetricDescent.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalTwoEndMetricDescent",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Topology.Order.IntermediateValue"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTwoEndCausalBarriers",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTwoEndCausalBarriers.lean",
+      "sha256": "7f6a88c821244a6cb50736cc20afae6440bf2f1402bfeaa0d9386d2955597446",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTwoEndCausalBarriers.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalTwoEndCausalBarriers"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTwoEndCausalGeometry",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTwoEndCausalGeometry.lean",
+      "sha256": "866ba361db2aff100d5ea8d0f8843915a38060585c770603543ba8b3c26f65f2",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTwoEndCausalGeometry.lean"
+    }
+  ],
+  "foreign_objects_copied": false,
+  "license": "Original QG-GR ownership/provenance retained; authorized exact local research copies, no new license assertion.",
+  "live_Kerr_new_copy_overlap": [],
+  "new_copies": 10,
+  "new_original_task_credit": 0,
+  "prior_local_sources_reused_unchanged": 5,
+  "root": "SixBirdsQGGR.Continuum.KruskalTwoEndCausalGeometry",
+  "schema": "bh-two-end-horizon-source-closure-v1",
+  "scope": "Actual two-end quotient/conformal metric, physical positive image, actual globally-C1 nonzero future curves and causal boundary-past/horizon/bifurcation readouts. Applicability to original physical frontier/radius infinity is constructed in the owned return; no full C2/maximality/quantum/evaporation/C4 claim.",
+  "sibling_mutated": false,
+  "source_build_order": [
+    "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+    "SixBirdsQGGR.Continuum.LorentzianTargets",
+    "SixBirdsQGGR.Continuum.KruskalTargets",
+    "SixBirdsQGGR.Continuum.GlobalSphereKruskal",
+    "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+    "SixBirdsQGGR.Continuum.KruskalConformalEnd",
+    "SixBirdsQGGR.Continuum.KruskalGluedConformalEnd",
+    "SixBirdsQGGR.Continuum.KruskalTwoEndOverlap",
+    "SixBirdsQGGR.Continuum.KruskalTwoEndQuotient",
+    "SixBirdsQGGR.Continuum.KruskalTwoEndDefiningFunction",
+    "SixBirdsQGGR.Continuum.KruskalConformalAnalyticDescent",
+    "SixBirdsQGGR.Continuum.KruskalTwoEndAnalyticDescent",
+    "SixBirdsQGGR.Continuum.KruskalTwoEndMetricDescent",
+    "SixBirdsQGGR.Continuum.KruskalTwoEndCausalBarriers",
+    "SixBirdsQGGR.Continuum.KruskalTwoEndCausalGeometry"
+  ],
+  "source_receipt": {
+    "path": "/home/repos/six-birds-qg-gr/review_2026/execution/p5559_c2_kruskal_two_end_causal_completion/ROOT_C2_ACTUAL_KRUSKAL_TWO_END_CAUSAL_GEOMETRY_PROOF_RECEIPT.json",
+    "sha256": "c18320bbc7b23566fa18a0fed929ec21f33662373c2f0f16b5381ccfa65571be"
+  },
+  "status": "exact_sources_copied_local_check_pending"
+}

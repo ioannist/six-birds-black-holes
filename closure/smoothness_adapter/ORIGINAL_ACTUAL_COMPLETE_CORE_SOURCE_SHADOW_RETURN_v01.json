@@ -1,0 +1,105 @@
+{
+  "schema": "bh-original-actual-complete-core-source-shadow-v1",
+  "id": "ORIGINAL_ACTUAL_COMPLETE_CORE_SOURCE_SHADOW",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_ORIGINAL_PHYSICAL_SMOOTH_REGULATED_RADIAL_PER_STATE_ANALYTIC_SOURCE_ADMISSION_GRADE",
+  "accepted_utc": "2026-11-14T18:37:32.842500+00:00",
+  "parent_obligation": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_full_obligation_complete": false,
+  "statement": "For the same admitted original physically prepared finite smooth source family, every original context/unknown input and sufficiently small eta at fixed actual total gamma>0, the already attained complete outside common-clock history determines the full actual free-core chiral source on C_shadow={pb<=p<=v,Ti<=(p+v)/2<=tau_f}. One reached per-path final state sigma_f supplies both quantum chiral components, the known free-collar reference traces supply both actual Dirichlet reference components, and both incoming and reflected forming flux are retained. The nonforming source has its finite class-uniform original epsilon-scaled H3 bound. This is analytic source admission for subsequent regular geometric realization, not construction of that geometry.",
+  "quantifiers": {
+    "family": "Same admitted finite implementation, smooth forming profile, gains and resources fixed in accepted order before eta and unknown input.",
+    "inputs": "Every original admitted finite context and continuous DF/Ref/ORIGINAL_E_F input, with unchanged uniform M8/number graph bounds. sigma_f may depend on the actual input/path.",
+    "eta": "All sufficiently small original eta at fixed actual total gamma>0; no new gamma<=1 restriction.",
+    "state_scope": "One reached global incoming interaction-picture state on each actual path, not a common state or autonomous channel across distinct state-dependent metrics."
+  },
+  "domain": {
+    "pb": "S-3.90M",
+    "d": ".008M",
+    "Tstar": "S+2.045M",
+    "tau_f": "Tstar+zeta,0<zeta<beta/8,beta<=.001M",
+    "core": "pb<=p<=v,Ti<=(p+v)/2<=tau_f",
+    "label_interval": "[pb,2tau_f-pb]=[S-3.90M,S+7.990M+2zeta]",
+    "actual_generator_support": "Every real/virtual/current/scalar endpoint/contact/density sample p_sample<pb-d,|T_sample-tau_sample|<zeta through tau_f."
+  },
+  "independent_law": {
+    "law": "Exact uncut Weyl conjugation plus strong propagator uniqueness on the accepted number graphs.",
+    "applicability": "For each core point, every future generator derivative footprint on [T,tau_f] misses open neighborhoods of BOTH p and v. Scalar plateaus commute by endpoint derivative support.",
+    "state_return": "rho_I(T) and sigma_f have the same full bounded local current-algebra restriction. Accepted point and separate Wick-pair H3 estimates return both complete chiral stresses without erasing nonlocal |D| or vacuum terms.",
+    "reference_return": "Actual a_A(q)=Z_A,v(pc,q),pc=pb-d/2, lies in OLD attained Kdag; full retarded Dirichlet formula gives Z_A=f_A(v)-f_A(p),f_A prime=a_A.",
+    "source": "t(q)=H_aff(q)+G sum_i theta_i,sigma_f(q)+G sum_A c_A a_A(q)^2; t_p=t(p),t_v=t(v), actual species/gamma/reference coefficients.",
+    "normalization": "H_aff is O(1), not epsilon-small. Nonforming H3 bound is epsilon B_shadow in original gravity units; Polyakov geometric terms stay in original equations."
+  },
+  "exact_root_margin_checks": {
+    "worst_case_zeta": "1/8000 M",
+    "future_cut": "d/2-zeta>=31/8000 M",
+    "open_label_neighborhood": "3d/8-zeta>=23/8000 M",
+    "atlas_and_old_trace_slack": "d/4-zeta>=3/1600 M",
+    "status": "Six exact rational inequalities independently rerun by root; elementary support margins only, not numerical PDE proof."
+  },
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/actual_core_source_shadow_20261114/ActualCompleteCoreSourceOnKnownHistoryShadow_v01.md",
+    "sha256": "c26dfb3daddf43baa8a5ce7e2c308ca7bae3cb471992d5c528ea3860c13c516f"
+  },
+  "independent_acceptance": {
+    "verdict": "ACCEPT; no substantive repair required",
+    "review": {
+      "path": "review/P9_ACTUAL_CORE_SOURCE_SHADOW_REVIEW_20261114_v01.md",
+      "sha256": "abf2a5e9a787eb48686cc3af2d90d89da9cd5eb2c1cbf62b250956f11fd10a32"
+    },
+    "reviewer": "/root/actual_core_source_shadow_acceptance_20261114",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "focused_new_delta_only": true
+  },
+  "accepted_dependencies_reused": [
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_SMOOTH_PHYSICAL_R2_APPLICATION_RETURN_v01.json",
+      "sha256": "b34f45f6de29048145beaaa6d5f2f91cd482775e5636c4da967e74d891b2e605"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_SMOOTH_CSTOP_AND_YES_APPLICATION_RETURN_v01.json",
+      "sha256": "4903d5a65c549db684854ac9577d625363528c78c8ecad14ad99572f1c842ba0"
+    },
+    {
+      "path": "closure/smoothness_adapter/PHYSICAL_FINITE_PREPARATION_AND_EVENT_APPLICATION_RETURN_v01.json",
+      "sha256": "455d66360baa3d220caf9b03590a0ac430f816b9f0a63b37e177a3f4b5123f48"
+    }
+  ],
+  "source_proof_anchors": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_quantum_flux_localization_20261113/ActualFullInventoryChiralCurrentLocalization_v01.md",
+      "sha256": "51f52ea997a23a67fb5484bc7b699a6e3237579e2465bb29ee8ef53b44a8e9f5"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/relational_source_repair_20261113/quantum_return/SmoothSobolevQuantumSourceContract_v01.md",
+      "sha256": "7afffe56b5a7110a30e27752448263ff43558f9782b30fef2fff0d930c4dd839"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_matching_20261114/SlidingFreeCollarChiralJetReturn_v01.md",
+      "sha256": "057845ec1783c301aa4edf47e9cb2b726a11ce10c8d6f9985b3f07e331dfa57a"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_r2_smooth_coupled_20261114/gravity/ActualSmoothCoupledOriginalR2FootprintReturn_v01.md",
+      "sha256": "c400660dae2ee5512a4c30b1e35cf8a18964d060030d2e1f52198351089922fe"
+    }
+  ],
+  "clock_scope_guard": "All trace/source membership uses OLD attained q0 and Kdag. Optional off-support temporal completion q0=T in core changes no sampler/state and earns NO newly included geometric points.",
+  "before": "The attained one-state free-core source interface stopped at incoming label S+.4.",
+  "after": "Complete original source is supplied on the entire declared known-history causal-shadow triangle through incoming label S+7.990M+2zeta, including reflected formation.",
+  "classification": "DIRECT_PARTIAL_ORIGINAL_SOURCE_DOMAIN_INTERFACE_GAIN",
+  "not_claimed": [
+    "Actual construction/continuation of omitted core geometry",
+    "Full central future Cauchy slice or endpoint/evaporation",
+    "Late A/flagA/F/D/observer/ray-map availability",
+    "Whole-field radiation matching",
+    "4D state/transverse/Einstein recognition",
+    "Positive external C4",
+    "New Lean PDE mechanization or novelty"
+  ],
+  "new_original85_rows": 0,
+  "new_full_retained_duties": 0,
+  "new_Fable_calls": 0,
+  "accepted_reviews_repeated": false,
+  "next_action": "Use this actual admitted source to construct the original geometry on its earned causal cut. Distinct unreflected positive-radius and central/reflected-axis constructions own complementary domains; no arbitrary window/cap ladder or future trace assumption."
+}

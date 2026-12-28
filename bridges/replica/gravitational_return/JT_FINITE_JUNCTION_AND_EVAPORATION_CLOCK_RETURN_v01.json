@@ -1,0 +1,141 @@
+{
+  "after": "Actual causal Dirac ramp derives switching work and sourced JT clock, determines E1 and returns exactly to the same post-region; isometric receiving maps supply retained radiation. The original evaporation-clock payload is bridged for this declared model.",
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 35525,
+    "roots": 63
+  },
+  "before": "Post-region JT source/geometry was constructed with supplied E1; finite joining/source/work and explicit retained receiving maps were not yet returned. Original evaporation-clock payload remained unproved.",
+  "broad_original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved_at_declared_transparent_JT_semiclassical_scope",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_finite_junction_controls_v01.json",
+    "sha256": "e79f3af0cf7055816ce83dacf5c9ccf433bd9951f72e8197ef59d49ba38b5cd2"
+  },
+  "discriminating_controls": 4,
+  "exact_identities": 23,
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": {
+    "enabling_only": false,
+    "novelty": "No new universal physical law claimed; explicit constructive and formal return for a specified primary model.",
+    "strategy_changing": "Full mixed F22 is a separate duty, not a stronger acceptance gate on the clock atom. Sharp and permanent limits have distinct energy and IR costs.",
+    "target_gain": "Discharges one original physical clock/source/radiation atom at its declared semiclassical model scope."
+  },
+  "independent_source": {
+    "path": "review/work/P7_EVAPORATION/JTFiniteJunctionSources_20261110_v01.md",
+    "sha256": "d79e7be63323ff5d70ea80e6ebd539956905508bf920ca22852944aaf999c2a0"
+  },
+  "mechanization_scope": "Exact displayed polynomial derivatives/endpoint jets, actual interval integrals, controller work equality/positivity and sharp-limit divergence. QFT scattering, coupled JT/global/receiving return and C2 extension gluing are written mathematics and verified imports.",
+  "model_limits_not_new_clock_acceptance_gates": [
+    "Prescribed external controller rather than autonomous quantum controller.",
+    "Exact continuum point junction rather than a finite-bandwidth/material/lattice implementation with error bounds.",
+    "Physical gravitational-input global GNS/Fock normality not inferred from vacuum pulse theorem."
+  ],
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 1,
+  "new_public_Lean_theorems": 17,
+  "numerical_sanity_cases": 4,
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_clock_payload": {
+    "aor_status": "bridged",
+    "consumer_substitution_for_Delta2_MM_PSSY_proved": false,
+    "id": "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+    "required_payload": "Lawful matching source, clock and radiation maps, with actual emission/receiving or retained-bath dynamics when claimed",
+    "same_source_matching_in_each_application_required": true,
+    "status": "proved"
+  },
+  "original_consumers": [
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "original_requirements_waived": false,
+  "parent": {
+    "path": "bridges/replica/gravitational_return/JT_BOUNDARY_SOURCE_DICTIONARY_AND_TRANSPARENT_BATH_RETURN_v01.json",
+    "sha256": "b15a47cf53acd3683fc1810849e15b9fab7d618c62b26482880f1e8172f1b667"
+  },
+  "primary_receipts": {
+    "path": "review/work/P7_EVAPORATION/jt_finite_junction_20261110/SOURCE_RECEIPTS.json",
+    "sha256": "e620b6334305ccb00b690a7324768f17923a905b0e0b114952d1e3607fa47899"
+  },
+  "proof": {
+    "path": "review/work/P7_EVAPORATION/JTFiniteJunctionReturn_20261110_v01.md",
+    "sha256": "198d21587249b408173df8e517f5cbf3a3cabb90516b6a6076d33acc5cd35695"
+  },
+  "proved_returns": {
+    "bulk_and_clock": "Positive w solves w2=Ew/(2C); f=int w^-2; actual integral dilaton solves equations, V=W pays boundary condition, fixed PSL2 end-jet normalization returns same post-region without changing physical u.",
+    "cost": "Actual quintic integrals yield W_join=5Npi/(28delta)>0. General H1 ramp lower bound Npi/(8delta); sharp limit diverges within this boundary class.",
+    "energy_and_work": "Each port Q=N theta_prime^2/(4pi); total work power2Q. Independent JT Ward/anomaly derive E_prime=-k sin(theta)^2 E+Q. E1 is the fixed-protocol output, E1-E0+emitted_ramp_energy=W_join.",
+    "finite_prefix": "Finite return pulses are vacuum-scattering Fock implementable and give exact common-source local receiving/backreaction prefixes. Permanent transmission fails reference-sea HS condition through log IR divergence; no actual-gravity GNS promotion.",
+    "lawful_source": "Unitary graph gives maximal selfadjoint frozen Dirac domain; explicit characteristics give actual causal nonautonomous propagation and positive CAR source. C2 ramp is sufficient.",
+    "receiving": "psi_B,out(t,x)=b_out(t-x), same retarded u. Actual packet and half-density isometries give orthonormal CAR modes, normalized finite receiving densities and consistent retained radiation/partialtrace."
+  },
+  "public_theorem_names": [
+    "hasDerivAt_profile",
+    "hasDerivAt_profileVelocity",
+    "deriv_profile",
+    "deriv_two_profile",
+    "profile_endpoint_jets",
+    "hasDerivAt_profileCostPrimitive",
+    "integral_profile_deriv_sq",
+    "hasDerivAt_phaseRamp",
+    "hasDerivAt_phaseVelocity",
+    "deriv_phaseRamp",
+    "deriv_two_phaseRamp",
+    "phaseRamp_endpoint_jets",
+    "hasDerivAt_phaseCostPrimitive",
+    "integral_phaseRamp_deriv_sq",
+    "controllerWork_eq",
+    "controllerWork_pos",
+    "tendsto_controllerWork_nhdsGT_zero"
+  ],
+  "recorded_utc": "2026-11-10T16:06:20.142980+00:00",
+  "review": {
+    "path": "review/P7_JT_FINITE_JUNCTION_SPECIFIC_REVIEW_20261110_v01.md",
+    "scope": "One new switched source-to-JT/clock/receiving proof and exact original clock predicate; accepted parents and C2 not repeated.",
+    "sha256": "b59d36c5b810ba0faca22792962e0e47d5b3239d91363637c65d6be45cb71a12",
+    "verdict": "PASS_no_mathematical_repair"
+  },
+  "schema": "bh-jt-finite-junction-and-original-evaporation-clock-return-v1",
+  "scope": "Declared transparent JT with N free complex massless Dirac species, actual driven continuum junction and sourced semiclassical equations. Same physical proper/bath clock and actual retained outgoing CAR radiation; not full quantum gravity, legacy-source equivalence or real-hole identification.",
+  "six_birds_certificate": {
+    "applicability": "Independent charge-zero Dirac inputs and fixed C,N,delta,E0; matched physical u; constructed positive w, V=W and same post-region source/field.",
+    "construction": "Retain two ports, finite ramp, common source covariance, controller energy ledger and characteristic radiation maps.",
+    "independent_laws": "Dirac boundary form/characteristics, normalized Hermitian point splitting, CAR positivity/isometry, actual JT sourced constraints/anomaly, linear ODE/FTC, Shale criterion only at verified vacuum hypotheses.",
+    "missing_input": "Unspecified sharp product join and work; stress/energy scalar forgets actual preparation/receiving source.",
+    "return": "The actual sourced gravitational model has lawful clock and actual outgoing receiving field, satisfying unchanged original payload. Different old source or replica/row consumers still require their own matching maps.",
+    "target": "Original lawful matching source/clock/radiation payload, not merely energy evolution."
+  },
+  "source": {
+    "path": "lean/SixBirdsBH/Evaporation/JTFiniteJunctionCost.lean",
+    "sha256": "505fcca201d5b4792af5a6f30d91f4eb3676f0a9c50b1b18c81090d577cfeead"
+  },
+  "source_and_axioms": {
+    "path": "review/execution/P7_JT_FINITE_JUNCTION_20261110_v01/SOURCE_AND_AXIOM_CHECK.json",
+    "sha256": "f73e797e1c70967cf95bd1bf4667fd7b077a876019a4784193a41a91ccefdd59"
+  },
+  "source_pins": {
+    "path": "review/execution/P7_JT_FINITE_JUNCTION_20261110_v01/SOURCE_PINS.json",
+    "sha256": "1595edd342275ed88b701e970e3c82bac1bbd037384495669c76b7379bf574b0"
+  },
+  "status": "checked_specific_review_PASS_original_clock_payload_bridged",
+  "still_unpaid": [
+    "Normalized same-source mixed F22 and controlled replica/topology/saddle/continuation/limit return.",
+    "Actual matching original finite/gravitational/island supported rows and source independence/exposure.",
+    "Legacy Delta2/MM/PSSY source identification and unmatched observer/physical/thermal/C4 consumers.",
+    "Uniform semiclassical/late quantum validity; global physical horizon beyond specified continuation."
+  ],
+  "umbrella_check": {
+    "path": "review/execution/P7_JT_FINITE_JUNCTION_20261110_v01/UMBRELLA_CHECK.json",
+    "sha256": "a6ba2ce20a4ff125bba3784a90fab30fed52bf9e14de221c80aab564d175acdd"
+  }
+}

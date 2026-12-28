@@ -1,0 +1,84 @@
+{
+  "canonical_bills": {
+    "Z": "2^200",
+    "a_posteriori_fixed_point_norm": "x <= 2*epsilon*C",
+    "analytic_coefficient_bound": "2^(2^180)",
+    "body_reference_coercivity_retained": true,
+    "body_tame_high_exponent": "6/13",
+    "complex_graph_radius": "2^(-2^36)",
+    "epsilon": "exp(-2^201)",
+    "invariant_ball_mass_error_rejected": true,
+    "invariant_metric_ball": "exp(-2^198)",
+    "low_source_Holder_exponent": "1/64",
+    "nonlinear_mass_error": "x^2/epsilon <= 4*epsilon*C^2 < exp(-2^200)"
+  },
+  "derivative_loss": {
+    "scope": "Rules out a generic top-norm translation-Lipschitz inference from the graph alone; does not prove nonuniqueness of the actual equilibrium.",
+    "selected_repair": "Compact weaker-topology Schauder existence; uniqueness is not inferred.",
+    "single_mode_controls": [
+      {
+        "frequency_log2": 32,
+        "linear_Wick_top_translation_Lipschitz_lower": "32768/33",
+        "metric_log_graph_norm": "1/65536",
+        "translation_size": "1/4294967296"
+      },
+      {
+        "frequency_log2": 64,
+        "linear_Wick_top_translation_Lipschitz_lower": "2147483648/65",
+        "metric_log_graph_norm": "1/4294967296",
+        "translation_size": "1/18446744073709551616"
+      },
+      {
+        "frequency_log2": 128,
+        "linear_Wick_top_translation_Lipschitz_lower": "9223372036854775808/129",
+        "metric_log_graph_norm": "1/18446744073709551616",
+        "translation_size": "1/340282366920938463463374607431768211456"
+      },
+      {
+        "frequency_log2": 256,
+        "linear_Wick_top_translation_Lipschitz_lower": "170141183460469231731687303715884105728/257",
+        "metric_log_graph_norm": "1/340282366920938463463374607431768211456",
+        "translation_size": "1/115792089237316195423570985008687907853269984665640564039457584007913129639936"
+      }
+    ]
+  },
+  "finite_field_consumer": {
+    "H4_times_H3_required_metric_derivative_order": 5,
+    "Hardy_form_lower_bound": "5887/8192",
+    "actual_physical_Hilbert_Hamiltonian": "exp(a)*(-Delta+Q+exp(2B)*V)*exp(a)",
+    "finite_Kraus_completeness": true,
+    "fixed_sigma_z_central_memory_factor": true,
+    "massless_compact_test_IR_coefficient": "1/(4*pi^2)",
+    "noncommuting_memory_control_not_promoted": true,
+    "point_test_UV_divergence_retained": true,
+    "scope": "Finite compact-current consumer only; no old 1+1 covariance, new infalling fidelity, formation or native/clock identity is inferred."
+  },
+  "mass_clock": {
+    "ADM_and_Komar_mass_under_constraint": "3*c_b/G",
+    "full_metric_Levi_Civita_connections": 13,
+    "mass_check_units": "r is physical length here; for body y=x/M poles the mass is 3*M*c_b/G",
+    "mass_clock_constraint": "c_a=-6*c_b",
+    "pressure_tail_input": "Actual point-split r^3*p_r -> 0 is required; rho/trace/Ward alone do not supply it.",
+    "radial_Einstein_r_cubed_limit": "-2*(c_a+6*c_b)/3",
+    "wrong_pole_control_rejected": true
+  },
+  "milestone_accepted": false,
+  "schema": "bh-joint-prepared-source-v1",
+  "scope": "Exact new mass/clock/coupling/parameter and regularity-loss controls. Not a proof interpreter for the graph, compactness or nonlinear PDE.",
+  "script_sha256": "fc212c764dd2487544d8ef1e1a05da169de9eebc77cdb6081d7350f96a2f97ba",
+  "units_homotopy_topology": {
+    "Schauder_compactness": "Actual tail/LP compactness and source continuity are written mathematical obligations, not proved by this finite sequence.",
+    "all_four_fields_coupling": "N*epsilon*alpha^2 = 1",
+    "bare_two_field_substitution_rejected": true,
+    "field_only_homotopy_Ward_rejected": true,
+    "strong_block_norm": 1,
+    "weaker_frequency_graph_control": [
+      "1/2",
+      "1/4",
+      "1/16",
+      "1/256",
+      "1/65536"
+    ],
+    "whole_prepared_action_homotopy_Ward": true
+  }
+}

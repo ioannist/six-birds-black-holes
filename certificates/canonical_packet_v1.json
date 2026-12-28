@@ -1,0 +1,123 @@
+{
+  "comparison": "signed-s vacuum used only for a proved covariance comparison",
+  "covariance": {
+    "all_entry_error": "21/12080000",
+    "comparison_formula": "[[A,0,-C,0],[0,B,0,D],[-C,0,A,0],[0,D,0,B]]; A,B,C,D are derived full-spectrum Fourier integrals",
+    "duan_error": "21/1510000",
+    "entries_covered": 16,
+    "order": [
+      "X_out",
+      "P_out",
+      "X_in",
+      "P_in"
+    ],
+    "source_formula": "Re integral f_i(s) f_j(sprime) W_p(s,sprime) ds dsprime"
+  },
+  "modes": {
+    "c0_squared": "840/151",
+    "c0_upper": "12/5",
+    "ccr": "[X_out,P_out]=[X_in,P_in]=i; cross commutators zero",
+    "entire_frequency_spectrum_retained": true,
+    "inner_gap_over_M": [
+      "1/3433683820292512484657849089281000",
+      "1/18446744073709551616000"
+    ],
+    "log_halfwidth": "32",
+    "normalization_squared": "525/302",
+    "omega": "3/10",
+    "out_of_central_frequency_band_weight_upper": "875/14496",
+    "radius_over_M": "1/1000",
+    "signs": {
+      "interior_P": "sin",
+      "interior_X": "cos",
+      "outgoing_P": "-sin",
+      "outgoing_X": "cos"
+    }
+  },
+  "physical_domain": {
+    "a": "1/4",
+    "eta_M2_upper": "1",
+    "p_jacobian_lower": "3/5",
+    "p_jacobian_upper": "16/9",
+    "p_second_M_upper": "20/9",
+    "p_third_M2_upper": "45568/6561",
+    "proper_halfwindow_over_M": "1/100",
+    "proper_s_rate_lower": "1/9",
+    "shell_gap_over_M": "8"
+  },
+  "schema": "bh-canonical-collapse-packet-bound-v1",
+  "scope": "Source-derived canonical field entanglement and point Ramsey-law witness. No numerical Fourier quadrature, zero negative-frequency tail, captured Bell pair, finite-radius bill, original finite-host/evaporation-clock or 4D identification.",
+  "separable_controls": [
+    {
+      "duan": "2",
+      "mean_occupation_per_mode": "0",
+      "strictly_entangled": false,
+      "visibility_product": [
+        "367879441171442321595523/1000000000000000000000000",
+        "91969860292860580398881/250000000000000000000000"
+      ]
+    },
+    {
+      "duan": "5/2",
+      "mean_occupation_per_mode": "1/8",
+      "strictly_entangled": false,
+      "visibility_product": [
+        "57300959372038020064977/200000000000000000000000",
+        "143252398430095050162443/500000000000000000000000"
+      ]
+    },
+    {
+      "duan": "4",
+      "mean_occupation_per_mode": "1/2",
+      "strictly_entangled": false,
+      "visibility_product": [
+        "135335283236612691893999/1000000000000000000000000",
+        "67667641618306345947/500000000000000000000"
+      ]
+    }
+  ],
+  "source": "past Minkowski in-vacuum, reflected 1+1 conformal null-shell field",
+  "spline": {
+    "breakpoints": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "derivative_squared_norm": "4/3",
+    "inner_coefficients": [
+      "2/3",
+      "0",
+      "-4",
+      "4"
+    ],
+    "outer_coefficients": [
+      "4/3",
+      "-4",
+      "4",
+      "-4/3"
+    ],
+    "regularity": "C2 compact",
+    "squared_norm": "151/630"
+  },
+  "witness": {
+    "fixed_coupling_g": "1",
+    "flat_duan_upper": "68/35",
+    "gaussian_law": "z_X*z_P=exp(-g^2*Duan/2)",
+    "hamiltonian_factor": "g/2",
+    "separable_lower": "2",
+    "separable_visibility_product_upper": [
+      "367879441171442321595523/1000000000000000000000000",
+      "91969860292860580398881/250000000000000000000000"
+    ],
+    "separate_contexts": [
+      "X_out+X_in",
+      "P_out-P_in"
+    ],
+    "source_duan_upper": "20536147/10570000",
+    "source_visibility_product_lower": [
+      "37853924530570891717209/100000000000000000000000",
+      "94634811326427229293023/250000000000000000000000"
+    ],
+    "strict_margin_lower": "603853/10570000"
+  }
+}

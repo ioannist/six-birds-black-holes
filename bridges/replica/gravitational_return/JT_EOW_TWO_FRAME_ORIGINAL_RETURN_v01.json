@@ -1,0 +1,145 @@
+{
+  "acceptance_input": {
+    "path": "review/execution/P6_JT_EOW_TWO_FRAME_ORIGINAL_RETURN_ACCEPTANCE_INPUT_20261111_v01.json",
+    "sha256": "251a4a7563429e65c4dbe9f91b950ac237ee3131e252e67f08184fffff9b24cf"
+  },
+  "accepted_results": [
+    "Native two-frame raw-cross-Gram relative Haar source, coherent full-code/ref preparation, actual boundary-time bath clock; finite signed native-ket/phase pulse construction with explicit action/count/error/filter/tracking bills.",
+    "Actual normalized same-source mixed replicas, all-p Haar pseudoinverse, positive determinate joint Gram law, explicit square/rectangular cutoff tails, finite quenched continuation and output H cancellation.",
+    "Accepted positive scalar q-loggas applied at Phi=.5 to actual positive formed H law: strict finite formation probability, fixed-q exponential success, uniform band filters, exact ideal observed M-first/q-to-one limit; pure-H conditioning costs explicit.",
+    "Original n3,m1,k0 coherent-diary S2-grid supported row: ideal middle mass>=pstar, finite native pulse mass>=pstar/2 versus every original Clifford word law and original tropical-island row0; all references/ties/support retained.",
+    "Computed Six Birds C2 certificate chi=(3,-7,4), ideal Haar residual=-17/308 versus all Clifford-law moment vectors0; exact same-mean-purity fourth-moment split; finite source certificate strictly negative. Lower moment class ONLY."
+  ],
+  "after": "Two native frames expose the relative encoder in raw self/cross-Grams; an actual positive formed H source exists; exact ideal mixed output law and observed limit are controlled; finite native pulses preserve a strict original S2-row discrepancy and C2 source distinction.",
+  "atom_coverage": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "PARTIAL: positive actual source/normalized observed limit paid; independent processed gravitational preparation/receiver sewing/recognition remains.",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "PARTIAL for full atom: actual operational finite/island discrepancy complete; its gravitational-row identification awaits preceding recognition.",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "COMPLETE at declared controlled-process scope; existing proved status retained, new matching EOW native-control witness. Hawking/area recognition is separate.",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "PARTIAL: native boundary Haar/replica exposure and C2 separation paid; gravitational WCE/full A-and-X-and-not-Gamma/auxiliary adapters unpaid."
+  },
+  "baseline_original_backlog_counts": {
+    "implemented": 7,
+    "proved": 75,
+    "verified_import": 2,
+    "waiting_external": 1
+  },
+  "before": "Static PSSY is stationary; the current attempted Dirac source has an original first-mean obstruction; arbitrary Haar heavy orientation was not exposed by raw brane overlaps.",
+  "construction_owner": "/root/jt_connected_contour",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "Direct target gain at native source/receiver/positive formation/clock/original row children; no positive full gravitational-atom or backlog promotion.",
+  "independent_review": {
+    "path": "review/P6_JT_EOW_TWO_FRAME_ORIGINAL_RETURN_REVIEW_20261111_v01.md",
+    "sha256": "311b01ef95a058794475bfa1e045b3d0c296ea41ab6a598c6853823b8ec052c2"
+  },
+  "key_estimates": {
+    "C2_lower_class": "chi=(3,-7,4), residual=-17/308, ideal fourth gap17/1232, half-gap17/2464; finite certificate<=-231pstar/4096.",
+    "finite_native_OWN_F22_error": "q+8(1+2n)e_gate, before actual tracking/raw-word budgets",
+    "finite_native_S2_row_TV_lower": "pstar/2, for q<=pstar/2 and7e_gate<=1/256",
+    "ideal_output_limit": "Exact full specified formed bath/reference law equals Haar host for every eligible M,q; TV0 is for ideal law, not inferred for finite controls from norm closeness.",
+    "joint_Gram_cutoff": "min(1,(D+k)eta+2^(D(D+k))*exp(-B/2))",
+    "pstar": "exp(-3)*(1/512)^32/16!"
+  },
+  "new_C2_and_finite_return_calculations": 2,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_exact_controls": [
+    {
+      "path": "review/work/P6_REPLICA/jt_eow_haar_original_rows_20261111/exact_controls.py",
+      "sha256": "8cf905f2df7a777547c933e5116271ac6914a9ba19c9072024eadd9619a1a3de"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_eow_haar_original_rows_20261111/EXACT_CONTROLS.json",
+      "sha256": "c43b98af85146947f9cee9824cc1f5effb5957b737d53326e10a0bd4eb698873"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_eow_haar_original_rows_20261111/C2_CERTIFICATE.json",
+      "sha256": "42469d24c676718a1ebd63a11b418a03fb2a1e25fad7a5faaf590e153cde281c"
+    }
+  ],
+  "new_frozen_exact_cases": 12,
+  "new_independent_reviews": 1,
+  "new_interfaces": [
+    {
+      "path": "review/work/P6_REPLICA/jt_eow_original_two_time_source_route_20261111/TWO_TIME_SOURCE_INTERFACE_v01.json",
+      "sha256": "b70a673195bb10a21304ea3ad34dde13e6cc11bb131c3c946427e7a778f3ef3f"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_eow_mixed_replica_receiving_return_20261111/MIXED_REPLICA_RECEIVING_INTERFACE_v01.json",
+      "sha256": "44c21e292c5c674b9920a0d07868cbdcd47fe7e099ad8e51a61caf694425d0c5"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_eow_positive_hamiltonian_observed_limit_20261111/POSITIVE_H_FORMATION_OBSERVED_LIMIT_INTERFACE_v01.json",
+      "sha256": "46c41e50d264e8b594b76374333dcbc60274c8efe80b29978f3cd97f08bac402"
+    }
+  ],
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "new_proofs": [
+    {
+      "path": "review/work/P6_REPLICA/JTEOWOriginalTwoTimeSourceRoute_20261111_v01.md",
+      "sha256": "28c42ebc76af5c0f3e639265448f29a9d80a5aac966af721e9f2776ffdb6e057"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTEOWMixedReplicaReceivingReturn_20261111_v01.md",
+      "sha256": "c9783695354f73529da797b6638a758e33528c4b802d5528007dc9a89c09a5a2"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTEOWPositiveHamiltonianAndObservedLimit_20261111_v01.md",
+      "sha256": "2492c872fcb042e90ceea6787e48067786e1d6e324b3813188a466b3db90e119"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTEOWHaarOriginalRows_20261111_v01.md",
+      "sha256": "bf53c3b4738d506bb608ae8b7057b6e78b1be7220029548a0ac880270a9a56a5"
+    }
+  ],
+  "next_bounded_attempt": "Construct ONE independent gravitational sewing/recognition identity for the SAME accepted n3,m1,k0 one-release finite-native-pulse JT/EOW experiment: actual rank selection/formation, inverse leg, B/C ket and phase drives, Bell reference and bath seams. Prove actual regulated raw equality or a remainder surviving coefficient/Gram/pulse cutoffs in M-first/q-to-one order, then apply accepted receiver/bin/mass return. H cancellation applies AFTER recognition; no generic helper, source refit, old-proof/review replay or universal JT/autonomous-Hawking prerequisite.",
+  "not_claimed": [
+    "No independently sewn processed JT contour or controlled geometric remainder from disk/cylinder calibration alone.",
+    "No local-island identity, autonomous Hawking energy/area law, infaller smoothness, decoder hardness or full source independence from Haar invariance.",
+    "No continuous-output-law TV bound from finite-control state-norm closeness; no new Lean mechanization or literature novelty claim.",
+    "No deletion or premise relabeling of retained original physical/external consumers."
+  ],
+  "novelty": "Haar/Page facts known; original-source return and exact discriminating use derived here; no checked novelty claim.",
+  "old_producers_replayed": 0,
+  "original_criterion_snapshot": {
+    "original_mutable_path": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+    "reason": "Preserve exact acceptance-input bytes before appending this new scoped finding; required_payload and original statuses are unchanged.",
+    "snapshot": {
+      "path": "review/execution/P6_JT_EOW_TWO_FRAME_ORIGINAL_RETURN_20261111_v01/RETAINED_INPUT_SNAPSHOT.json",
+      "sha256": "3006f87a829a8e2ddcf6bc3ba47b80bf18da310c5ae7858981df5ecea9bf633e"
+    }
+  },
+  "original_endpoint": "Original proposal2.4 permitted JT/EOW model: actual normalized mixed two-time observables, continuation, ensemble/instance estimates, controlled gravitational limit, and supported-row comparison with unchanged finite/island host. Full remaining physical/source/WCE/external duties preserved.",
+  "recorded_utc": "2026-11-11T11:02:10.105103+00:00",
+  "repeated_accepted_reviews": 0,
+  "route_decision": "JT+EOW is explicitly named in original proposal2.4. Full interacting Dirac ETH was an attempted route, not an added mandatory primitive. Preserve its accepted results and failed-source evidence; no renamed finite code as gravity.",
+  "schema": "six-birds-JT-EOW-two-frame-original-return-v1",
+  "scope": "Declared positive JT-calibrated Hamiltonian regulator with native PSSY EOW state frames and explicit boundary-control primitives. Ideal exact Haar process and its finite native pulse implementation with errors/costs. Gravitational processed-contour recognition remains unpaid.",
+  "six_birds_certificate": {
+    "applicability": "Actual positive H formed prior with positive probability, bounded native band filters, independent B/C states, full-reference preparation, physical boundary-time release and actual exact/approximate receiving identities.",
+    "independent_laws": "PSSY D1-D9 native Gaussian EOW source/sewing at its actual all-orders formal scope; polar invariance, exact Haar twirl/pseudoinverse, positive determinate Gram law, accepted global positive q-loggas and JT disk/cylinder return, finite bounded control/Lie words.",
+    "intervention": "P1/P2/P5 two native frames and their cross-Gram composite, P4 preinput rank formation/positive H application, C2 exact Fredholm separation in the declared original Clifford moment class.",
+    "return": "Exact ideal finite-Haar coupling; explicit actual finite-native-pulse S2-row discrepancy from every original Clifford law and tropical island row; source moment separation; review must decide actual original gravitational coverage.",
+    "unpaid_requirement": "Expose a native gravitational source/receiver rather than prescribe a Haar encoder, and return actual source/catalog/clock/bin data to the original row test."
+  },
+  "status": "ACCEPTED_SCOPED_MATHEMATICS_AND_ACTUAL_FINITE_NATIVE_ROW_DISCREPANCY",
+  "unchanged_inputs": [
+    {
+      "path": "bridges/replica/gravitational_return/SOURCE_COMPLETION_SCALAR_JT_AND_FAMILY_RETURN_v01.json",
+      "sha256": "5addbe2e0622dc4ffaa8b173f8103ae7c424c70c53006ef6d1e02a898216293c"
+    },
+    {
+      "path": "review/P6_REPLICA_SOURCE_COMPLETION_SCALAR_JT_REVIEW_v01.md",
+      "sha256": "f2b5c4eb34c3e254caf7ecbd194c480a11695ea50ca13a4cc77e6acc02c08fa2"
+    },
+    {
+      "path": "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md",
+      "sha256": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874"
+    },
+    {
+      "path": "review/work/P6_REPLICA/source_selection_q_loggas_JT_cylinder_return_v01.md",
+      "sha256": "35ff4b960ce4d82df3591e1a20cc8419a7d686e2d2e4b96c6e4d98d665679ae7"
+    }
+  ]
+}

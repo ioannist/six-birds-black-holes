@@ -1,0 +1,691 @@
+\section{The Type-A obstruction at the attained endpoint}\label{sup:typea}
+
+Proposition~\ref{P-prop:typea} of the paper bounds the slope and the weighted current of the effective
+mean at the endpoint of the attained high-curvature branch. Lean proves the bounds from a
+one-dimensional comparison along a centre line. This section constructs the branch, proves the
+estimates it satisfies, and derives the inputs of that comparison from them. Its last part treats the
+entering wedge. Appendix~\ref{P-app:i-4} of the paper outlines the same argument.
+
+We write \(\ell\) for the Type-A anomaly length scale \(\ell_{\rm A}\) of Proposition~\ref{P-prop:typea}, \(\mathfrak L=1+|\log\ell|\) and \(a=\ell^{3/2}\). The letters
+\(C\) and \(c>0\) stand for constants independent of \(\ell\), which may change from line to line.
+
+\subsection{The branch and its estimates}\label{sup:ta-branch}
+
+The metric is \(g=-h\,dp\,dV+r^2d\omega^2\). We use the scaled null coordinates \(x=p/a\), \(y=V/a\) and
+the null frame \(L=\sqrt{2/h}\,\partial_p\), \(N=\sqrt{2/h}\,\partial_V\), with \(g(L,N)=-1\). For a
+symmetric tensor \(T\) that is spherically symmetric, \(\Pi(T)\) is \(T(L,N)\) plus the value of \(T\) on a
+unit angular vector. Trace terms cancel in \(\Pi\), and they vanish in the two null entries.
+
+The endpoint is \(e_*=(x_*,y_*)\). The certified domain is
+\(D=\{(x,y):x\le x_*,\ y\le y_*,\ k\ge k_s\}\), where \(k\) is the mass function of the branch and
+\(k_s\) a fixed threshold. At the endpoint \(k=k_{\rm cap}\asymp\ell^{-1}\). The branch has these
+properties on \(D\); Section~\ref{sup:ta-proof} proves them.
+\begin{enumerate}[label=(B\arabic*)]
+\item\label{sup:B1} \(k\) increases in \(x\) and in \(y\), with \(0<k_x/k,\ k_y/k\le C_k\), and
+\(h\asymp\ell^5/k\).
+\item\label{sup:B2} There are functions \(\rho_1(x),\rho_2(y)\) with \(s_1=-\rho_1'\) and
+\(s_2=-\rho_2'\) between two positive constants and \(|s_1'|+|s_2'|\le C\ell^{1/2}\), such that
+\(\tfrac12\log h=\rho_1+\rho_2+O(\mathfrak L^2\ell^5)\), with
+\(\tfrac12(\log h)_x=-s_1+O(\mathfrak L\ell^5)\) and \(\tfrac12(\log h)_y=-s_2+O(\mathfrak L\ell^5)\).
+\item\label{sup:B3} \(r\asymp a\) and \(|r_x|+|r_y|\le C\ell^{5/2}r\).
+\item\label{sup:B4} Put \(\mathcal A=\ell^4c_{\rm A}R_{LL}R_{NN}\), with \(c_{\rm A}>0\) the Type-A
+coefficient, and \(S=\ell^4/(a^4h)\asymp k\ell^{-7}\). Then \(\mathcal A\asymp k^2\ell^{-7}\). Along
+the centre line defined below, \(h^2\mathcal A\) is constant up to a factor \(1+O(\mathfrak L\ell^{1/2})\).
+\item\label{sup:B5} \(|T^A_{LL}|+|T^A_{NN}|\le C\ell^{5/2}\mathcal A\) and
+\(\Pi(T^A)=\mathcal A(1+O(\ell^{5/2}))\). The Ricci entries satisfy
+\(|R_{LL}|+|R_{NN}|+|\Pi(\operatorname{Ric})|\le C\ell^{3/2}S\).
+\item\label{sup:B6} There is a spherical function \(G\), the \emph{Weyl response}, with
+\(|G|\le C\mathfrak L\ell^{3/2}\) and, at \(e_*\), affine derivatives at most \(C\mathfrak L\ell^{-6}\). The
+tensor \(E_G=A[G]-c_{\rm cap}\mathcal E^J\) has null entries at most \(C\mathfrak L\ell^3S\) and
+\(|\Pi(E_G)|\le C\mathfrak L\ell^{3/2}\mathcal A\).
+\end{enumerate}
+Here \(T^A=\ell^4c_{\rm A}\mathsf H\) is the Type-A conformal-anomaly stress tensor (with \(\mathsf H_{\mu\nu}\) defined explicitly in the proof of Proposition~\ref{sup:ta-branchprop}), \(\mathcal E^J\) is twelve times the Bach tensor of \(g\), \(c_{\rm cap}\in(0,C\mathfrak L\ell^4]\) is the logarithmically running Weyl-squared coupling of Proposition~\ref{P-prop:typea}, and \(A[F]=F\operatorname{Ric}-\nabla\nabla F\) up to a multiple of \(g\). The proposition's own
+hypotheses are that \(F_{\rm tot}\) is \(C^2\), spherical and bounded by \(C_{\rm tot}\) on \(D\); that
+\[
+ \mathcal M=A[F_{\rm tot}]-T^A-c_{\rm cap}\mathcal E^J-S_{\rm rem}
+\]
+satisfies \(\mathcal M_{LL}>0\), \(\mathcal M_{NN}>0\) and
+\(\Pi(\mathcal M)+\sqrt{\mathcal M_{LL}\mathcal M_{NN}}\ge0\); and that the two null entries and
+\(\Pi\) of \(S_{\rm rem}\) are at most \(C\mathsf mS\) in absolute value, where \(\mathsf m\le C\mathfrak L^P\)
+for a fixed power \(P\).
+
+\subsection{The equations of the branch}\label{sup:ta-eq}
+
+To construct the attained high-curvature branch of Section~\ref{sup:ta-branch} from regular collapse data, we evolve the spherical Type-A-regularized semiclassical equations \eqref{sup:ta-sys}--\eqref{sup:ta-der} (built from the regularized area profile \(J(r)=r+a^2/r^2\)) along a three-stage geometric route: from the smooth collapse prefix on \(D_0\) down to a fixed-radius patch \(r=B\), through a flushed trapped annulus to the inner-root surface \(r=R=(1+\theta)r_-\), and forward across the future wedge \(\mathcal W\) into the high-curvature domain \(D\).
+
+Put \(\alpha=\gamma\ell^4\) with \(\gamma>0\) fixed, and
+\[
+ j(r)=\frac{r^2}{r^3+a^2},\qquad w=\sqrt{1+\alpha j'},\qquad g_{\rm c}=\frac jw,\qquad
+ b=\frac{j''}{4w^2},\qquad d=b'-2\alpha b^2 .
+\]
+For \(r\asymp a\) these satisfy \(g_{\rm c}\asymp1\), \(a|g_{\rm c}'|+a^2|b|\le C\),
+\(a^2b\to\tfrac12\), \(w=1+O(\alpha/a)\) and \(|a^3d|+|a^4d'|\le Ca\). The last bound holds because
+\(j=(r/a)^2-a(r/a)^5+\cdots\), whose third derivative has no term of order \(a^{-3}\).
+
+Write \(h=e^{2\rho}\), \(\mathsf U=r_p\), \(\mathsf Z=r_V\), and let \(\mathsf P,\mathsf Q\) be the null
+currents. The branch solves
+\begin{equation}\label{sup:ta-sys}
+\begin{aligned}
+ r_{pp}&=2\rho_p\mathsf U-g_{\rm c}\mathsf P, & \rho_{pp}&=\rho_p^2+\alpha^{-1}(\mathsf P/w-t_p),\\
+ r_{VV}&=2\rho_V\mathsf Z-g_{\rm c}\mathsf Q, & \rho_{VV}&=\rho_V^2+\alpha^{-1}(\mathsf Q/w-t_V),\\
+ r_{pV}&=\tfrac12g_{\rm c}'hk, & \rho_{pV}&=bhk/w,
+\end{aligned}
+\qquad k=\frac1{2g_{\rm c}}+\frac{2\mathsf U\mathsf Z}{g_{\rm c}h},
+\end{equation}
+where \(t_p(p)\) and \(t_V(V)\) are the state's free terms. Differentiating gives
+\begin{equation}\label{sup:ta-der}
+ k_p=-\frac{2\mathsf Z\mathsf P}{h},\qquad k_V=-\frac{2\mathsf U\mathsf Q}{h},\qquad
+ \mathsf P_V=\alpha d\,\mathsf U hk,\qquad \mathsf Q_p=\alpha d\,\mathsf Z hk,
+\end{equation}
+and with these the system is compatible: \(r_{ppV}\) and \(\rho_{ppV}\) computed either way agree.
+
+The scaled currents are \(\mathcal P=a^2\mathsf P/\alpha\) and \(\mathcal Q=a^2\mathsf Q/\alpha\).
+
+\paragraph{Entry data from the collapse prefix and flushed trapped annulus.}
+Introduce the regularized area profile and collapse-prefix auxiliary variables (keeping \(m_{\rm br}\), \(\Upsilon\), and \(v_{\rm in}\) distinct from \(\mathsf m\), \(G\), and \(S\) of Section~\ref{sup:ta-branch}):
+\begin{equation}\label{sup:ta-aux}
+\begin{gathered}
+ J(r):=\frac1{j(r)}=r+\frac{a^2}{r^2},\qquad \epsilon:=\ell^4,\qquad m_{\rm br}:=\frac{J}{2}\Bigl(1+\frac{4\mathsf U\mathsf Z}{h}\Bigr)=\frac kw,\\
+ c:=-\frac{h}{2\mathsf U},\qquad f:=1-2g_{\rm c}k,\qquad q:=\frac{\mathsf P}{\mathsf U^2},\qquad Y:=\Bigl(\frac fk\Bigr)^2q,\qquad \Upsilon:=\frac{\mathsf U}{f},
+\end{gathered}
+\end{equation}
+so that \(m_{\rm br}/k=1+O(\alpha/a)\) on \(r\asymp a\). The branch is constructed directly from the smooth canonical-Cauchy collapse prefix on
+\(D_0=\{T_{{\rm col},i}\le T_{\rm col}\le v_{\rm in}+\tfrac14,\ p\le v : v\le v_{\rm in}\text{ or }p\le v_{\rm in}-5\}\), where \(T_{\rm col}=\frac12(p+v)\) is the collapse time coordinate starting at the initial Cauchy time \(T_{{\rm col},i}\), \(H_i(v)\) is the fixed smooth forming pulse supported on \([v_{\rm in},v_{\rm end}]\) (\(v_{\rm end}=v_{\rm in}+\delta\), \(\delta<\tfrac14\)), \(N_0(v)\) and \(M_0(v)\) are the classical lapse and mass profiles of the collapse prefix on \(r=3\) with outgoing cut label \(p_3(v)\), and \(M_f\in[1,1.01]\) is the final classical mass for the full regularized profile \(J(r)\).
+
+\begin{lemma}[Late fixed-radius patch and flushed-annulus entry data]\label{sup:ta-entry}
+Fix the postpulse window \(J_B=[v_{\rm in}+0.285,v_{\rm in}+0.315]\). Then for any sufficiently small fixed radius \(B>0\),
+and then a sufficiently small fixed \(\theta>0\) chosen after \(B\) and its boundary gauge bounds, and finally
+all sufficiently small \(\ell>0\), the exact solution of \eqref{sup:ta-sys} extending the collapse prefix
+reaches a compact spacelike subsegment \(\mathcal R\) of the surface \(\{r=R\}\), where
+\(R=(1+\theta)r_-\) and \(r_-\) is the inner root \(J(r_-)=2M_f\). After the passive incoming clock
+normalization \(dV/dv=N_0(v)\) (keeping the outgoing coordinate \(p\) unchanged), the induced data on
+\(\mathcal R\) and the non-constant postpulse free terms \(t_p(p),t_V(V)\) on its future domain of
+dependence satisfy the following properties, with all constants fixed before \(\ell\):
+\begin{enumerate}[label=(E\arabic*)]
+\item\label{sup:E1} \(\mathcal R\) is a compact spacelike subsegment of \(\{r=R\}\) (\(R\asymp a\)) inside
+the postpulse free window \(p<v_{\rm in}-\beta\), \(v>v_{\rm end}\) (\(\beta>0\) fixed), with
+\(\mathsf U_R=f_R\Upsilon<0\), \(\mathsf Z_R=c_Rf_R/2<0\), \(-p_R'(V)=c_R/(2\Upsilon)\) bounded between two positive
+constants, and \(h\asymp1\) on \(\mathcal R\).
+\item\label{sup:E2} There are fixed constants \(0<p_1<p_2\) and \(0<q_1<q_2\) such that
+\(-\mathcal P\in[p_1,p_2]\) and \(-\mathcal Q\in[q_1,q_2]\) along \(\mathcal R\) (asymmetric in general),
+with tangential derivatives \(|\partial_V\mathsf P_R|+|\partial_V\mathsf Q_R|\le C\) and
+\(\|\partial_V^2(\mathsf P_R,\mathsf Q_R)\|_{L^2_V(\mathcal R)}\le C\).
+\item\label{sup:E3} There are fixed constants \(0<\kappa_A<K_A\) and \(0<\kappa_B<K_B\) with
+\(\kappa_A^2<\tfrac14p_1\), \(K_A^2>4p_2\), \(\kappa_B^2<\tfrac14q_1\), \(K_B^2>4q_2\) such that
+\(\rho_x\in[-K_A,-\kappa_A]\) and \(\rho_y\in[-K_B,-\kappa_B]\) on \(\mathcal R\).
+\item\label{sup:E4} \(u_0:=\sup_{\mathcal R}(-\mathsf U_R)\le4\theta\Upsilon_{\max}\) and
+\(z_0:=\sup_{\mathcal R}(-\mathsf Z_R)\le4\theta\) satisfy \(u_0a/(2\kappa_A)<R/4\) and
+\(z_0a/(2\kappa_B)<R/4\).
+\item\label{sup:E5} \(|t_p(p)|+|t_V(V)|+|t_p'(p)|+|t_V'(V)|\le B_0\epsilon\) and
+\(\|t_p''\|_{L^2}+\|t_V''\|_{L^2}\le B_0\epsilon\) on the postpulse free window, with
+\(a^2B_0\epsilon/\alpha=O(\ell^3)<\tfrac14\min(p_1,q_1)\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+The proof tracks the collapse prefix in four steps: (1) extending the prefix from \(r=3\) across a classical ray barrier to a fixed radius \(r=B\); (2) passively normalizing the incoming clock \(V\); (3) integrating the trapped areal system down to \(r=R=(1+\theta)r_-\) to verify the signed boxes \ref{sup:E1}--\ref{sup:E4}; and (4) commuting the trapped system twice in \(V\) for the tangential \(L^\infty\) and \(L^2_V\) bounds of \ref{sup:E2}.
+
+\emph{Step 1a: Prefix trace at \(r=3\) and classical ray barrier.}
+Follow the attained \(r=3\) cut of \(D_0\) across \(v\in[v_{\rm in},v_{\rm in}+0.4]\): its initial label satisfies
+\(p_3(v_{\rm in})\in[v_{\rm in}-6.1,v_{\rm in}-5.9]\) and on its positive-radius collar \(\mathsf U\le-0.49\), \(\mathsf Z<0.51\), so
+\(p_3'=-\mathsf Z/\mathsf U<2\) keeps \(p_3(v)<v_{\rm in}-5.1<v_{\rm in}-5\) and \(T_{\rm col}=(p_3+v)/2<v_{\rm in}-2.35\) inside \(D_0\). On
+the enlarged free label window \(I=[v_{\rm in}-6.2,v_{\rm in}+0.4]\) with \(p<v_{\rm in}\), the attained free state restriction yields
+\(t_v(v)=H_i(v)+\epsilon b_v(v)\) and \(t_p(p)=\epsilon b_p(p)\) with uniform \(H^3\) bounds. Integrating
+the radial constraints \((\log c)_r=g_{\rm c}q\) (with \(w^{-1}\mathsf P=\alpha(\rho_{pp}-\rho_p^2)+t_p=O(\epsilon)\)) and \(k_r=fq/2\) from the initial Cauchy
+intersection to \(r=3\) gives \(c_3=N_0(v)+O(\epsilon)\), \(k_3=M_0(v)+O(\epsilon)\), \(q_3=O(\epsilon)\)
+and \(\mathsf Q_3=H_i(v)+O(\epsilon)\).
+
+In the classical (\(\ell=0\), \(J(r)=r\)) outgoing ray equation \(r_v=\tfrac12N_0(v)(1-2M_0(v)/r)\) with \(0.99\le N_0\le1\), any
+positive outgoing ray with \(r\le\sigma_0=10^{-3}\) at some \(v\in[v_{\rm in},v_{\rm end}]\) satisfies
+\(r(v_{\rm end})\le0.126\) and thereafter \((r^2)_v=N_0(r-2M_f)\le-0.99(2-0.126)\), so it terminates before
+\(v_{\rm in}+0.259\), strictly prior to \(J_B=[v_{\rm in}+0.285,v_{\rm in}+0.315]\). By order preservation of the scalar ray equation,
+shooting backward from \(J_B\) at any fixed \(B\in(0,\sigma_0/4)\) stays above \(r\ge B/2\), reaches \(v=v_{\rm in}\)
+with radius exceeding \(\sigma_0>2B\) and a fixed label buffer \(p<v_{\rm in}-\beta\), and defines a compact
+positive-radius causal hull bounded by \(r=3\) and \(v=v_{\rm in}\).
+
+\emph{Step 1b: Regularized extension to \(r=B\).}
+On \(r\ge B/2\), the classical coefficients with
+the full regularized profile \(J(r)=r+a^2/r^2\) converge smoothly as \(\ell\to0\) and retain strict radius,
+label and metric margins. Solving
+the semilinear free characteristic system on this positive-radius hull from the attained \(H^4\oplus H^3\)
+data on \(v=v_{\rm in}\) and \(r=3\) extends the canonical prefix with uniform \(H^4\oplus H^3\) bounds; integrating
+the exact radial constraints from \(r=3\) to \(r=B\) yields, on \(J_B\) (where \(H_i(v)=0\)),
+\[
+ c_B=N_0(v)+O(\epsilon),\qquad k_B=M_f+O(\epsilon),\qquad q_B=O(\epsilon),\qquad \mathsf Q_B=O(\epsilon),
+\]
+together with positive upper and lower bounds on \(\Upsilon_B=\mathsf U_B/f_B\) and a finite bound on
+\(|\partial_p\Upsilon_B|\), all fixed before \(\ell\).
+
+\emph{Step 2: Passive incoming clock normalization.}
+Define \(V\) by \(dV/dv=N_0(v)\) while leaving the outgoing coordinate \(p\) untouched. Since \(N_0\) is the
+known smooth classical lapse for the full regularized profile \(J(r)\) with uniformly positive bounds and
+bounded derivatives, this sets the classical value of \(c_B\) to \(1\); the Schwarzian of \(v\mapsto V\) adds
+\(O(\alpha)=O(\epsilon)\) to \(t_V\), so the postpulse free terms satisfy \ref{sup:E5}.
+
+\emph{Step 3: Flushed trapped annulus down to \(r=R=(1+\theta)r_-\).}
+In the trapped areal chart \((r,V)\) on \(R\le r\le B\), put \(D=\partial_V+\frac{cf}{2}\partial_r\),
+\(b_0=2/(cf)\) and \(\mathsf H=\log\Upsilon\). The system \eqref{sup:ta-sys}--\eqref{sup:ta-der} takes the form
+\begin{equation}\label{sup:ta-areal}
+\begin{gathered}
+ \frac{c_r}{c}=g_{\rm c}q,\qquad k_r=\frac{fq}{2},\qquad \mathsf Q_r=-\alpha c^2fdk,\\
+ (\partial_r+b_0\partial_V)Y=-\frac{4\mathsf QY}{c^2kf^2}-4\alpha d\Bigl(\frac1k-2g_{\rm c}\Bigr),\qquad
+ (\partial_r+b_0\partial_V)\mathsf H=\frac{4g_{\rm c}\mathsf Q}{c^2f^2}.
+\end{gathered}
+\end{equation}
+On a bootstrap about \(c=1\), \(k=M_f\), unimodality of \(g_{\rm c}\) gives \(c_\theta g_{\rm c}\le|f|\le C_\theta g_{\rm c}\)
+and \(f<0\) on \([R,B]\). Splitting the backward radial transit at \(2r_-\), on \([2r_-,B]\) we have
+\(|f|\ge cg_{\rm c}\) with \(c\) independent of \(\theta\), costing at most \(C\int_{2r_-}^Bg_{\rm c}^{-1}dr\le CB^2+Ca\),
+while on \([R,2r_-]\) the inner-root slope \(|1-2M_fj(r)|\ge c(r/r_--1)\) costs \(Ca\log(1/\theta)\). Thus
+the full transit duration satisfies \(T_B\le CB^2+Ca(1+\log(1/\theta))\) with the \(B^2\) coefficient
+independent of \(\theta\). Fix \(B\) first so that \(CB^2\) fits strictly inside \(J_B\), which fixes the
+positive bounds \(0<\Upsilon_{\min}\le\Upsilon\le\Upsilon_{\max}\) (half and twice the \(B\)-data bounds); next fix \(\theta\)
+small to satisfy \ref{sup:E4}; finally choose \(\ell\) small.
+
+Put \(\zeta(r)=\min(1,(\ell/r)^4)\). On the bootstrap, \(|\mathsf Q|\le C(\epsilon+\gamma\zeta)\),
+\(\int_R^B|\mathsf Q|g_{\rm c}^{-2}dr\le C_\theta(\epsilon+\gamma a)\) and
+\(\alpha\int_r^Bg_{\rm c}|d|\,ds\le C_\theta\gamma\zeta(r)\). Integrating the \(Y\)-equation in
+\eqref{sup:ta-areal} from \(Y_B=O(\epsilon)\) gives \(|Y(r)|\le C_\theta(\epsilon+\gamma\zeta(r))\), and
+integrating \(c_r,k_r\) from the \(B\)-data closes the bootstrap with \(|c-1|+|k-M_f|\le K_\theta a\).
+Comparing against the exact signed reference primitives
+\[
+ \mathsf Q_{{\rm ref},M_f}(r)=\alpha M_f\int_r^\infty(1-2M_fg_{\rm c})d\,ds=-\frac{\alpha M_f}{2a^2}\bigl(1+o(1)\bigr),\qquad
+ Y_{{\rm ref},M_f}(r)=\frac{4}{M_f^2}\mathsf Q_{{\rm ref},M_f}(r)
+\]
+at \(r=R\) yields \(|\mathsf Q_R-\mathsf Q_{{\rm ref},M_f}(R)|\le C_\theta(\epsilon+\gamma a)\) and
+\(|Y_R-Y_{{\rm ref},M_f}(R)|\le C_\theta(\epsilon+\gamma\ell^{5/2}+\gamma^2a)=o(\alpha/a^2)\). Integrating
+\(D\mathsf H=2g_{\rm c}\mathsf Q/(cf)\) and its fixed-\(p\) derivative
+\(\partial_p(2g_{\rm c}\mathsf Q/(cf))=(2\Upsilon/c)(g_{\rm c}'\mathsf Q/f+g_{\rm c}\mathsf Q_r)\) gives
+\(\Upsilon\in[\Upsilon_{\min},\Upsilon_{\max}]\) and \(|\mathsf H_p|\le D_\theta\). Since \(\mathsf P_R=\Upsilon^2k^2Y_R\),
+\(\rho_p=-\Upsilon g_{\rm c}'k+\tfrac12\mathsf H_p\), and \((\rho_V)_r=-ck\beta'\) with \(\beta=j'/(w(1+w))\),
+evaluating at \(r=R\) yields the strictly negative current and first-jet boxes of \ref{sup:E1}--\ref{sup:E3}.
+
+\emph{Step 4a: First tangential \(V\)-derivatives along \(\mathcal R\).}
+Still in the trapped areal chart \((r,V)\) on \([R,B]\), the rational integral bounds give
+\(\int_R^Bg_{\rm c}^{-1}dr\le C\), \(\alpha\int_R^Bg_{\rm c}|d|\,dr\le C\), and
+\(\int_R^B(|Y|/g_{\rm c}+(|\mathsf Q|+|Y|)/g_{\rm c}^2+\alpha|d|)\,dr=o(1)\). Differentiating
+\eqref{sup:ta-areal} once in \(V\) at fixed \(r\) and bootstrapping \(A_1=\sup(|c_V|+|k_V|)\le K_1\) gives
+\(\|\mathsf Q_V\|_\infty\le C_B+CA_1\) and \(|(b_0)_V|\le CA_1/g_{\rm c}\); Gr\"onwall along the
+\(r\)-characteristics from \(Y_V|_B=O_B(\epsilon)\) yields \(\|Y_V\|_\infty=o(1)\), closing the bootstrap
+for \(A_1\) and then bounding \(\|\mathsf H_V\|_\infty\le C\).
+
+\emph{Step 4b: Second tangential \(L^2_V\) bounds along \(\mathcal R\).}
+Differentiating \eqref{sup:ta-areal} a second
+time in \(V\) produces a linear transport system in \((c,k,\mathsf Q,Y,\mathsf H)_{VV}\) whose coefficients
+are controlled by \(C(g_{\rm c}^{-1}+g_{\rm c}^{-2}+\alpha|d|+\alpha g_{\rm c}|d|)\) and whose characteristic
+Jacobian in \(V\) is bounded via \(\int|(b_0)_V|dr\le C\); \(L^2_V\)-Gr\"onwall from the \(H^4\oplus H^3\)
+traces on \(r=B\) yields \(\sup_{r\in[R,B]}\|(c,k,\mathsf Q,Y,\mathsf H)_{VV}(r,\cdot)\|_{L^2_V}\le C\).
+Since \(\mathsf P=\Upsilon^2k^2Y\), restricting to the compact subsegment \(\mathcal R\subset\{r=R\}\) completes the
+proof of \ref{sup:E2}.
+\end{proof}
+
+So \(\mathcal R\) is a compact trapped spacelike curve from the actual collapse prefix, with both null
+currents strictly negative, asymmetric in general, and varying tangentially along \(\mathcal R\). This is the
+constructed branch of the paper.
+
+\subsection{Proof of the branch estimates}\label{sup:ta-proof}
+
+In scaled null coordinates \((x,y)=(p/a,V/a)\), let \(\mathcal R\) be given as the graph \(y=y_{\mathcal R}(x)\)
+(equivalently \(x=x_{\mathcal R}(y)\)), with \(y_{\mathcal R}'(x)=-1/p_R'(V)\in[-C,-c]\) strictly negative
+and bounded. Fix a compact interior subsegment \(\mathcal R_0\Subset\mathcal R\) with fixed \(O(1)\) unscaled
+margins inside \(\mathcal R\), and let \(\mathcal W\) be the intersection of the future domain of dependence
+of \(\mathcal R\) with the set of points whose past null segments to \(\mathcal R\) have scaled lengths
+\(x-x_{\mathcal R}(y)\) and \(y-y_{\mathcal R}(x)\) at most \(C_0\mathfrak L\) (with \(C_0\) fixed in
+Lemma~\ref{sup:ta-high}). Because \(aC_0\mathfrak L=O(\ell^{3/2}\mathfrak L)\to0\), for small \(\ell\) the
+future region above \(\mathcal R_0\) of scaled depth \(C_0\mathfrak L\) lies strictly inside \(\mathcal W\)
+and preserves the postpulse label buffer \(p<v_{\rm in}-\beta/2\).
+
+\begin{lemma}[Two-dimensional bounds on \(\mathcal W\)]\label{sup:ta-apriori}
+For small \(\ell\), the solution of \eqref{sup:ta-sys} continues in \(\mathcal W\) up to any fixed multiple of
+the mass threshold \(\ell^{-1}\). Throughout \(\mathcal W\), \(R/2<r<2R\), the negative-current bounds
+\(-\mathcal P\in[\tfrac12p_1,2p_2]\) and \(-\mathcal Q\in[\tfrac12q_1,2q_2]\) hold,
+\(\rho_x\in[-K_A,-\kappa_A]\), \(\rho_y\in[-K_B,-\kappa_B]\), and
+\[
+ -Ch\le\mathsf U,\mathsf Z\le C\alpha/a,\qquad h|k|\le C(h+\alpha^2/a^2),\qquad
+ |\mathcal P_x|+|\mathcal Q_y|\le C\ell^{1/2}.
+\]
+\end{lemma}
+\begin{proof}
+Work up to the first exit from the bootstrap \(R/2<r<2R\), \(|\mathsf U|<U_{\rm box}\),
+\(|\mathsf Z|<Z_{\rm box}\) or the mass threshold \(|m_{\rm br}|=M_*:=a^2/\epsilon=\ell^{-1}\), where
+\(U_{\rm box},Z_{\rm box}\) are fixed constants strictly exceeding \(\sup_{\mathcal R}(|\mathsf U_R|,|\mathsf Z_R|)\).
+
+\emph{Fold-regular velocity coordinates and current preservation.}
+Introduce \(\tilde x=\mathsf U/g_{\rm c}\) and \(\tilde y=\mathsf Z/g_{\rm c}\). By \eqref{sup:ta-sys} and
+\eqref{sup:ta-der},
+\[
+ \tilde y_p=\frac{hg_{\rm c}'}{4g_{\rm c}^2}>0,\qquad \tilde x_V=\frac{hg_{\rm c}'}{4g_{\rm c}^2}>0,\qquad
+ \mathsf Q_{\tilde y}=\frac{4\alpha dg_{\rm c}^3k\,\tilde y}{g_{\rm c}'},\qquad
+ \mathsf P_{\tilde x}=\frac{4\alpha dg_{\rm c}^3k\,\tilde x}{g_{\rm c}'}.
+\]
+These equations cross both \(\mathsf U=0\) and \(\mathsf Z=0\) without dividing by either velocity. On
+\(r\in[R/2,2R]\) we have \(d<0\), \(g_{\rm c}'>0\), \(w\le\frac{17}{16}\), \(b\ge\frac1{8a^2}\), and
+\(|a^3d|\le Ca\). Integrating along each past null segment back to \(\mathcal R\) (using the bootstrap
+bounds \(|\mathsf U|\le U_{\rm box}\), \(|\mathsf Z|\le Z_{\rm box}\) and the exact mass formula
+\(hk=h/(2g_{\rm c})+2\mathsf U\mathsf Z/g_{\rm c}\)) yields
+\[
+ |\Delta\mathsf P|+|\Delta\mathsf Q|\le\frac{\alpha}{a^2}\,C(U_{\rm box}^2+Z_{\rm box}^2)(\ell^{1/2}+\gamma\ell^{3/2}),
+\]
+which for small \(\ell\) is smaller than the fixed margins of \ref{sup:E2}. Thus
+\(-\mathcal P\in[\tfrac12p_1,2p_2]\) and \(-\mathcal Q\in[\tfrac12q_1,2q_2]\) hold strictly throughout the
+bootstrap region, independently of intermediate signs of \(k\), \(\mathsf U\) or \(\mathsf Z\).
+
+\emph{Null Riccati trapping, velocities and radius.}
+Set \(\widehat P=-\mathcal P/w+(a^2/\alpha)t_p(p)\) and \(\widehat Q=-\mathcal Q/w+(a^2/\alpha)t_V(V)\). By
+\ref{sup:E5} the free terms are \(O(\ell^3)\). From \eqref{sup:ta-sys}, \(\rho_{xx}=\rho_x^2-\widehat P\)
+and \(\rho_{yy}=\rho_y^2-\widehat Q\). By \ref{sup:E3}, the right sides are strictly negative at
+\(\rho_x=-\kappa_A\) and \(\rho_y=-\kappa_B\), and strictly positive at \(\rho_x=-K_A\) and \(\rho_y=-K_B\), so
+\(\rho_x\in[-K_A,-\kappa_A]\) and \(\rho_y\in[-K_B,-\kappa_B]\) hold throughout. In particular, \(h\) decreases in both
+future null directions and decays at least like \(e^{-2\kappa_A(x-x_{\mathcal R}(y))}\) and
+\(e^{-2\kappa_B(y-y_{\mathcal R}(x))}\) from \(h|_{\mathcal R}\asymp1\).
+
+By \eqref{sup:ta-sys}, \(\partial_x(\mathsf U/h)=-(\alpha/a)g_{\rm c}\mathcal P/h>0\) and
+\(\partial_y(\mathsf Z/h)=-(\alpha/a)g_{\rm c}\mathcal Q/h>0\). Hence \(\mathsf U\ge-Ch\), the negative part
+of \(\mathsf U\) obeys \(\mathsf U_-\le u_0e^{-2\kappa_A(x-x_{\mathcal R}(y))}\), and where \(\mathsf U>0\) we
+have \(\mathsf U_x\le-2\kappa_A\mathsf U+C\alpha/a\), giving \(0\le\mathsf U_+\le C\alpha/a\); the same holds for
+\(\mathsf Z\). For small \(\ell\) this strictly improves the velocity boxes \(U_{\rm box},Z_{\rm box}\).
+Integrating \(r_x=a\mathsf U\) from \(\mathcal R\) gives
+\[
+ r\ge R-\frac{au_0}{2\kappa_A}>\frac{3R}{4},\qquad r\le R+C\alpha\mathfrak L<\frac{3R}{2}
+\]
+by \ref{sup:E4}, strictly improving the radius box \(R/2<r<2R\) and closing the bootstrap. At fixed \(\ell\),
+\(r>3R/4>0\), \(\rho\) remains finite (hence \(h>0\)), all unknowns stay in a compact set, and the free
+sources retain their finite \(H^3\) bounds, so the local characteristic solution continues up to any fixed
+multiple of \(\ell^{-1}\).
+
+\emph{Two-dimensional tangential current derivatives.}
+From \eqref{sup:ta-der}, \(\mathcal P_y=a^3d\,\mathsf Uhk\) and \(\mathcal Q_x=a^3d\,\mathsf Zhk\), while
+\((hk)_x=2\rho_xhk-2a\mathsf Z\mathsf P\) and \(\mathsf U_x=2\rho_x\mathsf U-ag_{\rm c}\mathsf P\). Along
+any past \(y\)-segment in \(\mathcal W\) back to \(\mathcal R\), \(\int_{y_{\mathcal R}(x)}^yh|k|\,dy'\le C\)
+(bounded \(k\) with exponential decay of \(h\) while \(k\le k_s\), and \(h|k|\le C\ell^5\) over scaled length
+\(O(\mathfrak L)\) thereafter). Differentiating \(\mathcal P_y\) in \(x\) using
+\(|a^3d|+|a^4d'|\le Ca\) gives \(|\mathcal P_{xy}|\le Ca(h|k|+\alpha/a)\), so integrating from
+\(y_{\mathcal R}(x)\) to \(y\) changes \(\mathcal P_x\) by at most \(Ca=O(\ell^{3/2})\). Along
+\(\mathcal R\), \ref{sup:E2} gives \(|\partial_V\mathsf P_R|\le C\), and converting to \(a\)-scaled variables
+via \(a^3/\alpha=O(\ell^{1/2})\) and \(\frac{d}{dx}\mathcal P(x,y_{\mathcal R}(x))=\mathcal P_x+y_{\mathcal R}'\mathcal P_y\)
+(with \(y_{\mathcal R}'=O(1)\) and \(\mathcal P_y=O(a)\)) yields \(|\mathcal P_x|\le C\ell^{1/2}\) on
+\(\mathcal R\), hence uniformly on \(\mathcal W\). The exchanged argument yields \(|\mathcal Q_y|\le C\ell^{1/2}\).
+\end{proof}
+
+\begin{lemma}[The high region and attainment of the endpoint]\label{sup:ta-high}
+There is a fixed threshold \(k_s>0\) such that wherever \(k\ge k_s\) in \(\mathcal W\),
+\[
+ \mathsf U,\mathsf Z\asymp\frac\alpha a,\qquad h\asymp\frac{(\alpha/a)^2}{k}\asymp\frac{\ell^5}{k}.
+\]
+For \(C_0\) sufficiently large and \(\ell\) sufficiently small, the radial curvature threshold
+\(\ell^4|R_g|=\ell^4|8bk/w|=1\) is attained at an interior point \(e_*=(x_*,y_*)\) of \(\mathcal W\) lying in
+the future domain of dependence of \(\mathcal R_0\) with \(p_*<v_{\rm in}-\beta/2\).
+\end{lemma}
+\begin{proof}
+If \(\mathsf U,\mathsf Z\le0\) then \(\mathsf U\mathsf Z/h\le Ch\le C\) and \(k\le C\); if they have opposite
+signs then \(k\le1/(2g_{\rm c})\). Hence for \(k_s\) large both \(\mathsf U\) and \(\mathsf Z\) are positive
+wherever \(k\ge k_s\), and \(k\le C\mathsf U\mathsf Z/h\) gives \(h\le C(\alpha/a)^2/k\). Because
+\(h|_{\mathcal R}\asymp1\) and \(|\rho_x|\le K_A\), every such point lies at scaled \(x\)-distance exceeding
+\(1\) from \(\mathcal R\). Integrating \(\partial_x(\mathsf U/h)\ge c(\alpha/a)/h\) from \(\mathcal R\) and
+retaining the last unit segment (on which \(h\) is at most a constant multiple of its final value) yields
+\(\mathsf U\ge-Ch+c\alpha/a\ge\tfrac12c\alpha/a\); symmetrically \(\mathsf Z\ge\tfrac12c\alpha/a\), and
+\(k\ge c(\alpha/a)^2/h\).
+
+For attainment, while \(\mathsf U\le0\) the null constraint gives
+\(\mathsf U_p\ge-(2\kappa_A/a)\mathsf U+g_{\min}p_1\alpha/(2a^2)\), so \(\mathsf U\) crosses zero within
+\(\tau_p=\frac{a}{2\kappa_A}\log\bigl(1+8\kappa_A u_0a/(g_{\min}p_1\alpha)\bigr)=O(a\mathfrak L)\) of \(\mathcal R\) and
+satisfies \(\mathsf U\ge u_*\alpha/a\) after an additional \(O(a)\). Symmetrically, \(\mathsf Z\ge z_*\alpha/a\)
+after a \(V\)-separation \(\tau_V=O(a\mathfrak L)\) from \(\mathcal R\). Fix \((p_0,V_0)\in\mathcal R_0\).
+Because \(p_R'(V)<0\), every point \((p,V)\) with \(p\ge p_1:=p_0+\tau_p+O(a)\) and
+\(V\ge V_1:=V_0+\tau_V+O(a)\) has both past null legs exceeding the fold deadlines, so
+\(\mathsf U\mathsf Z\ge u_*z_*(\alpha/a)^2\). Along the ray \(p=p_1\) for \(V\ge V_1\),
+\(h(p_1,V)\le h_{\max}e^{-2\kappa_B(V-V_1)/a}\) and \(J_{\min}:=\inf_{[R/2,2R]}J(r)>0\) force exponential mass growth
+\[
+ m_{\rm br}=\frac{J}{2}\Bigl(1+\frac{4\mathsf U\mathsf Z}{h}\Bigr)\ge\frac{2J_{\min}u_*z_*\alpha^2}{a^2h_{\max}}\,e^{2\kappa_B(V-V_1)/a},
+\]
+reaching \(M_*=a^2/\epsilon=\ell^{-1}\) within an additional duration \(\tau_{\rm mass}=O(a\mathfrak L)\).
+Since \(b\ge\frac1{8a^2}\), \(a^2b\to\frac12\), and \(m_{\rm br}=k/w\), the radial curvature \(\ell^4|R_g|=\ell^4|8bm_{\rm br}|=\ell^4|8bk/w|\) reaches
+\(1\) (at \(k=k_{\rm cap}\asymp\ell^{-1}\)) within total scaled distance \(C_0\mathfrak L\) of
+\(\mathcal R_0\), strictly inside \(\mathcal W\) with \(p_*<v_{\rm in}-\beta/2\) for all small \(\ell\).
+\end{proof}
+
+Choose the \emph{endpoint} \(e_*=(x_*,y_*)\) as the first point along the ray \(p=p_1\) of
+Lemma~\ref{sup:ta-high} at which \(\ell^4|8bk/w|\) reaches \(1\), so \(k(e_*)=k_{\rm cap}\asymp\ell^{-1}\).
+By \eqref{sup:ta-der} and Lemma~\ref{sup:ta-high}, \(k\) increases strictly in \(x\) and in \(y\) wherever
+\(k\ge k_s\), so the closed rectangle between any point of \(D=\{(x,y)\le e_*:k\ge k_s\}\) and \(e_*\) lies
+in \(D\subset\mathcal W\), and \(D\) has scaled side lengths at most \(C\mathfrak L\).
+
+\begin{proposition}\label{sup:ta-branchprop}
+The two-dimensional flushed-annulus branch satisfies \ref{sup:B1}--\ref{sup:B6} on \(D\).
+\end{proposition}
+\begin{proof}
+\emph{\ref{sup:B1} and \ref{sup:B3}.} By \eqref{sup:ta-der} and Lemma~\ref{sup:ta-high},
+\(k_x/k=-2a\mathsf Z\mathsf P/(hk)\asymp(\alpha/a)^2/(hk)\asymp1\), and likewise \(k_y/k\). Also
+\(r_x=a\mathsf U=O(\ell^{5/2}r)\) and \(r_y=a\mathsf Z=O(\ell^{5/2}r)\).
+
+\emph{\ref{sup:B2}.} Put \(\rho_1(x)=\rho(x,y_*)\) and \(\rho_2(y)=\rho(x_*,y)-\rho(e_*)\). On \(D\),
+\(\rho_{xy}=a^2bhk/w=O(\ell^5)\). Integrating \(\rho_{xy}\) over the segments and rectangle joining \((x,y)\)
+to \(e_*\) gives the three expansions. The bounds on \(s_1=-\rho_1'\) and \(s_2=-\rho_2'\) are those on
+\(\rho_x,\rho_y\) in Lemma~\ref{sup:ta-apriori}. For \(s_1'\), follow the line \(y=y_*\) back to
+\(\mathcal R\) and set \(E=\rho_x+\widehat P^{1/2}\) with \(\widehat P=-\mathcal P/w+(a^2/\alpha)t_p(p)\).
+Since \(|w_x|=O(\ell^{5/2})\), \(|\mathcal P_x|\le C\ell^{1/2}\) by Lemma~\ref{sup:ta-apriori}, and
+\(|(a^3/\alpha)t_p'(p)|=O(\ell^{9/2})\) by \ref{sup:E5}, we have \(\widehat P_x=O(\ell^{1/2})\), and
+\[
+ E_x=(\rho_x-\widehat P^{1/2})E+\tfrac12\widehat P^{-1/2}\widehat P_x .
+\]
+The coefficient \(\rho_x-\widehat P^{1/2}\) is at most \(\rho_x\le-\kappa_A<0\), so integrating from
+\(\mathcal R\) (where \(h\asymp1\)) to \(D\) (where \(h\le C\ell^5\)) gives
+\(|E|\le Ch^{1/2}+C\ell^{1/2}\le C\ell^{1/2}\) on \(D\). Hence
+\(-s_1'=\rho_{xx}=\rho_x^2-\widehat P=(\rho_x-\widehat P^{1/2})E=O(\ell^{1/2})\). The \(y\)-direction on
+\(x=x_*\) is identical using \(\widehat Q_y=O(\ell^{1/2})\).
+
+\emph{\ref{sup:B4}.} The spherical metric has
+\begin{equation}\label{sup:ta-ric}
+ R_{LL}=\frac{4g_{\rm c}\mathsf P}{rh},\quad R_{NN}=\frac{4g_{\rm c}\mathsf Q}{rh},\quad
+ R_{LN}=-\frac{2g_{\rm c}'k}{r}-\frac{4bk}{w},\quad
+ R_{\rm ang}=\frac{2g_{\rm c}k}{r^2}+\frac{2g_{\rm c}'k}{r}.
+\end{equation}
+So \(R_{LL},R_{NN}\asymp-\ell^{-1/2}h^{-1}\), and \(\mathcal A\asymp\ell^3h^{-2}\asymp k^2\ell^{-7}\). The
+product \(h^2\mathcal A=16c_{\rm A}\ell^4g_{\rm c}^2\mathsf P\mathsf Q/r^2\) varies along the centre line, of length
+\(O(\mathfrak L)\), only through \(\mathcal P,\mathcal Q\), whose \(x\)- and \(y\)-derivatives are
+\(O(\ell^{1/2})\) and \(O(\ell^9)\) (since \(\mathcal P_y=a^3d\,\mathsf Uhk=O(\ell^9)\) and
+\(\mathcal Q_x=O(\ell^9)\) on \(D\)), and through \(r\), by \ref{sup:B3}.
+
+\emph{\ref{sup:B5}.} By \eqref{sup:ta-ric}, \(|R_{LN}|+|R_{\rm ang}|\le Ck/a^2=Ck\ell^{-3}\) and
+\(|R_{LL}|+|R_{NN}|\le Ck\ell^{-11/2}\). With \(S\asymp k\ell^{-7}\) this is the bound on the Ricci entries. The
+Type-A tensor is \(T^A=\ell^4c_{\rm A}\mathsf H\) with
+\[
+ \mathsf H_{\mu\nu}=-R_{\mu\lambda}R_\nu{}^\lambda+\tfrac23\mathcal R_4R_{\mu\nu}
+ +\bigl(\tfrac12R_{\lambda\tau}R^{\lambda\tau}-\tfrac14\mathcal R_4^2\bigr)g_{\mu\nu},
+\]
+where \(\mathcal R_4\) is the scalar curvature. For a spherical metric,
+\[
+ \mathsf H_{LL}=\tfrac23R_{LL}(R_{LN}+2R_{\rm ang}),\qquad
+ \Pi(\mathsf H)=R_{LL}R_{NN}+\tfrac13(R_{\rm ang}^2-R_{LN}^2),
+\]
+and \(\mathsf H_{NN}\) is the exchanged expression. Hence
+\(|T^A_{LL}|+|T^A_{NN}|\le C\ell^4\cdot k\ell^{-11/2}\cdot k\ell^{-3}\le C\ell^{5/2}\mathcal A\), and
+\(\Pi(T^A)-\mathcal A=O(\ell^4k^2\ell^{-6})=O(\ell^5\mathcal A)\).
+
+\emph{\ref{sup:B6}.} Let \(\widehat g=r^{-2}g\), a product with the unit sphere, let \(\widehat\nabla\) be
+its connection, and let \(W\) be its scalar curvature. Then
+\[
+ W=\Bigl(\frac{8r^2b}{w}-4rg_{\rm c}'+4g_{\rm c}\Bigr)k=:\omega(r)\,k,\qquad
+ |\omega|+a|\omega'|+a^2|\omega''|\le Ca ,
+\]
+because the three terms cancel at order one: with \(r=a\xi\) they are \(4\xi^2-8\xi^2+4\xi^2\). The
+tensor \(\mathcal E^J\) is twelve times the Bach tensor of \(g\). By the conformal covariance of the Bach
+tensor, and its value on a product,
+\begin{equation}\label{sup:ta-bach}
+ \mathcal E^J_{ii}=-2r^{-2}\widehat\nabla_i\widehat\nabla_iW\quad(i=p,V),\qquad
+ \Pi(\mathcal E^J)=-r^{-4}\bigl(W^2-4W+2\widehat\Box W\bigr).
+\end{equation}
+The paper's Weyl coefficient \(c_{\rm cap}\) is the logarithmically running coupling of the Weyl-squared
+term, a fixed positive multiple of \(\ell^4\) times the logarithm of a power of \(1/\ell\). Only
+\(0<c_{\rm cap}\le C\mathfrak L\ell^4\) is used. Take \(G=2c_{\rm cap}r^{-2}W\). On
+\(D\), \(|W|+|W_x|+|W_y|\le Cak\), by \eqref{sup:ta-der}. So \(|G|\) and its scaled derivatives are at
+most \(C\mathfrak L\ell^4k/a\le C\mathfrak L\ell^{3/2}\). At \(e_*\) the affine derivatives are
+\((ah)^{-1}\partial_x\) and \((ah)^{-1}\partial_y\) with \(ah\asymp\ell^{15/2}\), which gives
+\(C\mathfrak L\ell^{-6}\).
+
+Write \(z=\log r\). With the choice of \(G\) the second derivatives of \(W\) cancel in the null
+entries, and
+\begin{align*}
+ (E_G)_{ii}&=12c_{\rm cap}r^{-2}z_i(W_i-Wz_i)\qquad(i=p,V),\\
+ \Pi(E_G)&=2c_{\rm cap}r^{-2}\bigl[W\,\Pi(\operatorname{Ric})+\tfrac12\Box W-3\nabla z\cdot\nabla W
+ +(4|\nabla z|^2-\Box z)W\bigr]\\
+ &\qquad+c_{\rm cap}r^{-4}\bigl(W^2-4W+2\widehat\Box W\bigr),
+\end{align*}
+where \(\Box\) and \(\nabla\) without a hat belong to \(-h\,dp\,dV\). Since \(z_x,z_y=O(\ell^{5/2})\), the
+frame entries are at most \(C(a^2h)^{-1}c_{\rm cap}a^{-2}\ell^{5/2}ak\le C\mathfrak L\ell^4kS\le C\mathfrak L\ell^3S\).
+For \(\Pi\), \eqref{sup:ta-der} gives
+\[
+ k_{pV}=\frac{2g_{\rm c}\mathsf P\mathsf Q}{h}-2\alpha d\,\mathsf U\mathsf Zk=O\Bigl(\frac{\alpha^2}{a^4h}\Bigr),
+\]
+and the other terms of \(W_{pV}\) are no larger than \(C\alpha^2/(a^3h)\). So the two d'Alembertian terms
+of \(W\) are at most \(Cc_{\rm cap}\alpha^2/(a^5h^2)\le C\mathfrak L\ell^{3/2}\mathcal A\). The
+remaining terms are bounded by \(Cc_{\rm cap}(\alpha k/(a^4h)+k^2/a^3+k/a^3)\), which is smaller
+still, since \(hk\asymp(\alpha/a)^2\).
+\end{proof}
+
+\subsection{The Hessian in null coordinates}
+
+For a spherical function \(f\), the Christoffel symbols of \(g\) give
+\begin{equation}\label{sup:ta-hess}
+\begin{split}
+ A[f]_{LL}&=-\frac{2}{a^2h}\bigl(f_{xx}-(\log h)_xf_x\bigr)+fR_{LL},\qquad
+ A[f]_{NN}=-\frac{2}{a^2h}\bigl(f_{yy}-(\log h)_yf_y\bigr)+fR_{NN},\\
+ \Pi(A[f])&=-\frac{2}{a^2h}f_{xy}+\frac{2}{a^2hr}(r_yf_x+r_xf_y)+f\,\Pi(\operatorname{Ric}).
+\end{split}
+\end{equation}
+Set \(f=F_{\rm tot}-G\). It is bounded by \(B=C_{\rm tot}+1\) for small \(\ell\), and
+\(\mathcal M=A[f]+E_G-T^A-S_{\rm rem}\).
+
+\paragraph{The centre line.} Let \(t=-\rho_1(x)-\rho_2(y)\) and \(\sigma=-\rho_1(x)+\rho_2(y)\). Then
+\(\partial_x=s_1(\partial_t+\partial_\sigma)\) and \(\partial_y=s_2(\partial_t-\partial_\sigma)\), and
+\(h=e^{-2t}(1+O(\mathfrak L^2\ell^5))\). The centre line is \(\sigma=\sigma(e_*)\), ending at \(e_*\).
+Along it \(x,y\) and \(k\) increase with \(t\). It starts where \(k=e^{C_k+1}k_s\); shift \(t\) so that it
+starts at \(0\) and ends at \(T\). By \ref{sup:B1}, \(e^{2T}\asymp k_{\rm cap}/k_s\), so
+\(e^T\asymp\ell^{-1/2}\) and \(T\le C\mathfrak L\).
+
+\begin{lemma}[Past segments]\label{sup:ta-seg}
+For every point \((x,y)\) of the centre line, the segments \([x-1,x]\times\{y\}\) and
+\(\{x\}\times[y-1,y]\) lie in \(D\), and \(h\) is decreasing along each.
+\end{lemma}
+\begin{proof}
+Suppose \(k<k_s\) somewhere on the first segment. Let \(x_1\) be the last point with
+\(k=k_s\). Integrating \(k_x/k\le C_k\) over \([x_1,x]\) gives \(\log(k(x,y)/k_s)\le C_k\), but
+\(k\ge e^{C_k+1}k_s\) on the centre line. The second segment is the same. By \ref{sup:B2},
+\((\log h)_x\) and \((\log h)_y\) are negative for small \(\ell\).
+\end{proof}
+
+\subsection{The two inequalities}
+
+From \ref{sup:B1}, \ref{sup:B4} and \(a^2=\ell^3\), multiplication by \(a^2h\) turns \(S\) into
+\(\ell\) and \(\mathcal A\) into a quantity of order \(\ell k\le C\). So the bounds above become
+errors of size
+\[
+ \eta=C|\log\ell|^{P'}\ell^{1/2}
+\]
+for a fixed power \(P'\): the largest are \(\mathsf m\ell\) from \(S_{\rm rem}\), \(\ell^{5/2}\) from the
+curvature terms, and \(\mathfrak L\ell^{3/2}\) from \(E_G\).
+
+\begin{lemma}[Null entries]\label{sup:ta-null}
+On \(D\), \(h\,\partial_x(h^{-1}f_x)\le\eta\) and \(h\,\partial_y(h^{-1}f_y)\le\eta\).
+\end{lemma}
+\begin{proof}
+The left side is \(f_{xx}-(\log h)_xf_x\). By \eqref{sup:ta-hess}, \(\mathcal M_{LL}>0\) bounds it by
+\(\tfrac12a^2h\) times \(fR_{LL}+(E_G)_{LL}-T^A_{LL}-(S_{\rm rem})_{LL}\). Each term is bounded in
+\ref{sup:B5}, \ref{sup:B6} or the hypothesis on \(S_{\rm rem}\).
+\end{proof}
+
+\begin{lemma}[Centre line]\label{sup:ta-line}
+On the centre line there are continuous functions \(\beta\) and \(q\), and \(J_0>0\), with
+\(|\beta|+|q|\le C\ell^{1/2}\) and \(J_0\ge c\,e^{2(t-T)}\), such that
+\[
+ f_{tt}+(1+\beta)f_t+q\,f_\sigma=-J_0+E_0-\Theta,\qquad E_0\le\eta,\quad
+ \Theta=\frac{a^2h}{4s_1s_2}\Bigl[\Pi(\mathcal M)+\tfrac12\bigl(a_0\mathcal M_{LL}+a_0^{-1}\mathcal M_{NN}\bigr)\Bigr]\ge0,
+\]
+where \(a_0=s_2/s_1\).
+\end{lemma}
+\begin{proof}
+\(\Theta\ge0\) because
+\(\tfrac12(a_0\mathcal M_{LL}+a_0^{-1}\mathcal M_{NN})\ge\sqrt{\mathcal M_{LL}\mathcal M_{NN}}\). Insert
+\eqref{sup:ta-hess}. In the \((t,\sigma)\) coordinates,
+\begin{align*}
+ f_{xx}&=s_1^2(f_{tt}+2f_{t\sigma}+f_{\sigma\sigma})+s_1'(f_t+f_\sigma),\\
+ f_{yy}&=s_2^2(f_{tt}-2f_{t\sigma}+f_{\sigma\sigma})+s_2'(f_t-f_\sigma),\qquad
+ f_{xy}=s_1s_2(f_{tt}-f_{\sigma\sigma}).
+\end{align*}
+With the weights \(a_0\) and \(a_0^{-1}\) the terms in \(f_{\sigma\sigma}\) and in \(f_{t\sigma}\) cancel.
+The second-derivative part of \(-\Theta\) becomes
+\[
+ f_{tt}+\Bigl(1+\tfrac14\bigl(s_1's_1^{-2}+s_2's_2^{-2}\bigr)\Bigr)f_t
+ +\tfrac14\bigl(s_1's_1^{-2}-s_2's_2^{-2}\bigr)f_\sigma ,
+\]
+up to coefficients of size \(O(\mathfrak L\ell^5)\) from \ref{sup:B2} and \(O(\ell^{5/2})\) from the
+\(r_x,r_y\) terms by \ref{sup:B3}. These define \(\beta\) and \(q\). The source part of \(\Theta\) contains
+\(-\Pi(T^A)\), which gives \(-J_0\) with \(J_0=a^2h\mathcal A/(4s_1s_2)\). By \ref{sup:B4}, \(h\mathcal A\) is
+proportional to \(h^{-1}\), hence to \(e^{2t}\), up to a factor tending to one, and at the endpoint
+\(a^2h\mathcal A\asymp\ell k_{\rm cap}\asymp1\). So \(J_0\ge c\,e^{2(t-T)}\). All the other source terms
+are at most \(\eta\).
+\end{proof}
+
+No sign of \(f_t\) and no property of the trace-anomaly profile was used; hence the bound is independent of any conformal-switch placement.
+
+\subsection{The endpoint}
+
+The affine derivative of the paper is \(D_i=h^{-1}\partial_i\) for \(i=p,V\). It is affine because the only
+nonzero Christoffel symbols of the radial metric are \(\Gamma^p_{pp}=(\log h)_p\) and \(\Gamma^V_{VV}=(\log h)_V\).
+The normalization is fixed, with no freedom depending on \(\ell\): \(g(D_p,\partial_V)=g(D_V,\partial_p)=-\frac12\). In scaled
+coordinates \(D_p=(ah)^{-1}\partial_x\) and \(D_V=(ah)^{-1}\partial_y\). Hence
+\[
+ D_pF_{\rm tot}=\frac{s_1}{ah}(f_t+f_\sigma)+D_pG,\qquad
+ D_VF_{\rm tot}=\frac{s_2}{ah}(f_t-f_\sigma)+D_VG .
+\]
+At the endpoint \(h\asymp\ell^6\), so both factors \(s_i/(ah)\) are at least \(K\ell^{-15/2}\) for some
+\(K>0\). Relative to them, \(D_iG\) is \(O(\mathfrak L\ell^{3/2})\le\eta\). By \ref{sup:B3},
+\(|D_ir|\le C\ell^{5/2}r/(ah)\le C\ell^{-5}r\le\eta\ell^{-15/2}r\).
+
+The mean of the two bracketed derivatives is \(f_t\). Lean integrates Lemma~\ref{sup:ta-line}, using
+Lemmas~\ref{sup:ta-seg} and~\ref{sup:ta-null} to bound \(|f_\sigma|\) by a constant minus \(f_t\), and
+finds \(f_t(e_*)\le-c/8\). So one ray has a bracket at most \(-c/8\), and that ray carries both bounds
+of the proposition.
+
+\subsection{The entering wedge}\label{sup:ta-wedge}
+
+The same obstruction holds at an earlier endpoint \(e_*\), with a mass \(k_*\ge k_s\) that need not be of
+order \(\ell^{-1}\). The centre line then starts at a much larger lapse, outside
+\(D\). As in Appendix~\ref{P-app:i-4} of the paper, the required bounds there are a condition, not a
+consequence of the proposition above. The condition is a closed set \(D_{\rm col}\) of points
+\(\{p\le p_*,V\le V_*\}\) with \(h\le2\ell^3\) and these properties, for some fixed \(\delta\in(0,1]\).
+\begin{enumerate}[label=(W\arabic*)]
+\item\label{sup:W1} \(\mathsf U,\mathsf Z\asymp\alpha/a\); \(-\partial_p\log h\) and \(-\partial_V\log h\) are
+\(\asymp a^{-1}\); \(a^2(|\partial_p^2\log h|+|\partial_V^2\log h|)\le C\ell^\delta\) and
+\(a^2|\partial_p\partial_V\log h|\le C\ell^{3/2}\); \(r\asymp a\); \(h_*:=h(e_*)\asymp\ell^5/k_*\); and
+\(k_s\le k_*\le C\ell^{-1}\).
+\item\label{sup:W2} \(\mathcal A\asymp\ell^3h^{-2}\), and \(h^2\mathcal A\) is constant up to a factor
+\(1+O(\mathfrak L\ell^\delta)\). Multiplied by \(a^2h\), the null entries of \(T^A\), of
+\(F_{\rm tot}\operatorname{Ric}\), of \(G\operatorname{Ric}\) and of \(E_G\), and
+\(F_{\rm tot}\Pi(\operatorname{Ric})\) and \(G\,\Pi(\operatorname{Ric})\), are at most \(C\ell^{5/2}\). Also \(|\Pi(T^A)-\mathcal A|+|\Pi(E_G)|\le C\mathfrak L\ell^\delta\mathcal A\). The function
+\(\widetilde f=F_{\rm tot}-G\) satisfies \(|\widetilde f|\le B\), and at \(e_*\) the derivatives of \(G\) in
+\(p/a\) and \(V/a\) are at most \(C\mathfrak L\ell^{5/2}k_*\).
+\item\label{sup:W3} The coframe test holds on \(D_{\rm col}\), and the entries of \(S_{\rm rem}\) are at most
+\(C\mathsf mS\) with a constant \(\mathsf m\ge1\).
+\item\label{sup:W4} \(D_{\rm col}\) contains the centre line and the past segments described next, and with each
+of their points the closed null rectangle between that point and \(e_*\). The solution and \(F_{\rm tot}\) are
+\(C^2\) up to the boundary of these sets.
+\end{enumerate}
+
+In this subsection we switch from \((p/a,V/a)\) to the log-lapse coordinates \(\hat x=\log(h_*/h(\cdot,V_*))\), \(\hat y=\log(h_*/h(p_*,\cdot))\), \(\tau=\tfrac12(\hat x+\hat y)\),
+\(\sigma=\tfrac12(\hat x-\hat y)\). By \ref{sup:W1} and \(\ell^5/k_*\le Ch\le C\ell^3\), these coordinates are at most \(C\mathfrak L\) in size on the sets of
+\ref{sup:W4}, and so are \(|p-p_*|/a\) and \(|V-V_*|/a\). Integrating the mixed derivative in \ref{sup:W1} over the
+rectangle to \(e_*\) gives
+\begin{equation}\label{sup:ta-wlapse}
+ \log h=\log h_*-\hat x-\hat y+O(\mathfrak L^2\ell^{3/2}).
+\end{equation}
+The centre line is \(\sigma=0\), from \(\tau_1<0\), where \(h=h_1:=2e^{-2}\ell^3\), to \(\tau=0\). By
+\eqref{sup:ta-wlapse} its length \(T=|\tau_1|\) satisfies \(e^T\asymp(h_1/h_*)^{1/2}\asymp\ell^{-1}k_*^{1/2}\), so
+\(T\le C\mathfrak L\) because \(k_*\le C\ell^{-1}\).
+Put \(t=\tau-\tau_1\). From the point of the line at \(t\), the past \(\hat x\)-segment reaches
+\(\{h=h_1\}\) after a length \(2t+O(\mathfrak L^2\ell^{3/2})\ge2t-1\). We continue it by a further length
+\(\tfrac32\). There \(h\le h_1e^{3/2+o(1)}<2\ell^3\), so the longer segment is compatible with
+\(D_{\rm col}\subset\{h\le2\ell^3\}\). The \(\hat y\)-segments are the same.
+
+\begin{lemma}\label{sup:ta-wline}
+On each such segment \(\widetilde f_{\hat x\hat x}+(1+\eta_{\hat x})\widetilde f_{\hat x}\le A\), or the same in \(\hat y\), with
+\(|\eta_{\hat x}|,|\eta_{\hat y}|\le C\ell^\delta\) and \(A=C(\mathsf m\ell+\ell^{5/2})\). On the centre line
+\[
+ \widetilde f_{\tau\tau}+(1+\beta_0)\widetilde f_\tau+\mathcal D\widetilde f_\sigma\le
+ -c_0\ell k_*e^{2(t-T)}+C(\mathsf m\ell+\ell^{5/2}),\qquad |\beta_0|+|\mathcal D|\le C\ell^\delta .
+\]
+\end{lemma}
+\begin{proof}
+Write \eqref{sup:ta-hess} in the new coordinates. Since \(\hat x_p=-\partial_p\log h(\cdot,V_*)\), the
+expression \(\widetilde f_{pp}-(\log h)_p\widetilde f_p\) equals \(\hat x_p^2\) times
+\(\widetilde f_{\hat x\hat x}+(\hat x_{pp}\hat x_p^{-2}-(\log h)_p\hat x_p^{-1})\widetilde f_{\hat x}\). By \ref{sup:W1} the bracket is
+\(1+O(\ell^\delta)\). The source terms, divided by \(2\hat x_p^2/h\asymp(a^2h)^{-1}\), are at most \(A\), as in
+Lemma~\ref{sup:ta-null}. For the second inequality use the weight \(a_0=\hat y_V/\hat x_p\) in the
+arithmetic--geometric mean. The second derivatives combine to
+\(\tfrac12(\widetilde f_{\hat x\hat x}+\widetilde f_{\hat y\hat y})+\widetilde f_{\hat x\hat y}=\tfrac12\widetilde f_{\tau\tau}\). With the two first-order
+coefficients \(1+\epsilon_{\hat x},1+\epsilon_{\hat y}\), which now include the \(O(\ell^{5/2})\) terms in \(r_p,r_V\),
+\[
+ (1+\epsilon_{\hat x})\widetilde f_{\hat x}+(1+\epsilon_{\hat y})\widetilde f_{\hat y}
+ =\bigl(1+\tfrac12(\epsilon_{\hat x}+\epsilon_{\hat y})\bigr)\widetilde f_\tau+\tfrac12(\epsilon_{\hat x}-\epsilon_{\hat y})\widetilde f_\sigma .
+\]
+The forcing is \(-\Pi(T^A)\) times a quantity \(\asymp a^2h\). By \ref{sup:W2} it is at most
+\(-c\,a^2h\mathcal A\), and \(a^2h\mathcal A\asymp\ell^6/h\asymp\ell k_*e^{2(t-T)}\) by \eqref{sup:ta-wlapse}.
+\end{proof}
+
+These are the inputs of the Lean theorem \lean{NativeWedge.supported}. Along each segment Lean picks a
+point of the last piece, of length \(\tfrac32\), where \(\widetilde f_{\hat x}\le4B/3\), and integrates forward. This bounds
+\(\widetilde f_\tau\pm\widetilde f_\sigma\) by a term decaying like \(e^{-7t/4}\) plus \(4A\). So the drift term
+\(\mathcal D\widetilde f_\sigma\) is kept, and its total effect at the endpoint is divided by
+\(\int_0^T\exp\bigl(\int_t^Ta\,ds\bigr)dt\), where \(a=1+\beta_0+|\mathcal D|\). Since \(|a-1|T\le C\ell^\delta\mathfrak L\), this is
+comparable to \(\int_0^Te^{T-t}dt\asymp\ell^{-1}k_*^{1/2}\). The conclusion is
+\(\widetilde f_\tau(e_*)\le-\tfrac1{12}c_0\ell k_*\) whenever \(k_*\ge C\mathsf m\), \(k_s\) is large and
+\(\ell\) is small. At \(e_*\) the affine derivatives are \(\hat x_ph^{-1}\partial_{\hat x}\) and
+\(\hat y_Vh^{-1}\partial_{\hat y}\), with factors \(\asymp k_*\ell^{-13/2}\). Relative to them the derivative of \(G\)
+is \(O(\mathfrak L\ell^{5/2}k_*)\), and the logarithmic derivative of \(r\) is \(O(\ell^{5/2})\). Both are
+small against \(\ell k_*\). This gives the slope
+\(-ck_*^2\ell^{-11/2}\) and the current \(-c'k_*^2\ell^{-17/2}\) on one ray.
+
+\subsection{Correspondence with Lean}
+
+The theorem \lean{HighCap.attained} is in \lean{Singularity/HighCapReturn.lean}. Its inputs
+\lean{Coframe} and \lean{Leg} are in \lean{Singularity/HighCapLine.lean}. In Lean, \lean{x} is
+\(\ell\), and \lean{price C n x} is \(\eta\).
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.67\linewidth}@{}}
+\caption{Correspondence with Lean for the attained high-curvature branch (Section~\ref{sup:typea}).}\label{tab:ta-lean1}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{B}, \lean{s}, \lean{c}, \lean{I}, \lean{K}, \lean{C}, \lean{R} & \(C_{\rm tot}+1\); the lower bound of \(s_1,s_2\); the constant in \(J_0\ge ce^{2(t-T)}\); a constant with \(4I\ell^{-1/2}\le e^T\); the affine constant; the constant in \(\eta\); the constant in \(r\le R\ell^{3/2}\). \\
+\lean{T}, \(\varepsilon\) & The length of the centre line, and the bound \(|\beta|+|q|\le C\ell^{1/2}\). Both \(\varepsilon\) and \(\varepsilon T\) are at most \(\eta\), since \(T\le C\mathfrak L\). \\
+\lean{n} & The power \(P'\) in \(\eta\). \lean{C} is the largest of the finitely many constants in the errors, so one \(\eta\) bounds them all. \\
+\lean{g}, \lean{v}, \lean{dv}, \lean{a} & \(f\), \(f_t\), \(f_{tt}\) on the centre line, and \(1+\beta+|q|\). Since \(f\) is \(C^2\) up to \(e_*\), \lean{g} is extended beyond each end of \([0,T]\) by its second Taylor polynomial there, with \lean{v} and \lean{dv} its derivatives. So the two-sided derivatives exist at the ends. Only \lean{a}, which is not differentiated, is extended by constants. \\
+\lean{Coframe}: \lean{L}, \lean{N}, \lean{P}, \lean{w} & \(\mathcal M_{LL}\), \(\mathcal M_{NN}\), \(\Pi(\mathcal M)\), \(s_2/s_1\). \\
+\lean{Coframe}: \lean{G}, \lean{J}, \lean{E} & \(4s_1s_2/(a^2h)\), and \(GJ_0\), \(GE_0\). The balance equation is Lemma~\ref{sup:ta-line}. \\
+\lean{Coframe}: \lean{p}, \lean{q}, \(\sigma\) & \(1+\beta\), \(q\), \(f_\sigma\) at the same point. \\
+The argument \(\sigma\) of the theorem & \(f_\sigma(e_*)\), the value of the previous one at \(t=T\). So the two entries of \lean{jet} are \(f_t\pm f_\sigma\) at \(e_*\), the bracketed derivatives on the two rays. \\
+\lean{Leg} (two) & The unit segments of Lemma~\ref{sup:ta-seg}, with \(f\), \(f_x\) or \(f_y\), and \(h\), extended past the ends by Taylor polynomials as above; the multiplier is \(s_1\) or \(s_2\). The last inequality is Lemma~\ref{sup:ta-null}. \\
+\lean{affine}, \lean{response}, \lean{dr} & \(s_i/(ah)\); \(D_iG\) divided by it; \(D_ir\), at \(e_*\). \\
+\lean{r}, \lean{f} & The areal radius and \(F_{\rm tot}\) at \(e_*\). \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+The theorem \lean{NativeWedge.supported} is in \lean{Singularity/NativeWedgeReturn.lean}, and its
+predicate \lean{Segment} in \lean{Singularity/NativeWedgeSegments.lean}. All its hypotheses rest on
+\ref{sup:W1}--\ref{sup:W4}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.67\linewidth}@{}}
+\caption{Correspondence with Lean for the entering wedge (Section~\ref{sup:ta-wedge}).}\label{tab:ta-lean2}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+The wedge & \ref{sup:W1}--\ref{sup:W4}: \emph{condition}. \\
+\lean{g}, \lean{v}, \lean{dv}, \(\mathtt{f}\sigma\) & \(\widetilde f\), \(\widetilde f_\tau\), \(\widetilde f_{\tau\tau}\), \(\widetilde f_\sigma\) on the centre line, as functions of \(t\), extended past the ends by Taylor polynomials. \\
+\lean{L\_cf}, \lean{N\_cf}, \lean{P\_cf}, \lean{w\_cf}, \lean{K\_cf} & \(\mathcal M_{LL}\), \(\mathcal M_{NN}\), \(\Pi(\mathcal M)\), \(a_0=\hat y_V/\hat x_p\), and \(\hat x_p\hat y_V/h\). \\
+\lean{hduration}, \lean{c\_I} & \(e^T\asymp\ell^{-1}k_*^{1/2}\). \\
+\lean{hbalance} & The identity in the proof of Lemma~\ref{sup:ta-wline}, before the mean inequality: \(\Pi(\mathcal M)+\frac12(a_0\mathcal M_{LL}+a_0^{-1}\mathcal M_{NN})\) equals \(-\frac{\hat x_p\hat y_V}h\bigl[\widetilde f_{\tau\tau}+(1+\beta_0)\widetilde f_\tau+\mathcal D\widetilde f_\sigma\bigr]\) plus the source terms. \lean{A\_cf} is the part of these from \(\Pi(T^A)\), with the opposite sign, and \lean{E\_cf} the rest. \\
+\lean{hcoframe}, \lean{hforcing\_cf} & \ref{sup:W3}, and the size of the source terms; \lean{R\_coframe} is their error. \\
+\lean{ha\_cont} & The coefficients are continuous on \([0,T]\) and extended by constants. \\
+\lean{hdrift}, \lean{hdrift}\(\sigma\), \lean{hD\_le}, \lean{hslow} & \(1+\beta_0+|\mathcal D|\) is within \(\varepsilon=C\ell^\delta\) of one, \(|\mathcal D|\le C\ell^\delta\), and \(\varepsilon T\le C\ell^\delta\mathfrak L\). \\
+\lean{hseg} & The extended past segments, with the first inequality of Lemma~\ref{sup:ta-wline}; \(1+\eta_{\hat x}\ge\tfrac78\), extended by a constant. The matching \lean{w = 2 * v x} is \(\widetilde f_\tau+\widetilde f_\sigma=2\widetilde f_{\hat x}\), and \(\widetilde f_\tau-\widetilde f_\sigma=2\widetilde f_{\hat y}\). \\
+\lean{hR\_le} & \lean{R\_coframe} and \(4A|\mathcal D|\) together are at most \(C\mathsf m\ell\), since \(\mathsf m\ge1\) and \(|\mathcal D|\le C\). \\
+\lean{w}, \lean{u}, \lean{hmatch} & Weights \(\tfrac12,\tfrac12\) and \(\widetilde f_\tau\pm\widetilde f_\sigma\) at \(e_*\), whose mean is \(\widetilde f_\tau\). \\
+\lean{affine}, \lean{response} & \(\hat x_p/(2h_*)\) and \(\hat y_V/(2h_*)\), and \(D_iG\) divided by them, that is \(2G_{\hat x}\) and \(2G_{\hat y}\). They are \(O(\mathfrak L\ell^{5/2}k_*)\). \\
+\lean{f\_end}, \lean{dr}, \lean{hradiusTerm}, \lean{hradius} & \(F_{\rm tot}(e_*)\), bounded by \(C_{\rm tot}\); \(D_ir\), at most \(C\ell^{5/2}r\) times the affine factor; and \(r\asymp\ell^{3/2}\). \\
+\lean{hk\_domM}, \lean{hks\_ge}, \lean{hell\_small}, \lean{hslow} & The order of choices: first the constants of \ref{sup:W1}--\ref{sup:W3}, then \(k_s\) large, then \(k_*\ge\max(k_s,C\mathsf m)\), then \(\ell\) small. \\
+\bottomrule
+\end{longtable}
+\end{center}

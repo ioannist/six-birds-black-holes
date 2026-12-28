@@ -1,0 +1,70 @@
+{
+  "schema": "bh-selected-canonical-source-consuming-return-v1",
+  "recorded_utc": "2026-11-11T15:53:17.321848+00:00",
+  "status": "DISCHARGED_BY_EXISTING_INDEPENDENTLY_ACCEPTED_CANONICAL_SOURCE_RETURN",
+  "original_obligation": {
+    "id": "SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH",
+    "required_payload": "Actual common source/prior/dynamics/readout applicability when the accepted smoothness fixture is consumed by a selected wedge/design/physical closure source.",
+    "not_paid_by": "Existence of one smooth prescribed-field experiment or a shared schedule name; the exact identity fixture is not declared an approximate-design or continuum-replica gravitational source.",
+    "original_reference": "Original proposal3.3/3.4 and SCR_SMOOTHNESS_INPUT at its actual matching source/regime.",
+    "consumers": [
+      "P9.INDEPENDENCE",
+      "P9.EXACT",
+      "P9.APPROX",
+      "P9.RESIDUE",
+      "P9.AUDIT"
+    ]
+  },
+  "accepted_parent": {
+    "path": "bridges/replica/gravitational_return/JT_CANONICAL_WCE_SOURCE_INDEPENDENCE_RETURN_v01.json",
+    "sha256": "5e1c72e61ebc1c0ce0f2fae5222d5e6949f4ac220a2005a253a14b4e95a9d87b"
+  },
+  "reused_independent_review": {
+    "path": "review/P6_JT_CANONICAL_SOURCE_INDEPENDENCE_REVIEW_20261111_v01.md",
+    "sha256": "85736c7b6e23a08ea683c334d3a53c0cf6c2f97d80f33d9e78191f71d10d5c55"
+  },
+  "no_new_mathematical_premise": true,
+  "exact_return": {
+    "source_and_prior": "Actual selected canonical nativewall DPP/finite-bin native word law under its explicit before-input E_star/OWN Z_star, not the old identity fixture or assumed old MM weights.",
+    "dynamics_and_clock": "Actual full-reference canonical/material unitary port and original same full-input word across clocks, with real common-past join and prescribed positive-lapse material chronology.",
+    "readout_and_instrument": "Actual named material B0/A0 ports, full private-bank compatible instrument, same universal header/polar receiver and complete source-independent Context class.",
+    "positive_applicability": "NEW pointwise Haar/native coupling eta_hat<eta directly instantiates accepted recovery/all-subset/terminal/resource/joint-positive estimates. Actual full e2 bounds early Choi x; at error accuracy1/1024 and physical allowance1/1024, Bell score>=383/512>7/10 on its stated good event; failure<=min(1,7*2^12/N).",
+    "negative_applicability": "Full-input rainbow retains actual original Ref, genuine k0, material pair and all histories, with x=0; same paid receiver score>=511/512.",
+    "accepted_review_anchor": "Review sections3-4 explicitly accepts these same-A/same-source/prescribed-worldline consuming adapters; no fresh construction/review is required."
+  },
+  "scope": "Original source/prior/dynamics/readout matching requirement for the SELECTED controlled canonical-boundary/prescribed-material design source. This does not identify material A0 with a local canonical JT or4D horizon field, supply microscopic hardware, total stress or coupled formation, or settle external C4. Those are DIFFERENT retained requirements.",
+  "historical_inputs": [
+    {
+      "original_path": "closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+      "snapshot": {
+        "path": "review/execution/P9_SELECTED_CANONICAL_SOURCE_CONSUMER_20261111_v01/PREVIOUS_INPUTS/closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+        "sha256": "2113d88659a0a0000ad55e8e0575673862a57fd6edfbde00480f1ac9acdf949e"
+      }
+    },
+    {
+      "original_path": "closure/smoothness_adapter/CONTRACT.json",
+      "snapshot": {
+        "path": "review/execution/P9_SELECTED_CANONICAL_SOURCE_CONSUMER_20261111_v01/PREVIOUS_INPUTS/closure/smoothness_adapter/CONTRACT.json",
+        "sha256": "34524aef20d62812f2d6c16e67c1e5a305a9bea5ba15c8f3987f5c10446190dd"
+      }
+    },
+    {
+      "original_path": "closure/smoothness_adapter/RESULTS.json",
+      "snapshot": {
+        "path": "review/execution/P9_SELECTED_CANONICAL_SOURCE_CONSUMER_20261111_v01/PREVIOUS_INPUTS/closure/smoothness_adapter/RESULTS.json",
+        "sha256": "c44a0fac503cea594fb7cb71f64a4c92b68fb171285373f6f1b475ee577a2d23"
+      }
+    }
+  ],
+  "original_requirement_not_narrowed": "The required source-match payload has no local-field, microscopic-hardware or4D clause. They remain separately named in the unchanged other atoms. No absent physical certificate is assigned zero.",
+  "new_consuming_obligations_closed": [
+    "SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH"
+  ],
+  "new_original85_row_credit": 0,
+  "new_Lean_or_written_mathematical_proofs": 0,
+  "new_independent_reviews": 0,
+  "repeated_accepted_reviews": 0,
+  "new_compiler_producer_control_runs": 0,
+  "next_substantive_action": "Advance SMOOTH_MATERIAL_HARDWARE_RETURN at its unchanged microscopic finite-speed source/sensor/router/control criterion, with actual error bounds returned to OriginalLayerPortReturn(14) and every source tick counted. Read the existing BufferedDiaryEncoder/finite-radius receiver/barrier/router results and their failed controls before choosing one new construction. Exact declared finite generators and ideal retarded-guide equations alone are explicitly insufficient. Keep source-matched local/coupled stress, whole-field, 4D/transverse and observer-resource consumers separate; no new RH/source/selector work or repeated accepted review. External positive C4 remains open.",
+  "full_goal_complete": false
+}

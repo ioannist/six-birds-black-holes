@@ -1,0 +1,134 @@
+{
+  "schema": "bh-actual-nominal-h4-return-v1",
+  "recorded_utc": "2026-11-12T23:57:30.509738+00:00",
+  "status": "ACCEPTED_ACTUAL_NOMINAL_BARE_1PLUS1_WHOLE_EXTERIOR_AND_REFLECTED_CENTRE_PREFIX",
+  "target": "Actual original M4,ell1,alpha1/(96pi) physical-affine-vacuum exterior p<=0,v<=4 and original reflected-centre prefix. No loaded apparatus or global/4D claim.",
+  "theorem": "Actual original-data coupled solution exists through v4 in required one-sided sectors, earns original constraints/metric/mass/current identities and shell/axis laws, has finite sector fields/required jets and2D curvature on this finite window, and satisfies six shell budgets and strict reflected-interior bootstrap. No approximate source or future safe box supplied.",
+  "mathematical_grade": "Written analytic construction plus rigorous classical interval computation under stated IEEE float64 assumptions; not new Lean PDE mechanization.",
+  "actual_source_certificate": {
+    "schema": "bh-ledger-positive-darboux-check-v1",
+    "result": "PASS",
+    "map_pass": true,
+    "output_pass": true,
+    "map_maxima": {
+      "S": {
+        "ratio": 0.9708737811984213,
+        "time_cell": 0,
+        "label_cell": 568,
+        "upper": 0.0010043875950241541,
+        "barrier": 0.0010345192284257222
+      },
+      "X": {
+        "ratio": 0.9708737815067044,
+        "time_cell": 0,
+        "label_cell": 1449,
+        "upper": 3.431727192647187e-07,
+        "barrier": 3.534679026269996e-07
+      },
+      "Gamma": {
+        "ratio": 0.970873786407503,
+        "time_cell": 0,
+        "label_cell": 1462,
+        "upper": 6.14340387818049e-09,
+        "barrier": 6.327705994527625e-09
+      },
+      "Pi": {
+        "ratio": 0.9708737864069334,
+        "time_cell": 0,
+        "label_cell": 1449,
+        "upper": 4.502211847913019e-11,
+        "barrier": 4.6372782033543906e-11
+      }
+    },
+    "exact_float_comparison_violations": {
+      "S": 0,
+      "X": 0,
+      "Gamma": 0,
+      "Pi": 0
+    },
+    "sharpened_reference": true,
+    "Gstar_upper": 16.021109208889058,
+    "Jstar_upper": 3.196443913165297,
+    "principal_gap_lower": 0.9994199736502722,
+    "source_upper": 0.024183685273181623,
+    "source_time_cell": 1023,
+    "shell_X_upper": 1.4091789538354924,
+    "time_cells": 1024,
+    "label_cells": 1463,
+    "cutoff": 32.036496350364985,
+    "sha256": {
+      "review/work/P9_SMOOTHNESS/ledger_classical_certificate_20261112/DYADIC_BARRIER_CANDIDATE_v02.npz": "77ab180c119fc74c19d649628f297c6222388812d1a2d2de28a547ea79449b60",
+      "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/CLASSICAL_REFERENCE_CELLS_v01.npz": "2ad0e85487eff445bbe943af9aad4bac8cd99e91529e26c4f5a6aef02698a797",
+      "review/work/P9_SMOOTHNESS/ledger_classical_certificate_20261112/check_ledger_envelope.py": "99374c12a0f88f1d13c9cd82f0f4225fef4c98a35bd6aa4b6b753d1de3351efa",
+      "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/interval_reference.py": "0c75d0cc380acb1c9bb2cbe2864985b41edb538a489e0e061cce4ceed85a4e86",
+      "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/sharpen_reference.py": "2db30aff3dfd9b739fcf24b665527a0b66a91748a886188160f0e992f120de8d"
+    },
+    "scope": "Four-unit original regulated 1+1 bare-source applicability only, contingent on written bridge/tail proof and acceptance; no global/loaded-source/observer/4D credit."
+  },
+  "returned_shell_budgets": {
+    "radius": "0<=rb<113/300<2/5",
+    "speed": "0<drb/dV<6239/1800<7/2",
+    "Hb": "<=2/25<1/8",
+    "total_current": "strictly negative; original state retained under V clock",
+    "history": "<=3179/2208<2",
+    "J1": "<=232067/14155776<1/60"
+  },
+  "returned_interior_margins": {
+    "self_kernel": "<1/8",
+    "rP": "<=821/840<1",
+    "h": "<=9727/21000<1/2",
+    "radius": "<2/5<1/2",
+    "rV": "<7/2<4"
+  },
+  "independent_acceptance": {
+    "input": "review/execution/P9_NOMINAL_H4_LEDGER_ACCEPTANCE_INPUT_20261112_v01.json",
+    "input_sha256": "f9c4528f0cffebe70575740bfa11925e5f0fde0a176b53ef10861eb9784165ae",
+    "review": "review/P9_NOMINAL_H4_LEDGER_ACCEPTANCE_REVIEW_20261112_v01.md",
+    "review_sha256": "ebe23c2761d9c8172027c80cc24a5c0a69627181264b73c689943f91af23ff24",
+    "verdict": "ACCEPT",
+    "substantive_repairs": 0,
+    "reviewed_once": true
+  },
+  "new_evidence_sha256": {
+    "review/work/P9_SMOOTHNESS/coupled_regular_formation_20261111/CorrectedLedgerTubeComparisonLaw_20261112_v01.md": "4587d5d9dde56a4b7fbbb33a19449b34d0663d62fc366e2abe8ba72e75820189",
+    "review/work/P9_SMOOTHNESS/ledger_classical_certificate_20261112/PositiveDarbouxCertificateReturn_20261112_v01.md": "0f145891b77d70ca52a2a7023af3c61e97c9e501f5d728894c5f702c091615e5",
+    "review/work/P9_SMOOTHNESS/ledger_classical_certificate_20261112/check_ledger_envelope.py": "99374c12a0f88f1d13c9cd82f0f4225fef4c98a35bd6aa4b6b753d1de3351efa",
+    "review/work/P9_SMOOTHNESS/ledger_classical_certificate_20261112/LEDGER_ENVELOPE_CHECK_v02.json": "13343edbb5803e9d846a3aef48eee9e18e529aef6376b374cbd88d0a805bc8c3",
+    "review/work/P9_SMOOTHNESS/ledger_classical_certificate_20261112/DYADIC_BARRIER_CANDIDATE_v02.npz": "77ab180c119fc74c19d649628f297c6222388812d1a2d2de28a547ea79449b60",
+    "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/interval_reference.py": "0c75d0cc380acb1c9bb2cbe2864985b41edb538a489e0e061cce4ceed85a4e86",
+    "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/ReferenceCellsDerivation_20261112_v01.md": "1a96a151fb220bf067d4fe9e94375ffbb605b445c1a5a0feef0184b9c30f1795",
+    "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/FirstIntegralIntersection_20261112_v01.md": "65b140829aa65e22d9b6d7192be686fb97c06129cb936f9ba94661f973693ced",
+    "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/sharpen_reference.py": "2db30aff3dfd9b739fcf24b665527a0b66a91748a886188160f0e992f120de8d",
+    "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/CLASSICAL_REFERENCE_CELLS_v01.json": "7be79a7f43aba63281f60f5e69752fedfcf09dbffcade26f25eebb20a436e843",
+    "review/work/P9_SMOOTHNESS/ledger_reference_cells_20261112/CLASSICAL_REFERENCE_SHARPENED_v01.json": "f1241f53bb945a098de97db90af820d22d8966ec4f0ab213c9e9b53b31e22fbb",
+    "review/work/P9_SMOOTHNESS/ledger_tail_certificate_20261112/TailSupersolution_20261112_v01.md": "9d37cf4cff9e5d9b83137a2e8a9370dd83ebdc683ef256861af438585ef1aad7",
+    "review/work/P9_SMOOTHNESS/ledger_tail_certificate_20261112/TAIL_RATIONAL_CHECK.json": "2134efb0f63e479219562eb8bc6255dd6c480c9dcbe06371fde0f429d6b97cc0",
+    "review/work/P9_SMOOTHNESS/classical_trace_certificate_20261112/ClassicalTraceReturn_20261112_v01.md": "59014d4295c8c25c0780a0c498863fdaae94140e8fcd760bcde39e9e9575824e",
+    "review/work/P9_SMOOTHNESS/classical_trace_certificate_20261112/CLASSICAL_TRACE_EXACT_v01.json": "79a06c857ee56f1a7e8a71d564827564a896178409cdcbbe436cb0f7632c8166"
+  },
+  "reused_consumer_sha256": {
+    "review/work/P9_SMOOTHNESS/coupled_regular_formation_20261111/CausalMassKernelAndJointPrefixBootstrap_20261112_v01.md": "ae5172ddd2fa3cce3a66c9553ca1c5e7caaf3fe62df6ace546aa2bf0aacfffcf",
+    "review/work/P9_SMOOTHNESS/coupled_regular_formation_20261111/AffineCoefficientSourceBudgetReturn_20261112_v01.md": "3de071151e557be29cb124aacb94e56068189835bff1dc6599059924c4249375",
+    "review/work/P9_SMOOTHNESS/coupled_regular_formation_20261111/ANALYTIC_DENSITY_SOURCE_CONSTRUCTION_RETURN_v01.json": "4a9fc6c03fd1304081ba552cbca00edf444bc749afd3b20d5c64f651cba27fe9"
+  },
+  "classification": "DIRECT_TARGET_GAIN_FOR_ORIGINAL_NOMINAL_FINITE_PREFIX_CHILD; NO_FULL_PHYSICAL_ATOM_CREDIT",
+  "all_five_full_physical_duties": "OPEN",
+  "full_physical_duties": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT(global endpoint remains)",
+    "SMOOTH_INSERTED_TOTAL_STRESS",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH",
+    "SMOOTH_PHYSICAL_OBSERVER_RESOURCE_MATCH",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION"
+  ],
+  "new_original85_rows": 0,
+  "new_full_physical_atoms": 0,
+  "new_Lean_exports": 0,
+  "original85_counts": {
+    "proved": 75,
+    "verified_import": 2,
+    "implemented": 7,
+    "waiting_external": 1
+  },
+  "full_goal_complete": false,
+  "next_action": "Leave finite-prefix ladder. Construct global/endpoint source-and-clock control in the density/ledger carrier with actual return to endpoint/escape. No global stationarity or physical curvature claim from finite numerical probes. No automaticH8/H16 or unchanged review replay."
+}

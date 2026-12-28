@@ -1,0 +1,125 @@
+import SixBirdsBH.Replica.Gravitational.ReplicaDiracTangent
+import SixBirdsBH.Replica.Gravitational.ReplicaDiracQuotient
+import SixBirdsBH.Replica.Gravitational.ReplicaDiracExhaustion
+import SixBirdsBH.Replica.Gravitational.ReplicaDiracReturn
+
+/-!
+# Rejecting Axiom Audit — Independent Dirac Gravitational Receiving Coefficient (`prop:replica` (vi))
+-/
+
+-- ReplicaDiracTangent.lean (32)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.FirstCapDiracSource
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapDirection
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapDirection_inner_eq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapDirection_norm_sq_eq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapSectorNormSq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapTangent
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapTangent_local_orth
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapTangent_norm_sq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapWord_flavorCharge_orth
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.first_cap_f22_lambda2_return
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.graded_even_odd_inner_zero
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.interactingF22
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.interactingPurity
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.purity_loss_quad_coeff_from_swap
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.sqrt_windowAntisymBilinNormSq_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.sqrt_windowAntisymNormSq_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.subOrthonormal_parseval_proj_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.unitary_eigen_inner_zero
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisym
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisymBilin
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisymBilinNormSq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisymBilinNormSq_nonneg
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisymBilinNormSq_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisymNormSq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisymNormSq_eq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisymNormSq_nonneg
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisym_expand
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowAntisym_tensor_eq_zero
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowNormSq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowNormSq_eq_windowCycle_zero
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowNormSq_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.windowNormSq_nonneg
+
+-- ReplicaDiracQuotient.lean (21)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.capAlpha
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.capAlphaPrime
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.capAlphaPrime_eq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.capAlpha_add_capAlphaPrime
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.capAlpha_re_nonneg
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.doubleCapIntegral
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.doubleCapIntegral_ownReceiving_eq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.doubleCapPrefactor
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.doubleCapPrefactor_realTime
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.factorOneGravReceivingB2
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.factorOneGravReceivingB2_eq_doubleCap
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.formal_mean_quotient_second_order_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.formal_mean_two_factor_quotient_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.gravReceivingJ
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.inv_add_expansion
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.norm_inv_add_remainder_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.ownReceivingQuotient
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.ownReceivingQuotient_ne_quotientOfExpectations
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.ownReceivingQuotient_sub_quotientOfExpectations
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.quotientOfExpectationsCoeff
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.quotient_second_order_exact
+
+-- ReplicaDiracExhaustion.lean (21)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.cubicGaussianAntideriv
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.cubicGaussianAntideriv_tendsto_zero
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.cubicGaussianTailBound
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.cubic_gaussian_pointwise_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.cubic_gaussian_tail_bound
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.cubic_gaussian_tail_tendsto_zero
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.doubleCap_handle_exhaustion_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.doubleCap_sheet_switch_exhaustion_control
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.handle_integral_exhaustion_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.hasDerivAt_cubicGaussianAntideriv
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.integrableOn_cubicGaussian_Ioi
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.integral_Ioi_cubicGaussian_exact
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.jtTrumpet
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.markedGaussianRate
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.markedLinearPrice
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.marked_handle_integrand_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.ownReceivingQuotient_exhaustion_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.two_sinh_half_le_exp_half
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.unmarkedGaussianRate
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.unmarked_handle_integrand_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.wpVolume11
+
+-- ReplicaDiracReturn.lean (35)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.B_grav2_R
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.B_grav2_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.C_AZ_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.C_FZ_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.C_ZZ_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.ExchangedFactorPair
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.IndependentDiracGeometricSource
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.J_grav_R
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.J_grav_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.annularCFZIntegrand
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.annularCZZIntegrand
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.annular_covariance_well_defined
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.dirac_independent_receiving_master_return
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.diskA_tau
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.diskA_tau_exchanged_eq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.firstCapSectorNormSq_eq_diskA_tau
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.gA_R
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.gA_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.gF_R
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.gF_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.gZ_R
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.gZ_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.geomTimeZ
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.independent_dirac_receiving_return
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.markedHandleIntegrand
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.marked_handle_exhaustion
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.nuTop
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.realTimeZ
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.twoFactorGravReceivingB2_R
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.twoFactorGravReceivingB2_full
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.two_factor_independent_receiving_assembly
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.unmarkedHandleIntegrand
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.unmarked_handle_exhaustion
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.wpVolume11_le_quad
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaDirac.wpVolume11_pos

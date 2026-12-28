@@ -1,0 +1,20 @@
+{
+  "schema": "perfect-tensor-original-cut3-Clifford-decoder-word-v1",
+  "derivation": "Exact signed-Pauli elimination of access-only logical images from the fixed tensor; no entropy/row fitting.",
+  "access_wires": [0,1,2],
+  "erased_wire": 3,
+  "output_wires": {"D": 0, "F": 1, "gauge_to_discard": 2},
+  "matrix_convention": "Execution order, first listed gate first; native H,Sdg,X,Z,CX conventions.",
+  "decoder_execution_order": [
+    ["Sdg",0], ["H",0], ["Sdg",2], ["H",2],
+    ["CX",1,0], ["CX",2,0], ["CX",0,1], ["CX",0,2],
+    ["Z",0], ["X",0], ["H",1], ["Sdg",2], ["H",2],
+    ["CX",2,1], ["H",2], ["CX",1,2], ["H",2], ["Sdg",2], ["Z",2]
+  ],
+  "access_frame_mapped_to_standard_XZ": {
+    "X_D": "-ZXZ", "Z_D": "-YZY",
+    "X_F": "+ZZX", "Z_F": "+YYZ",
+    "X_gauge": "+ZYY", "Z_gauge": "+XZZ"
+  },
+  "claim_scope": "Apply this fixed word on R3, then discard its gauge wire. Exact uniform DF recovery with arbitrary Ref/E_F; no minimum-depth claim."
+}

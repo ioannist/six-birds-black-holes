@@ -1,0 +1,308 @@
+% Sources: CLAIMS C-11, C-12, N2, C-03, C-05d; OUTLINE U9.0-U9.2.
+\section{Hair}\label{sec:s09}
+
+% --- U9.0: the question, a finite answer, the circuit and history recalled. Rows: --.
+The classical uniqueness theorems say that a black hole's exterior shows almost nothing of how the
+hole was made. Under their regularity and asymptotic-flatness hypotheses, a static vacuum exterior is
+Schwarzschild and a stationary axisymmetric vacuum exterior is
+Kerr~\cite{israel1967event,carter1971axisymmetric,robinson1975uniqueness}. The nondegenerate
+electrovacuum case gives Kerr--Newman, fixed by mass, angular momentum and electric
+charge~\cite{mazur1982uniqueness}; Ruffini and Wheeler tell the history~\cite{ruffini1971introducing}.
+Hawking, Perry and Strominger proposed that soft degrees of freedom at the horizon, with their
+conserved charges, constrain what evaporation produces~\cite{hawking2016soft}. We pose the hair question operationally: can a hole carry a label that its exterior does not show
+now but that later outputs reveal?
+
+In the terms of the opening question of Section~\ref{sec:s01}, the five-qubit circuit places the missing
+distinction for hair in the outside variables. The hole holds a memory of the order of its operations
+that the current radiation does not show (Theorem~\ref{thm:one}, item~4).
+
+A finite answer is a proved statement on a declared carrier, and the upshot of this section is that such operational hair exists on declared finite carriers, while
+gravitational soft hair is not identified. One kind of answer
+is an operation on the hole
+that leaves the complete current exterior state unchanged while a specified later readout tells the
+difference. Another is a specified action on edge memories, with its stated limits. This section gives
+both: reversible hole memory on finite codes and sources, and a kinematic Bondi--Metzner--Sachs (BMS)
+action on finite edge memories, with a stationary scalar scattering result on Schwarzschild that
+carries the same action. None of these identifies gravitational soft hair.
+
+Section~\ref{sec:s09-memory} establishes reversible hole memory on sector-first codes, and
+Section~\ref{sec:s09-taxonomy} links the circuit's formation actions to an eight-state stationary scan
+alongside a five-class open-memory classification and six-wire comparison. The four-dimensional history
+carries protected retrieval of named outputs (Proposition~\ref{prop:prefix}) rather than arbitrary
+stored data or gravitational soft hair (Section~\ref{sec:s09-bms}).
+
+% --- U9.1: reversible hole memory on finite carriers; the scan. Rows: C-11.
+\subsection{Reversible hole memory}\label{sec:s09-memory}
+
+The five-qubit circuit's reversible hole memory at cut~1 (Figure~\ref{fig:hair}) has a general form.
+On a native finite horizon code, an operation inside the hole can leave the complete current exterior
+state untouched while an actual terminal readout distinguishes the label it changed. The
+\defterm{native sector-first horizon code} emits the exterior-label wires before the interior-label
+wires. It uses the one-hot catalogue of Section~\ref{sec:s08-fibre}, with one fixed exterior basis
+value in each code sector.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\linewidth]{figures/fig8_hair.pdf}
+\caption{\textbf{Two hole operations that leave cut-1 radiation unchanged still record their order.}
+Starting at cut~1 from formation \(01\) on the five-qubit circuit, noncommuting interventions
+\(V_0,V_1\) act on \(\wire{L},\wire{A}\) inside the hole without changing cut-1 radiation; after full
+emission, the terminal inverse reads \(11\) (solid) versus \(10\) (dashed). Standalone Lean
+(Section~\ref{sec:s02}); general sector-first code in Proposition~\ref{prop:memory}.}
+\label{fig:hair}
+\end{figure}
+
+At the sector-first cut of Section~\ref{sec:s08-fibre}, all the exterior-label wires have left and
+the interior-label wires have not. There the complete current radiation density depends only on the
+sector, and identifies it exactly, while the terminal readout distinguishes the full label. A
+\defterm{hole-local} operation acts only on the hole. The operation used below swaps two catalogue
+labels within one sector, so it cannot change the radiation density at that cut, yet the terminal
+readout sees the swap.
+
+\begin{proposition}[Reversible hole memory on sector-first codes]\label{prop:memory}
+\grade{Lean-core}
+In the native sector-first horizon code, a hole-local memory operation preserves the complete current
+exterior state, while an actual terminal readout distinguishes the changed label.
+\end{proposition}
+
+The reversibility is that of the swap on labels: applying it twice restores the label. Is this just
+unitarity? Unitarity gives a related fact: on a closed carrier, after a common legal unitary suffix,
+two input densities have the same complete terminal depth-two tomographic laws exactly when they are
+equal (item~(ii) of Proposition~\ref{prop:companions}, Appendix~\ref{sec:s02-morelimits}).
+Proposition~\ref{prop:memory} says more in two respects: it holds the complete current exterior state
+fixed, rather than a coarse description of the exterior, and it names one actual terminal readout that
+separates the labels. Unitarity alone gives neither.
+
+Coleman, Preskill and Wilczek are a precedent at the level of the concept of quantum hair on black
+holes~\cite{coleman1992quantum}. What the finite code adds is a specific equality of current radiation
+states together with a terminal experiment that separates the labels.
+
+\subsection{Open-memory classification, stationary scan and six-wire comparison}\label{sec:s09-taxonomy}
+
+Beyond sector-first codes, operational hair raises two abstract classification questions: which hidden
+memories support persistent noncommuting group actions rather than static labels, and whether
+installation costs remain invariant under lawful changes of presentation? Proposition~\ref{prop:memory-taxonomy}
+answers both on abstract finite open-memory models. It sorts finite open memories by what their current
+view, the part an outside observer reads now, says about a label that predicts later readouts, and by
+what the admitted actions do. The \defterm{rank} of an action counts its distinct output labels. There
+are five types.
+\begin{itemize}
+\item \defterm{Flat}: the current view determines the label.
+\item \defterm{Inert}: the view does not, and only the identity action is admitted.
+\item \defterm{Aperiodic-active}: not flat, a nonidentity action is admitted, and every action is
+eventually of period one.
+\item \defterm{Transiently group-bearing}: some action is eventually of period greater than one, and
+no such action has minimum rank.
+\item \defterm{Kernel-coherent}: some action is eventually of period greater than one, and one such
+action has minimum rank.
+\end{itemize}
+
+For black-hole hair, showing that a hidden hole operation exists does not say what an observer must
+pay to prepare or invoke it. The same proposition therefore prices two concrete routes that install
+one memory action from a state in which it was absent, separating having an action from paying for its
+implementation. \defterm{Tokens}
+are units of account, the \defterm{tariff} charges each command, and the \defterm{price vector} lists
+the charges by category. The two routes are these.
+\begin{itemize}
+\item The external route fetches the registered code, rents apparatus, observes and then installs.
+\item The internal route compiles the request to copy the sector, audits, maintains and then installs.
+\end{itemize}
+The tariff charges one token in each command's category before installation and three interface tokens
+for installation. So both routes cost six tokens, but the external route pays in source access,
+interface, apparatus and observer, and the internal route in interface, computation, audit and
+maintenance. A \defterm{lawful change of presentation} transports the source and target data and the
+receipt labels while keeping the purchase and its price.
+
+\begin{definition*}[Terms]
+The \defterm{finite-horizon path-reversal KL} is the Kullback--Leibler divergence between the law of
+paths over a finite horizon and the law of their time reversals; it is zero when the dynamics cannot
+be told from its reverse. The autonomous scan of Proposition~\ref{prop:memory-taxonomy}(ii) below has
+four system labels and two clock phases. At each step a fair coin either flips the clock or applies the
+swap of the current phase, whose transition matrices (the \defterm{phase kernels}) are the permutations
+\(A=(1\,2)\) and \(B=(2\,3)\) on labels \(0\)--\(3\). The resulting chain on eight states has a uniform
+stationary law and detailed balance. The system labels \(0\)--\(3\) are the circuit's two-bit formation
+labels read as binary integers, so label \(1\) is \(01\), and labels \(3\) and \(2\) are \(11\) and
+\(10\). From system label \(1\) the two orders end at labels \(3\) and \(2\), and their specified
+stationary histories of three steps start in different phases, each with probability \(1/64\).
+\end{definition*}
+
+\begin{proposition}[Open-memory classes, stationary scan and acquisition tariffs]\label{prop:memory-taxonomy}
+\grade{Lean-core, including the stated open-memory, scan and acquisition examples}
+\begin{enumerate}
+\item[(i)] The finite open-memory construction realizes all five types: flat, inert, aperiodic-active,
+transiently group-bearing and kernel-coherent. It implements the admitted catalogue actions with a
+fresh input record that is then discarded.
+\item[(ii)] The separate autonomous scan has noncommuting phase actions with distinct recorded
+endpoints and zero stationary entropy production.
+\item[(iii)] Two charged acquisition routes install the same two-CX gate sequence; each costs six
+tokens under the declared tariff, but their price vectors differ. Lawful changes of presentation
+preserve both receipts, with their distinct purchase histories and prices.
+\end{enumerate}
+\end{proposition}
+
+If the admitted actions are the group generated by the indicated permutations, the sector-first witness
+of Proposition~\ref{prop:memory}, like the five-qubit formation-\(01\) witness, is kernel-coherent. In
+(i), discarding the fresh input record preserves the stated output of each action: for a permutation
+the retained label still determines the input label, while a reset can merge inputs. The discard is a
+feature of the catalogue construction, not a claim about reversible dynamics or thermodynamic work. In
+(ii), the order diagnostic—the absolute value of the \((1,3)\) entry of the commutator of the two phase
+kernels—equals \(1\), while the stationary entropy production and finite-horizon path-reversal KL
+vanish. Thus the two specified histories end differently with no stationary dissipation. The standalone
+circuit theorem identifies each formation-label intervention of the five-qubit circuit with the
+matching phase action of this scan (scan results Lean-core; identification Standalone Lean).
+
+Finally, the six-wire carrier of Section~\ref{sec:s08-fibre} shows what a thermal description hides
+even when the native radiation separates the inputs.
+
+\begin{proposition}[Thermal masking on the six-wire source]\label{prop:memory-sixwire}
+\grade{Lean-core}
+On the six-wire number-energy source of Section~\ref{sec:s08-fibre}, whose diary qubit takes one of two
+basis values, both values give the same complete radiation density at cut 4. At cut 6 the original
+native radiation distinguishes them exactly, while their mean-matched Gibbs descriptions coincide.
+\end{proposition}
+
+Had the Gibbs description been kept as the terminal record, the native terminal distinction would be
+lost. All carriers in Sections~\ref{sec:s09-memory}--\ref{sec:s09-taxonomy} are finite codes and
+sources, separate from the five-qubit circuit and from the four-dimensional history; reversible hole
+memory is not BMS soft hair and does not resolve the information puzzle through hair.
+Appendix~\ref{app:h} gives the proofs.
+
+% --- U9.2: the kinematic BMS action, stationary scalar scattering, N2, dressed scattering. Rows: C-12, N2.
+\subsection{The kinematic BMS action and stationary scalar scattering}\label{sec:s09-bms}
+
+Finite memories on the sphere can carry faithful edge translations whose decoded actions converge
+uniformly to the retarded-time and vacuum-parameter actions of a supertranslation. A separate
+stationary scattering problem on Schwarzschild then represents the same edge translations by phases on
+a prepared scalar covariance.
+
+The \defterm{kinematic BMS action} consists of the finite edge-memory transformations and their
+specified limits. The model takes the round unit sphere as the sphere of directions at null infinity.
+A supertranslation with parameter \(f\) shifts retarded time, \(u\mapsto u+f(\Omega)\) in direction
+\(\Omega\), and shifts the vacuum parameter, \(C_{\rm vac}\mapsto C_{\rm vac}+f\). The construction samples \(f\) on a finite set of directions, which we call \defterm{edges}; they are
+sample points on the sphere, not gravitational edge modes. It stores the samples in cyclic registers
+and reconstructs the decoded shift as the grid is refined. It establishes the action and its uniform limit. Identifying either with a gravitational charge, a gravitational flux or a solution of field equations
+would be a separate result; the end of this section compares the setting with dressed scattering.
+
+\begin{definition*}[Terms of Proposition~\ref{prop:bms}]\leavevmode
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item At stage \(j\), let \(N=j+1\) and let \(E\) be the finite set of sample directions on the unit
+sphere; each carries a cyclic register of period \(q_{\rm e}=2N^2+1\), giving translation group
+\(\mathbb Z_{q_{\rm e}}^E\).
+\item The \defterm{no-wrap bound} keeps the relevant integer sums and inverses inside the centred
+decoding range.
+\item Each edge memory has a \defterm{current view}, the model's declared hard Boolean projection of
+its state, and a decoded \defterm{arrival}, the retarded time read out later.
+\item The \defterm{autonomous reversible lift} runs the finite protocol on its own, reversibly, with
+its phase clock carried in its state.
+\item Angular reconstruction at a direction averages two values: the decoded value at its nearest
+sample, and the value found by rotating the query a half-turn, taking the nearest sample there, and
+rotating back.
+\end{itemize}
+\end{definition*}
+
+\begin{proposition}[The kinematic BMS action]\label{prop:bms}
+\grade{Lean-core}
+The proof constructs finite edge memories on the unit sphere, the full faithful edge-translation group
+\(\mathbb Z_{q_{\rm e}}^E\), the no-wrap and reconstruction bounds, and the finite protocol.
+\begin{enumerate}
+\item[(i)] Equal current views can have different future arrivals.
+\item[(ii)] At its uniform stationary law, the autonomous reversible lift has zero entropy production
+and zero finite-horizon path-reversal KL.
+\item[(iii)] For each fixed continuous translation parameter \(f\), and each fixed continuous vacuum
+parameter \(C_{\rm vac}\) in the vacuum comparison, the decoded retarded-time and vacuum-parameter
+actions converge uniformly in angle, in the \(C^0\) sense. The retarded-time convergence is also
+uniform over every starting retarded time. The construction proves the angular reconstruction bounds
+and eventually meets the no-wrap bounds for each fixed bounded set of parameter values that the
+comparison needs.
+\end{enumerate}
+\end{proposition}
+
+What does this show about hair? A finite register can carry a supertranslation-type label that its declared current view does not
+show, and, under the no-wrap and reconstruction hypotheses, the finite action has the continuum action
+as its limit. No physical gravitational charge is identified. At a fixed angle and initial retarded time zero, the
+exhibited pair has the same current view and decoded arrivals \(0\) and \(1/N\): it agrees on the
+current label and is separated by the later arrival readout.
+
+The autonomous protocol carries its phase
+clock in its state, and at its uniform stationary law the forward and reversed path laws agree at
+every finite horizon. At a finite stage the cyclic group always acts exactly. Within the no-wrap bounds the decoded real
+shifts are guaranteed to add and invert correctly; outside them the real decoding can fail. Continuum BMS memory is the kinematic background~\cite{strominger2016gravitational}.
+
+\defterm{Stationary scalar scattering} here provides a concrete physical-field carrier realizing the
+kinematic BMS phase action of Proposition~\ref{prop:bms}. It scatters a scalar field on the
+Schwarzschild exterior (\(M=1\)) at \(\omega=\pi/2\) to build a prepared outgoing covariance on which
+the finite edge translations act by phases.
+
+\begin{definition*}[Terms of Proposition~\ref{prop:scalar}]\leavevmode
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item The \defterm{Jost construction} solves the radial wave equation with a prescribed
+travelling-wave asymptote at one end. Because the radial potential is real, the Wronskian of a solution and its complex conjugate is
+constant, giving the flux identity between reflection and transmission. For angular momentum
+\(\ell=0,1\), \(\gamma_\ell\) is the transmitted-to-incident scalar flux ratio weighting the monopole
+and full dipole multiplet at frequency \(\omega\).
+\item The \defterm{prepared kernel} \(K(\Omega_1,\Omega_2)\) is the two-angle covariance of the
+outgoing scalar field after filtering the input to the monopole and full dipole at that frequency;
+sampled at pairs of edge directions it gives positive semidefinite matrices.
+\item The \defterm{character action} of an edge shift \(g\in\mathbb Z_{q_{\rm e}}^E\) multiplies each
+entry by opposite phases,
+\begin{equation}
+K(\Omega_1,\Omega_2)\ \longmapsto\ e^{i\phi_g(\Omega_1)}\,K(\Omega_1,\Omega_2)\,e^{-i\phi_g(\Omega_2)},
+\end{equation}
+where \(\phi_g(\Omega)=-\omega_j d_g(\Omega)\) combines the rounded frequency \(\omega_j\) with the
+reconstructed shift \(d_g(\Omega)\) of \(g\) at direction \(\Omega\) (converging uniformly to
+\(-\omega f(\Omega)\)). In the matched detector comparison, the same phase transports the detector
+modes and preserves their covariance readout.
+\end{itemize}
+\end{definition*}
+
+\begin{proposition}[Stationary scalar scattering]\label{prop:scalar}
+\leavevmode
+\begin{enumerate}
+\item[(i)] The explicit Schwarzschild Jost construction derives the Wronskian flux identities.
+\item[(ii)] At \(M=1\) and \(\omega=\pi/2\), its rigorous enclosures are \(\gamma_0\in[100/121,1]\)
+and \(\gamma_1\in[4/49,1]\) for angular modes \(0\) and \(1\).
+\item[(iii)] Given the flux identities of (i), the Lean assembly proves that the sampled matrices of
+the prepared kernel are positive. Independently of those identities, the finite phase action is exact
+and agrees at the sample directions with the correspondingly phase-transformed kernel.
+\item[(iv)] The same finite edge translations act by phase characters on the sampled prepared scalar
+covariance, and the transformed kernels converge uniformly in both angles at the fixed physical
+frequency. Exact code identifies the covariance of the outgoing scalar field prepared in the monopole
+and full dipole multiplets, and its readout in the selected detector.
+\end{enumerate}
+\end{proposition}
+\noindent\emph{Grades:} Lean-focused, with exact code, for~(i)--(ii); Lean-focused for~(iii), with
+positivity conditional on~(i); for~(iv), Lean-focused for the action, Lean-core for its convergence,
+and exact code for the identification.
+
+At this one frequency, Lean bounds from below the fraction of scalar flux transmitted in the monopole
+and dipole multiplets:
+\begin{equation}
+\gamma_0\in\Bigl[\frac{100}{121},\,1\Bigr]\quad\Bigl(\frac{100}{121}\approx 0.826\Bigr),\qquad
+\gamma_1\in\Bigl[\frac{4}{49},\,1\Bigr]\quad\Bigl(\frac{4}{49}\approx 0.082\Bigr).
+\end{equation}
+The transmission weights are those of the fixed physical frequency, and the matched detector is
+carried along by the phase.
+The prepared-kernel assembly assumes the flux identities, which the Lean proof of (i) supplies.
+Boonserm and Visser give stronger lower bounds for the same transmission
+probabilities~\cite{boonserm2008bounding}. Our enclosures are not the best known; they are the ones
+the prepared-kernel proof uses. Appendix~\ref{app:h} gives the proofs of Propositions~\ref{prop:bms}
+and~\ref{prop:scalar}.
+
+None of this is gravitational soft hair. On the five physical carriers examined, neither our search of the programme's records nor the carriers' own records identify nontrivial
+gravitational soft charge, or radiative shear, news or memory. Section~\ref{sec:s11} names the five
+carriers, states the mean-metric facts behind this and gives the coverage of the search. The
+kinematic BMS action and the scalar scattering result keep their own scopes.
+
+How would these results compare with dressed scattering? Under their infrared factorization
+hypotheses, Mirbabayi and Porrati obtain a dressed scattering matrix that acts trivially on the soft
+factor~\cite{mirbabayi2016dressed}; there, conservation of soft charge adds no correlations between
+early and late hard radiation. Bousso and Porrati give a related canonical decoupling of soft variables
+from hard dynamics in four-dimensional asymptotically flat gravity and
+electromagnetism~\cite{bousso2017soft}. A comparison would need a map from the finite memory label or
+the edge action to a dressed scattering observable, and a check of the infrared factorization
+hypotheses. Even an identification with a charge would leave open whether the readout separates the
+relevant histories of hard radiation.
+
+\paragraph*{Where this section leads.}
+Section~\ref{sec:s06} turns from what a hole can hide to what can be accessed jointly, the question
+behind the AMPS firewall.

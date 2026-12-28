@@ -1,0 +1,311 @@
+\section{Three separate physical realizations}\label{sup:real}
+
+This section contains the continuum steps of Proposition~\ref{P-prop:realizations}. The three parts concern three different carriers. No result about one carrier is used for another; only constructions and lemmas that hold for several of them are reused. Parts (i) and (iii) are treated here (Sections~\ref{sup:real-one} and~\ref{sup:real-esu}--\ref{sup:real-esu-source}, with their Lean tables consolidated in Section~\ref{sup:real-lean-three}), while part (ii) occupies Section~\ref{sup:jto} on its own because the global JT strip carries its own dynamical reference-field, wire-ring, and dilaton-positivity analysis. In each part the finite protocol, its probabilities and its purities are Lean's; what is proved here is that the prescribed physical system produces the finite data that Lean assumes.
+
+\subsection{Part (i): the \texorpdfstring{\(1+1\)}{1+1} source}\label{sup:real-one}
+
+\paragraph{Geometry.} Let \(M>0\), let a null shell of mass \(M\) fall in at the advanced time \(v_{\rm S}\), and put \(p_H=v_{\rm S}-4M\), \(v_H=v_{\rm S}+8M\). As coordinates use the advanced time \(v\) and the label \(q\) of an outgoing radial ray, which is the advanced time at which the ray left the regular centre \(q=v\). For \(v>v_{\rm S}\) put
+\[
+ V=4M\,e^{(v-v_{\rm S})/4M},\qquad V_H=4Me^2,\qquad s\,V=-16M^2\,x\,e^x,\qquad r=2M(1+x),
+\]
+where \(r\) is the areal radius and \(s\) labels the outgoing rays, \(s=0\) on the horizon and \(s>0\) inside, together with Kruskal coordinates \(T=\frac12(s+V-V_H)\), \(X=\frac12(V-s-V_H)\) and conformal factor \(\Omega^2=e^{-x}/(1+x)\). Continuing a ray back through the shell gives (with \(W_0\) the principal branch of the Lambert \(W\) function)
+\begin{equation}\label{sup:real-p}
+ q=p(s)=p_H-4M\,W_0\bigl(-s/4M\bigr),\qquad s<4M/e .
+\end{equation}
+The collapse metric is \(-\mathsf C_{\rm old}\,dq\,dv\), with \(\mathsf C_{\rm old}=1\) for \(v<v_{\rm S}\) and \(\mathsf C_{\rm old}>0\) continuous across the shell. Let \(\mathsf K\) be a compact regular domain (\(r>0\)) containing the early capture cores, both interior and exterior cavities, the sensors, the early record null rays, and the central unit-energy radial geodesic through the early record. On the global half-plane \(q<v\), the \emph{prescribed six-tick source} uses the smooth positive conformal factor \(\log\mathsf C=\chi_{\rm col}\log\mathsf C_{\rm old}\), where \(\chi_{\rm col}=1\) on a neighbourhood of \(\mathsf K\) and smoothly flattens the distant collector patch around \(v-q=2R_{\rm c}\) (\(R_{\rm c}=64M\)) so that all outgoing rays of constant \(q\) reach the collector at large \(v\). The absence of a permanent global event horizon is used strictly for the late transport of the holder of \(A\) and its flag to the collector; on the early compact domain \(\mathsf K^\dagger=D^\dagger\cap\{q_0\le\tau_{\rm f}\}\) (where \(D^\dagger\) is the early causal diamond, \(q_0\le\tau_{\rm f}\) is the early retarded-ray cutoff, \(T^*=S+2.045M\) and \(p_{\rm b}=S-3.90M\) are the early Kruskal and retarded cut parameters anchored at the shell time \(S=v_{\rm S}\), and \(r_{\rm hor}\ge r_{\rm sharp}>\frac32\) is the sharp-horizon radius threshold (distinct from the inner port radius \(r_0=Re^{-256}\) of Lemma~\ref{sup:real-ports}), with uniform smooth-to-sharp action modulus \(\omega(\delta)=C(\sqrt\delta+\delta)\)), the same collapse geometry and every early stopped-state context are also realized within \(\frac{33}{64000}\) half trace distance by a smooth coupled \(1+1\) dilaton-gravity solution.
+
+\paragraph{Field.} The carrier is one massless scalar field with Dirichlet boundary condition at the regular centre, \(\phi(q,v)=\psi(v)-\psi(q)\), in the past affine-time vacuum:
+\begin{equation}\label{sup:real-vac}
+ \langle\psi'(y)\psi'(y')\rangle=-\frac1{4\pi(y-y'-i0)^2},\qquad[\psi(y),\psi(y')]=-\tfrac i4\operatorname{sgn}(y-y').
+\end{equation}
+The wave equation \(\partial_q\partial_v\phi=0\) is independent of \(\mathsf C\). For smooth compactly supported \(f\) and smooth \(\eta\) with \(\int\eta=1\) and \(q<v\) on \(\operatorname{supp}f'\times\operatorname{supp}\eta\),
+\begin{equation}\label{sup:real-J}
+ J(f):=\int f\,\psi'\,dq=\phi\bigl(f'(q)\eta(v)\bigr),\qquad[J(f),J(g)]=\tfrac i2\int f\,g'\,dq .
+\end{equation}
+This representation is exact at every advanced time \(v\) where the rays of \(\operatorname{supp}f'\) are present.
+
+\begin{lemma}[The two ports]\label{sup:real-ports}
+Let \(R=M/1000\) and \(r_0=Re^{-256}\). There are smooth functions \(f_1,f_2\) with support in \(p\bigl((0.9\,r_0,R)\bigr)\) and \(f_3,f_4\) with support in \(p\bigl((-R,-0.9\,r_0)\bigr)\) such that
+\[
+ (q_A,p_A)=(J(f_1),J(f_2)),\qquad(q_B,p_B)=(J(f_3),J(f_4))
+\]
+are two commuting canonical pairs whose covariance matrix \(V\) satisfies the energy bound \(E_0(V)<\frac{1961861}{800000000}<\frac1{400}\), and whose ideal-filter Gaussian purification has \(\operatorname{tr}(V)\)-controlled number distribution and finite moments.
+\end{lemma}
+\begin{proof}
+Put \(\hat q=q-p_H\). By \eqref{sup:real-vac} the two-point function of \(\psi'\) is scale-invariant in \(\hat q\): \(\langle\psi'(\hat q)\psi'(\hat q')\rangle=-[4\pi(\hat q-\hat q'-i0)^2]^{-1}\).
+
+\emph{The spline.} Applying the cubic B-spline covariance construction of Lemma~\ref{sup:nf-spline} (Section~\ref{sup:nf-prog}) with logarithmic variable \(y=\log(|\hat q|/\hat q_0)\) on each side of \(p_H\) yields commuting canonical pairs \((q_A,p_A)\), \((q_B,p_B)\) (via \eqref{sup:real-J}, since \(y\) increases with \(\hat q\) on \(\hat q>0\) and decreases on \(\hat q<0\)) whose scale-invariant covariance matrix \(V_0\) satisfies \(E_0(V_0)<\frac5{2048}<\frac1{400}\).
+
+\emph{Smooth collapse profiles and finite-grid kernel control.} Contracting \(\mathsf h\) slightly in \(y\) and convolving with a narrow mollifier gives smooth profiles supported inside \(p((0.9r_0,R))\) and \(p((-R,-0.9r_0))\) (using \(\hat q=se^{-x}\) with \(|x|<3\cdot10^{-4}\) for \(|s|\le R\) and \(\hat q_0e^{128}=0.999R\)). Approximating the exact collapse-coordinate kernel matrix \(W_{ij}\) from the spline \(V_0\) by its uniform logarithmic-grid discretization \(B_{ij}\) on \(n=2^{386}+1\) points (here, as with the wall powers below, the large dyadic exponent is a conservative Lean-certificate integer chosen for clean rational arithmetic rather than a tight physical minimum) and applying signed-CCR re-normalization yields \(|B_{ij}-W_{ij}|\le\frac1{500000}\) and \(|V_{ij}-B_{ij}|\le\frac{72}{10^8}+\frac{324}{10^{16}}\), giving \(E_0(V)<\frac{1961861}{800000000}<\frac1{400}\).
+
+\emph{The state.} The two pairs commute by disjoint support. Setting \(\mathsf a=(q_A+ip_A)/\sqrt2\) and \(\mathsf b=-(q_B+ip_B)/\sqrt2\) (so the \((0,0)\) and \((1,1)\) amplitudes in the vacuum of the rotated two-mode-squeezed oscillators have the same sign) and taking the Gaussian purification on the Fock space of the two modes plus their symplectic complement yields the required \(\operatorname{tr}(V)\)-controlled number distribution and finite moments, supplying all stopped-port resource fields indexed in Table~\ref{tab:real-lean1}.
+\end{proof}
+
+\paragraph{Cavity, wall, and sensor capture hardware.} Rather than abstract idealized receivers, the early capture at sites \(A\) and \(B\) is built from two independent apparatus scalar fields \(\chi_A,\chi_B\), two finite-strength smooth reflective cavities, and finite-radius local sensors:
+\begin{enumerate}[label=(\arabic*),itemsep=1pt]
+\item \emph{Retarded core transfer.} On the short Kruskal slab \(-\delta/2<T<0\) (\(\delta=r_0/100\)), compact \(-\frac\pi2\) field-exchange rotations act between \(\phi\) and \(\chi_A\) on the strictly trapped interior core \(s\in[r_0,R]\) and between \(\phi\) and \(\chi_B\) on the strictly exterior core \(s\in[-R,-r_0]\). Because the two cores are strictly spacelike, the retarded field map satisfies the exact Weyl transfer identity
+\[
+ \omega_{\rm after}\bigl[Z\,W_{\chi_A}(a)\,W_{\chi_B}(b)\bigr]=\omega_{\rm before}\bigl[Z\,W_{\phi,A}(a)\,W_{\phi,B}(b)\bigr]
+\]
+for every observable \(Z\) in the complement and every core mode pair \(a,b\).
+\item \emph{Interior cavity and wall \(A\).} Site \(A\) holds \(\chi_A\) in an interior cavity between \(X_{\rm left}=-2R\) and \(X_{\rm right}=0\), executing three right-wall visits in \(T\in[4R+r_0,5R]\), \([8R+r_0,9R]\), and \([12R+r_0,13R]\) with local lapse \(N_A=\Omega(T,0)\in[1,\frac32)\). Each reflecting boundary is a smooth positive potential wall of strength \(\lambda_A M=2^{8192}\) and thickness \(w_A/M=2^{-131072}\); its full normal-state leakage relative to an ideal Dirichlet mirror is bounded by \(2^{-849}\) on the queried field algebra.
+\item \emph{Exterior cavity and wall \(B\).} Site \(B\) holds \(\chi_B\) in a wholly exterior cavity bounded by constant-radius walls \(-sV=C:=\frac1{16}r_0V_H\) and \(-sV=(1+\mu)C\) (\(\mu=10^{-4}\)) below the exterior Kruskal ceiling \(H_{\rm ext}=V_H+4R\), executing three visits \(V\in(1+\mu)^n[V_1,V_2]\) (with base visit interval \([V_1,V_2]\) ending strictly before \(v_H+2R\)), with local redshift factor \(F_B\) and lapse \(N_B=\sqrt{F_B}\) satisfying \(\frac{7r_0}{256M}<F_B<\frac{r_0}{8M}\). Smooth positive walls of strength \(\lambda_B M=2^{16384}\) and thickness \(w_B/M=2^{-131072}\) bound the wall leakage on the queried algebra by \(2^{-1080}\).
+\item \emph{Finite-radius compensated sensors.} At each cavity wall, a finite-radius harmonic sensor \(F_\rho\) with coordinate quadrature \(Z\) and parameters \(d_0=2^{-80}\), \(\epsilon=r_0d_0^2/16\), \(\rho=r_0d_0^2/4096\) executes three compensated controlled-addition (\textup{SUM}) passes \((Qp,-Pq,Qp)\) with running Magnus counterdrive \(-c_{\dot\rho}Z^2\) (proportional to the time derivative \(\dot\rho\) of the aperture profile) at carrier frequency \(\Omega_{\rm coord}=2^{1140}\chi_{\rm coord}\) (\(\chi_{\rm coord}=10^8\pi/M\), rescaled locally by \(1/N_A\) and \(1/N_B\)). On the full reference purification, the Gaussian access discrepancy from the exact port quadratures is at most \(12\cdot17^{12}\cdot2^{-80}\).
+\item \emph{Period-\(1000\) selective filters.} At each site the stored oscillator undergoes two period-\(1000\) selective pulses on a fresh flag (compared against ideal flags), followed by flag readout, coherent exchange of levels \(0,1\) with the port qubit on success (leaving higher occupations \(\ge2\) in the oscillator and the qubit blank), and fixed fallback preparation (\(|0\rangle\) at \(A\), \(|1\rangle\) at \(B\)) on failure.
+\end{enumerate}
+
+\begin{lemma}[The stopped state]\label{sup:real-stopped}
+Let a finite reference system be given, let \(\sigma\) be the actual state of the four port qubits and reference after the cavities, sensors, and period-\(1000\) filters, let \(y\) be the state obtained by applying the ideal filters to the actual cavity-and-sensor oscillators, and let \(\rho\) be the ideal-filter state of the exact port modes of Lemma~\ref{sup:real-ports}. Then finite-occupation cutoff trials converge entrywise in trace norm with \(\|\sigma-y\|_1\le2\pi/1000\), and the interior wall, exterior wall, and three-pass sensor comparison discrepancies are bounded respectively by \(2^{-849}\), \(2^{-1080}\), and \(12\cdot17^{12}\cdot2^{-80}\), yielding \(\|\sigma-\rho\|_1<2\cdot\frac3{250}\).
+\end{lemma}
+\begin{proof}
+Let \(\kappa\) be the normal state of the two stored oscillators and reference after the finite-wall cavities and compensated sensors, and let \(P_n\) project onto occupation at most \(n\) in both oscillators. Normalizing \(P_n\kappa P_n\) (for \(n\ge n_0\) with \(\operatorname{tr}P_n\kappa>0\)) together with the completed filter-and-fallback instrument defines a finite-cutoff trial sequence \(s(n)\); because the selective pulses conserve oscillator number, the outputs converge entrywise in trace norm to \(\sigma\) for the physical control and to \(y\) for the ideal flags, bounding \(\|\sigma-y\|_1\le2\pi/1000\). Next, replacing the finite interior wall \(A\) by an ideal Dirichlet wall shifts the queried normal-state functional from \(y\) to an intermediate functional \(u\) with cost \(2^{-849}\); replacing the finite exterior wall \(B\) shifts \(u\) to \(v\) with cost \(2^{-1080}\); and replacing the finite-radius three-pass sensors by exact port quadratures gives a common-purification variation from \(v\) to \(\rho\) of cost \(12\cdot17^{12}\cdot2^{-80}\). Since \(2^{-849}+2^{-1080}<\frac1{250}\) and \(12\cdot17^{12}\cdot2^{-80}<\frac1{250}\), combining these bounds yields \(\|\sigma-\rho\|_1<2\cdot\frac3{250}\), supplying all finite-cutoff, wall, and sensor comparison hypotheses indexed in Table~\ref{tab:real-lean1}.
+\end{proof}
+
+\paragraph{Distant collector, causal owner transport, and three-visit capture of \(F\) and \(D\).} The formation qubits \(F\) and diary \(D\) (in an arbitrary joint state \(\rho_{DF\,\mathrm{Ref}\,E_F}\)) are encoded as right-moving outgoing field modes of \(\phi\) supported strictly in \(q-p_H\in[2M,5.1M]\), disjoint from the early capture supports \(|q-p_H|<1.1R\). The collector worldline lies in the flattened distant patch along \(v-q=2R_{\rm c}\) (\(R_{\rm c}=64M\)):
+\begin{itemize}[itemsep=1pt]
+\item \emph{Owner transport.} After the early operations at \(A\) and \(B\) finish, the holders of \(A,\mathrm{flag}_A\) and \(B,\mathrm{flag}_B\) travel along smooth timelike worldlines \(q_i(v)-p_H=\frac12(v-p_H)+\beta_i\) (\(-7M<\beta_i<-5M\)), reaching the collector \(v-q=2R_{\rm c}\) at \(\bar v\in(242M,246M)\), \(\bar q\in(114M,118M)\) while leaving their stored qubits untouched.
+\item \emph{Three-visit open guide for \(F\) and \(D\).} On the collector before \(\bar v<150M\), each outgoing \(F\) or \(D\) mode is captured by a three-visit open guide of aperture radius \(\rho_{\rm c}=M/(1000\max(1,\mathsf f))\), cavity spacing \(C_{\rm c}=8M\), visit offsets \(d_i=2\rho_{\rm c}+(i-1)C_{\rm c}\), and total guide span \(D_{\rm c}=16M+4\rho_{\rm c}\). The three chronological single-quadrature couplings implement the exact three-shear swap \((z_1,z_2)\mapsto(z_2,z_1)\) between the field mode and a local oscillator, followed by a local total-one transfer \(g\sum_a(d_a^\dagger c_a+c_a^\dagger d_a)\) of area \(\frac\pi2\) into a vacant native qubit cell with period-\(1000\) non-winding control.
+\end{itemize}
+
+\begin{lemma}[Independence and acquired state]\label{sup:real-indep}
+The outgoing field pairs for \(A,B,F,D\) commute pairwise by disjoint \(q\)-support. After the early cavities/sensors/filters at \(A,B\) and the three-visit open-guide capture of \(F,D\) completing before \(\bar v=150M\), the joint state of the six wires \((B,\mathrm{flag}_B,F,D,A,\mathrm{flag}_A)\) and references on the collector is
+\begin{equation}\label{sup:real-product}
+ \rho_{DF\,\mathrm{Ref}\,E_F}\otimes\sigma
+\end{equation}
+up to the explicit physical capture/transfer error ledger, retaining all coherences with \(\mathrm{Ref}\) and \(E_F\).
+\end{lemma}
+\begin{proof}
+Because \(q-p_H\in[2M,5.1M]\) is disjoint from \(|q-p_H|<1.1R\), \eqref{sup:real-J} gives exact commutation between the \(A,B\) modes and the \(F,D\) modes. In the flat collector patch \(\partial_q\partial_v\phi=0\) propagates the \(F,D\) packets undistorted to the three-visit open guide before \(\bar v=150M\), where the three-shear swap and local \(\frac\pi2\) cell transfer move \(\rho_{DF\,\mathrm{Ref}\,E_F}\) coherently into the native cells while leaving the commuting early stopped state \(\sigma\) undisturbed.
+\end{proof}
+
+\paragraph{The six wires, admitted words, and completed-move factorization.} The six source wires are ordered \((B,\mathrm{flag}_B,F,D,A,\mathrm{flag}_A)\). Each release tick is a local occupied-cell/vacuum exchange \(H_j=g_j\sum_\sigma(|\mathrm{v},\sigma\rangle\langle\sigma,\mathrm{v}|+\mathrm{h.c.})\) of area \(\frac\pi2\). Ticks \(0,1\) (\(B,\mathrm{flag}_B\)) occur at exterior station \(B\) before the early record is sent; the four late ticks (\(F,D,A,\mathrm{flag}_A\)) occur at the collector at \(v_j=p_H+(248+10(j-2))M\) (\(j=2,3,4,5\)). Admitted words have length at most \(16\), at most one fresh ancilla initialized in \(|0\rangle\), bounded native gate layers (\(H,S,S^\dagger,X,Z,T,T^\dagger,\mathrm{CNOT}\)) and Pauli measurement rounds, finite-library inside instruments on \((A,\mathrm{flag}_A)\) at clocks \(0,1,2\) (strictly spacelike to \(B\)), and fine Bell calls at clock \(2\). Each fine call consumes two fresh predeployed private Bell pairs (CNOT from \(A,B\) to pair \(1\) followed by local readout for \(ZZ\) parity; Hadamard--CNOT--Hadamard to pair \(2\) for \(XX\) parity), producing the sixteen-outcome Kraus operators \(K_\xi=\frac12\Pi_{(x_A\oplus x_B,\,z_A\oplus z_B)}\) with bijective visible label \(((x_A\oplus x_B,z_A\oplus z_B),(z_A,x_A))\).
+
+\begin{proposition}[Completed-move factorization and chronological word induction]\label{sup:real-words}
+Let \(J_t:\mathcal H_P\otimes\mathcal H_{\rm priv}\to\mathcal H_{\rm phys}\) denote the isometric embedding of the protocol wires \(P\) and private/environment complement into the physical Hilbert space at completed move \(t\) of an admitted word \(w\) (length \(\le16\), \(\mathrm{cap}=1\), bounded library).
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Earned completed-move identity and partial-scan caveat.} At every completed move \(t\to t+1\) (whether a release tick, native gate layer, Pauli measurement branch, inside library branch, or fine Bell branch), the completed physical move operator \(U_{\rm tick}\) satisfies the exact product intertwining identity
+\begin{equation}\label{sup:real-move}
+ U_{\rm tick}\,J_t=\mathrm{phase}_t\,J_{t+1}\bigl(I_P\otimes V_{{\rm private},t}\bigr)
+\end{equation}
+for a known scalar phase \(\mathrm{phase}_t\) and a unitary/contractive private-complement operator \(V_{{\rm private},t}\) acting trivially on the protocol wires \(P\) (and similarly with Kraus operator \(K_{\xi}\otimes V_{{\rm private},t,\xi}\) on measurement branches). During an intermediate \emph{partial scan} of a move, the apparatus couples to local sub-supports and \(V_{{\rm private},t}\) need not act as the identity on the private field; the clean factorization \eqref{sup:real-move} is earned at each completed move.
+\item \emph{Chronological word induction.} For every bounded class of words, finite inside library, and tolerance \(\eta>0\), the finite hardware parameters can be chosen once such that for every word \(w\) and every input \(\rho_{DF\,\mathrm{Ref}\,E_F}\), the physical unnormalized post-word state table over all visible records (with the ancilla traced out at the end) lies within half trace distance \(\eta\) of Lean's instrument table for \(w\) acting on \eqref{sup:real-product}.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) At each completed tick, the occupied-cell/vacuum exchange transfers the wire cleanly from source carrier to observer carrier up to a known phase while acting only on private vacua/spent modes in the complement; at each completed three-visit capture of \(F\) or \(D\), the completed three-shear swap removes the field coupling and puts the waste exclusively into the private complement; at each completed gate, measurement, inside-library dilation, or fine Bell call (using two fresh private Bell pairs), the logical Kraus operator acts strictly on the held wires while all ancilla/pair updates stay inside the private complement. Because \(A\) and \(B\) are spacelike through clock \(2\), all completed branch operators on \(A\) commute with those on \(B\). Thus \eqref{sup:real-move} holds at every completed step, even though intermediate partial scans inside a cavity or guide transiently entangle sub-supports of the private field.
+
+(b) Inducting chronologically along the word using \eqref{sup:real-move} (Table~\ref{tab:real-lean1}) traces out the private complement \(V_{{\rm private},t}\) at every completed branch without disturbing the protocol wires. Combining the stopped-state error of Lemma~\ref{sup:real-stopped} with the contractive finite-precision ledger \(e_*\) across the finitely many bounded hardware steps and words (uniformly in the qubit input \(\rho_{DF\,\mathrm{Ref}\,E_F}\), since all inputs lie in the bounded occupation-\(1\) sector) bounds the total visible-table half trace distance by \(\eta\).
+\end{proof}
+
+\paragraph{Central 11-bit pulse decoding and the early record deadline.} The central observer is the unit-energy radial geodesic crossing \(s=0\) at \(v_H\) and proper time \(\tau=0\), along which \(dv/d\tau>\frac6{13}\) and \(ds/d\tau>\frac18\). With local slot duration \(\frac{1311}{10^7}M\) and total early serial duration below \(\frac M{4000}\), all local early operations---filters, ticks \(0,1\), inside calls, and fine Bell readouts---complete strictly before \(s=\frac{1422}{10^5}M+\frac M{4000}\) at \(A\) and before \(v=v_H+\frac{222}{10^5}M+\frac M{4000}\) at \(B\).
+
+The classical early records are \emph{not} hand-carried on timelike qubits; they are broadcast to the central geodesic as \(11\)-bit parallel classical pulse tapes (each station transmitting two local bits and one local flag with eight zero-padded entries, from which the receiver computes the raw, restore, and acceptance outputs; Table~\ref{tab:real-lean1}) using the smooth pulse profile
+\[
+ \psi_{\rm line}(b,c,w,u)=\operatorname{sign}(b)\,\max\!\left(0,\,1-\Bigl(\frac{u-c}{w}\Bigr)^2\right)^2
+\]
+of half-width \(w=\frac M{10^5}\), centred on the outgoing null ray \(s=c_A(M):=\frac{1422}{10^5}M+\frac M{4000}+\frac M{10^5}\) from \(A\) and on the ingoing null ray \(v=c_B(M,v_H):=v_H+\frac{222}{10^5}M+\frac M{4000}+\frac M{10^5}\) from \(B\). Whenever the receiver samples within \(|u-c|\le\frac14 w\) with additive noise \(|e|\le\frac14\), sign recovery of every bit and exact reconstruction of the full \(11\)-bit message from both stations are guaranteed (Table~\ref{tab:real-lean1}). The central observer buffers the earlier arrival in a zero-drift local memory, executes local classical processing in proper time at most \(\frac M{100}\), and finishes strictly before \(\tau=0.21M\), remaining inside the regular region \(\mathsf K\) (\(r>0\)) with no signal ever sent from inside to outside.
+
+\paragraph{The numbers.} Applying the stopped-state endpoint bounds of Table~\ref{tab:real-lean1} to the stopped state \(\sigma\) of Lemma~\ref{sup:real-stopped} (with distance \(\|\sigma-\rho\|_1<2\cdot\frac3{250}\), giving the \(\frac{31}{250}\) stopped-state margin) yields:
+\begin{itemize}[itemsep=1pt]
+\item completed early Bell YES probability \(>\frac{1199}{1620}-\frac4{250}>\frac7{10}\), counting every trial without postselection;
+\item unconditioned early purities of \(B\), \(\mathrm{flag}_B\), and \((B,\mathrm{flag}_B)\) each \(>\frac{5249}{6561}-\frac{31}{250}>0.676>\frac23\);
+\item unconditioned late purity of \((B,\mathrm{flag}_B,F,D)\) (with \(F\) in a fixed pure word and \(D\) maximally entangled with \(\mathrm{Ref}\)) \(<\frac12(\frac{5249}{6561}+\frac{31}{250})<0.4621<\frac{15}{32}\), using \eqref{sup:real-product}.
+\end{itemize}
+All four bounds retain margin above \(0.006\), accommodating the contractive physical-word tolerance \(\eta<10^{-3}\) of Proposition~\ref{sup:real-words}.
+
+\begin{proposition}\label{sup:real-parti}
+Part (i) of Proposition~\ref{P-prop:realizations} holds.
+\end{proposition}
+\begin{proof}
+The six wires, formation qubit, single ancilla, and words of length at most \(16\) are established by Proposition~\ref{sup:real-words}; the central geodesic arrival and \(0.21M\) decoding deadline follow directly from the geodesic rates and \(11\)-bit pulse-recovery bounds derived above, and the completed Bell YES and early/late purity inequalities follow from Lemma~\ref{sup:real-stopped} and \eqref{sup:real-product} at the \(\frac{31}{250}\) stopped-state margin (Table~\ref{tab:real-lean1}).
+\end{proof}
+
+\subsection{Part (iii): the geometry of the static universe}\label{sup:real-esu}
+
+\paragraph{The metric.} Let \(\bar g=-dt^2+d\chi^2+\sin^2\!\chi\,d\omega^2\) on \(\mathbb R\times S^3\), and let \(b(t,\chi)\) be the pulse
+\begin{equation}\label{sup:real-pulse}
+ b=\tfrac1{K}\,\mathsf H(Kt)\,\mathsf B\bigl(16K(\chi-\chi_0)\bigr),\qquad \chi_0=\tfrac\pi2-\tfrac1{4K}.
+\end{equation}
+In Lean \(\mathsf H\) and \(\mathsf B\) are explicit functions with two continuous derivatives, \(\mathsf H\) is odd, and their supports are \([-2,2]\) and \([-1,1]\). Here they are smooth functions with the same parity and supports, close to Lean's in \(C^2\) by a tolerance \(\varepsilon_0\le1\). The order of the choices is: \(K\), then \(\varepsilon_0\), then \(M\). The metric is
+\[
+ g=M^2\Omega^2\bar g,\qquad \Omega=\mathsf f^{-1/2},\qquad \mathsf f=1-b^2 .
+\]
+The factor \(\Omega\) lies between two positive constants, so \(g\) is globally hyperbolic. For \(|t|\ge2/K\) it is the Einstein static universe of radius \(M\). The support of \(b\) lies in \(\frac\pi2-\frac5{16K}\le\chi\le\frac\pi2-\frac3{16K}\).
+
+\begin{lemma}[Transient trapping]\label{sup:real-trap}
+Let \(K\ge100\). If \(\varepsilon_0\) is small, depending on \(K\), the following holds.
+\begin{enumerate}[label=(\alph*)]
+\item The sphere \(\chi=\chi_0\) at \(t=\frac1K\) is trapped. At this time all spheres with \(\frac\pi2-\frac3{16K}\le\chi<\frac\pi2\) are untrapped.
+\item There is a sphere \((t_{\rm H},\chi_{\rm H})\), with \(0<t_{\rm H}<\frac2K\) and \(\chi_{\rm H}<\frac\pi2\), on which \(\theta_+=0\), \(\theta_-<0\) and \(l_-\theta_+<0\). So along the ingoing direction \(l_-\) one passes there from untrapped to trapped spheres.
+\item No sphere with \(\chi<\frac\pi2\) is trapped at \(|t|\ge\frac2K\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For Lean's functions this is the theorem named in the table, with \(t_{\rm H}=\frac1K\) and \(\chi_0<\chi_{\rm H}<\frac\pi2-\frac3{16K}\). In (a) the sphere at \(\chi_0\) satisfies two strict inequalities in first derivatives of \(b\), which persist. The other spheres lie outside the support of \(b\), or on its boundary, where \(b\) and its first derivatives vanish; there \(\theta_\pm=\pm2\cot\chi\) up to a positive factor. The same argument gives (c). For (b), \(\theta_+\) contains first derivatives of \(b\) and \(l_-\theta_+\) second ones. Consider \(\theta_+\) on the curve through Lean's sphere in the direction \(l_-\). For Lean's functions its derivative there is negative, and it is continuous. So the changed function also has a zero on this curve nearby, by the implicit function theorem, with the same two signs.
+\end{proof}
+
+\paragraph{The scalar mean.} Four conformally coupled fields \(\phi_1,\dots,\phi_4\) are present. In units with \(M=1\) the fourth has the classical mean \(\Psi=\sqrt{6/\kappa}\,b\). Let \(\mathcal R\) be the scalar curvature of \(\Omega^2\bar g\), and
+\[
+ w^t(t,n)=\Omega^{-4}\int_{-\infty}^t\Omega^4\,\tfrac16\mathcal R\,\Psi\,ds,\qquad w^i=0,\qquad c=d\Psi-w,
+\]
+where the index of \(w\) is lowered with \(\Omega^2\bar g\). Then \(\nabla^\mu w_\mu=\frac16\mathcal R\Psi\). \(\Omega\) and \(\mathcal R\) are even in \(t\) and \(\Psi\) is odd, so the integral over all \(t\) vanishes at every point \(n\in S^3\). So \(w\) is smooth and vanishes for \(|t|\ge2/K\) and outside the annulus of the pulse.
+
+\begin{lemma}\label{sup:real-kin}
+Let \(T_\Psi=w\otimes w-\frac12|w|^2g+\frac16\bigl(G\,\Psi^2+g\,\Box\Psi^2-\nabla\nabla\Psi^2\bigr)\), in the units above, and \(P_0=-\mathsf f^2\). Then (with trace reversal \(\operatorname{TR}\) as in Section~\ref{sup:action})
+\begin{equation}\label{sup:real-kform}
+ \operatorname{Ric}-\operatorname{TR}(\kappa T_\Psi)+P_0\,g=\mathsf f\,\bigl(dt^2+d\omega_3^2\bigr)-\kappa\,w\otimes w-6\,\mathsf f\,dL\otimes dL,\qquad L=\log\Omega ,
+\end{equation}
+with the metric \(d\omega_3^2\) of the unit three-sphere. For \(K\) large the right side is at least \(\frac12(dt^2+d\omega_3^2)\) everywhere.
+\end{lemma}
+\begin{proof}
+With \(\mathsf f=1-\kappa\Psi^2/6\) the action \(\int\sqrt{-g}\,\bigl[\frac{\mathsf f\,\mathcal R}{2\kappa}-\frac12|w|^2\bigr]\) becomes, in the metric \(\bar g=\mathsf fg\),
+\(\int\sqrt{-\bar g}\,\bigl[\frac{\bar{\mathcal R}}{2\kappa}-\frac1{2\mathsf f}|w|^2-\frac3\kappa|dL|^2\bigr]\). A matter term \(-\frac12g^{\mu\nu}\mathsf k_{\mu\nu}-\mathsf V\) in the metric \(g\) becomes one with \(\mathsf k/\mathsf f\) and \(\mathsf V/\mathsf f^2\) in the metric \(\bar g\). In the metric \(\bar g\) the Einstein equation for the form \(\bar{\mathsf k}\) and the constant potential \(1/\kappa\) reads \(\operatorname{Ric}_{\bar g}=\kappa\bar{\mathsf k}+\frac\kappa{\mathsf f}w\otimes w+6\,dL\otimes dL+\bar g\). Since \(\operatorname{Ric}_{\bar g}=2\,d\omega_3^2\), \(\kappa\bar{\mathsf k}=dt^2+d\omega_3^2-\frac\kappa{\mathsf f}w\otimes w-6\,dL\otimes dL\). Multiplying by \(\mathsf f\) gives
+\eqref{sup:real-kform}, with \(-P_0=\kappa\mathsf V=\mathsf f^2\).
+
+For the bound, constants \(c\) depend on \(\mathsf H,\mathsf B\) but not on \(K\). From \eqref{sup:real-pulse} \(|b|\le cK^{-1}\), \(|db|\le c\), \(|\partial^2b|\le cK\). So \(|dL|\le cK^{-1}\) and \(|\partial^2L|\le c\), and since \(\cot\chi\) is bounded on the support, \(|\mathcal R|\le c\). The integral for \(w\) has length at most \(4K^{-1}\), so \(\sqrt\kappa\,|w|\le cK^{-2}\). Hence the two negative terms are at most \(cK^{-2}\), and \(\mathsf f\ge\frac34\).
+\end{proof}
+The constants \(c\) can be taken from Lean's functions with their \(C^2\) norms enlarged by one, so they hold for every \(\varepsilon_0\le1\). Fix \(K\ge100\) with this property first, and then \(\varepsilon_0\), \(\mathsf H\) and \(\mathsf B\) as in Lemma~\ref{sup:real-trap}.
+
+\subsection{Part (iii): the field}\label{sup:real-esu-field}
+
+\begin{lemma}\label{sup:real-rec}
+On the static universe of radius one let \(\phi\) be a conformally coupled field.
+\begin{enumerate}[label=(\alph*)]
+\item As operators, on all angular modes, \(\phi(t+2\pi,n)=\phi(t,n)\) and \(\phi(t+\pi,-n)=-\phi(t,n)\).
+\item The static ground state is a Hadamard state with the two-point function \(\bigl[8\pi^2\bigl(\cos(t-t'-i0)-\cos\vartheta\bigr)\bigr]^{-1}\), \(\vartheta\) the distance on \(S^3\).
+\item Let \(\zeta\ge0\) and \(h\ge0\) be smooth functions of compact support, not identically zero, with the support of \(\zeta\) in an interval of length less than \(\pi\), and let \(f(t,n)=\zeta(t)h(n)\). Then \([\phi(f),\phi(\partial_tf)]\ne0\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+The field equation is \(\partial_t^2\phi=(\Delta-1)\phi\). The restrictions to \(S^3\) of the harmonic polynomials of degree \(l\) are the eigenfunctions of \(-\Delta\) with the eigenvalue \(l(l+2)\). They have the frequency \(l+1\) and the parity \((-1)^l\), and they are complete. Each solution is a sum of modes \(e^{\mp i(l+1)t}Y_l\). Since \(e^{\mp2\pi i(l+1)}=1\) and \(e^{\mp\pi i(l+1)}(-1)^l=-1\), (a) follows. The projection onto the degree \(l\) has the kernel \(\frac{l+1}{2\pi^2}\,\frac{\sin(l+1)\vartheta}{\sin\vartheta}\). So the two-point function of the ground state is
+\[
+ \sum_{l\ge0}\frac{e^{-i(l+1)(t-t'-i0)}}{2(l+1)}\,\frac{l+1}{2\pi^2}\,\frac{\sin(l+1)\vartheta}{\sin\vartheta},
+\]
+and the geometric series gives (b). The static universe is locally conformal to Minkowski space, with the conformal factors \((\cos t+\cos\chi)^{-1}\) in suitable coordinates, and the function is locally the transformed vacuum function. So the state is Hadamard. For (c) let \(v_l\) be the component of the one-particle vector of \(f\) at the frequency
+\(l+1\). That of \(\partial_tf\) is \(\pm i(l+1)v_l\), so the commutator is \(\pm2i\sum_l(l+1)\|v_l\|^2\). All terms are nonnegative. For \(l=0\) the component is a multiple of \(\int h\int\zeta(t)e^{it}dt\). The first integral is positive. So is the real part of the second one times \(e^{-it_0}\), if \(t_0\) is the midpoint of the interval.
+\end{proof}
+On \(g\) let \(\phi_\alpha\) be the four quantum fields with the mean of \(\phi_4\) subtracted. They are the conformal transforms of fields as in the lemma, and their state is that of the static past, the ground state. It is Hadamard on the whole spacetime, and the state is again the ground state after the pulse, because in the metric \(\bar g\) the field equation does not contain the pulse.
+
+\subsection{Part (iii): the programme}\label{sup:real-esu-prog}
+
+\paragraph{Species assignment and early capture.} The four conformally coupled scalar fields play distinct roles: \(\phi_4\) carries the classical driver mean \(\Psi\) and has no apparatus couplings; \(\phi_1,\phi_2\) are the raw centred captured species used for both the early capture and the dual-rail transfer of \(F\) and \(D\); and \(\phi_3\) remains an untouched vacuum spectator throughout. At the nondegenerate future outer marginal sphere \((t_{\rm H},\chi_{\rm H})\) of Lemma~\ref{sup:real-trap}, the conformally transported ground state of \(\phi_1,\phi_2\) is Hadamard (Lemma~\ref{sup:real-rec}(b)). Applying the local Hadamard tangent-vacuum instrument of Lemma~\ref{sup:nf-early} directly at \((t_{\rm H},\chi_{\rm H})\) on \(\phi_1\) yields spacelike sites \(A\) (strictly trapped) and \(B\) (strictly untrapped), one-pass two-pointer receivers, period-\(q\) selective filters with faithful diagonal blanks, predeployed private Bell pairs, and an inside handler \(C\) remaining spacelike to \(B\), all inside an arbitrarily small causally convex neighbourhood of \((t_{\rm H},\chi_{\rm H})\). During the early \(A/B\) experiment the protected \(F\) and \(D\) owners sit as passive spectators decoupled from the early apparatus, so the stopped port state \(\rho\) is a product with \(\rho_{DF\,\mathrm{Ref}\,E_F}\), satisfies \(E_0(V)<\frac1{400}\), producer error \(<\frac4{250}\), and early-instrument error \(<\frac{13}{648}\), and lies within half trace distance \(\frac1{20}\) of the nominal stopped state \(\rho_{\rm nom}\).
+
+\paragraph{Antipodal three-shear transfer of \(F\) and \(D\).} After the pulse (\(|t|\ge2/K\)), two stations are used on \(S^3\): a southern write station near \(-n_0\) and a northern collector near \(n_0\) with \(\chi_N=\frac\pi2-d/K\) in the untrapped collar. Each formation or diary qubit is encoded into two co-located oscillators \((Q_0,P_0),(Q_1,P_1)\) in the one-excitation subspace, with rail \(0\) coupled to \(\phi_1\) and rail \(1\) coupled to \(\phi_2\) through identical spatial and temporal profiles (so \(\phi_3\) remains untouched). Choose smooth \(f(t,n)=\zeta(t-T)\,h(n)\) supported in a ball of radius \(\rho\) around \(-n_0\) and time width \(\tau\) satisfying \(\tau<\frac\pi8\) and \(\rho+\tau<\frac\pi8\), and let \(g\propto\partial_tf\) be scaled so that \(q=\phi(f)\), \(p=\phi(g)\) satisfy \([q,p]=i\) (possible by Lemma~\ref{sup:real-rec}(c), with finite energy norm \(\|\omega^{-1/2}v_h\|^2<\infty\)). For each rail, apply three chronological single-control pulses at the southern station:
+\begin{equation}\label{sup:real-three}
+ e^{-iQp}\ \text{ at }T,\qquad e^{iqP}\ \text{ at }T+2\pi,\qquad e^{-iQp}\ \text{ at }T+4\pi .
+\end{equation}
+By Lemma~\ref{sup:real-rec}(a), translating the temporal envelope by \(2\pi\) or \(4\pi\) addresses the same free-field operators \(q,p\) locally at \(-n_0\). Because each pulse uses one fixed oscillator quadrature, the time-ordered evolution equals \eqref{sup:real-three} up to a retarded local \(Q^2\) or \(P^2\) phase, cancelled locally on the oscillator immediately after the pulse.
+
+\begin{lemma}[Antipodal three-shear swap and causal shell propagation]\label{sup:real-swap}
+\begin{enumerate}[label=(\alph*)]
+\item The three chronological pulses \eqref{sup:real-three} implement the exact symplectic swap \((q,p,Q,P)\mapsto(Q,P,-q,-p)\) (equivalently \((-P,Q,-p,q)\) after quarter turns; Table~\ref{tab:real-lean3}) and act as the identity on the symplectic complement of \((q,p,Q,P)\).
+\item At intermediate time \(t=T+4\pi+\frac\pi2\), the free sine kernel \(\delta(s-\gamma)/(4\pi\sin\gamma)\) on \(S^3\) localizes the emitted field data strictly inside the compact propagating shell \(|\operatorname{dist}(x_{\rm src},x)-\frac\pi2|\le\rho+\tau\), reaching the antipodal northern station \(n_0\) at \(T+5\pi\). Applying the three antipodal signed pulses with \(-f(t-\pi,-n)\) and \(-g(t-\pi,-n)\) at \(T+5\pi\), \(T+7\pi\), and \(T+9\pi\) captures the field mode into the northern receiver oscillator while placing the pre-existing warm/old field state into the spent northern waste mode (with no vacuum reset).
+\item Under finite-precision pulse implementation, the global number operator \(N\) satisfies the Duhamel bound \(\|\phi(v)\phi(w)\Psi\|\le C\|v\|\|w\|\|(N+2)\Psi\|\), controlling finite-precision calibration errors uniformly across all bank states and references.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) In the Heisenberg picture (\(U^*XU\)), conjugation by \(e^{-iQp}\) maps \((q,p,Q,P)\mapsto(q+Q,p,Q,P-p)\) and conjugation by \(e^{iqP}\) maps \((q,p,Q,P)\mapsto(q,p+P,Q-q,P)\). Composing \(U=e^{-iQp}e^{iqP}e^{-iQp}\) therefore yields \(U^*(q,p,Q,P)U=(Q,P,-q,-p)\) identically and fixes every operator commuting with \((q,p,Q,P)\).
+
+(b) On \(S^3\) the free retarded kernel is \(\delta(s-\gamma)/(4\pi\sin\gamma)\), so any source supported in a \(\rho\)-ball over duration \(\tau\) has Cauchy data at \(s=\frac\pi2\) strictly inside \(|\gamma-\frac\pi2|\le\rho+\tau\). By Lemma~\ref{sup:real-rec}(a), \(\phi(-f(\cdot-\pi,-\cdot))=\phi(f)=q\) and \(\phi(-g(\cdot-\pi,-\cdot))=\phi(g)=p\), so applying the same three pulses at \(T+5\pi,T+7\pi,T+9\pi\) maps the northern receiver oscillator \((Q_N,P_N)\) to \((-Q_S,-P_S)\) (restored to \((Q_S,P_S)\) by a local \(\pi\) phase rotation) regardless of the prior field state on \(\phi_1,\phi_2\), retaining all correlations with \(\mathrm{Ref}\) and \(E_F\) while placing the prior field content into the spent oscillators.
+
+(c) For any smooth one-particle vectors \(v,w\) in the domain of \(\omega^{1/2}\), standard creation--annihilation bounds give \(\|\phi(v)\phi(w)\Psi\|\le C\|v\|\|w\|\|(N+2)\Psi\|\), so Duhamel's formula bounds finite-strength and profile-timing discrepancies uniformly in the encoded qubit state.
+\end{proof}
+
+The formation and diary banks are transferred serially with starting times separated by integer multiples of \(2\pi\). Only after all field couplings have turned off permanently does each northern receiver bank execute the local occupied-cell exchange into a vacant native qubit cell together with the completed failure/fallback map on occupation \(\neq 1\).
+
+\paragraph{The words and comparisons.} The six wires \((B,\mathrm{flag}_B,F,D,A,\mathrm{flag}_A)\), ancilla, fine Bell macro, and bounded admitted words follow Section~\ref{sup:real-one}: early operations on \(A,B\) and ticks \(0,1\) finish at the early sites; all holders then travel along smooth timelike worldlines to the northern collector, where \(F,D\) are handed off after the completed occupied-cell exchange and \(A,\mathrm{flag}_A\) are handed off last. By Lemma~\ref{sup:real-swap} and decoupling of the early and transfer stages, Proposition~\ref{sup:real-words} holds with the early stopped state \(\rho\). Since the nominal state has completed Bell YES probability \(\frac{64}{81}\) and nominal purities \(\frac{5249}{6561}\), \(\frac{65}{81}\), and \(\frac{6401}{6561}\), the half trace distance \(<\frac1{20}\) (with margin from \(\frac{13}{648}\)) gives completed Bell YES \(>\frac{64}{81}-\frac1{20}>\frac7{10}\), early purities \(>\frac{5249}{6561}-\frac1{10}>\frac23\), and late purity \(<\frac12(\frac{5249}{6561}+\frac1{10})<\frac{15}{32}\).
+
+\subsection{Part (iii): one source and one action}\label{sup:real-esu-source}
+
+\paragraph{Covariant elastic bodies, positive square guide, and fuel-clock compensation.} Rather than fuel-less dust, auxiliary mixed qubits, or a static word register, the apparatus uses the covariant elastic-solid action~\eqref{sup:nf-body} and positive square guide~\eqref{sup:nf-guide} of Section~\ref{sup:nf-prog} adapted to \(\mathbb R\times S^3\):
+\begin{enumerate}[label=(\arabic*),itemsep=1pt]
+\item \emph{Regular flow on \(S^3\) and global label diffeomorphism.} The global map \(X(t,n)=e^tn\) maps \(\mathbb R\times S^3\) diffeomorphically onto \(\mathbb R^4\setminus\{0\}\). Each body follows a regular spatial flow ODE on \(S^3\) covered by compact exponentially flat coordinate sectors, starting and ending on static \(S^3\) geodesics (where acceleration and guide normal force vanish and fuel is constant).
+\item \emph{Elastic rest metric and positive square guide.} Installing~\eqref{sup:nf-guide}--\eqref{sup:nf-body} on these \(S^3\) body flows, Lemma~\ref{sup:nf-work} implies directly that the target worldlines solve the coupled elastic-body equations exactly (with \(W=W_C=W_{\mathsf q}=0\) and \(U_{\rm g}=b\) on target) and enter the sourced label equations via the smooth support reaction \(J_a=-\sum\int\mathsf a\,\mathsf N\,\kappa_a\,\delta_g(\cdot,Y_0)\,d\lambda\,d^3y\).
+\item \emph{Input- and context-independent unconditioned source.} Co-locating the two rails of each \(F,D\) bank on the same body with identical profiles on \(\phi_1,\phi_2\), compensating all field-off stages (including context-selected block-diagonal Hermitian generators on degenerate classical control registers) by proper-clock fuel, and executing cross-body classical copies on an independent faithful diagonal target \(\sigma_\delta\), Lemma~\ref{sup:nf-common} guarantees that every unconditioned field stress, body mass density, and guide force is strictly independent of the bank input, references, and admitted word.
+\end{enumerate}
+
+\begin{lemma}[One source and periodic post-programme stress]\label{sup:real-onesource}
+The unconditioned renormalized stress \(T_{\rm app}\) of the elastic bodies, couplings, and quantum fields is strictly independent of the admitted word and of the input \(\rho_{DF\,\mathrm{Ref}\,E_F}\). In the coordinates of \(\bar g\) it is smooth, exactly \(2\pi\)-periodic in \(t\) after the final coupling, and uniformly bounded on all of \(\mathbb R\times S^3\).
+\end{lemma}
+\begin{proof}
+Word- and input-independence follows directly from item~(3) above (Lemma~\ref{sup:nf-common}): although early capture excites \(\phi_1\) while leaving \(\phi_2\) in the ground state, the early-capture state is independent of the \(F,D\) banks and all linear cross terms with the encoded rail operators vanish because \(Pa_{rn}P=0\), while the quadratic rail coefficients are identical on \(\phi_1\) and \(\phi_2\). Before the programme, all fields are in the static ground state and all bodies sit at rest on static \(S^3\) geodesics. During the programme, each Heisenberg field \(\phi_\alpha(x)\) differs from the free field by finitely many smooth functions times operators with finite second moments, so the two-point function differs from the Hadamard ground state by a smooth function and the renormalized stress is smooth. After the last coupling ends, all bodies are parked on static \(S^3\) geodesics (constant fuel, zero guide normal force, constant static stress) and all four quantum fields evolve freely. By Lemma~\ref{sup:real-rec}(a), \(\phi_\alpha(t+2\pi,n)=\phi_\alpha(t,n)\) holds on all modes, so the full renormalized two-point function and stress tensor (with fixed covariant Hadamard subtraction and local counterterms) are exactly \(2\pi\)-periodic in \(t\) and hence uniformly bounded by their maximum on the compact set \(S^3\times[0,2\pi]\).
+\end{proof}
+
+\paragraph{The physical scale.} Fix the complete dimensionless programme \(P\) in the units of \(\bar g\) (\(M=1\)). Under physical rescaling \(g=M^2\Omega^2\bar g\) keeping \((t,n)\) fixed, rescale \(\phi_\alpha=M^{-1}\bar\phi_\alpha\), body rest masses and fuel as fixed multiples of \(\hbar/M\), and coupling densities accordingly so that all pulse areas, commutators, and gates remain invariant. By Lemma~\ref{sup:real-onesource} and the covariant Hadamard logarithmic scale term, the orthonormal-frame stress satisfies \(|\operatorname{TR}T_{\rm app}|\le c(P)\hbar M^{-4}(1+|\log M|)\) everywhere on \(\mathbb R\times S^3\), and in \(\bar g\) coordinates
+\[
+ \bigl|\operatorname{TR}(\kappa T_{\rm app})\bigr|\le c(P)\,\kappa\,M^{-2}\bigl(1+|\log M|\bigr),
+\]
+with \(c(P)\) independent of \(M\), the word, and the input. The terms of Lemma~\ref{sup:real-kin} are unchanged in \(\bar g\) coordinates once \(P_0\) is replaced by \(M^{-2}P_0\). Choose one \(M\) sufficiently large that \(c(P)\kappa M^{-2}(1+|\log M|)\le\frac14\).
+
+\begin{proposition}\label{sup:real-partiii}
+Part (iii) of Proposition~\ref{P-prop:realizations} holds.
+\end{proposition}
+\begin{proof}
+\emph{Action and Einstein equation.} Using the global diffeomorphism \(X=e^tn:\mathbb R\times S^3\to\mathbb R^4\setminus\{0\}\), the total action is the sum of
+\[
+ \int\sqrt{-g}\,\Bigl[\frac{\mathcal R}{2\kappa}-\tfrac12|d\phi_4-c(X)|^2-\tfrac1{12}\mathcal R\phi_4^2-\tfrac12\sum_{\alpha\le3}\bigl(|d\phi_\alpha|^2+\tfrac16\mathcal R\phi_\alpha^2\bigr)\Bigr],
+\]
+the elastic-body and guide actions \eqref{sup:nf-body}, and the label-field action \eqref{sup:action-I}. The classical driver mean \(\Psi\) solves the \(\phi_4\) equation and does not couple to the apparatus. With \(T=T_\Psi+T_{\rm app}\), Lemma~\ref{sup:real-kin} and the choice of \(M\) yield
+\[
+ \mathsf K=\operatorname{Ric}-\operatorname{TR}(\kappa T)+M^{-2}P_0g\ge\tfrac14\bigl(dt^2+d\omega_3^2\bigr)=\tfrac14 e^{-2t}|dX|^2
+\]
+everywhere on \(\mathbb R\times S^3\), smooth and independent of the word and input by Lemma~\ref{sup:real-onesource}. Proposition~\ref{sup:actionprop}(a) yields the full coupled Einstein equation with positive five-field kinetic form \((\phi_4,X)\) (having \(\mathsf K_E\ge(4\kappa M^2)^{-1}\) in the \(M\)-radius frame and \(\mathsf f>0\)).
+
+\emph{Sourced label equations.} Diffeomorphism invariance of the driver, field, and elastic-body/guide actions with their matter Euler equations satisfied gives \(\nabla^\mu T_{\mu\nu}=J_a\partial_\nu X^a\); the contracted Bianchi identity and invertibility of \(dX\) (Proposition~\ref{sup:actionprop}(b)) yield all four sourced label equations.
+
+\emph{Trapping, programme, recurrence, and zero period-integrated flux.} Transient trapping is Lemma~\ref{sup:real-trap}; the early Bell, finite Page, and admitted-word comparisons are Section~\ref{sup:real-esu-prog}; operator recurrence \(\phi_\alpha(t+2\pi,n)=\phi_\alpha(t,n)\) is Lemma~\ref{sup:real-rec}(a). After the last coupling, the renormalized field stress is conserved and \(\partial_t\) is Killing, so the rate of change \(-E'(t)\) of the field energy inside any fixed ball of \(S^3\) equals the outward flux across its boundary sphere. Because \(E(t)\) is smooth and \(2\pi\)-periodic in \(t\) (proper time \(2\pi M\) at rest), the period-integrated flux vanishes identically.
+\end{proof}
+
+\subsection{Correspondence with Lean}\label{sup:real-lean-three}
+\phantomsection\label{sup:real-lean-one}
+
+The files \lean{Stopped*.lean}, \lean{NormalProgrammeStop.lean}, \lean{PhysicalRealizationGeometry.lean}, and \lean{ThreePhysicalRealizations.lean} are in \lean{Closure/Smoothness/}.
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.38\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}@{}}
+\caption{Correspondence with Lean for Proposition~\ref{P-prop:realizations}(i) (Section~\ref{sup:real-one}).}\label{tab:real-lean1}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{flat}, \lean{grid}, \lean{local\_scale}, \lean{energy} in \lean{StoppedPacket.lean} & Lemma~\ref{sup:real-ports}: cubic B-spline covariance \(V_0\) (via Lemma~\ref{sup:nf-spline}), \(n=2^{386}+1\) grid and signed-CCR collapse-kernel correction \(V\), and \(E_0(V)<\frac{1961861}{800000000}<\frac1{400}\). \\
+\lean{NormalProgramme.Resource} (\lean{x}, \lean{V}, \lean{V$_0$}, \lean{localScale}, \lean{p}, \lean{distribution}, \lean{moment}, \lean{vacuum}) in \lean{NormalProgrammeStop.lean} (reused by \lean{StoppedContexts}, \lean{StoppedEndpoints}, \lean{StoppedInfaller}) & The Gaussian purification, annihilation operators \(\mathsf a,\mathsf b\), number law, moments, and local-scale bound of Lemma~\ref{sup:real-ports}. \\
+\lean{Trial}, \lean{Coeff}, \lean{control}, \lean{flags}, \lean{answer}, \lean{whole}, \lean{Wall} (\(a,b\)), \lean{HeldDiary.Variation} (\(g\), \lean{access}), \lean{producer} (\lean{s}, \lean{hs}, \lean{hy}, \lean{a}, \lean{b}, \lean{g}, \lean{e}) in \lean{StoppedNormalComparison.lean} & Lemma~\ref{sup:real-stopped}: finite-occupation cutoff trials for period-\(1000\) selective filters, actual interior wall \(A\) (\(<2^{-849}\)), exterior wall \(B\) (\(<2^{-1080}\)), and compensated three-pass SUM sensors (\(<12\cdot17^{12}\cdot2^{-80}\)), giving \(\|\sigma-\rho\|_1<2\cdot\frac3{250}\). \\
+\lean{acquired}, \lean{routed}, \lean{no\_winding}, \lean{calendar} in \lean{StoppedCollector.lean} & Three-visit open-guide SWAP for \(F,D\) before \(\bar v<150M\), local total-one cell transfer with period-\(1000\) non-winding, causal owner transport to \(v-q=2R_{\rm c}\) (\(\bar v\in(242M,246M)\)), and late ticks \(v_j=p_H+(248+10(j-2))M\) (Lemma~\ref{sup:real-indep}). \\
+\lean{slots} (\lean{site}, \lean{serialEarly}) in \lean{StoppedClock.lean}; \lean{Tape}, \lean{line}, \lean{spread}, \lean{centreA}, \lean{centreB}, \lean{band} in \lean{StoppedPackets.lean}; \lean{sendA}, \lean{sendB}, \lean{pad}, \lean{raw}, \lean{restore}, \lean{accept}, \lean{delivered}, \lean{blocks\_return} in \lean{StoppedReceiver.lean}; \lean{hold}, \lean{timed}, \lean{central} in \lean{StoppedInfaller.lean} & Early completion before \(\frac{1422}{10^5}M+\frac M{4000}\) (\(A\)) and \(v_H+\frac{222}{10^5}M+\frac M{4000}\) (\(B\)), \(11\)-bit parallel smooth pulse tapes (\(\psi_{\rm line}\)) on null rays \(c_A, c_B\) with half-width \(M/10^5\), receiver-side \lean{raw}/\lean{restore}/\lean{accept} decoding (\(|u-c|\le w/4\), \(|e|\le\frac14\)), zero-drift buffering, and completion before \(\tau=0.21M\). \\
+\lean{realization1\_schwarzschild\_proper\_\allowbreak clock\_and\_k10} in \lean{PhysicalRealizationGeometry.lean} & Exact unit-energy radial geodesic proper time and coordinate rates (\(dv/d\tau>\frac6{13}\), \(ds/d\tau>\frac18\)) supporting the \(0.21M\) early record deadline. \\
+\lean{Admissible} in \lean{Closure/TemporalProgram.lean}; \lean{six} in \lean{StoppedContexts.lean}; \lean{realization1\_pauli\_parity\_kraus\_\allowbreak complete}, \lean{realization1\_chronological\_\allowbreak word\_induction} in \lean{ThreePhysicalRealizations.lean} & Proposition~\ref{sup:real-words}: two-Bell-pair fine-call Kraus operators, earned completed-move identity \eqref{sup:real-move} (finite-complement unitary core in Lean; continuum field complement with partial-scan caveat here), and arbitrary-word induction up to length \(16\). \\
+\lean{measured}, \lean{margins}, \lean{early\_late} in \lean{StoppedEndpoints.lean}; \lean{realization1\_bell\_yes\_and\_\allowbreak purity\_return} in \lean{ThreePhysicalRealizations.lean} & Completed early Bell YES (\(>\frac7{10}\)) and unconditioned early/late purity bounds (\(>\frac23\), \(<\frac{15}{32}\)) at the \(\frac{31}{250}\) stopped-state margin (with \lean{realization1\_bell\_yes\_and\_purity\_return} providing the standalone density-stability lemma at \(\frac1{256}\)). \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.38\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}@{}}
+\caption{Correspondence with Lean for Proposition~\ref{P-prop:realizations}(iii) (Sections~\ref{sup:real-esu}--\ref{sup:real-esu-source}).}\label{tab:real-lean3}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{realization3\_esu\_trapping\_\allowbreak pulse\_and\_foth}: \lean{K}, \lean{hK} & \eqref{sup:real-pulse} and Lemma~\ref{sup:real-trap}: transfers \(C^2\) explicit pulse bounds (\lean{pulseField}, \lean{pulseF}, \lean{pulseL}) to the smooth functions used here. \\
+\lean{realization3\_esu\_diffeomorphism\_\allowbreak and\_ward\_euler}: \lean{E\_X}, \lean{E\_$\varphi$}, \lean{divG} & Global diffeomorphism \(X=e^tn\), sourced label and driver Euler expressions, and contracted Bianchi identity (Proposition~\ref{sup:real-partiii}). \\
+\lean{realization3\_esu\_five\_field\_\allowbreak kinetic\_positivity\_and\_ward}: \lean{F}, \lean{K\_E}, \lean{m}, \lean{c}, \lean{W}, \lean{L} & \(\lean{F}=\mathsf f\), positive five-field kinetic form with \(\lean{m}=(4\kappa M^2)^{-1}\), and reserve bound \(\kappa\mathsf f^{-1}|w|^2+6|dL|^2\le\frac14\) for large \(K\) (Lemma~\ref{sup:real-kin}, Proposition~\ref{sup:real-partiii}). \\
+\lean{realization3\_static\_reserve\_\allowbreak stress\_bound\_all\_time}: \lean{T\_other}, \lean{hper}, \lean{hpre}, \lean{hperiod} & Lemma~\ref{sup:real-onesource} and the physical-scale bound: uniform \(2\pi\)-periodic post-programme bound on \(\mathsf f^{-1}\operatorname{TR}T_{\rm app}\) from elastic bodies, co-located dual-rail compression, fuel-clock compensation, and recurring free fields. \\
+\lean{esuFreeModeSum}, \lean{realization3\_esu\_\allowbreak recurrence\_antipodal\_and\_zero\_flux} & Lemma~\ref{sup:real-rec} and Proposition~\ref{sup:real-partiii}: all-mode \(2\pi\) recurrence, \(\pi\) antipodal negation, and vanishing period-integrated flux through any fixed sphere. \\
+\lean{esuShear1}, \lean{esuShear2}, \lean{esuStationSwap}, \lean{realization3\_three\_shear\_\allowbreak symplectic\_swap} & \eqref{sup:real-three} and Lemma~\ref{sup:real-swap}: antipodal three-shear symplectic swap on \(\phi_1,\phi_2\) (with \(\phi_3\) as untouched vacuum spectator). \\
+\bottomrule
+\end{longtable}
+\end{center}
+

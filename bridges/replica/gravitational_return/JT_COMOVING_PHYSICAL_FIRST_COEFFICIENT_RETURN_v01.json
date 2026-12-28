@@ -1,0 +1,73 @@
+{
+  "schema": "six-birds-JT-comoving-physical-first-coefficient-return-v1",
+  "recorded_utc": "2026-11-11T06:51:43.803766+00:00",
+  "status": "ACCEPTED_AT_STATED_PARTIAL_SCOPES",
+  "original_endpoint": "Actual same-source OWN-normalized mixed two-JT F22 and independently controlled gravitational return, within full original goal. No original atom is completed by this partial packet.",
+  "scope": "NEW actual bounded co-moving contact with positive before-input density law; original D-first/physical head/ell/cutoff order, fixed b0>0 and positive collars. Exact marked covariance/primitive FK identity; actual source-side full-F22 lambda2 mean. No full gravitational match.",
+  "new_proofs": [
+    {
+      "path": "review/work/P6_REPLICA/JTComovingDiracFirstMarkedCovariance_20261111_v01.md",
+      "sha256": "9ec50edf4ed644c5a0416a040cb6860763982319b89f5f4d7714dc1a99728a9d"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDCoMovingPhysicalLambda2Mean_20261111_v01.md",
+      "sha256": "ed7ba7082ec2eacc51067b04b7bb1938d18461d68fcb9b8c89b565f4c8be5aec"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTDiracCoMovingCanonicalVertexScope_20261111_v01.md",
+      "sha256": "c6a28e7d2a111bc4de4c38184041f7697a0328d882fb06515aa8a4f82878a413"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDCoMovingJointSourceAssembly_20261111_v01.md",
+      "sha256": "ad4debce5d17b807f1142f59bd185cfb03bed7d3a26299d9c21a537ae3503af7"
+    }
+  ],
+  "new_interfaces": [
+    {
+      "path": "review/work/P6_REPLICA/jt_comoving_dirac_first_marked_covariance_20261111/COMOVING_FIRST_MARKED_INTERFACE_v01.json",
+      "sha256": "2486e069ef60f803f7071b5f6a478383c512f3b4c6e8f287accbedcb3b5aad1b"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_coupled_tfd_comoving_physical_lambda2_mean_20261111/COMOVING_PHYSICAL_LAMBDA2_MEAN_INTERFACE_v01.json",
+      "sha256": "fc8a6b020513915a01923de79b6f25ebf162b91b83d45fd5f14066c501ccbb28"
+    }
+  ],
+  "acceptance_input": {
+    "path": "review/execution/P6_JT_COMOVING_FIRST_COEFFICIENT_ACCEPTANCE_INPUT_20261111_v01.json",
+    "sha256": "339db334ef616c47f4a6a2c840782cdace7f019e1be7b1be8d42877619adc29b"
+  },
+  "independent_review": {
+    "path": "review/P6_JT_COMOVING_FIRST_COEFFICIENT_REVIEW_20261111_v01.md",
+    "sha256": "ecc383f0191461328a1730ee91733b4e88f45ce76bcf11872e1c62ebf02b672a"
+  },
+  "six_birds_certificate": {
+    "unpaid_hypothesis": "Original normalized interacting source coefficient and independently geometric return with uniform remainder.",
+    "independent_laws": "Gamma Laplace/Schur factorization; exact bilinear random measure; trace-class derivative feature estimate; finite Gaussian bridge Jacobian/cyclic reciprocal identity; actual canonical Wilson vertex.",
+    "applicability": "Actual positive finite density transport, compact-band DOI inside canonical factor, native flux/kappa units, Gaussian heat domination, and same cutoff/source for mean and covariance.",
+    "return": "Actual SAME OWN-normalized two-JT lambda2 source mean and finite-C primitive FK comparison; original gravitational equality not supplied."
+  },
+  "before": "Pure-density rigid candidate had a physical mean defect; co-moving source had only a fixed-head argument and large-C primitive interpretation, with physical limits/finite-C comparison and full-vertex reach untested.",
+  "after": "Actual co-moving source has finite physical lambda2 mean, exact finite-C primitive FK interpretation and strict winding mismatch; a legal compact-band class witness disproves automatic full canonical-vertex transport under fixed-primary identification, without a claim about a draw of the common-cutoff family or a full-observable no-go.",
+  "impact_classification": [
+    "direct source-side child progress",
+    "strategy-changing evidence"
+  ],
+  "novelty": "Unverified against literature; no priority claim.",
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_executable_science_runs": 0,
+  "new_independent_reviews": 1,
+  "repeated_accepted_reviews": 0,
+  "old_producers_replayed": false,
+  "full_original_atom_complete": false,
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "unpaid_original_duties": [
+    "Independent regulated geometric OWN lambda2 mean and equality/discrepancy against the complete source coefficient, including one-boundary mean and all cap covariance/variance.",
+    "True winding/full-word source content and controlled higher-coupling/continuum/gravitational remainder; no automatic per-family repair.",
+    "All retained original physical, finite/island, source selection/WCE independence, S0/b0/global and matching external adapters."
+  ],
+  "next_construction": "Target the independently specified full geometric OWN lambda2 receiving coefficient or a route that returns directly to it. Do not extend this new carrier automatically through per-probe/primary repairs; the strict marked mismatch and vertex test must inform the route decision."
+}

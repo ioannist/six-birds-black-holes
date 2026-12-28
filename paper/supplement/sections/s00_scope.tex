@@ -1,0 +1,97 @@
+\section{What this supplement proves}\label{sup:scope}
+
+Several Lean theorems of the paper take continuum facts as hypotheses. They concern the geometry of
+four-dimensional and two-dimensional spacetimes, quantum fields on curved backgrounds, and
+infinite-dimensional operator algebras, together with the continuum identifications of the matrix-model
+and hyperbolic-moduli bridges. Mathlib has general definitions for parts of this material, but not the
+PDE, microlocal, and operator-algebraic results needed here. This supplement proves those continuum
+steps in writing for the exact constructions of the paper. Every finite, algebraic, and exact rational
+or symbolic calculation is checked separately in Lean or in the public verification script
+(\(1{,}325\) checks in the public verification run of Section~\ref{P-sec:s13} and
+Appendix~\ref{P-app:l} of the paper).
+
+Each section starts from the objects of one result (or one shared component of the four-dimensional
+history) and ends with a correspondence table. The table lists the hypotheses of the Lean theorem, in
+its own notation, and the place in the section that proves each one. A hypothesis that the paper itself
+states as a condition is marked \emph{condition}: it is not proved here, and the result holds only
+under it. Published theorems taken as cited inputs by Lean are noted where they enter. Citations to results of the
+companion paper (for example, Proposition~\ref{P-prop:typea}, Theorem~\ref{P-thm:history}, or
+``Section~\ref{P-sec:s04} / Appendix~\ref{P-sec:s10-typea} of the paper'') refer to the main manuscript and
+its appendices, whereas Supplement-internal citations carry Supplement section numbers, numbered
+Supplement statements, or section-numbered equations; any verification-script filename or claim-family tag
+(\texttt{verify: NAME}) cited in a correspondence table refers to the public verification suite of
+Appendix~\ref{P-app:l} of the paper.
+
+\paragraph{Organization and reading map.}
+Table~\ref{tab:sup-map} maps every section of this supplement to the results of the paper whose
+continuum hypotheses it discharges. Sections~\ref{sup:typea}--\ref{sup:shear} collect general
+obstructions and shared tools (including the common coframe material action of Section~\ref{sup:action}).
+Sections~\ref{sup:geo}--\ref{sup:penrose} and~\ref{sup:early}--\ref{sup:term} form one coupled block
+for the four-dimensional history (geometry, formation, ten-patch source assembly, renormalized stress
+decay, Penrose comparison, early Bell event, outgoing radiation entropy, and terminal field), while
+Sections~\ref{sup:collapse} and~\ref{sup:stationary} supply standalone fixed-background and stationary
+reference models. Sections~\ref{sup:nf}--\ref{sup:jto} cover the separate physical histories, emission
+models, thermal/replica/moduli bridges, and two- and three-dimensional realizations.
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.10\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\caption{Sections of the proof supplement and the paper results they support.}\label{tab:sup-map}\\
+\toprule
+Section & Continuum subject & Paper results supported\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\ref{tab:sup-map}, continued.}}\\
+\toprule
+Section & Continuum subject & Paper results supported\\
+\midrule
+\endhead
+\multicolumn{3}{@{}l}{\emph{General tools and obstructions}}\\
+\ref{sup:typea} & Type-A obstruction at the attained endpoint & Proposition~\ref{P-prop:typea}, Appendix~\ref{P-app:i-4}\\
+\ref{sup:action} & Coframe material action and weak label equations & Proposition~\ref{P-prop:source}, Theorem~\ref{P-thm:history}\\
+\ref{sup:subcritical} & Separate subcritical radiating construction & Appendix~\ref{P-sec:s10-typea}, Proposition~\ref{P-prop:typea}\\
+\ref{sup:shear} & Zero Bondi shear and news of spherical mean metrics & Proposition~\ref{P-prop:bms}, Section~\ref{P-sec:s11}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Four-dimensional history core (geometry, source, and stress)}}\\
+\ref{sup:geo} & Four-dimensional exterior, endpoint, curvature shell, and clearance & Theorem~\ref{P-thm:history}, Appendix~\ref{P-app:c-2}\\
+\ref{sup:form} & Four-dimensional formation, trapped band, and constrained data & Theorem~\ref{P-thm:history}\\
+\ref{sup:source} & Four-dimensional ten-patch source assembly and distributional Ward force & Proposition~\ref{P-prop:source}, Theorem~\ref{P-thm:history}\\
+\ref{sup:stress} & Multi-stage tied-scale renormalized stress decay and private aftercare & Proposition~\ref{P-prop:source}, Theorem~\ref{P-thm:history}\\
+\ref{sup:penrose} & Comparison with the hypotheses of Penrose's theorem & Section~\ref{P-sec:s04}, Theorem~\ref{P-thm:history}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Standalone reference models}}\\
+\ref{sup:collapse} & Fixed-background conformal collapse & Proposition~\ref{P-prop:collapse}\\
+\ref{sup:stationary} & Stationary Schwarzschild and Kerr \(C^0\)/\(C^2\) inextendibility and capacity & Proposition~\ref{P-prop:stationary}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Four-dimensional history core (quantum readouts and terminal field)}}\\
+\ref{sup:early} & Early Bell event, warm two-pointer acquisition, and protected records & Theorem~\ref{P-thm:bell}, Proposition~\ref{P-prop:prefix}\\
+\ref{sup:ent} & Outgoing symplectic wave map, dynamic core train, and radiation entropy & Theorem~\ref{P-thm:entropy}, Proposition~\ref{P-prop:prefix}\\
+\ref{sup:term} & Terminal outgoing field, changed-core families, and private-copy floors & Proposition~\ref{P-prop:terminal-field}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Separate histories, emission, gravitational bridges, and realizations}}\\
+\ref{sup:nf} & Normal-flux history and future continuation & Propositions~\ref{P-prop:normalflux}, \ref{P-prop:normalflux-cont}\\
+\ref{sup:ret} & Retimed history, moving-patch receiver, and \(\mathcal Z\)-interpolation & Proposition~\ref{P-prop:retimed}\\
+\ref{sup:emission} & Logical information in emission and weak-coupling continuum limit & Proposition~\ref{P-prop:emission}\\
+\ref{sup:rep} & Gravitational replica models, disc sewing, and Dirac/JT comparisons & Proposition~\ref{P-prop:replica}, Appendix~\ref{P-app:d-7}\\
+\ref{sup:thermal} & Thermal response, Racah crossing bounds, and heralded recovery & Proposition~\ref{P-prop:thermal}\\
+\ref{sup:moduli} & Hyperbolic surface moduli and Weil--Petersson volume measures & Proposition~\ref{P-prop:cooling}\\
+\ref{sup:real} & Separate Schwarzschild and Einstein static universe realizations & Proposition~\ref{P-prop:realizations}(i),(iii)\\
+\ref{sup:jto} & Global JT strip realization, warm one-pass receiver, and dilaton floor & Proposition~\ref{P-prop:realizations}(ii)\\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\paragraph{Conventions.} The metric signature is \((-,+,+,+)\). The areal radius is \(r\), and
+\(d\omega^2\) is the metric of the unit round sphere. Lengths are in units of \(GM/c^2\) for the
+reference mass \(M\), so a mass function \(m\) is a multiple of \(M\) (with Planck units
+\(\ell_{\rm P}=\hbar=1\), \(\mathsf M=M/\ell_{\rm P}\), and \(\varepsilon=8\pi\mathsf M^{-2}\) used
+explicitly where quantum backreaction or Planck curvature is evaluated). A subscript \(r\) or \(U\)
+denotes a partial derivative. We write \(\kappa=8\pi G\).
+
+\paragraph{Data, code availability, and use of AI tools.} The Lean~4.28.0 developments, verification
+scripts, exact certificates, and LaTeX sources of the paper and this supplement are in the public
+repository \url{https://github.com/ioannist/six-birds-black-holes} and archived on Zenodo
+(\href{https://doi.org/10.5281/zenodo.24813744}{DOI: 10.5281/zenodo.24813744}). Generative AI tools
+were used substantially in this work, including in constructing and checking proofs and computations
+and in drafting and revising the text. The author takes full responsibility for all of the
+supplement's content. No AI tool is an author.

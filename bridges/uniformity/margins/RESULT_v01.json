@@ -1,0 +1,33 @@
+{
+  "P6_REFINEMENT_complete": false,
+  "a": "log(M/eta)",
+  "b": "-log(1-eta+eta/M)",
+  "baseline_and_informative_excess_distinguished": true,
+  "conditional_misspecification": "b+p*(a-b)-H",
+  "exact_original_classical_last_emission": "log((r*n+1)/eta)",
+  "full_goal_complete": false,
+  "historical_actual_kernel_evidence_is_not_a_fresh_build": true,
+  "independent_acceptance_review": "review/P6_MARGINS_INDEPENDENT_ACCEPTANCE_REVIEW_v01.md",
+  "limiting_result": "Original uniform normalizer/suffix classical source at fixed r=1,eta: actual loss tends to +infinity as n tends to infinity.",
+  "original_task": "P6.MARGINS",
+  "other_uniformity_targets_complete": false,
+  "owned_Lean_directory": "lean/SixBirdsBH/Prediction/GridMargins/",
+  "owned_module_count": 9,
+  "parameters": {
+    "M": "r*n+1 full smoothed entropy alphabet",
+    "epsilon": "1/r",
+    "eta": "0<eta<1 fixed in divergence statements",
+    "n": "physical wire count",
+    "r": "positive integer reciprocal entropy-grid spacing"
+  },
+  "predictive_loss": "b+p*(a-b)",
+  "proper_build_receipt": "review/execution/P225_OWNED_BUILD_CHECK.json",
+  "queried_root_count": 61,
+  "root_acceptance": "review/P6_MARGINS_ROOT_ACCEPTANCE_v01.json",
+  "root_acceptance_sha256": "934f8ef650488bf3bf1b62465c666e580720ca114ab42dd1843e95981e4575ca",
+  "root_current_evidence_replay": "review/P6_MARGINS_ROOT_CURRENT_EVIDENCE_REPLAY_v01.json",
+  "schema": "original-uniformity-margin-result-v1",
+  "status": "PROVED_EXPLICIT_DEPENDENCE_WITH_ORIGINAL_SOURCE_OBSTRUCTION",
+  "uniform_upper_bound_proved": false,
+  "whole_Theory_receipt": "review/execution/P231_v01_AXIOMS.json"
+}

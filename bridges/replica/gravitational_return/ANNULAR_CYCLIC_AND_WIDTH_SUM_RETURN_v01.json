@@ -1,0 +1,167 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/CANONICAL_CUT_ALL_WIDTH_RETURN_v01.json": "ae370bbf9e329f698a3a269a7654aa0ddba259ff3ad2b5026fac83d1f1114c96",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T08:45:09.523373+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_ANNULAR_CYCLIC_AND_WIDTH_LIMIT_REVIEW_v01.md": "d0a5f19ddb0da58433583cccc435176c9c7d6c1923197c9068f1026370a2e856",
+    "review/P6_REPLICA_PERIODIC_CHARACTER_REVIEW_v01.md": "96ff3252d2d4fee7328d39424e8cc609c3757291c54c2e7beeb1007667e4b67f",
+    "review/work/P6_REPLICA/AnnularCyclicCutControls.json": "6da229f1a73d039f2bc76e4197f31487eda2e939c8aabe12de4ef629cd712cf9",
+    "review/work/P6_REPLICA/CanonicalJTAnnularCyclicReturn.md": "fa4057d58c3696b32b8b3431532df2dc50900d26b3b11973fbbab6cd126eadee",
+    "review/work/P6_REPLICA/CanonicalJTWidthFusionSum.md": "98dcc0dab261806dd07cb76460f25586e5f0d4aad2746e2a02fd5e54206c1d06",
+    "review/work/P6_REPLICA/WidthFusionSumControls.json": "a0d7d9931c513ddeabd7727ab7766c65f7261b7c6f8634d41729a5a3159efdd0",
+    "review/work/P6_REPLICA/check_annular_cyclic_cuts.py": "dbc1e7574c0b183ab5af3190d40c6017ba309975f33dd60d0ae2763cfe98a382",
+    "review/work/P6_REPLICA/check_width_fusion_sum.py": "4e119277dd3a760c7bac24185c4b45259f29347bf69c6c2221bf5ddfb5683dd3"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": "Accepted P5418 availability observation carries unchanged; no new owner process poll, import, build or sibling mutation was needed for this mathematical component.",
+  "final_binding_check": {
+    "accepted_parent_reviews_repeated": 0,
+    "accepted_parent_scientific_replays": 0,
+    "actual_annular_return": "Coefficientwise sewn-graph Tr_form identity at every fixed width, epsilon-positive maps",
+    "checked_utc": "2026-11-06T08:45:37.710182+00:00",
+    "checker_terminal_exit_codes": [
+      0,
+      0
+    ],
+    "full_goal_complete": false,
+    "immutable_pins_checked": 13,
+    "mathematical_repairs": 0,
+    "new_distinct_bounded_acceptances": 2,
+    "new_focused_checker_invocations": 2,
+    "new_lean_theorem_credit": 0,
+    "new_original_row_credit": 0,
+    "original_continuum_atom": "unproved",
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "physical_positive_completion": "Native equilibrium, S0/genus and normalized UV/saddle return remain unproved",
+    "status": "PASS",
+    "trace_identification": "Tr_form versus physical/fusion cutoff selection remains unproved",
+    "unused_equilibrium_route": "Construction-only, not independently accepted or consumed",
+    "width_fusion_return": "Absolute grouped relative sum for every fixedq<1; explicit width tail and finite-head fusion controls"
+  },
+  "focused_checks": [
+    {
+      "classical_limit_tensor_cases": 15,
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 review/work/P6_REPLICA/check_width_fusion_sum.py --output review/work/P6_REPLICA/WidthFusionSumControls.json",
+      "counts": {
+        "actual_finite_q_tensor_blocks": 57,
+        "explicit_width_tail_selectors": 10,
+        "false_positive_root_extension": 1,
+        "symmetric_character_cases": 490
+      },
+      "finite_q_tensor_cases": 42,
+      "invocations": 1,
+      "scope": "Floating actual tensor/phase diagnostics, integer symmetric-power counts and high-precision selector diagnostics; not certified continuum enclosures.",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk_id": "590282"
+    },
+    {
+      "command": "python3 review/work/P6_REPLICA/check_annular_cyclic_cuts.py --output review/work/P6_REPLICA/AnnularCyclicCutControls.json",
+      "counts": {
+        "connected_periodic_graphs": 6,
+        "disconnected_pin_false_extension": 1,
+        "exact_pinned_minimum_seams": 126,
+        "lattice_meet_join_pairs": 5460,
+        "nonfree_symmetry_weight_controls": 1,
+        "one_period_prism_pairs": 3739,
+        "unrestricted_chain_false_extension": 1
+      },
+      "invocations": 1,
+      "scope": "Exact periodic graph/lattice/prism/automorphism controls; not proof of all annular graphs or physical cutoff selection.",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk_id": "ebe441"
+    }
+  ],
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "equilibrium_alternative": "The bounded action-stiffness route is construction-only, unused and without completion credit; it records the exact unpaid non-gauge shear form rather than claiming stationarity is equilibrium.",
+    "previous_goal_turn": "Accepted actual global all-order strip/shortcut return at all fixed widths. Formal annular enumeration and its width sum remained unpaid.",
+    "previous_goal_turn_classification": "progress",
+    "this_goal_turn": "Closes the actual formal cyclic rule and the specified relative-prescription width/fusion sum at every fixed q. Physical trace selection, source equilibrium and UV/genus return are still open.",
+    "this_goal_turn_classification": "target_gain"
+  },
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_ANNULAR_CYCLIC_AND_WIDTH_LIMIT_REVIEW_v01.md": "Capture reviews candidate annular cyclic theorem and root width proof sections3-5, excluding own unused Gibbs note and the separately reviewed character applicability.",
+    "review/P6_REPLICA_PERIODIC_CHARACTER_REVIEW_v01.md": "Candidate reviews root width proof sections1-2 and tensor/character diagnostics only, excluding own annular proof and width estimates."
+  },
+  "mathematical_repairs": 0,
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_bounded_route_to_test": {
+    "candidate_law": "A smooth fully supported integral kernel on the compact native spectral carrier is nuclear after a proved smooth unitary measure conversion.",
+    "return_if_successful": "Only after that coefficientwise equality, test analytic continuation in epsilon and actual positive-matrix cutoff selection; no present claim of ordinary graph convergence or Gibbs equilibrium.",
+    "status": "unproved_attempt_not_completion_credit",
+    "target": "Show each fixed-epsilon coefficient of the full-support connected K_m has an ordinary trace equal to its sewn native diagonal integral and grouped fusion trace.",
+    "unproved_applicability": "Derive uniform fixed-q Askey-Wilson/Gamma kernel regularity from the actual spectral expansion; prove that products touching every internal coordinate remove every delta spectator, with an explicit trace-class bound."
+  },
+  "next_construction": "Prove the native sewn-graph cyclic trace equals the reducing-fusion analytic prescription, and that an actual positive finite-matrix/gravitational cutoff selects it with the original normalization. A source transfer preserving fusion blocks does not alone make projected traces cyclic on arbitrary individual vertex kernels. Then establish the native Gibbs equilibrium, S0/genus matching and normalized UV/saddle return, or a concrete same-source obstruction. Carry the now-paid formal annular cyclic rule and fixed-q joint width/fusion convergence; do not recompute them. The regular-annular fixed-temperature negative-variance test remains a constraint on any claimed physical selection.",
+  "not_proved": [
+    "Equality/selection of the sewn-graph formal cyclic trace and reducing-fusion trace by a physical matrix/annular cutoff.",
+    "Ordinary convergence of the full amputated graph series at physical q4, a uniform UV estimate or normalized continuum saddle return.",
+    "Native source dominance/equilibrium in the compact positive finite-matrix integral, and the actual S0/genus dictionary.",
+    "Original physical source/evaporation/clock/radiation recognition, matched original finite/island rows and source independence/exposure.",
+    "Matching external C2/C4 delivery and full original normalized continuum/gravity atom."
+  ],
+  "novelty": "Elementary periodic/symmetric-power character laws and cached q-CG facts are credited; campaign-specific actual annular-overlap construction and joint width-tail estimate derived here. No literature-wide novelty claim or new primary fetch.",
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": {
+    "actual_formal_annular_rule": "For every fixed m>=2, connected epsilon-positive annular maps of actual minimum width m equal Tr_form(logP_m-logP_left-logP_right+logP_mid). Derived from actual minimum seams, not assumed heaps.",
+    "actual_periodic_characters": "On the genuine source (m,N) fusion block, normalized A and B have constant roots-of-unity multiplicities identified through finite q-CG continuity to full unquotiented Sym^N standard S_m. Their exact symmetric-power characters retain the phase cancellations.",
+    "cyclic_overlap_and_symmetry": "Pinned genuine seam lattice is finite; only tau-small chains fit one deck period. Explicit meet-prism contractions give Euler characteristic1. Orbit-stabilizer retains nonfree automorphisms, hence actual1/r/Aut weights. Actual linked-component factorization and endpoint interval subtraction remove spectators.",
+    "endpoint_independence_return": "The convergent selected relative sum is endpoint independent. Its cancellation from normalized fixed-size readouts remains conditional on actual cyclic-trace/cutoff selection; no unnormalized gravitational partition limit is inferred.",
+    "joint_width_fusion_sum": "For every fixed0<q<1, sum_(m>=2,N>=0)|Tr_(m,N)K_m| is finite for the reducing-fusion prescription. If alpha_M=q^[4(M-1)]/(1-q3)<1, joint width tail<=3[-log(1-alpha_M)]/(1-q4). Explicit terminating tolerance selector and local uniformity on compact q<1 are proved."
+  },
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "a8e3c4"
+  },
+  "primary_pins_sha256": {
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.pdf": "74f8f1819e214134c0a9463dda95a0b947a7db0edd343b38368caf33f71f541c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9"
+  },
+  "schema": "bh-annular-cyclic-and-width-sum-return-v1",
+  "scope": "Actual fixed-width formal cyclic annular map enumeration and absolute joint width/fusion convergence for the specified native relative prescription at every fixed q<1. The formal sewn-graph trace is not silently identified with a physical fusion/matrix cutoff.",
+  "status": "component_accepted",
+  "unused_alternative_route": {
+    "completion_credit": 0,
+    "path": "review/work/P6_REPLICA/CanonicalJTMixedGibbsSelection.md",
+    "remaining_estimate": "Sign of S_q[f]=tau(D_B xi_B[f(A)] f(A)) for a genuinely non-gauge volume-preserving shear, or an independent variational selection theorem.",
+    "sha256": "716dc902270b274893d358e8b70ec3fc1e79fff75ab8cd138341743f9ba2e7bd",
+    "status": "construction_only_not_independently_accepted_or_used"
+  }
+}

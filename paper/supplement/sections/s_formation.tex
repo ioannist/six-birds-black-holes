@@ -1,0 +1,308 @@
+\section{The four-dimensional history: formation and the trapped band}\label{sup:form}
+
+This section proves the continuum steps behind item~2 of Theorem~\ref{P-thm:history}. It gives the metric
+of the formation region, its regular centre, the outgoing ray that becomes the edge of the trapped band,
+the mean field that produces the trapping, and the end of the trapping. Lean solves the ray equation and
+selects the free parameter; here we identify its input with the geometry and its output with trapped
+spheres. Lengths are in units of the total incoming mass. The physical metric is a constant
+dilation of the one below, which changes no sign.
+
+\subsection{The auxiliary metric}\label{sup:form-metric}
+
+To build a subcritical, regular-centre formation metric that delays one chosen outgoing null ray
+long enough to hit physical radius \(2\) at \(v_H=S+8\) while preserving a positive Ricci floor everywhere,
+the auxiliary metric superposes five radial/temporal ingredients: a diffuse static stock (\(w_s,m_s,f_s\))
+supplying exterior positivity, an incoming mass-one pulse (\(H,M_0\)), a smoothed two-ball cap (\(Q\))
+holding \(2Q/r<0.96\), a near-critical core profile (\(P=P_{\rm rep}\) at small radius scale \(a=a_{\rm core}\))
+that tunes the ray delay via \(\delta\), and a nonincreasing remaining-fraction switch (\(\varpi\)) that
+funds the mean-field pad without violating \(\partial_vm\ge0\).
+
+For \(v\le S+9\) and \(r\le R_{\rm sp}\), inside the splice of Section~\ref{sup:form-splice}, the auxiliary metric is
+\begin{equation}\label{sup:form-g}
+ g_E=-B^2C\,dv^2+2B\,dv\,dr+r^2d\omega^2,\qquad C=1-\frac{2m}{r},\qquad B=\beta(v)B_s(r).
+\end{equation}
+It is built from the following data. Here \(\theta_{\rm s}\) is the step \eqref{sup:geo-step}. For \(0<s<S'\) let
+\begin{equation}\label{sup:form-bump}
+ \mathsf b[c;s,S']
+\end{equation}
+be the bump function \lean{ContDiffBump} of Mathlib on the line with centre \(c\), inner radius \(s\) and outer radius \(S'\). It is smooth, even about \(c\), with values in \([0,1]\), one for \(|x-c|\le s\), positive for \(|x-c|<S'\) and zero for \(|x-c|\ge S'\). Mathlib gives no formula for it, and we use only these properties and that it is the same function here and in Lean. A normalized bump is divided by its integral. Let \(\varphi_1\) be the normalized \(\mathsf b[0;\frac1{8000},\frac1{4000}]\). It averages a function over dilations.
+\begin{itemize}[itemsep=1pt]
+\item \emph{Stock.} \(w_s=\mu(r^2+\theta(r))^{-(3+k)/2}\) with the \(k\) of Section~\ref{sup:geo-metric}. Here \(\theta=1-\int_2^r\psi\), and \(\psi\) is the normalized \(\mathsf b[3;\frac12,1]\), with values in \([0,1]\). So \(\theta\) is nonincreasing, one for \(r\le2\) and zero for \(r\ge4\), and \(|\theta'|\le1\).
+The mass is \(m_s(r)=\int_0^rs^2w_s\,ds\), with total \(M_s=O(\mu)\).
+The lapse slope is \(f_s=(\log B_s)'=\zeta rw_s\), with \(B_s(\infty)=1\). Here \(\mu>0\) and \(0<\zeta\le1\) are small. For \(r\ge4\)
+\begin{equation}\label{sup:form-tail}
+ m_s=M_s-d\,r^{-k},\qquad f_s=a_sr^{-2-k},\qquad d=\mu/k,\quad a_s=\zeta\mu .
+\end{equation}
+\item \emph{Pulse.} \(H\ge0\) is smooth with support in \([S,S+\Delta]\), \(\Delta<8\), and integral one;
+\(M_0(v)=\int_{-\infty}^vH\).
+\item \emph{Cap.} \(Q(r)=\int\varphi_1(t)\bigl[\frac7{10}\min((r/\frac95e^t)^3,1)+\frac3{10}\min((r/\frac{17}5e^t)^3,1)\bigr]dt\).
+\item \emph{Core.} Let \(L_0\ge16\) and let \(P_0(x)\) be \(2x^3-x^5\) on \([0,1]\), \(x\) on \([1,4]\), and \(4+\int_4^x16y^{-2}\theta_{\rm s}(2-y/L_0)\,dy\) beyond. Then
+\(P(x)=\int\varphi_1(t)\,e^tP_0(xe^{-t})\,dt\) (also denoted \(P_{\rm rep}(x)\) in Section~\ref{sup:stress}). The core scale \(a=a_{\rm core}>0\) is small. The switch \(K(r)=\theta_{\rm s}(4r-1)\) is zero for \(r\le\frac14\) and one for \(r\ge\frac12\).
+\item \emph{Remaining fraction.} \(\varpi(v)=1-U_{\rm r}M_0(v)-\frac1{16}\int_{-\infty}^vh\), where \(0<U_{\rm r}\le\frac18\) is a fixed multiple of \(\zeta\), and
+\(h\) is the normalized \(\mathsf b[v_H;3\eta,4\eta]\) with \(v_H=S+8\) and \(\eta\le10^{-3}\).
+So \(\varpi\in[\frac34,1]\) is nonincreasing, equal to one for \(v\le S\), and constant for \(v\ge v_H+4\eta\).
+\end{itemize}
+For a parameter \(\delta\in(0,\frac12]\) put \(\mu_\delta=\frac12(1-\delta)aP_\infty\) and
+\begin{equation}\label{sup:form-m}
+ m=\tfrac12(1-\delta)aP(r/a)+\varpi(m_s-\mu_\delta K)+\bigl[M_0+(1-\varpi)(M_s-\mu_\delta)\bigr]Q .
+\end{equation}
+
+\begin{lemma}[The core profile]\label{sup:form-P}
+\(P\) is smooth on \([0,\infty)\). Near zero it is an odd polynomial \(c_3x^3-c_5x^5\). Also \(P=x\) on \([2,3]\), \(0\le P(x)\le x\), and \(P\) is a constant
+\(P_\infty\le10\) for \(x\ge L:=3L_0\), so that \(P(x)/x\le\frac14\) there. The functions \(Q\) and \(m\) are smooth in \(r\ge0\), with \(m\) odd at \(r=0\) and \(m=O(r^3)\).
+\end{lemma}
+\begin{proof}
+In the variable \(\log x\) the averages are convolutions of continuous functions with a smooth compactly supported kernel, so they are smooth for \(x>0\). For \(xe^{1/4000}\le1\) only the first piece of \(P_0\) enters, and
+\(c_3=2\int\varphi_1e^{-2t}dt\), \(c_5=\int\varphi_1e^{-4t}dt\). On \([2,3]\) only the piece \(P_0=x\) enters, and \(e^t\cdot xe^{-t}=x\). From \(2x^3-x^5\le x\) and \(P_0'\le1\) beyond, \(0\le P_0\le x\). For
+\(y\ge2L_0\) the integrand of \(P_0\) vanishes, so \(P_0\) is constant there, and it is at most \(4+\int_4^\infty16y^{-2}dy=8\). So \(P\) is constant from \(3L_0\) on, at most \(8e^{1/4000}\), and \(3L_0\ge48\). Near \(r=0\), \(Q\) is a multiple of
+\(r^3\), \(K=0\), and \(m_s=\mu\int_0^rs^2(s^2+1)^{-(3+k)/2}ds\) is smooth and odd.
+\end{proof}
+For \(r\ge4\), \(K=Q=1\) and \(m=\varpi m_s+M_0+(1-\varpi)M_s\), which contains neither \(a\) nor \(\delta\). So the core and
+its parameter do not affect the exterior.
+
+The order of choices matches Stages~1--4 of Section~\ref{sup:geo-metric}: fix first the profiles \(H\), \(L_0\), \(k\), the early loss amplitude \(\epsilon\), and the receiver's error shares together with the uniform warm-reset allowance \(b_{\rm core}>0\) (Section~\ref{sup:early-exchange}); then \(\mu\) and prespecified compact admissible ranges for the lapse, pulse, and distant splice; then the core scale \(a=a_{\rm core}\le a_{\rm core}(b_{\rm core})\), small enough that both the formation-bracket bounds below and the uniform warm-reset allowance \(b_{\rm core}\) hold across those compact ranges; then \(\eta=l\zeta\mu\) with a small fixed \(l\), the precise lapse coupling \(\zeta\), and the large splice radius \(R_{\rm sp}\) within those ranges; and last the root \(\delta\). The number \(\delta\) enters nothing chosen before it.
+
+\begin{lemma}[Subcriticality]\label{sup:form-sub}
+Let \(\delta\ge ca\) with a fixed \(c>0\). For \(\mu\) small and then \(a\) small, \(C>0\) for all \(r>0\) and all \(v\).
+\end{lemma}
+\begin{proof}
+All terms of \(m\) other than the first are at most \(C_1r^3\) for \(r\le1\), with \(C_1\) independent of \(a\) and
+\(\delta\). For \(r\le La\), \(P(x)\le x\) gives \(2m/r\le1-\delta+2C_1L^2a^2\), and \(\delta\ge ca>2C_1L^2a^2\) for \(a\) small. For
+\(La\le r\le r_0\), with \(r_0\) fixed and small, \(aP(r/a)/r\le\frac14\) and \(2C_1r^2\le\frac14\), so \(2m/r\le\frac12\). For
+\(r\ge r_0\), \(2Q/r<0.96\): the two parts of the unsmoothed profile are at most \(\frac7{10}\cdot\frac59\cdot2\) and
+\(\frac3{10}\cdot\frac5{17}\cdot2\), with sum below \(0.955\). The other terms are \(O(\mu+a)\).
+\end{proof}
+
+\begin{lemma}[Mass inequality]\label{sup:form-mono}
+\(\partial_vm\ge0\).
+\end{lemma}
+\begin{proof}
+\(\partial_vm=HQ+(-\varpi')\bigl[(M_s-\mu_\delta)Q-(m_s-\mu_\delta K)\bigr]\), with \(H\ge0\) and \(\varpi'\le0\). It remains to
+see that the bracket is positive for \(r>0\). Since \(s^2+\theta\ge\max(1,s^2)\), \(m_s\le\frac13\mu r^3\) and
+\(m_s(4)\le\mu\bigl(\int_0^2s^2(s^2+1)^{-3/2}ds+\log2\bigr)<1.3\mu\). As \(0<k<\frac1{16}<\frac18\), \(M_s\ge\mu\int_4^\infty s^{-1-k}ds=\mu4^{-k}/k>6\mu\).
+For \(r\le1.7\) both parts of \(Q\) are cubic and \(Q\ge0.12r^3\), so \(M_sQ-m_s\ge(0.72-0.34)\mu r^3\). For \(1.7\le r\le4\),
+\(Q\ge\frac7{10}(1.7/1.81)^3>0.57\), so \(M_sQ-m_s>2\mu\). The terms with \(\mu_\delta\) are \(O(a)\min(r^3,1)\), since \(K\) vanishes near
+\(r=0\), and are absorbed for \(a\) small. For \(r\ge4\) the bracket is \(M_s-m_s>0\).
+\end{proof}
+
+\subsection{The splice to the exterior}\label{sup:form-splice}
+
+For \(r\ge4\) and \(v\ge v_0\) the exterior of Section~\ref{sup:geo-metric}, built with this \(H\), \(M=1\) and the constants \eqref{sup:form-tail}, has its own mass function \(m^{\rm e}(v,r)\) and slope \(f^{\rm e}(v,r)\). They are those of \eqref{sup:geo-adv} for
+\(v\le S+9\) and of \eqref{sup:geo-hold} afterwards. They differ from \eqref{sup:form-m} and \(f_s\): by the \(O(r^{-1})\) terms of the Weyl transform, and because the exterior keeps the stock coefficient \(d\) while \(\varpi\) reduces it inside. The two are joined in a
+fixed annulus. Let
+\begin{equation}\label{sup:form-spl}
+\begin{gathered}
+ \chi_{\rm s}(r)=\theta_{\rm s}\Bigl(\frac{\log(r/R_{\rm sp})}{\log\Lambda}\Bigr),\qquad B=\exp\Bigl(-\int_r^\infty f\Bigr),\\
+ m=(1-\chi_{\rm s})m^{\rm i}+\chi_{\rm s}m^{\rm e},\qquad f=(1-\chi_{\rm s})f_s+\chi_{\rm s}f^{\rm e},
+\end{gathered}
+\end{equation}
+where \(m^{\rm i}\) is \eqref{sup:form-m}, continued after \(S+9\) by its constant value in \(v\), and \(\Lambda>1\) is the number of Section~\ref{sup:geo-metric}.
+
+\begin{lemma}\label{sup:form-splicelem}
+For \(R_{\rm sp}\) large, \eqref{sup:form-spl} is a smooth metric on all \(v\) and \(r\) before the compact join and the retarded loss, with \(C>0\) and \(B\le1\).
+\begin{enumerate}[label=(\alph*)]
+\item It is \eqref{sup:form-g} for \(r\le R_{\rm sp}\), with
+\(\log\beta(v)=-\int_{R_{\rm sp}}^\infty\chi_{\rm s}(f^{\rm e}-f_s)\,dr\), which is smooth in \(v\), zero for \(v\le v_0\), \(O(R_{\rm sp}^{-2})\) for \(v\le S+9\) and \(O(R_{\rm sp}^{-1-2k})\) at all dates. It is the exterior of Section~\ref{sup:geo-metric} for
+\(r\ge\Lambda R_{\rm sp}\).
+\item The mass equals \(m=M_s+M_0-L_{\rm s}\,d\,r^{-k}+\chi_{\rm s}\,e_m\) in the annulus, with \(L_{\rm s}=\varpi+\chi_{\rm s}(1-\varpi)\in[\frac34,1]\) and \(e_m=O(r^{-2k})\). On bounded intervals of \(v\), \(e_m=O(r^{-1})\).
+\item For \(v\ge v_{\rm c}\) and \(r\le\Lambda R_{\rm sp}\) before the compact join \eqref{sup:geo-mtheta}, the metric is static with profiles
+\[
+ m_{\rm n}=(1-\chi_{\rm s})\,m^{\rm i}|_{v\ge S+9}+\chi_{\rm s}m_+,\qquad f_{\rm n}=(1-\chi_{\rm s})f_s+\chi_{\rm s}f_+ ,
+\]
+changed in the ball \(r\le2\varepsilon_0\) by Lemma~\ref{sup:form-centrelem}, and joined to the wide comparison core \((m_{\rm o},f_{\rm o})\) of \eqref{sup:geo-static} by \eqref{sup:geo-mtheta}. For \(r\le R_{\rm sp}\) it is static, up to a relabelling of \(v\), from \(v=v_H+4\eta\) on.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) Both \(f^{\rm e}\) and \(f_s\) are integrable at infinity, so \(B\) is defined by one integral, and for \(r\ge\Lambda R_{\rm sp}\) it is the exterior lapse. For \(r\le R_{\rm sp}\) the integrand differs from \(f_s\) only beyond \(R_{\rm sp}\), which gives \(\beta\).
+By \eqref{sup:geo-slope} and \eqref{sup:geo-tail}, \(f^{\rm e}-f_s=O(r^{-3})\) on bounded intervals of \(v\) and \(O(r^{-2-2k})\) always. For \(v\le v_0\) the exterior is the seed, which by \eqref{sup:form-tail} is the interior
+metric for \(r\ge4\). Smoothness in \(v\) holds because the \(v\)-derivatives of \(f^{\rm e}\) are bounded by the same powers. Since \(f\ge0\), \(B\le1\).
+(b) This is \eqref{sup:form-tail} with the expansions of \(m^{\rm e}\) in Section~\ref{sup:geo-metric}. So \(m\) is bounded in the annulus, and \(C=1-O(R_{\rm sp}^{-1})>0\). Inside, \(C>0\) is Lemma~\ref{sup:form-sub}.
+(c) For \(v\ge v_{\rm c}\) one has \(y\ge2\) at all \(r\le\Lambda R_{\rm sp}\), so \(m^{\rm e}=m_+\) and \(f^{\rm e}=f_+\) there, and by \eqref{sup:geo-Gamma} the lapse is \(\Gamma(v)\) times a function of \(r\). The interior mass depends on \(v\) only through
+\(M_0\) and \(\varpi\), which are constant from \(v_H+4\eta\) on.
+\end{proof}
+
+\subsection{The centre}\label{sup:form-centre}
+
+For \(v\le v_0\) the metric is static near the centre, and until \(S\) it stays so up to a relabelling of \(v\). By Lemma~\ref{sup:form-P} \(m\) is odd with \(m=O(r^3)\), and \(B\) is even in \(r\). So the metric is smooth at \(r=0\) by the
+argument of Lemma~\ref{sup:lem-centre}. For \(v>S\) the mass depends on time. Advanced time is not a smooth function
+at the centre, so \eqref{sup:form-g} must be changed in a small ball there.
+
+\begin{lemma}[Regular centre]\label{sup:form-centrelem}
+For every small \(\varepsilon_0>0\) there is a metric that is smooth across \(r=0\), spherical with areal radius \(r\), equal to
+\eqref{sup:form-g} for \(r\ge2\varepsilon_0\) and for \(v\le S-c\varepsilon_0\), still has \(|dr|^2>0\), and whose Ricci tensor differs
+from that of \eqref{sup:form-g} by \(O(\varepsilon_0)\) in an orthonormal frame.
+\end{lemma}
+\begin{proof}
+Near \(r=0\), \(m=a_3(v)r^3+O(r^5)\) and \(f_s=f_1r+O(r^3)\) with \(f_1=\zeta w_s(0)\). Let \(t\) be the advanced time at the
+centre, and define \(v(t,r)\) by \(v_r|_t=(BC)^{-1}\), \(v(t,0)=t\). Then \(v_t>0\) and
+\[
+ g_E=-N^2dt^2+C^{-1}dr^2+r^2d\omega^2,\qquad N=B\sqrt C\,v_t,\qquad
+ \partial_r\log N|_t=f_s+\frac{C_r}{2C}-\frac{C_v}{2BC^2}.
+\]
+Since \(v=t+O(r)\), it follows that
+\[
+ C^{-1}=1+2a_3(t)r^2+O(r^3),\qquad N=N_0(t)\bigl[1+(\tfrac12f_1-a_3(t))r^2+O(r^3)\bigr],
+\]
+and \(j\le2\) radial derivatives of the remainders are \(O(r^{3-j})\). Let \(C_{\rm s},N_{\rm s}\) and \(a_{3,\rm s}\) be the values for the
+static metric before \(S\), and put
+\[
+ \widetilde A^2=C_{\rm s}^{-1}+2(a_3(t)-a_{3,\rm s})r^2,\qquad
+ \widetilde N=\frac{N_0(t)N_{\rm s}(r)}{N_{\rm s}(0)}\bigl[1-(a_3(t)-a_{3,\rm s})r^2\bigr].
+\]
+These are smooth even functions of \(r\) with \(\widetilde A^2-1=O(r^2)\), so \(-\widetilde N^2dt^2+\widetilde A^2dr^2+r^2d\omega^2\) is
+smooth in Cartesian coordinates. They equal the original coefficients while the metric is static, and differ
+from them by \(O(r^3)\), with derivatives \(O(r^{3-j})\). Interpolate with a cutoff at scale \(\varepsilon_0\). The metric then changes by
+\(O(\varepsilon_0^3)\), its \(j\)-th derivatives by \(O(\varepsilon_0^{3-j})\), and its curvature by \(O(\varepsilon_0)\).
+\end{proof}
+We take \(\varepsilon_0\) last, small against every strict inequality below. The changed metric is still spherical. When \(m\) no longer depends on \(v\), \(a_3\) is constant and the changed metric is again static, with a mass function \(O(r^3)\) and a lapse slope \(O(r)\). The rays
+used below leave the centre at \(v=S-4\), while the metric is static, and by \(v=S-1\) they are outside a fixed radius,
+because \(BC/2\) is bounded below for fixed \(a\). So they do not meet the change.
+
+\subsection{The ray and its calibration}\label{sup:form-ray}
+
+A radial null curve of \eqref{sup:form-g} that is not a curve of constant \(v\) satisfies \(dr/dv=\frac12BC\).
+Let \(\rho(v)\) be the one that leaves the regular centre at \(v=S-4\). At \(v_H=S+8\) the incoming pulse is over.
+
+\begin{proposition}\label{sup:form-select}
+The parameters can be chosen in the stated order so that, for some \(\delta\in(ca,\mathsf c'a)\) with fixed \(0<c<\mathsf c'\),
+\begin{equation}\label{sup:form-hit}
+ \rho(v_H)=2B(v_H,\rho(v_H)),\qquad \rho(v_H)\in(1.98,2.02).
+\end{equation}
+For \(|v-v_H|\) small and \(r\in[1.98,2.02]\), \(B\in[0.999,1)\), \(C>\frac1{50}\), \(\partial_r(BC/r)>\frac1{20}\), and moreover \(C(v,r)>0.165\) (in particular \(C_H:=C(v_H,\rho(v_H))>0.165\)).
+\end{proposition}
+\begin{proof}
+Lean proves the existence of \(\delta\), \eqref{sup:form-hit}, \(B\in[0.999,1)\), \(C>\frac1{50}\), and \(\partial_r(BC/r)>\frac1{20}\) for the functions \eqref{sup:form-m} and \(B\), as functions of two real variables. For
+\(\delta=ca\) the ray is held back near the core, where \(C\le\delta\) on the interval with \(P(x)=x\), and has not reached
+radius one at \(v_H\). For the baseline \(\delta=1\) it ends beyond \(2(1+M_s)\), and comparison with the baseline shows that for \(\delta=\mathsf c'a\) it ends beyond \(2\). The endpoint is
+continuous in \(\delta\). What is needed here is that the hypotheses hold on the spacetime. The trajectory is the null
+curve just described. \(C>0\) is Lemma~\ref{sup:form-sub}. The mass is that of \eqref{sup:form-m}, with \(m/r\) of class \(C^1\) up to
+\(r=0\) by Lemma~\ref{sup:form-P}. The lapse is \(\beta B_s\) with the \(\beta\) of Lemma~\ref{sup:form-splicelem}(a). There the exterior at each date is given by a seed radius \(s(r)\) with
+\(r=s\,\Omega\), as in \eqref{sup:geo-adv}, and by the slope \eqref{sup:geo-slope}; and \(\log\beta\to0\) uniformly on \([S-4,S+9]\) as \(R_{\rm sp}\to\infty\). The bounds near \(v_H\) hold on a neighbourhood because they are strict and the
+functions are continuous on the compact interval of radii. The bound \(C>\frac1{50}\) on \([1.98,2.02]\) holds for all \(v\in[S-4,S+9]\).
+
+For the sharper lower bound \(C(v,r)>0.165\) near \(v_H\) (used for the reference infaller in Section~\ref{sup:geo-shell}), observe that on \(r\in[1.98,2.02]\) and \(|t|\le\frac1{4000}\) we have \(r e^{-t}>\frac95\) and \(r e^{-t}<\frac{17}5\), so the first ball in the definition of \(Q\) is saturated at \(1\) while the second is strictly cubic:
+\[
+ \frac{2Q(r)}{r}=\frac{14}{10r}+\frac6{10}\Bigl(\frac5{17}\Bigr)^3r^2\int\varphi_1(t)\,e^{-3t}\,dt .
+\]
+On \([1.98,2.02]\) this function is strictly decreasing in \(r\), because its derivative is bounded above by \(-1.4/(2.02)^2+1.2\cdot2.02\,e^{3/4000}/(3.4)^3<-0.34+0.07<0\). Its maximum therefore occurs at \(r=1.98\), where
+\[
+ \frac{2Q(r)}{r}\le\frac{1.4}{1.98}+\frac{0.6\cdot(1.98)^2e^{3/4000}}{(3.4)^3}<0.7071+0.0599=0.7670 .
+\]
+Hence \(1-2Q(r)/r>0.233\) on \([1.98,2.02]\). Since \(M_0(v)=1\) near \(v_H\) and all remaining terms in \eqref{sup:form-m} are \(O(\mu+a)\), choosing \(\mu\) and \(a\) small yields \(C(v,r)=1-2m(v,r)/r=1-2Q(r)/r-O(\mu+a)>0.165\) throughout \(r\in[1.98,2.02]\) and \(|v-v_H|\) small.
+\end{proof}
+In Lean, \lean{FormationFilled.lean} (\lean{window\_sharp}, \lean{axis\_sharp}, \lean{marginal\_infaller\_energy}) and \lean{FormationFunded.lean} (\lean{funded\_infaller}) export both this sharper lower bound \(C(v,r)>\frac{165}{1000}\) across \([S-4,S+9]\times[1.98,2.02]\) and the resulting marginal-sphere initial infaller energy inequalities \(E_{\hat v,H},E_{v,H}>0.999(1+0.165/4)=1.04020875>1.04\) used in Section~\ref{sup:geo-shell}.
+
+\subsection{The mean field and the trapped band}\label{sup:form-band}
+
+Let \(\mathsf k_0(v)\) be the value of \(BC/\max(r,1)\) at \((v,\rho(v))\), cut off to \([0,1]\), and
+\begin{equation}\label{sup:form-F0}
+ F_0(v)=B(v_H,\rho(v_H))^2\exp\int_{v_H}^v\mathsf k_0 .
+\end{equation}
+For \(|v-v_H|\le\frac1{500}\) no cutting takes place, because \(\rho\) stays in \([1.98,2.02]\). So there \((\log F_0)'=BC/r\) on the ray.
+
+\begin{lemma}\label{sup:form-pad}
+There are constants \(0<c_1<c_2\), independent of \(\zeta\), such that \(c_1\zeta\mu\le1-F_0(v)\le c_2\zeta\mu\) for \(|v-v_H|\le2\eta\), if \(\eta=l\zeta\mu\) with \(l\) small and then \(R_{\rm sp}\) is large.
+\end{lemma}
+\begin{proof}
+On \([1.98,2.02]\), \(-\log B_s=\zeta\int_r^\infty sw_s\,ds\) is between two multiples of \(\zeta\mu\), and \(|\log\beta|\) is at most a small fraction of the lower one for \(R_{\rm sp}\) large. So \(1-F_0(v_H)\) has such bounds. Since \(0\le\mathsf k_0\le1\), \(\log F_0\) changes by at most
+\(2\eta=2l\zeta\mu\) on the interval.
+\end{proof}
+
+The mean of the nonminimally coupled scalar is
+\[
+ \chi=\sqrt{6/\kappa}\,\xi(r)\,\tau(v)\sqrt{1-F_0(v)},\qquad \Omega=1-\tfrac16\kappa\chi^2=1-\xi^2\tau^2(1-F_0),
+\]
+where \(\xi=\mathsf b[2;\frac1{100},\frac3{200}]\) and \(\tau=\mathsf b[v_H;\eta,2\eta]\) are the bumps \eqref{sup:form-bump}. For \(|v-v_H|\ge2\eta\) we set \(\chi=0\). By Lemma~\ref{sup:form-pad} the root is taken of a positive smooth function on the support of \(\tau\). So \(\chi\) is smooth and compactly supported, \(\frac12\le\Omega\le1\), and
+\(\Omega=F_0(v)\) near \((v_H,\rho(v_H))\). The physical metric is \(g_J=\Omega^{-1}g_E\) (we also write \(F_{\rm early}:=\Omega\) when distinguishing the early mean-field factor from the late Planck shell \(F_{\rm opt}\)).
+
+\begin{proposition}[Trapped band]\label{sup:form-trap}
+Let \(\rho(v_H)\) be as in \eqref{sup:form-hit}. There is an interval \(I\) about \(v_H\) and there are numbers \(1.98<r_1<r_2<2.02\) with \(r_1<\rho(v)<r_2\) for \(v\in I\), such that the sphere \((v,r)\) with
+\(r\in[r_1,r_2]\) is, for \(g_J\), closed and future-trapped if \(r<\rho(v)\), marginal if \(r=\rho(v)\), and has positive outward
+and negative inward expansion if \(r>\rho(v)\). On the marginal spheres the inward derivative of the outward expansion is negative.
+The marginal surface is swept out by an outgoing null curve, and at \(v_H\) its physical areal radius is \(2\).
+\end{proposition}
+\begin{proof}
+Conformal rescaling does not change radial null directions. The future null directions are
+\(\mathsf k=\partial_v+\frac12BC\,\partial_r\) and \(\mathsf n=-\partial_r\): both are null for \(g_E\), and
+\(g_E(\mathsf k,\mathsf n)=-B<0\). For a sphere of areal radius \(R\) in a spherical metric the expansion along a radial null vector
+\(\mathsf l\) is \(2\,\mathsf l(\log R)\). Here \(R=r\,\Omega^{-1/2}\). Where \(\Omega=F_0(v)\),
+\[
+ 2\,\mathsf n(\log R)=-\frac2r<0,\qquad
+ 2\,\mathsf k(\log R)=\frac{BC}r-(\log F_0)'=\frac{BC}{r}-\frac{BC}r\Big|_{r=\rho(v)}.
+\]
+By Proposition~\ref{sup:form-select} \(BC/r\) is strictly increasing in \(r\) on the band, so the second expression has the sign of
+\(r-\rho(v)\), and its derivative along \(\mathsf n\) is below \(-\frac1{20}\). The curve \((v,\rho(v))\) is an integral curve of \(\mathsf k\). At
+\(v_H\), \(R=\rho(v_H)/B=2\).
+\end{proof}
+
+\begin{lemma}[The edge of the bump]\label{sup:form-edge}
+On the whole window \(1.98\le r\le2.02\) the inward expansion is negative at all dates in the support of \(\chi\). For \(v\) near \(v_H\) and \(2.01\le r\le2.02\) the outward expansion is positive.
+\end{lemma}
+\begin{proof}
+With \(\mathsf k,\mathsf n\) as before,
+\[
+ 2\,\mathsf n(\log R)=-\frac2r+\partial_r\log\Omega,\qquad
+ 2\,\mathsf k(\log R)=\frac{BC}r-\partial_v\log\Omega-\tfrac12BC\,\partial_r\log\Omega .
+\]
+By Lemma~\ref{sup:form-pad} \(\partial_r\log\Omega=O(\zeta\mu)\), which is smaller than \(\frac1r\). Near \(v_H\), \(\tau=1\) and
+\[
+ \partial_v\log\Omega=\frac{\xi^2F_0'}{1-\xi^2(1-F_0)}\le\frac{F_0'}{F_0}=\frac{BC}r\Big|_{r=\rho(v)},
+\]
+because the middle expression increases with \(\xi^2\in[0,1]\). At \(v_H\), \(\rho=2B<2\). So by Proposition~\ref{sup:form-select} the second expansion is at least \(\frac1{20}(r-\rho(v))-O(\zeta\mu)>\frac1{4000}\) for \(r\ge2.01\) and \(v\) near \(v_H\).
+\end{proof}
+
+\paragraph{The trapping comes from the mean field and ends.} The metric \(g_E\) has \(C>0\), so none of its spheres is
+trapped. For \(v>v_H+2\eta\), \(\Omega=1\) and \(g_J=g_E\) near the band. There the outward expansion is \(BC/r>0\). So the
+trapped band ends within \(2\eta\) after \(v_H\), while \(v\) is still below \(S+9\).
+
+\subsection{Constrained data}\label{sup:form-data}
+
+Let \(t\) be the global time of Lemma~\ref{sup:geo-time} (constructed with the fixed early loss amplitude \(\epsilon>0\) and large cutoff \(U_0\) of Section~\ref{sup:geo-metric}), and let \(\Sigma=\{t=T_0\}\), with \(T_0\) so early that \(v<v_0\) on \(\Sigma\cap\{r\le R_1\}\), where \(R_1\ge2R_{\rm sh}\) is as large as we like. So \(\Sigma\) meets the static seed region inside \(R_1\), and none of the devices, the train, the compact join, nor the mean field. Along \(\Sigma\) the advanced time increases with \(r\). Further out \(\Sigma\) passes through the exterior \eqref{sup:geo-adv} while the pulse comes in, then through \eqref{sup:geo-hold}, crosses \(y=2\), and continues in the retarded exterior \eqref{sup:geo-loss} with \(u\to-\infty\).
+
+\begin{lemma}\label{sup:form-slice}
+\(\Sigma\) is a smooth spacelike surface, diffeomorphic to \(\mathbb R^3\) and complete.
+\end{lemma}
+\begin{proof}
+It is a level set of the smooth function \(t\) of Lemma~\ref{sup:geo-time}, whose gradient is timelike, and the Cartesian position is a global coordinate on it. For \(r\ge R_1\) its radial metric coefficient is \(h(2B-B^2Ch)\) with \(h=x_+'/V'\) in the advanced chart, and \(C^{-1}-B^2CD^2\) by \eqref{sup:geo-reg} in the retarded one. All factors are within \(\frac1{10}\) of one and \(|D|\le\frac14\) (since \(1-\xi=\epsilon/(-u)\) is small on \(u\le-U_0/4\) for \(U_0\) large at fixed \(\epsilon\)), so both are at least \(\frac12\). A curve in \(\Sigma\) that leaves every compact set therefore has infinite length.
+\end{proof}
+
+On \(\Sigma\) take the metric and second fundamental form induced by \(g_J\), the data of the material labels and
+of the mean, and the prepared state of the quantum fields. Under the source-assembly theorem (Theorem~\ref{sup:src-assemblythm}), the Einstein equation \(G=\kappa(T+T_X)\) holds in a neighbourhood of \(\Sigma\): inside \(r\le R_1\) the neighbourhood lies in the static seed past before all devices and couplings, and for \(r\ge R_1\) it carries the incoming null dust \(\kappa T^{\rm d}=2H(v)\,dv^2/r^2\) together with the conformally transported seed ground state (controlled on the early spatial exterior by Section~\ref{sup:stress}). Its normal components \(G(\nu,\cdot)=\kappa(T+T_X)(\nu,\cdot)\), with \(\nu\) the unit normal of \(\Sigma\), are by the Gauss and Codazzi equations the Hamiltonian and momentum constraints of the data with the energy and momentum density of the total source. The region above \(\Sigma\) is the evolution with this source.
+
+\subsection{Correspondence with Lean}
+
+The modules are in \lean{Singularity/}, with the prefix \lean{Formation}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.61\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:form}.}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{bump}, \lean{switchBump}, \lean{rise}, \lean{flat}, \lean{shoulderBand} & The bumps \eqref{sup:form-bump} in \(\varphi_1\), \(\psi\), \(h\), \(\tau\) and \(\xi\), with the same centres and radii. \\
+\lean{Profile}, \lean{$\theta$}, \lean{$\psi$} & The stock with \(0<k<\frac1{16}\); \lean{L} is \(L_0\ge16\). \\
+\lean{LiteralShoulder}, \lean{LiteralAverages}: \lean{written}, \lean{shoulder}, \lean{two}; \lean{cut} & \(P_0\), \(P\), \(Q\) and \(K\) (Lemma~\ref{sup:form-P}). \\
+\lean{FrontData}, \lean{Pulse}, \lean{centered}, \lean{Width} & The start \(S\), the pulses \(H\) and \(h\), and \(\eta\le10^{-3}\). \\
+\lean{Held}: \lean{remain}, \lean{U} & \(\varpi\) and \(U_{\rm r}=4\zeta/A\), where the number \(A\ge32\zeta\) is a fixed one, the price of the dust in Section~\ref{sup:source}. \\
+\lean{Plant}: \lean{core}, \lean{regular}, \lean{M}, \lean{C}, \lean{G} & The terms of \eqref{sup:form-m}, \(C\), and \(\frac12BC\). There \lean{P}, \lean{Q}, \lean{cut}, \lean{retained}, \lean{incoming}, \lean{stock}, \lean{removed} are \(P,Q,K,\varpi,M_0,M_s,\mu_\delta\). \\
+\lean{Calendar} with \lean{p.H = f.H.rate} & The common pulse in \eqref{sup:geo-cd} and \eqref{sup:form-m}; \lean{v$_0$} is \(v_0\) and \lean{v$_1$} is any date after \(S+9\). \\
+\lean{ActualMember}: \lean{Physical}, \lean{Splice}, \lean{offset} & \(\log\beta(v)\) in Lemma~\ref{sup:form-splicelem}(a). There \lean{X} is the seed radius \(s(r)\), \lean{area} is \(r=s\,\Omega\), \lean{$\chi$} is \(\chi_{\rm s}\), \lean{b} and \lean{$\Lambda$} are \(R_{\rm sp}\) and \(\Lambda\), and \lean{slope} is \eqref{sup:geo-slope}. \\
+\lean{Hit}: \lean{track}, \lean{matched}, \lean{band}, \lean{reserve}, \lean{deficit}; \lean{clear} & Proposition~\ref{sup:form-select}. The track is an outgoing null curve from the regular centre. \\
+\lean{transience}; \lean{FormationFilled}: \lean{axis}, \lean{window\_sharp}, \lean{axis\_sharp}, \lean{marginal\_infaller\_energy}; \lean{FormationFunded}: \lean{funded\_infaller} & \(C>\frac1{50}\) and the sharper two-ball bound \(C>\frac{165}{1000}\) across \([S-4,S+9]\times[1.98,2.02]\), together with the marginal-sphere lapse factorization \(B_H=\beta_H B_s(\rho_H)\) and initial infaller energies \(E_{\hat v,H},E_{v,H}>1.04020875>1.04\) (Proposition~\ref{sup:form-select} and Section~\ref{sup:geo-shell}). \\
+\lean{LogMean}, \lean{MeanEquation}: \lean{clip}, \lean{central}; \lean{positive\_pad} & \(\mathsf k_0\), \(F_0\) and Lemma~\ref{sup:form-pad}. \\
+\lean{Mean}: \lean{F}, \lean{actual}, \lean{scalar} & \(\Omega\) for \(\xi=1\), \(\Omega\), and \(\chi\). \\
+\lean{jordanIngoingAreaRate}, \lean{jordanOutgoingAreaRate} & \(\mathsf n(R)\) and \(\mathsf k(R)\); their signs are those of the expansions (Proposition~\ref{sup:form-trap}). \\
+\lean{Backed}: \lean{Strip}, \lean{inner}, \lean{outer}, and the last clause & Proposition~\ref{sup:form-trap}, Lemma~\ref{sup:form-edge} and the end of the trapping. \\
+\lean{Backed}: \lean{affordable} & Proved in Lean on the whole pad \(|v-v_H|\le2\eta\), both tapers included. The rows \lean{out}, \lean{inn}, \lean{mix} are the values on \(g_E\) of the three curvature expressions of Lemma~\ref{sup:geo-ricci}, in advanced form, and the terms with \lean{k}, \lean{n} are the
+stress of \(\log\Omega\). They enter the source in Section~\ref{sup:source}. \\
+\lean{hform\_lo} to \lean{hform\_deriv} in the joint theorem & The band \([r_1,r_2]\) with \(B\), \(C\), \(\partial_r(BC/r)\) and \(\rho\), by Proposition~\ref{sup:form-select}, and \lean{form\_rayCoeff} is \(\mathsf k_0\). The band lies in the open interval \((1.98,2.02)\). On \([1.98,2.02]\) the functions are the ones above, extended to all \(v\) by their values at the ends of \([S-4,S+9]\). Outside this interval they are extended continuously in \(r\). So the
+derivative identity holds at every \(v\) and at every point of the closed band, its two ends included, with the true two-sided derivative. \\
+\bottomrule
+\end{longtable}
+\end{center}

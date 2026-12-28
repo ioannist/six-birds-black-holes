@@ -1,0 +1,116 @@
+{
+  "actual_joint_geometry_proof": {
+    "path": "review/work/P6_REPLICA/JTDiracJointEvenMarkedAnnularKernel_20261111_v01.md",
+    "sha256": "0dffe1ebc1a30434d1cec5d3bc93e979018ffea5256542ae0248b598479b2d92"
+  },
+  "actual_joint_source_proof": {
+    "path": "review/work/P6_REPLICA/JTDiracJointEvenMarkedSourceCovariance_20261111_v01.md",
+    "sha256": "8d832ea9a4b8c13b201ae74b971b80e14b42878a631acddadf42ab60eca0cac0"
+  },
+  "actual_positive_repair": {
+    "actual_Hamiltonian": "G1=kappa^-1 sum xi_a B_stage,a, Hdoubleprime=exp(iG1) Hprime exp(-iG1), kappa=D Bcal_ell. Same bare A, SAME Hdoubleprime in every heat leg; original spectral law times finite positive scalar prior.",
+    "before_input_family": "One frozen Omega_j exhaustion, whole-compact approximants and deterministic slowell thresholds control the actual H_ell response; no source choice per later probe.",
+    "charge_conjugation_scope": "Optional parity-feature construction preserves C-invariant ensemble, not PER-DRAW C-evenness in its odd sector. U1 charge/parity remain exact per draw. This is an explicit richer source variant, not a silent claim that every optional property of the old sample is unchanged.",
+    "independent_law": "Finite reference-point projections in the ACTUAL Sigma Hilbert quotient approximate its continuous PSD kernel uniformly on whole thermal compacts. The accepted target-independent right-word density realizes those finite feature functions with bounded even neutral canonical-corner operators.",
+    "joint_return": "limell limD kappa\u00b2Cov(Fdoubleprime_z,Fdoubleprime_zprime)=Q+Sigma=Cgeo. Entire raw covariance kernel {Zgamma,F_z} is matched for the chosen flavor.",
+    "new_L2_identity": "On the COMMON corner Q=max(Rold,Rnew) commuting with Hprime, kappa(Fdoubleprime-Fprime)=sum_a xi_a delta_Ba F_ell+oL2. Actual independence kills all old/new leading cross products; variance tends to the realized feature Gram.",
+    "specified_scalar_law": "For each added generator, D independent fair bits give uniform J in{0,...,2^D-1}; xi_D=clip_[-D^1/8,D^1/8](Phi_normal^-1((J+1/2)/2^D)). Exact mean0, deterministic bound, variance->1. Draw ONCE and share across all probes/times/replicas."
+  },
+  "after": "Actual old-source L2 exhaustion and actual oriented four-Dirac annulus identify the missing covariance. A richer positive microscopic right-operator source realizes that covariance with finite scalar bits and matches the entire raw covariance kernel {Zgamma,F_ST} of the chosen flavor in the declared limits.",
+  "before": "First marked/EMPTY matching did not determine joint marked variance. The prior source was subsequently proved to exhaust only EMPTY-explained scalar modes, while independent true geometry had extra positive cross-boundary matter covariance.",
+  "empty_projection_currency": {
+    "path": "review/work/P6_REPLICA/JTDiracEmptyProjectionAndJointResidual_20261111_v01.md",
+    "sha256": "8199002f39c57405a695f102462367222a054b699a11cb70fbf3996d13f512a4"
+  },
+  "full_goal_complete": false,
+  "full_original_atom_complete": false,
+  "geometry_interface": {
+    "path": "review/work/P6_REPLICA/jt_dirac_joint_even_marked_annular_kernel_20261111/JOINT_GEOMETRIC_COVARIANCE_INTERFACE_v01.json",
+    "sha256": "790de5ab549a0f4bfb95a5c115ccc99329b0e5d54d16b159cc54596f9d5aa560"
+  },
+  "goal_status": "active",
+  "impact_classification": [
+    "target_gain_actual_joint_even_marked_Dirac_covariance_source_identification",
+    "strategy_changing_actual_missing_operator_fluctuation_residual",
+    "enabling_direct_return_to_original_full_mixed_F22_and_connected_spin_sewing"
+  ],
+  "independent_geometry": {
+    "dictionary": "Second RIGHT positive word transports through opposite action to annihilator-later/adjoint-earlier LEFT order. Two Klein factors cancel. Reflecting NS phases and crossing13/24 Wick minus times two -i factors produce PLUS before any positivity test.",
+    "full_twist": "Actual integral is b G_b(x)G_b(y)+R_b(x-y); R_b(a)=int_0^b c_b(u)c_b(u+a)du, with BOTH actual particle measures and geometric2sinh factors.",
+    "nonzero_and_bounds": "Lowest sine feature is strictly positive for every C,b,S,T>0, including equal-arc C-even probes. Full FK particle and Gaussian b tails prove finite, compact-continuous PSD Sigma. Old family therefore truly failed this test.",
+    "physical_conditional_kernel": "Cgeo=Q+Sigma; Sigma=int bdb Z_Dir,N sum_m h_m\u00b2 Phi_m,F conj(Phi_m,G), h_m=[2b cosh((2m+1)pi\u00b2/b)]^-1. There is ONE determinant and no extra flavor factor."
+  },
+  "independent_review": {
+    "artifact": {
+      "path": "review/P6_JT_DIRAC_JOINT_MARKED_SOURCE_REPAIR_MILESTONE_REVIEW_20261111_v01.md",
+      "sha256": "683b33495edf007e161f318214a16dbb1ea9e8882822cda47e0ad06e7f087b00"
+    },
+    "first_new_joint_review_only": true,
+    "scope": "ONE review of NEW joint-source variance, NEW four-field geometry and NEW actual positive operator repair together. Accepted first-marked/parent reviews carried unchanged.",
+    "substantive_repairs_required": 0,
+    "verdict": "ACCEPT"
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_executable_science_runs": 0,
+  "new_independent_reviews": 1,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "new_source_prediction": {
+    "full_L2_return": "Exact actual bin formula keeps BOTH fluctuating high-tail rows. Hessian/rigidity/reference-cell estimates prove kappa F_centered is one C1 scalar trace primitive plus oL2; native association extends the scalar law without assuming pushed association.",
+    "general_rotation": "Full quadratic effective-feature covariance includes both original/rotation cross terms and rotation\u00b2. The already-fixed eps_j\u00b2(B_j\u00b2+B_j) head cost tends to zero without changing the first repair.",
+    "old_family_result": "C_old(F,G)=Q(F,G)=int bdb Z_Dir,N Mgeo_F Mgeo_G. No hidden conditional variance remains in that old family.",
+    "physical_tail": "Actual CDF derivative and full Gaussian derivative bound give uniform |M_F,ell(b)|<=A_F/(pi C b\u00b2). This pays ALL high-mode joint variance, not merely mixed/EMPTY covariances."
+  },
+  "next_construction": "Return DIRECTLY to the original whole OWN-normalized interacting two-JT mixed F22(t,tprime)=P_A(t)P_A(tprime), A=whole1L union1R, SAME per-draw Z12(beta)^4. Source owner constructs actual full cap/purity/product first/second responses and the native energy-density regularity/L2 return, not another generic word. Geometry owner constructs the actual four-copy gamma=(12)(34) connected-branch CFH/contact spin-sewing dictionary with regular ramification/caps and odd-odd sectors, not an arbitrary conjugated swap or a new spin sum. Current EMPTY and chosen-flavor pair-family covariance/leading quantum architecture is PAID; no automatic higher-marked prototype tower. Full connected source/topology weight, correlated OWN denominator, controlled saddle/remainder, physical S0/b0/global completion and finite/island/source-independence duties remain until proved.",
+  "novelty": "No literature priority claim. Actual scoped mathematical source/geometry/repair construction; no full original bridge promotion.",
+  "old_scientific_producers_replayed": 0,
+  "original_endpoint": "REPLICA_CONTINUUM_JT_EINSTEIN full normalized same-source mixed-F22/replica-saddle return; original requirements unchanged.",
+  "preserved_returns": {
+    "EMPTY": "EXACT same local thermal trace per draw at every temperature.",
+    "first_marked": "Accepted marked/EMPTY LIMITS preserved by zero-mean independence and actual oL2 error; not exact finite-D invariance.",
+    "normalizer_limit": "Interacting OWN Z12 is not exactly invariant. No geometric connected coefficient for the complete OWN denominator is inferred.",
+    "quantum": "Utotal=U1 U0 remains even/neutral in a common finite corner with ||Utotal-I||=O_ell(D^-7/8). The imported complete leading OWN-normalized interacting TFD/F22 return therefore carries, physical split/contact/clock/odd-odd sectors retained."
+  },
+  "recorded_utc": "2026-11-11T03:38:12.863503+00:00",
+  "repair_interface": {
+    "path": "review/work/P6_REPLICA/jt_dirac_joint_marked_operator_fluctuation_repair_20261111/JOINT_OPERATOR_REPAIR_INTERFACE_v01.json",
+    "sha256": "c10d04c5f956c5efe41f3539bfddbb6916103c59083581b8941ff79438ef8662"
+  },
+  "repair_scope": {
+    "path": "review/work/P6_REPLICA/jt_dirac_joint_marked_operator_fluctuation_repair_20261111/SCOPE.json",
+    "sha256": "b8de9659d0bcbfd5e8043b18e67c0eae05a7190fa8bfb3966199ee83c7967715"
+  },
+  "repeated_accepted_reviews": 0,
+  "root_distinct_mathematical_checks": "Full source and geometry notes read; checked Taylor/rigidity/C1/tail constants, full quadratic source law, exact opposite/reflection/Wick sign, both particle measures, Fourier and Gaussian normalization. Derived and self-checked finite-kernel projection, actual density applicability, finite-bit moments, common-corner expansion/centering/independence, whole-compact source selection and leading OWN scope.",
+  "root_positive_operator_repair": {
+    "path": "review/work/P6_REPLICA/JTDiracJointMarkedOperatorFluctuationRepair_20261111_v01.md",
+    "sha256": "3c45066e768dd57e724db3306f18e56d4d654e220de19673668bab6a1b04e6df"
+  },
+  "schema": "jt-dirac-joint-even-marked-operator-source-return-v1",
+  "scope": "Fixed physical C>0, finite N>=1 complex Dirac species, one selected flavor; c1 no-spin-sum reflecting NS, fixed b0>0 and positive collars/arcs on fixed compacts; finite D FIRST at fixedell thenell->0. Mathematical existence/construction, no efficiency or small numerical-generator claim.",
+  "six_birds_certificate": {
+    "applicability": "Physical same-source fields/collars, correct c1/no-spin-sum, actual raw covariance scale, positive Sigma with full tails, finite before-input operators and explicit scalar law, common bounded-energy corner.",
+    "independent_tools": "Actual source L2/variance law; independent correctly oriented CFT/twist kernel; finite PSD feature projection; accepted actual right-word response density; actual bounded unitary/thermal response.",
+    "lost_information": "The prior law retained spectra and first marked means but had zero actual operator covariance orthogonal to EMPTY data.",
+    "return": "Constructed extra Hamiltonian fluctuations supply exactly the independently computed Sigma while preserving previous matched data and leading quantum state. No missing covariance is stipulated as a random field."
+  },
+  "source_interface": {
+    "path": "review/work/P6_REPLICA/jt_dirac_joint_even_marked_source_covariance_20261111/JOINT_SOURCE_COVARIANCE_INTERFACE_v01.json",
+    "sha256": "9e4820c655a9e0bb4ece47e1ea551af8d27146d0718f841990b5f1fce82e29a3"
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_DIRAC_JOINT_MARKED_OPERATOR_REPAIR_20261111_v01/SOURCE_PINS.json",
+    "sha256": "21d41f5ac6c5b87dcd2d3eea3dbbf9409e0f029bf42cf0fb9b28e8c61fe8c283"
+  },
+  "status": "ACCEPTED_one_before_input_positive_operator_source_matches_full_chosen_flavor_EMPTY_and_pair_thermal_covariance_kernel;leading_OWN_quantum_return_retained",
+  "unpaid_original_duties": [
+    "full correlated OWN-Z12 geometric mixed F22 and connected source/topology weight",
+    "actual original four-copy connected CFH/contact spin-sewing return",
+    "controlled replica saddle/remainder/genus means/cumulants",
+    "physical S0 and b0/global sewing-positive bulk completion",
+    "other/higher marked families and all-flavor matching",
+    "original finite/island and source independence",
+    "remaining physical observer and external C4 adapters"
+  ]
+}

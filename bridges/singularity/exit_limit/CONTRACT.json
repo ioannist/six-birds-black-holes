@@ -1,0 +1,39 @@
+{
+  "schema": "bh-calibrated-exit-contract-v1",
+  "milestone": "P7.EXIT_LIMIT",
+  "status": "frozen_protocol",
+  "original_criterion": "Actual convergence/rate or counterexample; focusing inequality not substituted for time convergence.",
+  "source": "The accepted P7.CALIBRATION stationary EF geometric sampler and SAME actual H9 source/lens/normalized affine clock. Preserve fixed acquisition policy and inherited classical geometry recognition.",
+  "target": "Construct the actual last CURRENT geometric source index as an Option from its source-lens event predicate, prove nonempty/some(N-1) and equality to original H9 lastWholeTarget, and return its actual full sample on the same geodesic at that Option-derived timestamp. Apply the accepted old rate/Tendsto to those actual stamps for every positive spatial mesh tending0, at fixed geometry and positive Killing normalization.",
+  "rate": "0<r0/kappa-lastTime<=delta/kappa. No desired time-limit premise, no replacement of the actual last by a supplied trace. Zero getD fallback is proved unused, including the genuine N=1/last0 case.",
+  "finite_return_protocol": "Read the immutable accepted calibration certificate and project its actual last source event, last whole-H9 presence and existing affine stamp. Audit the new projection/rate/receipt roles only. Do not rerun its producer, matrix/connection checker, controls or older96-case model. This is a new consuming readout over cached evidence, not a new source experiment.",
+  "controls": [
+    "Screen-only receipt last is not a current geometric event.",
+    "A no-point label clock is not a physical event timestamp.",
+    "Kappa must remain in the affine clock conversion.",
+    "Last0 at N=1 is an actual initial event, not a missing-option default.",
+    "Last sample identity and timestamp must refer to the same original source row."
+  ],
+  "retained_original_obligations": [
+    "P7.CURVATURE: capacity-limit/localization/curvature/F36 payloads.",
+    "P9.TRANSLATION/P9.RESIDUE: physical observer/operation/resource/J_D, global and evaporating source matching.",
+    "The finite affine endpoint is an excluded boundary/focusing-bound value, not a proved regular caustic or a person's proper-time experience."
+  ],
+  "accepted_reviews_repeated": false,
+  "old_model_or_canonical_build_repeated": false,
+  "source_certificate": "certificates/spacetime_calibration_v1.json",
+  "parent_evidence": [
+    {
+      "path": "review/execution/P7_CALIBRATION_ACCEPTANCE_v01.json",
+      "sha256": "114306a3bad14bfac7babbd69251a660bf9d0e7eddfebc7aac0fa3f4fd5bb8f6"
+    },
+    {
+      "path": "certificates/spacetime_calibration_v1.json",
+      "sha256": "f8397d1195cecfb88435bcdb988a8d0feef98b7d8039fd9944c80287f5af5112"
+    },
+    {
+      "path": "review/execution/P7_CALIBRATION_v01/CALIBRATION_TOY_a1.json",
+      "sha256": "be715414d08a0ea35a15b0cb90aa90fa8a267c3183d412d9d981d6db7f6c7993"
+    }
+  ]
+}

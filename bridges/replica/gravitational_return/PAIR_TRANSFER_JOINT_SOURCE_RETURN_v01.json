@@ -1,0 +1,118 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/PAIR_TRANSFER_VARIANCE_GAP_RETURN_v01.json": "8a602ccefacf81479c89b84024b381bb6b81b5545dee7063e711e1aa6882bc8c",
+    "bridges/replica/gravitational_return/WINDING_COUPLED_JOINT_SOURCE_RETURN_v01.json": "c2960c18af12e962f31f57c3a1fd8ada92cf25fb3c637f737e652fd754f8cc7f",
+    "review/P6_REPLICA_REPAIRED_SOURCE_PAIR_TRANSFER_GAP_REVIEW_v01.md": "6de769764b289c3a23f5ea0fc7558c1de808f5ecdec3c0506c205cffa953548d",
+    "review/P6_REPLICA_WINDING_COUPLED_JOINT_SOURCE_REVIEW_v01.md": "9ad7e28dd209efd79bf19c45198053bae469dcaf8431f13003978175dcd3a6d3",
+    "review/work/P6_REPLICA/CanonicalJTMixedQSourceDisintegration.md": "84a9eed0d3ff701630459227a422f8a5fb5e3e46e750a92a75a89bfd68f30f06",
+    "review/work/P6_REPLICA/source_selection_annular_matter_field_controls_v01.py": "b4d7724569fe9eb1ab6df5e7ddb830eed3f07908e9cdac81e06f11a1afe7d7b1",
+    "review/work/P6_REPLICA/source_selection_covariant_one_primary_obstruction_v01.md": "363cd2613e232be0596b9dec75bac9b26aef8cb06696524a50daa658b11ed8bf",
+    "review/work/P6_REPLICA/source_selection_non_simple_winding_spectral_kernel_v01.md": "61efa7e1c8c17157a45e39f4506618eca96c24b008b1eb2b75e8f9303a4c6982",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_two_boundary_pair_transfer_gap_v01.md": "3cb570f42e25a6c317618e0ceca62e860ecc157c49b24449f1ab87b6c69c942e",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5",
+    "review/work/P6_REPLICA/source_selection_winding_repaired_two_B_covariance_v01.md": "b507f91ae2eaa114b3e8608e7c4c0734dc64257dec0d238b2589521ec4b9cec5"
+  },
+  "accepted_results": {
+    "actual_Gaussian_field": "One independent isonormal process on L2([b0,B_lambda]xN0,db x counting) defines G_lambda through R_bn=nu_b sqrt(Zsc alpha_n) h_eff/(2Bcal Gamma_lambda). The covariance is populated PSD on energy pairs. Actual Gaussian Chebyshev coefficient estimates yield a jointly analytic measurable version, all finite-Lp projective/derivative prices and deterministic integrated squared-feature prices, with explicit truncation selectors.",
+    "actual_before_input_positive_matrix_law": "DeltaBpair_ij=D^-1 G_lambda(z_i,z_j)B0_ij uses the BASE offdiagonal B0 and one Gaussian draw independent of the ENTIRE old source. Bnew=B_winding_repaired+DeltaBpair is an actual Hermitian positive measurable pushforward law BEFORE all boundary inputs. It is not a per-readout covariance fit.",
+    "actual_conditional_Gaussian_Q_increment": "Direct two-slot expansion gives Qnew-Qold=W(ell_Q,D)+oL2. Diagonal cross terms are exactly0, old winding/new pair cross is O_L2(D^-7/8), and pair-square drift is O_L2(D^-1) with its actual finite-D mean retained. Native entry return plus deterministic integrable squared-feature domination gives convergence in L2(t;H_lambda).",
+    "actual_derivative_and_variance_bill": "Coordinate nuclear price is [2Bstar P_G1+d_off P_G0]/D composed with the ACTUAL scalar-map column bound. The full-rank isonormal derivative costs nuclear D, canceling1/D; its integrated squared projective price pays product Gaussian Poincare. Actual Gaussian moments, old scalar association and real per-draw cap derivative give all covered O1 mixed/HH variances.",
+    "complete_chosen_model_four_mark_return": "For EVERY prescribed positive beta,epsilon,beta_prime,epsilon_prime,Phi,b0, lim_lambda lim_D Cov(Bcal Qnew,Bcal Qnew_prime)=integral b db Zsc T_Q^ALL T_Qprime^ALL+C_pair(Q,Qprime). C_pair includes BOTH genuine cross-Wick pairings, ALL line windings/channels, original separated arcs and HH caps. It uses db with twist already included; geometry uses b db; the determinant occurs ONCE.",
+    "derived_normalization_and_independence": "Original mu=Bcal rho_lambda du, z_beta=Bcal Z_lambda, Gamma_lambda=Bcal a_lambda^2 K and kappa=a_lambda^2/Cepsilon^2 give EXACT Bcal ell_Q=nu_b sqrt(Zsc alpha_n)H_n,lambda/(Cepsilon^2 Z_lambda). Conditional centeredness makes old/new covariance exactly0 for the leading increment. Independent covariance addition is derived, not assumed.",
+    "native_and_exact_retention": "The added opnorm is O_Lp(D^-1) at fixed q, preserving all covered leading mixed/heat/HH returns. Zero diagonal leaves H and EVERY one-primary trace EXACTLY unchanged at finite D. Earlier mixed/pure targets and original correlated diagonal field remain.",
+    "quantitative_growing_window_return": "An exact q-product defect bound gives GLOBAL zero-extended |rho_lambda-rho|<=C lambda(1+u^4)rho. Original energy/u_eff and beta-cap rates give |H_n,lambda-H_n|<=C_Q lambda b uniformly ALL n,b. The BEFORE-input upper adapter B_lambda=b0+1+(1/4)log^+(1/lambda) therefore has covariance error O(lambda^(3/4)(1+log^2 lambda)); the accepted Gamma9/2 canonical tail removes the remaining full b window.",
+    "scope_of_source_choice": "Annular weights, winding data and independent pair kernel are EXPLICIT NEW chosen source data. Positive realization and exact target matches do not prove independent microscopic/MS/Gibbs/fermion or physical selection. D is taken first at each fixed q, followed by UV; no simultaneous finite-D/UV claim.",
+    "universal_unheated_target_kernel": "Actual h_(b,n) is real symmetric/separately even and holomorphic, bounded by b/4 on closed energy strips for ALL n. The accepted native reciprocal-Mehler ellipse gives an analytic branch-free raw-A feature with original Gamma and no thermal/readout input."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T09:34:06.284191+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_PAIR_TRANSFER_JOINT_SOURCE_REVIEW_v01.md": "ff8d20afc755103b775a1e83fe56521dc7623f3fa562571f5b852503a801ea6a",
+    "review/execution/P6_PAIR_TRANSFER_JOINT_SOURCE_ACCEPTANCE_INPUT_20261107_v01.json": "eaed366f94d49e7f14841f59c0c3a4faa6a31aa19af3120db3dc9425a093f7e5",
+    "review/work/P6_REPLICA/source_selection_pair_gaussian_controls_v01.json": "3891a627dab0cb468141526baef0d83c0f70ecc148ebf6f305a69165cf9849ea",
+    "review/work/P6_REPLICA/source_selection_pair_gaussian_controls_v01.py": "da91679449d401dd059da5c2db8784750cf81420b4e8cf4a66876be16964b00a",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_gaussian_kernel_v01.md": "13169e02b1182683a5eac4a39de015ac6e6ed630d52dbb6019323af647832522",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673"
+  },
+  "before_after": {
+    "after": "A single additional universal independent field has a genuine matrix-law return and supplies precisely both missing pair channels, preserving the earlier families.",
+    "before": "The actual winding-repaired source supplied exactly the all-image geometry covariance and missed a strict finite positive matter-pair variance."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "4 exact rational finite-matrix/shared-Gaussian/HH coefficient and covariance-addition cases,24 independent finite-q density product cases",
+      "execution": "5ee110",
+      "exit_code": 0,
+      "negative_controls": [
+        "Missing1/2 in R multiplies covariance by4",
+        "Extra determinant multiplies covariance byZsc",
+        "Missing1/D in field multiplies covariance byD^2"
+      ],
+      "scope": "Synthetic empirical kernel K=D|Boff|^2 only offdiagonal in these finite matrices, not actual finite-q Mehler assertion; density floats corroborate analytic bound, with explicit numerator-log tail",
+      "session": 93793,
+      "status": "PASS",
+      "terminal_poll": "199444"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "ONE actual before-input positive joint source now returns the complete specified separated FOUR-mark covariance, adding BOTH missing cross-pair channels to the accepted all-image geometry covariance while retaining the three earlier target families.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_PAIR_TRANSFER_JOINT_SOURCE_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "ff8d20afc755103b775a1e83fe56521dc7623f3fa562571f5b852503a801ea6a",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "matched_target_families": [
+    "Complete regulated EMPTY thermal cylinder",
+    "Complete regulated one-primary-per-boundary covariance",
+    "Complete regulated all-image same-side two-primary/pure-thermal covariance",
+    "Complete regulated separated two-primary/two-primary covariance: geometry plus BOTH cross-Wick channels"
+  ],
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Establish the ACTUAL controlled real-time continuation of the SAME new joint source with Q_t arcs S=beta+2epsilon+i*t and T=2epsilon-i*t, original positive beta/epsilon/Phi/b0 and same-draw HH cap. Derive the geometry response/complex sine-Parseval/full-length tails and the genuine all-channel pair-target conjugate-norm/full-b tail in distinct bounded lanes. Prove a full target return uniformly on compact real-time intervals (and a lawful holomorphic neighborhood where earned), or give a precise obstruction. Do not infer analytic continuation from real values alone, use Brownian paths at complex times, add another source/regulator, or substitute an observer/evaporation claim. All full mixed/all-genus/Einstein, physical source/regulator/formation/evaporation/observer, finite/island-row/independence and external C2/C4 obligations remain unfinished. No paper writing.",
+  "not_proved": [
+    "Physical real-time/full-b continuation (next live construction)",
+    "Higher B degrees/general mixed CLT/all genus",
+    "Independent microscopic/MS/fermion/physical source selection and exposure",
+    "Physical lower-regulator removal/formation/evaporation/radiation/observer return",
+    "Original finite/island-row/source-independence duties",
+    "External C2/C4",
+    "New original-row or Lean credit",
+    "Simultaneous finite-D/UV rate"
+  ],
+  "novelty": "No literature novelty claim. New actual source/target applicability and exact scope recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; chosen regulated separated four-mark return now earned, full mixed/all-genus/Einstein and physical recognition remain open",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-pair-transfer-joint-source-return-v1",
+  "scope": "ACTUAL universal before-input Gaussian pair field in the already accepted winding-repaired matrix law, its populated analytic/native/Poincare/HH returns, derived conditional Gaussian covariance addition and full original four-mark physical target via a quantitatively disappearing finite-q upper window.",
+  "status": "accepted_component"
+}

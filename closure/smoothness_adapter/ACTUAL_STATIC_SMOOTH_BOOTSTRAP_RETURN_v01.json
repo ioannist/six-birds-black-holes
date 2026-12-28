@@ -1,0 +1,92 @@
+{
+  "schema": "six-birds-bh-local-mathematical-input-return-v01",
+  "id": "ACTUAL_STATIC_SMOOTH_BOOTSTRAP_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_LOCAL_SMOOTHNESS_OF_SAME_FINITE_STATIC_N4_PREPARATION",
+  "accepted_utc": "2026-11-16T16:28:05.414595+00:00",
+  "statement": "The single already constructed canonical finite-regularity static N4 preparation, its actual advected potentials, material, natural collars and regular center are locally C-infinity. The same noncompact Hamiltonian, ground, finite counterterms, asymptotic mass/clock and original finite AF/Kato/threshold bounds are retained.",
+  "starting_inputs": "Accepted actual finite static solution and smooth reference data; no smoothness premise, new vacuum, infrared gap or index-dependent amplitude sequence.",
+  "independent_law": "Joint distinguished-marker Gaussian regression and three-dimensional bandpass heat-kernel estimate, independent of marker count; count-dependent summed-frequency separation with direct comparable-marker amplitude payment.",
+  "actual_applicability": [
+    "Exact original lapse-increment rewrite and common subtraction earn the actual free order-three-log nonlinear value remainder.",
+    "Universal exponential marker base with polynomial regularity-index prices sums all current indices at the same initial low radius.",
+    "Actual relative/Wick value estimates, including full free force and fixed contacts, retain the unexpanded positive long-time kernel and local high-norm dependence."
+  ],
+  "return": "Repeatable one-derivative gain on the SAME solution: optical four-log high-frequency inverse, exact trace/material core matrix, Cartesian center ellipticity, actual proper/isotropic coordinate integrals and natural-collar Volterra derivative identity. Finite iteration on nested patches yields local C-infinity.",
+  "proofs": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/AllMarkerGaussianFreeSourceReturn_WORKING.md",
+      "sha256": "358d3a2ecf05954054ec9a08e2066afb98af76358b6faafb936a0b483d984cb8"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_static_smooth_bootstrap_20261116/CHANGED_LAW_BOOTSTRAP.md",
+      "sha256": "354a72ffcd83b5dd0fd79d41b56a5e1fe49a542a8b2353baa4da85b647f1e642"
+    }
+  ],
+  "self_passes": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/JOINT_MARKER_SELF_PASS.md",
+      "sha256": "69549a55b9d5fe5a961ab05d5722db2d0b3d93c3204fac861c312f8e598299cf"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_static_smooth_bootstrap_20261116/CHANGED_ARGUMENT_SELF_PASS.md",
+      "sha256": "8ced51f7de2de431e5e914dac20403c62ef9570fb1cddfbb4300e1aaf0d0779a"
+    }
+  ],
+  "controls": {
+    "records": [
+      {
+        "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/JOINT_MARKER_CONTROLS.json",
+        "sha256": "89ed3223578c48ac9128055d1753c4c0f5aea27e4a64eacc3c99622d912d8d76"
+      },
+      {
+        "path": "review/work/P9_SMOOTHNESS/actual_static_smooth_bootstrap_20261116/CHANGED_CONTROL_OUTPUT.json",
+        "sha256": "e4022d82dcbaee936b97c6dfca556b8097d189478319e376cae55a780dc850a9"
+      }
+    ],
+    "status": "PASS; exact Gaussian/source-scaling/conjugation and changed collar/slack controls",
+    "scope": "Controls support finite algebra; analytic estimates are established in written proofs and independently reviewed, not by a numerical certificate."
+  },
+  "sources": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/JOINT_MARKER_SOURCE_PINS.json",
+      "sha256": "f28661c3bff32b572aee6549dbef8cb7585326c52b7784da6f5f67c471213d11"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_static_smooth_bootstrap_20261116/SOURCE_PINS.json",
+      "sha256": "46344edd53b9058d5a16df26f090be1e5d2ae3a83ed8d8cc6ae1f3faa8a6b547"
+    }
+  ],
+  "independent_acceptance": {
+    "path": "review/P9_ACTUAL_STATIC_SMOOTH_BOOTSTRAP_REVIEW_20261116_v01.md",
+    "sha256": "d14512232282f319b5c3b5e14638aa1d7007ccad836a5e85e2877aa910ea7e63"
+  },
+  "review_lifecycle": {
+    "owner": "/root/actual_static_smooth_acceptance_20261116",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "status": "COMPLETE_ACCEPT_ROOT_READ_FULL_AND_INTEGRATED",
+    "scope": "Only new composed local-static smoothness argument; actual parent source formulas inspected for new applicability.",
+    "unchanged_reviews_repeated": 0,
+    "controls_rerun_by_reviewer": 0,
+    "no_further_review_for_unchanged_result": true,
+    "localization_clarification": "Arbitrary derivatives in smooth cutoff-tail estimates act on the fixed cutoff kernel, not on unpaid high metric derivatives."
+  },
+  "classification": "ACCEPTED_ACTUAL_STATIC_REGULARITY_GAIN; ACTUAL_FORMING_STATE_SOURCE_RETURN_REMAINS_SEPARATE",
+  "not_paid": [
+    "All-orders AF asymptotic expansion or uniform high global Kato bounds.",
+    "Actual forming-state Hadamard/source applicability or quantitative source norm/Lipschitz/continuation over the original full formation interval.",
+    "Coupled moving material/Einstein formation and late endpoint.",
+    "Whole-field radiation/entropy identity, full four-dimensional/transverse recognition or external C4."
+  ],
+  "literature_novelty": "UNVERIFIED",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_core_physical_children": 0,
+  "new_accepted_model_families": 0,
+  "new_accepted_static_regularity_inputs": 1,
+  "new_Lean_exports": 0,
+  "new_independent_acceptance_reviews": 1,
+  "new_Fable_calls": 0,
+  "full_goal_complete": false
+}

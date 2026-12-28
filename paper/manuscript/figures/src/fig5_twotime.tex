@@ -1,0 +1,49 @@
+% Figure 5: equal one-time entropy laws, different two-time laws (the two-time pair).
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usetikzlibrary{patterns}
+\input{data/fig5_values.tex}
+\definecolor{cblue}{gray}{0.15}
+\definecolor{cverm}{gray}{0.45}
+\definecolor{cgrey}{gray}{0.6}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}
+\begin{axis}[name=a,width=8.4cm,height=3.6cm,ybar stacked,bar width=13pt,xmin=-0.6,xmax=4.6,ymin=0,ymax=1.08,
+  xtick={0,...,4},ytick={0,0.5,1},xlabel={clock (both ensembles)},ylabel={probability},
+  tick label style={font=\scriptsize},label style={font=\scriptsize},
+  legend style={font=\scriptsize,draw=none,at={(0.5,1.04)},anchor=south,legend columns=2},
+  legend cell align=left]
+\addplot[fill=cgrey!35,draw=black!70] coordinates {\FigFiveZeroProb};
+\addlegendentry{$S_2=0$}
+\addplot[fill=cblue!55,draw=black!70,postaction={pattern=north east lines}] coordinates {\FigFiveOneProb};
+\addlegendentry{$S_2=1$ bit}
+\end{axis}
+\node[font=\bfseries,anchor=east] at ([xshift=-2pt,yshift=8pt]a.north west) {(a)};
+\node[font=\bfseries,anchor=east] at ([xshift=-2pt,yshift=-1.18cm]a.south west) {(b)};
+% panel (b): the two joint tables
+\begin{scope}[shift={([yshift=-3.40cm]a.south west)},x=0.64cm,y=0.64cm]
+\foreach \ox/\name/\k in {1.4/{first ensemble ($q_A$ or $q_B$):\\ entropy stays}/First,8.7/{second ensemble ($q_C$ or $q_D$):\\ entropy flips}/Second}{
+  \expandafter\let\expandafter\cells\csname FigFive\k Cells\endcsname
+  \begin{scope}[shift={(\ox,0)}]
+  \foreach \i in {0,1} \foreach \j in {0,1} {
+    \draw (\i,\j) rectangle ++(1,1);
+    \node[font=\scriptsize,text=black!40] at (\i+0.5,\j+0.5) {$0$};
+  }
+  \foreach \a/\b in \cells {\fill[black!18] (\a,1-\b) rectangle ++(1,1); \draw (\a,1-\b) rectangle ++(1,1); \node at (\a+0.5,1-\b+0.5) {$\FigFiveCellMass$};}
+  \node[font=\scriptsize,align=center] at (1,2.85) {\name};
+  \node[font=\scriptsize,anchor=east] at (-0.05,1.5) {$0$}; \node[font=\scriptsize,anchor=east] at (-0.05,0.5) {$1$};
+  \node[font=\scriptsize,anchor=north] at (0.5,-0.05) {$0$}; \node[font=\scriptsize,anchor=north] at (1.5,-0.05) {$1$};
+  \node[font=\scriptsize,anchor=north] at (1,-0.52) {$S_2$ at clock 2};
+  \node[font=\scriptsize,rotate=90,anchor=south] at (-0.62,1) {$S_2$ at clock 1};
+  \end{scope}}
+\draw[<->,thick] (3.9,1)--(7.3,1) node[midway,above=2pt,font=\scriptsize,align=center] {TV distance};
+\node[font=\scriptsize] at (5.6,0.55) {$\FigFiveTV$};
+\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,6 @@
+{
+  "source": "proposal_black_holes_six_birds/verify_bh_proposal_witnesses.py",
+  "sha256": "5c4f486a0a7525fcce34a056db2c28b65c4302da1229118b3efcbbc880bda3ac",
+  "groups": 8,
+  "scope": "Inherited prescribed witnesses only; not A-C evaporation evidence."
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "six-birds-actual-firstEuler-OWN-original-continuum-return-v1",
+  "recorded_utc": "2026-11-11T14:57:56.030796+00:00",
+  "status": "ACCEPTED_ORIGINAL_CONTINUUM_ATOM_AT_DECLARED_CONTROLLED_JT_GRADE",
+  "scope": "Actual declared JT/EOW-plus-apparatus native-wall OP/RH completion at sufficiently large FINITE kappa, unchanged eight compact packets and disk-derived scale: intrinsic first-Euler handle/annulus matched through the actual shared source to complete normalized mixed native observables, finite-output quenched continuation and supported conditional rows, with explicit O(kappa^-4) remainder and stable OWN denominator. No all-genus, small-kappa, universal Einstein, autonomous Hawking or infaller claim.",
+  "original_endpoint": "F_kappa=E_nu_kappa N_E,fin/E_nu_kappa D_E, SAME accepted actual shared nativewall DPP and complete native word/reference/copy seams. For all kappa>=kappa2, |F_kappa-f0-kappa^-2*f1_JT|<=C_F*kappa^-4.",
+  "acceptance_input": {
+    "path": "review/execution/P6_JT_ACTUAL_FIRST_EULER_OWN_ACCEPTANCE_INPUT_20261111_v01.json",
+    "sha256": "10fa3208ff459f0c15379cecaa771f27880721c35f259ffa826d3f19e3b500e9"
+  },
+  "independent_review": {
+    "path": "review/P6_JT_ACTUAL_FIRST_EULER_OWN_ORIGINAL_CONTINUUM_REVIEW_20261111_v01.md",
+    "sha256": "e1690320dd868a8b0763c35efb32287131af55724440a9ef2ed03047f322e7e8"
+  },
+  "accepted_parent": {
+    "path": "bridges/replica/gravitational_return/JT_JOINT_RH_POSITIVE_SOURCE_RETURN_v01.json",
+    "sha256": "27afab0c5de21cf0796b9a7aec7b5a439003814aa1cb1306ad59cee71a7110f8"
+  },
+  "immutable_parent_review": {
+    "path": "review/P6_JT_JOINT_RH_POSITIVE_SOURCE_REVIEW_20261111_v01.md",
+    "sha256": "199672885933b5e5390ce18e65d8302a4331ad04ce4d3c64beb8c73467640e8e"
+  },
+  "accepted_intrinsic_component": {
+    "path": "bridges/replica/gravitational_return/JT_INTRINSIC_PACKET_REPLICA_RECEIVER_RETURN_v01.json",
+    "sha256": "63f32c1b4c88da9d478bc5044ee4c4f953575696441c41e605f23f9efaa9411d"
+  },
+  "immutable_intrinsic_review": {
+    "path": "review/P6_JT_INTRINSIC_PACKET_REPLICA_RECEIVER_REVIEW_20261111_v01.md",
+    "sha256": "89c09d061c175779394622e53c64c9ad7fd58d53af20db79a1283ecceb470a19"
+  },
+  "historical_criterion_snapshot": {
+    "original_mutable_path": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+    "snapshot": {
+      "path": "review/execution/P6_JT_ACTUAL_FIRST_EULER_OWN_20261111_v01/RETAINED_INPUT_SNAPSHOT.json",
+      "sha256": "154b9d935a9b6e3ef77733bb9156427528f332beafc51cffe1b13abc45531adc"
+    },
+    "not_changed_to_fit_proof": true
+  },
+  "original_85_criteria_snapshot": {
+    "path": "review/execution/P6_JT_ACTUAL_FIRST_EULER_OWN_20261111_v01/ORIGINAL_85_CRITERIA_SNAPSHOT.json",
+    "sha256": "2d7d554a200979537707814457b20523fe500f4a909ca3e3828da24021ca3560"
+  },
+  "new_proofs": [
+    {
+      "path": "review/work/P6_REPLICA/JTJointSourceHandleCoefficient_20261111_v01.md",
+      "sha256": "392e7ae3aa8510bdb9c6b79b51eb689ad8e5b1d09e94955997cbaa3c391ae138"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTJointSourceFirstEulerCumulants_20261111_v01.md",
+      "sha256": "1ac3ae0381efba27a997d76d51d2d813f2fd0b4fef515f0da19b54f4a2b7fc95"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTJointSourceFirstEulerOWNReceiver_20261111_v01.md",
+      "sha256": "3318e60b13aded26126634aa9c7999b4dee2afaaa69361da10a8355c630cae82"
+    }
+  ],
+  "new_interfaces": [
+    {
+      "path": "review/work/P6_REPLICA/jt_joint_source_handle_20261111/ACTUAL_HANDLE_MEAN_INTERFACE_v01.json",
+      "sha256": "194cf0261b889f6a13def3f890df3ad6eae2dad2fe7a57d2a55d23b623b95183"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_joint_source_first_euler_cumulants_20261111/FIRST_EULER_CUMULANTS_INTERFACE_v01.json",
+      "sha256": "9eaa742632114bd8dc74d2ba805172d21181c4688f6c3c5824b5339f6235a16c"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_joint_source_first_euler_OWN_receiver_20261111/FIRST_EULER_OWN_RECEIVER_INTERFACE_v01.json",
+      "sha256": "2750fab0c5222b91863931c0e906b61b0a260dde7fd78d578c1dc9f2e737273f"
+    }
+  ],
+  "before": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "after": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "proved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_atom_closed": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_acceptance_scope": "Actual declared JT/EOW-plus-apparatus native-wall OP/RH completion at sufficiently large FINITE kappa, unchanged eight compact packets and disk-derived scale: intrinsic first-Euler handle/annulus matched through the actual shared source to complete normalized mixed native observables, finite-output quenched continuation and supported conditional rows, with explicit O(kappa^-4) remainder and stable OWN denominator. No all-genus, small-kappa, universal Einstein, autonomous Hawking or infaller claim.",
+  "new_original_atom_credit": 1,
+  "new_original_backlog_row_credit": 0,
+  "key_results": {
+    "actual_handle": "E(r-1)=kappa^-2 A+O(kappa^-4); true RH finite coefficients and weighted fixed-ell BG separation, physical WP handle and no second inverse-kappa raw-density coefficient.",
+    "actual_covariance_cumulants": "Actual compact almostanalytic/Fredholm/Szego logdet with fixed complex ball and uniform remainder; Cov(r)=kappa^-2 C_JT+O(kappa^-4), signed centered third O(kappa^-4), fourth/eighth l1 moments O(kappa^-4)/O(kappa^-8). Finite-coefficient parity bridge, no C0 remainder transfer.",
+    "actual_receiving": "Complete actual fixed physical-X native N,D, full references and copy/time seams. Scaled Gaussian scores, signed cubic Taylor and actual eighth-moment tail give |E psi-psi(1)-kappa^-2 L_JT psi(1)|<=B kappa^-4.",
+    "OWN_quotient": "Explicit d0>0 and kappa2 give E D>=d0/2; f1=(L_JT N-f0 L_JT D)(1)/d0, C_F=4B/d0+4J^2/d0^2+4JB/d0^2. Source and quantum normalization distinct; native walls exponentially priced.",
+    "continuation_rows": "Actual finite-density spectral p continuation and direct bounded p-derivative test give quenched vN return; positive Gaussian densities prove exact supported-row/cell support; row-specific OWN quotient has finite common d_*>0. No numerical rare-row masses asserted.",
+    "resource_limitations": "Large finite threshold and constants may be large. Fixed finite receiving/controller family with charged controls and separate ideal-control epsilon; no efficiency or new numerical/Lean run."
+  },
+  "six_birds_certificate": {
+    "endpoint": "Original specified continuum completion, actual normalized mixed boundary observables, controlled saddle/limit and uniform remainder.",
+    "unpaid_before": "Actual first-Euler JT/OWN sewing through the finite-kappa joint source; prior source convergence did not commute graded limits.",
+    "intervention": "P1 physical Gaussian-coordinate rewrite fixes whole native word; P4 actual source finite-order expansion and signed cubic Taylor; P6 actual tail and adequate denominator budget.",
+    "independent_laws": "Accepted positive native-wall OP/RH source and intrinsic WP handle/annulus; true finite Airy/Neumann coefficient law, compact Cauchy-Green/logdet tilt, fixed-ell BG parity; Gamma score identity, moment-cumulant identities and Taylor/division.",
+    "applicability": "Unchanged smooth compact weights, physical scale/branch and native walls; independently established actual raw-source mean/covariance/third/fourth/eighth moment rates and fixed physical formation event.",
+    "return": "Actual full-reference N/D first-Euler coefficient and fourth-order error, adequate d0/2 denominator, actual finite-output continuation and conditional rows. This is the unchanged original continuum payload.",
+    "ablation": "Generic wrong positive sources can share ideal processed outputs; actual independent A,C and original-source moment/remainder identification are essential, not inferred from output invariance."
+  },
+  "impact_classification": "TARGET GAIN: closes one ORIGINAL retained replica obligation; original replica count2/4 ->3/4. Original85 main row count unchanged.",
+  "novelty": "No literature-priority claim; mathematical construction/application for this exact declared model.",
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_controls": 0,
+  "old_producers_replayed": 0,
+  "new_independent_reviews": 1,
+  "repeated_accepted_reviews": 0,
+  "remaining_original_replica_atom": "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE",
+  "next_substantive_action": "Close REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE next: recover the selected Gamma and the exact full matched A/X predicates from the accepted contracts, reuse the finite independence witness and actual JT/native frame exposure at their scopes, identify the first unmatched same-source auxiliary/consumer, and construct its actual A-and-X-and-not-Gamma or exact return. Keep physical/dynamics/prior/metric/uniformity, same-language hardness, outgoing/interior instrument, and external C4 duties explicit wherever consumed. Do not repeat the accepted continuum RH/first-Euler expansion or promote optional physical premises into prerequisites of already accepted conditional results.",
+  "full_goal_complete": false,
+  "goal_status": "active"
+}

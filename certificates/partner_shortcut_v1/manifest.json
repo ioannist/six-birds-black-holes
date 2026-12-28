@@ -1,0 +1,13 @@
+{
+  "artifacts": {
+    "certificates/partner_shortcut_v1/models.json": "44c0db4f79216b044497facef748d74f1729288923b5b86fdd831b543d11444e"
+  },
+  "sources": {
+    "scripts/run_partner_shortcut_models.py": "e50f35ddca5d0ef672d4e911fe43d6b2e4ac9f4b3ef9f0f0a6bd8eb231c0d17e",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/histories.py": "674b3cecf08abf30791a693f4300051a89c413b8abfe53026a0a75302985d676",
+    "src/six_birds_bh/multiwire_programs.py": "ed44228636e47a99056f554318975d37eea2ee30c454e4afd937c4a952f37060",
+    "src/six_birds_bh/partner_shortcut.py": "ac7ce292f7b2c4acaab60518541af57b0597b71ac273d9a6889c25508e4a85d7",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9"
+  }
+}

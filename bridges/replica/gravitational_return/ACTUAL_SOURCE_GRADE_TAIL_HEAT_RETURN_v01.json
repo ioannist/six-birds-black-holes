@@ -1,0 +1,113 @@
+{
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-07T01:30:48.462289+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/FSTAR_POLYNOMIAL_FIBER_INVERSE_RETURN_v01.json": "6cfa52a0245f81f7c6edb0885ace0b313cb86d56fec69a6344fcff290bd89e63",
+    "review/P6_REPLICA_ACTUAL_SOURCE_GRADE_TAIL_HEAT_REVIEW_v01.md": "84c53b21a6446de6fee7f11645adf202d0d4429da4a9ded80490e460776aa179",
+    "review/execution/P6_ACTUAL_SOURCE_GRADE_TAIL_HEAT_CHECK_20261107_v01.json": "02eb62fb13151651f428dc4aca1295256f418d05c4edbc9d6aa97a5565a876bb",
+    "review/execution/P6_REMAINING_GRADES_GROUND_AFFINE_CHECK_20261107.json": "1c1031d3536da211415ffe4bf39ea6f05976073804b17e2feb53eb72def23ea6",
+    "review/work/P6_REPLICA/ActualSourceGradeTailHeatBudget_v01.json": "05c3595a6bd013eebd7881b2dac31d357a36195af77fa91575095249cbe7e0c1",
+    "review/work/P6_REPLICA/ActualSourceGradeTailHeatReturn_v01.md": "6efe403d1d8f3103dda4aef49c0dacdd50c295c0573c6054a5f867d7d5ac0363",
+    "review/work/P6_REPLICA/CanonicalJTRemainingGradesGroundAffineCapBound_20261106_v01.md": "d098d9e8e7ae8a95c95bc4706502646b4af5ff16efa7cb6123626033c1d27e8b",
+    "review/work/P6_REPLICA/RemainingAffineSavedFiveBL1Controls_v01.json": "6580999d81af6caa8ee57c66790c65453cbd78c234021c51cb7d442f37b79505",
+    "review/work/P6_REPLICA/RemainingAffineSourceInverseM2Comparison_v01.json": "1dfa64ef9c2497330c93febd9f8eef7044918c6642f4b9da1ff1fbc18219950e",
+    "review/work/P6_REPLICA/price_actual_source_grade_tail_heat_v01.py": "cc95cf6e90f065e9de53ad1033d442da2878828cfb77e3c6236cab9b8c373dfe",
+    "review/work/P6_REPLICA/source_weighted_energy_bound_20261107_v01.py": "271fd641d369deb7fa8c4644d52957f7bfbd135bcb3c332d135726316f12c7dd",
+    "review/work/P6_REPLICA/source_weighted_energy_bounds_20261107_v01.json": "87bc6673709166da27466852e2db61ecfebc2d30bf768f15f5f4cf6efedca4f6",
+    "review/work/P6_REPLICA/source_weighted_energy_return_20261107_v01.md": "55a221464740915daa421d39f79122222634878dcfe51efc923b557f7384f97a"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_check": {
+    "calculator_terminal_chunk": "7e3b69",
+    "focused_check_terminal_chunk": "091393",
+    "path": "review/execution/P6_ACTUAL_SOURCE_GRADE_TAIL_HEAT_CHECK_20261107_v01.json",
+    "sha256": "02eb62fb13151651f428dc4aca1295256f418d05c4edbc9d6aa97a5565a876bb",
+    "status": "PASS"
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "gain": "Six fewer retained odd-B grades at the unchanged original error target.",
+    "kind": "target_gain_at_original_complete_numerical_grade_tail_criterion",
+    "not_a_physical_completion_percentage": true
+  },
+  "goal_status": "active",
+  "independent_review": {
+    "accepted_parent_reviews_repeated": 0,
+    "agent": "/root/grade_tail_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_bounded_review_count": 1,
+    "path": "review/P6_REPLICA_ACTUAL_SOURCE_GRADE_TAIL_HEAT_REVIEW_v01.md",
+    "reasoning": "high",
+    "sha256": "84c53b21a6446de6fee7f11645adf202d0d4429da4a9ded80490e460776aa179",
+    "substantive_repairs_required": 0,
+    "verdict": "ACCEPT"
+  },
+  "new_Lean_builds": 0,
+  "new_Lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Use the accepted m>=10 whole-grade tail and the accepted B1/B3/B5 partial interval to close the actual m3..9 remaining-source bound or compute the necessary original sectors. Existing matched-ASC source/two-mark heat refinements are finite but their joint bound is not yet sufficient. Seek a stronger actual source/closing estimate before authorizing any large finite head. Carry this accepted review and all unchanged parent evidence; no repeat source/inverse/cap/model/control/Lean production or paper writing.",
+  "not_proved": [
+    "Full original S/sign or positive Gibbs/source selection",
+    "Any additional complete B-sector value",
+    "Normalized continuum JT/Einstein/UV/saddle return",
+    "Physical evaporation/clock/radiation recognition",
+    "Matched supported finite/island rows",
+    "WCE exposure/source independence",
+    "External C2/C4 delivery"
+  ],
+  "numerical_budgets": {
+    "ENTIRE_omitted_grade_absolute_upper_display": "0.000001442281975839732",
+    "ENTIRE_omitted_grade_absolute_upper_exact": "770172361789813079072819376603040304892223224188458484554973601903321302532030524291135728097656481302846399436323785461161856736963267915186295214180894578972736868352382841109271025767672762218941371717498890905453356786870674608938046085157507533342468089426124490219700667698231933805866009696241415996935569038513892060217019064929041263434146200973677890344897711731746032242182820678027685769302308727212626392390281896314205650834365666635468007850458801491204933242327768453322478001986484630457623307547056480451177984221539919494262787171825100120647605543625541362180997557048767354902244608661835234569926936538544259239855127548988347674674332802871840322764426422928212109529813523333054582489749806436369810655619944663148194083160139826033033370316440620197948663593476375404788076488710068272845660629841533680694489154280262732589033958311644678908405051804234833789329352147309050639627399111386999245816188080895201392852621664328320645249695862557544288293207821299105346927628803544026702813548933294308712749895995513042893791699526489468285400699229333339655092724195172370434052461915169736720736168432458182978188589538726717439929371015690497497189526950852805499/533995692029223188684436061512269447406970346996080287017511577031895815387981830568058076350466322041528632328636304064817590535186119935225004807578883263832119400687206169325215602735207799830477862250455615280462445411677233365261632020200887936330471643752973833927708925321540995970486243257946622566653284190841895106270913007325600591090921411678307987469908569215491750619527200292763096579829746984093047001750343152607035144988999836845085087823769079870150267657799677857110144096025033561638343551017368852021824014847229451336540454139569803186434616052484302655472009534090546963293181832955504729005890589596843080934398780853173943339682735121207118905791017474474243177102363367169383881416322446862732646832383165401755195460300630928906569474969534661132785119754825146319895430594148953441737696245594843613194742418995924945170395085456195793536246288824769842511610787714588249064596690606012124650756276447935640837161311025019468439221279278157208955806494547095507929930512075261828701481774071354380314938631745117838360635192698385934940520418552427759107997008869526265755164270306358903284677896831922350173726954380981624126434326171875000000000000000000000000000000",
+    "accepted_complete_B_grades": [
+      1,
+      3,
+      5
+    ],
+    "accepted_complete_sector_values": 3,
+    "degree_heat_parameter": "1/2",
+    "first_omitted_B_grade": 21,
+    "first_omitted_m": 10,
+    "full_S_sign_asserted": false,
+    "new_complete_sector_values": 0,
+    "new_retained_odd_B_sectors": 10,
+    "old_complete_m_ge16_tail_carried_once": true,
+    "old_retained_odd_B_sectors": 16,
+    "original_tail_target": "1/1000",
+    "physical_epsilon": "256/625",
+    "precision_target_relaxed": false,
+    "q": "4/5",
+    "r": "16/25",
+    "remaining_retained_sector_values": 7,
+    "retained_max_B_grade": 19,
+    "safe_strict_upper": "0.000001443",
+    "test": "ORIGINAL_Fstar"
+  },
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "total": 85
+  },
+  "schema": "accepted-original-Fstar-actual-source-grade-tail-heat-return-v1",
+  "scope": "Entire original odd-B omitted-grade absolute tail at SAME q4/5,rq2,physical rhoq4,Fstar=(3/5)d and actual source/true source inverse; original1/1000target. Includes new all-width source energies m4..15, cumulative source/bank heat law, and used uniform entire ground/affine estimates.",
+  "status": "accepted_component",
+  "typed_endpoints": {
+    "dual_heat": "Same cumulative polynomial spaces; charged918731 central comparison, actual conditionalASC cap restoration, pointwise terminal d upper and all native matching weights.",
+    "foundation": "Written mathematical construction plus exact rational computation over accepted source/fusion imports. No new Lean formalization.",
+    "inverse": "True source inverse norm C(rho)^(m+1), C<5/2, physicalrho retained.",
+    "limit_return": "Joint root/fullfusion Cauchy gives absolute fusion summability; complete accepted m>=16tail imported unchanged.",
+    "optional_ground_affine_extensions": "Only per-grade entire ground and uniform affine laws used here accepted; separate finite-head/pricing/fullS research interfaces are not extra accepted milestones.",
+    "source_energy": "Actual unnormalized source H_L=Z_L diag(W^-2), allJ/Euler/product tails, m4..15,L>=2."
+  }
+}

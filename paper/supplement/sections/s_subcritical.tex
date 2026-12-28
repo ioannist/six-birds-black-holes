@@ -1,0 +1,252 @@
+\section{The separate subcritical construction}\label{sup:subcritical}
+
+Appendix~\ref{P-sec:s10-typea} of the paper mentions a construction, separate from the
+four-dimensional history, that leaves a positive limiting Bondi mass. Lean computes the limit from two
+radial measures and a release function. This section gives the spacetime, identifies the measures and
+the Bondi mass on it, and states the condition on the stress under which its source is admissible.
+
+\subsection{The metric}
+
+\paragraph{Data.} Fix \(0<\lambda<1\), and small \(\delta,a_s>0\).
+\begin{itemize}[itemsep=1pt]
+\item The \emph{seed density} \(d_s>0\) is a smooth function of \(r^2\), with \(d_s'<0\) for
+\(r>0\) and \(\int_0^\infty s^2d_s\,ds=M_*<\infty\). For \(r\ge r_0\) it equals
+\(b\,(L-1)r^{-4}\), where \(L=3+\log(r/r_0)\) and \(b>0\).
+\item The \emph{stock density} \(D\ge0\) is smooth in \(r^2\), nonincreasing, zero for \(r\ge a\), and
+positive for \(r<a\), with \(\int_0^\infty s^2D\,ds=1\).
+\item The \emph{lapse} \(B\) is smooth in \(r^2\) with \(B(\infty)=1\) and
+\(f:=B_r/B=\delta a_s\varphi\). Here \(\varphi>0\) for \(r>0\), \(\varphi=\varphi_1r+O(r^3)\) at zero
+with \(\varphi_1>0\), and \(\varphi=Lr^{-3}\) for \(r\ge r_0\).
+\item The \emph{axis cutoff} \(\chi\) is smooth and nondecreasing with values in \([0,1]\). It is \(0\)
+for \(r\le r_{\rm ax}\) and \(1\) for \(r\ge2r_{\rm ax}\), with \(4r_{\rm ax}<a\).
+\item The \emph{release} is \(q(U)=\exp(-1/(U-U_0))\) for \(U>U_0\) and \(q=0\) for \(U\le U_0\). It is
+smooth, \(q'>0\) for \(U>U_0\), and \(q\to1\).
+\end{itemize}
+Put \(A=1+(1-\lambda)\delta M_*\) and
+\begin{equation}\label{sup:eq-mass}
+ m(U,r)=\int_0^r s^2\rho(U,s)\,ds,\qquad
+ \rho(U,s)=\lambda\delta d_s(s)+A\bigl(1-q(U)\chi(s)\bigr)D(s),\qquad C=1-\frac{2m}{r}.
+\end{equation}
+The metric is
+\begin{equation}\label{sup:eq-metric}
+ g=-B^2C\,dU^2-2B\,dU\,dr+r^2d\omega^2 .
+\end{equation}
+
+\paragraph{Subcriticality.} The word means \(C\ge c_0>0\) everywhere. It holds as follows. Take \(D\)
+to be a radial dilation of a fixed profile, scaled so that \(\max_r 2Q/r=1-\sigma\) with
+\(Q=\int_0^r s^2D\,ds\) and \(0<\sigma<1\). Since \(\rho\) is largest at \(q=0\),
+\[
+ \frac{2m}{r}\le A(1-\sigma)+\lambda\delta\sup_r\frac2r\int_0^rs^2d_s\,ds\le1-\sigma+O(\delta),
+\]
+and \(\delta\ll\sigma\) gives \(C\ge\sigma/2\).
+
+\begin{lemma}[Regular centre]\label{sup:lem-centre}
+On \(r\le r_{\rm ax}\) the metric \eqref{sup:eq-metric} is static and extends smoothly through \(r=0\).
+\end{lemma}
+\begin{proof}
+There \(\chi=0\), so \(m\) does not depend on \(U\); write \(C=C(r)\). Put \(t=U+x(r)\) with
+\(x'=1/(BC)\). Substituting \(dU=dt-dr/(BC)\) in \eqref{sup:eq-metric} gives
+\(-B^2C\,dt^2+C^{-1}dr^2+r^2d\omega^2\). Since \(\rho\) is smooth in \(r^2\), \(m=r^3\) times a smooth
+function of \(r^2\). So \(C\) and \(B\) are smooth in \(r^2\), and \((C^{-1}-1)/r^2\) is too. Hence the
+metric is smooth in Cartesian coordinates \(x^i=r\omega^i\).
+\end{proof}
+
+\subsection{The Bondi mass and its limit}
+
+\begin{proposition}\label{sup:prop-bondi}
+The coordinate \(U\) is a normalized Bondi time for \eqref{sup:eq-metric}, and the Bondi mass is
+\[
+ M_{\rm B}(U)=\lambda\delta M_*+A\int_0^\infty\bigl(1-q(U)\chi(s)\bigr)s^2D(s)\,ds .
+\]
+It is nonincreasing, and
+\[
+ M_{\rm B}(U)\longrightarrow\lambda\delta M_*+A\,\eta_{\rm ax}>0,\qquad
+ \eta_{\rm ax}=\int_0^{\infty}\bigl(1-\chi(s)\bigr)s^2D(s)\,ds .
+\]
+\end{proposition}
+\begin{proof}
+The vector \(\partial_r\) is null and orthogonal to the spheres, so the curves of constant \(U\) and
+angle are outgoing null rays, and \(r\) is the areal radius. From \(\log B=-\int_r^\infty f\,ds\) we
+get \(B=1+O(r^{-2}\log r)\), so \(U\) is normalized at infinity. For \(r\ge a\),
+\(m(U,\infty)-m(U,r)=\lambda\delta\int_r^\infty s^2d_s\,ds=O(r^{-1}\log r)\). Therefore
+\[
+ g_{UU}=-B^2C=-1+\frac{2m(U,\infty)}{r}+O(r^{-2}\log r).
+\]
+The angular part is exactly \(r^2d\omega^2\), so the shear vanishes and the coefficient of \(2/r\) is
+the Bondi mass: \(M_{\rm B}(U)=m(U,\infty)\). Inserting \eqref{sup:eq-mass} gives the formula. It is
+nonincreasing because \(q'\ge0\) and \(\chi D\ge0\). Since \(q\to1\), the integral tends to
+\(\eta_{\rm ax}\), and the limit is positive because \(\lambda\delta M_*>0\).
+\end{proof}
+
+The first term is the part of the seed that is kept. The second is stock near the axis that is never
+released, because the cutoff keeps the centre static. Choosing \(r_{\rm ax}\) small makes
+\(\eta_{\rm ax}\) small but does not remove the first term.
+
+\subsection{The curvature and the dust}
+
+Let \(K=\partial_r\) and \(N=B^{-1}\partial_U-\tfrac12C\partial_r\). Both are null, and \(g(K,N)=-1\).
+Write \(R_\omega\) for the Ricci curvature of a unit angular vector. For \eqref{sup:eq-metric},
+\begin{equation}\label{sup:eq-ricci}
+\begin{split}
+ R_{KK}&=\frac{2f}{r},\qquad
+ R_{NN}=\frac{C^2f}{2r}-\frac{2m_U}{Br^2},\\
+ R_{KN}+R_\omega&=-r\rho_r+\tfrac32fC_r+C(f_r+f^2),
+\end{split}
+\end{equation}
+and all components mixing an angular vector with \(K\) or \(N\) vanish. This is a direct computation
+of the Christoffel symbols; the last line uses \((2m_r-rm_{rr})/r^2=-r\rho_r\), from \(m_r=r^2\rho\).
+
+Outgoing dust carries part of the released mass. Let \(w(r)\in[0,1]\) be smooth, zero for \(r\le a\)
+and one beyond an emission shell. Let \(\mathcal L=A\,q'\int_0^\infty\chi s^2D\,ds\) be the total mass-loss
+rate, and let \(\theta\) be smooth with \(0<\theta_0\le\theta(U)\le1\). The dust stress is
+\[
+ \mathcal D=\kappa T^{\rm d}=\frac{2(1-\theta)\mathcal L\,w}{r^2}\,dU^2 .
+\]
+It is \(\kappa\Lambda\,dU\otimes dU\) with \(\Lambda\ge0\) and \(dU\) null. As
+\(\nabla U=-B^{-1}\partial_r\),
+\[
+ \nabla_\mu(\Lambda\nabla^\mu U)=-J,\qquad J=\frac{2(1-\theta)\mathcal L\,w_r}{\kappa Br^2},
+ \qquad \nabla^\mu T^{\rm d}_{\mu\nu}=-J\,\partial_\nu U .
+\]
+The second identity uses that the gradient of a null coordinate is geodesic. So the dust is
+created only on the emission shell. The rest \(\mathcal Q/\kappa\) of the known stress, introduced below, may exchange
+momentum too, because it contains the apparatus. When the kinetic form below is positive, Proposition~\ref{sup:actionprop} gives an action
+for the material labels whose Euler equations hold with the force of the \emph{whole} known stress,
+\(\nabla^\mu(T^{\rm d}+\mathcal Q/\kappa)_{\mu\nu}=-J\,\partial_\nu U+\kappa^{-1}\nabla^\mu\mathcal Q_{\mu\nu}\). The first term is the dust exchange. The
+second vanishes where the remaining fields are uncoupled, and we do not claim that it vanishes elsewhere.
+
+\begin{lemma}[Geometric floors]\label{sup:lem-floors}
+For \(a_s\) small relative to \(\lambda\), the three quantities
+\[
+ \mathcal X=R_{KK},\qquad \mathcal Z=R_{NN}-\mathcal D_{NN},\qquad \mathcal U=R_{KN}+R_\omega
+\]
+are positive for \(r>0\) and every \(U\). For \(r\ge a\), with static lapse \(B_s:=B\), \(d_r=\delta(1+\log r)r^{-4}\)
+and \(b_r(U)=\theta_0\mathcal L(U)\,r^{-2}\), there is \(c>0\), independent of \(U\), such that
+\[
+ \mathcal X\ge c\,d_r,\qquad \mathcal Z\ge c\,d_r+\frac{3\,b_r(U)}{2B_s^2},\qquad \mathcal U\ge c\,d_r .
+\]
+\end{lemma}
+\begin{proof}
+\emph{\(\mathcal X\).} It equals \(2\delta a_s\varphi/r\), which is positive and has the stated tail.
+
+\emph{\(\mathcal Z\).} Since \(m_U=-\mathcal L\,Q_\chi\), where \(Q_\chi\in[0,1]\) is the released
+fraction inside \(r\), and \(\mathcal D_{NN}=2(1-\theta)\mathcal Lw/(B^2r^2)\),
+\[
+ \mathcal Z=\frac{C^2f}{2r}+\frac{2\mathcal L\,[BQ_\chi-(1-\theta)w]}{B^2r^2}.
+\]
+Where \(w>0\) we have \(r\ge a\), so \(Q_\chi=1\). For \(a_s\) small, \(B\ge1-\theta_0/4\), and the
+bracket is at least \(\tfrac34\theta_0\), giving the stated coefficient \(3/(2B^2)\) of \(b_r(U)\) (we write \(B_s=B\) for the static lapse). Where \(w=0\) the bracket is nonnegative. The first term is
+positive, with the stated tail because \(C\ge\sigma/2\).
+
+\emph{\(\mathcal U\).} From \eqref{sup:eq-mass},
+\[
+ -r\rho_r=-\lambda\delta r d_s'+Aq\,r\chi'D-A(1-q\chi)rD'\ \ge\ -\lambda\delta r d_s'>0 .
+\]
+The remaining terms of \eqref{sup:eq-ricci} are \(\tfrac32fC_r+C(f_r+f^2)\). Near \(r=0\),
+\(f_r\to\delta a_s\varphi_1>0\) while \(fC_r=O(\delta a_sr^2)\), so their sum is positive on some
+\((0,r_1]\) with \(r_1\) independent of \(a_s\). For \(r\ge r_1\) their size is at most
+\(C_1\delta a_s(1+\log(1+r))r^{-4}\), because \(|C_r|=O(r^{-2})\) and \(f,\,rf_r=O(\delta a_sLr^{-3})\).
+On the other hand \(-rd_s'\) is bounded below on \([r_1,r_0]\) and equals \(b(4L-5)r^{-4}\) beyond
+\(r_0\). So \(-\lambda\delta rd_s'\ge c_1\lambda\delta(1+\log(1+r))r^{-4}\) there, and
+\(a_s\le c_1\lambda/(2C_1)\) suffices. On \(r\ge a\) (taking \(a>1\), or replacing \(\log r\) by \(\log(r/r_*)\) for a scale \(r_*<a\)) \(1+\log r\) is uniformly comparable to \(1+\log(1+r)\). The bounds do not involve \(U\).
+\end{proof}
+
+\subsection{The condition on the full stress}\label{sup:sub-condition}
+
+The construction pays for the rest of its source with coframe scalars, by the known mechanism described in
+Section~\ref{sup:action}. They can do so if their kinetic
+form is positive. Let \(\mathcal Q\) be \(\kappa\) times the full known stress other than the dust: the
+propagated quantum fields, the anomaly and contact terms, and the apparatus, with no angular
+averaging. We take \(\mathcal Q\) to be smooth. Write \(\operatorname{TR}\) for trace reversal and
+\(S=\operatorname{Ric}-\operatorname{TR}(\mathcal D+\mathcal Q)\). The coframe action supplies a term
+\(Wg\) with a free smooth function \(W\), and the requirement is \(S+Wg>0\).
+
+\begin{proposition}\label{sup:prop-schur}
+Suppose that \(r_{\rm ax}\) is small enough and that, for sufficiently small positive constants \(c_0,c_K,c_A,c_1,c_2\) fixed by the geometric lower bounds of Lemma~\ref{sup:lem-floors}:
+\begin{enumerate}[label=(\alph*)]
+\item on the static axis ball \(r\le r_{\rm ax}\), \(\|\operatorname{TR}\mathcal Q\|_{C^0}\le\tfrac14 f_1\) in a smooth orthonormal Cartesian frame (where \(f=f_1r+O(r^3)\) near \(r=0\)), and on the compact middle region \(r_{\rm ax}\le r\le a\), \(\|\operatorname{TR}\mathcal Q\|_{C^0}\) is small relative to the \(U\)-independent positive geometric floors there;
+\item on \(r\ge a\), for all \(U>U_0\), with \(d_r=\delta(1+\log r)r^{-4}\) and \(b_r(U)=\theta_0\mathcal L(U)\,r^{-2}\),
+\[
+\begin{gathered}
+ \mathcal Q_{NN}\le\frac{b_r(U)}{2B_s^2}+c_0\,d_r,\qquad |\mathcal Q_{KK}|\le c_K\,d_r,\\
+ |\mathcal Q_{KN}|+\|\mathcal Q_{\perp\perp}\|\le c_A\bigl(\sqrt{d_r b_r(U)}+d_r\bigr),\\
+ |\mathcal Q_{K\perp}|\le c_1\,d_r,\qquad |\mathcal Q_{N\perp}|\le c_2\bigl(\sqrt{d_r b_r(U)}+d_r\bigr).
+\end{gathered}
+\]
+\end{enumerate}
+Then there is a smooth \(W\) with \(S+Wg>0\) on \(\{U>U_0\}\times[0,\infty)\).
+\end{proposition}
+\begin{proof}
+Write \(X=S_{KK}\), \(Z=S_{NN}\), \(J_n=S_{KN}\), \(\mathbf A=S_{\perp\perp}\), \(p_K=S_{K\perp}\) and \(p_N=S_{N\perp}\). On \(r>0\) set the boost-invariant potential \(W_{\rm ext}=J_n+\tfrac12\sqrt{XZ}\), which is smooth wherever \(X,Z>0\). For any unit angular vector \(e_\perp\), completing squares gives the exact identity
+\begin{align*}
+ (S+W_{\rm ext}g)(uK+vN+we_\perp)
+ ={}&\tfrac12\bigl(\sqrt X\,u-\sqrt Z\,v\bigr)^2
+   +\tfrac X2\Bigl(u+\tfrac{2p_K(e_\perp)}{X}w\Bigr)^2+\tfrac Z2\Bigl(v+\tfrac{2p_N(e_\perp)}{Z}w\Bigr)^2\\
+ &+\Bigl[J_n+\mathbf A(e_\perp,e_\perp)+\tfrac12\sqrt{XZ}-2\Bigl(\tfrac{|p_K(e_\perp)|^2}{X}+\tfrac{|p_N(e_\perp)|^2}{Z}\Bigr)\Bigr]w^2\\
+ \ge{}&\Bigl[J_n+\lambda_{\min}(\mathbf A)+\tfrac12\sqrt{XZ}-2\Bigl(\tfrac{|p_K|^2}{X}+\tfrac{|p_N|^2}{Z}\Bigr)\Bigr]w^2 .
+\end{align*}
+Hence \(S+W_{\rm ext}g\) is strictly positive definite on \(r>0\) whenever \(X>0\), \(Z>0\), and the bracket on the last line is strictly positive.
+
+\emph{Far region.} On \(r\ge a\), \(g_{KK}=g_{NN}=0\), so trace reversal does not change those entries,
+and it cancels in \(J_n+\mathbf A(e_\perp,e_\perp)\) because \(g_{KN}=-1\) and \(g(e_\perp,e_\perp)=1\). By
+Lemma~\ref{sup:lem-floors} and (b), with \(c_0,c_K\) small,
+\[
+ X=\mathcal X-\mathcal Q_{KK}\ge\tfrac c2\,d_r,\qquad
+ Z=\mathcal Z-\mathcal Q_{NN}\ge\tfrac c2\,d_r+\frac{b_r(U)}{B_s^2}\ge c'\bigl(d_r+b_r(U)\bigr),
+\]
+where the allowance \(\mathcal Q_{NN}\le b_r(U)/(2B_s^2)+c_0d_r\) leaves at least \(b_r(U)/B_s^2\) of the positive radiative floor \(3b_r(U)/(2B_s^2)\) intact even as \(d_r/b_r\to0\). Therefore \(\sqrt{XZ}\ge c''(\sqrt{d_rb_r(U)}+d_r)\). Moreover \(J_n+\lambda_{\min}(\mathbf A)\ge\mathcal U-c_A(\sqrt{d_rb_r(U)}+d_r)\), while \(|p_K|^2/X\le C c_1^2 d_r\) and \(|p_N|^2/Z\le C c_2^2 d_r\) because \((\sqrt{d_rb_r(U)}+d_r)^2\le2d_r(b_r(U)+d_r)\). Thus the bracket is strictly positive for small \(c_A,c_1,c_2\).
+
+\emph{Middle region.} On \(r_{\rm ax}\le r\le a\) the geometric quantities of Lemma~\ref{sup:lem-floors} have strictly positive minima independent of \(U\), because the interval is compact and the bounds in its proof do not involve \(U\). Under the smallness condition in (a) on \([r_{\rm ax},a]\), \(X,Z>0\) and the bracket is strictly positive, so \(S+W_{\rm ext}g>0\) there.
+
+\emph{Centre and balanced-null-frame overlap.} On the static ball \(r\le r_{\rm ax}\), write \(m=m_3r^3+O(r^5)\) and \(f=f_1r+O(r^3)\). In a smooth orthonormal Cartesian frame \((e_0,e_1,e_2,e_3)\) aligned radially with \(e_1\) at \(r>0\), the static Ricci tensor is diagonal at \(r=0\) with \(R_{\hat 0\hat 0}=3f_1-6m_3+O(r^2)\) and \(R_{\hat i\hat i}=6m_3-f_1+O(r^2)\). Choosing the smooth constant core potential \(W_{\rm core}=2f_1-6m_3\) gives \(\operatorname{Ric}+W_{\rm core}g=f_1I_4+O(r^2)\). For \(\|\operatorname{TR}\mathcal Q\|_{C^0}\le\eta\le\tfrac14f_1\) and small \(r_{\rm ax}\), this yields the uniform lower bound
+\[
+ S+W_{\rm core}g\succeq\bigl(f_1-\eta-O(r^2)\bigr)I_4\succeq\tfrac58 f_1I_4>\tfrac18 f_1I_4
+\]
+throughout \([0,r_{\rm ax}]\), without using singular radial coordinates at \(r=0\).
+
+On the overlap collar \(r_{\rm ax}/2<r<r_{\rm ax}\), \(W_{\rm ext}=J_n+\tfrac12\sqrt{XZ}\) is boost-invariant, so we evaluate the Schur identity in the balanced null frame \(K_{\rm bal}=\tfrac1{\sqrt2}(e_0+e_1)\), \(N_{\rm bal}=\tfrac1{\sqrt2}(e_0-e_1)\), which together with \((e_2,e_3)\) forms a Euclidean-orthonormal basis of \(\mathbb R^4\) with \(g(K_{\rm bal},N_{\rm bal})=-1\) and identically zero geometric transverse components \(R(K_{\rm bal},e_\perp)=R(N_{\rm bal},e_\perp)=0\). For any perturbation \(\|\operatorname{TR}\mathcal Q\|_{C^0}\le\eta\le\tfrac14f_1\), the entries satisfy \(X_{\rm bal},Z_{\rm bal}\ge f_1-\eta-O(r^2)\ge\tfrac34f_1-O(r^2)\), \(J_{\rm bal}+\lambda_{\min}(\mathbf A)\ge f_1-2\eta-O(r^2)\ge\tfrac12f_1-O(r^2)\), and \(|p_{K,\rm bal}|,|p_{N,\rm bal}|\le\eta\le\tfrac14f_1\). Splitting \(\tfrac12 X_{\rm bal}u^2=\tfrac14 X_{\rm bal}u^2+\tfrac14 X_{\rm bal}u^2\) and likewise for \(Z_{\rm bal}\) before completing squares in \((u,w)\) and \((v,w)\) gives
+\begin{align*}
+ (S+W_{\rm ext}g)(uK_{\rm bal}+vN_{\rm bal}+we_\perp)
+ &\ge\tfrac14\min(X_{\rm bal},Z_{\rm bal})(u^2+v^2)\\
+ &\quad+\Bigl[J_{\rm bal}+\lambda_{\min}(\mathbf A)+\tfrac12\sqrt{X_{\rm bal}Z_{\rm bal}}-4\Bigl(\tfrac{|p_{K,\rm bal}|^2}{X_{\rm bal}}+\tfrac{|p_{N,\rm bal}|^2}{Z_{\rm bal}}\Bigr)\Bigr]w^2\\
+ &\ge\Bigl[\min\bigl(\tfrac3{16},\,\tfrac5{24}\bigr)f_1-O(r^2)\Bigr](u^2+v^2+w^2)\ge\tfrac18 f_1(u^2+v^2+w^2)
+\end{align*}
+for sufficiently small \(r_{\rm ax}\) (since \(\tfrac12+\tfrac38-8\cdot\tfrac{1/16}{3/4}=\tfrac78-\tfrac23=\tfrac5{24}\)).
+
+\emph{Smooth convex patching.} Both \(S+W_{\rm core}g\succeq\tfrac18 f_1I_4\) and \(S+W_{\rm ext}g\succeq\tfrac18 f_1I_4\) hold uniformly across the overlap collar \((r_{\rm ax}/2,r_{\rm ax})\). Let \(\tilde\chi(r)\in C^\infty([0,\infty),[0,1])\) equal \(0\) on \([0,r_{\rm ax}/2]\) and \(1\) on \([r_{\rm ax},\infty)\), and set \(W=(1-\tilde\chi)W_{\rm core}+\tilde\chi W_{\rm ext}\). Then \(W\) is smooth on \(\{U>U_0\}\times[0,\infty)\) and \(S+Wg>0\) everywhere, with \(S+Wg\succeq\tfrac18 f_1I_4\) throughout the overlap.
+\end{proof}
+
+Conditions (a) and (b) are what the paper calls the full unaveraged stress envelope. They are a
+condition of this construction, not a result: we do not prove that the propagated four-scalar stress
+satisfies (b) for all \(U\). The metric, its regular centre, its Bondi mass and the dust exchange do not
+depend on them. The join of this retarded region to a formation region is also outside this section,
+and the paper makes no claim about it.
+
+\subsection{Correspondence with Lean}
+
+The Lean theorem is \lean{subcritical\_bondi\_residual} in
+\lean{Singularity/SubcriticalBondiMass.lean}, with \lean{releasedFraction\_tendsto}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.69\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:subcritical}.}\label{tab:sub-lean}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{seed}, \lean{hs} & The measure \(\delta s^2d_s(s)\,ds\), finite with positive total mass \(\delta M_*\). \\
+\lean{stock} & The measure \(s^2D(s)\,ds\), a probability measure. Both measures live on \((0,\infty)\) and are extended by zero to \(\mathbb R\). \\
+\lean{lam}, \lean{hlam}, \lean{hkeep} & \(\lambda\), with \(0<\lambda<1\). \\
+\lean{cut}, \lean{hm}, \lean{hr} & \(\chi\), extended by \(0\) to \(r<0\): continuous on \(\mathbb R\) with values in \([0,1]\). \\
+\lean{q}, \lean{hq} & \(q\), which is \lean{releasedFraction} with onset \(U_0\); Lean proves its limit. \\
+\lean{mass} & The Bondi mass, by Proposition~\ref{sup:prop-bondi}. \\
+Conclusion & The limit \(\lambda\delta M_*+A\eta_{\rm ax}\) and its positivity. \\
+Not in Lean & The stress envelope: \emph{condition} (Proposition~\ref{sup:prop-schur}). \\
+\bottomrule
+\end{longtable}
+\end{center}

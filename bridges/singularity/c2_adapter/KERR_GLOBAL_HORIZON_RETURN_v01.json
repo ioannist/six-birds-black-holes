@@ -1,0 +1,161 @@
+{
+  "after": "Constructed genuine chosen conformal null infinity and its full native return; proved exact global chosen-end causal past and frontier; constructed smooth spacelike acausal edgeless two-ended slice and exact D+/H+ using all locally Lipschitz causal curves.",
+  "artifacts_sha256": {
+    "lean/SixBirdsBH/Singularity/C2/KerrFutureInfinity.lean": "5674210de1deac9e002154e28365e0d73c2f7c08a3c61640ebd43799ef1f78ff",
+    "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/AXIOM_CHECK_a3.log": "b72ecc02494b1e2c42a80a05fab1ba0d2310a746ce31a30026c7a4250c34c3d9",
+    "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/KerrFutureInfinityAxioms.lean": "8e1ac628e4a90fa749af2ebbe02d4bb1f9dddfcb8dacb227b3148e4a62eef2b8",
+    "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/SOURCE_AND_AXIOM_CHECK_a3.json": "e68f820eb2312cc811cc4c5b72f9e1655ccb8b3104f64638663519762ad3eb1f",
+    "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/SOURCE_CHECK_a3.log": "b6cdeeca4f1b3182698c75ef34bc62af07fe9a176e444a459e2c02e0ec21ec1b",
+    "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/SOURCE_PINS.json": "1aae77b77b186ea69f1a50822f7fad6ff46ce2eaeb712ab6628f315d71842fb6",
+    "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/UMBRELLA_JOIN.json": "1c8b681a9a24f1fd766a9b0c31f4073b6a2761cbc03effc4dedf520c0ce8de97",
+    "review/work/P7_C2/KerrCauchyHorizonReturn_20261110_v01.md": "7926a000864edfd373391f9c7bc713c14df1d5652f415780cb55d8010345ce8f",
+    "review/work/P7_C2/KerrFutureInfinity_20261110_v01.md": "d8454c9533e40e9b692fa8df48e64e08ee8c82a29a30c8d8011e1eb6137566b8",
+    "review/work/P7_C2/KerrSingleEndHorizonReturn_20261110_v01.md": "51b31d6337a4d2a62243b6fb7b2012d27e5b8f8b0b091fd5bfd920b2dcfd1f37"
+  },
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 50038,
+    "roots": 130
+  },
+  "before": "Native full cover/capacity and written analytic maximality were paid. Genuine chosen future infinity, global single-end event-past/frontier, and all-past-causal-curve domain/Cauchy readouts remained unpaid.",
+  "canonical_index_isometry_added_as_requirement": false,
+  "chosen_end": "outgoing ef(false,(0,false)), equivalent incoming ef(true,(0,true)); native future is negative EF time; future outgoing radial rays have constant incoming time and dr>0.",
+  "controls": [
+    "Same T=0 exterior points have opposite single-end reachability; selected end and branch are indispensable.",
+    "Same r=rplus at outercorner0 and outercorner1 has different event-frontier membership; radius alone cannot return the answer.",
+    "Global Omega=1/r would fail at regular r=0 and change sign at negative r; constructed cutoff avoids it.",
+    "Ordinary Kerr r* is not the unit-speed exterior optical coordinate; s prime=sqrt(A_min)/Delta earns the required all-curve bound.",
+    "Inner candidate horizon points are excluded from D+ by actual complete past null generators; no root label alone proves a Cauchy boundary."
+  ],
+  "current_umbrella_join": {
+    "path": "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/UMBRELLA_JOIN.json",
+    "sha256": "1c8b681a9a24f1fd766a9b0c31f4073b6a2761cbc03effc4dedf520c0ce8de97"
+  },
+  "full_goal_complete": false,
+  "geometry": {
+    "event_frontier": "partial_M P_L=outer0{V=0,all U,all S2}; full axis R times S2, including entire outer0 bifurcation sphere.",
+    "event_past": "P_L=J^-(I+_L) intersect M={T>0} union E_L union outer0{U=0,V<0}, where T=H-f(r)/2.",
+    "future_Cauchy_horizon": "H+(Sigma0)=inner0({U=0,V>=0} union {V=0,U<=0}), all sphere points, bifurcation sphere included; excluded from D+ via explicit past-inextendible generators.",
+    "future_domain": "D+(Sigma0)=Sigma0 union both central exterior tau_b>0 parts union outer0 future axes union entire middle(0,false). Quantifier covers every geometrically past-inextendible locally Lipschitz future causal curve.",
+    "global_completion": "Smooth positive cutoff conformal factor equals1/r only on chosen positive tail,1 elsewhere; actual gluing Hausdorff by native radius escape; physical frontier exactly R=0; first boundary hit has physical prefix in the chosen exterior.",
+    "infinity": "Attach R=1/r>=0 collar ONLY on chosen end; conformal metric B*round-(N tensor L+L tensor N), B=1+a^2 R^2 z^2; actual inversion differential and full native metric identity; raised dR=-partial_w future null on R=0.",
+    "slice": "Both outgoing index0 exterior t=u+r*(r)=0 parts plus whole outer0 bifurcation sphere; native outer collar V=-U; smooth spacelike acausal edgeless R times S2."
+  },
+  "goal_status": "active",
+  "impact_classification": "direct_target_gain_on_original_stationary_Kerr_global_causal_readout_children",
+  "independent_acceptance_review": false,
+  "literature_novelty": "Known classical Kerr geometry; no new general physical Kerr theorem claimed. Exact applicability and return on actual constructed native family are target gains.",
+  "mechanization_scope": "54 new public Lean proofs for local analytic conformal collar, actual native differential/metric/future return, physical frontier and universal radius escape. Global smooth completion/gluing, event-past/frontier and slice/DOD/Cauchy formulas are ordinary written mathematics, not new Lean global J-/D+ theorems.",
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 54,
+  "not_proved": [
+    "Genuine nonstationary evaporation or physical Hawking/quantum/observer-resource matching.",
+    "C4 absolute area/entropy coefficient or four broad physical replica atoms.",
+    "Past Cauchy horizon not exported by this component; this component proves the specified future D+/H+ branches.",
+    "No new global Lean event/domain/maximality theorem or canonical-cover uniqueness claim.",
+    "No whole-C2 or full-goal completion credit in this child component."
+  ],
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumer": "P7.C2_ADAPTER; Dictionary3.3(1) stationary rotating child",
+  "original_requirements_waived": false,
+  "proofs": [
+    {
+      "path": "review/work/P7_C2/KerrFutureInfinity_20261110_v01.md",
+      "sha256": "d8454c9533e40e9b692fa8df48e64e08ee8c82a29a30c8d8011e1eb6137566b8"
+    },
+    {
+      "path": "review/work/P7_C2/KerrSingleEndHorizonReturn_20261110_v01.md",
+      "sha256": "51b31d6337a4d2a62243b6fb7b2012d27e5b8f8b0b091fd5bfd920b2dcfd1f37"
+    },
+    {
+      "path": "review/work/P7_C2/KerrCauchyHorizonReturn_20261110_v01.md",
+      "sha256": "7926a000864edfd373391f9c7bc713c14df1d5652f415780cb55d8010345ce8f"
+    }
+  ],
+  "public_theorem_names": [
+    "chosen_end_partner",
+    "B_ge_one",
+    "B_positive",
+    "metric_symmetric",
+    "coframe_inverse",
+    "inverse_coframe",
+    "coframe_metric",
+    "metric_nondegenerate",
+    "lorentz_signature",
+    "chart_B_analytic",
+    "chart_Hhat_analytic",
+    "chart_N_analytic",
+    "chart_L_analytic",
+    "chartEntry_formula",
+    "chartEntry_analytic",
+    "inversionDifferential_apply",
+    "inversion_hasFDerivAt",
+    "actual_inversion_differential",
+    "physicalPoint_regular",
+    "inversion_involutive",
+    "native_radius_return",
+    "rhoSq_native",
+    "Hhat_native",
+    "conformal_signed_metric",
+    "nativePoint_mDifferentiableAt",
+    "actual_native_conformal_metric",
+    "orientation_unit",
+    "approach_null_future",
+    "boundary_metric",
+    "boundary_raised_R",
+    "boundary_generator_future",
+    "defining_covector_nonzero",
+    "actual_R_differential",
+    "actual_defining_function_regular",
+    "futureApproach_coordinates",
+    "futureApproach_endpoint",
+    "futureApproach_physical",
+    "futureApproach_smooth",
+    "futureApproach_actual_velocity",
+    "futureApproach_future",
+    "nativeRadial_fiber",
+    "native_radial_future",
+    "actual_native_approach_future",
+    "futureApproach_native_future",
+    "R_continuous",
+    "physicalHalf_open",
+    "radialApproach_tendsto",
+    "boundary_in_closure",
+    "physical_frontier",
+    "native_radius_tendsto",
+    "native_radius_tendsto_of_R",
+    "no_finite_native_limit",
+    "no_finite_native_limit_of_R",
+    "chosenPhysicalCollar_native_return"
+  ],
+  "recorded_utc": "2026-11-10T14:10:41.508949+00:00",
+  "review": "Complementary substantive construction plus root focused adversarial inspection of new metric/orientation, null barrier, finite inner routes, all-causal endpoint estimates and boundary formulas. Accepted parent proofs/reviews carry. No repeated review or independent whole-C2 acceptance yet.",
+  "schema": "bh-actual-native-kerr-global-horizon-return-v1",
+  "scope": "Every M>0, a nonzero, a^2<M^2; same full native Attached metric/topology/orientation, signed regular r, all integer copies, both root-corner families and genuine full S2. One specified future asymptotic end and one explicitly constructed two-ended initial slice.",
+  "six_birds_return": {
+    "actual_return": "Both causal-past inclusions via full-axis barrier and finite native reachability + genuine infinity tail; D+ all-curve inclusion via optical/BV/full-angular endpoint estimates + exhaustive outside bypasses; horizons calculated independently as actual boundaries.",
+    "applicability": "Earned actual inversion derivative, whole-sphere analytic coefficients and metric identity; globally positive physical factor; same native future; clipped actual height; full-axis normal signs; compact spatial inner steering avoids ring.",
+    "diagnosis": "Radius and height alone lose end/branch information; a smooth conformal boundary and arbitrary-causal-curve endpoint estimates were absent.",
+    "forbidden_inputs_not_used": "No desired horizon/readout as supplied field, no assumed global Carter index isometry, no replacement all-ends union, no inference from geodesic completeness to all causal curves.",
+    "independent_laws": "Actual signed Kerr EF/corner metrics and future cones; conformal causal invariance; explicit null-coframe equivalence; local smooth null-covector extension/Gronwall; exterior optical and middle radial/BV causal estimates.",
+    "moves": "P1 inversion;P3 retain actual end/branch incidence and oriented transitions;P4 genuine boundary and quantitative causal endpoint control;P5 prove return to J-/D+/frontier.",
+    "target": "Exact original native Kerr event/Cauchy readouts, rather than root-level or local EF proxies."
+  },
+  "source": {
+    "path": "lean/SixBirdsBH/Singularity/C2/KerrFutureInfinity.lean",
+    "sha256": "5674210de1deac9e002154e28365e0d73c2f7c08a3c61640ebd43799ef1f78ff"
+  },
+  "source_and_axioms": {
+    "path": "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/SOURCE_AND_AXIOM_CHECK_a3.json",
+    "sha256": "e68f820eb2312cc811cc4c5b72f9e1655ccb8b3104f64638663519762ad3eb1f"
+  },
+  "source_pins": {
+    "path": "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/SOURCE_PINS.json",
+    "sha256": "1aae77b77b186ea69f1a50822f7fad6ff46ce2eaeb712ab6628f315d71842fb6"
+  },
+  "status": "kernel_checked_local_conformal_boundary_and_written_global_event_DOD_Cauchy_returns"
+}

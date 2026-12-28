@@ -1,0 +1,36 @@
+import review.work.P5_TARGETS_PRIMITIVE_CONTEXT_RETURN
+import review.work.P5_TARGETS_N4_GUARDED_CONTRACTION_v01
+
+/- Standalone owned import surface. The selected provider closure is recorded by
+   P5_TARGETS_OWNED_INTERFACE_INTEGRATION_v02/PROVIDER_SELECTION.json.
+   These queries add no theorem or finite-application credit. -/
+
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.classical_numeric_word
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.coherent_numeric_word
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.classical_same_field_word
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.coherent_same_field_word
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.classical_native_bill
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.coherent_native_bill
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.classical_Cdf_output
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.classical_CF_output
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.coherent_Qf_output
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.coherent_QF_output
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.classical_readout
+#print axioms SixBirdsBH.Certificates.NativeField.ContextReturn.classical_record
+#print axioms SixBirdsBH.Certificates.NativeField.SelectedAxis.originalLocal_inverse_sorted
+#print axioms SixBirdsBH.Certificates.NativeField.SelectedAxis.original_access_sorted_bits
+#print axioms SixBirdsBH.Certificates.NativeField.SelectedAxis.original_access_list_bits
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.C_d0_f0_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.C_d0_f1_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.C_d1_f0_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.C_d1_f1_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.CF_d0_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.CF_d1_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.Q_f0_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.Q_f1_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.ContextArrayReturn.QF_both_literals_return
+#print axioms SixBirdsBH.Certificates.NativeField.PrimitiveContext.classical_sound
+#print axioms SixBirdsBH.Certificates.NativeField.PrimitiveContext.quantum_sound
+#print axioms P5PublicN4GuardedContraction.guardedTerm_eq
+#print axioms P5PublicN4GuardedContraction.recoveredFast_eq
+#print axioms P5PublicN4GuardedContraction.fast_check_sound

@@ -1,0 +1,597 @@
+\paperpart{III}{Joint four-dimensional spacetime realization and programme scope}{Section~\ref{sec:s04} builds one separate four-dimensional spacetime joining three physical readouts, with no map claimed from the circuit. Sections~\ref{sec:s11}--\ref{sec:s14} state programme limits, related work, evidence grades and conclusions.}
+\section{The four-dimensional history}\label{sec:s04}
+
+% --- U4.1: source, status and grades; common carrier; weak equations; the joint statement. Rows: C-05, C-05a.
+The circuit of Sections~\ref{sec:s02} and~\ref{sec:s03} is finite, and the puzzle sections work on
+finite carriers and on stationary spacetimes, each result on its own carrier. A physicist may still ask whether
+physical counterparts of some of its readouts can hold together on one spacetime with one matter
+source. This section answers that question by construction.
+
+It builds one four-dimensional history (Figure~\ref{fig:history}; summarized in
+Table~\ref{tab:history-summary}) carrying three physical results jointly. During formation it develops
+closed future-trapped spheres; later, a designated freely falling observer meets scalar curvature of
+Planck size and radial tidal stretching. Yet every future-directed causal geodesic is complete, no
+event horizon is permanent, and the \defterm{Bondi mass}, the mass at a cut of future null infinity at
+fixed retarded time, falls to zero.
+
+On the same history we bound three quantum observables that probe early near-horizon correlation and
+late radiation entropy together. They are the YES probability of a completed early Bell test on the
+propagated field, the ordinary entropy of a compact radiation reader, and the two-state \defterm{Araki
+relative entropy} (algebraic quantum relative entropy) on the late exterior and outgoing algebras. Its
+matter is engineered and its late mass loss is prescribed, so the history establishes joint
+consistency on one spacetime rather than deriving how a black hole must evolve.
+
+A reader will object immediately that any metric solves Einstein's equations with
+\(T_{\mu\nu}:=G_{\mu\nu}/\kappa\). That definition supplies no action, no kinetic positivity, and no
+matter field equations; even a four-scalar action can realize any metric with chosen kinetic
+coefficients~\cite{nashed2024general}. Two further things are therefore proved here. First, the quantum
+stress is the genuinely propagated Hadamard stress rather than a fit. Second, for a suitable potential,
+the local coframe action supplying the residual has a positive kinetic matrix on a gapless cover, and
+its coframe variation cancels the known force via the Ward and Bianchi identities
+(Proposition~\ref{prop:source}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.88\linewidth]{figures/fig3_history.pdf}
+\caption{\textbf{One constructed history carries three physical results: coupled formation and
+endpoint, the propagated field with its receiver, and outgoing radiation and entropy.} Qualitative
+conformal diagram (not to scale) for one sufficiently small member of the selected family. The smooth
+incoming formation pulse (dotted band) creates an early trapped band (dark grey, bounded by the
+dash-dotted marginal surface). Spacelike sites \(A\) (inner) and \(B\) (outer) sample the field and
+send guarded classical records (dashed) to the handler (double line). Site \(A\) samples before the
+ingoing null line through the marginal anchor (diamond on the marginal surface) and sends after it.
+Site \(B\) samples before the advanced time at which \(A\)'s outgoing ray meets the reference
+infaller; this orders their advanced-time labels, not causes. The handler receives \(A\)'s record
+first and completes the early Bell event (ringed dot) before proper time \(0.21M\). Later, the
+reference infaller (solid) crosses the hatched high-curvature strip while a displaced timelike path
+(thick arrow) reaches its edge. Outgoing radiation arrows reach \(\Scri\), where prescribed late mass
+loss drives the Bondi mass to zero. Theorems~\ref{thm:history}, \ref{thm:bell} and~\ref{thm:entropy}
+state the results and grades.}
+\label{fig:history}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Summary of the three physical results carried jointly on each sufficiently small member
+(\(a_{\rm tr}\) small) of the four-dimensional history of Section~\ref{sec:s04}. All three share one
+metric, forming preparation, material complement, clocks, and engineered total source (prescribed late
+mass loss). Constants and observables (\(P_{\rm early},P_{\rm late},c_*,c_4,M_B(u_0)\)) are defined
+in Sections~\ref{sec:s04-prefix}--\ref{sec:s04-entropy}.}
+\label{tab:history-summary}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.43\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule
+Physical result & Key bounds and properties & Where & Grade \\
+\midrule
+Coupled formation and endpoint & Constrained formation, transient trapped spheres, Planck curvature \(\ell_{\rm P}^2 R=1\) with tidal stretching, future causal geodesic completeness, no permanent horizon, Bondi mass \(\to 0\) & Theorem~\ref{thm:history}, Proposition~\ref{prop:source}, Section~\ref{sec:s04-geometry} & Lean-focused, with exact code; continuum steps in supplement \\
+\rowrule
+Propagated field, early Bell event, and protected records & Completed early Bell YES strictly above \(147559/207360\) (about \(0.712\)) before \(0.21M\) (ideal prior-measurement control \(\le 1/2\)); ordered purities \(P_{\rm early}>0.669\), \(P_{\rm late}<0.466\); protected retrieval of \(A,F,D\) & Theorem~\ref{thm:bell}, Propositions~\ref{prop:priorread}--\ref{prop:prefix}, Sections~\ref{sec:s04-bell}--\ref{sec:s04-prefix} & Lean-focused, with exact code; continuum steps in supplement \\
+\rowrule
+Outgoing radiation entropy and Bondi balance & Compact-reader entropy \(\ge c_* a_{\rm tr}^{-1/1000}\) and late two-state Araki relative entropy \(\ge \tfrac12 c_4 a_{\rm tr}^{-1/1000}\) (zero on early cuts); Bondi flux integrates to \(M_B(u_0)\); 5 protocol tests kept (spectator error \(<1/1024\)) & Theorem~\ref{thm:entropy}, Section~\ref{sec:s04-entropy} & Lean-focused; continuum steps in supplement \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{One history, its source and its status}\label{sec:s04-source}
+
+The history has the construction status of a \defterm{Constructed Matched-Smooth Realization}. The name
+records how it is assembled: regional constructions agree on open overlaps, with matched metric,
+canonical data and carried sources wherever the joins use them, and the material source is glued
+smoothly across. This status does not make the apparatus coefficients, which have finite regularity,
+globally smooth.
+
+The evidence grade is separate from this construction status, and Theorems~\ref{thm:history}
+and~\ref{thm:entropy} rest on two kinds of evidence. Finite and algebraic calculations, ordinary
+differential equation estimates, and integral limits such as the final Bondi mass are checked in Lean
+or by exact code. The remaining steps are \defterm{written analysis} in the proof supplement: solving
+the four-dimensional field equations, propagating the quantum state and its renormalized stress,
+tracking the infaller to the strip, and establishing global causal structure. One joint Lean theorem
+takes a shared input set and returns conclusions for all eight items of Theorem~\ref{thm:history};
+Appendix~\ref{app:l-5} lists what it assumes and what it returns.
+
+Two terms recur. A \defterm{compact type-I reader} is a specified finite family of field modes whose
+restricted state has a density operator, so its ordinary entropy makes sense. An \defterm{Araki
+relative entropy} compares two states on one von Neumann algebra through relative modular theory, and
+needs no density operator.
+
+The construction works member by member in a family indexed by a dimensionless parameter
+\(a_{\rm tr}>0\). Each member carries a \defterm{train}, a smooth time-dependent deformation of the
+metric near the centre, whose fast time scale and shrinking support radius are powers of
+\(a_{\rm tr}\) (Section~\ref{sec:s04-entropy}). \defterm{The selected family} consists of the members with every sufficiently small admissible
+\(a_{\rm tr}\) in a common cofinal interval below a threshold, with the normalized core and baseline
+choices fixed and the exponents tied as specified. ``Sufficiently small'' always refers to
+\(a_{\rm tr}\). It does not mean a small black hole.
+
+The physical mass scale \(M\) is fixed on each member but grows along the family, as
+\begin{equation}
+\frac{M}{\ell_{\rm P}}=\sqrt{\frac{8\pi}{c_\varepsilon}}\;a_{\rm tr}^{-4/3},
+\end{equation}
+where the constant \(c_\varepsilon>0\) depends only on fixed baseline core and coupling choices,
+independent of \(a_{\rm tr}\). \(M\) is the dilation that turns the normalized metric and clock into
+physical units; in the normalized convention, before that dilation, the incoming forming increment is
+one. The records do not identify \(M\) with the Bondi mass at any particular cut. The source-cost and
+entropy conclusions below all use this same tied family.
+
+On each member, one set of data—one metric, one actual forming preparation, one material complement,
+specified clocks, and one total source—carries three physical results in section order:
+\begin{enumerate}
+\item \defterm{Coupled formation and endpoint}: formation and a future-complete continuation on one
+geometry, with the Bondi mass tending to zero under the prescribed loss
+(Section~\ref{sec:s04-geometry}).
+\item The \defterm{four-dimensional propagated-state and receiver construction}: the propagated field
+state, the receiver capturing field data for the early Bell test, ordered bare prefix purities, and
+protected records (Sections~\ref{sec:s04-bell}--\ref{sec:s04-prefix}).
+\item \defterm{Outgoing radiation and entropy}: lower bounds on radiation entropies, with Bondi
+balance (Section~\ref{sec:s04-entropy}).
+\end{enumerate}
+
+How is the total source assembled? First the metric is built region by region within the selected
+family, with the forming preparation fixed, the parameters chosen in the order of
+Appendix~\ref{app:c}, and the late mass-loss profile prescribed. Next the forming preparation is
+propagated on that metric, fixing the later \defterm{Hadamard state}—a field state whose two-point
+function has the universal local short-distance singularity used to renormalize the stress tensor—and
+its renormalized stress. The total stress driving the geometry then combines three parts:
+\begin{enumerate}[label=(\alph*),leftmargin=*,itemsep=1pt]
+\item the propagated Hadamard stress;
+\item the specified apparatus terms, \defterm{private stress} (the metric variation of the auxiliary
+finite-speed acoustic and material apparatus fields), and fixed curvature counterterms;
+\item a local covariant coframe action for four unconstrained material fields, with a proved positive
+kinetic matrix, supplying the remaining residual required by the Einstein tensor.
+\end{enumerate}
+Four-scalar metric realization with field-dependent kinetic coefficients extends a two-scalar
+spherical construction~\cite{nojiri2021searching,nashed2024general}. Applying it only to the residual
+after the known stress establishes joint consistency without claiming action uniqueness or deriving
+late mass loss dynamically.
+
+\paragraph*{Standing scope for Section~\ref{sec:s04}.}
+Every proposition and theorem below holds at Constructed Matched-Smooth Realization status on each
+sufficiently small member of the selected family (small \(a_{\rm tr}\)), with engineered total source
+and prescribed late mass loss, and with no map claimed from the five-qubit circuit.
+
+\begin{proposition}[Source and weak equations]\label{prop:source}
+\grade{Lean-focused, with exact code; continuum steps in the proof supplement}
+Under the standing Section~\ref{sec:s04} scope, after the renormalized stress of the propagated
+Hadamard state and the other specified source terms are accounted for, a local material action with
+positive kinetic form completes the source. On the constructed solution the Einstein equation holds
+pointwise for the total source, and the weak Einstein and Ward equations hold against all smooth
+compactly supported variations.
+\end{proposition}
+
+The pointwise equation
+\begin{equation}
+G_{\mu\nu}=\kappa\, T^{\rm total}_{\mu\nu},\qquad \kappa=8\pi G,
+\end{equation}
+where \(G\) is Newton's constant, holds everywhere on the solution, including across a \defterm{replay
+front}—the propagated edge of the receiver's cubic-spline memory-replay data, where installed source
+coefficients are only continuous. Globally, the divergence identity and material-label equations hold
+in the sense of distributions.
+
+The material fields label a local coframe, and no constraint is imposed on those four scalars (unlike
+the constrained perturbative ghost-removal analysis of Ref.~\cite{nashed2024general}, compared in the
+proof supplement). Varying the metric reproduces the residual, while varying the coframe fields with
+coefficients held fixed cancels the force from the known source via the Ward and Bianchi identities.
+The \defterm{carried variations} are the test-function variations propagated from the source and
+apparatus construction; the records do not classify the total source by energy conditions in general.
+
+The scalar curvature reaches the Planck scale in this history, which raises the question of what a
+semiclassical source means there. On the designated worldline on the later plateau, \(\ell_{\rm P}^2R=1\)
+for the three-part total source above (fixed renormalization prescription and counterterms). This is a
+prescribed-source realization at the level of semiclassical means; no estimate of full quantum-gravity
+corrections is claimed.
+
+\begin{definition*}[Terms of Theorem~\ref{thm:history}]
+\leavevmode
+\begin{itemize}
+\item \defterm{Constrained formation} starts from specified constraint-satisfying initial data driven
+by a matched incoming pulse. The \defterm{marginal anchor} is the prescribed early point on the
+marginal surface where the reference infaller begins its worldline and sets the handler's clock.
+\item The \defterm{receiver} is the local apparatus that captures chosen field degrees of freedom into
+material registers for storage and readout (Section~\ref{sec:s04-bell}). The \defterm{handler} is the
+infalling observer receiving classical records from the receiver's sites to complete the early Bell
+test.
+\item The \defterm{material complement} is the part of the quantum state carried outside the selected
+readout: the complementary field and the replay and spent apparatus registers, with both original
+reference factors. It is distinct from the \defterm{coframe matter} completing the Einstein equations
+(Appendix~\ref{app:c}).
+\item The \defterm{thin high-curvature strip} is the narrow radial core centred on the reference
+infaller, on which the infaller meets Planck curvature during the plateau. A \defterm{padded plateau}
+is a closed time interval strictly inside the constant part of that core's time profile, with
+clearance at both ends; its length enters the exit condition alongside the initial displacement and
+zero initial radial Fermi velocity.
+\item The \defterm{inner capture} \(A\) is the qubit that the receiver loads on the inner, trapped side from
+the field's zero- and one-occupation components; its \defterm{flag} records whether the capture succeeded.
+The \(F\) and \(D\) information is the formation and diary input, encoded in separate protected load
+channels, with the formation purifier and the diary reference carried through the comparison.
+\item The \defterm{larger normal radiation algebra} is the represented radiation algebra of the actual
+emitted ports, which contains the bounded algebra of readouts. A cut or read is \defterm{guarded} when
+it is the specified one, with the causal clearance and isolation the proof needs.
+\item \defterm{Switched propagation} is the evolution of the forming state under the actual coupled field
+and apparatus equations, through the smooth, localized intervals in which field and apparatus are coupled.
+\item The \defterm{stock comparison collar} is a shielded, settled exterior region where actual
+propagation, the static baseline reference covariance on that collar, and the compact-reader estimates
+are compared on one static operator.
+\end{itemize}
+\end{definition*}
+
+\begin{theorem}[The four-dimensional history]\label{thm:history}
+\grade{Lean-focused, with exact code; continuum steps in the proof supplement}
+Under the standing Section~\ref{sec:s04} scope, one metric, actual forming preparation, material
+complement, set of clocks, and engineered total source carry coupled formation and endpoint, the
+four-dimensional propagated-state and receiver construction, and outgoing radiation and entropy
+(joined by Theorem~\ref{thm:entropy}). On each sufficiently small member of the selected family the
+following hold simultaneously.
+\begin{enumerate}
+\item The constructed total source satisfies the pointwise Einstein and weak Einstein--Ward equations
+(Proposition~\ref{prop:source}).
+\item The geometry has constrained formation and transient trapping in the physical metric, a conformal
+rescaling of an auxiliary metric subcritical on the formation band (Section~\ref{sec:s04-geometry}).
+\item The geometry has a Planck-curvature and tidal event. From the specified outward-displaced data at
+zero initial radial Fermi velocity, a radial timelike geodesic reaches the outer edge of the thin
+high-curvature strip, provided the padded plateau is long enough for those data.
+\item No event horizon is permanent, the history is future causally geodesically complete, and under
+prescribed late mass loss the Bondi mass tends to zero.
+\item On the designated preparation, counting every trial, the completed early Bell test returns YES
+with probability strictly above \(147559/207360\) (about \(0.712\)) before \(0.21M\) of the handler's
+proper time has passed since the prescribed initial mark (Theorem~\ref{thm:bell}).
+\item The ordered bare prefix purities satisfy that \(P_{\rm early}\) exceeds \(17341187/25920000\)
+(about \(0.669\)), above \(2/3\), and \(P_{\rm late}\) lies below \(12073037/25920000\)
+(about \(0.466\)), below \(15/32\) (Proposition~\ref{prop:prefix}).
+\item Protected records survive: the apparatus keeps inner capture \(A\) with its flag, and \(F\) and
+\(D\), on protected paths. Specified finite records and quantum outputs are readable on guarded cuts
+within a larger normal radiation algebra, carrying both references and the actual forming state's
+switched propagation across every angular mode.
+\item On the stock comparison collar, the radial Ricci curvature is positive.
+\end{enumerate}
+Finite and algebraic calculations, ODE estimates, and integral limits are checked in Lean or exact
+code; continuum steps (including the smooth continuation of item 4) are written analysis in the
+proof supplement. This grade concerns this constructed source and stated observables, not a general
+source.
+\end{theorem}
+
+The three results hold on one metric and one field state, with one source satisfying the field
+equations; they are not three constructions placed side by side. The theorem does not say that Hawking
+backreaction drives the mass loss, and it does not settle the singularity problem in general. Nor is
+the history merely a classical metric: the propagated Hadamard stress is part of the source, and
+item~6 compares the bare prefix purities \(P_{\rm early}=\operatorname{tr}(\rho_{\rm early}^2)>0.669\)
+and \(P_{\rm late}=\operatorname{tr}(\rho_{\rm late}^2)<0.466\) (Section~\ref{sec:s04-prefix}).
+Item~7 is stronger than keeping only finite readout densities, without asserting invariance for the
+whole field algebra.
+
+The stock comparison collar of item~8 carries the retarded metric and radial Ricci identity
+\begin{equation}
+g=-N^2C\,du^2-2N\,du\,dr+r^2d\omega^2,\qquad
+\operatorname{Ric}_{rr}=\frac{2N_r}{rN},
+\end{equation}
+with retarded time \(u\), areal radius \(r\), lapse \(N>0\), unit two-sphere metric \(d\omega^2\),
+\(C=1-2\mu/r\) for mass function \(\mu\), and \(N_r=\partial_r N|_u\). On it \(\operatorname{Ric}_{rr}>0\)
+at the chosen large radius: the joint proof derives the positive leading term and bounds the
+remainder, and exact code checks the Ricci identity and sign dominance. Item~8 replaces an older
+identification of this collar with vacuum Schwarzschild, and gives no sign for null convergence on the
+trapped band.
+
+Exact code checks the rational bounds of Sections~\ref{sec:s04-bell} and~\ref{sec:s04-prefix} and
+the geometric and source identities listed in Appendix~\ref{app:c}. The same appendix follows the
+common preparation, references and material complement through the construction. The Lean modules
+and the exact code are in the public repository, and the written continuum proofs are in the proof
+supplement (Section~\ref{sec:s13}).
+
+% --- U4.2: the geometry clauses of Theorem thm:history; the Penrose comparison (M1); prior art. Rows: --.
+\subsection{Formation, trapping, high curvature and completeness}\label{sec:s04-geometry}
+
+This subsection explains items 2--4 of Theorem~\ref{thm:history}: the physical metric forms a
+transiently trapped region, passes through a Planck-curvature and tidal event, and continues to a
+future causally geodesically complete history (Figure~\ref{fig:history}).
+
+The trapping comes from a nonminimal coupling. In the formation region, the physical metric \(g_J\)
+(the \defterm{Jordan frame}, in which trapping, proper time, and completeness are stated) is related
+to the auxiliary Einstein-frame metric \(g_E\) by
+\begin{equation}
+g_J=\Omega^{-1}g_E,\qquad
+\Omega=1-\frac{\kappa\chi^2}{6},\qquad
+r=\frac{r_E}{\sqrt{\Omega}}.
+\end{equation}
+Here \(\chi\) is the mean of a scalar field coupled nonminimally to curvature, with its matched
+current and source action. The auxiliary metric is a sourced spherical metric with prescribed mass and
+lapse, including a matched ingoing dust term and a positive residual budget:
+\begin{equation}
+g_E=-N_E^2C_E\,dv^2+2N_E\,dv\,dr_E+r_E^2d\omega^2.
+\end{equation}
+Its coordinates are advanced null coordinate \(v\) and auxiliary areal radius \(r_E\), with lapse
+factor \(N_E>0\) and \(C_E=1-2\mu_E/r_E\) for the prescribed mass function \(\mu_E\).
+
+On the band used it is subcritical: its outgoing
+radial equation is \(dr_E/dv=N_EC_E/2\) with \(C_E>0\), so its outward null expansion stays positive. The
+time-dependent factor \(\Omega\) changes the physical areal radius enough that the outward expansion of
+\(g_J\) changes sign across the marginal surface, while the inward expansion stays negative. The
+global field equations are those of Proposition~\ref{prop:source}, for the physical metric and the
+total source; the auxiliary metric obeys no separate vacuum equation.
+
+Formation starts from the specified constraint-satisfying data and is driven by the matched incoming
+pulse. The strict signs of trapping and sampling are established on the \defterm{early plateau}. There
+\(g_J\) has closed future-trapped spheres, on whose trapped side both future null expansions are
+negative. The trapping does not last. After the train has exited, a marked high-curvature strip sits
+in the settled core near the centre, apart from the early trapped band. On the \defterm{later plateau}, the \defterm{shell profile}—the smooth radial--time profile installing
+the central Planck-curvature strip, distinct from Section~\ref{sec:s08-shells}'s stationary shells—is
+fully on. There the \defterm{reference infaller}, the designated freely falling observer, meets scalar
+curvature equal to one in Planck units and radial tidal stretching.
+
+Reaching the outer edge of the strip is a conditional result. Start a radial geodesic just outside the
+reference infaller, at rest in the radial Fermi coordinate built on its worldline. The required stretch
+of Fermi time must fit strictly inside the plateau, with room on both sides; that room is the
+\defterm{padding}. When it fits, the geodesic reaches the outer edge of the strip in finite proper time.
+
+The history is future causally geodesically complete and has no permanent event horizon. Every
+future-directed causal geodesic reaches infinite affine parameter, including those that cross the
+trapped band or the strip. The Bondi mass falls to zero under the prescribed mass loss, which does not
+come from Hawking backreaction. \defterm{Bondi balance} matches that loss to the outgoing flux;
+Section~\ref{sec:s04-entropy} establishes it on this history.
+
+How can a history with closed trapped spheres be future complete? Penrose's
+theorem~\cite{penrose1965gravitational}, in the forms given by Senovilla and
+Garfinkle~\cite{senovilla2015penrose} and by Landsman~\cite{landsman2022penroses}, needs three
+hypotheses on one metric: a noncompact Cauchy hypersurface, a closed future-trapped surface, and null
+convergence. Together they force future null geodesic incompleteness, and transience does not evade the
+theorem because the trapped surface need not persist.
+
+Here the relevant metric is the physical one \(g_J\) (on the formation band, \(g_E\) is subcritical).
+In \(g_J\), closed trapped spheres and future completeness are proved together—Lean checks the trapped
+band and outgoing escape, and the supplement supplies the continuum steps. Lean then verifies the
+logical consequence taking Penrose's theorem as input: a noncompact Cauchy hypersurface, null
+convergence, or both must fail for \(g_J\), so the history is no counterexample to Penrose.
+
+Our records do not say which hypothesis fails. Since the Einstein equation holds pointwise, its null
+contraction turns null convergence into the null energy condition for the total source, and the
+records do not settle that condition globally. The positive radial Ricci curvature of item 8 holds only
+on the stock collar. Nor do the records certify a global noncompact Cauchy hypersurface for the final
+physical history. The horizon corollary in Landsman's account rests on the same hypotheses and meets
+the same open point.
+
+Horizonless models of formation and evaporation are known. Hayward and Frolov construct regular
+ones~\cite{hayward2006formation,frolov2014information}, and Bardeen proposes a related
+scenario~\cite{bardeen2014black}. Bambi, Modesto, Porey and Rachwa{\l} prove geodesic completeness for
+their static Weyl-rescaled metrics and separately sketch a finite-lifetime trapping scenario for
+collapse and evaporation~\cite{bambi2017black}. A regular core is not enough for completeness: Zhou
+and Modesto show that the analytically extended Hayward metric they study is geodesically
+incomplete~\cite{zhou2023geodesic}. Carballo-Rubio, Di Filippo, Liberati and Visser classify the
+possible geodesically complete spherically symmetric geometries, among them configurations with an
+evanescent trapping horizon~\cite{carballorubio2020geodesically}. Our literature search
+(Section~\ref{sec:s12}) found no result that joins the stated geometry, source and readouts on one
+history.
+
+% --- U4.3: the completed early Bell event and, separately, the ideal prior-measurement control. Rows: C-05b, C-05c.
+\subsection{The completed early Bell event and the ideal prior-measurement control}\label{sec:s04-bell}
+
+Two Bell results on the same prepared data appear here, and they must be kept apart. One is an
+implemented test, completed in full, whose YES probability exceeds \(7/10\) when every trial is
+counted. The other is an ideal control: after a prior read, YES is at most \(1/2\). In this subsection
+\(A\) and \(B\) name the two sampling sites and their capture qubits.
+
+The test asks for Bell correlation between two capture qubits, filled by sampling the propagated field
+early on opposite sides of the marginal surface. Site \(A\) samples on the inner, trapped side and site
+\(B\) on the outer, untrapped side, over spacelike separated supports. At each site a receiver filter
+moves the zero- and one-occupation parts of the field coherently into the capture qubit and flags
+success or failure. Two local parity routines, for \(ZZ\) and for \(XX\), each use one of two
+predeployed Bell-ancilla pairs.
+
+Only classical records leave the sites, later, in dispatches separate from the sampling supports.
+They go to the handler, the infalling observer whose clock is set by
+the prescribed early marginal-sphere event on the reference worldline. The record from \(B\) travels
+along a guarded ingoing route. The record from \(A\) is a padded outgoing timelike dispatch to the
+handler, with specified windows for dispatch and receipt. The result concerns that dispatch and the
+central receipt; the records establish no crossing of the trapped boundary on that route.
+
+After its dispatch, the capture \(B\) and its flag
+stay at the \defterm{exterior hold face}, an occupied end face on the outer side, spacelike to the
+handler's receipt; that face plays no part in the receipt. The handler records YES when both flags
+show success and the four parity bits combine to \(00\). On the branch where both filters succeed, the
+ideal effect of this procedure is the \(\Phi^+\) projection on the captured qubits. We call the whole
+procedure \defterm{the completed early Bell event}.
+
+\begin{theorem}[The completed early Bell event]\label{thm:bell}
+\grade{Lean-focused, with exact code; continuum steps in the proof supplement}
+Under the standing Section~\ref{sec:s04} scope, take the designated preparation on any sufficiently
+small member of the selected family. Before \(0.21M\) of the handler's proper time has passed since
+the initial mark, the completed early Bell event records YES with probability above
+\(147559/207360>7/10\). Here \(M\) is the member's mass scale, which turns the normalized early clock
+into proper time in geometric units. The probability counts every trial, failed filters included, and
+is for the complete actual instrument above, implementation error included.
+\end{theorem}
+
+Over all trials, then, and with its implementation error counted, the completed test says YES more
+than seven times in ten before the deadline; the bound \(147559/207360\) is about \(0.712\). A trial in which a filter fails is not a YES, so the bound
+is not conditioned on successful capture. Exact code checks the rational bound.
+
+A reader who knows that a \(\Phi^+\) fidelity above \(1/2\) witnesses entanglement will read
+\(7/10\) against \(1/2\) as an entanglement witness. It is not one. The witness applies to the fidelity
+of a state with the ideal projection. Our bound is for the YES event of the implemented instrument of
+flags and parities, which is not that projection; the projection describes only the ideal effect on the
+successful branch. So no separability, CHSH or device-independent conclusion follows.
+
+\begin{proposition}[The ideal prior-measurement control]\label{prop:priorread}
+\grade{Lean-focused, with exact code}
+On the same prepared data, place an ideal registered \(Z\) measurement on the outer qubit before the
+same ideal filtered Bell effect. Then YES has probability at most \(1/2\).
+\end{proposition}
+
+The \defterm{ideal prior-measurement control} asks whether a high YES rate survives if the capture
+qubit held at site \(B\) is first read in the \(Z\) basis and registered. For the ideal filtered test
+it does not. In each registered branch the outer qubit is in the recorded \(Z\) eigenstate and is
+uncorrelated with the inner qubit, and such a product overlaps the ideal Bell effect by at most
+\(1/2\), as does the weighted sum over branches.
+
+The two numbers answer different questions. The bound above \(7/10\) is for the completed implemented
+test with no prior read, counting every trial and including the implementation allowance. The cap of
+\(1/2\) is for an ideal registered \(Z\) read followed by the ideal filtered Bell effect. A physical
+serial comparison adds the errors of the prior read and of the Bell test, each in complete-instrument
+half trace distance, to the ideal ceiling (Appendix~\ref{app:c}). The number \(7/10\) is the same benchmark as the
+circuit's Bell premise, used for comparison only; no identification carries the closure theorem to
+this event.
+
+% --- U4.4: ordered bare prefix purities, the paired-cut consequence and protected retrieval. Rows: C-05d.
+\subsection{Ordered prefix purities and protected retrieval}\label{sec:s04-prefix}
+
+Two further comparisons verify that the early Bell event occurs strictly before late mixing sets in
+and that designated inputs remain retrievable. One orders the purities of an early and a later
+radiation prefix, placing the paired cut carrying the early receipt before the first maximum of the
+floored bare Rényi-2 entropy on those cuts. The other certifies retrieval of designated systems along
+protected paths.
+
+The systems involved are the protocol's formation and diary systems \(F\) and \(D\). Physically each
+is a one-excitation two-rail packet of the field, on designated species, transferred through the
+protected apparatus. For this comparison \(F\) is prepared pure and \(D\) is Bell-paired with its
+untouched reference. A \defterm{paired cut} is a bent spacelike cut that joins the handler's central
+receipt to the exterior hold face.
+
+The early bare readout uses the exterior face of the paired early cut, and
+\(P_{\rm early}=\operatorname{tr}(\rho_{\rm early}^2)\) is the purity of the bare radiation prefix
+there; the receipt sits on the central part of the same cut. \(P_{\rm late}=\operatorname{tr}(\rho_{\rm late}^2)\) is the purity at the later bare cut fixed by the
+\defterm{retimed release of \(D\)}. This release emits the protected diary output on the
+\defterm{collector schedule} (the timed post-replay sequence of late apparatus release marks), after
+the \defterm{\(F\) mark} (the release mark of formation system \(F\)). These two are the \defterm{ordered bare prefix purities}. The
+\defterm{floored entropy} is \(\lfloor-\log_2\operatorname{tr}(\rho_{\rm bare}^2)\rfloor\) (in bits)
+on the specified bare radiation register. \defterm{Protected retrieval} means that the inner capture
+\(A\) with its flag, and \(F\) and \(D\), can still be retrieved along the specified protected storage
+and release paths, with their original references and complementary systems kept in the comparison.
+
+\begin{proposition}[Ordered prefixes and protected retrieval]\label{prop:prefix}
+\grade{Lean-focused, with exact code on the two margins; continuum steps in the proof supplement}
+Under the standing Section~\ref{sec:s04} scope, take any sufficiently small member of the selected
+family.
+\begin{enumerate}
+\item The early bare radiation prefix is purer than the later one: \(P_{\rm early}\) exceeds
+\(17341187/25920000\) (about \(0.669\)), above \(2/3\), and \(P_{\rm late}\) lies below
+\(12073037/25920000\) (about \(0.466\)), below \(15/32\). The paired early cut containing the receipt
+comes before the first maximum of the floored entropy on those cuts.
+\item The inner capture \(A\) with its flag, and \(F\) and \(D\), can be retrieved with their records
+along the specified protected storage and release paths, with the original references and
+complementary systems kept in the comparison.
+\end{enumerate}
+\end{proposition}
+
+The early radiation is purer than the later radiation by clean numerical margins:
+\begin{equation}
+P_{\rm early}\ >\ \frac{17341187}{25920000}\ \approx\ 0.669\ >\ \frac23,
+\qquad
+P_{\rm late}\ <\ \frac{12073037}{25920000}\ \approx\ 0.466\ <\ \frac{15}{32}.
+\end{equation}
+The floored entropy is zero on the designated early bare prefixes and at least one at the release of
+\(D\). So the paired cut whose central part carries the receipt lies before the first maximum of that floored
+entropy, and on the exterior face of that same cut the bare radiation prefix has purity above \(2/3\).
+The ordering concerns these designated cuts and this floored readout, not the unrestricted entropy of
+the radiation. Exact code checks both margins. Neither whole-exterior ordinary
+Page turnover nor terminal purity is part of this comparison.
+
+The guarded bare and inserted prefixes, without or with the declared intervention, keep the specified
+records inside the larger normal radiation algebra. Retrieval is stated with the original references
+and complementary systems still in the comparison; nothing is discarded to make it work. The history
+that carries the Bell event and the ordered purities is the same one on which these systems remain
+retrievable.
+
+% --- U4.5: compact reader, two-state Araki bound, normal onto map, Bondi balance, L3; bridge. Rows: C-06.
+\subsection{Radiation entropy bounds and Bondi balance}\label{sec:s04-entropy}
+
+The same future carries two lower bounds of different kinds: one on ordinary entropy for the compact
+reader, and one on a relative entropy between two states on the whole late exterior and outgoing
+algebras. We write \(\rho_{\rm rd}\) for the reader's density operator, \(S_{\mathrm{vN},\mathrm{rd}}\)
+for its von Neumann entropy and \(S_{2,\mathrm{rd}}\) for its Rényi-2 entropy, both in natural
+logarithms, unlike the floored bare entropy of Section~\ref{sec:s04-prefix}, which is in bits. A
+normal map is one that is ultraweakly continuous. The positive constants \(c_*,c_4\) depend only on
+the fixed baseline core, profile, and mode-packet choices, independent of \(a_{\rm tr}\). The train's
+normalized fast scale is \(\delta_{\rm tr}=a_{\rm tr}^{\beta_{\rm tr}}\), and its support radius in
+the normalized chart near the axis is \(r_0=a_{\rm tr}^{\gamma_{\rm tr}}\).
+
+Item~1 of the next theorem uses the \defterm{field-off cut}, the Cauchy surface after the last
+operation that acts on the field. Its data, the scalar configuration and its Cauchy momentum, fix
+the field's later free propagation, and the retained material state and its correlations are still
+present on it.
+
+Item~5 verifies that adding the engineered train generates unbounded late radiation entropy without
+disturbing five operational tests of the original six-clock protocol (at its own clock marks, distinct
+from the five-qubit circuit's clocks). After clock~0, where nothing has been emitted, this bounded
+six-wire realization of Section~\ref{sec:s06} releases one system per clock: outer capture \(B\), its
+success flag, formation system \(F\), diary \(D\), inner capture \(A\), and its flag.
+
+The \defterm{protected reader} is the subsystem of actual emitted ports at each protocol cut, enlarged
+by prescribed distant spectator modes (distinct from the compact reader). The \defterm{spectator
+allowance} bounds the comparison error from those modes via their occupation bound. The five tests are
+these:
+\begin{itemize}
+\item the empty-or-ready entropy at clock~0, where the emitted native factor is empty and only the
+ready spectators contribute;
+\item the two bare prefix purities;
+\item the jump in entropy after an \(X_B\) insertion at clock~2;
+\item a GHZ witness after \({\rm CX}_{BF}\) at clock~3;
+\item the separation of the bare and \(X_D\)-inserted terminal Bell overlaps at clock~6.
+\end{itemize}
+Here \(B\) is the outer capture qubit of Section~\ref{sec:s04-bell}, and \(F\) and \(D\) are as in
+Section~\ref{sec:s04-prefix}.
+
+\begin{theorem}[Radiation entropy bounds]\label{thm:entropy}
+\grade{Lean-focused; continuum steps in the proof supplement}
+Under the standing Section~\ref{sec:s04} scope, take any sufficiently small member of the selected
+family.
+\begin{enumerate}
+\item The physical wave map is a symplectic isomorphism from outgoing field data at future null
+infinity \(\Scri\) onto the data on the field-off cut. The normal \(*\)-isomorphism it induces
+identifies the represented field algebras and carries the specified state comparison to \(\Scri\).
+\item The compact type-I reader has ordinary von Neumann entropy
+\begin{equation}
+S_{\mathrm{vN},\mathrm{rd}}(\rho_{\rm rd})\ \ge\ S_{2,\mathrm{rd}}(\rho_{\rm rd})\ \ge\ c_*\,a_{\rm tr}^{4\gamma_{\rm tr}-\beta_{\rm tr}}.
+\end{equation}
+\item Compare the specified unconditioned train state with its matched comparison state without the
+train. On each designated late exterior algebra and on the outgoing algebra, their Araki relative
+entropy is at least \(\tfrac12 c_4a_{\rm tr}^{4\gamma_{\rm tr}-\beta_{\rm tr}}\). On the designated
+completed early exterior cuts it is exactly zero.
+\item With the tied choice \(4\gamma_{\rm tr}-\beta_{\rm tr}=-1/1000\) inside the admissible window
+\(\gamma_{\rm tr}<\beta_{\rm tr}/4\), both lower bounds grow without limit along the family.
+\item On the original bounded protocols and cuts, the train state and its matched comparison give the
+same joint classical records and quantum output blocks on the protected reader, both references
+included. With the specified spectator allowance below \(1/1024\), the history keeps the five
+protocol tests.
+\end{enumerate}
+\end{theorem}
+
+The result on the large algebras is a lower bound on relative entropy; as \(a_{\rm tr}\to0\), both
+lower bounds grow like \(a_{\rm tr}^{-1/1000}\) without limit, though very slowly. They bound
+different things. The first is ordinary entropy on the compact reader. The second says that the two
+states agree on the completed early exterior cuts, yet their relative entropy on the late exterior and
+outgoing algebras has a lower bound that grows along the family. This is growth along the family, not
+a statement about monotonicity in retarded time or about the optimal error of discriminating the
+states.
+
+With \(4\gamma_{\rm tr}-\beta_{\rm tr}>0\) the bounds would tend to
+zero; that lies outside the window \(\gamma_{\rm tr}<\beta_{\rm tr}/4\) that the construction requires. The value \(-1/1000\)
+is one choice inside the window, compatible with the separately required positive source-cost exponent \(659/300\), and has no special
+significance. That exponent is the power of \(a_{\rm tr}\) in the upper bound on the \(\kappa\)-scaled
+(Einstein-equation) source estimates needed to fit the train into the coframe construction.
+
+Neither bound concerns the ordinary entropy of
+the whole outgoing algebra. Whole-exterior ordinary Page turnover and terminal purity are not
+established here.
+
+On the late outgoing part of the history, the total sourced outgoing flux is \(-M_B'(u)\), where
+\(M_B(u)\) is the Bondi mass at retarded time \(u\). This flux is positive and integrable, and for a cut \(u_0\) in the late regime
+\begin{equation}
+\int_{u_0}^{\infty}\bigl[-M_B'(u)\bigr]\,du=M_B(u_0).
+\end{equation}
+The Bondi mass tends to
+zero under the prescribed loss. The entropy bounds come from the radiation proof, which estimates the
+covariance and occupation of selected outgoing wave packets produced by the engineered variation of
+the metric. Bounding the total Bondi flux gives no Hawking spectrum for the outgoing field.
+
+D'Angelo assigns an entropy to spherically symmetric dynamical black holes through the relative
+entropy between coherent states of a scalar quantum field~\cite{dangelo2021entropy}; we use tools of
+that kind as ingredients. Bianchi, De Lorenzo and Smerlak compute a vacuum-subtracted radiation entropy
+curve in an s-wave conformal reduction~\cite{bianchi2015entanglement}. Bousso bounds vacuum-subtracted
+entropy at future null infinity from above, by weighted outgoing flux or modular
+energy~\cite{bousso2016asymptotic}. The results compared here are his integrated asymptotic generalized second law and a
+finite-interval quantum Bousso bound. His asymptotic quantum null energy condition is a separate bound, on a second derivative of
+entropy. Our bounds are lower bounds, on compact-reader density entropy and
+on two-state Araki relative entropy, and we have not identified the total Bondi loss with Bousso's
+region-weighted modular-energy observable.
+
+\paragraph*{Where this section leads.}
+Section~\ref{sec:s11} gathers the five kinds of readout carried by this history beside what lies
+outside its scope, states the limits shared with the six puzzle sections, and lists the four open
+problems.

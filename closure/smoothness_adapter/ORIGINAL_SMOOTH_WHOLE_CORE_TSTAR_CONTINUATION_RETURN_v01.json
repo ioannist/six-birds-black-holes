@@ -1,0 +1,121 @@
+{
+  "schema": "bh-original-smooth-whole-core-tstar-continuation-return-v1",
+  "id": "ORIGINAL_SMOOTH_WHOLE_CORE_TSTAR_CONTINUATION",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_ORIGINAL_PHYSICAL_SMOOTH_REGULATED_RADIAL_PER_STATE_H4_H3_WHOLE_CORE_CONTINUATION_GRADE",
+  "accepted_utc": "2026-11-15T08:19:42.710381+00:00",
+  "parent_obligation": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_full_obligation_complete": false,
+  "statement": "For the same admitted physically prepared original finite smooth family, every original admitted input/context and all sufficiently small eta at fixed actual total gamma>0, the actual constrained radial solution has a finite fixed-eta bound sup_Dstar |rho_v| and continues in the original H4/H3 carrier to the closed original Tstar=S+2.045M cut on all of Dstar, including the reflected/forming region and regular axis. Every constant is supplied by known actual source/outer/prefront data and exact radial functions; no future B, lower lapse, radius/mass cap or high norm is a hypothesis.",
+  "quantifiers": {
+    "family": "Original physically prepared finite smooth source/resource implementation, with forming pulse and physical gains/resources fixed before eta and the unknown input.",
+    "input": "Every admitted original finite context and unknown DF/Ref/ORIGINAL_E_F input. The proof may select an auxiliary source-only coordinate for each actual source; it constructs no new physical operation or source-dependent hardware.",
+    "eta": "All sufficiently small positive original eta at fixed actual total gamma>0. Bounds are finite at fixed eta and may diverge as eta tends to zero; no uniform derivative estimate is required or claimed.",
+    "normalization": "M=1 in the analytic proof; original physical-affine time and label separations scale by M."
+  },
+  "actual_domain": {
+    "Dstar": "{pdag<=p<=v, S<=v, p+v<=2Tstar}",
+    "pdag": "Original native p_R(S+.29M)<S, not a replacement boundary.",
+    "known_outer_edge": "p=p0 with pb=S-3.90M<p0<pdag and p0<S, inside the accepted fixed positive-radius Goursat hull. Its entire needed v span is already attained.",
+    "inflow": "Actual v=S prefront, actual p=pdag trace and retained causal past, and attained regular reflecting axis; no datum on the missing final cut.",
+    "new_cut": "Entire previously missing Gstar={T=Tstar,pdag<p<=Tstar}, plus its pdag endpoint and original Dstar past.",
+    "combined_existing_cut": "Together with accepted unreflected band pb<=p<=pdag, every point of T=Tstar with pb<=p<=Tstar is now constructed. Previously known outside geometry is unchanged.",
+    "future_axis_exclusion": "Points with v>Tstar use N transport from actual fixed-p entries and integration only to the known outer edge; no future axis at v is supplied."
+  },
+  "independent_law_and_return": {
+    "strict_chart": "Actual full-optical corrected negative p-flux and complete-source positive Dirichlet eigenfunction supply a strictly increasing source-only null map, tbar>=0, and chibar_pbar<0 across radius folds.",
+    "positive_energy": "W=a k^2 J^2, E_rho=(Omega_q-w)^2/alpha+tbar(p)p_q^2>=0, N_flux=2chi_v-W obey N_q=-W E_rho.",
+    "whole_domain_sign": "D N_flux=(N_flux^2-d^2 P^2)/(2alpha)-2tbar(v). Zero physical axis mass gives N_axis=0; actual prefront and axis entries preserve N_flux<=0 throughout the whole target. Known Nout bounds both N and finite-segment energy.",
+    "occupation": "F(r)=integral_0^r Jk^2(w_prime/w)^2 is nonnegative and globally bounded; integration by parts with a_q>=0 and a<=A plus the same energy gives I<=2AF_*+alpha K_*E_*. This pays arbitrary radius folds without a future radius or velocity bound.",
+    "direct_B": "Integrate (dP)_q=-w W E_rho-aC beta(w_prime/w)delta from actual outer data. The exact pointwise identity 2alpha barB=N_flux-JP bounds barB; B_original=barB/u(v)^2-u_prime(v)/u(v) has finite known-source conversion constants.",
+    "continuation": "Compose with v02 one-B return. It derives original lapse/velocity/radius/mass/regular mass and first-derivative bounds, H4/H3 energy, positivity and strict restart margins; none is used in the B proof."
+  },
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/generalized_dilaton_actual_core_return_20261115/GeneralizedDilatonPositiveEnergyActualBReturn_v01.md",
+    "sha256": "4c920f1b874f4b9fcee8d1ae56e2ce47e26555d1383d802740a5a66b8dd80958"
+  },
+  "construction_result": {
+    "path": "review/work/P9_SMOOTHNESS/generalized_dilaton_actual_core_return_20261115/RESULT.md",
+    "sha256": "f511f4a11195b2a0c4c11658cda7d60233b748921d52a09157c7e359cf15e6d0"
+  },
+  "exact_identity_checks": {
+    "script": {
+      "path": "review/work/P9_SMOOTHNESS/generalized_dilaton_actual_core_return_20261115/check_exact_identities.py",
+      "sha256": "9adcd05acdc6e6cd03acdc3acef08ddb733844c3d62d0de0a727290f67edc1b0"
+    },
+    "receipt": {
+      "path": "review/work/P9_SMOOTHNESS/generalized_dilaton_actual_core_return_20261115/ExactIdentityChecks_v01.json",
+      "sha256": "1cd598520e2f21d16a620c30f994cfe05df966d8ac3bc3ba365657c6551c348b"
+    },
+    "count": 12,
+    "scope": "Exact new identities only; source/domain/axis/continuation applicability independently reviewed."
+  },
+  "optical_and_gauge_applicability": {
+    "constructor": {
+      "path": "review/work/P9_SMOOTHNESS/actual_core_clock_sensitive_optical_return_20261115/ClockSensitiveOpticalNullFluxReturnStop_v01.md",
+      "sha256": "b6c55f1a5c89f3b1274d4a0f529d1be6973fb806548a8b23cc1b134d7dbcdf49"
+    },
+    "root_normalization_and_gauge": {
+      "path": "review/work/P9_SMOOTHNESS/actual_core_clock_sensitive_optical_return_20261115/RootActualFluxAndSourceGaugeReturn_v01.md",
+      "sha256": "4e63b036270e9ee500187dff659cc266c6e017ba154017faebc9b02b37df7163"
+    },
+    "root_exact_checks": {
+      "path": "review/work/P9_SMOOTHNESS/actual_core_clock_sensitive_optical_return_20261115/ROOT_FLUX_NORMALIZATION_CHECKS.json",
+      "sha256": "87312ac8e7c3cd5381d15ddc699c460a26bbaa77a40798285ad098b9246aa796"
+    }
+  },
+  "original_continuation_composition": {
+    "path": "review/work/P9_SMOOTHNESS/smooth_forming_nonlinear_law_20261114/BoundedOriginalRhoVWholeCoreReturn_v02.md",
+    "sha256": "dba0f797a034512106802751eb9a82afc119132673bc52bf85d42de999c9520d"
+  },
+  "independent_acceptance": {
+    "verdict": "ACCEPT; no blocking mathematical defect or additional future premise.",
+    "review": {
+      "path": "review/P9_ACTUAL_CORE_POSITIVE_ENERGY_CONTINUATION_REVIEW_20261115_v01.md",
+      "sha256": "f588fe57ab68eddb99a67908a2aa4b1b8822802819295a0f57bdb6c82a0a9c6a"
+    },
+    "reviewer": "/root/actual_core_positive_energy_acceptance_20261115",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "scope": "New B proof, new optical/gauge applicability, and its v02 H4/H3 continuation return. Unchanged accepted source/band reviews reused."
+  },
+  "accepted_dependencies_reused": [
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_ACTUAL_COMPLETE_CORE_SOURCE_SHADOW_RETURN_v01.json",
+      "sha256": "915f83f029b2510f2c4345f7ff85a653f9fe4c8b5a0a1f80f2169beecdc307a2"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_TSTAR_UNREFLECTED_BAND_GEOMETRY_RETURN_v01.json",
+      "sha256": "019a8bda7e4ba29077b1cbee7b6bc777b1c962dd0d428d9eea4f7875f9405ed4"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_SMOOTH_PHYSICAL_R2_APPLICATION_RETURN_v01.json",
+      "sha256": "b34f45f6de29048145beaaa6d5f2f91cd482775e5636c4da967e74d891b2e605"
+    },
+    {
+      "path": "closure/smoothness_adapter/PHYSICAL_FINITE_PREPARATION_AND_EVENT_APPLICATION_RETURN_v01.json",
+      "sha256": "455d66360baa3d220caf9b03590a0ac430f816b9f0a63b37e177a3f4b5123f48"
+    }
+  ],
+  "before": "The actual complete source and original outer/unreflected band reached Tstar, but the original central/reflected/axis cut was missing. v02 reduced it to an unproved actual B bound.",
+  "after": "The actual B bound is derived. The SAME original constrained radial development reaches the whole missing central/reflected/axis cut at Tstar with its original clocks and H4/H3 continuation norms.",
+  "classification": "DIRECT_ORIGINAL_WHOLE_CORE_CONTINUATION_CHILD_COMPLETION",
+  "not_claimed": [
+    "Full evaporation or inextendible global endpoint",
+    "Actual later A/flagA/F/D worldtube/ray-map/observer availability without its matching argument",
+    "Whole-field radiation entropy or native-port identification",
+    "Four-dimensional state/transverse or Einstein recognition",
+    "Microscopic long deployment or holding repair",
+    "Positive external C4",
+    "New Lean PDE mechanization or numerical trajectory",
+    "Externally verified novelty"
+  ],
+  "new_original85_rows": 0,
+  "new_full_retained_duties": 0,
+  "new_accepted_physical_children": 1,
+  "new_Lean_exports": 0,
+  "new_independent_acceptance_reviews": 1,
+  "accepted_parent_reviews_repeated": 0,
+  "new_Fable_calls": 0,
+  "next_action": "The original fixed-eta B and whole-core Tstar continuation are ACCEPTED; do not rebuild or review them again. Use this completed central/reflected/axis return in the original named late A/flagA/F/D, ray/proper-clock, observer and global formation/evaporation consumers. Inspect their exact original event/source footprints and select one dependency-ready finite application before constructing; do not invent arbitrary-duration prefix or helper ladders. Full global/endpoint, whole-radiation and native4D recognition remain unpaid; positive externalC4 remains external. Accepted core/source/band reviews carry. No paper writing or Fable without a genuinely new user grant for a new justified blocker."
+}

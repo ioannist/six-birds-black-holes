@@ -1,0 +1,3165 @@
+{
+  "packets": [
+    {
+      "generators": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "id": "identity_classical@0",
+      "input": {
+        "claimed": 0,
+        "gates": [],
+        "radiation_mask": 0,
+        "rows": [
+          4,
+          8
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "clock": 0,
+        "index": 0,
+        "kind": "trajectory"
+      },
+      "total_wires": 2
+    },
+    {
+      "generators": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "id": "identity_classical@1",
+      "input": {
+        "claimed": 0,
+        "gates": [],
+        "radiation_mask": 1,
+        "rows": [
+          0,
+          8
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "clock": 1,
+        "index": 0,
+        "kind": "trajectory"
+      },
+      "total_wires": 2
+    },
+    {
+      "generators": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "id": "identity_classical@2",
+      "input": {
+        "claimed": 0,
+        "gates": [],
+        "radiation_mask": 3,
+        "rows": [
+          0,
+          0
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "clock": 2,
+        "index": 0,
+        "kind": "trajectory"
+      },
+      "total_wires": 2
+    },
+    {
+      "generators": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "id": "bell_classical@0",
+      "input": {
+        "claimed": 0,
+        "gates": [],
+        "radiation_mask": 0,
+        "rows": [
+          4,
+          8
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "clock": 0,
+        "index": 1,
+        "kind": "trajectory"
+      },
+      "total_wires": 2
+    },
+    {
+      "generators": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "id": "bell_classical@1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          2,
+          8
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "clock": 1,
+        "index": 1,
+        "kind": "trajectory"
+      },
+      "total_wires": 2
+    },
+    {
+      "generators": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "id": "bell_classical@2",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          0,
+          0
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "clock": 2,
+        "index": 1,
+        "kind": "trajectory"
+      },
+      "total_wires": 2
+    },
+    {
+      "generators": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "id": "bell_diary_boundary@0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          3,
+          12
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "clock": 0,
+        "index": 2,
+        "kind": "trajectory"
+      },
+      "total_wires": 2
+    },
+    {
+      "generators": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "id": "bell_diary_boundary@1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          2,
+          8
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "clock": 1,
+        "index": 2,
+        "kind": "trajectory"
+      },
+      "total_wires": 2
+    },
+    {
+      "generators": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ]
+      ],
+      "id": "non_tropical_classical@0",
+      "input": {
+        "claimed": 0,
+        "gates": [],
+        "radiation_mask": 0,
+        "rows": [
+          16,
+          32,
+          64,
+          128
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "clock": 0,
+        "index": 3,
+        "kind": "trajectory"
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ]
+      ],
+      "id": "non_tropical_classical@1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          2,
+          32,
+          64,
+          128
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "clock": 1,
+        "index": 3,
+        "kind": "trajectory"
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ]
+      ],
+      "id": "non_tropical_classical@2",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          0,
+          0,
+          64,
+          128
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "clock": 2,
+        "index": 3,
+        "kind": "trajectory"
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ]
+      ],
+      "id": "non_tropical_classical@3",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        "radiation_mask": 7,
+        "rows": [
+          0,
+          0,
+          8,
+          128
+        ]
+      },
+      "radiation": [
+        0,
+        1,
+        2
+      ],
+      "source": {
+        "clock": 3,
+        "index": 3,
+        "kind": "trajectory"
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ]
+      ],
+      "id": "non_tropical_classical@4",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ],
+        "radiation_mask": 15,
+        "rows": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "radiation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": {
+        "clock": 4,
+        "index": 3,
+        "kind": "trajectory"
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "id": "formation-0@0/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          8,
+          6,
+          48
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "id": "formation-0@0/cut-1",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          0,
+          6,
+          48
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "id": "formation-0@0/cut-2",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          8,
+          4,
+          32
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "id": "formation-0@0/cut-3",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          0,
+          4,
+          32
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          6,
+          2,
+          1
+        ],
+        [
+          0,
+          7,
+          0
+        ]
+      ],
+      "id": "formation-0@1/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          19,
+          22,
+          56
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          6,
+          2,
+          1
+        ],
+        [
+          0,
+          7,
+          0
+        ]
+      ],
+      "id": "formation-0@1/cut-1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          18,
+          22,
+          48
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          6,
+          2,
+          1
+        ],
+        [
+          0,
+          7,
+          0
+        ]
+      ],
+      "id": "formation-0@1/cut-2",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          1,
+          4,
+          40
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          6,
+          2,
+          1
+        ],
+        [
+          0,
+          7,
+          0
+        ]
+      ],
+      "id": "formation-0@1/cut-3",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          0,
+          4,
+          32
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          6,
+          2,
+          3
+        ],
+        [
+          2,
+          5,
+          0
+        ]
+      ],
+      "id": "formation-0@2/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          19,
+          22,
+          42
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          6,
+          2,
+          3
+        ],
+        [
+          2,
+          5,
+          0
+        ]
+      ],
+      "id": "formation-0@2/cut-1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          18,
+          22,
+          34
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          6,
+          2,
+          3
+        ],
+        [
+          2,
+          5,
+          0
+        ]
+      ],
+      "id": "formation-0@2/cut-2",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          1,
+          4,
+          40
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          6,
+          2,
+          3
+        ],
+        [
+          2,
+          5,
+          0
+        ]
+      ],
+      "id": "formation-0@2/cut-3",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          0,
+          4,
+          32
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 0,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          5,
+          0
+        ]
+      ],
+      "id": "formation-1@0/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          5,
+          16,
+          40
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          5,
+          0
+        ]
+      ],
+      "id": "formation-1@0/cut-1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          4,
+          16,
+          32
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          5,
+          0
+        ]
+      ],
+      "id": "formation-1@0/cut-2",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          5,
+          0,
+          40
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          5,
+          0
+        ]
+      ],
+      "id": "formation-1@0/cut-3",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          4,
+          0,
+          32
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          6,
+          1
+        ]
+      ],
+      "id": "formation-1@1/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          12,
+          24,
+          51
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          6,
+          1
+        ]
+      ],
+      "id": "formation-1@1/cut-1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          4,
+          16,
+          50
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          6,
+          1
+        ]
+      ],
+      "id": "formation-1@1/cut-2",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          12,
+          8,
+          33
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          6,
+          1
+        ]
+      ],
+      "id": "formation-1@1/cut-3",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          4,
+          0,
+          32
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          6,
+          3
+        ]
+      ],
+      "id": "formation-1@2/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          12,
+          10,
+          51
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          6,
+          3
+        ]
+      ],
+      "id": "formation-1@2/cut-1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          4,
+          2,
+          50
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          6,
+          3
+        ]
+      ],
+      "id": "formation-1@2/cut-2",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          12,
+          8,
+          33
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          6,
+          3
+        ]
+      ],
+      "id": "formation-1@2/cut-3",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          4,
+          0,
+          32
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 1,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 3
+    },
+    {
+      "generators": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ]
+      ],
+      "id": "formation-2@0/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          5,
+          10,
+          80,
+          160
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ]
+      ],
+      "id": "formation-2@0/cut-1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          4,
+          10,
+          64,
+          160
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ]
+      ],
+      "id": "formation-2@0/cut-2",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          5,
+          8,
+          80,
+          128
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ]
+      ],
+      "id": "formation-2@0/cut-3",
+      "input": {
+        "claimed": 2,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          4,
+          8,
+          64,
+          128
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 0
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          0,
+          11,
+          0
+        ]
+      ],
+      "id": "formation-2@1/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          20,
+          42,
+          99,
+          176
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          0,
+          11,
+          0
+        ]
+      ],
+      "id": "formation-2@1/cut-1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          4,
+          42,
+          98,
+          160
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          0,
+          11,
+          0
+        ]
+      ],
+      "id": "formation-2@1/cut-2",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          20,
+          8,
+          65,
+          144
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          0,
+          11,
+          0
+        ]
+      ],
+      "id": "formation-2@1/cut-3",
+      "input": {
+        "claimed": 2,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          4,
+          8,
+          64,
+          128
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 1
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          3
+        ],
+        [
+          3,
+          6,
+          3
+        ],
+        [
+          2,
+          9,
+          0
+        ]
+      ],
+      "id": "formation-2@2/cut-0",
+      "input": {
+        "claimed": 0,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 0,
+        "rows": [
+          20,
+          42,
+          99,
+          146
+        ]
+      },
+      "radiation": [],
+      "source": {
+        "cut": 0,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          3
+        ],
+        [
+          3,
+          6,
+          3
+        ],
+        [
+          2,
+          9,
+          0
+        ]
+      ],
+      "id": "formation-2@2/cut-1",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 1,
+        "rows": [
+          4,
+          42,
+          98,
+          130
+        ]
+      },
+      "radiation": [
+        0
+      ],
+      "source": {
+        "cut": 1,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          3
+        ],
+        [
+          3,
+          6,
+          3
+        ],
+        [
+          2,
+          9,
+          0
+        ]
+      ],
+      "id": "formation-2@2/cut-2",
+      "input": {
+        "claimed": 1,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 2,
+        "rows": [
+          20,
+          8,
+          65,
+          144
+        ]
+      },
+      "radiation": [
+        1
+      ],
+      "source": {
+        "cut": 2,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 4
+    },
+    {
+      "generators": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          3
+        ],
+        [
+          3,
+          6,
+          3
+        ],
+        [
+          2,
+          9,
+          0
+        ]
+      ],
+      "id": "formation-2@2/cut-3",
+      "input": {
+        "claimed": 2,
+        "gates": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "radiation_mask": 3,
+        "rows": [
+          4,
+          8,
+          64,
+          128
+        ]
+      },
+      "radiation": [
+        0,
+        1
+      ],
+      "source": {
+        "cut": 3,
+        "index": 2,
+        "kind": "formation_control",
+        "stage": 2
+      },
+      "total_wires": 4
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Original physical-order zero-input preparation/evolution words and padded cut rows; numeric checker kernel instances. General conditioned-state preparation and arbitrary JSON interpretation remain separate.",
+  "source_artifact_sha256": {
+    "certificates/small_v1/models.json": "d28312008c85e05eabd44dae3caa9220741914e32b631c7538e34b6de8820e26"
+  }
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this paper, proof supplement, Lean 4 formalization, or verification scripts, please cite this work as below."
+title: "Six black-hole puzzles on one five-qubit evaporation circuit"
+type: software
+authors:
+  - family-names: "Tsiokos"
+    given-names: "Ioannis"
+    affiliation: "Automorph Inc."
+    email: "ioannis@automorph.io"
+    orcid: "https://orcid.org/0009-0009-7659-5964"
+repository-code: "https://github.com/ioannist/six-birds-black-holes"
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.24813744"
+license: "CC-BY-4.0"
+keywords:
+  - "black hole information"
+  - "Page curve"
+  - "islands"
+  - "AMPS firewall"
+  - "Hayden-Preskill decoding"
+  - "Lean 4"
+  - "formal verification"
+  - "evaporation circuit"
+  - "Six Birds"
+abstract: >-
+  Lean 4.28.0 formalization, exact symbolic and finite-model verification suite,
+  exact certificates, LaTeX manuscript, and continuum proof supplement studying
+  six classic black-hole puzzles (entropy and thermodynamics, hair, information
+  loss and islands, the AMPS firewall, Hayden-Preskill recovery versus decoding
+  complexity, and the singularity) across one machine-verified five-qubit
+  evaporation circuit, a conditional finite closure layer, and a separately
+  constructed four-dimensional spacetime with engineered total source and
+  prescribed late mass loss.

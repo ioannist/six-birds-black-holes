@@ -1,0 +1,93 @@
+{
+  "schema": "six-birds-bh-local-mathematical-input-return-v01",
+  "id": "ACTUAL_POSITIVE_CONE_TEST_SOURCE_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_AREAL_CONE_N4_TEST_STATE_HADAMARD_AND_QUALITATIVE_PROTECTED_SOURCE",
+  "accepted_utc": "2026-11-16T16:33:48.209230+00:00",
+  "statement": "The SAME energy-defined static-ground areal-cone pullback N4 state is Hadamard on each protected compact subset of the original prescribed regular forming TEST domain. Its Wick square and stress have finite smooth local values in the original fixed point-splitting prescription.",
+  "input_scope": {
+    "static_smoothness": {
+      "path": "closure/smoothness_adapter/ACTUAL_STATIC_SMOOTH_BOOTSTRAP_RETURN_v01.json",
+      "sha256": "73f8bb880803a16315dbcd8886191b4928b4aba57ec750c712ea65f88c26f949"
+    },
+    "state": "W_G=lambda_static^areal composed with rho_G tensor rho_G; original incoming finite algebra and every angular channel retained.",
+    "geometry": "Original prescribed forming metric, smooth forming mass pulse, stated static-areal TEST potentials; protected regular characteristic development with accepted compact causal hulls.",
+    "old_bound": "Existing positive covariance bound lambda_s(F,F)<=B_R ||F||N_R^2; not a high static Cauchy-energy bound.",
+    "renormalization": "Same reference length, local counterterms and EOM/anomaly/potential contacts."
+  },
+  "independent_laws": [
+    "Sahlmann-Verch smooth stationary passive-ground microlocal theorem at its actual hypotheses.",
+    "Janssen-Verch characteristic regularization/spectrum and Gerard-Wrochna compact nonvertex FIO composition, with actual areal-coordinate sign/density return.",
+    "Positive Cauchy-Schwarz localization and exact CCR/bisolution orientation return."
+  ],
+  "new_applicability": [
+    "Twice-Green-identity spectral regularization identifies the energy-defined static covariance on its FULL compact compatible cone-data domain, not only its static bulk range.",
+    "Actual spherical outgoing cone and original compact regular hull give vertex null separation and smoothing into the OLD weighted energy norm.",
+    "Compact nonvertex composition gives frequency sign; positivity pays actual vertex/cross terms and independent leg frequencies, without a global boundary H-infinity estimate.",
+    "Bisolution ellipticity and exact CCR remove one-zero-leg wavefronts and fix the full actual Hadamard relation."
+  ],
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/PositiveConeLocalizationSourceReturn_WORKING.md",
+    "sha256": "b69695c84c76a1fbe311ce6f7407e28cfaab22bcb8f0361835a1635132993162"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/POSITIVE_CONE_SELF_PASS.md",
+    "sha256": "cc6476cb7d749c28c1a2316efdc1587c61bddcdad57937c51394369cd637cd1f"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_ACTUAL_POSITIVE_CONE_SOURCE_RETURN_REVIEW_20261116_v01.md",
+    "sha256": "fc5940f5f9fcdea8d68302687339c5bee568b6fae30c77df9ebfa12e76c16776"
+  },
+  "sources": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/ROUTE_AND_SOURCE_RETURN.md",
+      "sha256": "aad298e6df3c7ee4ced3638e72475fa4b6938d9596ea8c5d07d5c256375544c9"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/characteristic_completion/ActualStaticGroundConePullbackState_v01.md",
+      "sha256": "b5ac108f14a65cfa0e950d52927b313f461bf8c70ab10139b00e9d45b0b05a36"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/primary/SahlmannVerch_0002021.lines",
+      "sha256": "4b391b5834cf594975af488e950c03e28abf1b636fddcd325d7fd7fad8c32fdf"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_smooth_state_return_20261116/primary/GerardWrochna_1409_6691.lines",
+      "sha256": "3fcc8590cb243e75c8f18e2a5e4f4bfd491028292635ae3ecffc16a843506301"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_four_d_cone_data_applicability_20261116/primary/JanssenVerch_2209_00577.lines",
+      "sha256": "2a9c71197031bd2ad7a993adc6bc78d1c3eff848fefb24e3ed86804b98663b79"
+    }
+  ],
+  "controls": {
+    "method": "Distinct analytical self-pass; exact weighted vertex identities and positive 2x2-form ablation independently reconstructed.",
+    "numerical_or_symbolic_suites_run": 0,
+    "scope": "These finite controls do not replace the written source/geometry/positive-wavefront proof."
+  },
+  "review_lifecycle": {
+    "owner": "/root/actual_static_smooth_acceptance_20261116",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "status": "COMPLETE_ACCEPT_ROOT_READ_FULL_AND_INTEGRATED",
+    "scope": "One NEW actual TEST-state/source applicability question; accepted static smoothness/source estimates and finite-state reviews carried unchanged.",
+    "unchanged_reviews_repeated": 0,
+    "controls_or_builds_repeated": 0,
+    "no_further_review_for_unchanged_result": true
+  },
+  "classification": "ACTUAL_PROTECTED_N4_TEST_STATE_QUALITATIVE_ABSOLUTE_SOURCE_GAIN; NO_COUPLED_PHYSICAL_SOURCE_CLOSURE",
+  "not_paid": [
+    "Quantitative source norm, parameter uniformity, source dependence or continuation over the original full formation interval.",
+    "Unknown moving material/complete source, constrained Einstein history, global physical incoming-state match, evaporation/endpoint.",
+    "Extension across entire initial cone, future regular axis, whole-field radiation, complete 4D/transverse recognition and external C4."
+  ],
+  "literature_novelty": "UNVERIFIED",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_core_physical_children": 0,
+  "new_accepted_model_families": 0,
+  "new_accepted_actual_state_source_inputs": 1,
+  "new_Lean_exports": 0,
+  "new_independent_acceptance_reviews": 1,
+  "new_Fable_calls": 0,
+  "full_goal_complete": false
+}

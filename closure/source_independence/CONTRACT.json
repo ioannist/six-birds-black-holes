@@ -1,0 +1,129 @@
+{
+  "accepted_scope": "Mandatory original finite-model variant: actual same-source A and X and not FULL Gamma_scr; prescribed1+1 finite-cell adapter; all-h regime-specific uniformity; MM boundary-frame/native WCE exposure with explicit physical-recognition TSO premise.",
+  "constructed_countermodel": {
+    "A": "Actual unitary source, full source-independent formed context class/setting, directly derived same-family uniformity and actual finite-cell/prescribed-background correlation/chronology adapter",
+    "X_core": "Original classical/quantum island rows and zero entropy hiddenness; actual interior access1 beforeD/0 after; semantic no-channel beforeD; postD one-H coherent decoder with no zero-code; named AB Bell and early proper/prePage return",
+    "dynamics_prior": "Dirac on that same actual full-input unitary",
+    "emission_order": "B0..B(h-1),D,A0..A(h-1)",
+    "input_regimes": "Original two classical diary words and original Bell(D,Ref), true k0; no replaced nontrivial E_F",
+    "optional_consumers": "C5 diagnostic/joint access,thermo,singularity,soft-hair conclude only with their actual matched certificates; no unsupported defect zero or physical source recognition",
+    "source": "Actual fixed H(Bi),CX(Bi,Ai) for h pairs and H(originalD), all before first release",
+    "uniformity": "Actual deterministic family Page/collapse/n->1/2 with explicit1/(2n) rate, zero hiddenness, b/n->0 and depth1. No iid generic linear-budget or non-Clifford hardness transfer."
+  },
+  "current_evidence": {
+    "SixBirdsBH.Closure.SourceIndependence": {
+      "current_source_object_log": true,
+      "public_theorems": 18,
+      "queried_roots": 18,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/ROOT_MODULE_a3.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.DesignFailure": {
+      "current_source_object_log": true,
+      "public_theorems": 11,
+      "queried_roots": 16,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/DesignFailure_a3.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.OneGateScope": {
+      "current_source_object_log": true,
+      "public_theorems": 9,
+      "queried_roots": 9,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/OneGateScope_a1.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.Rainbow": {
+      "current_source_object_log": true,
+      "public_theorems": 30,
+      "queried_roots": 30,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/Rainbow_a1.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.RainbowFive": {
+      "current_source_object_log": true,
+      "public_theorems": 23,
+      "queried_roots": 23,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/RainbowFive_a1.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.RainbowFiveCodeSource": {
+      "current_source_object_log": true,
+      "public_theorems": 11,
+      "queried_roots": 11,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/RainbowFiveCodeSource_a1.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.RainbowFiveLaw": {
+      "current_source_object_log": true,
+      "public_theorems": 8,
+      "queried_roots": 8,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/RainbowFiveLaw_a2.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.RainbowFiveNative": {
+      "current_source_object_log": true,
+      "public_theorems": 11,
+      "queried_roots": 11,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/RainbowFiveNative_a2.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.RainbowFiveOriginal": {
+      "current_source_object_log": true,
+      "public_theorems": 29,
+      "queried_roots": 29,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/RainbowFiveOriginal_a2.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.RainbowFivePair": {
+      "current_source_object_log": true,
+      "public_theorems": 8,
+      "queried_roots": 8,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/RainbowFivePair_a1.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.RainbowFiveRecovery": {
+      "current_source_object_log": true,
+      "public_theorems": 17,
+      "queried_roots": 17,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/RainbowFiveRecovery_a1.json"
+    },
+    "SixBirdsBH.Closure.SourceIndependence.ZeroCodeScope": {
+      "current_source_object_log": true,
+      "public_theorems": 18,
+      "queried_roots": 12,
+      "receipt": "review/execution/P9_INDEPENDENCE_v01/ZeroCodeScope_a1.json"
+    },
+    "model_consumption": "New n3/n5 exact certificate consumed byte-identically;6528source entries/8unknown-input matrix units/coherence and nonscrambling controls."
+  },
+  "exposure": {
+    "TSO_physical_premise": "Actual physical MM/native-source prior,dynamics,emission clock and A-adapter recognition remains an explicit premise at that stronger consumer",
+    "WCE_scope": "Actual MM boundary frame observable and its finite native return; not fixed-alpha randomness or H=0 Lorentzian evaporation",
+    "actual_source": "Accepted MM fullGram relative frame U=A^-1/2 K B^-1/2, Haar over alpha ensemble",
+    "finite_return": "Accepted phase-quotiented native eta-net with eta=1/(16N), actual nonuniform finite pushforward e2<=4eta=1/(4N)",
+    "not_transferred": "Old iid native/Clifford uniformity or canonical-Hawking covariance to this changed MM source"
+  },
+  "formal_root": "lean/SixBirdsBH/Closure/SourceIndependence.lean",
+  "formal_target_return": "Existing Translation.CoreTargets and coreResidual are instantiated on the SAME tagged original source, with direct original all-time recovery budgets, full Ref/EF state maps and literal named pair selector.",
+  "full_goal_complete": false,
+  "independent_acceptance_review": "review/P9_INDEPENDENCE_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_acceptance_review_sha256": "62d9b0dc9ca6cd30e5c78b0f06d8c0817fdf9a4824a24b86588c52ee82e31816",
+  "later_original_consumers": [
+    "P9.EXACT/P9.APPROX: positive matching-source A and Gamma -> X and nonempty complete instances, without substituting Dirac or iid priors for actual MM pushforward.",
+    "P9.RESIDUE/P9.AUDIT and original stronger physical bridge duties; external C2/C4 remain unfinished."
+  ],
+  "milestone": "P9.INDEPENDENCE",
+  "not_Gamma_return": {
+    "earned": "Raw test nonzero and Haar2test0; actual Dirac unitary preserves norm, so HS2 error>=1",
+    "full_norm_bridge": "Full diamond error e2 implies HS2->2 error<=N e2<=1/4, contradiction",
+    "independent_comparison": "Actual Haar2 trace/swap formula on N>1",
+    "kernel_boundary": "Explicit finite twirl/test/ensemble and norm-gap algebra kernel checked; Haar integration identification and finite trace/diamond norm comparison are explicit carried/written mathematics, not newly kernel norm theory",
+    "raw_test": "(|a><a|-|b><b|) tensor I, a!=b"
+  },
+  "original_criterion": "For selected candidate construct A and X and not Gamma; expose current gravitational witness or explicit TSO premise; no target-equivalent substitution.",
+  "original_milestones_complete": 79,
+  "remaining": [],
+  "root_acceptance": "review/execution/P9_INDEPENDENCE_ACCEPTANCE_v01.json",
+  "schema": "bh-original-source-independence-contract-v1",
+  "selected_candidate": {
+    "error": "e2<=1/(4N)",
+    "name": "Gamma_scr",
+    "norm": "Full two-copy channel diamond norm, without half convention; arbitrary operator and reference",
+    "not_redefined_as": "Single moment test, entropy equality, successful recovery or a desired residual zero",
+    "order": 2,
+    "physical_domain": "h>=2,n=2h+1,N=2^n, original tagged diary1/formation0/blank2h source",
+    "prior": "Actual law of source dynamics, distinct from catalog and clock priors"
+  },
+  "status": "accepted_original_declared_model_source_independence",
+  "stronger_physical_consumers": "closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+  "total_original_milestones": 85
+}

@@ -1,0 +1,141 @@
+{
+  "accepted_early_parent": {
+    "path": "closure/smoothness_adapter/CURRENT_COMPACT_RELEASE_EARLY_COUPLED_RETURN_v01.json",
+    "sha256": "8beb9c035e0eed67995766d36ccf6b4a358d7a92701c839008803dc91f8e9724"
+  },
+  "accepted_utc": "2026-11-17T21:07:30.842564+00:00",
+  "counts": {
+    "count_interpretation": "ONE source-controlled4D curvature-cut result. Partial4D children6->7; original core12 and85/full-duty/full-family counts unchanged.",
+    "new_Lean_exports": 0,
+    "new_accepted_4D_curvature_components": 1,
+    "new_accepted_core_physical_children": 0,
+    "new_accepted_mathematical_inputs": 1,
+    "new_full_model_families": 0,
+    "new_full_physical_duties": 0,
+    "new_independent_acceptances": 1,
+    "new_original85_rows": 0,
+    "new_partial4D_children": 1
+  },
+  "full_goal_complete": false,
+  "id": "PROTECTED_CLOSED_CORE_ACTUAL_4D_PLANCK_CURVATURE_CUT",
+  "independent_laws_and_actual_applicability": [
+    "Exact at-rest LTB homogeneous core is CLOSED FLRW, k2alpha, with finite conformal endpoint and scalarR6alpha/(M\u00b2a\u00b3).",
+    "Explicit mollified-ramp graph has conformal slope<=2/11 and induced radial margin>=117/121. Its full late past to fixedt0 lies within r9B/16, in actual V0/current-OFF region. Outer source never enters a varying near-crunch regime.",
+    "Conformal KG covariance retains actual two-leg Cauchy data. Difference from a fixed seed Hadamard bisolution has smooth data; regular finite seed propagation bounds every needed derivative uniformly through zeta_c. The cutoff difference is not claimed a positive state.",
+    "Exact in-in conformal RSET with ORIGINAL totalBoxR0 completion gives T=C H+(hbar/M4)a^-4 tau, full allangular/nonspherical tau bounded independently of finalM. Closed-dust anomaly rho=p12C alpha\u00b2/(M4a6), trace reverse only00=2rho.",
+    "At actual aM\u00b36alpha epsilon the scalar satisfies ellp\u00b2R1. Anomaly reserve loss is EXACTLY at most N/(270pi)<1/200 forN4. Smooth-state, rest/guide and Born losses tend to zero with one finalM.",
+    "Actual transported Phi1/y1 composition, expflat logarithmic derivative and fixed current margin give ONE strict discriminator. Real conserved current/Gauss/Born/charged guide force/J and all contacts are retained.",
+    "Complete source comparison yields ONE ordinary positive K over the WHOLE domain. Trace reversal gives allten EFE; actual sourced Ward+Bianchi+invertibledX gives allsupportEulers withK fixed in variation.",
+    "Compensated identity holding/focal retirement extend physical apparatus through fixed outer slab and preserve complete EARLY source/reference class. Original B-spacelike relation stays at original read interface."
+  ],
+  "independent_review": {
+    "path": "review/P9_PROTECTED_CORE_PLANCK_CUT_REVIEW_20261117_v01.md",
+    "sha256": "7b0e094010943d259d51b37b15f57edbee1fec758a8c1f42008b7c6acda7f0cd"
+  },
+  "model_scope": "Explicit engineered classical continuum, finite internal-current Hamiltonian, unconditioned semiclassical-mean source model. Existence of one constructed coupled solution, not generic nonlinear IVP/stability or a universal astrophysical prediction.",
+  "next_return": "Freeze this attained curvature-cut result and carry its one review. Work must now address actual continuation/late owners/global evaporation/source and radiation return on an admitted physical model, or a proved applicable failure. Do not automatically extend core/ESU/cut/material/clock helper branches.",
+  "not_paid": [
+    "Continuation through tc/a0, singularity resolution or full global endpoint",
+    "Full evaporation law and global event-horizon geometry where asserted",
+    "Original late field recaptures, insideA/flagA release and terminal source slot",
+    "Whole-field radiation/Page/raw entropy and complete physical observer identification",
+    "Historical/microscopic astrophysical source identification or externalQGGR C4",
+    "Generic stability or fully quantum apparatus-gravity construction"
+  ],
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/DERIVATION.md",
+      "sha256": "e07a0ebe927315585cf27108c7033df1426b1daafea3f38b35d85951ce19b826"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/DERIVATION_AUTHOR_v01.md",
+      "sha256": "e1185859884089bb104aa37bf84ddf42a6e673d783eb1547b425b35d0c0936ef"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/RESULT.md",
+      "sha256": "71f2a9895f630295f3c325a735a648e87f6d5059a2092958d6cf27fe4a1cb954"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/SELF_PASS.md",
+      "sha256": "7be218af8b9e7caf0d7349dcc4acfb94102bb6aa6bfae157db11b424aff433f3"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/FREEZE.json",
+      "sha256": "7fec276bab1cc24e7ff9acadfe904d58e0a37921d80bfefe2c0e288495835b74"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/SOURCE_PINS.json",
+      "sha256": "aea871c6f220e2ae8ded701d0b0d9d8c16c645031692e0969a9ffee79eb56e3c"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/EXACT_CONTROLS.json",
+      "sha256": "5c2c5bdfdf8b503416710b9aaba903e06d9d76ec686c429d189f3609ba18c30e"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/ProtectedClosedCoreQuantumSource_WORKING.md",
+      "sha256": "bf0f6f47279966feb5bc1fa5642a6e5345e7d6eafe8686f499026768e3a36a9b"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/ProtectedClosedCoreQuantumSource_SELF_PASS.md",
+      "sha256": "54f983be35c7fa995ba8f9a0e68560103e65d4f3471a769efaa2d946de654960"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/PROTECTED_CLOSED_CORE_CHECKS_20261117.json",
+      "sha256": "549967c6dfc7f2bafd88d08886f997de479c249b05035869044d2c678ea221cb"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/check_protected_closed_core_20261117.py",
+      "sha256": "ecf5f8360cfec2822fe4c8467c0bb4533503911b9deda0d53264a32ae669b90c"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/CONFORMAL_SOURCE_PRIMARY_1603_06206_20261117.lines",
+      "sha256": "bb317edb6fc12b5671ccc515b6004b7a960e0c1c834f562768690765f41e214a"
+    }
+  ],
+  "quantifiers": {
+    "domain": "Complete bent spacelike cut tcut(r), equal fixed regular t0 outside rB/2 and reaching aM\u00b3=6alpha epsilon on r<=B/8. Strictly before tc, complete AF Cauchy slice and an open positive collar.",
+    "family": "Declared admissible specialization with explicit expflat normalized charge profile, actual transported material maps and one uniform discriminator; not a universal assertion for every arbitrary old profile or identity with an unspecified numeric source.",
+    "order": "Reference profiles/B/early programme/t0/glueL/material continuation/charge/discriminator fixed BEFORE final M or unknown early input/setting. Then sufficiently large finite Z, M=ellp exp(Z\u00b2), Q\u00b2=hbar expZ. ONE residual K frozen after actual known source is computed.",
+    "state": "Actual positive static-ground Cauchy preparation and prior fixed producer; BOTH inherited state legs propagated in protected free closed-core seed. No vacuum reset, s-wave restriction, source/setting-dependent K or singular endpoint."
+  },
+  "resources": {
+    "anomaly": "Cut energy may be O(M/G) with small fixed coefficient and is explicitly included, not billed as tiny early auxiliary energy.",
+    "other": "Real rest/guide/clock/fuel/Born/tail/work/record/waste/finite coefficient inventory retained; growing Born and smooth-state cut energy finite. No limit at a0 is asserted.",
+    "support": "Macroscopic O(M/G) support included; positive kinetic and relaxed rest-frame acoustic branch at every finiteaM."
+  },
+  "review_pins": {
+    "path": "review/P9_PROTECTED_CORE_PLANCK_CUT_REVIEW_PINS_20261117_v01.json",
+    "sha256": "4fdf212441ff72a773d91fc5716e75a451bbc2e2488e58109c2938a8295e36cc"
+  },
+  "reviewer": {
+    "clean_context": true,
+    "model": "gpt-6.1-sol",
+    "owner": "/root/protected_core_planck_cut_acceptance_20261117",
+    "reasoning_effort": "high"
+  },
+  "root_acceptance": "Full765word report read and all34current read/report pins match before manager integration. All27constructor pins matched before manager snapshot changes and root wording precision; author proof preserved. No substantive mathematical repair, parent review repeat, suite/build or new source lookup in review.",
+  "schema": "six-birds-bh-protected-closed-core-actual4d-planck-cut-return-v01",
+  "sole_review_precision": {
+    "accepted_corrected": {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/DERIVATION.md",
+      "sha256": "e07a0ebe927315585cf27108c7033df1426b1daafea3f38b35d85951ce19b826"
+    },
+    "author_version": {
+      "path": "review/work/P9_SMOOTHNESS/protected_core_planck_cut_20261117/DERIVATION_AUTHOR_v01.md",
+      "sha256": "e1185859884089bb104aa37bf84ddf42a6e673d783eb1547b425b35d0c0936ef"
+    },
+    "change": "Replace unnecessary synchronized clock-slice wording by comoving t slices; retain inherited q phases in t(q,y)/lower-order coefficients and actual projected C0=a\u00b2Phi1*hk. SAME reviewer read only this block and accepted it; no new assumption/test/review.",
+    "historical_pins": "Constructor SOURCE_PINS retains original author proof hash, exactly mapped to preserved AUTHORv01; mutable manager context pins are historical.",
+    "section": "DERIVATION4 rest-frame elastic scaling"
+  },
+  "source_estimates": {
+    "Born_loss": "C(P)epsilon^(2/3)expZ",
+    "anomaly_fraction": "N/(270pi)<.005, exact closed-dust result, no flat approximation",
+    "core_residual_margin": "(1-1/200-1/4)d >.745d in allordinarycomponents, after actual known-source subtraction",
+    "material_loss": "C(P)epsilon exp(2Z)",
+    "outside": "Original fixed-slab compact/static-exterior/full-tensor logarithmic tail comparison, with finite t0 constants fixed beforeM",
+    "smooth_state_loss": "C(P)epsilon^(2/3)poly(Z\u00b2)"
+  },
+  "statement": "For each fixed admitted finite EARLY programme and allowed error, one explicitly selected admissible member of the accepted early4D family, with sufficiently large finite M, extends to a COMPLETE spacelike Cauchy cut containing actual ellp\u00b2R1 events. ONE geometry/action/common unconditional mean source serves every original admitted EARLY DF/reference density and setting, with allten Einstein components and all known/sourced support Eulers on the whole past domain. The original full early instrument and its causal read interface carry.",
+  "status": "INDEPENDENTLY_ACCEPTED_SELECTED_FAMILY_CLASSICAL_CONTINUUM_FINITE_CURRENT_UNCONDITIONAL_MEAN_SOURCE_4D_CURVATURE_CUT_GRADE"
+}

@@ -1,0 +1,91 @@
+{
+  "acceptance_input": {
+    "path": "review/execution/P6_JT_CURRENT_COMOVING_ORIGINAL_F22_OBSTRUCTION_ACCEPTANCE_INPUT_20261111_v01.json",
+    "sha256": "6d79e9dc685f5c826d503a8282e7da656bb56e400928080bc645b2264c465b90"
+  },
+  "after": "Actual current source fails original first-correction matching on every open physical-time region for the stated identical-factor data. Current candidate is frozen; accepted constructions and their scopes remain valid.",
+  "before": "Source and independent gravitational OWN lambda2 coefficients existed; isolated marked/cap mismatches left their combined original F22 comparison undecided.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "strategy-changing evidence with exact return to original observable; no positive full physical closure",
+  "independent_review": {
+    "path": "review/P6_JT_CURRENT_COMOVING_ORIGINAL_F22_OBSTRUCTION_REVIEW_20261111_v01.md",
+    "sha256": "a7e868cf764d1af2afb313cc143bc85469faee603f5a1926ca13d35e0fe30cd8"
+  },
+  "key_equations": {
+    "contradiction": "Open REAL-time equality forces 0=Z(beta+4a)/(pi Zbeta)*(f(beta+4a)-f(beta))>0 at each fixed beta,a.",
+    "original_time_curvature": "partial_t^2 Delta b22=-4N(1+r^2)/Zbeta * F0(s+it,s-it) * [DeltaJ(s+it,s-it)+DeltaJ(s-it,s+it)], s=beta/2+2a.",
+    "own_pair_residue": "T DeltaJ(B-T,T;beta) -> Z(B)/(2pi Zbeta)*(f(B)-f(beta)); BOTH endpoint versions hold, all covariance and normalization terms retained.",
+    "thermal_law": "f(beta)=gZ(beta)/Z(beta)=K int positive dmu(L,X)*beta exp[-(C L^2/2+2pi^2 C)/beta], strictly increasing."
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_executable_science_runs": 0,
+  "new_independent_reviews": 1,
+  "new_interfaces": [
+    {
+      "path": "review/work/P6_REPLICA/jt_comoving_dirac_short_arc_source_asymptotics_20261111/SHORT_ARC_SOURCE_INTERFACE_v01.json",
+      "sha256": "95c6e75eafbf69e2ec2d28fa4e7844aadf29b3e17229443a77ca75eb05838797"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_dirac_geometric_short_arc_handle_growth_20261111/GEOMETRIC_SHORT_ARC_GROWTH_INTERFACE_v01.json",
+      "sha256": "373a5b3437aafb6e08a9afcf7efdce46400c24c132422db952ef1e5c1602f8de"
+    }
+  ],
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "new_proofs": [
+    {
+      "path": "review/work/P6_REPLICA/JTComovingDiracShortArcSourceAsymptotics_20261111_v01.md",
+      "sha256": "30d303710edd62247dd550b238de60c16438532b0cf54ae420aeeaeceb310367"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTDiracGeometricShortArcAndHandleGrowth_20261111_v01.md",
+      "sha256": "39fa85869155f7f86b82152335ca231c98d810e30d107f666ed29eea9af795c0"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDOriginalOwnMeanShortArcObstruction_20261111_v01.md",
+      "sha256": "545e47cc19293dc81b6927aa87ee3a514565af7eac4ac1156f2575725c1771a6"
+    }
+  ],
+  "next_bounded_attempt": "Identify an actual independent joint Hamiltonian/odd-contact source law with the required geometric mean and correlation content, check its exact Dirac/graded applicability and original normalization return before constructing a new source. Cached matrix-ensemble literature is a possible law locator, not an imported Dirac theorem.",
+  "not_claimed": [
+    "No exclusion of every individual time pair or controlled approximate agreement.",
+    "No interchange of source/physical limits with a full fixed-lambda expansion without a uniform remainder.",
+    "No all-source/completion impossibility or physical handle-spin/S0 identification.",
+    "No replacement of original physical/finite-island/WCE/independence/external duties by premises or lower-model evidence."
+  ],
+  "novelty": "unverified against prior statements; no literature-first novelty claim",
+  "original_endpoint": "Original interacting two-JT whole1L union1R F22=P(t)P(tprime), SAME source and OWN Z12(beta)^4. Exact kappa^-2 lambda2 mean comparison against the declared independently constructed full b0-regulated Dirac handle completion.",
+  "recorded_utc": "2026-11-11T08:45:12.746636+00:00",
+  "repeated_accepted_reviews": 0,
+  "route_decision": "Stop extending this centered co-moving candidate. A new route needs independently established native one-boundary means AND joint energy/contact structure with actual original-F22 return; no fitted per-probe drift/noise or automatic higher-word tower.",
+  "schema": "six-birds-current-comoving-original-F22-mean-obstruction-return-v1",
+  "scope": "Current centered co-moving source only; identical two-factor C,N and positive collars, each fixed beta>0,a>0 and r=kappa1/kappa2 in(0,infinity). Not all sources/completions or a full fixed-lambda interchange.",
+  "six_birds_certificate": {
+    "applicability": "Current centered co-moving density source and independently declared full b0-regulated Dirac handle completion; actual physical units, SAME draw/OWN normalization, fixed positive beta and collars, identical factor/completion data and r>0.",
+    "independent_laws": "Actual Gamma-feature nuclear source bounds; full-winding and global weighted-profile geometric residue; positive beta-independent handle weight; complex fundamental theorem and identity theorem.",
+    "intervention": "P1/P3/P4: exact double-cap time curvature exposes a normalized pair coefficient; take short arc only in its proved analytic continuation after physical limits.",
+    "return": "Original physical open-time equality at the kappa^-2 lambda2 mean grade forces zero symmetric normalized short-arc residue, contradicted by strict positive f(beta+4a)-f(beta).",
+    "unpaid_requirement": "Actual same-source OWN-normalized original mixed F22 source/gravity equality with controlled return, not an isolated marked or scalar-cap match."
+  },
+  "status": "ACCEPTED_CURRENT_SOURCE_REJECTED_AT_ORIGINAL_KAPPA_MINUS2_LAMBDA2_GRADE",
+  "unchanged_inputs": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_DIRAC_GRAVITATIONAL_OWN_LAMBDA2_RECEIVING_RETURN_v01.json",
+      "sha256": "09368f8defbf494905f6e76d15cdb234549cb7d60a62d73b81428f5248de602f"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_COMOVING_PHYSICAL_FIRST_COEFFICIENT_RETURN_v01.json",
+      "sha256": "19dfd57d758aab69c498f43a387b3a8c5a8b992f5627cb28bcaea0fc1bd6939e"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDOwnNormalizationTargetReturn_20261111_v01.md",
+      "sha256": "7010e8d2156f86cffb12c3edff0414628954ed0707bbd4d3bdee2b51ef946602"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDCoMovingJointSourceAssembly_20261111_v01.md",
+      "sha256": "ad4debce5d17b807f1142f59bd185cfb03bed7d3a26299d9c21a537ae3503af7"
+    }
+  ]
+}

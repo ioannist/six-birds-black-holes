@@ -1,0 +1,123 @@
+{
+  "archive": "review/exploration/P36_LIFETIME_STANDALONE",
+  "archive_provenance_sha256": "b52c99d3503d71719e2bc87414bb9f1e4ef69c676a33851e8f19ff064af36d45",
+  "archive_reproduction_sha256": "474ff983fd7c7ac72f8a4ea3f52520aa205c5b4168fc06f1f4ed29b70116a692",
+  "auxiliary_files": [
+    {
+      "sha256": "05b48a56be6c3888fdd6756240c51307dba14351d7f99e412d6554533815de2f",
+      "target": "lean/vendor/selfcarried/UPSTREAM_ATTRIBUTION.md"
+    }
+  ],
+  "files": [
+    {
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/EffectiveReceipts/Basic.lean",
+      "module": "EffectiveReceipts.Basic",
+      "sha256": "05220db3c72f2de811ab8c40d40a170e8665af65095611080a5d5932d11892c3",
+      "source": "/home/repos/six-birds-theory-extended/projects/12_effective-receipts/effective-receipts/formalization/lean/EffectiveReceipts/Basic.lean",
+      "target": "lean/vendor/selfcarried/EffectiveReceipts/Basic.lean"
+    },
+    {
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/EffectiveReceipts/Closure.lean",
+      "module": "EffectiveReceipts.Closure",
+      "sha256": "d63adfa9a0a9f21fbb242bc218bb1baa1858822c5b86143b01b6f18196ada2d0",
+      "source": "/home/repos/six-birds-theory-extended/projects/12_effective-receipts/effective-receipts/formalization/lean/EffectiveReceipts/Closure.lean",
+      "target": "lean/vendor/selfcarried/EffectiveReceipts/Closure.lean"
+    },
+    {
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/EffectiveReceipts/Derivation.lean",
+      "module": "EffectiveReceipts.Derivation",
+      "sha256": "a00bcf64d99aa7dcbdfde625fe8a6e2952b081c71f102675c8c5195e93c1b362",
+      "source": "/home/repos/six-birds-theory-extended/projects/12_effective-receipts/effective-receipts/formalization/lean/EffectiveReceipts/Derivation.lean",
+      "target": "lean/vendor/selfcarried/EffectiveReceipts/Derivation.lean"
+    },
+    {
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/EffectiveReceipts/FiniteSupport.lean",
+      "module": "EffectiveReceipts.FiniteSupport",
+      "sha256": "fed2914a52217e9615e715f5e685b784991b614c3545578ca4830e9ccde14621",
+      "source": "/home/repos/six-birds-theory-extended/projects/12_effective-receipts/effective-receipts/formalization/lean/EffectiveReceipts/FiniteSupport.lean",
+      "target": "lean/vendor/selfcarried/EffectiveReceipts/FiniteSupport.lean"
+    },
+    {
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/EffectiveReceipts/Rules.lean",
+      "module": "EffectiveReceipts.Rules",
+      "sha256": "74e9fd04c59e3dda1cd32025e3f8ee884978e1435bd032a6ea4d45e97a538e71",
+      "source": "/home/repos/six-birds-theory-extended/projects/12_effective-receipts/effective-receipts/formalization/lean/EffectiveReceipts/Rules.lean",
+      "target": "lean/vendor/selfcarried/EffectiveReceipts/Rules.lean"
+    },
+    {
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/EffectiveReceipts/Stages.lean",
+      "module": "EffectiveReceipts.Stages",
+      "sha256": "0bc5491ad523f6db103166ffc71a3f307e5a2b005c113590728910fa9a5b164c",
+      "source": "/home/repos/six-birds-theory-extended/projects/12_effective-receipts/effective-receipts/formalization/lean/EffectiveReceipts/Stages.lean",
+      "target": "lean/vendor/selfcarried/EffectiveReceipts/Stages.lean"
+    },
+    {
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/SelfCarried/Operational.lean",
+      "module": "SelfCarried.Operational",
+      "sha256": "c86a9aec8fa5315b5d766195a563def31a2109c4e861f57518d4c846c7dfa481",
+      "source": "/home/repos/six-birds-theory-extended/projects/24_self-carried-closure/lean/SelfCarried/Operational.lean",
+      "target": "lean/vendor/selfcarried/SelfCarried/Operational.lean"
+    },
+    {
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/SelfCarried/Rules.lean",
+      "module": "SelfCarried.Rules",
+      "sha256": "c1bffe3fb170174c495a87b15113bf354ff4a0f496456dad58d8046358a61216",
+      "source": "/home/repos/six-birds-theory-extended/projects/24_self-carried-closure/lean/SelfCarried/Rules.lean",
+      "target": "lean/vendor/selfcarried/SelfCarried/Rules.lean"
+    }
+  ],
+  "mathlib_revision": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "owned_integration": [
+    {
+      "archive_sha256": "ffe13963461176e3fb8a2598824750f209f0eb82e5c2b681a9c814f502a77920",
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/P36Lifetime.lean",
+      "changes": [
+        "module imports relocated",
+        "namespace SixBirdsBH.P36Scratch renamed SixBirdsBH.Singularity",
+        "core provenance comment updated"
+      ],
+      "sha256": "5e406f08e1c22ea83b6f7266552f219c148387e2ae1311a7d8baae3d7d1be675",
+      "target": "lean/SixBirdsBH/Singularity/LifetimeExit.lean"
+    },
+    {
+      "archive_sha256": "990b7acaf4d9df7fdf99a136d0383d0f027a2a4397e9e89b2fe136ee2a95c908",
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/P36LastRound.lean",
+      "changes": [
+        "module imports relocated",
+        "namespace SixBirdsBH.P36Scratch renamed SixBirdsBH.Singularity"
+      ],
+      "sha256": "3c98be7c46b56ce53c64649e8311e0e9071d6e939f38d449112093e6f3e357b9",
+      "target": "lean/SixBirdsBH/Singularity/LastRound.lean"
+    },
+    {
+      "archive_sha256": "88c2885e6838988969dd96e0f7afb194e6ead67feb7769f9773be9ead4095c94",
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/P36Controls.lean",
+      "changes": [
+        "module imports relocated",
+        "namespace SixBirdsBH.P36Scratch renamed SixBirdsBH.Singularity"
+      ],
+      "sha256": "0c8431278d38fd58023eda153861952aa9c0e1b7357df57377bc6306b9aa923c",
+      "target": "lean/SixBirdsBH/Singularity/Controls.lean"
+    },
+    {
+      "archive_sha256": "6df2e59729ef777db53d615429d537aac3a6ed8802b9ad19ab1a081e11575580",
+      "archive_source": "review/exploration/P36_LIFETIME_STANDALONE/P36Sustainable.lean",
+      "changes": [
+        "module imports relocated",
+        "namespace SixBirdsBH.P36Scratch renamed SixBirdsBH.Singularity"
+      ],
+      "sha256": "b9a6d01b96818de1b8faca4227a11acf18a3a1d2588da364c6136bb238f123d4",
+      "target": "lean/SixBirdsBH/Singularity/Sustainable.lean"
+    }
+  ],
+  "provenance_note": "Source files copied byte-for-byte including original headers. No LICENSE/COPYING file located in project24 or project12 scope; no license terms invented.",
+  "roots": [
+    "SelfCarried.Operational"
+  ],
+  "schema_version": 1,
+  "source_repositories": [
+    "/home/repos/six-birds-theory-extended/projects/24_self-carried-closure",
+    "/home/repos/six-birds-theory-extended/projects/12_effective-receipts/effective-receipts"
+  ],
+  "toolchain": "leanprover/lean4:v4.28.0"
+}

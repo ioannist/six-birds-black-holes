@@ -1,0 +1,34 @@
+% Circuit values: data/fig7_values.tex (extract.py, Main.lean recovery_three_budgets).
+% Long iid native ensemble: Proposition prop:clocks (v), least budgets (0, n-t, n-t) at positive clocks.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usetikzlibrary{arrows.meta}
+\input{data/fig7_values.tex}
+\definecolor{cblue}{gray}{0.12}
+\definecolor{cverm}{gray}{0.32}
+\definecolor{cgrey}{gray}{0.6}
+\definecolor{cgreen}{gray}{0.6}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}
+\begin{axis}[width=8.4cm,height=5.4cm,xmin=-0.03,xmax=1.02,ymin=-0.05,ymax=1.08,
+  xlabel={clock as a fraction of the wire count, $t/n$},ylabel={least budget $/\,n$ (fraction of wires)},
+  tick label style={font=\scriptsize},label style={font=\scriptsize},
+  legend style={font=\scriptsize,draw=none,fill=none,at={(0.5,-0.24)},anchor=north,legend columns=1},legend cell align=left]
+\addplot[cverm,thick,domain=0.0001:1,samples=2] {1-x};
+\addlegendentry{long iid native: classical and coherent, $(n-t)/n = 1-t/n$}
+\addplot[cverm,thick,densely dashed,domain=0.0001:1,samples=2] {0};
+\addlegendentry{long iid native: descriptive, $0$}
+\addplot[cblue,only marks,mark=*,mark size=2.1pt] coordinates {\FigSevenCircuit};
+\addlegendentry{five-qubit circuit ($n=5$, integer clocks): all three tasks}
+\addplot[cverm,only marks,mark=o,mark size=2.3pt,mark options={fill=white},forget plot] coordinates {(0,1) (0,0)};
+\node[font=\scriptsize,anchor=south west,text=cblue,align=left] (nh) at (axis cs:0.44,0.06) {no hole wire\\from cut 3};
+\draw[-{Stealth[length=4.5pt]},cblue,semithick] (axis cs:0.55,0.075) -- (axis cs:0.592,0.018);
+\end{axis}
+\end{tikzpicture}
+\end{document}

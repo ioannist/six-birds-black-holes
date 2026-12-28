@@ -1,0 +1,300 @@
+% Sources: CLAIMS C-25-C-30, C-36, C-05d; OUTLINE U7.0-U7.7.
+\section{Recovery and decoding}\label{sec:s07}
+
+% --- U7.0: the question, the separation, the circuit and history recalled, the carriers. Rows: --.
+Hayden and Preskill asked how soon information thrown into an evaporating black hole can be recovered
+from its radiation~\cite{hayden2007black}. Harlow and Hayden asked what it costs to run a decoder that
+does so~\cite{harlow2013quantum}. On the carriers of this section these are separate questions. A
+finite answer to the first is an exact recovery criterion on a specified channel, or a least
+interior-access budget. A finite answer to the second is an attained bound on decoding depth, memory
+or queries in a declared language. In the terms of the opening question of Section~\ref{sec:s01}, the
+five-qubit circuit places the
+failure for recovery in the access and decoding budget (Theorem~\ref{thm:one}, item~2). This section
+measures that budget on other carriers.
+
+The two can come apart sharply. On the five-qubit circuit an exact decoder has depth one. Take instead long words drawn independently from the native gates H, S, T and CX, with \(n\ge4\)
+wires and a fixed nonempty diary. An exact coherent decoder of the full radiation at complete emission always exists there. Yet with
+high probability the least exact coherent gate-layer depth in the declared language at the fixed cap
+exceeds both the wire count and a two-copy mixing time of the source. This holds at a predeclared finite ancilla cap, for initial words long
+enough, and it rests on a published anti-concentration theorem (Theorem~\ref{thm:decoding}).
+
+On timing, consider Hayden and Preskill's model of an old hole. A decoder holding the early radiation
+recovers an injected diary of \(k_{\rm HP}\) qubits once \(k_{\rm HP}+c\) further qubits have been
+emitted, with mean Bell infidelity at most \(2^{-c}\) over a Haar scrambling
+unitary~\cite{hayden2007black}. The uniform Clifford source has a finite timing comparison of a related kind: the recovery times
+concentrate about a centre \((m+k)/2\) clocks after the centre about which the classical saturation
+clock concentrates, both on one sampled schedule (Appendix~\ref{sec:s07-clocks}). This compares
+centres; on a single draw recovery can come first.
+
+On cost, Harlow and Hayden give exponential complexity arguments for their problem of decoding the
+radiation~\cite{harlow2013quantum}, and Yoshida and Kitaev give efficient decoders that are allowed
+the complex conjugate or transpose of the evolution~\cite{yoshida2017efficient}
+(Section~\ref{sec:s07-depth}). Our depth bound is of a different kind: it is relative to the wire
+count and a two-copy mixing time, and it grants no such primitive.
+
+\defterm{Exact recoverability} asks whether some channel, acting only on the systems a test allows at
+a cut, hits the target exactly. Those systems may include the emitted radiation and chosen hole wires.
+Approximate recovery and the cost of a decoder are separate questions. The five-qubit circuit's
+budgets and depth are in Table~\ref{tab:readouts}. This section gives general results of the same kinds
+(Proposition~\ref{prop:petz} of Appendix~\ref{sec:s07-exact}, Propositions~\ref{prop:decoding-compilers} and~\ref{prop:decoding-controls}, and Theorem~\ref{thm:decoding}) on other carriers, and tests how far such
+results carry. Several of those carriers are called \emph{original}: they are the ones specified in
+the programme's original research proposal (Section~\ref{sec:s11}).
+
+The section's carriers, in order, are these:
+\begin{itemize}
+\item the formation-averaged Clifford channel, with equivalent criteria for exact recovery from a
+declared access and an access on which recovery fails (Appendix~\ref{sec:s07-exact});
+\item the uniform Clifford source, on which the clock at which recovery from radiation alone becomes
+possible is compared with the saturation clock (Appendix~\ref{sec:s07-clocks});
+\item the native ensemble and a selected Marolf--Maxfield-style source, each with its own recovery
+times, budgets or access boundaries (Appendix~\ref{sec:s07-clocks});
+\item recovery statuses, exact Clifford compilers, random native decoding depth, and charged memory, code-counting and membership constructions (Sections~\ref{sec:s07-decoding}--\ref{sec:s07-controls}).
+\end{itemize}
+Table~\ref{tab:s07-further} in Appendix~\ref{app:o} lists further results: a replacement
+substrate, an idle--SWAP comparison and a noisy two-wire preparation; held-out forecast families; the canonical JT Hamiltonian, with a bath; and stored-memory and retrieval results on two further constructed
+histories.
+
+
+
+% --- U7.5: recoverability, native implementation and attained depth; charged memory, code counts and membership-query prices; Yoshida-Kitaev. Rows: C-29.
+\subsection{Access statuses and exact Clifford compilers}\label{sec:s07-decoding}
+
+Sections~\ref{sec:s07-decoding}--\ref{sec:s07-controls} separate, with exact attained results, whether
+a recovery exists from what an exact decoder costs. We first sort recovery questions into statuses and
+give exact polynomial compilers on declared Clifford accesses. An \defterm{access status} takes one
+of four values on the allowed subsystem, the physical subsystem the test names. \defterm{Descriptive
+recovery} means that the diary label is a function of the exact density descriptions on that
+subsystem. The four statuses are: descriptive recovery fails; descriptive recovery holds but no
+correct code exists in the declared language; correct codes exist but all exceed the stated budget;
+and a correct code is attained within budget. A fifth report, `unknown at this grade', records the
+evidence available and is not a status of the problem. The language is the declared native classical
+language, and the budget charges actual ancillas and instructions.
+
+Three small sources show the first three statuses. On the original SWAP source (the two-qubit proposal
+schedule applying SWAP before cut~1), the two diary labels give the same radiation density at cut~1,
+so descriptive recovery fails. On a separate source of sixteen Clifford+\(T\) primitives, the two
+densities differ but no exact native classical code exists. On the original Hadamard source (the
+single-qubit proposal schedule encoding the diary in the \(X\) basis), a code exists and every code
+with no instruction fails; one \(X\) measurement with no fresh ancilla reaches the target.
+
+\begin{proposition}[Access statuses and exact Clifford compilers]\label{prop:decoding-compilers}
+\grade{Lean-core}
+\begin{enumerate}
+\item[(i)] The four statuses are distinct: failure of descriptive recovery; descriptive recovery, from
+exact reached density labels, with no correct code in the declared language; correct codes that all
+exceed the stated budget; and attainment within budget. `Unknown at this grade' reports the evidence
+available.
+\item[(ii)] For the declared successful exact Clifford accesses, a native single-bit \(X/Z\)
+implementation needs at most one gate layer and one measurement round. The terminal-\(Z\) version needs
+at most two gate layers and one measurement round.
+\item[(iii)] Exact multibit compilers have polynomial bounds on their declared accesses. For \(m\)
+diary bits and \(s\) accessible wires, the exact classical compiler uses at most \(m(4s+3)\) gates,
+depth at most \(m(4s+3)+1\) and at most one measurement round. The exact coherent compiler uses at
+most \(m(12s+5)\) gates and gate layers and no measurement. Each uses \(m\) fresh wires and no \(T\)
+gate.
+\end{enumerate}
+\end{proposition}
+
+On declared exact Clifford accesses, then, recovery compiles with explicit linear scaling in \(m\) and
+\(s\), using \(m\) fresh wires and no \(T\) gate:
+\begin{equation}
+\text{classical:}\ \le m(4s+3)\text{ gates, depth}\ \le m(4s+3)+1;\qquad
+\text{coherent:}\ \le m(12s+5)\text{ gates and layers}.
+\end{equation}
+
+\subsection{Random native decoding depth}\label{sec:s07-depth}
+
+On random native unitaries, exact existence and shallow cost come apart sharply. On the long iid
+\(H/S/T/\mathrm{CX}\) ensemble with full radiation, let \(n\) be the wire count. The \defterm{two-copy
+mixing threshold} \(T_{\rm scr}\) is the least number \(\ell\) of iid source steps obeying
+\begin{equation}
+q_W^\ell \le 2^{-5n},
+\end{equation}
+where \(q_W\) is the norm of the two-copy moment operator off its fixed space. The \defterm{quartic
+escape estimate} concerns an iid native word of length \(L\) on \(n\) wires. Exact success of each
+fixed decoder forces a real polynomial of degree at most four in the unitary entries to vanish, so the
+draw lands in a proper real algebraic zero set \(V\subset SU(D)\) (\(D=2^n\)). Combining that quartic
+constraint with the defining equations of \(SU(D)\) via Bézout's theorem yields
+\begin{equation}
+\sqrt{1+\dim V}\,\deg V\ \le\ 4\,D^{2D^2+1}.
+\end{equation}
+With coset defect at least \(1/(n(n+2))\), the probability of hitting \(V\) decays exponentially in
+\(L/(n(n+2))\) (Appendix~\ref{app:f-3}). The \defterm{properness test} shows that
+the polynomial attached to each fixed decoder is not identically zero, using its values at the
+identity and at the native flip of the diary bit.
+
+\begin{theorem}[Random native decoding depth]\label{thm:decoding}
+\grade{Lean-focused, with published inputs}
+On the iid H/S/T/CX source with \(n\ge4\), fix a nonempty diary and a predeclared finite ancilla cap.
+Take the initial word long enough, in the quartic escape estimate, for the literal pool of codes of
+depth at most \(\max(n,T_{\rm scr})\). Then at full emission the least exact coherent decoding depth
+in the declared language at that cap exceeds \(\max(n,T_{\rm scr})\) with probability at least
+\(1-e^{-n}\).
+\end{theorem}
+
+An exact decoder can exist and be shallow, yet its cost is separate from its existence.
+Theorem~\ref{thm:decoding} makes this sharp: with probability at least \(1-e^{-n}\) over sampled words,
+\begin{equation}
+\max(n,T_{\rm scr})\ <\ \text{least exact coherent depth}\ \le\ \text{compiled inverse-word depth},
+\end{equation}
+while an exact native decoder always exists at full emission by compiling the inverse of the retained
+word with zero fresh ancillas.
+
+Each hypothesis of Theorem~\ref{thm:decoding} has a job. The finite cap and the depth ceiling make the
+pool finite, and the length of the prefix pays for counting it. The escape estimate controls the
+condition each code needs for exact success; Lean derives it from the published theorem cited below.
+The nonempty diary supplies two input labels for the properness test, whose special-unitary argument
+needs \(n\ge4\). Full emission gives the inverse decoder every physical wire. The theorem bounds the
+depth of exact decoders; it says nothing at nonzero error or about the depth of the evolution itself.
+It is not exponential hardness of Harlow--Hayden type~\cite{harlow2013quantum}; it is a lower bound
+relative to \(\max(n,T_{\rm scr})\).
+
+Is this at odds with the depth-1 decoders of the rainbow and five-qubit circuits? It is not. The
+rainbow circuit decodes in one gate layer at cut~3 even with no fresh ancilla (Section~\ref{sec:s03}),
+and the five-qubit circuit in one layer at cuts 3--5. Those are statements about fixed circuits.
+Theorem~\ref{thm:decoding} is about long words drawn from the iid native source, at the stated
+probability, and says nothing about either circuit.
+
+Yoshida and Kitaev work in an idealized Hayden--Preskill model~\cite{yoshida2017efficient}. Let
+\begin{equation}
+U:\mathcal H_{\rm in}\otimes\mathcal H_{\rm h}\to\mathcal H_{\rm h'}\otimes\mathcal H_{\rm rad}
+\end{equation}
+evolve the diary input and the initial hole into the remaining hole and the new radiation. Their
+heralded decoder uses the purifier of the initial hole, a fresh copy of the specified entangled input,
+and \(U^*\). It succeeds with probability \(\Delta\) and conditional fidelity at least
+\(1/(1+\delta_{\rm YK})\), where
+\begin{equation}
+\Delta=\frac{1+\delta_{\rm YK}}{d_{\rm diary} d_{\rm ref}}.
+\end{equation}
+Here \(d_{\rm diary}\) and \(d_{\rm ref}\) are the dimensions of the diary input and its reference,
+and \(\delta_{\rm YK}=d_{\rm ref}d_{\rm h'}\operatorname{tr}\tilde\rho^{\,2}-1\) measures residual
+correlation between the reference and the remaining hole (dimension \(d_{\rm h'}\)) in their reduced
+state \(\tilde\rho\).
+
+Their non-aborting approximate decoder also uses \(U^T\) and costs
+\(O(\sqrt{d_{\rm diary} d_{\rm ref}}\,\mathcal C)\) in their regime, where \(\mathcal C\) is the cost
+of \(U\). Theorem~\ref{thm:decoding} grants neither \(U^*\) nor \(U^T\) as a primitive: its
+full-emission decoder compiles the inverse of the retained word into charged native layers. Their
+upper cost and our lower depth therefore belong to different resource contracts.
+
+Brandão et al.\ lower-bound the strong circuit complexity of states and unitaries by counting finite
+measurements and bounding design moments~\cite{brandao2021models}. We instead count the literal pool of
+fixed-cap decoders and apply an escape estimate to each code's condition for exact success. Haferkamp
+et al.\ and Brandão et al.\ are methodological precedents for different complexity
+observables~\cite{haferkamp2022linear,brandao2021models}. Theorem~1.3 of Becker and Breuillard gives
+anti-concentration on proper algebraic subvarieties~\cite{becker2025uniform}. With that theorem, the
+degree bounds of their Section~3 and an affine B\'ezout bound as published inputs, Lean proves the
+quartic escape estimate for the native source, and from it Theorem~\ref{thm:decoding} and
+Proposition~\ref{prop:clocks}(v) (Appendix~\ref{sec:s07-clocks}).
+
+\subsection{Charged memory, code counts and membership queries}\label{sec:s07-controls}
+
+Black-hole decoding arguments depend sensitively on which observer resources are left uncharged—such
+as classical side-memory, trivial measurement families, or searching for a decoder versus checking one.
+Three companion controls isolate these accounting rules: charging every correlated side-register so
+complexity cannot hide in uncharged classical memory, bounding zero-cost code families, and separating
+verification cost from search cost. The carriers are the charged address source (with \(K\) stored
+data bits), the original two-wire counting carrier, and the two-code membership construction.
+
+\begin{definition*}[Terms]
+\begin{itemize}
+\item In an \defterm{address-late} problem the decoder learns which of \(K\) stored data bits it must
+output only after the encoding is fixed, so it must keep all of them. Every retained register that it
+can later read and that is correlated with the data is charged, recorded classical outcomes included.
+\item The \defterm{charged log-dimension bill} charges \(\log_2\dim\mathcal H\) for the joint retained
+carrier \(\mathcal H\), including every source-correlated register and classical record the later
+decoder can read.
+\item A \defterm{lawful two-operation sweep} is a prefix taking the data into \(\mathcal H\) followed by
+a suffix, depending on the address, taking \(\mathcal H\) to the answer bit; every complete route
+passes through \(\mathcal H\).
+\item A \defterm{code count} asks which targets a stated class of codes can reach. A
+\defterm{projection code} reports the bit of one selected wire from a single final \(Z\) measurement on
+every wire (the paid final full-\(Z\) read), with no prior gates, fresh ancillas, or extra Boolean
+post-processing.
+\item The \defterm{uniform labels} are the \(24\) equally weighted permutations of the four two-bit
+words. Each label assigns the target that reads the first bit of the permuted word, so the six
+balanced Boolean functions on the four words arise as targets, each from four labels.
+\item In the \defterm{two-code membership promise} the two candidates are the fixed wire-projection
+codes, and each \defterm{membership call} asks whether the chosen projection succeeds on all four
+inputs of a hidden source; the decision tree receives no label, target or matrix. \emph{Synthesis
+decision} asks whether the promised source admits a correct code, and \emph{find-or-none} returns one
+or reports none. A \defterm{mask} lists the two answers; the \defterm{all-false mask} is the answer
+pair in which neither projection succeeds.
+\end{itemize}
+\end{definition*}
+
+On the same source, a coherent code with no ancilla and no instruction that has unit Bell fidelity is
+correct on every classical basis input, so the same wire gives a classical code once the final read is
+paid.
+
+\begin{proposition}[Charged memory, code counts and membership queries]\label{prop:decoding-controls}
+\grade{Lean-core, with exact code}
+\begin{enumerate}
+\item[(i)] When every future-readable correlated register is charged, the address-late continuation
+problem needs retained Hilbert-space dimension \(2^K\), and this is sharp. On the charged address
+source the lookup attains \(2^K\). The lawful two-operation sweep has bottleneck \(K\) in the charged
+log-dimension bill; adding its two charges gives \(2K\), which counts one retained carrier twice.
+\item[(ii)] On the original fixed two-wire terminal carrier with reversible relabellings of the diary,
+the classical class with zero ancilla, gate-prefix and Boolean-expression charges has exactly two
+projection codes. With the paid final full-\(Z\) round they hit two of six distinct targets and eight
+of 24 uniform labels. The unit-fidelity reduction on the same source bounds the corresponding coherent
+class with no instruction by the fraction \(1/3\).
+\item[(iii)] Take the actual two-code membership promise, with no ordinary source label and no
+matrices or targets given to the decision tree. Deterministic synthesis decision and find-or-none each
+need two oracle calls in the worst case, and a scan attains two. Checking the whole-code certificate of
+a supplied candidate costs one call.
+\end{enumerate}
+\end{proposition}
+
+Part~(i) is about charged memory: once every future-readable correlated register is paid for, \(2^K\)
+retained dimensions are necessary and the lookup achieves them. The sweep's real bottleneck is \(K\);
+adding its two charges to get \(2K\) pays twice for one carrier. Part~(ii) bounds a family of
+codes, and claims about the resources for individual targets are separate. Part~(iii) prices
+deterministic membership queries only; internal verification, randomized or quantum queries, and
+running the decoder lie outside that price.
+
+For the membership prices, the two-bit OR function has worst-case decision cost two and positive
+certificate size one~\cite{buhrman2002complexity}. The physical construction supplies two literal
+candidate codes and actual sources that realize the all-false mask and both masks with one true entry.
+Under that membership contract, decision and find-or-none cost two and checking a supplied candidate
+costs one. Buhrman and de Wolf do not supply the physical oracle or the predicate on whole codes.
+Table~\ref{tab:decoding} sets all three results beside their resource contracts, and
+Appendix~\ref{app:f} gives the proofs.
+
+% Table for C-29 (OUTLINE: U7.5 carries C-29 as a table).
+\begin{landscape}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{The decoding results of Propositions~\ref{prop:decoding-compilers}
+and~\ref{prop:decoding-controls} and Theorem~\ref{thm:decoding}, each beside its resource contract.
+Each row holds only on its stated carrier. The depth bound is for exact decoding at the fixed cap in
+the declared language; \(T_{\rm scr}\) is the two-copy mixing threshold defined in the text. Proofs are
+in Appendix~\ref{app:f}.}
+\label{tab:decoding}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}}
+\toprule
+Result & Carrier and access & Resource contract & Bound & Grade \\
+\midrule
+Access statuses & the allowed subsystem the test names & declared native classical language; budget charges actual ancillas and instructions & four distinct statuses: descriptive failure; no correct code; all correct codes over budget; attained within budget. `Unknown at this grade' reports evidence & Lean-core \\
+\rowrule
+Single-bit implementation & declared successful exact Clifford accesses & native gate layers and measurement rounds & \(X/Z\): at most one layer and one round; terminal-\(Z\): at most two layers and one round & Lean-core \\
+\rowrule
+Multibit compilers & declared accesses & exact compilation & polynomial bounds & Lean-core \\
+\rowrule
+Charged memory & address-late continuation; charged address source & every future-readable correlated register charged & retained dimension \(2^K\), sharp, attained by lookup; sweep bottleneck \(K\); adding its two charges gives \(2K\) & Lean-core; the sweep with exact code \\
+\rowrule
+Native depth & iid H/S/T/CX source, \(n\ge4\); fixed nonempty diary & declared language at a predeclared finite cap; initial word long enough for the pool of codes of depth at most \(\max(n,T_{\rm scr})\); quartic escape estimate from published theorems & at full emission, least exact coherent depth exceeds \(\max(n,T_{\rm scr})\) with probability \(\ge1-e^{-n}\) & Lean-focused, with published inputs \\
+\rowrule
+Code counts & original fixed two-wire terminal carrier; reversible diary relabellings & zero ancilla, gate-prefix and Boolean-expression charges; paid final full-\(Z\) round & two projection codes; two of six targets; eight of 24 labels; coherent fraction at most \(1/3\) & Lean-core, with exact code \\
+\rowrule
+Membership queries & two-code membership promise; no source label, matrices or targets given & deterministic membership queries only & decision and find-or-none: two (a scan attains two); certificate check: one & Lean-core, with exact code \\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+\paragraph*{Where this section leads.}
+Section~\ref{sec:s08} turns from recovery to entropy: what the exterior leaves undetermined, and how
+it is counted.

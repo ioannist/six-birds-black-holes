@@ -1,0 +1,70 @@
+{
+  "completed_readout": {
+    "all_failures_counted_no": true,
+    "remaining_error_allowance": "9/250",
+    "strict_margin_after_all_errors": "1/8100",
+    "yes_lower_strict": "1199/1620"
+  },
+  "corrected_modes": {
+    "actual_E0_less_than": "1/400",
+    "actual_E0_upper": "1961861/800000000",
+    "all_entry_error_upper": "73/100000000",
+    "canonical_rescaling": "P_h=P_interpolated/sigma(Q_h,P_interpolated)",
+    "old_effect_identified_with_new": false
+  },
+  "hat_fixtures": [
+    {
+      "canonical_pairs_per_patch": 1,
+      "cells": 3,
+      "checked_QP_entries": 1,
+      "checked_QQ_PP_entries": 2,
+      "interpolation_nodes": 4,
+      "wrong_normalization_rejected": true
+    },
+    {
+      "canonical_pairs_per_patch": 2,
+      "cells": 5,
+      "checked_QP_entries": 4,
+      "checked_QQ_PP_entries": 8,
+      "interpolation_nodes": 6,
+      "wrong_normalization_rejected": true
+    },
+    {
+      "canonical_pairs_per_patch": 4,
+      "cells": 9,
+      "checked_QP_entries": 16,
+      "checked_QQ_PP_entries": 32,
+      "interpolation_nodes": 10,
+      "wrong_normalization_rejected": true
+    },
+    {
+      "canonical_pairs_per_patch": 8,
+      "cells": 17,
+      "checked_QP_entries": 64,
+      "checked_QQ_PP_entries": 128,
+      "interpolation_nodes": 18,
+      "wrong_normalization_rejected": true
+    }
+  ],
+  "mesh": {
+    "exact_cells_expression": "2^386+1",
+    "exact_odd_cells": "157608024785577916849116160400574455220318957081861786671793173616982887085988842445657065019539662563226511961227265",
+    "exp256_upper": "2^370",
+    "log2_lower": "842/1215",
+    "max_cell_over_inner_gap": "1/65536",
+    "source_error_square_upper": "1/844424930131968000",
+    "source_error_upper": "1/100000000"
+  },
+  "occupation": {
+    "actual_total_upper": "201/200",
+    "extra_flags": 2,
+    "full_reference_compression_error_upper": "1/250",
+    "joint_failure_probability_upper": "201/13107200",
+    "levels_per_mode": 65536,
+    "occupation_qubits": 32
+  },
+  "old_model_runs": 0,
+  "parent_certificate_sha256": "dc0b8dc248f262e252608c784c7df10e63364d906a0f118a38b36e41ae0294d8",
+  "schema": "bh-smoothness-local-cutoff-v1",
+  "scope": "Source-bound arithmetic and finite small hat-space controls; no huge-mesh enumeration, old/new effect equality, physical sorter, finite mirror or readout implementation, gate/energy/time bill, native source/clock match or milestone acceptance."
+}

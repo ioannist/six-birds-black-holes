@@ -1,0 +1,44 @@
+{
+  "aperture": {
+    "actual_clock_exp_bound": true,
+    "actual_source_gap_not_evaluated": true,
+    "all_B_bit_coarsenings_checked": 16,
+    "continuum_witness_is_not_a_new_completion_gate": true,
+    "strict_raw_and_floor_Page_signature": true,
+    "thermal_purity": "4/5"
+  },
+  "milestone": "P9.SMOOTHNESS",
+  "milestone_accepted": false,
+  "not_proved": [
+    "continuum receiver/PDE",
+    "actual native named-wire/capture/digit adapter",
+    "whole original radiation-prefix ownership",
+    "numerical actual gamma_AB",
+    "coupled gravity or total apparatus conservation"
+  ],
+  "original_milestones_complete": 77,
+  "packet": {
+    "H2_compact_envelope": true,
+    "I": "35/64",
+    "J1": "5*pi**2/16",
+    "J2": "pi**4/2",
+    "canonical_CCR": true,
+    "number_tail_constant_lt_256": true
+  },
+  "reset_channel": {
+    "K0_dagger_K0": "(1-p)I",
+    "actual_convex_isometry_channel": true,
+    "all_four_input_matrix_units": true,
+    "bad_discard_reset_control_rejected": true,
+    "inserted_pointer_guard_required": true,
+    "old_whole_field_purity": "17/50",
+    "reset_emitted_field_purity": "4901/10000",
+    "retained_reference_uniform": true
+  },
+  "schema": "bh-source-reset-page-return-v1",
+  "source_hashes": {
+    "review/work/P9_SMOOTHNESS/FiniteSourceHistoryHostReturn.md": "24632926e616549828bc741715173788f1794392f5a31a48a603423dee56c9a2",
+    "review/work/P9_SMOOTHNESS/PhysicalPagePrefixReturn.md": "f0bffaf173a8e2496c322cb61629fb2f71ba2aed476723734aafd63f988fc14a",
+    "scripts/check_source_reset_page_return.py": "ab77383a7e1bdf054dd69caa729d9b03ec5b8eb55ac5abbcb055a220ad2102ce"
+  }
+}

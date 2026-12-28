@@ -1,0 +1,220 @@
+{
+  "fields": {
+    "bridges/singularity/calibration/CONTRACT.json": {
+      "retained_original_obligations": [
+        "RESULT_BRIDGES_SINGULARITY_CALIBRATION_0",
+        "RESULT_BRIDGES_SINGULARITY_CALIBRATION_1",
+        "RESULT_BRIDGES_SINGULARITY_CALIBRATION_2",
+        "RESULT_BRIDGES_SINGULARITY_CALIBRATION_3"
+      ]
+    },
+    "bridges/singularity/curvature/CONTRACT.json": {
+      "retained_original_obligations": [
+        "RESULT_BRIDGES_SINGULARITY_CURVATURE_0",
+        "RESULT_BRIDGES_SINGULARITY_CURVATURE_1",
+        "RESULT_BRIDGES_SINGULARITY_CURVATURE_2"
+      ]
+    },
+    "bridges/singularity/exit_limit/CONTRACT.json": {
+      "retained_original_obligations": [
+        "RESULT_BRIDGES_SINGULARITY_EXIT_LIMIT_0",
+        "RESULT_BRIDGES_SINGULARITY_EXIT_LIMIT_1",
+        "RESULT_BRIDGES_SINGULARITY_EXIT_LIMIT_2"
+      ]
+    },
+    "bridges/soft_hair/bms/CONTRACT.json": {
+      "retained_original_obligations": [
+        "RESULT_BRIDGES_SOFT_HAIR_BMS_0",
+        "RESULT_BRIDGES_SOFT_HAIR_BMS_1",
+        "RESULT_BRIDGES_SOFT_HAIR_GREYBODY_1"
+      ]
+    },
+    "bridges/soft_hair/greybody/CONTRACT.json": {
+      "retained_original_obligations": [
+        "RESULT_BRIDGES_SOFT_HAIR_GREYBODY_0",
+        "RESULT_BRIDGES_SOFT_HAIR_GREYBODY_1",
+        "RESULT_BRIDGES_SOFT_HAIR_GREYBODY_2"
+      ]
+    },
+    "bridges/temperature/first_law/CONTRACT.json": {
+      "retained_original_obligations": [
+        "RESULT_BRIDGES_TEMPERATURE_FIRST_LAW_0",
+        "RESULT_BRIDGES_TEMPERATURE_FIRST_LAW_1",
+        "THERMAL_ENTANGLEMENT_AREA_TANGENT_MATCH"
+      ]
+    },
+    "bridges/temperature/normalization/CONTRACT.json": {
+      "retained_original_obligations": [
+        "RESULT_BRIDGES_TEMPERATURE_NORMALIZATION_0",
+        "RESULT_BRIDGES_TEMPERATURE_NORMALIZATION_1",
+        "RESULT_BRIDGES_TEMPERATURE_NORMALIZATION_2"
+      ]
+    },
+    "bridges/temperature/sign/CONTRACT.json": {
+      "retained_original_obligations": [
+        "RESULT_BRIDGES_TEMPERATURE_SIGN_0",
+        "RESULT_BRIDGES_TEMPERATURE_SIGN_1",
+        "RESULT_BRIDGES_TEMPERATURE_SIGN_2",
+        "RESULT_BRIDGES_TEMPERATURE_SIGN_3"
+      ]
+    },
+    "closure/approximate/RESULTS.json": {
+      "retained_physical_recognition": [
+        "THERMAL_HAWKING_RECOGNITION",
+        "SCR_PHYSICAL_DYNAMICS_RECOGNITION",
+        "SMOOTH_FIELD_AND_MATERIAL_RECOGNITION",
+        "SMOOTH_FORMATION_AND_STRESS_RECOGNITION",
+        "UNIFORM_UNKNOWN_ENCODING_DECODER"
+      ]
+    },
+    "closure/exact/CONTRACT.json": {
+      "unvalued_physical_obligations": [
+        "EXACT_WEDGE_RECOGNITION_INDEPENDENCE_EXPOSURE",
+        "THERMAL_HAWKING_RECOGNITION",
+        "SCR_PHYSICAL_DYNAMICS_RECOGNITION",
+        "SMOOTH_FORMATION_AND_STRESS_RECOGNITION",
+        "SMOOTH_MATERIAL_HARDWARE_RETURN",
+        "UNIFORM_UNKNOWN_ENCODING_DECODER",
+        "EXTERNAL_C2_C4_PHYSICAL_MATCH"
+      ]
+    },
+    "closure/scrambling_source/RESULTS.json": {
+      "retained_unproved": [
+        "SCR_PHYSICAL_DYNAMICS_RECOGNITION",
+        "SCR_OLD_PREPARATION_OR_IID_PRIOR_EQUALITY",
+        "SCR_LOGICAL_SOURCE_INDEPENDENCE",
+        "SCR_HARDNESS_OR_SMOOTHNESS_COROLLARY_INPUTS",
+        "SCR_STRONGER_NEAR_PAGE_EXACT_AND_MECHANIZATION"
+      ]
+    },
+    "closure/smoothness_adapter/CONTRACT.json": {
+      "remaining_original_obligations": [
+        "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+        "SMOOTH_INSERTED_TOTAL_STRESS",
+        "SMOOTH_MATERIAL_HARDWARE_RETURN",
+        "SMOOTH_WHOLE_FIELD_RADIATION_MATCH",
+        "SMOOTH_ORIGINAL_BINARY_QUANTUM_HISTORY",
+        "SMOOTH_PHYSICAL_OBSERVER_RESOURCE_MATCH",
+        "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION",
+        "SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH"
+      ]
+    },
+    "closure/translation/CONTRACT.json": {
+      "retained_physical_atoms": [
+        "REPLICA_CONTINUUM_JT_EINSTEIN",
+        "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+        "SCR_PHYSICAL_DYNAMICS_RECOGNITION",
+        "SCR_PRIOR_UNIFORMITY_MATCHING",
+        "SCR_HARDNESS_INPUT",
+        "SCR_SMOOTHNESS_INPUT",
+        "TEMPERATURE_ABSOLUTE_C4_MATCH",
+        "THERMAL_HAWKING_RECOGNITION",
+        "TRANSLATION_PHYSICAL_OBSERVER_GLOBAL_RECOGNITION",
+        "C5_ORIGINAL_TIME_AND_SOURCE_RETURN"
+      ]
+    },
+    "closure/translation/RESULTS.json": {
+      "retained_physical_atoms": [
+        "REPLICA_CONTINUUM_JT_EINSTEIN",
+        "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+        "SCR_PHYSICAL_DYNAMICS_RECOGNITION",
+        "SCR_PRIOR_UNIFORMITY_MATCHING",
+        "SCR_HARDNESS_INPUT",
+        "SCR_SMOOTHNESS_INPUT",
+        "TEMPERATURE_ABSOLUTE_C4_MATCH",
+        "THERMAL_HAWKING_RECOGNITION",
+        "TRANSLATION_PHYSICAL_OBSERVER_GLOBAL_RECOGNITION",
+        "C5_ORIGINAL_TIME_AND_SOURCE_RETURN"
+      ]
+    },
+    "closure/wedge_source/RESULTS.json": {
+      "retained_unproved": [
+        "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+        "REPLICA_CONTINUUM_JT_EINSTEIN",
+        "WEDGE_OLD_READOUT_APPROXIMATE_RETURN",
+        "EXACT_WEDGE_RECOGNITION_INDEPENDENCE_EXPOSURE"
+      ]
+    },
+    "closure/witness_return/CONTRACT.json": {
+      "retained_unproved": [
+        "SINGULARITY_NORMAL_ORIGINAL_SPATIAL_RETURN",
+        "SINGULARITY_PHYSICAL_CALIBRATION",
+        "SINGULARITY_GROWING_PROBE_FAMILY_RETURN",
+        "SINGULARITY_COHERENT_ROUTE_UNION_SAFETY",
+        "FULL_GOAL_AND_SOURCE_RECOGNITION"
+      ]
+    }
+  },
+  "full_goal_complete": false,
+  "meaning": "Manual semantic source-to-atom aliases to review. Original source text is retained verbatim; mapping to a narrower positive atom is allowed only for an exact accepted consumer match.",
+  "policy": {
+    "EXTERNAL_C2_C4_PHYSICAL_MATCH": {
+      "category": "external"
+    },
+    "FULL_GOAL_AND_SOURCE_RECOGNITION": {
+      "category": "source",
+      "next_attempt": "Execute P9.AUDIT against the full goal, original proposal and A-C/T1-T9 requirements, using all ten original residual roots and exact source/consumer scopes. Carry accepted proofs once; leave every missing original physical/mathematical/external requirement unfinished, and select its next construction without changing the objective."
+    },
+    "SCR_HARDNESS_OR_SMOOTHNESS_COROLLARY_INPUTS": {
+      "category": "hardness",
+      "partial_payload": "Selected-MM finite receiver/correlation input is paid by P9.APPROX; independent positive-tolerance native hardness is not inferred from design or that receiver.",
+      "witness_task": "P9.APPROX"
+    },
+    "SCR_OLD_PREPARATION_OR_IID_PRIOR_EQUALITY": {
+      "category": "source",
+      "imported_status": "not_claimed",
+      "next_attempt": "Keep the old raw-block, primary iid-native and selected MM/net-pushforward laws distinct. If an equality or transferred probability is asserted, compare their actual preparation maps and word masses and prove a matching coupling/error return; the accepted MM-local certificates do not establish old-prior equality."
+    },
+    "SCR_STRONGER_NEAR_PAGE_EXACT_AND_MECHANIZATION": {
+      "category": "critical",
+      "imported_status": "not_claimed",
+      "next_attempt": "For a stronger claim, first specify the source, clock measure, row norm and mechanization grade. Full-clock average MM error does not give a rare/Page-row supremum. Its exact island rows are already refuted; use a different exact source for that question. A requested new kernel Haar/Uhlmann formalization needs its own measure/norm adapter beyond the accepted written analytic boundary.",
+      "witness_task": "P9.APPROX"
+    },
+    "SINGULARITY_COHERENT_ROUTE_UNION_SAFETY": {
+      "category": "singularity",
+      "negative_scope": "proved_scoped_coherent_union_counterexample",
+      "next_attempt": "Carry the accepted original P43 coherent-union needle/capacity counterexample. For a proposed safe alternative, specify the changed admissible route-union class and prove a positive ledger/control estimate that excludes that actual failure before transporting capacity bounds.",
+      "witness_task": "P7.CURVATURE"
+    },
+    "SINGULARITY_GROWING_PROBE_FAMILY_RETURN": {
+      "category": "normal",
+      "imported_status": "not_claimed",
+      "next_attempt": "If a growing-probe corollary is claimed, fix the actual spatial algebra and allowed j-dependent probes with norm/modulus and acquisition costs; prove uniform returned expectations or exhibit source/probe escape. Fixed declared all-test payloads do not automatically control arbitrary growing probes."
+    },
+    "SINGULARITY_NORMAL_ORIGINAL_SPATIAL_RETURN": {
+      "category": "normal",
+      "negative_scope": "proved_original_spatial_normality_obstruction",
+      "witness_task": "P7.CURVATURE"
+    },
+    "SMOOTH_FIELD_AND_MATERIAL_RECOGNITION": {
+      "category": "field",
+      "next_attempt": "Fix the claimed whole-field/4D source, derive its actual radiation-algebra/finite-port covariance and entropy-error map, and independently construct the material sensor/storage/native/readout realization with full cost/errors. Preserve both components before invoking a physical receiver corollary."
+    },
+    "SMOOTH_FORMATION_AND_STRESS_RECOGNITION": {
+      "category": "smooth"
+    },
+    "THERMAL_ENTANGLEMENT_AREA_TANGENT_MATCH": {
+      "category": "thermal",
+      "imported_status": "not_claimed",
+      "next_attempt": "If an entanglement-area tangent identification is asserted, specify the actual quantum state, reference/tangent family and physical area observable; prove its entropy variation/area/energy dictionary and units at that source. The accepted finite/continuum thermodynamic charge-work law has different variations and does not supply this adapter."
+    },
+    "TRANSLATION_PHYSICAL_OBSERVER_GLOBAL_RECOGNITION": {
+      "category": "observer",
+      "next_attempt": "Choose the actual source, observer/operation/resource class and stationary/global/evaporating regime for the consuming theorem; construct its state/readout/clock/admissibility/cost map and errors. A finite declared-source point supplies no policy-uniform or global physical identification."
+    },
+    "UNIFORM_UNKNOWN_ENCODING_DECODER": {
+      "category": "unknown_encoding",
+      "imported_status": "not_claimed",
+      "next_attempt": "If this stronger corollary is asserted, fix an unavailable-encoding ensemble and the decoder information pattern. Construct ONE physically admissible source-independent decoder meeting the same-channel/reference fidelity for every allowed encoding, or prove its obstruction; a separately calibrated decoder for each known word does not satisfy that quantifier.",
+      "witness_task": "P9.APPROX"
+    },
+    "WEDGE_OLD_READOUT_APPROXIMATE_RETURN": {
+      "category": "source",
+      "imported_status": "not_claimed",
+      "next_attempt": "Fix the original wedge-source observable/readout before importing an approximate claim. Apply the accepted old-floor obstruction where its source matches; the selected nearest-up MM result is a distinct readout return and cannot silently prove old-floor agreement.",
+      "witness_task": "P9.APPROX"
+    }
+  },
+  "schema": "bh-retained-source-alias-policy-v1"
+}

@@ -1,0 +1,159 @@
+{
+  "closest_inspected_source": {
+    "path": "/home/repos/six-birds-qg-gr/review_2026/execution/p1484_c4_timelike_local_reconstruction_source/EinsteinLocal.lean.txt",
+    "reason_not_absolute_coefficient_delivery": "The coefficient eta=1/(4*GN*hbar) is an explicit hypothesis. The conclusion is a conditional pointwise Einstein tensor equation, not construction of the coefficient or identification of actual BH shell entropy/area/units. No import or kernel-check claim is made for this exploratory source.",
+    "roots": [
+      "SixBirdsQGGR.Continuum.P1484.entropy_coefficient",
+      "SixBirdsQGGR.Continuum.P1484.cft_local_einstein"
+    ],
+    "sha256": "e86d6ba1d0422bd847e35d7e0803cd3cb31af726385b44f5237bb517114a553b",
+    "signature_excerpts": [
+      {
+        "lines": [
+          212,
+          218
+        ],
+        "text": "theorem entropy_coefficient (GN hbar eta : \u211d)\n    (hGN : GN \u2260 0) (hhbar : hbar \u2260 0)\n    (heta : eta = 1 / (4 * GN * hbar)) :\n    2 * Real.pi / (hbar * eta) = 8 * Real.pi * GN := by\n  rw [heta]\n  field_simp [hGN, hhbar]\n  <;> ring"
+      },
+      {
+        "lines": [
+          222,
+          235
+        ],
+        "text": "theorem cft_local_einstein\n    (E T : Tensor i) (hE : E.IsSymm) (hT : T.IsSymm)\n    (Lambda eta hbar GN : \u211d) (heta : eta \u2260 0) (hhbar : hbar \u2260 0)\n    (hGN : GN \u2260 0) (hunits : eta = 1 / (4 * GN * hbar))\n    (c area modular : Vector i \u2192 \u211d)\n    (hc : \u2200 v, FutureUnit v \u2192 c v \u2260 0)\n    (harea : \u2200 v, FutureUnit v \u2192 area v = -(c v) * (E v v + Lambda * lorentz v v))\n    (hmodular : \u2200 v, FutureUnit v \u2192 modular v = c v * T v v)\n    (hstationary : \u2200 v, FutureUnit v \u2192\n      eta * area v + (2 * Real.pi / hbar) * modular v = 0) :\n    E + Lambda \u2022 lorentz = (8 * Real.pi * GN) \u2022 T := by\n  rw [\u2190 entropy_coefficient GN hbar eta hGN hhbar hunits]\n  exact cft_local_tensor E T hE hT Lambda eta hbar heta hhbar\n    c area modular hc harea hmodular hstationary"
+      }
+    ]
+  },
+  "expected_canonical_modules": [
+    {
+      "expected_module": "Continuum/EinsteinDictionary",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/EinsteinDictionary.lean",
+      "present": false
+    },
+    {
+      "expected_module": "Continuum/EinsteinLocal",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/EinsteinLocal.lean",
+      "present": false
+    },
+    {
+      "expected_module": "Continuum/EinsteinGlobal",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/EinsteinGlobal.lean",
+      "present": false
+    },
+    {
+      "expected_module": "Continuum/C4Obstruction",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/C4Obstruction.lean",
+      "present": false
+    }
+  ],
+  "external_node": "E.C4",
+  "full_goal_complete": false,
+  "independent_review_requested": false,
+  "milestone": "P7.C4_ADAPTER",
+  "milestone_complete": false,
+  "next_active_milestone": "P7.FIRST_LAW",
+  "next_local_step_when_delivered": "Inspect and hash-pin exact delivered source and transitive import closure, copy selected sources locally without sibling cache mutation, kernel check, and apply the accepted two-shell/global-curve adapters with actual recognition proofs.",
+  "next_upstream_obligation": "V2.C4.DICTIONARY: construct the actual volume/area/entropy/energy/tangent dictionary with coefficient, units/reference and matched consumer rule.",
+  "observation_scope": "Bounded current upstream backlog, expected canonical modules and closest inspected source signatures; not a corpus-wide nonexistence theorem.",
+  "observed_utc": "2026-11-01T18:39:30.017299+00:00",
+  "owner": "six-birds-qg-gr",
+  "recheck_trigger": "Delivery notification or relevant C4 backlog/source change; carry this scoped observation while unchanged rather than repeat a corpus search.",
+  "remaining_external_inputs": [
+    "Actual delivered absolute area coefficient theorem with its assumptions and checked exported roots.",
+    "Actual shell natural-log entropy, area and units recognition, including reference entropy.",
+    "Global entropy/area curve recognition if the physical entropy derivative is claimed; finite samples alone are insufficient."
+  ],
+  "review_reuse_reason": "No new theorem or milestone completion asserted. Accepted Norm review already covers the unchanged conditional adapters.",
+  "schema": "bh-c4-availability-v1",
+  "selected_upstream_rows": [
+    {
+      "depends_on": [
+        "V2.D3.RECONSTRUCT",
+        "V2.C2.FAMILY"
+      ],
+      "evidence": null,
+      "id": "V2.C4.DICTIONARY",
+      "lean_modules": [
+        "Continuum/EinsteinDictionary"
+      ],
+      "statement": "Construct volume/area/entropy/energy/tangent dictionary with units, coefficient 1/(4G_N*hbar), reference entropy and selected D3 convention; export matched consumer rule.",
+      "status": "planned"
+    },
+    {
+      "depends_on": [
+        "V2.C4.DICTIONARY"
+      ],
+      "evidence": null,
+      "id": "V2.C4.LOCAL",
+      "lean_modules": [
+        "Continuum/EinsteinLocal"
+      ],
+      "statement": "Prove conditional Jacobson implication with all local conformal-vacuum small-ball fixed-volume premises explicit and separately construct analytic applicability.",
+      "status": "planned"
+    },
+    {
+      "depends_on": [
+        "V2.C4.LOCAL",
+        "V2.C3.BRACKETS"
+      ],
+      "evidence": null,
+      "id": "V2.C4.GLOBAL",
+      "lean_modules": [
+        "Continuum/EinsteinGlobal"
+      ],
+      "statement": "Prove all-point/all-ball nonlinear/global return with regularity/boundaries and Lambda term; Lambda=0 requires named additional premise.",
+      "status": "planned"
+    },
+    {
+      "depends_on": [
+        "V2.C4.DICTIONARY"
+      ],
+      "evidence": null,
+      "id": "V2.C4.NEGATIVE",
+      "lean_modules": [
+        "Continuum/C4Obstruction"
+      ],
+      "statement": "Construct the scoped negative-certificate interface over a frozen admissible embedding family, with coverage and original-payload obstruction soundness; deliver actual foreclosure only with an accepted certificate, or refute that obstruction with a matching lawful positive witness.",
+      "status": "planned"
+    }
+  ],
+  "sibling_mutated": false,
+  "source_bindings": [
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/plans/theorem_backlog.json",
+      "sha256": "1b337a23467393326dce2676eb3a0d7fb680cbecf506a93522f907da3fbb9a15"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/STATE.md",
+      "sha256": "76e103ca3c4961e0fe0b525676c2f216d2a52475023c9df8971f93995547e8f5"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/plans/V2_ALIGNMENT.md",
+      "sha256": "a519c87417d29d0d4b5bfb59f9e23b80fc5fafefefae1fd56b867934c9b465ef"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/lean/SHARED_MODULES.md",
+      "sha256": "2277f06c6d4654c416cd20934d4487e7d7ba582dc884107eb5f0c0fb59d98138"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/research/D3_C4_DICTIONARY_CORPUS_20261028.md",
+      "sha256": "b5e1c53656e35cbf3c26f97e001d2d199afa89e498229fd9618be81b0ea238bc"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/review_2026/execution/p1484_c4_timelike_local_reconstruction_source/EinsteinLocal.lean.txt",
+      "sha256": "e86d6ba1d0422bd847e35d7e0803cd3cb31af726385b44f5237bb517114a553b"
+    }
+  ],
+  "source_or_model_runtime_performed": false,
+  "status": "matching_absolute_coefficient_not_delivered_at_observed_snapshot",
+  "unchanged_local_adapter": {
+    "acceptance": "review/execution/P7_TEMP_NORM_ACCEPTANCE_v01.json",
+    "acceptance_sha256": "a187c59e49f27f95670bca6cfe418fa891361b1529ec574a5e1120cca30a7066",
+    "accepted_milestone": "P7.TEMP_NORM",
+    "new_lean_roots": 0,
+    "roots": [
+      "SixBirdsBH.Thermodynamics.Norm.recognized_normalization_return",
+      "SixBirdsBH.Thermodynamics.Norm.PhysicalCurve.actual_source_curve_return"
+    ]
+  }
+}

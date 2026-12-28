@@ -1,0 +1,306 @@
+% Section 1: Introduction and overview of results.
+\section{Introduction}\label{sec:s01}
+
+Six puzzles have shaped the study of black holes: information loss and the Page curve, recovery versus
+decoding cost, entropy and thermodynamics, hair, the AMPS firewall, and the singularity. When a
+reduced account of an evaporating hole mispredicts or fails to recover something, we ask where the
+failure comes from. It may come from the variables available outside the hole, from the law used to
+predict how those variables evolve, or from the access and decoding budget of the observer.
+% gloss: budget (plain sense here; the interior-access budget is glossed below)
+Because these six puzzles are usually posed in mismatched frameworks, hidden assumptions easily slip
+between them. Checking all six on one machine-verified finite model isolates which hypotheses actually
+drive each tension—such as whether scrambling is needed, or which Bell constraints force an AMPS-like
+drop.
+% lint: program begin
+This three-way diagnostic originates in the Six Birds programme, which separates missing outside
+variables from misspecified evolution laws and tests which premises carry a closure theorem
+(Section~\ref{sec:s12-sixbirds}). Here we add the observer's access and decoding budget and test all
+three mechanisms on one explicit circuit.
+% lint: program end
+
+We answer this question on one explicit finite model. One fixed evaporation circuit of five qubits
+and nine gates gives a finite readout for each of the six puzzles (Figure~\ref{fig:circuit}). A
+\defterm{finite readout} is a proved law, bound or attained construction for a quantity or operation
+tied to a puzzle, established on the circuit's specified preparation and dynamics or linked to them by
+a stated identification. All six are proved in \defterm{Standalone Lean}: a separate build verified by
+the kernel of the Lean proof assistant, with its own audit of axioms.
+
+On its named tests, and without classifying the physical paradoxes, the circuit places the failure
+differently for different puzzles. For entropy and hair the missing distinction is in the outside variables. For the next entropy
+reading the fault is in the Hawking-style law, not in the variables kept. For recovery it is the
+access and decoding budget, and for AMPS a limit on joint access. For the singularity the finite results assign none of the three. Theorem~\ref{thm:one} gives each
+answer with its scope.
+
+\paragraph*{The circuit in brief.}
+The terms below are used throughout.
+\begin{itemize}
+\item A \defterm{wire} is one physical qubit of the circuit; the wire count \(n\) counts the original
+scheduled qubits.
+% gloss: wire count
+\item The \defterm{clock} \(t\) counts the wires emitted so far. Cut \(t\) separates those \(t\)
+wires, the radiation, from the wires still in the hole.
+\item The one-qubit \defterm{diary} is the input the recovery questions ask about, like a message
+thrown into the hole: either its basis value or, when it is Bell-paired with a reference, the quantum
+information it carries.
+\item The two-qubit \defterm{formation register} holds the \defterm{formation label}, a basis value
+that indexes a specified finite set of formation inputs. The labels are inputs of the model, not a
+physical formation history.
+\item Two \defterm{conditioned} families fix the formation label. In the classical family the diary
+also has a fixed basis value; in the quantum family the diary starts in a Bell pair with an outside
+reference. Three further preparations pair the formation register maximally with an outside
+purifier: two with a basis diary, one for each diary value, and the \defterm{fully purified
+preparation}, whose diary is also Bell-paired with its reference.
+\end{itemize}
+The circuit is a legal evaporation schedule. A \defterm{legal} schedule obeys declared rules on
+clocks, support, chronology and resources; in particular, gates act only on qubits still in the hole.
+% gloss: legal schedule
+Entropies of the circuits' radiation are measured in bits by the
+\defterm{Rényi-2} entropy
+\begin{equation}
+S_2(\rho)=-\log_2\operatorname{tr}(\rho^2).
+\end{equation}
+
+\paragraph*{Conventions.}
+A \defterm{carrier} is the system on which a result is proved: a circuit, a finite source, or a
+spacetime with its fields. Each result names its carrier, and results on different carriers are joined
+only where a stated map joins them. In particular, no map is claimed between the five-qubit circuit
+and the four-dimensional history. Several carriers below are called \emph{original}: they are the
+specific finite models introduced in the programme's original research proposal
+(Section~\ref{sec:s11}).
+
+The wires of the five-qubit circuit are set in sans serif
+(\(\wire{C},\wire{L},\wire{D},\wire{B},\wire{A}\)); other capital letters naming registers, sites,
+sets or functions are local to the section that introduces them. Circuit Rényi-2 entropies and the
+floored bare Rényi-2 entropy of Section~\ref{sec:s04-prefix} use \(\log_2\) (bits). Natural
+logarithms \(\ln\) (nats) are used for Kullback--Leibler (KL) losses, Shannon entropies in
+Section~\ref{sec:s08}, and the compact-reader entropies of Section~\ref{sec:s04-entropy}. Accordingly,
+log-dimension means \(\log_2\dim\) in bits in Section~\ref{sec:s07} and \(\ln\) of interior dimension
+in nats in Section~\ref{sec:s08}. Throughout, \(c=k_{\rm B}=1\); Section~\ref{sec:s08}
+works in code units before restoring \(G\) and \(\hbar\) explicitly, while Sections~\ref{sec:s10}
+and~\ref{sec:s04} use geometric units \(G=c=1\). Table~\ref{tab:main} indexes the main results,
+Table~\ref{tab:notation} collects the notation, and Appendix~\ref{app:m} glosses the vocabulary.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_circuit.pdf}
+\caption{\textbf{One fixed five-qubit circuit gives a scoped finite readout for each of the six
+puzzles.} (a) Nine-gate schedule; grey marks hole wires, one emitted per cut in the order
+\(\wire{C},\wire{L},\wire{D},\wire{B},\wire{A}\). Numbered tags locate the six readouts: filled tags
+for the two general-kind ones, open tags for the four restricted ones (Section~\ref{sec:s02}).
+(b) Conditioned radiation Rényi-2 entropy: \(\min\{t,5-t\}\) on \(P_1\) and \(\min\{t,6-t\}\) on
+\(P_2\). At cut 2, exact classical saturation rules out perfect reading of any differing label by both
+sides; the quantum point carries a reference and is not covered. Standalone Lean.}
+\label{fig:circuit}
+\end{figure}
+
+% The six readouts (stated in full in Theorem 1 and Table 3).
+\paragraph*{The six readouts.}
+Theorem~\ref{thm:one} in Section~\ref{sec:s02} states the six readouts precisely, and
+Table~\ref{tab:readouts} lists each with its preparations, cuts, interventions and \defterm{linked
+comparisons}: separately specified comparison objects whose proved connection or comparison-only role
+is stated. Two readouts recur throughout. A \defterm{Page path} is an entropy trajectory with
+\begin{equation}
+S_2(t)=\min\{t,\,n-t+\meff\}
+\end{equation}
+at every cut, where \(\meff=0\) on the classical branch and \(\meff=1\) on the quantum branch; every
+preparation of either conditioned family follows its path. Exact coherent decoding from the radiation
+alone first becomes possible at cut 3, with least depth one layer from then on. The other four are
+\defterm{restricted readouts}, holding only within stated restrictions.
+
+\paragraph*{What is new.}
+\begin{enumerate}
+\item \emph{One circuit, six puzzles.} One fixed five-qubit, nine-gate legal schedule gives
+\defterm{source-linked} finite readouts for all six puzzles (Standalone Lean, Section~\ref{sec:s02}).
+A readout is source-linked when proved on the circuit's own preparation and dynamics or tied to them
+by a stated identification. Four of the six are restricted.
+\item \emph{No perfect reading from both sides.} On legal schedules at any wire count, take
+\defterm{pure closed inputs}: pure states of the whole physical carrier, with no outside reference or
+environment. Where they saturate conditioned classical Rényi-2 entropy exactly, Standalone Lean rules
+out perfect reading of a nontrivial \defterm{sector label} by both sides, because the smaller marginal
+is maximally mixed. A \defterm{code sector} is a direct-sum block of a shared-centre code with a fixed
+central label, and a sector label names one. The same build certifies two attained
+\defterm{class-specific wire minima}, the fewest wires allowed in two circuit classes
+(Section~\ref{sec:s02}).
+\item \emph{Conditional closure, with its premises met.} The \defterm{conditional closure theorem}
+(Section~\ref{sec:s03}) has its premises met by the five-qubit circuit and by a separate rainbow
+circuit (five wires preparing two Bell pairs plus a Hadamard on the diary), without requiring two-copy
+scrambling. A separate approximate assembly has an attained instance on 127 qubits.
+\item \emph{A Hawking-style rule on a fixed schedule.} The \defterm{rows} are the conditional
+next-step laws given the current clock and entropy. Within each conditioned family, preparations come
+from one baseline by Pauli frame changes; we call such a catalogue \defterm{Pauli-related}.
+% gloss: Pauli-related catalogue
+On a known legal Clifford schedule with a Pauli-related catalogue, retained clock and any finite
+prior, clock and Rényi-2 entropy fix the actual next-step law (\defterm{Lean-core}: kernel-checked in
+the main core audit). The \defterm{clamped Hawking-style law}, adding one bit per emission up to
+\(n\), errs at every active emission from the first saturation clock on pure-start paths; the actual
+law on positive-probability rows repairs it with no added memory (Section~\ref{sec:s05}). Separately,
+one-time entropy laws do not fix two-time transition laws across ensembles
+(Appendix~\ref{sec:s05-twotime}).
+\item \emph{Three physical results on one constructed history.} On a separate four-dimensional
+spacetime with engineered total source and prescribed late mass loss, one metric and source carry
+formation and future completeness, early Bell correlation, and growing late radiation entropy
+(Section~\ref{sec:s04}).
+\end{enumerate}
+
+% The closure theorem, in brief (full statement in Theorem 3).
+\paragraph*{The conditional closure theorem.}
+The conditional closure theorem (Theorem~\ref{thm:closure}, Lean-core) is stated on the
+\defterm{constructed finite layer}: a finite host of state spaces, admitted time-ordered operations,
+probability laws, whole-prefix instruments, and a bounded translation to tests on the radiation.
+
+Its first premise asks that actual rows agree with the \defterm{finite island law} wherever clock and
+entropy occur with positive probability. On \(n\) wires with integer shift \(\meff\ge 0\), at each
+clock \(t<n\) this deterministic rule moves with probability one to
+\begin{equation}
+\bigl(t+1,\ \min\{t+1,\ n-(t+1)+\meff\}\bigr),
+\end{equation}
+and absorbs at \(t=n\); it is not a quantum extremal surface computation. The other two premises are a
+Bell threshold and an \defterm{ancilla cap}, the largest number of fresh ancillas the coherent decoder
+may use, of at least the number of diary qubits. Together they yield six \defterm{finite closure targets},
+including zero \defterm{intrinsic prediction deficit} (extra predictive KL loss from discarding
+microscopic history) and recovery at each least \defterm{interior-access budget} in hole wires
+(Section~\ref{sec:s03}). A separate approximate assembly bounds island-law error from supplied
+mean-purity bounds, with an instance on the \defterm{selected 127-qubit circuit law}
+(Section~\ref{sec:s03-approx}).
+
+\paragraph*{Four senses, evidence grades, and scope.}
+We keep four senses of the account separate, joined only where a proof joins them
+(Figure~\ref{fig:senses}): the finite unitary framework, the constructed finite layer, the fixed
+five-qubit circuit, and the separate four-dimensional history. For sufficiently small deformation
+parameter \(a_{\rm tr}\), the four-dimensional history joins coupled formation and endpoint, outgoing
+radiation and entropy, and the propagated field with its receiver.
+
+Every result carries an evidence grade, defined in full in Table~\ref{tab:grades}
+(Section~\ref{sec:s13}). \defterm{Lean-core}, \defterm{Lean-theory}, \defterm{Standalone Lean} and
+\defterm{Lean-focused} denote kernel-checked proofs in their respective audits. \defterm{Exact code}
+recomputes stated finite values from public code, and \defterm{Published input} marks a cited theorem
+taken as hypothesis. \defterm{Written analysis} denotes a written proof in the proof supplement for
+continuum steps outside Mathlib (Lean's standard mathematical library).
+% gloss: written analysis
+Section~\ref{sec:s11} records the programme limits, the failure of the original proposal's H0--H9
+unequal-law condition (H4), and the four open problems. Section~\ref{sec:s12} situates this work in
+its research lineage and earlier black-hole models~\cite{broda2021causal,lu2026entanglement,hotta2018softhairenhanced,akers2024black}.
+Table~\ref{tab:main} summarizes the main results.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/fig2_senses.pdf}
+\caption{\textbf{The four senses of the account, joined only where a proof joins them.} Box 1: the
+finite unitary framework with one-way emission and a declared area observable. Box 2: the constructed
+finite layer carrying Theorem~\ref{thm:closure}. Box 3: the five-qubit circuit, whose Page paths supply
+the row premise of Theorem~\ref{thm:closure}. Box 4: the separate four-dimensional history at
+Constructed Matched-Smooth Realization status (Section~\ref{sec:s04}), built with an engineered total
+source and prescribed late mass loss.
+% gloss: Constructed Matched-Smooth Realization
+The L-shaped dashed divider separating Box~4 from Boxes~1--3 marks that no map between the circuit and
+the history is claimed.}
+\label{fig:senses}
+\end{figure}
+
+\paragraph*{Plan of the paper.}
+The body is organized into three parts, followed by proof appendices.
+\begin{itemize}
+\item \emph{Part I} (Sections~\ref{sec:s02}--\ref{sec:s03}): the five-qubit circuit, Theorem~\ref{thm:one}, the same-cut obstruction, and the conditional closure theorem.
+\item \emph{Part II} (Sections~\ref{sec:s05}--\ref{sec:s10}): one section per puzzle in the order of Theorem~\ref{thm:one}—information loss, recovery versus decoding cost, entropy and thermodynamics, hair, the AMPS firewall, and the singularity.
+\item \emph{Part III} (Sections~\ref{sec:s04}--\ref{sec:s14}): the separate four-dimensional history (Section~\ref{sec:s04}), scope and open problems (Section~\ref{sec:s11}), related work and programme lineage (Section~\ref{sec:s12}), evidence grades and reproducibility (Section~\ref{sec:s13}), and conclusion (Section~\ref{sec:s14}).
+\item \emph{Appendices} (Appendices~\ref{app:o}--\ref{app:n}): further results (Appendix~\ref{app:o}), finite and physical proof outlines (Appendices~\ref{app:a}--\ref{app:j}), constants and verification tables (Appendices~\ref{app:k}--\ref{app:l}), glossary (Appendix~\ref{app:m}), and search records (Appendix~\ref{app:n}).
+\end{itemize}
+\FloatBarrier
+
+\begin{landscape}
+{\footnotesize
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.48\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}@{}}
+\caption{The main results, where they are stated (in the body unless an appendix is named), and their
+evidence grades. Each holds at its stated scope; grades are defined in Table~\ref{tab:grades}, and
+symbols are collected in Table~\ref{tab:notation}.}\label{tab:main}\\
+\toprule
+Result & Key result & Where & Grade \\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{Table~\ref{tab:main}, continued.}}\\
+\midrule
+Result & Key result & Where & Grade \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r@{}}{\emph{Continued on the next page.}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Six source-linked readouts on one five-qubit circuit & Page paths \(\min\{t,5-t\}\) on \(P_1\) and \(\min\{t,6-t\}\) on \(P_2\); exact radiation-only coherent decoding impossible before cut 3, least depth one gate layer at cuts 3--5; four restricted readouts including \(5/8\) flagged Bell overlap of \(\wire{B}\) with decoded partner \(\wCdec\) on \(P_4\) & Theorem~\ref{thm:one} & Standalone Lean \\
+\addlinespace[4pt]
+Same-cut obstruction, at any wire count & At a cut of exact conditioned classical Rényi-2 saturation on pure closed inputs, no differing label is read perfectly by both radiation and interior & Proposition~\ref{prop:samecut} & Standalone Lean \\
+\addlinespace[4pt]
+Two class-specific wire minima, attained & Each of two catalogue classes needs at least five wires; the five-qubit circuit meets both bounds & Proposition~\ref{prop:wireminima} & Standalone Lean \\
+\addlinespace[4pt]
+Conditional closure theorem & On a legal schedule, exact row agreement with finite island law \(\Kisl\) derives zero intrinsic prediction deficit and KL-optimal kernels; legality and ancilla cap \(\ge m\) (diary qubits) alone derive least-depth attainment from coherent recovery onset; together with Bell YES probability \(\ge 1-\delta\) on a named pair and least interior-access budgets, all six targets assemble to zero residual & Theorem~\ref{thm:closure} & Lean-core \\
+\addlinespace[4pt]
+Approximate finite closure assembly & On one-diary, zero-formation catalogues with fixed initial word length, uniform clocks through the terminal, nearest-integer rounding (ties up), and supplied mean-purity bounds, both total-variation (TV) errors of \(\Kisl\) are at most \((|W|+A_{\rm err})/(n+1)\), where \(W\) is the exceptional cut set and \(A_{\rm err}\) sums normalized entropy-deficit bounds (eq.~\eqref{eq:approx-A}) & Proposition~\ref{prop:approx} & Lean-core; mean-purity inputs are premises \\
+\addlinespace[4pt]
+Its 127-qubit instance & Both TV errors at most \(57355/524288<0.11\); a drawn circuit passes all six checks with probability \(>99/100\); on passing circuits, with the prescribed receiver and synthesis and physical-operation allowances of \(1/1024\) each, completed Bell YES probability \(\ge 383/512\approx 0.748\) & Proposition~\ref{prop:instance} & Lean-focused; published concentration input (ii); exact code (iii) \\
+\addlinespace[4pt]
+Predictive loss split and fixed-schedule repair & On a known legal Clifford schedule with a Pauli-related catalogue and retained clock, clock and \(S_2\) predict the next step exactly; on pure-start conditioned paths, the clamped Hawking-style law errs from the first saturation clock and the actual law repairs it with no added memory & Theorem~\ref{thm:repair} & Lean-core, with exact code \\
+\addlinespace[4pt]
+Finite island criterion & From zero initial entropy, \(\Kisl\) is exact at every active emission iff every positive-probability path has the Page shape; in the original conditioned families with one retained uniform Clifford schedule and an independent uniform clock, average TV error \(\le 5/(3n)\); on the formation-conditioned Bell-reference source with fixed order and fresh independent uniform Clifford channels, the step into cut \(h+\meff\) (leaving \(h\) hole wires) tends to \(1-\Cstab\approx 0.71\) (\(\Cstab=\prod_{j\ge1}(1-2^{-j})\)) & Theorem~\ref{thm:island} & Lean-core (i), Lean-theory (ii), Lean-focused (iii) \\
+\addlinespace[4pt]
+Exact recoverability and decoding cost & Four distinct recovery statuses; access-conditioned depth 1--2 single-bit Clifford decoders and polynomial multibit compilers; for a nonempty diary, fixed ancilla cap, declared decoding language, and iid \(H/S/T/\mathrm{CX}\) words (\(n\ge4\)) long enough for the counted code pool, full-emission coherent decoding depth exceeds \(\max(n,T_{\rm scr})\) (where \(T_{\rm scr}\) is the two-copy mixing threshold) with probability \(\ge 1-e^{-n}\) & Theorem~\ref{thm:decoding}; Propositions~\ref{prop:decoding-compilers}, \ref{prop:decoding-controls} & Lean-focused, with published inputs (Theorem~\ref{thm:decoding}); Lean-core (Proposition~\ref{prop:decoding-compilers}); Lean-core, with exact code (Proposition~\ref{prop:decoding-controls}) \\
+\addlinespace[4pt]
+The four-dimensional history & One metric and engineered total source (prescribed late mass loss) carry transient trapping, Planck curvature with future completeness, early Bell test, protected records, and radiation entropy & Theorem~\ref{thm:history} & Lean-focused, with exact code; continuum steps in supplement \\
+\addlinespace[4pt]
+Its completed early Bell event & Counting every trial (failed filters included), completed early Bell YES probability \(>147559/207360>7/10\) (\(\approx 0.712\)) before proper time \(0.21M\) & Theorem~\ref{thm:bell} & Lean-focused, with exact code; continuum steps in supplement \\
+\addlinespace[4pt]
+Its radiation entropy bounds & Compact-reader entropy \(\ge c_* a_{\rm tr}^{-1/1000}\) and late two-state relative entropy \(\ge \tfrac12 c_4 a_{\rm tr}^{-1/1000}\) for positive baseline constants \(c_*,c_4\) at tied train exponents \(4\gamma_{\rm tr}-\beta_{\rm tr}=-1/1000\) & Theorem~\ref{thm:entropy} & Lean-focused; continuum steps in supplement \\
+\end{longtable}}
+\end{landscape}
+\FloatBarrier
+
+{\footnotesize
+\renewcommand{\arraystretch}{0.96}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.72\linewidth}@{}}
+\caption{Notation used across the body, grouped into global and section-local symbols. Global symbols keep their stated meaning except where local reuses (\(k\) in \(C^k\), Section~\ref{sec:s10-stationary}; gate letters \(H,S,T\) in Section~\ref{sec:s08}) are flagged beside their sections.}\label{tab:notation}\\
+\toprule
+Symbol & Meaning \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Table~\ref{tab:notation}, continued.}}\\
+\midrule
+Symbol & Meaning \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r@{}}{\emph{Continued on the next page.}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{2}{@{}l}{\emph{Global symbols}}\\*
+\(n\), \(t\) & Wire count; clock (cut after \(t\) emitted wires) \\
+\(m\), \(k\) & Diary qubits; formation qubits (\(k\) also denotes differentiability order in \(C^k\), Section~\ref{sec:s10-stationary}) \\
+\(\meff\), \(\Kisl\) & Entropy shift and deterministic transition rule of the finite island law \\
+\(\wire{C},\wire{L},\wire{D},\wire{B},\wire{A}\), \(\wCdec\) & Wires of the five-qubit circuit and its decoded exterior partner \\
+\(P_1,\dots,P_4\) & Preparation families of the five-qubit circuit \\
+\(S_2\) & Circuit radiation Rényi-2 entropy, in bits (\(\log_2\)) \\
+\(H,S,T,\mathrm{CX}\) & Declared gate language: Hadamard, phase \(S\), \(T\), and controlled-\(X\) \\
+\(\Phi^+\), \(P_{\rm Bell}\) & Target maximally entangled Bell state and Bell projector \\
+H0--H9 & Hypotheses of the original proposal's integration theorem (Section~\ref{sec:s11-h0h9}, Appendix~\ref{app:b}) \\
+\(M\), \(G\), \(G_{\mu\nu}\), \(\kappa\), \(\ell_{\rm P}\) & Mass scale \(M\); Newton's constant \(G\), Einstein tensor \(G_{\mu\nu}\), \(\kappa=8\pi G\), Planck length \(\ell_{\rm P}\) \\
+\midrule\addlinespace[2pt]
+\multicolumn{2}{@{}l}{\emph{Section-local symbols}}\\*
+\(J\), \(\Pi\), \(C\), \(K\), \(N\), \(\sigma\), \(s\) & Section~\ref{sec:s02}: route-space isometry \(J\), projector \(\Pi=JJ^\dagger\), route cell \(C\), cell count \(K\), site count \(N\), site index \(\sigma\), outcome \(s\) (also \(r\) for rank in eq.~\eqref{eq:symcap}) \\
+\(b\) & Mean cost in Gibbs weights (Sections~\ref{sec:s02}, \ref{sec:s08}); Bell-pair count in the padded rainbow family (Section~\ref{sec:s03-scrambling}) \\
+\(\delta\), \(W\), \(A_{\rm err}\), \(\tau(t)\), \(\bar P(t,x)\) & Section~\ref{sec:s03}: Bell tolerance \(\delta\); exceptional cut set \(W\), normalized entropy-deficit sum \(A_{\rm err}\) (eq.~\eqref{eq:approx-A}), target profile \(\tau(t)\), and mean-purity bound \(\bar P(t,x)\) \\
+\(h\), \(\Cstab\) & Section~\ref{sec:s05-island}: remaining hole wires \(h\) at cut \(h+\meff\); stabilizer constant \(\Cstab=\prod_{j\ge1}(1-2^{-j})\) \\
+\(T_{\rm scr}\), \(q_W\), \(\mathcal H\), \(K\), \(s\), \(\ell\) & Section~\ref{sec:s07}: two-copy mixing threshold \(T_{\rm scr}\), off-fixed-space moment norm \(q_W\), retained Hilbert-space carrier \(\mathcal H\), stored address bits \(K\), accessible wires \(s\), step count \(\ell\) \\
+\(A,A_j,A_{\rm phys}\), \(S,\Delta S,S_{\rm sh}\), \(T,T_f\), \(\Phi_f\) & Section~\ref{sec:s08}: shell and physical areas; thermodynamic/counting and converted shell entropies in nats (\(\ln\)); temperature and discrete potential (local reuses of \(H,S,T\) in Section~\ref{sec:s08} are distinct from the gate language) \\
+\(a\), \(h\), \(\mu\), \(r_0\), \(R\), \(\sigma\), \(\alpha\), \(s_0,s_{\rm conv}\) & Section~\ref{sec:s08}: shell area spacing \(a\), charge spacing \(h\), mass-unit scale \(\mu\), initial shell radius \(r_0\), cavity radius \(R\), entropy scale \(\sigma\), area-conversion scale \(\alpha\), offset \(s_0\) and shift \(s_{\rm conv}\) \\
+\(N\), \(E\), \(q_{\rm e}\), \(C_{\rm vac}\), \(\Omega\), \(\omega\), \(\ell\), \(K(\Omega_1,\Omega_2)\) & Section~\ref{sec:s09-bms}: BMS stage index \(N\), sphere sample set \(E\), cyclic period \(q_{\rm e}\), vacuum parameter \(C_{\rm vac}\), sphere direction \(\Omega\), scalar frequency \(\omega\), multipole \(\ell\), prepared covariance kernel \(K(\Omega_1,\Omega_2)\) \\
+\(A,B,C,D\), \(\mathrm{flagB},F,\mathrm{flagA}\), \(E\), \(\Cdec\), \(\epsilon_{AB}\) & Section~\ref{sec:s06}: four-qubit wires \(C,D,B,A\); six release ports \(B,\mathrm{flagB},F,D,A,\mathrm{flagA}\); bare Bell YES projector \(E\); four-qubit exterior partner \(\Cdec\); flagged-output tolerance \(\epsilon_{AB}\) \\
+\(s\), \(\ell\), \(K\), \(\sigma\), \(\delta,\delta_j\) & Section~\ref{sec:s10-lifetime}: area-token seed lifetime \(s\), target lifetime \(\ell\), cell count \(K\), site index \(\sigma\), contrast scales \(\delta,\delta_j\) \\
+\(r_{\rm init}\), \(E_{\rm K}\), \(\delta_{\rm s}\), \(K_{\rm s}\), \(A_{\rm s}\), \(\mu_{\rm s}\), \(q_{\rm s}\), \(a\) & Sections~\ref{sec:s10-sampling}--\ref{sec:s10-stationary}: initial interior areal radius \(r_{\rm init}\) (distinct from \(2M\)), Killing energy \(E_{\rm K}\), mesh spacing \(\delta_{\rm s}\), sample count \(K_{\rm s}\), curvature scale \(A_{\rm s}\), Born-weighted curvature mean \(\mu_{\rm s}\), bounded code \(q_{\rm s}\), Kerr spin \(a\) \\
+\(a_{\rm tr},\beta_{\rm tr},\gamma_{\rm tr},\delta_{\rm tr},r_0\), \(c_\varepsilon,c_*,c_4\) & Section~\ref{sec:s04}: four-dimensional train parameter \(a_{\rm tr}\), fast scale \(\delta_{\rm tr}=a_{\rm tr}^{\beta_{\rm tr}}\), train support radius \(r_0=a_{\rm tr}^{\gamma_{\rm tr}}\) (distinct from Section~\ref{sec:s08-shells}'s initial shell radius), and positive baseline constants \(c_\varepsilon,c_*,c_4\) \\
+% gloss: Bondi mass
+\(A,B,D,F\), \(P_{\rm early},P_{\rm late}\), \(M_B(u)\) & Section~\ref{sec:s04}: capture qubits \(A,B\), diary \(D\), formation \(F\); bare prefix purities \(P_{\rm early},P_{\rm late}\) (floored bare Rényi-2 entropy \(\lfloor-\log_2\operatorname{tr}(\rho_{\rm bare}^2)\rfloor\) in bits); Bondi mass \(M_B(u)\) (mass at a retarded-time cut of \(\Scri\)) \\
+\(S_{\mathrm{vN},\mathrm{rd}},S_{2,\mathrm{rd}}\), \(g_J,g_E,\Omega\), \(N,C,\mu,R,d\omega^2,T_{\mu\nu}\) & Section~\ref{sec:s04}: compact-reader entropies in nats (\(\ln\)); Jordan/Einstein metrics and conformal factor \(\Omega\); lapse \(N\), redshift function \(C\), mass function \(\mu\), Ricci scalar \(R\), unit two-sphere metric \(d\omega^2\), stress tensor \(T_{\mu\nu}\) \\
+\end{longtable}}
+\FloatBarrier

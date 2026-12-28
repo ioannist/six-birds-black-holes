@@ -1,0 +1,116 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/RADIATION_NATIVE_KINETIC_RETURN_v01.json": "45350126dd8dbe0b6cbcbf7b3d26aee270fad90e112c7e7673e05f2f3ba9f800",
+    "review/P6_REPLICA_RADIATION_NATIVE_KINETIC_REVIEW_v01.md": "6431af557708d3d3f31a5304299cfef6db4fd6d27031ac6f554ad3436042b9c3",
+    "review/work/P6_REPLICA/source_selection_energy_conserving_radiation_instrument_v01.md": "423010b47a9d377f11a9779e81cb06afe15810b69890fc560c485a5a882699a4",
+    "review/work/P6_REPLICA/source_selection_geometry_real_time_continuation_v01.md": "bdc6b69a91efe7005af1d157c57958224c634496b554383078b811871428e272",
+    "review/work/P6_REPLICA/source_selection_native_emission_kinetic_return_v01.md": "e01fe96b9143b9013c64354e85922fc3897881807161e475bad4f6f8557c23fd",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_regulated_two_B_mixed_covariance_v01.md": "25fb6efc1ae85d2478e6410d8ef9b1a87da56138d51029b62c6717288affa142",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5",
+    "src/six_birds_bh/radiation_instrument.py": "9446a0b62205b4024894e8b0546c1235c30fc58d195154799b5a77711d7f6e9a"
+  },
+  "accepted_results": {
+    "actual_hardclip_applicability": "The intrinsic rank selector applies to ORIGINAL source. Any clipped upperA=a block of rank>=2 has zeroenergy and is a permanent code regardless of positive thermal emission elsewhere. Branch probabilities of originalsource are not classified in this packet (next direct theorem).",
+    "actual_intrinsic_source_selector": "For EACH finite draw, d_dark=sum_E[rankP_E-rank(P_<E Bp P_E)] computes the exact dark dimension of collective R. It retains all degeneracies/frequency coincidences and actual primary weights in quantitative rates. Ground always dark. This is an explicit matrix selector, not a recovery-equivalent hypothesis.",
+    "actual_quantum_absorption": "If d_dark=1, groundunique and every higher R_E is positive. Conditional quantum-block hazards yield explicit binomial finite-tick and Erlang continuous tails, uniformly for ALL unknown inputs and arbitraryRef. The probability observable is energy-block diagonal; no classical Markov premise for degenerate blocks or physical input measurement.",
+    "changed_means_and_limits": "The twins change previously paidO1means and exactfiniteDsource data; these are explicitly excluded from their fingerprint. They do NOT preserve allknownpremises or prove originalA-and-X_BH/WCE independence. Worstcase late fate differs at eachfixedD, while shareddata take fixedhorizon thenD thenUV. Full quantum channels are not asserted diamond-close.",
+    "constructive_fullRad_decoder": "A=(<g|xI)V, M=A\u2020A>=(1-eta)I and W=A M^-1/2 give an explicit Rad-only CPTP decoder W\u2020sigmaW+Tr[(I-WW\u2020)sigma]tau0. All-amplification diamond error<=2(1-sqrt(1-eta))+eta<=3eta. It knows source/interaction/time but notunknowninput/Ref; no Holeaccess. FiniteD lateapproximate, source-known ideal uncharged resources only.",
+    "continuous_retained_output": "Actual time/frequency quantum jump words from the SAME selected instrument give a complete continuous vacuum isometry. Strict descent bounds jump lengths; finite-source ordered-time Riemann sums return this output from the old fresh-register ticks. Time labels are clock positions, not extra transition labels.",
+    "permanent_unknown_diary": "If d_dark>=2, its kernel basis encodes an unknown logical diary whose ALL emitted radiation is vacuum forever; Hole phases stayinternal. Any input-independent fullRad-only decoder has code/Ref Bell overlap<=1/d_dark\u00b2. This is protected-code/worstcase, not typical/thermal diary or D-average failure.",
+    "precise_shared_fingerprint": "Fixedrank localized trace differences equal a bounded deterministic reference bias+oLp; exact HH quotient/cap identity and D*epsilon->0 preserve leading native and exact-own-mean centered covariance/distribution limits, including landed placements/timecompacts. Actual row/quantum bad-sector and Lipschitz-rate/continuous-mark bounds preserve declared native/physical finite-horizon thermal kinetic data.",
+    "two_explicit_completions": "DARK compresses fixedrank2P fromH,B. PLUS adds independent bounded before-input energy splitting and a noncancelling rank2ground star with epsilon=D^-3. Both are positive same-D_N new laws, not edits/replacements of original. PLUS simplea.s., uniqueground and a derived collective directgroundkappa>0; inversekappa=Theta(D^11) atfixedq/Phi/g/Omega.",
+    "validated_finite_examples": "New exact all4logical-matrix-unit/Ref polar-decoder controls show recovery and a phase diary invisible in classical frequency records. A permanent dark code and centeredHH bias/D-epsilon controls pass. Independent closed-form numerical matrices agree. A documented unexpanded-scalar SymPy shortcut is false and EXCLUDED from evidence; analytic proof and entrywise/matrix-unit checks support the result."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T11:04:52.513119+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_QUANTUM_FATE_COMPLETION_REVIEW_v01.md": "de9791649a88e1a33b2be76731e3c61df0efa350bba67fe3357b1334789e2a32",
+    "review/execution/P6_QUANTUM_FATE_COMPLETION_ACCEPTANCE_INPUT_20261107_v01.json": "13876cefbc9badac54b70314794f1ad241ab701fefad9930c99588e4802ec8f9",
+    "review/work/P6_REPLICA/source_selection_late_quantum_completion_independence_v01.md": "433556b380fbd1b74ab9fabe469add7f71e85ccdb9ebb992e3e060be4fe41f9f",
+    "review/work/P6_REPLICA/source_selection_outgoing_quantum_dark_recovery_dichotomy_v01.md": "8f56a5eb059f2110548dc252278840956f4f27ff713b9db41cbebf07c0477aaf",
+    "review/work/P6_REPLICA/source_selection_quantum_fate_controls_v01.json": "f064d7b8699db671cc6cdab95409d15254d0e305bc6d0966a32486f88adca999",
+    "review/work/P6_REPLICA/source_selection_quantum_fate_controls_v01.py": "6fb97c14a575bd50a16356235429ee02bd5bbc79d3004e3724eeebc12f369bc7",
+    "review/work/P6_REPLICA/source_selection_quantum_fate_numeric_crosscheck_v01.json": "80a27a38f7b69c9127c1cb71dd06eeb65bfa2232fee5f5140bd03c7fd054c459",
+    "review/work/P6_REPLICA/source_selection_quantum_fate_numeric_crosscheck_v01.py": "48bbb5c38e84fb90aa0ed610d7b974645d34659a60623982e53c6a6bb15d260c"
+  },
+  "consumer_scope": "Finite selected-model criterion and explicitly limited fingerprint comparison only. No original physical-source/circuit/island/observer or full A-and-X_BH/WCE independence obligation is discharged by these bindings.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "3 exact coherent polar-decoder/all4matrixunit/Ref/phase-record cases; permanent2Ddarkdiary;4 rationalGaussian centered-HH/rank/D-epsilon cases",
+      "execution": "070a69",
+      "exit_code": 0,
+      "scope": "Finite synthetic fixtures, not actual native twin preservation proof",
+      "session": 77804,
+      "status": "PASS",
+      "terminal_poll": "b2be61"
+    },
+    {
+      "cases": "3 independent closed-form numerical isometry and decoder comparisons; observed composed-scalar CAS anomaly recorded",
+      "execution": "b2186c",
+      "exit_code": 0,
+      "reason": "Specific unresolved scalar-simplification discrepancy justified this additional check; no old accepted producer rerun",
+      "session": 54146,
+      "status": "PASS",
+      "terminal_poll": "e22cf2"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Every actual finite source in the selected radiation model now has an explicit dark-space/rank selector: a permanent protected diary code or a constructive radiation-only decoder with arbitrary-Ref/diamond error tending0 at fixedD. A separate limited-fingerprint completion comparison identifies which late information claim is not fixed by the specified lower data.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_QUANTUM_FATE_COMPLETION_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "de9791649a88e1a33b2be76731e3c61df0efa350bba67fe3357b1334789e2a32",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Classify an ACTUAL-original-source quantum failure event without dropping paid means: apply the cached primary edge-universality theorem to the original one-cut scalar law, transfer its second-edge negative-margin event through the O(D^-7/8) transport and hardclip, and prove a nonvanishing probability of a permanent fixed-top2 diary code. In a distinct lane construct ONE soft positive strictly monotone energy completion plus vanishing connected offdiagonal perturbation; earn preservation of ALL covered asymptotic means/order1biases as well as leading/covariance/coarse thermal kinetic data, and actual ideal late quantum recovery. Original hardclip law stays unchanged. Do not add more limited-fingerprint examples or call the earlier mean-changing comparison full independence. Preserve protected-code/worstcase versus thermal/D-average scope, original clock/coupling/primary and all physical/observer/resource/original Clifford-island/WCE/C2C4 duties. No paper writing.",
+  "not_proved": [
+    "Actual-original-source probabilities of dark/recovering branch (next theorem)",
+    "Mean-preserving original-versus-recovering completion (next construction)",
+    "Original full A-and-X_BH/WCE source independence",
+    "Generic/thermal diary or D-average failure",
+    "Finite-time exact, uniformN/UV/late-time or efficient budgeted quantum recovery",
+    "Original Clifford/circuit/island matching, physical source/bath/observer/infall/Einstein recognition and C2/C4",
+    "Any new original-row or Lean credit"
+  ],
+  "novelty": "No literature novelty claim. Exact selected-model applicability and scope are recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model quantum clock/radiation and kinetic subreturn carried, physical applicability remains open",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved; limited-fingerprint comparison is NOT full original all-premise/WCE independence"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-quantum-fate-criterion-and-fingerprint-return-v1",
+  "scope": "Actual finite-source fullRad dark-space/recovery dichotomy with constructive arbitrary-Ref decoder and clock bounds; two explicit positive before-input completions preserve the EXPLICIT asymptotic leading/centered/coarse-thermal fingerprint but differ in universal/worst-case late quantum recovery. Original source is not replaced.",
+  "status": "accepted_component"
+}

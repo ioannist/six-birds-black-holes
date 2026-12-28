@@ -1,0 +1,96 @@
+name = "SixBirdsBH"
+version = "0.1.0"
+defaultTargets = ["SixBirdsBH"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+
+[[lean_lib]]
+name = "SixBirdsBH"
+
+[[lean_lib]]
+name = "RadialPrototype"
+roots = ["P287_RADIAL_EXIT_OPERATIONAL", "P287_RADIAL_EXIT_MESH", "P287_RADIAL_EXIT_GEOMETRY", "P287_RADIAL_EXIT_LIMIT"]
+globs = ["P287_RADIAL_EXIT_OPERATIONAL", "P287_RADIAL_EXIT_MESH", "P287_RADIAL_EXIT_GEOMETRY", "P287_RADIAL_EXIT_LIMIT"]
+
+[[lean_lib]]
+name = "SixBirdsQGGR"
+srcDir = "vendor/qggr"
+globs = ["SixBirdsQGGR.+"]
+
+[[lean_lib]]
+name = "SixBirdsNeedles"
+srcDir = "vendor/xi"
+globs = ["SixBirdsNeedles.XiCore.+"]
+
+[[lean_lib]]
+name = "Sbtq"
+srcDir = "vendor/quantum"
+globs = ["Sbtq.+"]
+
+[[lean_lib]]
+name = "SelfCarried"
+srcDir = "vendor/selfcarried"
+globs = ["SelfCarried.+"]
+
+[[lean_lib]]
+name = "EffectiveReceipts"
+srcDir = "vendor/selfcarried"
+globs = ["EffectiveReceipts.+"]
+
+[[lean_lib]]
+name = "MemoryMonoid"
+srcDir = "vendor/memory"
+globs = ["MemoryMonoid.+"]
+
+[[lean_lib]]
+name = "HolonomyMemory"
+srcDir = "vendor/memory"
+globs = ["HolonomyMemory.+"]
+
+[[lean_lib]]
+name = "SixBirds"
+srcDir = "vendor/protocol"
+globs = ["SixBirds.+"]
+
+[[lean_lib]]
+name = "AuditSurvival"
+srcDir = "vendor/receipts"
+globs = ["AuditSurvival.+"]
+
+[[lean_lib]]
+name = "BeforeBirds"
+srcDir = "vendor/receipts"
+globs = ["BeforeBirds.+"]
+
+[[lean_lib]]
+name = "InterfacePrice"
+srcDir = "vendor/receipts"
+globs = ["InterfacePrice.+"]
+
+[[lean_lib]]
+name = "LessMore"
+srcDir = "vendor/receipts"
+globs = ["LessMore.+"]
+
+[[lean_lib]]
+name = "SixBirdsIII"
+srcDir = "vendor/receipts"
+globs = ["SixBirdsIII.+"]
+
+[[lean_lib]]
+name = "SixBirdsMetaMath"
+srcDir = "vendor/receipts"
+globs = ["SixBirdsMetaMath.+"]
+
+[[lean_lib]]
+name = "B3"
+srcDir = "vendor/flattening"
+globs = ["B3.+"]
+
+[[lean_lib]]
+name = "MetaSBTLean"
+srcDir = "vendor/antilocalization"
+globs = ["MetaSBTLean.+"]

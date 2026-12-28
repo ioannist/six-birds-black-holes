@@ -1,0 +1,298 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/B_GRADED_SOURCE_AND_PHYSICAL_CLOSING_RETURN_v01.json": "bc117a606bb7252267550267e719f220a68a33dd2737fecdab0b0e331512424f",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T12:33:22.217026+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_FIVE_B_AND_TWO_ROOT_REVIEW_v01.md": "2509f2a4813a82f3fbd69d1802fb9b76aa728395f26a0e34de3119be7c24833e",
+    "review/P6_REPLICA_WEIGHTED_CAP_AND_COST_REVIEW_v01.md": "5ab2d87c4acd1653a6ea8d0428ebd78eb97a25203c86d31313c434ca97a49dcb",
+    "review/work/P6_REPLICA/BGradedSelectorCostIntervals.json": "640834a3118fab8eed3480bd44d59185fb3ae3556ae5bc3d7762b5e2356fb7a2",
+    "review/work/P6_REPLICA/CanonicalJTBGradedSelectorCost.md": "783ef10e94769068d3be0338eff0bce674bc4d4394fb4b967e36b3f89826d18a",
+    "review/work/P6_REPLICA/CanonicalJTFiveBClosingFormula.md": "799da3da405a6089155e72a646e4ad8084f4b6963a3f1a2bc3972cd16e379a9f",
+    "review/work/P6_REPLICA/CanonicalJTTwoRootASCRestoration.md": "b735da90f23e481b3a5f0647ab0d2c0f0b4ebcc5f6c7f605242d3d2272aa2d0d",
+    "review/work/P6_REPLICA/CanonicalJTWeightedEndpointCapNormalForm.md": "a8d9944bef269124dce644759e27a9acf76dd607281d838add91f0deb57a6129",
+    "review/work/P6_REPLICA/NativeFiveBResponseControls.json": "803795a97bac11d2bd12d72cea63fdfa23d95eba394f079d7b9e9a8ce39291c1",
+    "review/work/P6_REPLICA/TwoRootASCRestorationControls.json": "6b36162301adfabdec9a51d35bb125ec85b7d19be93b25037090be30c502d474",
+    "review/work/P6_REPLICA/WeightedEndpointCapControls.json": "819756eb8980f2288513cd139a59e3e9b56614d9851d09fc3514cb3ddd3b57a9",
+    "review/work/P6_REPLICA/calculate_bgraded_selector_cost.py": "167dc41e948d39ce3a607174f61792c00a44158835f6f182f5edd92ea2b7089f",
+    "review/work/P6_REPLICA/check_two_root_asc_restoration.py": "25418914a0c21142bb28569c1d29c3f45026434042439567435fe5380af5719d",
+    "review/work/P6_REPLICA/check_weighted_endpoint_caps.py": "efe1f4a4d20f1e43b7ba7c425b015e3f9e46c08df7a36f54ebcc13b399cddb43",
+    "review/work/P6_REPLICA/compute_native_grade5_shear.py": "7b828636f003f7201340eccc414bbb2213dc41bb917002c53a19084f9c57802c",
+    "review/work/P6_REPLICA/probe_ms_grade_sector.py": "83e6aaa5c5c0f202ef2ed6e410436b2b3b736ba35805e9739710a0733d65d23f"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": {
+    "fresh_observations": 0,
+    "mode": "carry_accepted_evidence_unchanged",
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5440_NATIVE_RESPONSE.json",
+    "sha256": "5aa3af0c9edd4cea18bbbfc459f2fc0c5a49aa043c427e013e82b909b3dcad37",
+    "sibling_mutations": 0
+  },
+  "final_binding_check": {
+    "A0_numerical_upper": "not_instantiated",
+    "accepted_parent_review_replays": 0,
+    "accepted_parent_scientific_replays": 0,
+    "checked_utc": "2026-11-06T12:34:18.725919+00:00",
+    "full_goal_complete": false,
+    "full_physical_S_and_Gibbs_selection": "unproved",
+    "immutable_pins_checked": 17,
+    "new_distinct_bounded_acceptances": 2,
+    "new_lean_theorem_credit": 0,
+    "new_original_row_credit": 0,
+    "original_continuum_atom": "unproved",
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "report_source_pins_checked": 9,
+    "status": "PASS"
+  },
+  "focused_checks": {
+    "five_b": {
+      "binding_invocations": [
+        {
+          "chunk": "7de5c7",
+          "reason": "Existing coarse q.8 grid20 anchor error3.00925349e-6 missed3e-6 target.",
+          "terminal_exit_code": 1
+        },
+        {
+          "chunk": "c0f3bc",
+          "resolution": "Already-computed fine grid28 passes stronger2e-8 target; coarse miss retained. No scientific run repeated for archival.",
+          "terminal_exit_code": 0
+        }
+      ],
+      "counts": {
+        "independent_MS_B5_source_cases": 2,
+        "independent_response_comparisons": 8,
+        "physical_native_B5_grids": 4,
+        "physical_resolution_followups": 1,
+        "seven_term_exact_marginal_anchors": 4
+      },
+      "fine_q08_anchor_maximum_error": 2.38650477e-09,
+      "grade5_only_fstar_q08_grid28_diagnostic": 0.7332504952785086,
+      "limits": "Floating finite-packet/grid diagnostics; grade5 is not the full S and has no certified continuum/omitted-grade enclosure.",
+      "maximum_independent_MS_discrepancy": 6.03385018e-09,
+      "scientific_runs": [
+        {
+          "initial_chunk": "6505c8",
+          "scope": "q.3 native grid12",
+          "terminal_exit_code": 0
+        },
+        {
+          "initial_chunk": "47f416",
+          "scope": "q.6 native grid12",
+          "terminal_exit_code": 0
+        },
+        {
+          "initial_chunk": "9015c3",
+          "scope": "q.8 native grid20",
+          "terminal_chunk": "77d2c6",
+          "terminal_exit_code": 0
+        },
+        {
+          "initial_chunk": "37bf43",
+          "scope": "q.8 native grid28",
+          "terminal_chunk": "55c74a",
+          "terminal_exit_code": 0
+        },
+        {
+          "initial_chunk": "b98cf5",
+          "scope": "q.3 independent MS B-pairs2",
+          "terminal_chunk": "13ae55",
+          "terminal_exit_code": 0
+        },
+        {
+          "initial_chunk": "af5d6e",
+          "scope": "q.6 independent MS B-pairs2",
+          "terminal_chunk": "8b97c4",
+          "terminal_exit_code": 0
+        }
+      ],
+      "status": "PASS_AT_FINEST_GRID_DIAGNOSTIC_SCOPE"
+    },
+    "historical_cost": {
+      "archive_replays": 0,
+      "initial_chunk": "bdf47f",
+      "limits": "Lower cost floor ONLY for old specific bound, before A; old M80/403 is superseded for new D0, not universal complexity.",
+      "scientific_invocations": 1,
+      "status": "EXACT_RATIONAL_INTERVALS",
+      "terminal_chunk": "27d004",
+      "terminal_exit_code": 0
+    },
+    "two_root": {
+      "counts": {
+        "exact_original_word_packet_identities": 288,
+        "native_independent_root_pairs": 32,
+        "native_packet_eigenvector_cases": 352,
+        "native_positive_operator_Gram_controls": 2,
+        "negative_sign_false_extensions": 32
+      },
+      "invocations": [
+        {
+          "initial_chunk": "fecb8c",
+          "terminal_chunk": "f1ba0a",
+          "terminal_exit_code": 1
+        },
+        {
+          "initial_chunk": "0e3c9d",
+          "terminal_chunk": "0c9ac0",
+          "terminal_exit_code": 0
+        }
+      ],
+      "limits": "Exact288 finite source identities plus native finite-mode diagnostics, not numerical all-degree/continuum proof.",
+      "maximum_native_discrepancy": 6.25192698447e-10,
+      "repair": "One opposite-endpoint native float case missed1e-8. Focused resolution check b3c079; independent75-digit native AW diagnostic cd5423/7ba070 exit0; prescribed both extreme directions now use that construction with same1e-8 tolerance. No source-formula repair.",
+      "status": "PASS"
+    },
+    "weighted_caps": {
+      "counts": {
+        "exact_partial_matching_weight_polynomials": 7,
+        "matching_and_through_permutation_terms": 50363,
+        "native_weighted_two_cap_anchors": 4,
+        "refined_D0_ratio_stage_intervals": 2
+      },
+      "invocations": [
+        {
+          "chunk": "30ea18",
+          "reason": "Guard incorrectly required trace>1.5 at q=.3 where exact target is1.20758; recovered original terminal from session transcript.",
+          "terminal_exit_code": 1
+        },
+        {
+          "chunk": "2331ed",
+          "terminal_exit_code": 0
+        }
+      ],
+      "limits": "Exact finite weight polynomials and D0 intervals; native C5 anchors are diagnostics. Ratio-stage minima do not instantiate A0 or certify full accuracy/sign.",
+      "maximum_native_C5_relative_error": 1.2182244664067664e-16,
+      "refined_selector_intervals": [
+        {
+          "A0_upper_bound_instantiated": false,
+          "D0_interval": [
+            "32.9981524857370309310788301133",
+            "32.9981524857370309311052607408"
+          ],
+          "accuracy_stage_or_full_sign_certified": false,
+          "new_ratio_stage": {
+            "coarse_selector": {
+              "minimum_M": 10,
+              "previous_M_ratio_lower": "1.12286894318646459863874838853",
+              "retained_B_grade": 21,
+              "this_M_ratio_upper": "0.459927119129175899602799729125"
+            },
+            "exact_successive_ratio": {
+              "minimum_M": 6,
+              "previous_M_ratio_lower": "0.534839691895480883354163093679",
+              "retained_B_grade": 13,
+              "this_M_ratio_upper": "0.185756849509143506382159916124"
+            }
+          },
+          "old_unweighted_minimum_M": 80,
+          "q": "4/5",
+          "rho": "256/625"
+        },
+        {
+          "A0_upper_bound_instantiated": false,
+          "D0_interval": [
+            "13234.1208747533101315683457028",
+            "13234.1208747533101315803927673"
+          ],
+          "accuracy_stage_or_full_sign_certified": false,
+          "new_ratio_stage": {
+            "coarse_selector": {
+              "minimum_M": 37,
+              "previous_M_ratio_lower": "0.572567191888630529194912828680",
+              "retained_B_grade": 75,
+              "this_M_ratio_upper": "0.375661334598130490205124272664"
+            },
+            "exact_successive_ratio": {
+              "minimum_M": 24,
+              "previous_M_ratio_lower": "0.742687541683417700628211597928",
+              "retained_B_grade": 49,
+              "this_M_ratio_upper": "0.481074963198550479224358138855"
+            }
+          },
+          "old_unweighted_minimum_M": 403,
+          "q": "9/10",
+          "rho": "6561/10000"
+        }
+      ],
+      "repair": "Only false-extension guard corrected to trace>1+(exactTarget-1)/2. Every original accuracy tolerance retained; no mathematical repair.",
+      "status": "PASS"
+    }
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "classification": "target_gain_on_actual_source_evaluation_and_tail_cost",
+    "previous_goal_turn": "Actual all-grade source and fixed-q closing tail proved, but old sufficient numerical selector has prohibitive repeated covariance/factorial costs.",
+    "remaining_target": "Pay actual A0 and enough complete-source certified contributions, then decide full S/selection; original gravity duties remain.",
+    "this_goal_turn": "Complete C5 evaluated; actual two-root CP factorization and typed all-cap application remove repeated covariance and factorial costs. Certified D0 ratio-stage minima now M6/24 at q.8/.9 using exact ratios, before A0/accuracy."
+  },
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_FIVE_B_AND_TWO_ROOT_REVIEW_v01.md": "Candidate independently accepts capture C5 and approx two-root construction plus root new controls; own cost and weighted general consumer excluded. Accepted source predecessors carried.",
+    "review/P6_REPLICA_WEIGHTED_CAP_AND_COST_REVIEW_v01.md": "Approx independently accepts capture weighted all-cap consumer and candidate historical cost. Own two-root input consumed only through candidate independent acceptance. Final new weighted-control pins appended without rerunning checks or repeating review."
+  },
+  "mathematical_repairs_required_by_independent_reviews": 0,
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Instantiate a numerical UPPER for the actual remaining A0(q,rho,F), including source-core endpoint, one central Schur and short folded-inverse bills, first at physical q=.8,rho=q4; improve the specific unpaid bill if prohibitive. Then evaluate enough actual odd-B sectors with certified energy/continuum errors to decide COMPLETE S, or prove a stronger same-source variational/coercivity estimate. The weighted matching sum and two-root CP composition are now paid: do not rederive them or repeat accepted checks/reviews. Positive large-D Gibbs selection, original D/S0/genus and normalized UV/gravity return, physical source/clock/radiation/observer recognition, matched supported finite/island rows, independence/exposure and external C2/C4 remain explicit.",
+  "not_proved": [
+    "Complete physical S(q,q4) value/sign, stability/instability or Gibbs source selection.",
+    "An economical numerical UPPER for A0, certified native quadrature/energy truncations, or a full sign certificate.",
+    "Uniform q->1/UV, original D/S0/genus/normalized continuum boundary and saddle limits.",
+    "Physical source/evaporation/clock/radiation/observer recognition, matched original finite/gravity/island supported rows and source independence/exposure.",
+    "External C2/C4 delivery and matching black-hole applicability."
+  ],
+  "novelty": {
+    "derived_here": "Actual C5 return and two-root/weighted all-cap applications to the native source; refined same-source closing cost.",
+    "known_inputs": "Imported MS source conjugates and conditional ASC/fusion/native kernels, carried through accepted parent.",
+    "literature_originality": "unverified; no literature-first claim"
+  },
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": [
+    "Actual seven-partial-bijection C5 closing with P2 through term, four transported one-cap terms, and Delta3/output-prefix full caps; full source inverse legitimately restricted to its continuous four-coordinate diagonal fiber.",
+    "Actual two-independent-root conditional ASC identity C_(t,w)=U_t diag(r^n) U_w*, r=q2, from finite source innovation packets and original root cup. Normal CP forward B(H) restoration has cb norm1; predual removal has S1 norm1; SAME forward S1 formula instead has exact price1/(1-r).",
+    "Actual weighted path banks, stable positive bank partitions to endpoints, off-diagonal controlled CP restoration, cap half-twist and output permutation give every source partial matching with exponent tri(c)+length(kappa)+invL+invR. Only full transpose is used.",
+    "Exact absolute weighted matching/through sum is [m]_rho! product_(j=1)^m(1+rho^j)=(rho2;rho2)_m/(1-rho)^m, eliminating the old factorial and repeated covariance/rotated-kernel prices.",
+    "Actual full closing bound A0(m+1)^8 D0^m rho^[m(m+1)/2], D0=C(rho)^2/[(1-rho)^2(1-q^(7/2))], at every fixed q<1 and rho<1, including physical rho=q4. All m-independent core, endpoint, central Schur and short-inverse bills remain in A0.",
+    "Exact-rational historical cost lower floor for OLD particular selector, and refined D0/ratio-stage intervals for the NEW bound. Neither is a complete accuracy/sign cost certificate."
+  ],
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "eb4f0c"
+  },
+  "schema": "bh-weighted-cap-restoration-and-five-b-return-v1",
+  "scope": "Actual complete five-B source response, two-independent-root ASC/normal-CP restoration, weighted all-cap source composition and sharper fixed-q physical-coupling tail. Complete physical S and Gibbs/gravity return remain unproved.",
+  "status": "component_accepted"
+}

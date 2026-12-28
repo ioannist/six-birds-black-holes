@@ -1,0 +1,73 @@
+{
+  "accepted_parent_rebuilds": 0,
+  "accepted_parent_reviews_repeated": false,
+  "accepted_scope": "Original exact-payload obligation-graph accounting/integration criterion only. Every unpaid original mathematical/physical/external requirement remains unfinished; no new Lean theorem or physical closure proof is asserted.",
+  "artifact": "closure/residue.json",
+  "claims": [
+    {
+      "claim": "Complete verbatim original-obligation coverage and all external owners, with original ten roots reaching every retained scoped record.",
+      "evidence": "review/execution/P9_RESIDUE_v01/GRAPH_CHECK_a3.json",
+      "id": "R1"
+    },
+    {
+      "claim": "Alternating acyclic graph with exact accepted-scope matches, unpaid outgoing returns and concrete next constructions; no weaker-to-stronger discharge.",
+      "evidence": "review/execution/P9_RESIDUE_v01/GRAPH_CHECK_a3.json",
+      "id": "R2",
+      "scope_judgment": "Independent review required; the checker does not establish mathematical applicability."
+    },
+    {
+      "claim": "Carry accepted parent science/reviews unchanged; preserve source/clock/readout/resource and conditional/physical boundaries.",
+      "evidence": "closure/residue.json",
+      "id": "R3",
+      "scope_judgment": "Independent review required for the new reconciliation only."
+    }
+  ],
+  "contract": "closure/residue/CONTRACT.json",
+  "counts_are": "Scope/coverage records, including historical duplicate and regime records; not a count of independent mathematical problems or proved theorems.",
+  "coverage": {
+    "acyclic": true,
+    "all_nodes_reachable": true,
+    "canonical_scope_records": 172,
+    "edges": 628,
+    "independent_scope_review_required": true,
+    "mathematical_scope_matching_proved_by_checker": false,
+    "nodes": 616,
+    "original_scope_records": 254,
+    "positive_at_exact_declared_scopes": 36,
+    "retained_metadata_links": 13,
+    "roots": 10,
+    "unpaid_or_negative_original_scopes": 136
+  },
+  "external_waits": [
+    "P7.C2_ADAPTER",
+    "P7.C4_ADAPTER"
+  ],
+  "final_audit_rule": "Inspect the full objective, original proposal and finite A-C/T1-T9 clauses against actual current proof/evidence. Unpaid original requirements and external adapters prevent full-goal completion; a scope/coverage record does not prove them.",
+  "full_goal_complete": false,
+  "historical_candidate_metadata": "Frozen graph/scoped-check candidate flags record the actual preacceptance state; this root acceptance is authoritative. Parent science and graph receipt are not rerun for metadata.",
+  "independent_review": "review/P9_RESIDUE_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_review_sha256": "a0435ac97431a00dff4c06da2c2e758b22cd5977d691ea78dbeb49add480b463",
+  "mechanical_corruption_controls_rejected": 18,
+  "milestone": "P9.RESIDUE",
+  "new_Lean_theorem_credit": 0,
+  "next_original_milestone": "P9.AUDIT",
+  "old_model_runs": 0,
+  "open_science": [
+    "Actual gravitational source/observable/clock and Lorentzian evaporation recognition",
+    "Original iid critical-window hiddenness magnitude and unearned upper tolerance",
+    "Continuum JT/Einstein mixed-time replica completion and uniform return",
+    "Broader C5 class/history/time/quantum-output and actual observer-resource returns",
+    "Coupled formation/endpoint/total inserted stress, whole-field4D and material implementations",
+    "Physical singularity observer/probe/normality/indirect-dependency/focusing and global/evaporating matches",
+    "Absolute coefficient plus physical area/entropy/energy-unit/reference match",
+    "Physical BMS news/dynamics and any asserted normalized continuum stationary/EPR limit",
+    "Stronger positive-tolerance/rate/source-coordinate/coherent-depth and held-out growing-family returns",
+    "Different exact wedge candidate own independence/exposure/recognition if that physical exact corollary is asserted"
+  ],
+  "original_milestone_complete": true,
+  "original_requirements_waived": false,
+  "root_acceptance": "review/execution/P9_RESIDUE_ACCEPTANCE_v01.json",
+  "schema": "bh-original-residual-graph-results-v1",
+  "source_alias_policy": "closure/residue/SOURCE_MAP.json",
+  "status": "accepted_implemented_original_residual_accounting_criterion"
+}

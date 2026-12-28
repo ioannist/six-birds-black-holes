@@ -1,0 +1,120 @@
+{
+  "acceptance_input": "review/execution/P6_FROZEN_REFERENCE_RADIAL_ACCEPTANCE_INPUT_20261107_v01.json",
+  "acceptance_input_sha256": "59c9036fe0092a748e485f31f2490b7fa55a724b4b50b6e223acbdb2999154e4",
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/MIXED_NATIVE_DOMAIN_AND_REFERENCE_HINGE_RETURN_v01.json": "3d0c451c35ff2d3eecfb5805ff4549eb198e873582e21eae05edf4e250cc9eef",
+    "bridges/replica/gravitational_return/TORUS_WHOLE_HEAT_COUNTERDRIFT_SOURCE_RETURN_v01.json": "38b24b8643f3587db83915b1853f0438b04de1d3ef4e49d4cbc8942488382ec8",
+    "review/P6_REPLICA_MIXED_NATIVE_DOMAIN_REVIEW_v01.md": "41a582131488442cd5ee901275ea181f42d50b385813186eaf19a94386a6eebf",
+    "review/P6_REPLICA_TORUS_COUNTERDRIFT_SOURCE_REVIEW_v01.md": "44d60807ad4b8493a4942ff2c02445a952d7c86b90b34245cc2fef7fbe813655",
+    "review/work/P6_REPLICA/source_selection_counterdrift_actual_two_B_genus_v01.md": "dbc7fdeb24a2e5438614b76e4345c7f0cb282f74a7b94fd15505ce5bbf8d1808",
+    "review/work/P6_REPLICA/source_selection_covariant_one_primary_obstruction_v01.md": "363cd2613e232be0596b9dec75bac9b26aef8cb06696524a50daa658b11ed8bf",
+    "review/work/P6_REPLICA/source_selection_dssyk_mixedword_return_v01.md": "3805032c9e9e0d5e92bebf283927e21e48ef5c2a3070dbcb3c13753f338fb7b8",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_association_v01.md": "3aee46facb987a17c4c167a24f9e6bdfa73888fd44139b13f0953457697c91df",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_joint_return_v01.md": "ea13996e3272708a7cedee8e785d852363ca738bbc1335754622d5d1933baf01",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_regulated_one_primary_joint_source_v01.md": "65ee81c50c71154ec7db1e74674001e84e628251e9dfc4ec853650b45b73c0ed",
+    "review/work/P6_REPLICA/source_selection_torus_genus_counterdrift_source_v02.md": "cb0976cdd16a597be8957cbe2b6d561e6200628f7694e9f4bee43b80098adea2",
+    "review/work/P6_REPLICA/source_selection_uncut_analytic_primary_completion_v01.md": "f0506506efd74a2bb43cb52748a75d8df8dfa08004ab528c27a4e0a4c09fb0ca",
+    "review/work/P6_REPLICA/source_selection_uncut_positive_reference_completion_v01.md": "5235dbfb2f71c4763d224d4078f876b956321fb4343b7a79efaa5ccff19d72b7"
+  },
+  "accepted_results": {
+    "actual_HH_and_normalization": "Direct same-draw HH weights include the actual reciprocalcap before scalar expectation and remain positive/radiusindependent. The same obstruction holds for the actual HH mean with nativeleadingvalue, originalBcal/primary/referencepositivefactors and D-firstfixedq conventions. No ensemblecapshortcut or jointUV conclusion.",
+    "actual_clipped_derivative": "Uniform HS tail bounds on C_Rprime-C_R/R and C_R-R C_1, with exact normalized Bhat\u00b21 and offdiagpinchingcontraction, give Base_Nprime(R)>=m_*D_N/2 a.e onRband/gooddirections. Clippingkinks, nonsymmetric positiveweights and fixedties are retained.",
+    "actual_polar_interface": "For original degree2p Gaussian coefficients, B_N=R_N Bhat_N, tr Bhat\u00b2=1, R_N independent of Aref/direction and actual A-only tie basis. This is a coordinate decomposition of the same draw, not a spherical source replacement. D_N=2^(N/2), coefficientcountbinom(N,2p_N)=D_N^o1.",
+    "actual_quenched_failure": "BorelCantelli, eventualgood/Rband and countable rationalexponents imply for almost everyoriginalsampledsequence: m_N/D_N->I_ST, yet |m_N/D_N-I_ST|>D_N^-eps eventually for EVERY eps>0. Takingeps=r/2 excludesO(D^-r) foranyr. Unnormalizedbias is eventuallylargerthan sqrtD, so no boundedO1bias or firstorientableD^-1 correction about that disk.",
+    "conditional_anti_concentration": "An elementary interval integral at the chi mode gives sup radiusdensity<=2exp(1/4)sqrt(coefficientcount). Conditional monotonicity bounds a window D^(1-eps) around ANY radius-independent center, including Ddisk-Diag, byC sqrt(count)D^-eps. ActualcountD^o1 makes this summable inphysicalN.",
+    "eventual_direction_good_event": "Actual uncut word return, R->1 and fixedT pinching imply direction-only normalizedoffdiagmass->1 and quadratic spectral tail beyond2b/1.1>b ->0. Explicit good events are radius independent and eventually hold a.s. No operatornormconvergence, ETH or summablebad-eventrate is assumed.",
+    "radius_independent_actual_mean": "The actual counterdrift scalar law/centers/geometry coefficients and same-draw Gaussian diagonal contraction are radius independent. Base_N(R)=sum W_N,ij |off(U_A*clip(R Bhat)U_A)_ij|\u00b2, with fixed 0<m_*<=W<=M_*. Full field remainder is uniformly O1/D onRband[.9,1.1], using actual source norm/association/feature prices.",
+    "selection_boundary": "The theorem applies a.s to originalGaussian sequences sampledTHENfrozen; every subsequence of a typical realizedpath inherits its eventual bounds. It does NOT reject every deliberatelychosenexceptionalallwordgood/rationalcertificate/support reference, a new calibratedsource, or prove literalbadnessofapreviouslyunspecifiedfixedoutcome. Those need their own calibration.",
+    "unchanged_valid_results": "Leading native/scalar/annular/kinetic/quantum results and conditional scalar-source variancebounds remain valid. The new obstruction concerns reference-to-reference quenched mean bias/rate, not a contradiction of those accepted within-source statements."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T15:30:02.995290+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/MIXED_NATIVE_DOMAIN_AND_REFERENCE_HINGE_RETURN_v01.json": "3d0c451c35ff2d3eecfb5805ff4549eb198e873582e21eae05edf4e250cc9eef",
+    "bridges/replica/gravitational_return/TORUS_WHOLE_HEAT_COUNTERDRIFT_SOURCE_RETURN_v01.json": "38b24b8643f3587db83915b1853f0438b04de1d3ef4e49d4cbc8942488382ec8",
+    "review/P6_REPLICA_FROZEN_REFERENCE_RADIAL_REVIEW_v01.md": "834847ecc4cdb4479a381fa4f64bbd0041cea9bcbf62320f46619b517cd2474c",
+    "review/P6_REPLICA_MIXED_NATIVE_DOMAIN_REVIEW_v01.md": "41a582131488442cd5ee901275ea181f42d50b385813186eaf19a94386a6eebf",
+    "review/P6_REPLICA_TORUS_COUNTERDRIFT_SOURCE_REVIEW_v01.md": "44d60807ad4b8493a4942ff2c02445a952d7c86b90b34245cc2fef7fbe813655",
+    "review/execution/P6_FROZEN_REFERENCE_RADIAL_ACCEPTANCE_INPUT_20261107_v01.json": "59c9036fe0092a748e485f31f2490b7fa55a724b4b50b6e223acbdb2999154e4",
+    "review/work/P6_REPLICA/source_selection_counterdrift_actual_two_B_genus_v01.md": "dbc7fdeb24a2e5438614b76e4345c7f0cb282f74a7b94fd15505ce5bbf8d1808",
+    "review/work/P6_REPLICA/source_selection_covariant_one_primary_obstruction_v01.md": "363cd2613e232be0596b9dec75bac9b26aef8cb06696524a50daa658b11ed8bf",
+    "review/work/P6_REPLICA/source_selection_dssyk_mixedword_return_v01.md": "3805032c9e9e0d5e92bebf283927e21e48ef5c2a3070dbcb3c13753f338fb7b8",
+    "review/work/P6_REPLICA/source_selection_frozen_Gaussian_reference_radial_obstruction_v01.md": "484502c9c62fecd5a359a27b45e6232a9f343bc53fd4937bc2c11bafb61b3e5c",
+    "review/work/P6_REPLICA/source_selection_frozen_reference_radial_controls_v01.json": "ac62990de97de756444d8e5f2486cf6240d2753c5304044f7c4b23667010e20c",
+    "review/work/P6_REPLICA/source_selection_frozen_reference_radial_controls_v01.py": "8d8775f1a1351428eb4ab101a896bce077da7869f6c2ed6bcaa1ba044748b577",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_association_v01.md": "3aee46facb987a17c4c167a24f9e6bdfa73888fd44139b13f0953457697c91df",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_joint_return_v01.md": "ea13996e3272708a7cedee8e785d852363ca738bbc1335754622d5d1933baf01",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_regulated_one_primary_joint_source_v01.md": "65ee81c50c71154ec7db1e74674001e84e628251e9dfc4ec853650b45b73c0ed",
+    "review/work/P6_REPLICA/source_selection_torus_genus_counterdrift_source_v02.md": "cb0976cdd16a597be8957cbe2b6d561e6200628f7694e9f4bee43b80098adea2",
+    "review/work/P6_REPLICA/source_selection_uncut_analytic_primary_completion_v01.md": "f0506506efd74a2bb43cb52748a75d8df8dfa08004ab528c27a4e0a4c09fb0ca",
+    "review/work/P6_REPLICA/source_selection_uncut_positive_reference_completion_v01.md": "5235dbfb2f71c4763d224d4078f876b956321fb4343b7a79efaa5ccff19d72b7"
+  },
+  "consumer_scope": "Negatively resolves the actual mixedreference grading requirement for GENERICoriginalGaussian sampledquench; exceptionalcalibratedsources remain open.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "5 chi-radius peak-density cases;9 exact clipped positive-weight derivative controls (two blocktypes, no hugearrays);3 exact gamma smallwindow probabilities;5 actual physicaldegree/binomial growth cases",
+      "execution": "b49350",
+      "exit_code": 0,
+      "scope": "Fresh generic lemma/constant controls, not Clifford sampling or an actual asymptotic experiment. Analytic proof supplies nativeevent/BC and actualsource applicability. No oldmodel/producer replay.",
+      "status": "PASS"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "The previously unpaid mixed reference cancellation/rate is proved impossible for almost every ORIGINAL Gaussian sampled-and-frozen reference sequence, despite its correct native leading limit. This rules out generic quenching as a source of the required mixed expansion and forces actual quantitative calibration or a different joint source. It does not exclude all exceptional deterministic references or all gravity.",
+  "impact_classification": "strategy_changing_same_original_reference_class_obstruction",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_FROZEN_REFERENCE_RADIAL_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "834847ecc4cdb4479a381fa4f64bbd0041cea9bcbf62320f46619b517cd2474c",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Construct a genuinely quantitatively calibrated joint reference/source; generic original Gaussian sample-and-freeze is now closed for mixed graded matching. Two complementary lanes are active: actual finite-dimensional Schur-flow calibration of a predeclared symmetric Chebyshev kernel family using the positive native Gram and exact Base/Diag scalar means, with Hermitian/Schur/norm/native/cylinder/radiation returns; and a substantive UNIFORM whole-heat/analytic return. An adaptive head tending infinity only proves fixed-polynomial constraints and does NOT supply the D-related head/rate required by full heat/HH. Earn a growing-degree Gram/conditioning/certificate bound or a uniform residualfunctional theorem; do not hide it in recognition, fit each query, relabel the disk, merely deradialize, or repeat leading microstate estimates. Calibrated sources are deliberate new constructions, not independently selected physics. Marked torus coefficient, full mixed/all-genus/Einstein/finite/island/source/observer/formation/WCE and external C2/C4 remain. No paper writing or accepted-review/producer repetitions.",
+  "not_proved": [
+    "Everyexceptionalreference impossible or literalbadnessofunspecifiedoldfreeze",
+    "Positivecalibratedreference/source, markedtorustarget or full mixedgrade matching",
+    "Allgravity/source no-go, all-genus/Einstein or jointN/q/UV return",
+    "Physicalmicroscopic selection, fullA-and-X_BH/WCE independence, finite/island/observer/spacetime/C2C4 or originalphysicalatom completion",
+    "NewLean/originalrow completion"
+  ],
+  "novelty": "No literature novelty claim; actual-source anti-concentration and exact scope are campaign-specific.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model quantum clock/radiation and kinetic subreturn carried, physical applicability remains open",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved; covered asymptotic regular means/covariances/coarse kinetics do not imply full original A-and-X_BH/WCE independence"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-frozen-Gaussian-reference-radial-obstruction-return-v1",
+  "scope": "Actual SAME source, almostevery originalGaussian sampled-and-frozen reference fails ANY positive inverse-D rate for mixedheat/actualHH mean; nativeleadinglimit persists. Exceptional deliberately selected references are outside the theorem.",
+  "status": "accepted_component"
+}

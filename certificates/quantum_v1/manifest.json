@@ -1,0 +1,9 @@
+{
+  "artifacts": {
+    "certificates/quantum_v1/non_clifford_control.json": "6b2581d314926d9921f5802cdff1b8a008b1488e5bbc666b73808e9a8cf09b0e"
+  },
+  "sources": {
+    "scripts/run_quantum_models.py": "ad0d23e676bb573ba58ed36c4b7e5f94b7e6fe376c075dfeb3ca5f65b0fdd2ca",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8"
+  }
+}

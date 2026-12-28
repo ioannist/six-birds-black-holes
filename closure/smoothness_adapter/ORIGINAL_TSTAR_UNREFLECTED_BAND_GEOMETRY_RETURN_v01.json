@@ -1,0 +1,90 @@
+{
+  "schema": "bh-original-tstar-unreflected-band-geometry-return-v1",
+  "id": "ORIGINAL_TSTAR_UNREFLECTED_BAND_GEOMETRY",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_ORIGINAL_PHYSICAL_SMOOTH_REGULATED_RADIAL_PER_STATE_H4_H3_BAND_GRADE",
+  "accepted_utc": "2026-11-14T18:51:39.472919+00:00",
+  "parent_obligation": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_full_obligation_complete": false,
+  "statement": "For the same admitted physically prepared original finite smooth family, every original admitted input/context and all sufficiently small eta at fixed actual total gamma>0, the same original regulated radial H4/H3 solution reaches every point of the original T=Tstar=S+2.045M cut band pb=S-3.90M<=p<=pdag=p_R(S+.29M)<S, and its stated retained causal past. It uses actual pb/front data and the accepted full source shadow, with derived lapse/mass/high norms and no stopping mass or curvature cap. The remaining central/forming/axis cut pdag<p<=Tstar is not constructed.",
+  "quantifiers": {
+    "family": "Same admitted original finite physical implementation, fixed forming profile/gains/resources before eta and unknown input; analytic B/theta/curve choices select the same solution by uniqueness.",
+    "input": "Every original admitted finite context and continuous unknown DF/Ref/ORIGINAL_E_F class, with inherited uniform constants. Actual pdag may depend on input and eta; a fixed nonzero pre-eta sub-band is also proved.",
+    "eta": "All sufficiently small original eta at fixed actual total gamma>0; no gamma<=1 assumption.",
+    "normalization": "Original physical-affine N0=1,M=1 dimensionless proof; displayed time/label separations scale by M."
+  },
+  "actual_domain": {
+    "original_cut": "Tstar=S+2.045M",
+    "left_trace": "OLD attained p=pb=S-3.90M through v<=Vstar=2Tstar-pb=S+7.990M.",
+    "front_trace": "Original attained prefront v=S, actual outgoing gauge retained.",
+    "returned_cut": "Every T=Tstar point with pb<=p<=pdag=p_R(S+.29M)<S, v=2Tstar-p.",
+    "past_domain": "Union of retained positive-radius Goursat hull, retained flushed annulus, D_R intersect T<=Tstar and old Kdag.",
+    "native_domain": "D_R={S+.29M<=v<=Vstar,p_R(v)<=p<=pdag}; both past null entries on actual designated Sigma_R for retained points.",
+    "remaining_cut": "Gstar={T=Tstar,pdag<p<=Tstar}, including central unreflected region, reflected formation and axis.",
+    "uniform_subband": "pb<=p<=pb+mu_p/4, with known strict comparison label margin mu_p>0 before eta."
+  },
+  "independent_law_and_return": {
+    "new_comparison": "Backward classical dr/ds=m0/r-1/2 has r<=2 upper barrier for m0<=1. Old positive-radius lifetime exclusion and pb comparison r>3/2 give uniform positive front/p-label margins.",
+    "outer_bound_repair": "During pulse r_pb<=2.075M; after pulse (r_pb-2M)_+ grows at most exp((v-S)/(4M)), so r_pb<2.6M<3M through Vstar. No unproved turn of pb ray is used.",
+    "positive_hull": "One fixed known compact Goursat hull, exact full-J comparison retaining actual front gauge, finite characteristic stability; epsilon invariant sharpening derived separately by original pp/mass constraints.",
+    "auxiliary_scope": "Off-Tstar free coefficient extension is mathematical only. Every retained point has downward-closed null past with actual source/traces; uniqueness returns actual geometry and independence from off-cut completion. No new q0 geometry.",
+    "native_data": "Actual fixed-B trace and signed annulus on one full derived label span give decreasing Sigma_R and both negative native currents.",
+    "inner_law": "Accepted both-fold mass-cancelling anchored P/Q identities and no-cap radius/Riccati law, with known Hbar_p=c_max*7.700M/(2G_R,min). alpha Hbar_p/a² is cofinally small.",
+    "outputs": "Positive fixed-eta lapse, finite geometric mass, curvature/affine increments and H4/H3 continuation derived from attained data.",
+    "coverage": "At each returned cut point v>S+4.090M, outer pb..p_B, annulus p_B..p_R and inner p_R..pdag cover consecutively with no missing inflow/sheet."
+  },
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/actual_full_shadow_geometry_20261114/ActualOriginalTstarUnreflectedBandGeometryReturn_v01.md",
+    "sha256": "af131af58e113846d9a76c7d84ab65a9b6f1617003801bc791c5932c9d6d3f2c"
+  },
+  "distinct_self_review": {
+    "path": "review/work/P9_SMOOTHNESS/actual_full_shadow_geometry_20261114/SELF_REVIEW_v01.md",
+    "sha256": "099f28dd18df51acc6405da31e49d889c5d1c29d77c75688d22ce2642f98fe42"
+  },
+  "independent_acceptance": {
+    "verdict": "ACCEPT after one local outer-bound explanation repair; changed paragraph checked in isolation, all completed checks carried.",
+    "review": {
+      "path": "review/P9_ACTUAL_TSTAR_UNREFLECTED_BAND_REVIEW_20261114_v01.md",
+      "sha256": "e997ec829a60c5d00b79f45073f4d617698ae58cbef97350651c46a214e43289"
+    },
+    "reviewer": "/root/actual_tstar_unrefflected_band_acceptance_20261114",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "focused_new_delta_only": true
+  },
+  "accepted_dependencies_reused": [
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_ACTUAL_COMPLETE_CORE_SOURCE_SHADOW_RETURN_v01.json",
+      "sha256": "915f83f029b2510f2c4345f7ff85a653f9fe4c8b5a0a1f80f2169beecdc307a2"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_SMOOTH_UNREFLECTED_WHOLE_WINDOW_CONTINUATION_RETURN_v01.json",
+      "sha256": "d1c13daa80e150cd3300ab767fb7c8588a24c37dda3571a3bd1bc868b8c68289"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_SMOOTH_PHYSICAL_R2_APPLICATION_RETURN_v01.json",
+      "sha256": "b34f45f6de29048145beaaa6d5f2f91cd482775e5636c4da967e74d891b2e605"
+    },
+    {
+      "path": "closure/smoothness_adapter/PHYSICAL_FINITE_PREPARATION_AND_EVENT_APPLICATION_RETURN_v01.json",
+      "sha256": "455d66360baa3d220caf9b03590a0ac430f816b9f0a63b37e177a3f4b5123f48"
+    }
+  ],
+  "before": "Original Tstar outside geometry and actual inner no-cap source window through v=S+.4 were known, but the inner unreflected band of that Tstar cut was unconstructed.",
+  "after": "Same actual original geometry now reaches every point of the declared original-Tstar unreflected band and its stated causal past using the full admitted source.",
+  "classification": "DIRECT_PARTIAL_ORIGINAL_CONTINUATION_TARGET_GAIN",
+  "not_claimed": [
+    "Full original Tstar Cauchy cut or central/reflected/axis continuation",
+    "Formation/evaporation/global endpoint",
+    "Late A/flagA/F/D/observer/ray-map availability",
+    "Whole-field radiation matching",
+    "4D state/transverse/Einstein recognition",
+    "Positive external C4",
+    "New Lean PDE mechanization, numerical PDE trajectory or novelty"
+  ],
+  "new_original85_rows": 0,
+  "new_full_retained_duties": 0,
+  "new_Fable_calls": 0,
+  "accepted_reviews_repeated": false,
+  "next_action": "Stop enlarging native windows. Derive actual smooth central/forming/regular-axis geometry in Gstar, or an original-family endpoint, from actual initial/pdag data with reflected flux retained. The existing rescaled conditional current completion does not provide its actual formed entrance or smooth mass return."
+}

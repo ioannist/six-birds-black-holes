@@ -1,0 +1,227 @@
+{
+  "JT_EOW_two_frame_original_return": {
+    "component": {
+      "path": "bridges/replica/gravitational_return/JT_EOW_TWO_FRAME_ORIGINAL_RETURN_v01.json",
+      "sha256": "11df7ae67a91c1c167d1c4987039074897c650edcc2ba7dd9f1662397e95d781"
+    },
+    "full_goal_complete": false,
+    "new_lean_credit": 0,
+    "new_original_row_credit": 0,
+    "next_construction": "Construct ONE independent gravitational sewing/recognition identity for the SAME accepted n3,m1,k0 one-release finite-native-pulse JT/EOW experiment: actual rank selection/formation, inverse leg, B/C ket and phase drives, Bell reference and bath seams. Prove actual regulated raw equality or a remainder surviving coefficient/Gram/pulse cutoffs in M-first/q-to-one order, then apply accepted receiver/bin/mass return. H cancellation applies AFTER recognition; no generic helper, source refit, old-proof/review replay or universal JT/autonomous-Hawking prerequisite.",
+    "review": {
+      "path": "review/P6_JT_EOW_TWO_FRAME_ORIGINAL_RETURN_REVIEW_20261111_v01.md",
+      "sha256": "311b01ef95a058794475bfa1e045b3d0c296ea41ab6a598c6853823b8ec052c2"
+    },
+    "scope": "Declared positive JT-calibrated Hamiltonian regulator with native PSSY EOW state frames and explicit boundary-control primitives. Ideal exact Haar process and its finite native pulse implementation with errors/costs. Gravitational processed-contour recognition remains unpaid.",
+    "status": "ACCEPTED_SCOPED_MATHEMATICS_AND_ACTUAL_FINITE_NATIVE_ROW_DISCREPANCY"
+  },
+  "JT_canonical_packet_gravitational_return": {
+    "component": {
+      "path": "bridges/replica/gravitational_return/JT_CANONICAL_PACKET_GRAVITATIONAL_RETURN_v01.json",
+      "sha256": "d738cb8e3a211cb433601e553d42e13e40efae61e65e7c99690016789fc5b8ba"
+    },
+    "full_goal_complete": false,
+    "new_Lean_proofs": 0,
+    "new_original_backlog_row_credit": 0,
+    "new_original_physical_atom_credit": 1,
+    "next_construction": "Derive the actual intrinsic connected four-copy JT replica contribution for the SAME canonical packet/activation/bath process at release times u1,u2, with nested F22 seams and SAME external B,C/full references. Specify topology and Euler/S0 weight independently of apparatus Gaussian pairings, compute disconnected and leading connected OWN-normalized amplitudes, and control the omitted contribution in an explicit regime. Any topology completion/model change needs its actual source/normalization return. No more packet/Haar/control helpers, old review replays or renaming Wick contractions as wormholes.",
+    "review": {
+      "path": "review/P6_JT_CANONICAL_PACKET_GRAVITATIONAL_RETURN_DELTA_REVIEW_20261111_v01.md",
+      "sha256": "a64317b331155b7247df065ab4ee19c1d3c688f3b4ab591b24759986a948cf77"
+    },
+    "scope": "Actual fixed-topology canonical JT/EOW with independently specified nonlocal packet-cap/adjoint, finite label/bath and external Gaussian apparatus interactions. Same-source full-reference normalized receiver and quantitative continuum source-cut/word return. Intrinsic connected replica-topology/saddle duty remains open.",
+    "status": "ACCEPTED_GRAVITATIONAL_ROW_RECOGNITION_AND_ORIGINAL_COMPARISON_REQUIREMENT_COMPLETE"
+  },
+  "JT_intrinsic_packet_replica_receiver_return": {
+    "component": {
+      "path": "bridges/replica/gravitational_return/JT_INTRINSIC_PACKET_REPLICA_RECEIVER_RETURN_v01.json",
+      "sha256": "63f32c1b4c88da9d478bc5044ee4c4f953575696441c41e605f23f9efaa9411d"
+    },
+    "full_goal_complete": false,
+    "new_Lean_proofs": 0,
+    "new_original_atom_credit": 0,
+    "new_original_backlog_credit": 0,
+    "next_construction": "Construct ONE actual positive shared-sector packet realization from an independently specified intrinsic JT completion, with SAME fixed disk-normalized cap/activation vertices, source and quantum OWN normalization, and positive formed mass; earn Section9(23a) same-source geometric applicability or Section9(23) actual observed omitted-topology bound. Current concrete candidate: positive q-loggas TWO-sided HS/TFD packets, canonical scale independently checked from disk (2 M Bcal), plus actual matrix-to-JT/filtered-packet return; no law fitted to a few WP moments, no more coefficient/control helpers.",
+    "review": {
+      "path": "review/P6_JT_INTRINSIC_PACKET_REPLICA_RECEIVER_REVIEW_20261111_v01.md",
+      "sha256": "89c09d061c175779394622e53c64c9ad7fd58d53af20db79a1283ecceb470a19"
+    },
+    "scope": "Specified orientable intrinsic JT coefficient extension of accepted canonical packet/activation contour, fixed disk-normalized vertices; convergent fixed Euler-order amplitudes, exact normalized receiver return and actual short-word conditional annulus witness. No full finite-S0 positive topology completion or uniform omitted-order remainder.",
+    "status": "ACCEPTED_INTRINSIC_FIXED_ORDER_GEOMETRY_AND_ACTUAL_FINITE_RECEIVER_RETURN"
+  },
+  "JT_joint_RH_positive_source_return": {
+    "component": {
+      "path": "bridges/replica/gravitational_return/JT_JOINT_RH_POSITIVE_SOURCE_RETURN_v01.json",
+      "sha256": "27afab0c5de21cf0796b9a7aec7b5a439003814aa1cb1306ad59cee71a7110f8"
+    },
+    "original_atom_credit": 0,
+    "review": {
+      "path": "review/P6_JT_JOINT_RH_POSITIVE_SOURCE_REVIEW_20261111_v01.md",
+      "sha256": "199672885933b5e5390ce18e65d8302a4331ad04ce4d3c64beb8c73467640e8e"
+    },
+    "scope": "Actual native-wall q-loggas OP/RH limit at independently fixed sufficiently large FINITE kappa, on unchanged compact packet class: positive shared kernel/source, quantitative formation and normalized native full-reference receiving limit. Graded intrinsic-JT/OWN promotion remains separate."
+  },
+  "JT_positive_TFD_packet_controlled_return": {
+    "component": {
+      "path": "bridges/replica/gravitational_return/JT_POSITIVE_TFD_PACKET_CONTROLLED_RETURN_v01.json",
+      "sha256": "9f75e629e303879c81cebb9d456740d1ef667bcfcfa0fb07ee4e4df09b3c6b08"
+    },
+    "original_atom_credit": 0,
+    "review": {
+      "path": "review/P6_JT_POSITIVE_TFD_PACKET_CONTROLLED_RETURN_REVIEW_20261111_v01.md",
+      "sha256": "00bcf7b603290ffa779365d14f4fdfcaa4290b079241e375280ec388620e9c60"
+    },
+    "scope": "Accepted positive shared TFD source and actual controlled regulated first-Euler receiver return; full fixed-finite-S0 continuum and source independence remain open."
+  },
+  "accepted_component_reviews_repeated": false,
+  "achieved_components": [
+    {
+      "evidence": "MM3.32-3.40 exact oriented all-topology EOW surface sum to fixed-positive-d Wishart source; derived actual normalized block/cut/catelog applicability",
+      "kind": "verified primary import plus new mathematical application; not new kernel Gaussian theorem",
+      "target": "An actual gravitational source beyond the accepted tensor code"
+    },
+    {
+      "evidence": "Componentwise genus cutoff changes only lambda; conditional fixed-d normalized FULL source law exactly unchanged; unconditional joint source TV<=1-exp(-(lambda-lambda_G))",
+      "kind": "derived mathematical source return",
+      "target": "Controlled replica topology sum in the selected model"
+    },
+    {
+      "evidence": "E purity=(r+s)/(rs+1); original T4 partition/free energy return with finite factor D/(D+1), correction log(1+1/D) in[0,1/D]",
+      "kind": "Gaussian law derived mathematically; actual original scalar return kernel checked",
+      "target": "Original two-branch replica-two normalization"
+    },
+    {
+      "evidence": "Common retained source, repeated mixed tower, compact joint spectral moment determinacy, dominated multivariate spectral continuation, atom-safe exact bins and explicit finite approximation errors",
+      "kind": "mathematical derivation; finite actual matrix/catelog derivatives kernel checked",
+      "target": "Full two-time replica to von Neumann and binned rows"
+    },
+    {
+      "evidence": "Per-state-normalized vN derivatives agree exactly at1; finite-order gap <=|n-1| log(k)^2/8; wrong mean-trace normalization bias in[0,1/D]; actual Renyi2 Jensen bound and Page-corrected vN variance",
+      "kind": "mathematical estimates with Sen exact mean imported; finite density/catelog derivative return kernel checked",
+      "target": "Annealed-quenched and radial normalization estimates"
+    },
+    {
+      "evidence": "One fixed alpha contains L independent-before-retention block preparations. Uniform internal label gives actual empirical rows; nonrare-row failure and supported denominator bounds derived by conditional counts, not one-time entropy concentration",
+      "kind": "mathematical Gaussian/Chernoff-Hoeffding application plus checked finite joint-error-to-row return",
+      "target": "Ensemble-to-individual transition ROWS"
+    },
+    {
+      "evidence": "Exact Laplace-normalized tower conditional on fixed H/projected positive spectrum, rigorous tail/quadrature bounds, full spectral/vN return and concrete beta=mu=1 window error",
+      "kind": "mathematical conditional PSSY application; not full double-scaled spectral completion or physical evaporation",
+      "target": "Actual nonflat finite JT/EOW covariance"
+    }
+  ],
+  "component_check": "review/execution/P6_REPLICA_v01/SCOPED_COMPONENT_CHECK.json",
+  "component_check_sha256": "4eb02f4f7f23fdb1d7f20fdf34659577fc695e9f309cce373a8b7b63c8d2d7d5",
+  "counts": {
+    "completed": 63,
+    "total": 85,
+    "unfinished": 22
+  },
+  "current_full_goal_complete": false,
+  "current_next_substantive_action": "The four original replica obligations are complete at their accepted controlled-model grades; do not extend their RH/genus/source/selector/receiver proofs. Advance the next retained PHYSICAL consumer: SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH and its actual local actuator/field/causal interface, using the accepted source/current readout, canonical local observer laws and real material-port error budget. Recover the exact requested physical readout and first unpaid map from closure/smoothness_adapter/RETAINED_OBLIGATIONS.json and existing source proofs BEFORE selecting the next Six Birds route. Construct a source-matched local/covariant realization or a precise scoped obstruction; a bounded global cap/label/bin operator is not a local implementation. Keep coupled formation/stress, material hardware, 4D/transverse, observer-resource and optional thermo/singularity/BMS consumers explicit. Positive external C4 is still OPEN; do not import a negative interface as its coefficient.",
+  "current_original_backlog_counts": {
+    "implemented": 7,
+    "verified_import": 2,
+    "proved": 75,
+    "waiting_external": 1
+  },
+  "current_replica_atoms": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "proved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "proved"
+  },
+  "current_retained_original_obligations": {
+    "path": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+    "sha256": "3ca4e0d8751f35c74e1397e15630f0c209cf8f8865e32a067768fe106f19d52e"
+  },
+  "effect": "Original P6.REPLICA model criterion complete; no full Dictionary/continuum/physical evaporation or island agreement claim.",
+  "finite_control": {
+    "actual_wait_exit_code": 0,
+    "asymptotic_sampling_or_full_path_integral_check_claim": false,
+    "boundary_preparations": 4,
+    "catalogs": 4,
+    "certificate": "certificates/replica_gravity_v2.json",
+    "corruptions_rejected": 11,
+    "independent_algorithm": "Permutation-cycle producer vs full tensor-index/phase matching and Dirichlet monomial auditor; full pure density partial traces for fixed boundary blocks",
+    "receipt": "review/execution/P6_REPLICA_v01/REPLICA_GRAVITY_TOY_a2.json",
+    "replica_index_contractions": 40
+  },
+  "independent_milestone_review_requested": true,
+  "independent_review": "review/P6_REPLICA_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_review_sha256": "c023419e321ea9521b851d11e9409b10391e5f7a87fa257d159e46488e929711",
+  "kernel_coverage": {
+    "all_actual_compiler_children_passed_and_reaped": true,
+    "leaves": 5,
+    "new_full_Gaussian_or_gravitational_kernel_theorem": false,
+    "ordered_axiom_roots": 61,
+    "owned_import": "SixBirdsBH.Replica.Gravitational",
+    "public_theorems": 40,
+    "standard_axioms_only": true
+  },
+  "milestone": "P6.REPLICA",
+  "model_contract": "bridges/replica/gravitational_return/MODEL.json",
+  "model_contract_sha256": "9c69038adafe9107142dd5d505f4cc01b95288918b849a14192a0687a4467de1",
+  "next_dynamical_source_route": "review/work/P6_REPLICA/DynamicalReplicaRoute.md",
+  "next_dynamical_source_route_sha256": "c69771b40fcdc454305119005e2dda996d0489b52f7287ee7c5f8ff4d748dd0d",
+  "next_substantive_action": "P6.WEDGE_SOURCE: match actual accepted MM conditional observations to an original finite evaporation host and compare supported finite/island rows; agreement or exact discrepancy.",
+  "novelty": "No literature novelty asserted; primary laws are known imports and project-specific returns are recorded precisely",
+  "old_models_or_canonical_rerun": false,
+  "original_milestone_complete": true,
+  "paper_writing": false,
+  "previous_root_scope_interpretation": [
+    "A controlled full JT/Einstein saddle/spectral-completion return, beyond the exact MM model and finite conditioned PSSY covariance; no unproved uniform remainder supplied.",
+    "A legitimate physical time/radiation coupling. Static EOW evolution on H alone leaves the external Gram matrix unchanged; external-factor reveal and changing species count are not derived evaporation.",
+    "Original milestone acceptance only after the required source/time returns are actually established and relevant checks pass; do not count these components as a completed original milestone."
+  ],
+  "retained_original_obligations": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "retained_original_obligations_sha256": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+  "root_self_review": "review/work/P6_REPLICA/ROOT_SCOPED_SELF_REVIEW.md",
+  "schema": "p6-replica-scoped-results-v1",
+  "scope_correction": "Original criterion permits a declared OTHER gravitational path-integral model. Independent review accepts exact MM source/replica/continuation/instance return. Literal JT/Einstein and physical evaporation are preserved, unproved, under their original consumers in RETAINED_OBLIGATIONS; old broad root milestone-scope judgments are superseded, not their valid mathematical caveats.",
+  "separate_unpaid_row_comparison": {
+    "not_inferred_from": [
+      "a Page curve",
+      "two-branch annealed purity",
+      "the MM or projected JT source-law reconstruction"
+    ],
+    "owner": "P6.WEDGE_SOURCE",
+    "target": "Actual gravitational/accepted finite conditional rows and island agreement or explicit discrepancy"
+  },
+  "source_derivations": {
+    "GravitationalSourceRoute": "review/work/P6_REPLICA/GravitationalSourceRoute.md",
+    "JTWeightedReplica": "review/work/P6_REPLICA/JTWeightedReplica.md",
+    "MixedReplicaContinuation": "review/work/P6_REPLICA/MixedReplicaContinuation.md",
+    "QuenchedInstanceEstimates": "review/work/P6_REPLICA/QuenchedInstanceEstimates.md"
+  },
+  "source_pins": "docs/sources/GRAVITATIONAL_REPLICA_SOURCES.json",
+  "status": "accepted_proved_exact_conditioned_MM_declared_model",
+  "JT_actual_first_Euler_OWN_continuum_return": {
+    "component": {
+      "path": "bridges/replica/gravitational_return/JT_ACTUAL_FIRST_EULER_OWN_CONTINUUM_RETURN_v01.json",
+      "sha256": "fab2d96402b7bf0311751ff66ec4fa2935538c7dfcf16c301996cc08e1ea9db3"
+    },
+    "review": {
+      "path": "review/P6_JT_ACTUAL_FIRST_EULER_OWN_ORIGINAL_CONTINUUM_REVIEW_20261111_v01.md",
+      "sha256": "e1690320dd868a8b0763c35efb32287131af55724440a9ef2ed03047f322e7e8"
+    },
+    "scope": "Actual declared JT/EOW-plus-apparatus native-wall OP/RH completion at sufficiently large FINITE kappa, unchanged eight compact packets and disk-derived scale: intrinsic first-Euler handle/annulus matched through the actual shared source to complete normalized mixed native observables, finite-output quenched continuation and supported conditional rows, with explicit O(kappa^-4) remainder and stable OWN denominator. No all-genus, small-kappa, universal Einstein, autonomous Hawking or infaller claim.",
+    "original_atom_credit": 1,
+    "full_source_independence_complete": false
+  },
+  "JT_canonical_WCE_source_independence_return": {
+    "component": {
+      "path": "bridges/replica/gravitational_return/JT_CANONICAL_WCE_SOURCE_INDEPENDENCE_RETURN_v01.json",
+      "sha256": "5e1c72e61ebc1c0ce0f2fae5222d5e6949f4ac220a2005a253a14b4e95a9d87b"
+    },
+    "review": {
+      "path": "review/P6_JT_CANONICAL_SOURCE_INDEPENDENCE_REVIEW_20261111_v01.md",
+      "sha256": "85736c7b6e23a08ea683c334d3a53c0cf6c2f97d80f33d9e78191f71d10d5c55"
+    },
+    "scope": "Original selected Gamma_scr source obligation at the declared controlled canonical-boundary/prescribed-material conditional grade: actual nativewall DPP finite-N packet source and explicit E_star formation, full unitary current exposure, uniform finite-precision SAME-pool native realizer, actual full-reference canonical/material join, common source-independent A, negative A/X/notGamma witness and matched positive-prior recovery/resource/uniformity/paid-receiver return. Separate local JT-field/horizon, coupled-stress/hardware, 4D and external/optional certificates retain their original scopes.",
+    "original_atom_credit": 1,
+    "separate_stronger_physical_consumers_complete": false
+  },
+  "original_replica_obligations_complete_at_accepted_grades": true
+}

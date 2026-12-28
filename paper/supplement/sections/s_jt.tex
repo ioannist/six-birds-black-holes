@@ -1,0 +1,684 @@
+\section{The global JT realization}\label{sup:jto}
+
+This section proves part (ii) of Proposition~\ref{P-prop:realizations} on a global strip of two-dimensional anti-de Sitter space where the stress of the matter determines the dilaton.
+Sections~\ref{sup:jto-geo}--\ref{sup:jto-dev} set up the strip charts and collector, the warm one-pass receiver (computing both the stored-memory noise and the residual outgoing signal), the apparatus action, the even canonical-anticommutation-relations (CAR) qubit encoding, stock/loading/pump primitives, the \(10\)-row prefix-dependent schedule, and the coupled reference-field shutdown.
+Sections~\ref{sup:jto-aux}--\ref{sup:jto-stress} couple the auxiliary Dirac wire ring, construct the initial surface and shifted timelike apparent horizon, establish global clock existence and the interior dilaton positivity floor, and prove quantum CAR Ward conservation, assembling the global solution in Theorem~\ref{sup:jto-global}.
+Finally, Section~\ref{sup:jto-cut} evaluates the held-memory monogamy bound and simultaneous residual outgoing-field information at the cut \(\tau_{\rm JT}=69/50\) (Proposition~\ref{sup:jto-partii}).
+
+\needspace{7\baselineskip}
+\subsection{The strip, the collector and the paths of the holders}\label{sup:jto-geo}
+
+\paragraph{Charts.} Let \(M>0\) be the length scale and
+\begin{equation}\label{sup:jto-metric}
+ g=\frac{M^2(-d\tau^2+d\sigma^2)}{\cos^2\sigma},\qquad |\sigma|<\tfrac\pi2,\qquad p=\tau+\sigma,\quad m=\tau-\sigma .
+\end{equation}
+\(\tau\) is the \emph{global strip time}. The labels \(v\) and \(q\) of the \(1+1\) programme (Section~\ref{sup:real-one}) are used in the patch
+\begin{equation}\label{sup:jto-chart}
+ p=2\arctan\frac{v-T_{\rm c}}{6M}-\frac\pi2,\qquad m=2\arctan\frac{q-T_{\rm c}}{6M}+\frac\pi2,\qquad T_{\rm c}=p_H+6M .
+\end{equation}
+Both are increasing functions, so right-moving rays are the lines \(q=\) const, and a curve on which \(q\) and \(v\) increase is timelike. On the branch \(v>T_{\rm c}\), the line \(\sigma=0\) is
+\begin{equation}\label{sup:jto-throat}
+ q=\mathsf H(v)=T_{\rm c}-\frac{36M^2}{v-T_{\rm c}},\qquad \mathsf H'=\frac{36M^2}{(v-T_{\rm c})^2}>0,\quad\mathsf H''<0\qquad(v>T_{\rm c}),
+\end{equation}
+and \(\sigma>0\) means \(q<\mathsf H(v)\) on this branch. It contains the event \(q=p_H\), \(v=v_H=p_H+12M\).
+
+\paragraph{The right exterior.} A region is called the right exterior if the dilaton \(\Phi\) grows along the right-moving null direction and decreases along the left-moving one, \(\Phi_p>0>\Phi_m\). For the static background dilaton \(\Phi_0(\sigma)=\kappa\beta+A_\Phi(1+\sigma\tan\sigma)\) (\(A_\Phi>0\)) of \eqref{sup:jto-static}, direct differentiation gives the exact \(\cos^2\!\sigma\)-weighted derivatives
+\[
+ \cos^2\!\sigma\,\Phi_{0,p}=\tfrac12A_\Phi S(\sigma),\qquad \cos^2\!\sigma\,\Phi_{0,m}=-\tfrac12A_\Phi S(\sigma),
+\]
+where \(S(\sigma):=\sigma+\sin\sigma\cos\sigma\ge\sigma>0\) on \(\sigma\in(0,\frac\pi2)\). Adding any nonnegative retarded source preserves \(\Phi_p>0>\Phi_m\) on \(\sigma>0\) (see Proposition~\ref{sup:jto-prefix}). The matter is chosen so that the actual dilaton stays uniformly close to this reference profile, preserving the exterior signs on every compact subset of \(\sigma>0\) used by the programme.
+
+\paragraph{The collector.} It is the curve \(\sigma=\sigma_{\rm c}=\frac1{20}\). With \(\mathsf t=\tan\sigma_{\rm c}\), \(\mathsf r=(v-T_{\rm c})/6M\) it is, for \(\mathsf r>\mathsf t\),
+\begin{equation}\label{sup:jto-coll}
+ q=\mathsf Q(v)=T_{\rm c}-6M\,\frac{1+\mathsf r\mathsf t}{\mathsf r-\mathsf t},\qquad
+ \mathsf Q'(v)=\frac{1+\mathsf t^2}{(\mathsf r-\mathsf t)^2}>0,\qquad
+ \tau=2\arctan\mathsf r-\frac\pi2-\sigma_{\rm c},
+\end{equation}
+and its proper time \(\lambda\) has \(d\lambda=M\sec\sigma_{\rm c}\,d\tau\).
+
+\begin{lemma}\label{sup:jto-meet}
+Each ray with \(q-p_H\in[2M,5.1M]\) meets the collector once, at a value \(v\) with \(16M<v-p_H<67M\) and at \(\tau<\frac{53}{40}\). The dates \(v=p_H+248M\) and \(v=p_H+288M\) on the collector have \(\tau>1.47\) and \(\tau<\frac\pi2-\sigma_{\rm c}\).
+\end{lemma}
+\begin{proof}
+Solving \eqref{sup:jto-coll} for \(v\) with \(\mathsf b=(T_{\rm c}-q)/6M\in[\frac3{20},\frac23]\) gives \(v=T_{\rm c}+6M\frac{1+\mathsf b\mathsf t}{\mathsf b-\mathsf t}\). It is decreasing in \(\mathsf b\), and \(\frac1{20}<\mathsf t<\frac{501}{10000}\). So the ends of the interval give the bounds on \(v\); they are \(16.05M\) and \(66.48M\) up to rounding. On the ray \(q\) the time of the meeting is \(\tau=m+\sigma_{\rm c}=\frac\pi2+\sigma_{\rm c}-2\arctan\mathsf b\), at most \(\frac\pi2+\frac1{20}-2\arctan\frac3{20}<1.3231\). For \(v=p_H+248M\) \eqref{sup:jto-coll} gives \(\tau=\frac\pi2-\frac1{20}-2\arctan\frac3{121}>1.471\). As \(v\to\infty\), \(\tau\to\frac\pi2-\sigma_{\rm c}\) from below.
+\end{proof}
+
+\paragraph{The paths of the holders.} The early operations take place near \(v=v_H\), with the holder of \(A\) at \(q\) slightly above \(p_H\) and that of \(B\) at \(q\) slightly below. At \(v_*=v_H+M/100\) they are at rest on lines of small positive slope with
+\[
+ 0<q_A-p_H<0.04M,\qquad -0.1M<q_B-p_H<0.001M .
+\]
+
+\begin{lemma}\label{sup:jto-board}
+Both holders reach the collector on smooth timelike curves before \(v=p_H+14.1M\), that is before the first pulse. The curve of \(B\) stays in \(\sigma>0\). That of \(A\) enters \(\sigma>0\) before it reaches the collector.
+\end{lemma}
+\begin{proof}
+Let \(v_1=p_H+14M\). Then \(1.012M<\mathsf Q(v_1)-p_H<1.013M\). Join the position at \(v_*\) to \((v_1,\mathsf Q(v_1))\) by a straight line. Its slope lies in \((0.48,0.51)\) for \(A\) and in \((0.50,0.56)\) for \(B\). So the lines are timelike. The function \(\mathsf H\) is concave and lies above both endpoints of the line of \(B\), because \(\mathsf H(v_*)-p_H>0.0099M\) and \(\mathsf H(v_1)-p_H=1.5M\). So it lies above the line. At \(v_1\) the line of \(A\) is below \(\mathsf H\) too. On \([v_1,v_1+0.1M]\) one has \(\mathsf Q'>\frac{100}{169}>0.56\). So \(\mathsf Q-\ell\ge0\) for each continued line \(\ell\), and \(\ell+\theta_{\rm s}\cdot(\mathsf Q-\ell)\), with a smooth step \(\theta_{\rm s}\) in \(v\), has a positive derivative and joins the line to the collector. It stays below \(q=p_H+1.08M\), which is below \(\mathsf H\). The corner at \(v_*\) is rounded in a short interval, inside the strict bounds.
+\end{proof}
+Along the way the holders do nothing, so the qubits and all their correlations are carried unchanged. Behind the retarded pulse \(\mu\) of Section~\ref{sup:jto-init}, the apparent horizon is not the unshifted line \(\sigma=0\); it is the \emph{shifted timelike curve}
+\begin{equation}\label{sup:jto-shifthor}
+ P(p,m):=2\cos^2\!\sigma\,\Phi_{{\rm ref},p}=A_\Phi S(\sigma)+\kappa\int_{r\le m}\bigl[1-\cos(m-r)\bigr]\mu(r)\,dr=0,
+\end{equation}
+displaced strictly into \(\sigma<0\) with positive timelike slope \(dp_H/dm=-P_m/P_p>\frac{99}{100}>0\) and strictly negative post-front ingoing expansion \(Q(p_H(m),m):=2\cos^2\!\sigma\,\Phi_{{\rm ref},m}<-\varepsilon A_\Phi<0\), which persists as a smooth timelike apparent horizon under all actual source perturbations satisfying \(\|\Delta P\|_{C^1(\mathcal C_H)}+\|\Delta Q\|_{C^0(\mathcal C_H)}\le\delta_H A_\Phi\) (\(\delta_H\le\min(10^{-4},\varepsilon\mathsf w_0^2/64,z_{\min}/(4M))\), where \(\mathsf w_0<10^{-6}\) is the retarded-pulse width parameter fixed in Section~\ref{sup:jto-init}). The holder of \(A\) crosses this shifted timelike apparent horizon transversely from the trapped region into the right exterior before boarding \(\sigma_{\rm c}=\frac1{20}\); negative Casimir energy of the auxiliary fields makes this apparent horizon timelike rather than an event horizon (Figure~\ref{fig:sup-jt-strip}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/sup_fig5_jt_strip.pdf}
+\caption{Schematic of the global \(\mathrm{AdS}_2\) JT strip \(\sigma\in(-\frac{\pi}{2},\frac{\pi}{2})\) (not to scale): unshifted throat \(\sigma=0\), shifted timelike apparent horizon \(P(p,m)=0\) in \(\sigma<0\), collector \(\sigma_{\rm c}=1/20\), early holder trajectories \(A\) and \(B\) boarding before \(v=p_H+14.1M\), outgoing \(F/D\) rays (both remaining inside the strip through the late ticks, with the \(D\) pulse staying in \(\sigma<0.285\)), completed-operation cuts in strict order \(\frac43<\tau_{\rm dec}=101/75<\tau=34/25<\tau_{\rm JT}=69/50<1.47\), late ticks (\(v\ge p_H+248M\)), and the external flat Dirac wire coupled across both strip ends \(\sigma=\pm\frac{\pi}{2}\).}
+\label{fig:sup-jt-strip}
+\end{figure}
+
+\subsection{The receiver}\label{sup:jto-rec}
+
+\paragraph{Physical \(\mathsf C=s\) coarea aperture and completed-operation comparison domains.} On the dynamical clock foliation \(\Sigma_s=\{\mathsf C=s\}\) written as \(\tau=T(s,x)\) (\(w=T_s>0\), \(v=T_x\), \(|v|<1\)), the canonical momentum of a massless Dirichlet scalar \(\tilde\phi\) is \(\pi_s=\frac{1-v^2}{w}\tilde\phi_s+v\tilde\phi_x\), so its outgoing chiral flux density obeys the exact coarea identity
+\[
+ -\tfrac12\bigl(\pi_s-\tilde\phi_x\bigr)\,dx=\bigl|\partial_x q(s,x)\bigr|\,j_q\bigl(q(s,x)\bigr)\,dx,\qquad j_q(q):=-\partial_q\tilde\phi,
+\]
+with \([J(f),J(g)]=i\,\sigma(f,g)\) for \(J(f)=\int f(q)\,j_q(q)\,dq\). Let \(\mathsf F\ge0\) be smooth with support in \((-1,1)\) and integral \(1\), and put \(\mathsf F_h(y)=h^{-1}\mathsf F(y/h)\). With physical-frame smearing \(\mathcal W_{h,f}(\mathsf C,\mathsf R)\) supported in a collar of width \(h\) around the collector \(\mathsf R=\sigma_{\rm c}\) and parametrized along the collector by \(q_{\rm c}(s)\) (\(q_{\rm c}'(s)>0\)), the physical normal-flux coupling operator on \(\Sigma_s\) is \(\mathsf B_h(s)=\int\mathsf F_h(q(s,x)-q_{\rm c}(s))\,[-\frac12(\pi_s-\tilde\phi_x)]\,dx\); for a general current coupling density \(-\frac12\int D_{\rm cur}(\pi_s-\tilde\phi_x)\,dx\), the Lagrangian carries the metric-dependent Legendre contact square \(\frac{1-v^2}{8w}D_{\rm cur}^2\) required to keep the Hamiltonian linear-plus-quadratic in the canonical momenta.
+
+\begin{lemma}\label{sup:jto-aper}
+At nominal reference fields \((\mathsf C,\mathsf R)=(\tau,\sigma)\), for every smooth compactly supported profile \(f\) whose outgoing rays meet the collector, the completed integral over the passage window satisfies
+\[
+ \int f\bigl(q_{\rm c}(s)\bigr)\,q_{\rm c}'(s)\,\mathsf B_h(s)\,ds=J(f*\mathsf F_h),\qquad \|f*\mathsf F_h-f\|_2\le h\|f'\|_2,\quad \|(f*\mathsf F_h-f)'\|_2\le2\|f'\|_2 .
+\]
+Moreover, the time-ordered capture evolution acquires an exact \(O(h^{-1})\) diagonal Magnus phase \(\Phi_{aa}=-\|\mathsf F\|_2^2\|f_a\|_2^2/(4h)+O(h)\) in the oscillator quadratures \(Q\), which is cancelled identically by the local post-passage counterphase \(\exp(+i\Phi_{\rm cap}^{(C)}(Q))\) on the collector oscillators.
+\end{lemma}
+\begin{proof}
+Changing variables to \(y=q_{\rm c}(s)\) and applying the coarea identity \(-\frac12(\pi_s-\tilde\phi_x)\,dx=|\partial_x q|\,j_q(q)\,dx\) yields the coefficient \(\int f(y)\mathsf F_h(q-y)\,dy=(f*\mathsf F_h)(q)\). The \(L^2\) bounds follow from \(f(q-y)-f(q)=-\int_0^y f'(q-u)\,du\) and Minkowski's inequality. Because \(\mathsf B_h(s)\) commutes at different times up to a c-number kernel proportional to \(-\frac i2\int\mathsf F_h'(q-q_{\rm c}(s))\mathsf F_h(q-q_{\rm c}(s'))\,dq\), the second-order Magnus phase is purely quadratic in \(Q\) with diagonal entry \(\Phi_{aa}=-\|\mathsf F\|_2^2\|f_a\|_2^2/(4h)+O(h)\), which is cancelled locally by \(\exp(+i\Phi_{\rm cap}^{(C)}(Q))\).
+\end{proof}
+The vacuum norm squared of \(J(e)\) is controlled by \(\|e\|_{\dot H^{1/2}}^2\le c\|e\|_2\|e'\|_2\), which tends to zero as \(h\to0\) for the \emph{completed} difference \(e=f*\mathsf F_h-f\). By contrast, a sharp mid-passage truncation \(f\mathbf 1_{y\le y_*}\) fails \(\dot H^{1/2}\) logarithmically; accordingly, all finite-width vs.\ ideal state comparisons in this section are evaluated strictly at the \emph{completed-operation cuts} \(\tau=\frac{34}{25}\) (after capture, counterphase, decoding, and occupied-cell handoff), \(\tau=\frac{69}{50}\) (the held-memory and outgoing-radiation cut), and the post-decode cut \(\tau_{\rm dec}=\frac{101}{75}\), never at mid-passage times.
+
+\paragraph{One passage.} \(F\) and \(D\) are carried by two rails each. The four rails are \((x_j,p_j)=(J(f_j),J(g_j))\), \(j=1,\dots,4\), with \([x_j,p_j]=i\), and they commute with each other. Each rail has two oscillators \((Q_{j1},P_{j1})\), \((Q_{j2},P_{j2})\) at the collector. The coupling is
+\begin{equation}\label{sup:jto-U}
+ U_j=\exp\bigl[-i(Q_{j1}x_j+Q_{j2}p_j)\bigr].
+\end{equation}
+By Lemma~\ref{sup:jto-aper} it is obtained from local couplings with the envelopes \(f_j\) and \(g_j\) that run at the same time. The generators at different times commute up to numbers times \(Q_{ja}Q_{jb}\). So the time-ordered product is \(U_j\) times \(e^{-i\varphi_j(Q)}\) with a real quadratic form \(\varphi_j\), and a coupling of the oscillators alone, after the pulse, removes this factor.
+
+\begin{lemma}\label{sup:jto-pass}
+In the Heisenberg picture \(U_j\) leaves \(Q_{j1},Q_{j2}\) unchanged and maps
+\[
+ x_j\mapsto x_j+Q_{j2},\quad p_j\mapsto p_j-Q_{j1},\quad
+ P_{j1}\mapsto P_{j1}-x_j-\tfrac12Q_{j2},\quad P_{j2}\mapsto P_{j2}-p_j+\tfrac12Q_{j1}.
+\]
+Hence the operators \(x^{\rm m}_j=-P_{j1}-\frac12Q_{j2}\) and \(p^{\rm m}_j=-P_{j2}+\frac12Q_{j1}\) of the oscillators satisfy \([x_j^{\rm m},p_j^{\rm m}]=i\) and become
+\begin{equation}\label{sup:jto-mem}
+ x_j^{\rm m}\mapsto x_j-P_{j1},\qquad p_j^{\rm m}\mapsto p_j-P_{j2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+With \(G=Q_1x+Q_2p\) the image of \(R\) is \(R+i[G,R]-\frac12[G,[G,R]]+\cdots\). One finds \(i[G,x]=Q_2\), \(i[G,p]=-Q_1\), \(i[G,P_1]=-x\), \(i[G,P_2]=-p\), the second terms \(\frac12i[G,-x]=-\frac12Q_2\) and \(\frac12i[G,-p]=\frac12Q_1\), and no further ones. The images of \(x^{\rm m}\) and \(p^{\rm m}\) follow by insertion. Also \([x^{\rm m},p^{\rm m}]=[-P_1,\frac12Q_1]+[-\frac12Q_2,-P_2]=\frac i2+\frac i2\).
+\end{proof}
+A passive and squeezing operation on the two oscillators of a rail, generated by quadratic expressions, makes \((x_j^{\rm m},p_j^{\rm m})\) the coordinates of one of them. This is the memory of the rail. The other one is kept as waste. The map is \emph{not} an exchange. The outgoing field has \(x_j+Q_{j2}\) and \(p_j-Q_{j1}\). It is not reset to a fresh state.
+
+\paragraph{The warm oscillators.} The eight oscillators are prepared, independently of the pulses, in a state with \(\langle(N_W+1)^8\rangle<\infty\), where \(N_W\) is their total number. Correlations among them are allowed, and they need not be cold. Put \(R_W=2\langle N_W\rangle+8\). Before the pulses arrive they are squeezed, \(P_{ja}\to\lambda P_{ja}\), \(Q_{ja}\to\lambda^{-1}Q_{ja}\) with \(0<\lambda\le1\).
+
+\begin{lemma}\label{sup:jto-noise}
+Let the four rails carry two qubits, with one excitation in each pair of rails, in an arbitrary state \(\rho\) with an arbitrary reference \(\mathrm{Ref}\). The state of the four memories with \(\mathrm{Ref}\) after the passage has half trace distance at most \(\lambda\sqrt{8R_W}\) from \(\rho\).
+\end{lemma}
+\begin{proof}
+By \eqref{sup:jto-mem} the memories carry the operators \(x_j-P_{j1}\), \(p_j-P_{j2}\). The eight \(P_{ja}\) commute with each other and with the rails. So the state is an average of \(\mathsf W(n)\rho\,\mathsf W(n)^*\) over the joint distribution of their values \(n\), with unitary displacement operators \(\mathsf W(n)=e^{iL(n)}\), \(L(n)=\sum_j(n_{j1}p_j-n_{j2}x_j)\) up to the sign convention. Purify \(\rho\) to a vector \(\Psi\). The half trace distance of \(\mathsf W\Psi\) and \(\Psi\) is at most \(\|(\mathsf W-1)\Psi\|\le\|L(n)\Psi\|\). By convexity and the Cauchy--Schwarz inequality the distance is at most the square root of the average of \(\|L(n)\Psi\|^2\). Since \(\|L(n)\Psi\|^2\le|n|^2\sum_j\langle x_j^2+p_j^2\rangle\), it is at most \(\bigl(\langle|n|^2\rangle\,\mathsf S\bigr)^{1/2}\). Here \(\langle|n|^2\rangle\le\lambda^2\sum\langle P_{ja}^2\rangle\le\lambda^2(2\langle N_W\rangle+8)\), with the values before the squeezing. A pair of rails with one excitation has \(\sum(x^2+p^2)=2\cdot1+2=4\), so \(\mathsf S=8\).
+\end{proof}
+So \(\lambda\) is chosen first, from \(R_W\) and the error that is allowed. The outgoing field contains \(Q_{ja}\) with variances of order \(\lambda^{-2}\). They are finite, and their energy is part of the source.
+
+\paragraph{Finite profiles.} With \(f_l\) replaced by \(f_l*\mathsf F_h\) let \(E_l\) be the difference of the smeared fields, with \(\langle E_l^2\rangle^{1/2}\le d_l\) on all states considered. The two couplings differ in the generator by \(\sum_lQ_lE_l\), and \(E_l\) changes during the coupling only by numbers times the \(Q\)'s, with coefficients at most a multiple of \(d_l\). The initial independence of the oscillators and the field gives \(\|Q_lE_l\Psi\|\le\lambda^{-1}\sqrt{R_W}\,d_l\), and the other terms are bounded with the fourth moments of the \(Q\)'s. By Duhamel's formula the error is at most \(c(\lambda)\sum_ld_l\), for all systems together, the waste included. It is made small by the choice of \(h\) after \(\lambda\).
+
+\paragraph{The calendar.} By Lemma~\ref{sup:jto-meet} the last pulse has passed the collector at \(\tau<1.3231\). With small \(h\) and small extensions of the profiles, all couplings to the signal field end before \(\tau=\frac43\). The interval \(\frac43<\tau<\frac{34}{25}\) has the proper length \(\frac2{75}M\sec\sigma_{\rm c}>0\). In it follow the removal of the phases \(\varphi_j\), the operations that make \((x_j^{\rm m},p_j^{\rm m})\) an oscillator, and the exchange of the two memories of each qubit with a vacant cell of the holder. On one excitation this last exchange is a coupling \(\sum_a(d_a^*c_a+d_ac_a^*)\) for a quarter period, with a known phase that does not depend on the qubit. Outside of this sector it is completed to an instrument with a record of failure, which is kept. All these operations are at one place and finite in number, so finite strengths suffice. The first of the late ticks is at \(v=p_H+248M\), at \(\tau>1.47\). So the state of \(D\) is in its cell at the collector from \(\tau=\frac{34}{25}\) to its tick.
+
+\subsection{The action of the apparatus}\label{sup:jto-act}
+
+The matter consists of the auxiliary fields of Section~\ref{sup:jto-aux} and of the \emph{native} systems. All of these are fields on the strip:
+\begin{itemize}
+\item the massless scalar fields with the Dirichlet condition at both ends: the field of the \(1+1\) programme, two species that carry the two rails of \(F\) and \(D\), and the pump fields of the controllers;
+\item finitely many massive scalar fields, one for each warm oscillator, with the frequencies \(\Delta+n\), \(n\ge0\), and \(\Delta\ge3\);
+\item finitely many massive Dirac fields with reflecting ends and mass at least \(\frac52\). Their modes are the qubits and finite cells of the apparatus;
+\item two classical massless scalar fields \(\mathsf C\) and \(\mathsf R\), the clock and the rod, with the action \(-\frac{\Lambda^2}2\int\sqrt{-g}\,[(\nabla\mathsf C)^2+(\nabla\mathsf R)^2]\), the Neumann condition for \(\mathsf C\) and the values \(\pm\frac\pi2\) of \(\mathsf R\) at the ends. Without other forces \(\mathsf C=\tau\), \(\mathsf R=\sigma\).
+\end{itemize}
+On the slice \(\mathsf C=s\) let \(c(f)=\int f^*\psi\) denote a smeared Dirac field and \(\phi(f)\), \(\mathsf J(f)\) smeared scalar fields and currents. The interaction is
+\begin{equation}\label{sup:jto-V}
+ S_{\rm int}=-\int ds\,\langle V(s)\rangle,\qquad V(s)=\sum_{\mathsf a}\mathsf B_{\mathsf a}(s)\,\mathsf O_{\mathsf a}(s),
+\end{equation}
+a finite sum, where \(\mathsf B_{\mathsf a}\) is an even polynomial in finitely many \(c(f)\), \(c(f)^*\) and \(\mathsf O_{\mathsf a}\) is a product of at most two smeared scalar fields or currents. All smearing functions are smooth, have compact support inside the strip and are fixed functions of \((\mathsf C,\mathsf R)\). They vanish for \(\mathsf C\ge s_{\rm off}\). The spinor directions are fixed relative to the mean normal of the slice over the aperture, transported in the aperture along the slice, and the functions are normalized with the actual scalar product on the slice. A current is \(\frac12(\pi\mp\partial\phi)\) with the canonical momentum \(\pi\) on the slice. In the Lagrangian this is a coupling to the normal derivative of \(\phi\) together with a square of the coefficient, which the Legendre transformation cancels. So the Hamiltonian contains no square from this source. The source is regulated in the following sense: finitely many modes with smooth profiles of positive width are coupled, and gravity and \((\mathsf C,\mathsf R)\) respond to mean values.
+
+\subsection{Qubits on fermionic modes}\label{sup:jto-car}
+
+\paragraph{The algebra.} A block of \(b\) qubits is carried by \(b+1\) fermionic modes obeying the canonical anticommutation relations (CAR). If \(\gamma_0,\dots,\gamma_{2b+1}\) are their self-adjoint generators, the operators \(i\gamma_j\gamma_{2b+1}\), \(j<2b\), are even and satisfy the relations of \(2b\) such generators. So they generate the algebra of \(b\) qubits, for every state of the modes, and the Hilbert space of the block is that of the qubits times one further two-dimensional factor, on which the total parity acts. We write \(\iota(X)\) for the image of a matrix \(X\). \(\iota\) is a unital \(*\)-homomorphism into even operators. So blocks on different modes commute, \(\iota(X)^2=\iota(X^2)\), and the state of the further factor is irrelevant and may be correlated with the rest. A qubit that is transported has its own two modes. The formal verification checks these algebra identities and shows that every translated word of instruments acts on the qubits as the original one (Table~\ref{tab:jto-lean}).
+
+\paragraph{Transport.} The free evolution would disperse the modes. The coupling must hold them.
+\begin{lemma}[Tracking]\label{sup:jto-track}
+Let \(h\) be the one-particle Hamiltonian of a Dirac field and \(\mathsf F(s)=(\mathsf F_1,\dots,\mathsf F_d)\) smooth orthonormal functions with supports in a timelike tube. Put
+\[
+ \mathsf Y=i\dot{\mathsf F}-h\mathsf F,\qquad\mathsf M=\mathsf F^*\mathsf Y,\qquad\mathsf K=\mathsf Y\mathsf F^*+\mathsf F\mathsf Y^*-\mathsf F\mathsf M\mathsf F^* .
+\]
+Then \(\mathsf K=\mathsf K^*\) has rank at most \(2d\) and is supported in the tube, and \((h+\mathsf K)\mathsf F=i\dot{\mathsf F}\). With the additional coupling
+\[
+ V_{\rm track}=\sum_j\bigl[c(\mathsf Y_j)^*c(\mathsf F_j)+c(\mathsf F_j)^*c(\mathsf Y_j)\bigr]-\sum_{ij}\mathsf M_{ij}\,c(\mathsf F_i)^*c(\mathsf F_j)
+\]
+every polynomial in the \(c(\mathsf F_j)\), \(c(\mathsf F_j)^*\) is constant in the Heisenberg picture. A further coupling \(\iota(X(s))\) in the modes \(\mathsf F_j\) acts on it as the matrix \(X(s)\) acts on the qubits.
+\end{lemma}
+\begin{proof}
+\(\mathsf F^*\mathsf F=1\) gives \(\dot{\mathsf F}^*\mathsf F+\mathsf F^*\dot{\mathsf F}=0\), and \(h\) is symmetric on functions of compact support. So \(\mathsf M\) is Hermitian, and \(\mathsf K\) is. \(\mathsf K\mathsf F=\mathsf Y+\mathsf F\mathsf M^*-\mathsf F\mathsf M=\mathsf Y\). The functions \(\dot{\mathsf F}\) and \(h\mathsf F\) have their supports in the tube, because \(h\) is a differential operator. \(V_{\rm track}\) is the second quantization of \(\mathsf K\), so the time derivative of \(c(\mathsf F_j)\) in the Heisenberg picture is \(c\bigl(\dot{\mathsf F}_j+i(h+\mathsf K)\mathsf F_j\bigr)=0\).
+\end{proof}
+The tables \(\mathsf Y\) and \(\mathsf M\) are computed for \(\mathsf C=\tau\), \(\mathsf R=\sigma\) and are then fixed functions of \((\mathsf C,\mathsf R)\). For the actual reference fields the tracking has an error, which is estimated below. \(V_{\rm track}\) also acts while a qubit is only stored.
+
+\subsection{Stock, warm oscillators and controllers}\label{sup:jto-prep}
+
+\paragraph{Initial states.} The native Dirac fields start in a thermal state. The mode of lowest frequency of each massive scalar field contains a warm oscillator of the programme, in any joint state with \(\langle(N+1)^8\rangle\le\mathsf M_8\). Its other modes start in the ground state, and so do the massless fields, with coherent states of the pumps. None of these states depends on the input. No pure qubit is assumed. The pure states are produced as follows.
+
+\begin{lemma}[Stock]\label{sup:jto-stock}
+Let \(\varrho_1,\dots,\varrho_{m}\) be normalized smooth functions with disjoint compact supports on the ring, in one direction of one auxiliary field, away from the wire. For signs \(\pm\) and a frequency \(k=2\pi n/L\) put \(d_j=c(e^{\pm iky}\varrho_j)\). In the antiperiodic ground state the probability that not all \(d_j\) are empty for the sign \(+\) and filled for the sign \(-\) is at most \(m\,\max_j\|h^r\varrho_j\|^2k^{-2r}\) for every \(r\). If \(c_j\) are modes of native fields, the couplings \(g_j(s)(c_j^*d_j+d_j^*c_j)\) with \(\int g_j=\frac\pi2\) exchange the states of \(c_j\) and \(d_j\) up to phases.
+\end{lemma}
+\begin{proof}
+The expected number in \(d_j\) for the sign \(+\) is \(\|P_-e^{iky}\varrho_j\|^2\), where \(P_-\) projects on negative frequencies. Multiplication by \(e^{iky}\) shifts frequencies by \(k\) and respects the antiperiodic condition. So this is the norm of the part of \(\varrho_j\) with frequencies below \(-k\), which is at most \(k^{-r}\|h^r\varrho_j\|\). The other sign is the same. The projections on the desired occupations commute, so the probabilities add. The last statement is the solution of a linear system with two modes.
+\end{proof}
+So the state of the prepared modes differs from the product state with exact occupations, times a state of the rest, by an error that is as small as we like in trace distance, with all correlations of the rest retained. The old states of the native modes go into the auxiliary field and stay there. The couplings of the stock act in a compact region close to \(\Sigma\) where \(\tau<-1\) on \(\Sigma\), for a short time ending at a stock-shutdown time \(T_{\rm p}<-1\). They are the only couplings between native and auxiliary systems.
+
+\begin{lemma}[Loading]\label{sup:jto-load}
+Let \(a_0\) be the lowest mode of a massive scalar field, with frequency \(\Delta\ge3\) and normalized eigenfunction \(u_0(\sigma)\propto\cos^\Delta\sigma\), let \(\zeta\) be a smooth cutoff equal to \(1\) on \(|\sigma|<\mathsf a<\frac\pi2\), let \(A_L\) be the lowering operator of an oscillator cut off at occupation \(L\), and let \(g\) be smooth with compact support and \(\int g=\frac\pi2\). Using the physical-volume scalar integral with the nominal inverse conformal factor \(\Omega(r)^{-1}=\cos r\),
+\begin{equation}\label{sup:jto-Iphi}
+ I_\phi(s):=\int_{-\pi/2}^{\pi/2}\Omega(x)\sqrt{1-v^2}\,\kappa_{\rm load}(s,r)\,\phi\bigl(T(s,x),x\bigr)\,dx,\qquad \kappa_{\rm load}(s,r):=\cos(r)\,\zeta(r)\,u_0(r),
+\end{equation}
+so that \(\Omega(x)\cos(x)=\sec x\cdot\cos x=1\) cancels identically at nominal reference fields \((\mathsf C,\mathsf R)=(\tau,\sigma)\) (eliminating higher-mode conformal leakage), the coupling
+\[
+ V_{\rm load}=\sqrt{2\Delta}\,g(s)\,\bigl[\iota(A_L^*)e^{i\Delta s}+\iota(A_L)e^{-i\Delta s}\bigr]\,I_\phi(s)
+\]
+transfers the state of \(a_0\) to the block, up to phase \((-i)^n\) at occupation \(n\), with trace-distance error at most
+\[
+ \frac{2\sqrt{\mathsf M_8}}{(L+1)^4}+\frac1\Delta\Bigl[\|A_L\|\,\|g'\|_1\mathsf M_8^{1/16}+16\|A_L\|^2\|g^2\|_1\mathsf M_8^{1/8}\Bigr]+c_L\,\Delta^{r}\cos^\Delta\mathsf a
+\]
+for some \(r\), whenever the block starts in its lowest state, preserving all correlations with external systems.
+\end{lemma}
+\begin{proof}
+At nominal reference fields \(\Omega(x)\cos(x)=1\) makes \(I_\phi(s)=\phi(\zeta u_0)=\phi(u_0)-\phi((1-\zeta)u_0)\). Splitting \(V_{\rm load}=V_{\rm RWA}+V_{\rm osc}+V_{\rm tail}\) where \(\phi(u_0)=(a_0e^{-i\Delta s}+a_0^*e^{i\Delta s})/\sqrt{2\Delta}\), the resonant part \(V_{\rm RWA}=g(\iota(A_L^*)a_0+\iota(A_L)a_0^*)\) conserves total occupation and maps \(|n,0\rangle\mapsto(-i)^n|0,n\rangle\) for \(n\le L\), with truncation tail norm \(\le\mathsf M_8^{1/2}(L+1)^{-4}\). Writing \(V_{\rm osc}=g(e^{2i\Delta s}\mathsf X+e^{-2i\Delta s}\mathsf X^*)=\partial_s P-P_{g'}\) with \(P=\frac{g}{2i\Delta}(e^{2i\Delta s}\mathsf X-e^{-2i\Delta s}\mathsf X^*)\) and performing noncommuting operator integration by parts inside the full evolution \(U_{\rm full}\) (including the commutator \([P,V_{\rm RWA}+V_{\rm osc}+V_{\rm tail}]\) so no commuting-generator assumption is made) yields the explicit constant \(16\|A_L\|^2\|g^2\|_1\mathsf M_8^{1/8}/\Delta\) together with \(\|A_L\|\|g'\|_1\mathsf M_8^{1/16}/\Delta\). Finally, the omitted tail \(V_{\rm tail}\) built from \(\phi((1-\zeta)u_0)\) is bounded by \(\|(1-\zeta)u_0\|_2\) and yields \(c_L\Delta^r\cos^\Delta\mathsf a\).
+\end{proof}
+First \(L\) is chosen, then \(\Delta\) and the cutoff \(\mathsf a\).
+
+\begin{lemma}[Controllers]\label{sup:jto-pump}
+Let \(A\) be \(\iota(X)\), or \(\iota(X)\) times a smeared current, let \(\varpi(s)\) be a smooth function with compact support, and let \(\mathsf J_{\rm p}(s)\) be the smeared current of a pump at the place of the coupling. For \(v\to0\), with a coherent state of the pump for which \(v\langle\mathsf J_{\rm p}(s)\rangle\) approximates \(\varpi(s)\) in \(L^1\), the evolution with \(kA^2+vA\,\mathsf J_{\rm p}(s)\) and \(k=O(v^2)\) converges to the one with \(\varpi(s)A\), on states with finite fourth moments of the numbers. Here \(k\) can be chosen such that the sum of the coupling and the energy of the pump is bounded from below.
+\end{lemma}
+\begin{proof}
+Subtract the mean value. The rest \(vA(\mathsf J_{\rm p}-\langle\mathsf J_{\rm p}\rangle)\) has the norm \(O(v)\) on the states considered, the square is \(O(v^2)\), and Duhamel's formula applies. The current \(\mathsf J_{\rm p}\) is bounded relative to the square root of the energy of the pump, so \(k\ge cv^2\) suffices for the lower bound. A smooth function \(\varpi\) of compact support is approximated by the mean values of a coherent state with finite energy: along the worldline of the coupling the ray label of the pump field is an increasing smooth function of \(s\), and the wave can be prescribed as a function of this label.
+\end{proof}
+
+\subsection{The programme}\label{sup:jto-prog}
+
+\paragraph{Nominal early producer, \(\mathrm{AdS}_2\) null-ray record delivery, and setting-independent predeployed controller bank.} In the Poincar\'e patch \eqref{sup:jto-chart}, the massless wave equation is \(\partial_q\partial_v\phi=0\), and with \(y(q)=2\arctan\frac{q-T_{\rm c}}{6M}\) the exact M\"obius/Cayley identity
+\[
+ \frac{y'(q)\,y'(q')}{4\sin^2\frac{y(q)-y(q')}{2}}=\frac1{(q-q')^2}
+\]
+identifies the strip ground state restricted to the patch with the chiral vacuum \eqref{sup:real-vac} of \(\phi=\psi(v)-\psi(q)\). The JT programme does not use capture-ball covers or a static word register; instead it is built directly from four native \(1+1\) strip mechanisms:
+\begin{enumerate}[label=(\arabic*),itemsep=1pt]
+\item \emph{Continuous normal-flux early capture and hybrid acoustic guide.} At sites \(A\) (strictly inside the shifted trapped zone, \(m>0>p\)) and \(B\) (strictly in the right exterior, \(m<-\mathsf w_0\), \(p>0\)) within \(|q-p_H|,|v-v_H|<\frac M{100}\), the early modes are extracted by the \(1+1\) continuous normal-flux current aperture \(B_{\rm can}=\frac12\int f(T,s)(\Pi+\partial_s\chi)\,ds\) coupled to a finite hybrid acoustic guide/guard implementing the arbitrary-rate positive-controller law \(U_{\rm ref}=V_b U_{\rm stat}V_b^\dagger\), driven by smooth-band Schwartz coherent pump packets \(h(p)=\sum_k(c_k/a_k)u_f(p)\eta_k(p)\) of finite global \(\mathrm{SL}(2)\) charge \(\int J(X)\delta T_{TT}\,dX\).
+\item \emph{Genuine \(\mathrm{AdS}_2\) left-infalling geodesic and null-ray record delivery.} The central early-record observer follows the timelike \(\mathrm{AdS}_2\) geodesic
+\[
+ T_\gamma(z)=T_{\rm c}+\frac{30M\sin(z/M)}{D(z/M)},\qquad X_\gamma(z)=\frac{24M}{D(z/M)},\qquad D(x):=4\cos x+3\sin x,
+\]
+parametrized by proper time \(z\ge0\) from horizon crossing, along which \(10<\dot Q\le12\), \(3\le\dot V<4\), and \(dV/dQ\ge\frac14\). Site \(A\) transmits its early record along an outgoing null ray \(Q=Q_A\) (\(0<\Delta Q_A<\frac{17}{640}M\)) and site \(B\) transmits along an ingoing null ray \(V=V_B<v_H+\frac1{400}M\). Both null rays intersect \(T_\gamma,X_\gamma\) in the future, and after local charged classical processing of duration \(M/2^{20}\) the central record finishes at proper time
+\[
+ z_{\rm done}<\frac{17}{6400}M+\frac{M}{2^{20}}<\frac3{1000}M<0.21M,
+\]
+strictly inside the shifted trapped zone (\(0\le p<0.002\), \(0<m<0.00606\), \(-0.00303<\sigma<0\)) with no signal ever sent from inside to outside.
+\item \emph{Predeployed controller bank and degenerate classical programme cells.} All admitted words \(c\in\mathcal C_{\rm all}\) (bounded catalogue, length \(\le16\), at most one fresh ancilla) share one fixed action containing a setting-independent predeployed controller bank of at most \(17|\mathcal C_{\rm all}|B_{\max}\) identically prepared modules (where \(B_{\max}\) is the maximum number of elementary local pump, phase, or preparation modules needed by any single dictionary instruction in the calendar, and the factor \(17=16+1\) accounts for the calendar slots); unselected modules retain private plant/pump factors and attach no passive scattering channels before selection. The classical context setting is stored in \emph{degenerate equal-charge/equal-mass classical programme cells} (giving setting-independent scalar initial stress; equal-profile dual-rail cells are reserved specifically for the \(F,D\) quantum inputs), read at legal call windows by fixed bounded local selector matrices (Table~\ref{tab:jto-lean}).
+\item \emph{One-pass collector reception and late ticks.} \(F\) and \(D\) arrive as right-moving pulses of the two rail species in \(q-p_H\in[2M,5.1M]\) (\(D\) in \([5M,5.1M]\)), are captured at \(\sigma_{\rm c}=\frac1{20}\) before \(\tau=\frac43\) by the warm one-pass receiver of Section~\ref{sup:jto-rec}, undergo completed occupied-cell even-CAR handoff (with complementary fallback \(|0\rangle_{\rm cell}|1\rangle_{\rm flag}\) on occupation \(0\) or \(\ge2\)) by \(\tau=\frac{34}{25}\), and are released on the six-wire calendar at \(v-p_H\in[248M,288M]\) after the early ticks \(0,1\) at \(B\) and boarding of \(A,B\) by \(v=p_H+14.1M\) (Lemma~\ref{sup:jto-board}). Every finite matrix \(X\) is embedded as \(\iota(X)\) on tracked even-CAR modes (Lemma~\ref{sup:jto-track}), yielding exact chronological word restoration for every word and arbitrary mixed gauge.
+\end{enumerate}
+
+\paragraph{Strict separation of comparisons and literal \(10\)-row prefix-dependent schedule.} Because each hardware approximation introduces moments, operator counts, or energy constants that downstream approximations depend on, avoiding circular parameter choices requires fixing the ten finite-hardware scales strictly sequentially so that row~\(i\) depends only on the already frozen prefix \((s(0),\dots,s(i-1))\). On the common purification space \(\mathcal H\), fix the warm-pointer currency \(p_*\) and squeeze \(\lambda=\lambda(R_W,p_*)\) first, together with the strictly positive outgoing-field expectation-gap reference constant \(d_*=\frac3{16}t_*^2e^{-t_*^2/4}>0\) of Proposition~\ref{sup:jto-resinfo} below, and set the pretrace budget \(m_*:=\min(p_*,d_*/32)\).
+
+Let \(P\) denote the \(10\)-row prefix-dependent rule table (Table~\ref{tab:jto-schedule}) selecting positive integers \(s=(s(0),\dots,s(9))\) for the ten sequential hardware-refinement rows \(i\in\{0,\dots,9\}\), mapped onto the \(8\) operational error classes \(j\in\{0,\dots,7\}\):
+\[
+ \bigl(e_{\rm prod},\ e_{\rm zero},\ e_{\rm source,pre},\ 8d_G,\ 14d_Z,\ 2d_F,\ N_{\rm ins}d_{\rm ins},\ e_{\rm storage}\bigr).
+\]
+Let \(\Lambda_{\rm alloc}=(\lambda_{ij})\) (\(0\le i<10\), \(0\le j<8\)) be the nonnegative allocation matrix (distinct from the classical stiffness \(\Lambda\) of Row~9 below) with exact row sums \(\sum_{j=0}^7\lambda_{ij}=1\). At row~\(i\), each class~\(j\) carries prefix-determined error coefficients \(a_{ij},b_{ij}\ge0\), \(q_i\in\mathbb N\), and \(r_i\in[0,1)\) bounding its physical hybrid error \(\varepsilon_{ij}(s(i))\le a_{ij}/s(i)+b_{ij}s(i)^{q_i}r_i^{s(i)}\), subject to the zero-allocation condition \(\varepsilon_{ij}\equiv 0\) identically whenever \(\lambda_{ij}=0\) (because row~\(i\) leaves zero-share classes untouched). Defining the coordinatewise majorants
+\[
+ A_i:=\max_{j:\,\lambda_{ij}>0}\frac{a_{ij}}{\lambda_{ij}},\qquad B_i:=\max_{j:\,\lambda_{ij}>0}\frac{b_{ij}}{\lambda_{ij}}
+\]
+yields the row cost \(\mathrm{cost}(P,s,i):=A_i/s(i)+B_i s(i)^{q_i}r_i^{s(i)}\), which by construction bounds every active class by \(\varepsilon_{ij}(s(i))\le\lambda_{ij}\,\mathrm{cost}(P,s,i)\) (and \(0\) when \(\lambda_{ij}=0\)) and the row total by \(\sum_j\varepsilon_{ij}(s(i))\le(\sum_j\lambda_{ij})\mathrm{cost}(P,s,i)=\mathrm{cost}(P,s,i)\). Selecting \(s(i)\ge\mathrm{start}_i+3\) sequentially (using eventual smallness of \(\mathrm{cost}(P,s,i)\) as \(s(i)\to\infty\) at fixed prefix) then enforces \(\mathrm{cost}(P,s,i)<\frac{m_*}{22}\) at every row~\(i\). In Table~\ref{tab:jto-schedule}: \(V_{\rm PAP}\) denotes the unbounded oscillator-coupled control operator on the active banks (corresponding to Lean's \lean{HeldBank.PAP} / \lean{HeldExchange} control vertices) with Fock-occupation projection \(P_{K_{\rm PAP}}\) at separate cutoff \(K_{\rm PAP}=s(3)+2\) (strictly distinct from the logical ladder \(L_{\rm block}\)); \(\mathcal G_{\rm union}\) is the finite union interaction graph over all compiled modules; \(c_{\rm pump}\) is the pump lower-bound constant of Lemma~\ref{sup:jto-pump}; \(q_{\rm stock}\) is the stock-preparation failure probability of Lemma~\ref{sup:jto-stock}; and \(L_{\rm safe}(s(0),\dots,s(8))\) is the pre-stiffness coercivity threshold ensuring \(\Lambda^2>64R_{\rm res}\) in Proposition~\ref{sup:jto-ex}. We strictly separate:
+\begin{itemize}[itemsep=1pt]
+\item \emph{Comparisons 1 and 2 (full pretrace state, retaining all outgoing fields, waste, and references):} priced by the literal \(10\)-row prefix-dependent schedule in Table~\ref{tab:jto-schedule} (Table~\ref{tab:jto-lean}), where each row~\(i\) satisfies \(\mathrm{cost}(P,s,i)<\frac{m_*}{22}\);
+\item \emph{Comparison 3 (reduced held-memory / classical--quantum (CQ) readout only):} charges the warm-pointer displacement noise \(\lambda\sqrt{8R_W}\le p_*\) (Lemma~\ref{sup:jto-noise}) strictly after tracing out the outgoing radiation field.
+\end{itemize}
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.86\linewidth}@{}}
+\caption{Literal ten-row prefix-dependent schedule for the global JT realization.}\label{tab:jto-schedule}\\
+\toprule
+Row & Frozen scale and error control (depending only on \((s(0),\dots,s(i-1))\)) \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Row & Frozen scale and error control (depending only on \((s(0),\dots,s(i-1))\)) \\
+\midrule
+\endhead
+\textbf{0} & Smooth rail/producer profiles and finite collector \(\mathsf C=s\) aperture \(h=h_0/s(0)^2\) with exact Magnus counterphase (Lemma~\ref{sup:jto-aper}). \\
+\textbf{1} & Finite-precision design envelopes for rate frames, filters, inside dilations, fine calls, gates, measurements, and storage. \\
+\textbf{2} & Active logical oscillator ladder \(L_{\rm block}=2^{s(2)}-1\) at the already-frozen initial squeeze \(\lambda\) (carrying \(M_8(\lambda)\)). \\
+\textbf{3} & Separate finite oscillator-control operator cutoff \(K_{\rm PAP}=s(3)+2\), bounding both \((I-P_{K_{\rm PAP}})V_{\rm PAP}\) and \(P_{K_{\rm PAP}}V_{\rm PAP}(I-P_{K_{\rm PAP}})\). \\
+\textbf{4} & Massive Klein--Gordon warm-loader frequency \(\Delta=s(4)\ge3\) with geometric tail \(r_4=\cos\mathsf a\) (Lemma~\ref{sup:jto-load}). \\
+\textbf{5} & Complete hardware compilation and \(R_{\rm harm}=s(5)\)-harmonic trigonometric waveform approximation (freezing all module counts and the active union graph \(\mathcal G_{\rm union}\)). \\
+\textbf{6} & Frozen smooth-band spectral bandwidth \(\delta_\omega=\delta_0/s(6)\) strictly before choosing pump strength. \\
+\textbf{7} & Coherent-current pump strength \(v_{\rm p}=1/s(7)\), quiet squares \(k_{\rm sq}=2|c_{\rm pump}|/s(7)^2\), and coherent word-selector amplitude \(\alpha_w=\alpha_0 s(7)\) (Lemma~\ref{sup:jto-pump}). \\
+\textbf{8} & Single-species correlated antiperiodic stock frequency \(K_{\rm stock}=s(8)\ge1\) with honest joint vector gap \(\sqrt{2q_{\rm stock}}=O(s(8)^{-1})\) (freezing all pre-stiffness constants and \(L_{\rm safe}\)). \\
+\textbf{9} & Classical stiffness \(\Lambda\ge s(9)\ge L_{\rm safe}(s(0),\dots,s(8))+3\) replacing nominal \((\tau,\sigma)\) by the actual coupled solution of Proposition~\ref{sup:jto-ex} (improving monotonically if \(\Lambda\) is enlarged further). \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{proposition}\label{sup:jto-real}
+For every bounded class of words \(\mathcal C_{\rm all}\), finite inside library, and warm-pointer budget \(p_*>0\), choosing \(\lambda\) first and then sequentially fixing Rows \(0\)--\(8\) of the prefix-dependent \(10\)-row schedule yields a nominal finite-aperture evolution whose complete state (retaining all outgoing fields, waste, and references) at each completed-operation cut \(\tau=\frac{34}{25}\), \(\tau=\frac{69}{50}\), and post-decode cut \(\tau_{\rm dec}=\frac{101}{75}\) differs in trace distance from the ideal one-pass even-CAR programme (at fixed \(\lambda\)) by at most \(\sum_{i=0}^8\mathrm{cost}(P,s,i)<\frac9{22}m_*\), uniformly over all words \(c\in\mathcal C_{\rm all}\) and all inputs with their references. Combining with Row~\(9\) (Proposition~\ref{sup:jto-ex}) gives total full-state pretrace discrepancy \(\varepsilon_{\rm full}\le\frac{10}{22}m_*=\frac5{11}m_*<\frac12m_*\) and total reduced memory/protocol error \(e_m\le\frac5{11}m_*+p_*<\frac1{64000}\).
+\end{proposition}
+\begin{proof}
+Each of Rows \(0\)--\(8\) defines an explicit unitary hybrid pair \((\Phi_i\to\Phi_{i+1})\) on \(\mathcal H\) (with Row~\(8\) a state replacement on the same downstream unitary) whose error on each operational class \(j\in\{0,\dots,7\}\) is bounded by \(a_{ij}/s(i)+b_{ij}s(i)^{q_i}r_i^{s(i)}\) via Lemmas~\ref{sup:jto-aper}, \ref{sup:jto-track}, \ref{sup:jto-stock}, \ref{sup:jto-load}, and \ref{sup:jto-pump} using only the frozen moments from earlier rows, with \(\varepsilon_{ij}\equiv 0\) identically whenever \(\lambda_{ij}=0\). Defining \(A_i,B_i\) as coordinatewise majorants over \(\{j:\lambda_{ij}>0\}\) together with \(\sum_{j=0}^7\lambda_{ij}=1\) ensures that once \(s(i)\ge\mathrm{start}_i+3\) is chosen large enough for \(\mathrm{cost}(P,s,i)<\frac{m_*}{22}\) (by eventual smallness of \(\mathrm{cost}\)), both the per-class bounds \(\varepsilon_{ij}(s(i))<\lambda_{ij}\frac{m_*}{22}\) and the row-total bound \(<\frac{m_*}{22}\) hold simultaneously. Because all downstream unitaries are common and the finite-width aperture error is evaluated only at completed-operation cuts (\(\tau=\frac{34}{25},\frac{69}{50},\frac{101}{75}\)), telescoping Rows \(0\)--\(8\) bounds the nominal-to-ideal full-state distance by \(\frac9{22}m_*\), and appending Row~\(9\) yields \(\varepsilon_{\rm full}\le\frac5{11}m_*\) (preserving the \(d_*\) outgoing-field reserve) and \(e_m\le\frac5{11}m_*+p_*<\frac1{64000}\).
+\end{proof}
+
+\subsection{The reference fields and the shutdown}\label{sup:jto-dev}
+
+This subsection closes Row~9 of Table~\ref{tab:jto-schedule}: we solve the coupled backreaction of the quantum apparatus on the classical clock and rod fields \((\mathsf C,\mathsf R)\), prove that the actual foliation stays within \(O(\Lambda^{-2})\) of \((\tau,\sigma)\) uniformly over all words and inputs, and verify that all apparatus couplings retire permanently once \(\mathsf C>s_{\rm off}\).
+
+\paragraph{Equations.} On the slices \(\Sigma_s=\{\mathsf C=s\}\) write \(\tau=T(s,x)\) with \(x=\sigma\), \(r(s,x)=\mathsf R\), \(w=T_s\), \(v=T_x\), \(U=(T,r)^T\), and \(P_T=(1-v^2)\partial_s^2+2vw\,\partial_s\partial_x-w^2\partial_x^2\). Writing the variation of \(S_{\rm int}\) as \(\int ds\,dx\,(F_T\,\delta T+F_r\,\delta r)\), the bare reference Lagrangian is
+\[
+ \mathcal L_{\rm ref}=\Lambda^2\left[\frac{1-v^2}{2w}+\frac{(1-v^2)r_s^2}{2w}+v\,r_sr_x-\frac{w\,r_x^2}{2}\right],
+\]
+whose Euler equations are
+\begin{equation}\label{sup:jto-ref}
+ P_T\,T=\frac{w^3}{\Lambda^2}\Bigl[F_T+\frac{r_s}wF_r\Bigr],\qquad P_T\,r=\frac{r_s}wP_T\,T+\frac w{\Lambda^2}F_r .
+\end{equation}
+On the strict tube \(w\in[\frac12,2]\), \(|v|\le\frac12\), \(|r_s|\le\frac12\), the bare velocity and spatial Hessians satisfy \(\mathcal M_0\ge\frac{\Lambda^2}{32}I_2\) and \(\mathcal K_0\ge\frac{\Lambda^2}{32}I_2\).
+
+\paragraph{Operator-graph, symbol, and principal-separation notation.} Let \(d:=\frac\pi2-|\sigma|\) denote distance to the strip ends \(\sigma=\pm\frac\pi2\), let \(h_{\rm D}\) be the free one-particle Dirac Hamiltonian with graph domains \(\mathcal D(h_{\rm D}^q)\), and let \(\Omega_{\rm int}\Subset(-\frac\pi2,\frac\pi2)\) be the compact interior spatial support of all apparatus interactions. Write \(Q\) for normal-symbol quantization on smooth even CAR polynomials, \(X_v^{(h)}\) for the canonical Hamiltonian vector field of the even symbol \(v\) weighted by the real scalar function \(h(x)/w(x)\), \(\{v,v\}_{h/w}\) for its weighted graded Poisson bracket, \(L_h(v)\) for the CAR/Wick reordering of the weighted variation of \(V=Q(v)\), and \(C_h(v)\) for its finite \((\ge 2)\)-contraction Wick contact. For first variations \((h,l)=(\delta T,\delta r)\) (with derivatives \(h_s,h_x,l_s,l_x\)), set \(I_h(x):=\int_0^x(\sec^2 y)\,h(y)\,dy\) and let \(J\ge\frac34 I\) be the slice mode Gram matrix; let \(\varsigma\in\{+1,-1\}\) denote the chiral sign of a scalar current, let \(a_{\rm load}\) be the spatial second-derivative coefficient obtained by integrating the \(-h_x\) term of \(DI_\phi\) by parts, and let \((\mathcal M_{\rm leg}^{\rm loc}+\mathcal M_{\rm leg}^{\rm fr},\,\mathcal B_{\rm leg}^{\rm loc},\,\mathcal K_{\rm leg}^{\rm loc})\) denote the local and finite-rank velocity, mixed, and spatial Hessian operators coming from the canonical-first Legendre Hamiltonian (whose coupling-matrix entries \(G_{il}\) have velocity and mixed variation kernels \(\psi_{il}^{(w)},\psi_{il}^{(v)}\)). Finally, in Proposition~\ref{sup:jto-ex}, \(C_{\rm pr}\) denotes the principal-symbol constant bounding the right-hand side of \eqref{sup:jto-ref} on \(\mathcal B_{\rm tube}(\rho_{\rm tube})\), and \(\mathcal B_{\rm boot}(\rho_{\rm tube},K_{\rm acc})\) is the acceleration-bounded bootstrap tube imposing \(\|U_{ss}\|_{H^{k-2}}\le K_{\rm acc}\) on top of \(\mathcal B_{\rm tube}(\rho_{\rm tube})\).
+
+\begin{lemma}[Contraction contact, three-norm regularity, and principal separation]\label{sup:jto-graph}
+Let \((T-s,r-x)\) lie in a small \(H^k\times H^{k-1}\) tube \(\mathcal B_{\rm tube}(\rho_{\rm tube})\) (\(k\ge6\)) on \(0\le s-s_0\le D'\), and let \(\mathsf E\) be one plus the excitation energy of all free native fields. Then uniformly in the stiffness \(\Lambda\), auxiliary count \(N\), admitted word, input state, and finite mode/number regulator \(\Pi_{M_{\rm reg}}\):
+\begin{enumerate}[label=(\alph*),itemsep=2pt]
+\item \emph{Eighth moment and shifted-cutoff spectral propagation.} \(\operatorname{tr}\rho(s)\mathsf E^8\le\mathsf c\). Using shifted-cutoff projections \(\Pi_{M-1},\Pi_{M-2}\) (which satisfy \(a_\alpha\Pi_M=\Pi_{M-1}a_\alpha\) and \(a_\alpha a_\beta\Pi_M=\Pi_{M-2}a_\alpha a_\beta\) with zero top-shell boundary blowup), the global operator-graph norms \(\mathcal D(h_{\rm D}^q)\), compact interior-collar norms \(H^{k-1}(\Omega_{\rm int})\), and weighted endpoint norms (valid for all Dirac masses \(m_{\rm D}\ge\frac52\), where bare boundary asymptotics \(d^{5/2}\notin H^3\) fail unweighted global \(H^{k-1}\)) close uniformly in \(M_{\rm reg}\) for 1-slot and uncontracted 2-slot field insertions.
+\item \emph{Normal-symbol contraction contact.} Varying \(V\) with respect to \(T\) at fixed canonical state obeys the spatially weighted graded-antisymmetric symbol identity and exact quantized cancellation
+\[
+ Dv\bigl[X_v^{(h)}\bigr]=\{v,v\}_{h/w}=0,
+ \qquad
+ C_h(v):=L_h(v)-Dv\bigl[X_v^{(h)}\bigr],
+ \qquad
+ Q\bigl(L_h(v)-C_h(v)\bigr)=0
+\]
+(correcting the naive CAR substitution error that fails under nonuniform compression).
+\item \emph{Acceleration-separated principal structure.} Separating all second derivatives of \(U=(T,r)^T\) puts \eqref{sup:jto-ref} into symmetric-hyperbolic form
+\[
+ \mathscr M(s)\,\partial_s^2 U + 2\mathscr B(s)\,\partial_s\partial_x U - \mathscr K(s)\,\partial_x^2 U = \mathscr F_{\rm rem}(s),
+\]
+where: (i) Dirac Cauchy-current, averaged-frame, nonlocal primitive \(I_h\), and complex Gram variations (\(DJ,D(J^{-1/2})\)) contribute zero to the interaction Hessians \((\mathcal M_{\rm int},\mathcal B_{\rm int},\mathcal K_{\rm int})\); (ii) the warm-loader variation \(DI_\phi\) contributes exclusively the local spatial term \(-a_{\rm load}T_{xx}\) to \(F_T\) (subtracting \(a_{\rm load}\) from \(\mathscr K\)); and (iii) the canonical-first Legendre Hamiltonian contributes purely local symmetric \(\mathcal B_{\rm leg}^{\rm loc},\mathcal K_{\rm leg}^{\rm loc}\) and a symmetric local-plus-finite-rank velocity operator \(\mathcal M_{\rm leg}^{\rm loc}+\mathcal M_{\rm leg}^{\rm fr}\), while the compactly supported \(T_{sx}\) cross-term integrates by parts cleanly into \(\mathscr F_{\rm rem}\in H^{k-1}(\Omega_{\rm int})\). Differences of two histories are Lipschitz in \(H^{k-2}\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) Commutators \([\mathsf E^q,V]\mathsf E^{-q}\) (\(1\le q\le4\)) remain bounded because \([\mathsf E,c(f)]=c(hf)\) and all couplings have bosonic degree at most \(2\); transferring \([\mathsf E^q,\Pi V_I\Pi]=\Pi[\mathsf E^q,V_I]\Pi\) yields uniform Gr\"onwall bounds on \(\|\mathsf E^4\Psi_M\|\). For spatial regularity, Parseval's identity on the free Dirac Cauchy pairing, exact tilted-slice chiral Jacobian cancellation \((1+\varsigma v)\,dx=d(T+\varsigma x)\) on scalar currents (preserving \(H^k\) with zero derivative loss), and free Klein--Gordon energy equivalence on \(I_\phi\) close the shifted-cutoff 1-slot (\(\Pi_{M-1}\)) and uncontracted 2-slot (\(\Pi_{M-2}\)) equations inside \(\|\mathsf E^4\Psi_M\|\), mapping boundedly to \(H^{k-1}(\Omega_{\rm int})\) on the compact interior support of all interactions and to weighted endpoint norms near \(\sigma=\pm\frac\pi2\) for all \(m_{\rm D}\ge\frac52\).
+
+(b) In the normal-symbol star product \(a\star b:=\operatorname{symb}(Q(a)Q(b))\) on smooth CAR polynomials, moving \(V\) through its own drive produces the graded Poisson bracket \(\{v,v\}_{h/w}=0\) plus the finite contraction contact \(C_h(v)=L_h(v)-Dv[X_v^{(h)}]\) arising from normal-ordering contractions (which does not vanish under nonuniform mode compression). Including the exact contraction contact in the variation yields \(Q(L_h(v)-C_h(v))=0\) identically and leaves only smooth mean values of single-point and integrated fields on \(\Omega_{\rm int}\).
+
+(c) Variations of the Dirac smearing, averaged frame, smoothing primitive \(I_h\), and complex Gram matrix \(J^{-1/2}\) (\(J\ge\frac34I\)) contain no \((h_s,h_x,l_s,l_x)\) derivatives and enter \(\mathscr F_{\rm rem}\) directly. In \eqref{sup:jto-Iphi}, integrating the \(-h_x\) term of \(DI_\phi\) by parts gives \(-a_{\rm load}T_{xx}\) in \(F_T\) (moving \(+a_{\rm load}T_{xx}\) to the left-hand side subtracts \(a_{\rm load}\) from \(\mathscr K\)). In the Legendre Hamiltonian, \(\partial_x\) hits only local multipliers, while \(\partial_s G_{il}=\int\psi_{il}^{(w)}T_{ss}\,dy+\int\psi_{il}^{(v)}T_{sx}\,dy+(\text{lower-order terms})\) produces the symmetric finite-rank velocity operator \(\mathcal M_{\rm leg}^{\rm fr}\) plus the cross-term \(\int\psi_b^{(v)}T_{sx}\,dy=-\int(\partial_y\psi_b^{(v)})T_s\,dy\in\mathscr F_{\rm rem}\).
+\end{proof}
+
+\begin{proposition}\label{sup:jto-ex}
+For \(\Lambda\) sufficiently large (Row~\(9\) of Proposition~\ref{sup:jto-real}), the coupled equations of the reference fields and the quantum state have a unique solution on \(s_0\le s\le s_{\rm off}+1\) satisfying
+\begin{equation}\label{sup:jto-small}
+ \|(T-s,\ r-x)\|_{H^k}+\|(T_s-1,\ r_s)\|_{H^{k-1}}\le\frac{\mathsf c}{\Lambda^2},
+\end{equation}
+and the complete state differs from that at nominal \((\mathsf C,\mathsf R)=(\tau,\sigma)\) by at most \(\mathsf c\Lambda^{-2}\) in trace distance. For all later times the native fields and \((\mathsf C,\mathsf R)\) evolve freely with all couplings permanently zero.
+\end{proposition}
+\begin{proof}
+Because \(\mathcal B_{\rm tube}(\rho_{\rm tube})\) does not a priori control \((T_{ss},r_{ss})\), we close the estimate in four non-circular steps: (1) on \(\mathcal B_{\rm tube}\) alone, Lemma~\ref{sup:jto-graph}(c) bounds \(\|\mathcal M_{\rm int}\|+\|\mathcal B_{\rm int}\|+\|\mathcal K_{\rm int}\|\le R_{\rm res}(\rho_{\rm tube})\) independently of \(\Lambda\), giving strict coercivity \(\mathscr M,\mathscr K\ge\frac{\Lambda^2}{64}I\) and the singularity-free Woodbury inverse \(\|\mathscr M^{-1}\|_{\mathcal B(H^{k-2})}\le2C_{\rm inv}/\Lambda^2\) for \(\Lambda^2>64R_{\rm res}\); (2) freeze the acceleration constant \(K_{\rm acc}:=1+6C_{\rm inv}C_{\rm pr}\rho_{\rm tube}\) before choosing \(\Lambda\), so inverting \(\mathscr M\) in the PDE directly improves \(\|U_{ss}\|_{H^{k-2}}\le\frac12K_{\rm acc}\) for large \(\Lambda\); (3) on the resulting acceleration-bounded tube \(\mathcal B_{\rm boot}(\rho_{\rm tube},K_{\rm acc})\), the time derivatives \(\partial_s\mathscr M,\partial_s\mathscr K\) are bounded with factor \(\Lambda^2\) dividing out cleanly in the \(H^k\) energy; and (4) solving delayed linear iterations \(\delta\to0\) yields \eqref{sup:jto-small} and the \(H^{k-2}\) contraction limit, while Duhamel's formula bounds the full-state discrepancy by \(\mathsf c\Lambda^{-2}\).
+
+For permanent retirement, pass to the shifted rod coordinate \(x_{\rm shift}:=\sigma+\frac\pi2\in[0,\pi]\) and shifted rod field \(\mathsf R_{\rm shift}(\tau,x_{\rm shift}):=\mathsf R(\tau,x_{\rm shift}-\frac\pi2)+\frac\pi2\) satisfying Dirichlet values \(0,\pi\) at \(x_{\rm shift}=0,\pi\). Beyond \(s_{\rm off}\) all couplings vanish, and \eqref{sup:jto-small} supplies a constant-\(\tau\) slice where \(\mathsf C>s_{\rm off}\) and
+\begin{equation}\label{sup:jto-grad}
+ |\mathsf C_p-\tfrac12|,\ |\mathsf C_m-\tfrac12|,\ |\mathsf R_p-\tfrac12|,\ |\mathsf R_m+\tfrac12|\le\epsilon_\Lambda=\mathsf c\Lambda^{-2}<\tfrac14 .
+\end{equation}
+Continuing freely by even reflection for \(\mathsf C\) and odd reflection of \(\mathsf R_{\rm shift}-x_{\rm shift}\) preserves \eqref{sup:jto-grad} for all later times (Table~\ref{tab:jto-lean}), forcing \(\mathsf C>s_{\rm off}\) along every future timelike curve so all couplings stay identically zero forever.
+\end{proof}
+The bound \eqref{sup:jto-small} also keeps all supports, arrival windows, and shifted-horizon margins of Sections~\ref{sup:jto-geo}--\ref{sup:jto-rec} strictly intact.
+
+\subsection{The auxiliary fields, the wire and the boundary clocks}\label{sup:jto-aux}
+
+From here on \(M=1\), \(\kappa=8\pi G\), and \(\pm\) denotes components along \(p\) and \(m\) in the flat metric \(-d\tau^2+d\sigma^2\). The dilaton obeys
+\begin{equation}\label{sup:jto-eq}
+ \nabla_\mu\nabla_\nu\Phi-g_{\mu\nu}\Box\Phi+g_{\mu\nu}\Phi=-\kappa T_{\mu\nu}
+\end{equation}
+with the mean value of the total stress. None of the matter terms contains \(\Phi\).
+
+\paragraph{The fields.} \(N\) massless Dirac fields pass through both ends of the strip into a flat wire of length \(\ell\in(0,\pi)\) with the time \(u\). They do not reflect, and they are antiperiodic around the ring of strip and wire. Put \(\beta=N/24\pi\). End \(i\in\{L,R\}\) is described by its strip time \(\tau_i(u)\), with \(v_i=\tau_i'>0\). A component is transferred by \(\psi_{\rm wire}=v_i^{1/2}\psi_{\rm strip}\). The boundary action is the Schwarzian one, with the constant \(C>0\) and the energies
+\[
+ E_i=-C\bigl\{\tan\tfrac{\tau_i}2,u\bigr\}=-C\Bigl[W_iW_i''-\tfrac12W_i'^2+\tfrac12W_i^2\Bigr],\qquad W_i(\tau)=v_i(u(\tau)).
+\]
+The dilaton has the leading coefficient \(\cos\sigma\,\Phi\to\kappa C\,W_i\) at end \(i\). All stresses are taken with the subtraction in which the conformal anomaly of a field with central charge \(c\) in the strip gives \(-\frac c{24\pi}g\). It contributes the constant \(\frac{\kappa c}{24\pi}\) to \(\Phi\). An invariant part \(b\,g\) of a massive field contributes \(-\kappa b\). Such constants are collected separately, and \(\widetilde T\) denotes the stress without them. So \(\varphi=\Phi-\kappa\beta-\Phi_{\rm vac}\) obeys \eqref{sup:jto-eq} with \(\widetilde T\), where \(\Phi_{\rm vac}\) comes from the native fields and is a constant with \(|\Phi_{\rm vac}|\le\kappa B_{\rm vac}\).
+
+\begin{lemma}[Boundary law]\label{sup:jto-ward}
+Let \(A_i\) be the energy flux of the auxiliary fields that leaves the strip at end \(i\) and \(G_i\) the one that enters. The mean values satisfy
+\[
+\begin{gathered}
+ E_i'=G_i-A_i,\qquad G_i(u)=A_j(u-\ell),\qquad \tau_j(h_i(u))=\tau_i(u)-\pi ,\\
+ A_i(u)=\tfrac\beta CE_i(u)+h_i'^2\bigl[G_j(h_i)-\tfrac\beta CE_j(h_i)\bigr],
+\end{gathered}
+\]
+where \(j\) is the other end. If a ray meets the initial surface before the other end, the initial state is used instead of \(G_j\) or \(A_j\). If the boundary data of \(\Phi\) and its first two derivatives fit at one time, they fit at all times.
+\end{lemma}
+\begin{proof}
+The transfer is a unitary change of variables on one-particle functions. Its effect on the flux is multiplication by the square of the derivative and the term \(-\beta\{\,\cdot\,,u\}\). For the passage through the strip this is \(A_i=h_i'^2G_j(h_i)-\beta\{h_i,u\}\). The chain rule with \(\{\tan\frac\tau2,u\}=\{\tau,u\}+\frac12\tau'^2\) and \(v_i=h_i'v_j(h_i)\) gives \(\{h_i,u\}=-E_i/C+h_i'^2E_j(h_i)/C\); the terms with \(v^2\) cancel. In the wire nothing changes, which gives \(G_i\). The equation for \(E_i\) is the variation of the boundary action with respect to \(\tau_i\). For the last statement, \eqref{sup:jto-eq} implies \(X'''+X'=-(t_{\rm in}-t_{\rm out})/C\) for the leading coefficient \(X\) of \(\Phi\) in units of \(\kappa C\), as a function of \(\tau\), with the strip fluxes \(t\). The equation for \(E_i\) gives the same for \(W_i\). The difference solves \(Y'''+Y'=0\) and vanishes if its first three data do.
+\end{proof}
+
+\paragraph{The static solution.} With \(\tau_i=u\) and the ground state of the antiperiodic ring of length \(\pi+\ell\), \(\widetilde T\) has the components \(\widetilde T_{++}=\widetilde T_{--}=-q\) and
+\begin{equation}\label{sup:jto-static}
+ q=\frac N{48\pi}\Bigl[\frac{4\pi^2}{(\pi+\ell)^2}-1\Bigr]>0,\qquad
+ \Phi_0=\kappa\beta+A_\Phi(1+\sigma\tan\sigma),\qquad A_\Phi=2\kappa q,\qquad C=\pi q .
+\end{equation}
+Indeed the density of the ground state is \(-\frac{\pi N}{12(\pi+\ell)^2}\) for each direction, the subtraction adds \(\frac\beta2\), and \(1+\sigma\tan\sigma\) solves \eqref{sup:jto-eq} with a source proportional to \(d\tau^2+d\sigma^2\). The leading coefficient \(\frac\pi2A_\Phi=\kappa C\) fixes \(C\) (here \(C=\pi q\) is the Schwarzian coupling of the strip with spatial coordinate \(\sigma\in(-\frac\pi2,\frac\pi2)\), analogous to \(\mathsf C=2\Phi\) in Section~\ref{sup:th-model} and \(\mathsf C=2\phi_b\) in Section~\ref{sup:rep-tfd}). We \emph{define} \(C\) by this formula. The conserved energy \(E_L+E_R+E_{\rm wire}\) is
+\begin{equation}\label{sup:jto-HNS}
+ H_{\rm NS}=-C-\frac{\pi N\ell}{6(\pi+\ell)^2}\le-\frac N{24}.
+\end{equation}
+With \(x=\ell/\pi\) it is \(\frac N{48}\,\frac{x^2-6x-3}{(1+x)^2}\), and \(x^2-6x-3\le-2(1+x)^2\) for \(0\le x\le1\), because the difference is \(3x^2-2x-1=(3x+1)(x-1)\le0\).
+
+\subsection{The initial data and the horizon}\label{sup:jto-init}
+
+\paragraph{The initial surface.} The programme starts at \(\frac12(v+q)=T_{\rm i}\). Put \(D_{\rm init}=(T_{\rm c}-T_{\rm i})/6\). The preparation is started so early that \(D_{\rm init}\ge6\) (ensuring a strictly positive zero-recycling overlap below). There is no upper bound for \(D_{\rm init}\). In the strip this surface \(\Sigma\) is the graph
+\[
+ \tau=\arctan(\xi-D_{\rm init})-\arctan(\xi+D_{\rm init}),\qquad\xi=\tfrac{v-q}{12}\in(0,\infty).
+\]
+\(\tau\) increases along it from \(-2\arctan D_{\rm init}\) at the left end to \(0\) at the right end. If \(2\arctan D_{\rm init}<\ell\) the wire contains a spacelike curve that joins the two endpoints. So \(\Sigma\) and this curve form a Cauchy surface of the ring. The auxiliary fields have the state of the static solution on it, changed as follows by a phase in the wire.
+
+\paragraph{The pulse and the hold.} Let \(\varepsilon=\frac1{250}\), and let \(\mu\ge0\) be smooth with support in \(-\mathsf w_0<m<-\frac{\mathsf w_0}2\) and \(\kappa\int\mu=\varepsilon A_\Phi\), where \(\mathsf w_0<10^{-6}\) is smaller than the distances of the two sites of capture from the ray \(m=0\), that is \(q=p_H\). Added to \(\widetilde T_{--}\), \(\mu\) changes the dilaton by
+\begin{equation}\label{sup:jto-ret}
+ \delta\Phi=\frac\kappa{\cos\sigma}\int_{r\le m}\bigl[\sin\sigma-\sin(\tau-r)\bigr]\mu(r)\,dr ,\qquad |\cos\sigma\,\delta\Phi|\le2\varepsilon A_\Phi .
+\end{equation}
+This solves \eqref{sup:jto-eq} with the source \(\mu\,dm^2\) and vanishes before the pulse. Its leading coefficient at the left end gives the clock and energy
+\begin{equation}\label{sup:jto-W}
+\begin{gathered}
+ W(\tau)=1-\frac1C\int_{r\le\tau+\frac\pi2}\bigl[1+\sin(\tau-r)\bigr]\mu(r)\,dr,\qquad 1-\tfrac{4\varepsilon}\pi\le W\le1,\\
+ E'=W^2\mu\ge0,\qquad E\ge E_0=-\tfrac C2 .
+\end{gathered}
+\end{equation}
+By Lemma~\ref{sup:jto-ward} this history of the left end requires the incoming flux \(G=-qW^2+\frac\beta CE+W^2\mu\), because the outgoing one comes from the static state. So
+\begin{equation}\label{sup:jto-G}
+ G-G_0=q(1-W^2)+\tfrac\beta C(E-E_0)+W^2\mu\ge0 .
+\end{equation}
+
+\begin{lemma}\label{sup:jto-cover}
+Let \(\mathsf B\) be the larger of \(2\arctan D_{\rm init}\) and the time \(u\) at which the left end reaches \(\tau_{\max}=2\arctan49\). Then \(\mathsf B<\pi\). With \(\ell=\frac12(\pi+\mathsf B)\) every left-end input that can influence a point of the patch with \(q\le p_H+300\) lies on the initial curve in the wire.
+\end{lemma}
+\begin{proof}
+A right-moving ray with label \(q\) leaves the left end at \(\tau=m(q)-\frac\pi2=2\arctan\frac{q-T_{\rm c}}6\), which is at most \(2\arctan49\). The clock is \(u=\tau\) before the pulse enters, at \(\tau\ge-\frac\pi2-\mathsf w_0\), and afterwards \(du\le d\tau/k\) with \(k=1-\frac{4\varepsilon}\pi\). So the time is at most \(\bigl[\tau_{\max}+(1-k)(\frac\pi2+\mathsf w_0)\bigr]/k<3.125<\pi\). An input at the left end at the time \(u<\ell\) comes from the initial curve, because the right endpoint of that curve has \(u=0\) and the wire has the length \(\ell\). Left-moving rays in the patch have \(p<\frac\pi2\), so they come from \(\Sigma\) and not from the right end.
+\end{proof}
+The collector and the whole programme have \(q<p_H+6\), far below the bound in the lemma.
+
+\paragraph{The state.} We need a state of the fields in the wire with the flux \eqref{sup:jto-G}. Let \(b\ge0\) be a smooth function with compact support in the available interval of \(u\) that is close to \(\sqrt{4\pi(G-G_0)/N}\) in \(L^2\) up to the time \(\mathsf B\). Let \(s\) be a smooth function with values in \([-1,1]\) that is \(1\) to the left of a short interval and \(-1\) to the right. By continuity the place of this interval can be chosen such that \(\int bs=0\). Put \(\chi'=bs\) with \(\chi=0\) at both ends of the support, and multiply the one-particle functions of the static state by \(e^{i\chi}\). This is again a state of the \(N\) fields on the ring, unchanged in the strip and near the ends. Its flux is larger by exactly \(N\chi'^2/4\pi\). So the error in \(G\) is as small as we like in \(L^1\). The added energy is \(\frac N{4\pi}\int\chi'^2\), and
+\begin{equation}\label{sup:jto-phase}
+ \int\chi'^2<0.03 .
+\end{equation}
+For this use \(q\le\frac N{16\pi}\). The pulse contributes \(\frac{4\pi}N\int W\mu\,d\tau\le\frac{8\pi q\varepsilon}N\le\frac\varepsilon2\) to \(\int4\pi(G-G_0)/N\). After it \(E-E_0\le\frac{2\varepsilon}\pi C\) and \(1-W^2\le\frac{8\varepsilon}\pi\) give at most \(\frac{7\varepsilon}{3\pi}\) per unit of \(u\), on an interval shorter than \(2\pi\). The sum is \(\frac{31}6\varepsilon<0.021\).
+
+\begin{proposition}\label{sup:jto-prefix}
+Let the native systems have a conserved mean stress on the patch that does not depend on \(N\), with the bounds of Section~\ref{sup:jto-dev}. For \(N\) large, using the zero-residual two-region causal separation below (avoiding early right-seam wire recycling at \(u_0+\ell<u_0+\pi\)), the equations of this section have a solution on:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Region A (closed left-driven Poincar\'e patch):} \(\{p<\frac\pi2,\ q\le p_H+300\}\) driven by the left seam on \([-2\arctan D_{\rm init}, u_{\rm patch}]\), strictly causally disconnected from all \(u>0\) right-seam emissions;
+\item \emph{Region B (zero-recycling post-stock overlap):} \([\Sigma_0, u_1]\) with \(0<u_1<\min(\ell-2\arctan D_{\rm init},\frac1{10})<u_0+\ell\) (positive for \(D_{\rm init}\ge6\)), where both seams receive exclusively initial-surface data and hand off at \(u_1\) (with \(\tau_L(u_1),\tau_R(u_1)>T_{\rm p}\), past the end of the stock) to global two-seam retarded continuation.
+\end{enumerate}
+On both regions \(\Phi>0\), and on Region A the weighted derivatives \(\cos^2\!\sigma\,(\Phi_p,\Phi_m)\) differ from
+\[
+ \tfrac12A_\Phi\Bigl(S+\tfrac\kappa{A_\Phi}\!\int_{r\le m}[1-\cos(m-r)]\mu\,dr,\ -S-\tfrac\kappa{A_\Phi}\!\int_{r\le m}[1+\cos(p-r)]\mu\,dr\Bigr),\qquad S=\sigma+\sin\sigma\cos\sigma ,
+\]
+by less than any prescribed multiple of \(A_\Phi\) in \(C^1\) on the shifted apparent horizon collar \(\mathcal C_H\) (carrying the common Schwarzian shift \(+\frac\beta C E_i\) in both individual seam fluxes \(G_i,A_i\)).
+\end{proposition}
+\begin{proof}
+In Region B (\(u\le u_1<\ell-2\arctan D_{\rm init}\)), every ray reaching the left seam left the wire initial curve (since \(u_1<\ell\)) and every ray reaching the right seam left the wire initial curve before \(u_0=-2\arctan D_{\rm init}\) without recycling (since \(u_1<u_0+\ell\)); thus Lemma~\ref{sup:jto-ward} (with the common Schwarzian shift \(+\frac\beta C E_i\) retained in both \(G_i\) and \(A_i\)) is a closed ODE system with known initial-surface inputs, handing off cleanly at \(u_1\) with \(\tau_L(u_1),\tau_R(u_1)>T_{\rm p}\). In Region A (\(p<\frac\pi2\), \(q\le p_H+300\)), all left-moving rays originate on \(\Sigma\) and all right-moving rays originate on the left seam at \(u\le u_{\rm patch}<\ell\) by Lemma~\ref{sup:jto-cover}, so Region A is strictly causally disconnected from all \(u>0\) right-seam emissions regardless of right-seam recycling. Because \(q/N\) and \(C/N\) depend only on \(\ell\), Gr\"onwall's inequality bounds the left-seam clock and \(E_L/N\) errors by \(c_\ell(\|\delta G\|_{L^1}+\mathsf M)/N\) (where \(\mathsf M\) bounds the four-part strip-source error \(\Delta\mu_{\rm tot}\) combining native stress, phase approximation, initial constraint shift, and seam-rate mismatch). Because \(1-\cos(m-m)=0\) kills the boundary term when differentiating \(\int_{r\le m}[1-\cos(m-r)]\mu(r)\,dr\) with respect to \(m\), the \(L^1\) strip-source bound directly controls \(\cos^2\!\sigma\,(\Phi_p,\Phi_m)\) in \(C^1\) on \(\mathcal C_H\), establishing stability of the shifted timelike apparent horizon \eqref{sup:jto-shifthor}. Finally \(\cos\sigma(\Phi_0-\kappa\beta)\ge A_\Phi\) and \eqref{sup:jto-ret} is at most \(2\varepsilon A_\Phi\), so \(\Phi>0\).
+\end{proof}
+
+\paragraph{Exterior and interior.} At the site of \(B\) \(m<-\mathsf w_0\) and \(p>0\). So the pulse has not arrived, \(S>0\), and \(\Phi_p>0>\Phi_m\): \(B\) is in the right exterior. At the site of \(A\) \(m>0>p\), so \(\sigma<0\) and \(S<0\). The first integral is at most \(\frac12\varepsilon(m+\mathsf w_0)^2\), which is smaller than \(|S|\) there. The second one is at least \(\varepsilon\), because \(|p-r|<\frac\pi2\). Hence \(\Phi_p<0\) and \(\Phi_m<0\): \(A\) is trapped. The capture takes place at \(|q-p_H|,|v-v_H|<\frac1{100}\), hence within \(|m|,|p|<0.0017\). There \(|S|<0.0034<\varepsilon\), so this holds. On the collector \(\sigma=\frac1{20}\), and at \(\sigma=\frac3{50}\), \(S>0\) and both integrals are nonnegative, so these lines are in the right exterior for all times of the programme.
+
+\subsection{The energy identity and the clocks at late times}\label{sup:jto-energy}
+
+Consider a time \(u\) at which both ends exist. An isometry of the strip brings the two boundary points to \(\tau=0\) with equal rates \(W_L=W_R=\mathsf v\). This is a choice of coordinates at one time, not a statement about the two histories. Then
+\[
+ \mathsf v^2=\frac{v_Lv_R}{\cos^2\frac12(\tau_R-\tau_L)} .
+\]
+Let \(E_{\rm nat}=\int\widetilde T^{\rm nat}_{\tau\tau}d\sigma\) in these coordinates, \(\bar z=\frac12(W_L'+W_R')\), and let \(H\) be the conserved total energy \(E_L+E_R+E_{\rm wire}\).
+
+\begin{proposition}\label{sup:jto-H}
+With \(J=\int\cos\sigma\,\widetilde T_{\tau\sigma}\,d\sigma\) and the energy \(H_{\rm D}(\mathsf v)\) of the Dirac fields on the ring of length \(L_{\mathsf v}=\frac\pi{\mathsf v}+\ell\),
+\begin{equation}\label{sup:jto-Hid}
+ H=C\bar z^2+C\mathsf v^2+\frac{J^2}{4C}+\pi\beta\mathsf v+H_{\rm D}(\mathsf v)+\mathsf v\,E_{\rm nat},\qquad
+ H_{\rm D}(\mathsf v)\ge-\frac{4\pi^2\beta}{L_{\mathsf v}} .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Put \(\mathsf w=\cos\sigma\,\varphi\). Two of the equations \eqref{sup:jto-eq} are
+\((\mathsf w_\sigma/\cos\sigma)_\sigma=-\kappa\widetilde T_{\tau\tau}\) and \(\mathsf w_{\tau\sigma}=-\kappa\cos\sigma\,\widetilde T_{\tau\sigma}\). The third gives \(\mathsf w_{\tau\tau}=\mathsf w_{\sigma\sigma}+2\tan\sigma\,\mathsf w_\sigma-\mathsf w\) at the ends. With the boundary values \(\kappa CW_i\) it follows that \(\mathsf w_\sigma/\cos\sigma\) tends to \(\pm\kappa C(W_i''+W_i)\) at the right and the left end. Integration of the first two equations gives
+\[
+ \int\widetilde T_{\tau\tau}\,d\sigma=-C\sum_i(W_i''+W_i),\qquad C(W_R'-W_L')=-J .
+\]
+No condition on the flux at the ends was used. Insert this in \(E_L+E_R\):
+\[
+ E_L+E_R=C\bar z^2+C\mathsf v^2+\frac{J^2}{4C}+\mathsf v\int\widetilde T_{\tau\tau}\,d\sigma .
+\]
+For the auxiliary fields \(\widetilde T_{\tau\tau}\) is the flat density plus \(\beta\), which gives \(\pi\beta\mathsf v\). In the coordinate \(y=\sigma/\mathsf v\) the strip becomes an interval of length \(\pi/\mathsf v\), and the transfer rule makes the wire continue it. So \(\mathsf v\) times the flat energy in the strip plus \(E_{\rm wire}\) is the energy on the ring, up to contributions at the two joints. There the logarithmic derivative of the map of the characteristics jumps, by \(+W_i'\) for the direction that enters the strip and by \(-W_i'\) for the one that leaves it. The energy has the term \(-\beta\{\cdot\}\) in each direction, so these contributions cancel in the sum of the two directions. The ground state energy of the antiperiodic ring is \(-\frac{\pi N}{6L_{\mathsf v}}\), and it bounds the energy of every state from below.
+\end{proof}
+
+\begin{proposition}\label{sup:jto-clocks}
+Suppose that from \(u_1\) on the native stress is conserved with \(\widetilde T_{\tau\sigma}=0\) at the ends, that its charges \(\mathsf E,\mathsf P_1,\mathsf P_2\) for the Killing fields \(\partial_\tau\) and its two companions satisfy \(\mathsf E>|\mathsf P|\), and that \(H\le-\frac N{32}\). Then the auxiliary fields and the clocks exist for all \(u\ge u_1\). For constants that do not depend on \(u\)
+\[
+ \tfrac14\le\mathsf v<\tfrac{4\pi}\ell,\qquad 0<c\le v_i\le c',\qquad \tfrac\pi2-\tfrac12|\tau_R-\tau_L|\ge c .
+\]
+\end{proposition}
+\begin{proof}
+The charges form a vector that is conserved, and an isometry acts on it by a Lorentz transformation. So \(E_{\rm nat}\ge\mu_{\rm n}=(\mathsf E^2-|\mathsf P|^2)^{1/2}>0\) in all coordinates used in \eqref{sup:jto-Hid}. Since \(\pi\beta=\frac N{24}\),
+\[
+ -\frac N{32}\ge H>\frac{N\mathsf v}{24}-\frac{\pi N\mathsf v}{6(\pi+\ell\mathsf v)} .
+\]
+The right side is at least \(-\frac{N\mathsf v}8\), so \(\mathsf v\ge\frac14\). It is also larger than \(\frac{N\mathsf v}{24}-\frac{\pi N}{6\ell}\), so \(\mathsf v<\frac{4\pi}\ell\). Then \eqref{sup:jto-Hid} bounds \(\bar z\), \(J\) and \(\mathsf vE_{\rm nat}\). In coordinates in which the native charge is \((\mu_{\rm n},0,0)\) the energy in the coordinates of \eqref{sup:jto-Hid} is \(\mu_{\rm n}\cosh\eta\) with the rapidity \(\eta\) between them. So \(\eta\) is bounded. The rates and their first derivatives in the fixed coordinates are therefore bounded, the rates also from below, and the formula for \(\mathsf v^2\) gives the last bound.
+
+Consequently a ray needs at least a fixed time \(u\) to cross the strip, and it needs \(\ell\) for the wire. On an interval shorter than both, all delayed terms in Lemma~\ref{sup:jto-ward} are known functions, evaluated at arguments that depend on the present clocks. The equations are ordinary differential equations with smooth coefficients whose solutions stay in a compact set by the bounds. So the solution extends by a fixed step, and by induction to all \(u\). The state of the fields is transported from the one initial state. It need not be close to the ground state.
+\end{proof}
+The common slices of the two boundary points are the geodesics \(\tau=\frac12(\tau_L+\tau_R)+\arcsin\bigl(\sin\frac{\tau_R-\tau_L}2\sin\sigma\bigr)\). Because both rates are positive, they do not intersect, and because the rates are bounded from below they cover the future of the first one.
+
+\subsection{The dilaton in the interior}\label{sup:jto-interior}
+
+\begin{proposition}\label{sup:jto-floor}
+In the situation of Proposition~\ref{sup:jto-clocks} let in addition \(H\le H_{\rm NS}+\frac{3N}{400}\). Let \(s\) be a point on a common slice, in the coordinates of \eqref{sup:jto-Hid}, \(a=\frac12\cos^2s\), and
+\[
+ G_s(\sigma)=\tfrac12(1-\sin s)(1+\sin\sigma)\ (\sigma\le s),\qquad G_s(\sigma)=\tfrac12(1+\sin s)(1-\sin\sigma)\ (\sigma\ge s).
+\]
+If \(\int(G_s+a)\,\widetilde T^{\rm nat}_{\tau\tau}\,d\sigma\ge0\), then \(\Phi(s)>\kappa\bigl(\frac\beta{10}-B_{\rm vac}\bigr)\).
+\end{proposition}
+\begin{proof}
+Integrating \((\mathsf w_\sigma/\cos\sigma)_\sigma=-\kappa\widetilde T_{\tau\tau}\) with the values \(\kappa C\mathsf v\) at both ends gives
+\begin{equation}\label{sup:jto-green}
+ \cos s\,\varphi(s)=\kappa C\mathsf v+\kappa\int G_s\,\widetilde T_{\tau\tau}\,d\sigma ,\qquad 0\le G_s\le a .
+\end{equation}
+\emph{A bound for the Dirac fields.} Let \(f>0\) be a function on the ring of length \(L_{\mathsf v}\) with \(\sqrt f\in H^1\), and \(S_f=\int dy/f\). For every state of finite energy the energy densities of the two directions, weighted with \(f\), satisfy
+\[
+ \int f\,T\,dy\ge-\beta\int\frac{f_y^2}f\,dy-\frac{4\pi^2\beta}{S_f} .
+\]
+To see this take the coordinate \(z\) with \(z_y=L_{\mathsf v}/(S_ff)\). It has the same period. The transformation of the energy density gives for each direction \(\int fT\,dy=\frac{L_{\mathsf v}}{S_f}H_z-\frac\beta2\int\frac{f_y^2}f\,dy\), where \(H_z\) is an energy on the ring, at least \(-\frac{2\pi^2\beta}{L_{\mathsf v}}\). Use this with \(f=(a+G_s)/\mathsf v\) in the strip and \(f=a/\mathsf v\) in the wire. The function \(G_s\) and its first derivative vanish at the ends, so \(f\) is admissible, and the contributions at the joints cancel as before, because both directions have the same weight. With
+\(I=\int\frac{G_s'^2}{a+G_s}d\sigma\) and \(\bar S=a\int\frac{d\sigma}{a+G_s}\) the result is
+\[
+ \int G_s\,T^{\rm D}_{\tau\tau}\,d\sigma\ge-\beta I-\frac{4\pi^2\beta a}{\bar S+\ell\mathsf v}-\frac a{\mathsf v}H_{\rm D}(\mathsf v)
+\]
+for the flat density \(T^{\rm D}\).
+
+\emph{The energy.} Keeping the two native integrals \(W:=\int G_s\widetilde T^{\rm nat}_{\tau\tau}\,d\sigma\) and \(E:=\int\widetilde T^{\rm nat}_{\tau\tau}\,d\sigma\) distinct, inserting the Dirac lower bound into \eqref{sup:jto-green} (before eliminating \(X:=H_{\rm D}(\mathsf v)\)) gives the pre-elimination bound
+\[
+ \varphi(s)\ge\frac\kappa{\cos s}\Bigl[C\mathsf v+\beta\Bigl(\int G_s-I\Bigr)-\frac{4\pi^2\beta a}{\bar S+\ell\mathsf v}-\frac{a}{\mathsf v}H_{\rm D}(\mathsf v)+W\Bigr],
+\]
+which (with \(\Phi=\varphi+\kappa\beta+\Phi_{\rm vac}\) and \(|\Phi_{\rm vac}|\le\kappa B_{\rm vac}\)) supplies the pre-elimination source hypothesis of Table~\ref{tab:jto-lean}, alongside \eqref{sup:jto-Hid}, \(H\le H_{\rm NS}+\frac{3N}{400}\), and \(0\le W+aE=\int(G_s+a)\widetilde T^{\rm nat}_{\tau\tau}\,d\sigma\) (with the \(\Lambda\)-independent initial reference cone margin \(\delta_{\rm ref}=\pi>0\)). Eliminating \(H_{\rm D}(\mathsf v)\) via \eqref{sup:jto-Hid}, dropping the nonnegative squares \(C\bar z^2\) and \(J^2/4C\), and using \(\int G_s=\frac\pi2-s\sin s-\cos s\) then yields
+\[
+ \varphi(s)\ge\frac\kappa{\cos s}\Bigl[C\mathsf v(1+a)+\beta\Bigl(\int G_s-I+\pi a-\frac{4\pi^2a}{\bar S+\ell\mathsf v}\Bigr)-\frac{aH}{\mathsf v}+W+aE\Bigr].
+\]
+What remains is an explicit inequality in \(\ell\in(0,\pi)\), \(\mathsf v>0\), and \(s\), proved in Lean with floor \(\frac1{10}\) by evaluating the combined integrals \(I\), \(\bar S\), and \(\int G_s\), eliminating \(\ell\) and \(\mathsf v\), and closing the remaining variable uniformly (Table~\ref{tab:jto-lean}).
+\end{proof}
+
+\subsection{The native stress after the stock is used}\label{sup:jto-stress}
+
+We prove conservation of the total mean stress directly from the canonical Hamiltonian/Berry action rather than invoking any classical four-dimensional label theorem.
+Write the total effective action along the slice time \(s\) as \(S_{\rm tot}=S_{\rm ref}+A_{\rm q}\), where \(A_{\rm q}=\int[i\langle\psi,\dot\psi\rangle-\langle\psi,H\psi\rangle]\,ds\) with \(H=H_{\rm free}+V\), and define the mean stress \(T^{\mu\nu}\) and reference Euler expressions \(E_{\mathsf C},E_{\mathsf R}\) by
+\[
+ \delta S_{\rm tot}
+ =\frac12\int\sqrt{-g}\,T^{\mu\nu}\,\delta g_{\mu\nu}
+ +\int\sqrt{-g}\,\bigl(E_{\mathsf C}\,\delta\mathsf C+E_{\mathsf R}\,\delta\mathsf R\bigr)
+\]
+at the solved quantum evolution \(i\dot\psi=H\psi\).
+
+\begin{proposition}[Quantum CAR Ward conservation and post-stock stress split]\label{sup:jto-wardprop}
+Along any coupled on-shell quantum evolution \(i\dot\psi=H\psi\) on the slices \(\Sigma_s=\{\mathsf C=s\}\):
+\begin{enumerate}[label=(\roman*),itemsep=1pt]
+\item The renormalized total mean stress obeys the exact off-shell distributional Ward identity
+\begin{equation}\label{sup:jto-wardid}
+ \nabla_\mu T^{\mu\nu}=E_{\mathsf C}\,\partial^\nu\mathsf C+E_{\mathsf R}\,\partial^\nu\mathsf R .
+\end{equation}
+\item Whenever the coupled reference equations \(E_{\mathsf C}=E_{\mathsf R}=0\) hold (Proposition~\ref{sup:jto-ex}), the total mean stress is strictly conserved (\(\nabla_\mu T^{\mu\nu}=0\)).
+After the stock exchange ends at \(T_{\rm p}<-1\), the native and auxiliary stresses are conserved separately, with \(\widetilde T_{\tau\sigma}=0\) at \(\sigma=\pm\frac\pi2\) and \(\cos\sigma\,\widetilde T_{\sigma\sigma}\to0\).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+We pass from the slice Schrödinger picture to the free interaction picture via a moving-frame unitary connection (Step~1), establish the interior diffeomorphism Ward identity directly as a quadratic form on the energy graph space \(\mathscr H_1:=\mathcal D(\mathsf E)\) and show that the mode-regulator commutator defect vanishes in the limit (Steps~2a--2b), and then impose the reference Euler equations and post-stock decoupling (Step~3). Let \([s_{\rm ext},D']\) denote the extended slice-time interval containing the compact temporal support of \(\xi^\mu\).
+
+\emph{Step 1: State-connection adapter for general metric variations.}
+Under any smooth one-parameter variation \(k_{\mu\nu}=\delta g_{\mu\nu}\) of the background metric or of the reference fields \((\mathsf C,\mathsf R)\) (written \(\delta_k\)), let \(W(s;z)\) be the unitary coordinate/state-connection map from the fixed reference Fock space onto the instantaneous slice Hilbert space, so that \(\psi=W\psi_I\) (equivalently \(\psi_I=W^*\psi\)), with generator \(A_k:=iW^*\delta_k W\) and transformed Hamiltonian \(H':=W^*HW-iW^*\dot W\) (taking \(W=U_0(s,s_0)\) to be the free propagator gives \(H'=V_I\)).
+Differentiating the Heisenberg identity \(W^*(\delta_k H)W=\delta_k H'+\dot A_k+i[H',A_k]\) along \(i\dot\psi=H\psi\) yields the exact causal free-picture adapter
+\[
+ \bigl\langle\delta_k\bigl(H_{\rm free}+V\bigr)\bigr\rangle_\psi
+ =\bigl\langle\delta_k V_I\bigr\rangle_{\psi_I}+\frac{d}{ds}\bigl\langle A_k\bigr\rangle_{\psi_I},
+\]
+where the complete two-dimensional metric variation \(\delta_k\) retains every geometric piece: the lapse variation \(\delta Q_{\rm lapse}\) of \(Q_{\rm lapse}:=-g^{-1}(d\mathsf C,d\mathsf C)\), unit normal \(\delta n_\mu\), slice measure \(\delta(d\Sigma)\), slice spinor parallel-transport variation \(\delta P_{o\leftarrow x}\), averaged normal \(\delta\bar N\), complex Gram normalization \(\delta(J^{-1/2})\), and interaction variation \(\delta_k V\).
+
+\emph{Step 2a: Interior quadratic-form Ward identity.}
+Let \(\xi^\mu\) be any compactly supported smooth interior vector field vanishing near \(\Sigma_0\), the current slice, and the reflecting ends \(\sigma=\pm\frac\pi2\).
+On every admitted tilted slice \(\Sigma_s\in\mathcal B_{\rm tube}(\rho_{\rm tube})\), across all four native and auxiliary field sectors, the smeared free energy-momentum pair-creation kernel is Hilbert--Schmidt, so the infinitesimal interaction-picture generator \(Q_{\xi,{\rm I}}(s)=Q_{\xi,{\rm I}}^{\rm free}(s)+A_{\xi,{\rm I}}(s)\) (comprising the smeared interior free stress-energy density plus the bounded finite-rank moving-frame connection \(A_{\xi,{\rm I}}\), with the contraction contact \(C_h(v)\) of Lemma~\ref{sup:jto-graph}(b) included) satisfies the \(\mathscr H_1\to\mathcal H\) operator bounds \(\|Q_{\xi,{\rm I}}(s)\mathsf E^{-1}\|_{\rm op}\le C_\xi\) and \(\|V_{\rm I}(s)\mathsf E^{-1}\|_{\rm op}\le C_V\) (relying directly on the quadratic-form Ward identity on \(\mathscr H_1\times\mathscr H_1\) without invoking a finite-parameter Shale--Stinespring unitary flow).
+Combining free-field covariance \(\frac{d}{ds}Q_{\xi,{\rm I}}^{\rm free}=\delta_\xi^{\rm free\text{-}met}\) with the canonical action of \(Q_{\xi,{\rm I}}\) on \(V_{\rm I}\) gives the exact unregulated quadratic-form identity
+\[
+ \delta_\xi^{\rm free\text{-}met}+\delta_\xi V_{\rm I}=\dot Q_{\xi,{\rm I}}+i\bigl[V_{\rm I},Q_{\xi,{\rm I}}\bigr]
+\]
+with \(Q_{\xi,{\rm I}}\) vanishing at the temporal endpoints.
+
+\emph{Step 2b: Vanishing regulated commutator defect and distributional limit.}
+Projecting onto the regulated interaction-picture evolution \(i\dot\Psi_{\rm I}^{(M_{\rm reg})}=V_{{\rm I},M_{\rm reg}}\Psi_{\rm I}^{(M_{\rm reg})}\) yields the off-projection commutator defect
+\[
+ R_{\rm reg}^{\rm I}[\xi]=i\Pi_{M_{\rm reg}}\bigl(V_{\rm I}(I-\Pi_{M_{\rm reg}})Q_{\xi,{\rm I}}-Q_{\xi,{\rm I}}(I-\Pi_{M_{\rm reg}})V_{\rm I}\bigr)\Pi_{M_{\rm reg}},
+\]
+whose expectation vanishes uniformly as \(M_{\rm reg}\to\infty\) by Cauchy--Schwarz and strong convergence \(\Psi_{\rm I}^{(M_{\rm reg})}\to\Psi_{\rm I}\) in \(C([s_{\rm ext},D'];\mathscr H_1)\).
+Combining \(\delta_\xi A_{\rm q}=0\) in the limit with diffeomorphism invariance of the classical reference action \(S_{\rm ref}\) yields \(\delta_\xi S_{\rm tot}=\delta_\xi S_{\rm ref}+\delta_\xi A_{\rm q}=0\), and integrating by parts in 2D distributions produces~\eqref{sup:jto-wardid}.
+
+\emph{Step 3: Post-stock conservation and boundary conditions.}
+Setting \(E_{\mathsf C}=E_{\mathsf R}=0\) gives \(\nabla_\mu T^{\mu\nu}=0\).
+After the stock exchange ends at \(T_{\rm p}<-1\), all couplings between native and auxiliary sectors vanish identically, so the native and auxiliary stresses are conserved separately.
+Reflecting boundary conditions give \(\widetilde T_{\tau\sigma}=0\) at \(\sigma=\pm\frac\pi2\), and the assumed field masses give \(\cos\sigma\,\widetilde T_{\sigma\sigma}\to0\).
+\end{proof}
+
+\paragraph{The charge.} The stress of \(\mathsf C=\tau\), \(\mathsf R=\sigma\) is \(\Lambda^2(d\tau^2+d\sigma^2)\). So its charges on \(\tau=\) const are \(\mathsf E=\pi\Lambda^2\) and \(\mathsf P=0\), and because they are conserved for these free fields, also on \(\Sigma\). The other native systems and the exchange with the stock change the charges by at most \(\mathsf c\,(1+\Lambda)\), where the constant does not depend on \(\Lambda\) and \(N\): by \eqref{sup:jto-small} the deviation of the reference fields contributes at most \(\Lambda^2\cdot\mathsf c\Lambda^{-2}\), and the exchange is the time integral of the commutator of the generators with the couplings of finitely many modes. Hence \(\mathsf E>|\mathsf P|\) for \(\Lambda\) large.
+
+\begin{lemma}\label{sup:jto-wec}
+Let \(T^{\rm f}\) be the stress of the free native fields and free \(\mathsf C,\mathsf R\) that agree with the solution after the shutdown, continued to all times by the free equations, without the invariant parts. For \(\Lambda\) large \(T^{\rm f}(n,n)\ge0\) for all timelike vectors \(n\) at all points.
+\end{lemma}
+\begin{proof}
+The moment \(\operatorname{tr}\rho\,\mathsf E^8\) is constant under the free evolution. It bounds the components of the excitation stress of the quantum fields in the coordinates \((p,m)\) by a constant \(\mathsf k\) at all points. To see this, let \(\omega\) be the frequency of a mode. From \(-f''+\mathsf Vf=\omega^2f\) with \(\mathsf V\) comparable to \(\mathsf a/\cos^2\sigma\), \(\mathsf a>3\), one gets \(\|f'\|_2\le\omega\) and, testing with \(f/\cos^2\sigma\), \(\|f/\cos^2\sigma\|_2\le c\,\omega^2\). So \(\|f'\|_\infty+\|f/\cos\sigma\|_\infty\le c\,\omega^{3/2}\). The coefficients of a mode in the factors of the stress are then at most \(c\,\omega\) for scalar fields, and \(c\,\omega^{1/2}\) and \(c\,\omega^{3/2}\) for the two factors of a Dirac field. With the weights \(\omega^{-7/4}\), and \(\omega^{-5/4}\), \(\omega^{-9/4}\), their squares are summable, because the frequencies grow linearly with the index. By the Cauchy--Schwarz inequality the products of two annihilation operators, and of a creation and an annihilation operator, are bounded by \(\|\mathsf E^{7/2}\Psi\|\,\|\Psi\|\) and \(\|\mathsf E^{9/4}\Psi\|^2\). For the massless fields the bounds on the modes are elementary.
+
+The constant \(\mathsf k\) does not depend on \(\Lambda\). By \eqref{sup:jto-grad} the reference fields have \(T_{pp},T_{mm}\ge\mathsf l=2\Lambda^2(\frac12-\epsilon_\Lambda)^2\) and \(T_{pm}=0\), for the free continuation at all times, also backwards. For \(n\) with the components \(n^p,n^m>0\)
+\[
+ T^{\rm f}(n,n)\ge(\mathsf l-\mathsf k)\bigl[(n^p)^2+(n^m)^2\bigr]-2\mathsf k\,n^pn^m\ge(\mathsf l-2\mathsf k)\bigl[(n^p)^2+(n^m)^2\bigr]\ge0
+\]
+if \(\mathsf l\ge2\mathsf k\).
+\end{proof}
+
+\begin{lemma}\label{sup:jto-diff}
+Let \(\delta T\) be the difference of the native stress of the solution and \(T^{\rm f}\) after the end of the stock. The equations \eqref{sup:jto-eq} with the source \(\delta T\) have a solution \(\delta\Phi\) that vanishes after the shutdown, has zero leading coefficient at both ends and satisfies \(|\delta\Phi|\le\frac12\kappa\mathsf M_\delta\) with \(\mathsf M_\delta=\sup_\tau\int|\delta T_{\tau\tau}|d\sigma\).
+\end{lemma}
+\begin{proof}
+\(\delta T\) is conserved, it vanishes after the shutdown, and nothing flows through the ends. So its three charges are zero at all times. Put \(\cos s\,\delta\Phi(\tau,s)=\kappa\int G_s\,\delta T_{\tau\tau}d\sigma\) with \(G_s\) of Proposition~\ref{sup:jto-floor}, on the slices of constant \(\tau\). This solves the equation with the component \(\tau\tau\). Differentiate it and use \(\partial_\tau\delta T_{\tau\tau}=\partial_\sigma\delta T_{\tau\sigma}\) and \(\int\cos\sigma\,\delta T_{\tau\sigma}d\sigma=0\). This gives the mixed equation. The error \(\mathsf q\) in the last equation then satisfies \(\mathsf q_s=\tan s\,\mathsf q\), so \(\mathsf q=\mathsf c(\tau)/\cos s\). Since \(\int\delta T_{\tau\tau}=\int\sin\sigma\,\delta T_{\tau\tau}=0\), \(\delta\Phi=O(\cos^2s)\) near the ends, and with \(\cos\sigma\,\delta T_{\sigma\sigma}\to0\) it follows that \(\mathsf c=0\). The bound is \(0\le G_s\le\frac12\cos^2s\).
+\end{proof}
+
+\begin{theorem}\label{sup:jto-global}
+The numbers in the action can be chosen, in the order: \(\lambda\); the approximations of Proposition~\ref{sup:jto-real}; \(\Lambda\); \(N\), such that for every word of the class and every input the coupled equations have a solution for all times after \(\Sigma\). On it the programme is carried out with the errors stated, all native couplings end forever, and \(\Phi>0\) everywhere.
+\end{theorem}
+\begin{proof}
+The native systems and the metric do not depend on the dilaton and the clocks of the ends. So Propositions~\ref{sup:jto-real} and~\ref{sup:jto-ex} construct them for all times, except for the stock, which uses finitely many modes of one auxiliary field near \(\Sigma\), before anything reaches the ends. The native stress on the patch and up to the shutdown is bounded by a constant that depends on \(\Lambda\) but not on \(N\). Proposition~\ref{sup:jto-prefix} gives the solution up to the common time \(u_1\), and \(\Phi>0\) there. The common slice at \(u_1\) lies at \(\tau>-\frac1{10}\), because by \eqref{sup:jto-W} the left clock is behind \(u\) by less than \((1-k)\pi<0.017\). So it is later than the end of the stock.
+
+The total energy is conserved from \(\Sigma\) on. It is \(H_{\rm NS}\), plus the energy of the phase, at most \(\frac{0.03}{4\pi}N<\frac N{400}\), plus a native part that is bounded independently of \(N\) and is therefore less than \(\frac N{200}\) for \(N\) large. So
+\[
+ H\le H_{\rm NS}+\frac{3N}{400}\le-\frac N{24}+\frac{3N}{400}=-\frac{41}{1200}N<-\frac N{32}.
+\]
+From \(u_1\) on the native stress is conserved with \(\mathsf E>|\mathsf P|\). Proposition~\ref{sup:jto-clocks} gives the clocks and the auxiliary fields for all times.
+
+Let \(\Phi^{\rm f}=\Phi-\delta\Phi\) with \(\delta\Phi\) of Lemma~\ref{sup:jto-diff}. It solves \eqref{sup:jto-eq} with the same auxiliary fields, the same clocks and leading coefficients, the same native charges, and the native stress \(T^{\rm f}\). The identity \eqref{sup:jto-Hid} contains the native stress only through a charge. So it holds with the same \(H\), and Proposition~\ref{sup:jto-floor} applies to \(\Phi^{\rm f}\): in every system of coordinates \(\widetilde T_{\tau\tau}=T^{\rm f}(\partial_\tau,\partial_\tau)\ge0\) by Lemma~\ref{sup:jto-wec}, and \(G_s+a>0\). Therefore
+\[
+ \Phi>\kappa\Bigl(\frac\beta{10}-\frac{\mathsf M_\delta}2-B_{\rm vac}\Bigr)>0\qquad\text{if }N>240\pi\Bigl(\frac{\mathsf M_\delta}2+B_{\rm vac}\Bigr)
+\]
+at all points later than the common slice at \(u_1\). The points before it are covered by Proposition~\ref{sup:jto-prefix}. The constants \(\mathsf M_\delta\) and \(B_{\rm vac}\) depend on \(\Lambda\), not on \(N\). The formal continuation theorem in Table~\ref{tab:jto-lean} makes these choices in this order.
+\end{proof}
+
+\subsection{The cut \texorpdfstring{\(\tau_{\rm JT}=69/50\)}{69/50}}\label{sup:jto-cut}
+
+Take the empty word, and the input in which \(D\) and \(\mathrm{Ref}\) are in a Bell state. The systems \(F\) and \(E_F\) are in the given formation state.
+
+\begin{lemma}\label{sup:jto-where}
+On the slice \(\tau=\frac{69}{50}\) the outgoing pulse of \(D\) lies at \(0.106<\sigma<0.144\), with \(p<\frac{457}{300}<\frac\pi2\). \(D\) is in its cell at the collector, within \(|\sigma-\frac1{20}|<\frac1{200}\), and no late tick has taken place.
+\end{lemma}
+\begin{proof}
+On this slice the ray with label \(q\) is at \(\sigma=\frac{69}{50}-m(q)\). For \(q-p_H\in[5M,5.1M]\) \(m(q)=\frac\pi2-2\arctan\mathsf b\) with \(\mathsf b\in[\frac3{20},\frac16]\). This gives \(0.1069<\sigma<0.1396\), and the bounds of the lemma leave room for the smoothing of the pulse. The reception and the exchange with the cell are finished at \(\tau=\frac{34}{25}\), and the first late tick is at \(\tau>1.47\), by Section~\ref{sup:jto-rec}. The aperture of the receiver is taken narrower than \(\frac1{200}\).
+\end{proof}
+The pulse has passed the point \(\sigma=\frac3{50}\) and has not reached the right end. Let \(\mathfrak M\) be the algebra \(\iota(M_2)\) of the qubit in the cell of \(D\), on its own two modes. Let \(\mathfrak R\) be the von Neumann algebra generated by all bounded functions of the smeared scalar fields and by the smeared Dirac fields, native and auxiliary, on the part \(\sigma>\frac3{50}\) of the slice. It is the specified outgoing algebra. It contains the complete outgoing pulse, with the operators \(x_j+Q_{j2}\) and \(p_j-Q_{j1}\) of Lemma~\ref{sup:jto-pass}, and everything that has been emitted to the right. It may be enlarged by all other systems that commute with \(\mathfrak M\) and \(\mathrm{Ref}\).
+
+\begin{proposition}[Actual-state residual outgoing-field information]\label{sup:jto-resinfo}
+At the same cut \(\tau_{\rm JT}=\frac{69}{50}\), let \(x_{3,{\rm out}}=x_3+Q_{32}\in\mathfrak R\) be the outgoing quadrature of the first diary rail (Lemma~\ref{sup:jto-pass}), let \(B_*\) be the finite variance ceiling on \(Q_{32}\) fixed at the initial choice of \(\lambda\), set \(t_*^2:=\min\bigl(1,\,(2\max(1,B_*))^{-1}\bigr)\), and define the bounded Weyl effect \(E_{\rm out}:=\frac12\bigl(I-\cos(t_*x_{3,{\rm out}})\bigr)\in\mathfrak R\). Then:
+\begin{enumerate}[label=(\alph*)]
+\item in the ideal warm-pointer reference state, the characteristic function satisfies \(\operatorname{Re}\chi(t_*)\ge\frac34\), so the expectation gap between the two computational basis states \(|0\rangle_D,|1\rangle_D\) obeys \(d_{\rm ref}\ge d_*:=\frac3{16}t_*^2e^{-t_*^2/4}>0\);
+\item in the actual coupled state \(\omega\) (where Comparison~1--2 keeps the full-state pretrace discrepancy \(\varepsilon_{\rm full}\le\frac5{11}m_*\le\frac5{352}d_*\) by Proposition~\ref{sup:jto-real}), the actual outgoing expectation gap obeys \(d_{\rm act}\ge d_{\rm ref}-2\varepsilon_{\rm full}\ge\frac{15}{16}d_*>\frac78d_*\);
+\item consequently, the explicit measure-and-prepare decoder \(C_{\rm res}:M_2\to\mathfrak R\) triggered by \(E_{\rm out}\) attains actual Bell overlap
+\[
+ F_{\rm Bell,act}(C_{\rm res})\ge\frac14+\frac{15}{64}d_*,
+\]
+strictly exceeding the unconditioned native prefix ceiling \(\frac14+m_*\le\frac14+\frac1{32}d_*\) prior to the release of \(D\).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Because \(Q_{32}\) is independent of the diary rail \(x_3\) with \(\langle Q_{32}^2\rangle\le B_*\), the choice \(t_*^2\le(2\max(1,B_*))^{-1}\) gives \(\operatorname{Re}\chi(t_*)=\operatorname{Re}\langle e^{it_*Q_{32}}\rangle\ge1-\frac12t_*^2B_*\ge\frac34\). For the harmonic oscillator vacuum \(|0\rangle\) vs.\ first excited state \(|1\rangle\) of rail \(3\), \(\langle0|\cos(t_*x_3)|0\rangle-\langle1|\cos(t_*x_3)|1\rangle=\frac12t_*^2e^{-t_*^2/4}\), so multiplying by \(\frac12\operatorname{Re}\chi(t_*)\) yields \(d_{\rm ref}\ge\frac3{16}t_*^2e^{-t_*^2/4}=d_*>0\). Since \(0\le E_{\rm out}\le I\) lies in \(\mathfrak R\) and Comparison~1--2 retains the entire outgoing field with pretrace distance \(\varepsilon_{\rm full}\le\frac5{11}m_*\le\frac5{352}d_*\), we have \(d_{\rm act}\ge d_*-2\varepsilon_{\rm full}\ge\frac{15}{16}d_*\). Feeding the binary outcome of \(E_{\rm out}\) into the standard measure-and-prepare qubit decoder into \(\mathfrak R\) raises the Bell overlap with \(\mathrm{Ref}\) by \(\frac14d_{\rm act}\) above the random baseline \(\frac14\), yielding \(F_{\rm Bell,act}(C_{\rm res})\ge\frac14+\frac{15}{64}d_*>\frac14+\frac1{32}d_*\ge\frac14+m_*\).
+\end{proof}
+
+\begin{proposition}\label{sup:jto-partii}
+Part (ii) of Proposition~\ref{P-prop:realizations} holds for the model of this section.
+\end{proposition}
+\begin{proof}
+The global solution, permanent shutdown, and positive dilaton are Theorem~\ref{sup:jto-global}; the \(\mathrm{AdS}_2\) null-ray early record deadline \(z_{\rm done}<0.21M\) is established in Section~\ref{sup:jto-prog}. Let \(\omega\) be the state at the cut \(\tau_{\rm JT}=\frac{69}{50}\).
+
+\emph{The protocol.} For every admitted word \(c\in\mathcal C_{\rm all}\) and arbitrary input with references, the ideal one-pass even-CAR programme reproduces Lean's instrument table up to the warm-pointer noise \(\lambda\sqrt{8R_W}\le p_*\) of Lemma~\ref{sup:jto-noise}. By Proposition~\ref{sup:jto-real} (combining Rows \(0\)--\(8\) and Row~\(9\) of the \(10\)-row schedule), the actual physical record table at the completed-operation cuts differs from Lean's ideal table in half trace distance by at most \(e_m\le\frac5{11}m_*+p_*<\frac1{64000}\) uniformly over all words and inputs.
+
+\emph{The held memory and commuting radiation decoders.} In the ideal one-pass programme, Lemma~\ref{sup:jto-noise} bounds the half trace distance of the four memories and \(\mathrm{Ref}\) from the Bell state by \(p_*\), and the completed occupied-cell even-CAR exchange with fallback is a trace-preserving channel acting as the identity on the one-excitation sector. Adding the full-state error \(\varepsilon_{\rm full}\le\frac5{11}m_*\) of Proposition~\ref{sup:jto-real} gives Bell overlap \(F(\mathfrak M,\mathrm{Ref})\ge1-e_m\ge\frac{63999}{64000}\) without postselection. Because \(\mathfrak M=\iota(M_2)\) consists of even CAR polynomials supported strictly inside \(\sigma<\frac3{50}\), it commutes identically with all scalar fields and all native and auxiliary Dirac fields in \(\sigma>\frac3{50}\), hence \([\mathfrak M,\mathfrak R]=0\) while \(\mathrm{Ref}\) commutes with both. Applying the held-memory monogamy ceiling (Table~\ref{tab:jto-lean}) to any normal unital completely positive decoder \(\mathcal D:M_2\to\mathfrak R\) gives
+\[
+ F(\mathfrak M,\mathrm{Ref})\ge\frac{63999}{64000},\qquad F(\mathcal D,\mathrm{Ref})\le\frac12+e_m\le\frac{32001}{64000},
+\]
+while Proposition~\ref{sup:jto-resinfo} certifies the simultaneous strictly positive residual outgoing-field information \(F_{\rm Bell,act}(C_{\rm res})\ge\frac14+\frac{15}{64}d_*\) in the same actual state \(\omega\).
+\end{proof}
+
+\subsection{Part (ii): correspondence with Lean}\label{sup:jto-lean}
+
+\Needspace{10\baselineskip}
+The files are in \lean{Closure/Smoothness/}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.38\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}@{}}
+\caption{Correspondence with Lean for Proposition~\ref{P-prop:realizations}(ii) (Section~\ref{sup:jto}).}\label{tab:jto-lean}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{realization2\_jt\_held\_memory\_\allowbreak monogamy\_ceiling} in \lean{ThreePhysicalRealizations.lean}; \lean{JTStripDecoder} & Proposition~\ref{sup:jto-partii}: actual cut state \(\omega\) at \(\tau_{\rm JT}=\frac{69}{50}\), commuting even-CAR memory \(\mathfrak M=\iota(M_2)\) and outgoing algebra \(\mathfrak R\), normal decoder \(\mathcal D\), and error split \(e_m\le\frac5{11}m_*+p_*<\frac1{64000}\). \\
+\lean{realization2\_jt\_strip\_green\_and\_\allowbreak dilaton\_positivity}, \lean{realization2\_jt\_\allowbreak permanent\_shutdown\_guard}, \lean{realization2\_\allowbreak jt\_strip\_chronology\_and\_monogamy} in \lean{PhysicalRealizationGeometry.lean} & Global strip Green function and dilaton positivity, free-wave d'Alembert retirement guard, collector/cut chronology at \(\tau_{\rm JT}=\frac{69}{50}\), and monogamy return. \\
+\lean{JTArrival}, \lean{JTLateSlots} & Lemmas~\ref{sup:jto-meet}, \ref{sup:jto-board}, and \ref{sup:jto-where}: collector arrival window, boarding before \(p_H+14.1M\), and late release calendar at \(v-p_H\in[248M,288M]\). \\
+\lean{JTOnePass}, \lean{JTWarmCut} (\lean{Passage}) & Lemmas~\ref{sup:jto-pass}, \ref{sup:jto-noise}, and Proposition~\ref{sup:jto-resinfo}: one-pass receiver algebra, warm-oscillator eighth-moment displacement bound, and outgoing residual-field effect \(E_{\rm out}\). \\
+\lean{JTEvenCell}, \lean{JTGaugeChart}, \lean{JTInstrument} (\lean{restore}), \lean{JTFullHistory} (\lean{every}), \lean{JTProtocol} (\lean{six}); \lean{realization2\_jw\_even\_\allowbreak parity\_qubit} & Section~\ref{sup:jto-car} and Section~\ref{sup:jto-prog}: Jordan--Wigner even-CAR embedding \(\iota\), arbitrary mixed gauge, and exact chronological restoration for every admitted word. \\
+\lean{HeldNormal}, \lean{OccupiedNativeInlet}, \lean{HeldExchange}, \lean{HeldBank}, \lean{HeldOccupation} & Completed occupied-cell exchange with complementary fallback on occupation \(\neq 1\) and normal-state exhaustion before release. \\
+\lean{PeriodMatchedSelector}, \lean{StoppedSelector}, \lean{CoherentSelectorWord} & Setting-independent predeployed controller bank (\(\le17|\mathcal C_{\rm all}|B_{\max}\)) and degenerate equal-charge/equal-mass classical programme cells read by fixed local selector matrices (Section~\ref{sup:jto-prog}). \\
+\lean{JTTracking} (\lean{moves}) & Lemma~\ref{sup:jto-track}: rank-\(2d\) local Dirac tracking operator \(\mathsf K\) and fixed tables \(\mathsf Y,\mathsf M\). \\
+\lean{JTCoherentLoad}, \lean{JTLoaderDrive}, \lean{JTPrices} (\lean{loader}, \lean{pump}) & Lemmas~\ref{sup:jto-stock}, \ref{sup:jto-load} (with \(\Omega(r)^{-1}=\cos r\) cancellation), and \ref{sup:jto-pump} (smooth-band coherent pumps and quiet squares). \\
+\lean{JTSchedule} (\lean{FinitePlan}, \lean{Trial}), \lean{JTFixedMember} (\lean{one\_choice}), \lean{JTJointSource} (\lean{arbitrary}) & Proposition~\ref{sup:jto-real}: literal \(10\)-row prefix-dependent schedule with coordinatewise majorants, separating Comparisons 1--2 (\(\frac5{11}m_*\)) from Comparison 3 (\(p_*\)). \\
+\lean{JTRetirement} (\lean{shutdown}, \lean{jtClockWave}, \lean{jtRodWave}) & Proposition~\ref{sup:jto-ex}: shifted rod coordinate \(x_{\rm shift}=\sigma+\frac\pi2\in[0,\pi]\), permanent coupling shutdown \eqref{sup:jto-grad}, and free continuation. \\
+\lean{JTFloorReturn} (\lean{apply\_source}, \lean{estimate}, \lean{ham}, \lean{bound}, \lean{native}, \lean{continuation}), \lean{JTFloorGreen} (\lean{integral}, \lean{exact\_green}), \lean{JTFloorWire} (\lean{normalized}), \lean{JTFloorUniform} (\lean{uniform}), \lean{JTFloorClock} (\lean{Reference.action}, \lean{euler}, \lean{reserve}), \lean{JTFloorAngle}, \lean{JTFloorCoefficient}, \lean{JTFloorPolynomial}, \lean{JTFloorPrimitive}, \lean{JTFloorSides} & Section~\ref{sup:jto-dev} (\eqref{sup:jto-ref}), Proposition~\ref{sup:jto-ex}, Proposition~\ref{sup:jto-floor}, Proposition~\ref{sup:jto-wardprop}, and Theorem~\ref{sup:jto-global}: bare hyperbolic reserve, pre-elimination native terms \(W,E\) kept separate, combined Green integrals, polynomial/primitive/angle bounds, quantum CAR Ward conservation, and global positive dilaton floor \(\Phi>0\). \\
+\lean{JTCommonCutAudit}, \lean{JTDilatonAudit} & Rejecting \lean{\#print axioms} audits covering all concrete JT protocol, loading, retirement, and dilaton-floor theorems above. \\
+\bottomrule
+\end{longtable}
+\end{center}

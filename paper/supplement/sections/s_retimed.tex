@@ -1,0 +1,588 @@
+\section{The retimed history}\label{sup:ret}
+
+This section proves the continuum steps of Proposition~\ref{P-prop:retimed} on one four-stage globally hyperbolic spacetime~\(g_{\rm ret}\).
+Section~\ref{sup:ret-geo} constructs the geometry, loaded Planck pulse, and general late calendar; Sections~\ref{sup:ret-writer}--\ref{sup:ret-prog} build the pre-centre writer, moving-patch receiver, and late \(\phi_4\) marks; Section~\ref{sup:ret-stress} closes the eight-piece renormalized stress and weak Ward equations; and Sections~\ref{sup:ret-out}--\ref{sup:ret-assembly} identify the outgoing algebra, record the partial-pulse locality scope, and assemble Proposition~\ref{P-prop:retimed}.
+
+Lengths are in units of the macroscopic mass scale~\(M\) unless physical units (with Planck length~\(\ell_{\rm P}\) and \(\mathsf M:=M/\ell_{\rm P}\), \(\theta:=\kappa\hbar/M^2=8\pi\mathsf M^{-2}\)) are indicated explicitly.
+Throughout this section, \(U_{\rm rad}\) denotes the static monopole radial curvature-potential of the background core, \(V_{\rm comp}:=-\chi_{\rm comp}\,\mathsf M^{-2}A^{-2}U_{\rm rad}\) is the smooth compensating monopole potential on species~\(\phi_2,\phi_3\), \(H_{\rm an}\) is the algebraic trace-anomaly tensor of the conformal Planck pulse, \(Q_{\rm byp}\) and \(K_{\rm fin}\) denote the post-bypass covariance and finite-rank station update operator, \(P_{\rm bun}=D^\mu D_\mu-\frac16 R I-M(x)\) is the common-principal plate operator, and \(p_{\rm log}\ge 0\) denotes a fixed finite logarithmic exponent in \(L^{p_{\rm log}}\) (with \(L:=1+|\log\mathsf M|\)).
+Local letters are reset across subsections where clear from context: \(L\) denotes \(1+|\log\mathsf M|\) in Sections~\ref{sup:ret-geo} and~\ref{sup:ret-stress} (distinct from the shaping ratio \(f_j'/f_j\) in Section~\ref{sup:ret-writer}, the propagators \(L_0^C,L_1^C\), the support sets \(L_F,L_D\), the pad width \(L_*\), and the symplectic operator \(L_a\) in Section~\ref{sup:ret-out}); likewise \(J\) denotes luminosity in Section~\ref{sup:ret-geo}, \(\mathsf J(z)\) the smeared field in Section~\ref{sup:ret-split}, and \(J_k[\eta]\) the weak label force in Section~\ref{sup:ret-stress}.
+
+\paragraph{Species assignment.}
+Throughout this section we use the four conformally coupled massless scalar species assignment:
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+\item \emph{Species~\(1\) (\(\phi_1\)):} early \(A/B\) acquisition, warm ancilla~\(E_{\rm w}\), and early reset (uncompensated, \(V_{\rm comp}^{(1)}\equiv 0\));
+\item \emph{Species~\(2,3\) (\(\phi_2,\phi_3\)):} the two arriving and replayed rails of~\(F\) and~\(D\) (rail~\(0\) on \(\phi_2\), rail~\(1\) on \(\phi_3\)), each carrying the smooth-compensated monopole operator \(P_V=\Box_g-\frac16 R_g-V_{\rm comp}\) with cubic-edge \(H^3\oplus H^2\) radial fronts;
+\item \emph{Species~\(4\) (\(\phi_4\)):} classical diagnostic mean field~\(\Phi(X)\), early \(B\)/flag relays, and all late \(s_0\ge 830\) twelve-bundle collector marks (uncompensated, \(V_{\rm comp}^{(4)}\equiv 0\)).
+\end{itemize}
+
+\subsection{Four-stage geometry, loaded curvature event, loss shield, and general calendar}\label{sup:ret-geo}
+
+We construct one globally hyperbolic smooth 4D Lorentzian metric~\(g_{\rm ret}\) passing sequentially through four stages (Figure~\ref{fig:sup-retimed}): Stage~I installs a static slow-tail past seed supporting exterior Ricci positivity; Stage~II sends in a wide subcritical formation pulse and builds a static exterior receiver annulus across the entire retimed calendar; Stage~III loads a compact core contraction and conformal Planck-scale curvature pulse inside the quiet pre-\(D\) gap so its bypass ray clears the arriving \(F/D\) windows; and Stage~IV installs a loss shield and late retiring exterior driving the Bondi mass to zero.
+The tail exponents \(0<\sigma<a<k<\frac1{16}\) control respectively the late Bondi-mass decay rate, the saturation growth radius, and the static stock tail, while \(p=\frac74\) fixes the \(r^p\) characteristic decay hierarchy.
+
+\paragraph{Stages I--IV metric and strict parameter order.}
+Fix finite non-dilation boundary, derivative, and kernel graph orders \((B_{\rm gr},D_{\rm gr},K_{\rm gr})\in\mathbb R^3\) for the driven spatial-end transfer, and fix tail exponents \(0<\sigma<a<k=\beta/2<\frac{1}{16}\) with \(\alpha:=1-2k\in(\frac78,1)\), compatible with the joint exponent window
+\begin{equation}\label{sup:ret-expwin}
+ \eta_{\rm e}:=\frac{1}{16(1+|D_{\rm gr}|)},
+ \quad
+ \gamma_{\rm e}:=\frac{\eta_{\rm e}}{32+|B_{\rm gr}|+|K_{\rm gr}|},
+ \quad
+ \delta_{\rm e}:=\gamma_{\rm e},
+ \quad
+ \sigma:=\frac{a\gamma_{\rm e}}{2},
+ \quad
+ \zeta:=\frac{3\gamma_{\rm e}}{4},
+ \quad
+ p:=\frac{7}{4}
+\end{equation}
+(where \(k\le\min(\frac{1}{16},\frac{1}{20 N_{\max}})\) for the frozen finite derivative depth \(N_{\max}\) of the driven spatial-end transfer; Table~\ref{tab:ret-lean}).
+\begin{enumerate}[label=\emph{Stage~\Roman*.}, itemsep=2pt]
+\item \emph{Static slow-tail past seed (\(v\le v_0\)).}
+Choose a smooth nonincreasing cutoff \(\theta(r)\in[0,1]\) equal to~\(1\) on \(r\le 2\) and~\(0\) on \(r\ge 4\) with \(-\theta'(r)\le 3\) (so \(2r+\theta'(r)\ge 1\) on \([2,4]\)).
+With small \(\mu,\zeta_{\rm s}>0\) obeying \((2+k)\zeta_{\rm s}<\frac14 k(k+3)\) and \(\frac{4\zeta_{\rm s}}{a_{\rm c}}+\frac{1}{16}<\frac14\) (for instance \(\zeta_{\rm s}=\frac{1}{256}\)), set
+\[\begin{aligned}
+ w_{\rm s}(r)&:=\mu\bigl(r^2+\theta(r)\bigr)^{-(3+k)/2},
+ &\qquad \bar m(r)&:=\int_0^r x^2 w_{\rm s}(x)\,dx,\\
+ f_{\rm s}(r)&:=\zeta_{\rm s}r w_{\rm s}(r),
+ &\qquad B_{\rm s}(r)&:=\exp\!\Bigl(-\int_r^\infty f_{\rm s}(x)\,dx\Bigr),
+\end{aligned}\]
+\(C_{\rm s}(r):=1-2\bar m(r)/r\), and \(g_{\rm past}=M^2(-B_{\rm s}^2 C_{\rm s}\,dv^2+2B_{\rm s}\,dv\,dr+r^2 d\omega^2)\).
+Both \(\bar m(r)\) and \(f_{\rm s}(r)\) are smooth odd functions of~\(r\) at \(r=0\), giving a smooth weak static centre.
+On the globally spacelike bent Cauchy surface \(\mathcal G\) (matching a static slice inside crossover radius \(s\le\frac12 s_{\rm cross}\) and the Weyl graph \(v=v_*+\varepsilon_0 s^\alpha\) on \(s\ge 2s_{\rm cross}\) where \(v_*\) is the mean pulse date and \(g=\Omega^2 g_{\rm s}\)), prepare \(\phi_1,\phi_4\) in the uncompensated static ground state and \(\phi_2,\phi_3\) in the explicit compensated static quasifree Hadamard ground state~\(W_{\rm s}\) (constructed via the Dirichlet/Friedrichs operator \(L_0=-\partial_X^2\), \(L_\ell=-\partial_X^2+\ell(\ell+1)A_{\rm s}^2/r_{\rm s}^2\ge L_0\) with infrared bound \(\|\Omega^{-1/2}p\|_{\mathcal H}^2\le(1+R_0^3/(3\pi))\|p\|_{\mathcal H}^2\) and Sahlmann--Verch passivity~\cite{sahlmann2000passivity}).
+
+\item \emph{Wide subcritical formation, radial splice, Jordan diagnostic shoulder, and static receiver annulus (\(v_0\le v\le v_{\rm last}\)).}
+
+\emph{Mass profile and subcriticality.} Form the constructive uniform-ball mixture cap \(Q_\sigma(r):=\int \min((r/R)^3,1)\,\rho_{\rm c}(R)\,dR\) averaged over a smooth probability density \(\rho_{\rm c}\) supported in \([a_0-\epsilon_{\rm c},a_0+\epsilon_{\rm c}]\) (\(a_0=\frac{16}{7}\), \(\epsilon_{\rm c}\le\frac{1}{4096}\), \(a_{\rm c}:=a_0+\epsilon_{\rm c}\in(2.27,2.30)\)), which is smooth odd \(O(r^3)\) at \(r=0\), equals~\(1\) on \(r\ge a_{\rm c}\), and satisfies both \(\sup_{r>0}2|Q_\sigma-Q_\circ|/r<10^{-3}\) (with \(Q_\circ(r):=\min((r/a_0)^3,1)\) the unsmoothed uniform-ball cap and \(C_\circ:=1-2Q_\circ/r\)) and \((Q_\sigma'(r)/r^2)'\le 0\) identically.
+With incoming pulse \(H(v)\ge 0\) supported in \([S,S+\tfrac14)\) (\(\int H=1\), \(M_0(v):=\int_{-\infty}^v H\), total seed stock \(M_{\rm s}:=\bar m(\infty)\)), stock bump \(h(v)\) supported in an \(O(\eta)\) pad around \(v_H=S+8\), \(b_{\rm st}(v):=\frac{4\zeta_{\rm s}}{a_{\rm c}}H(v)+\frac{1}{16}h(v)\), and \(\lambda_{\rm s}(v):=1-\int_{v_0}^v b_{\rm st}\in(\frac34,1]\), set \(m_i(v,r):=\lambda_{\rm s}(v)\bar m(r)+[M_0(v)+(1-\lambda_{\rm s}(v))M_{\rm s}]Q_\sigma(r)\) and \(f_i:=f_{\rm s}\), so \(C=1-2m_i/r>0.123\) everywhere (no Einstein apparent horizon).
+
+\emph{Centre repair, radial splice, and Jordan shoulder.} Apply the regular-centre even-jet repair \(\chi_{\rm cen}(r/\varepsilon_0)\) in the regular polar clock \((t,r)\) of Section~\ref{sup:form-splice}, splice radially on \([R_{\rm sp},\Lambda R_{\rm sp}]\) (\(R_{\rm sp}>80\), \(\log\Lambda\ge 16 C_{\rm sp}/k\) for the fixed splice curvature constant \(C_{\rm sp}\)) to the outer advanced metric \((m_o,f_o)\) with normalized advanced time \(V'(v)=\Gamma(v)\in[0.999,1.001]\), and attach the compact Jordan diagnostic factor \(g_{\rm J}=F_{\rm diag}^{-1}g_{\rm E}\) on \(r\in(2.32,3.8)\), \(v\approx v_H=S+8\).
+
+\emph{Two static inner profiles.} This yields the quiet pre-\(D\) profile \((m_{\rm q}^{\rm old},B_{\rm q}^{\rm old},C_{\rm q}^{\rm old})\) on \(v\in[S+0.30,S+0.95]\) (\(\lambda_{\rm q}=1-\frac{4\zeta_{\rm s}}{a_{\rm c}}\)), and the post-\(h(v)\) settled receiver profile \((m_{\rm rec},B_{\rm rec},C_{\rm rec})\) on \(v>v_H+C\eta\) (\(\lambda_{\rm rec}=\lambda_{\rm q}-\frac{1}{16}>\frac34\)).
+
+\item \emph{Loaded core contraction, hold, conformal Planck curvature pulse, and symmetric release inside the quiet pre-\(D\) gap.}
+
+\emph{Parameter hierarchy.} Freeze microscopic parameters strictly before choosing~\(\mathsf M\): fixed lapse ratio \(\zeta>0\), slow rate \(\nu\in(0,\zeta/C_1]\), fixed Planck-radius multiplier \(L_f\gg 1\) (\(a_f:=L_f\ell_{\rm P}\)), fixed core density parameter \(\alpha_{\rm core}\) with \(L_f^{-4}\ll\alpha_{\rm core}\ll(C_{\rm res}L_f^2)^{-1}\) (for the fixed core-resonance constant \(C_{\rm res}>0\)), \(\rho:=C_{\rm res}\alpha_{\rm core}\), \(q_*:=\rho a_f^3/\ell_{\rm P}^2\), \(s_*:=q_*/a_f=\rho L_f^2\ll 1\), and sub-Planck width \(\delta<c_1\zeta\rho\).
+Choosing \(\mathsf M\gg 1\) last sets \(L:=1+|\log\mathsf M|\), \(B:=c_B(q_* M^2)^{1/3}\), and \(h:=M/B\asymp(M/q_*)^{1/3}\).
+
+\emph{Core contraction, Planck pulse, and symmetric release.} Inside the regular-centre Stage~III cylinder \(\mathcal C_{\rm III}:=\{T_{\rm reg}\in[S+0.33,S+0.92],\,|\mathbf r|\le c_{\rm cut}M\}\Subset\mathcal U_{\rm III}\) (placed at \(t_{\rm q}=V(S+0.45)M\), strictly after \(H(v)\) and strictly disjoint from the F/D tubes), load the profile \(d_a(r):=\frac{q_*}{a^3\mathcal Z(a)}(1+r^2/a^2)^{-7/4}\chi(r/B)\) on \((m_{\rm q}^{\rm old},B_{\rm q}^{\rm old})\), contract \(a(T)\) from \(B\) to \(a_f\) at rate \(|w^{(j)}|\le C_j(\nu/B)^j\), and hold at \(a_f\).
+Then apply the compact conformal pulse \(g=F^{-2}\bar g\) with
+\[
+ F = 1 + \lambda u_*(T/\ell_{\rm P}) f_\delta(r) \qquad \bigl(\lambda\in[\tfrac{1}{12},\tfrac14]\bigr),
+\]
+attaining \(\ell_{\rm P}^2 R_4[g](T_*,r_*)=1\) at \(r_*=\frac14\ell_{\rm P}\) with zero \(\delta^{-k}\) anomaly blowup under the fixed conformal-anomaly counterterm coefficient \(c_I=+\frac{1}{17280\pi^2}\); writing \(h_r:=F\bar C\lambda u_*\varphi((r-r_*)/\delta)\) for the \(O(1)\) radial Hessian profile of \(F\) and \(H_{\rm an}\) for the algebraic trace-anomaly tensor, this pulse obeys the exact rank-one nullity
+\[
+ H_{\rm an}\bigl[h_r g + 2h_r e^r\otimes e^r\bigr] = 0 .
+\]
+Symmetrically expanding \(a(T):a_f\uparrow B\) returns to the cut \(\Sigma_{\rm ret}\) at \(S+\frac{17}{40}<T_{\rm ret}<S+\frac{19}{40}\), where \(g_{\rm ret}\equiv g_{\rm Stage\,II}\) to all orders, with total duration \(\Delta T_{\rm core}=O((B/\nu)(1+\log(B/a_f)))=O(M^{2/3}L)=o(M)\) clearing the pre-\(D\) gap with \(O(M)\) margin.
+
+\emph{Compensating cutoff.} Define the smooth even-in-\(\mathbf r\) cutoff \(\chi_{\rm comp}(T_{\rm reg},\mathbf r):=(1-\eta_{\rm III}(T_{\rm reg},|\mathbf r|^2))\chi_{\rm end}(u_{\rm reg})\) (with \(\eta_{\rm III}\equiv 1\) on \(\mathcal C_{\rm III}\) supported in \(\mathcal U_{\rm III}\), and \(\chi_{\rm end}(u_{\rm reg})=1\) for \(u_{\rm reg}\le u_h-2\), \(0\) for \(u_{\rm reg}\ge u_h-1\)) and set \(V_{\rm comp}:=-\chi_{\rm comp}\,\mathsf M^{-2}A^{-2}U_{\rm rad}\).
+Then \(V_{\rm comp}\equiv 0\) identically on all of \(\mathcal C_{\rm III}\) (giving exact global conformal intertwining \(W_g=(F\otimes F)W_{\bar g}\) across the Planck pulse and zero pulse radiation waste) and on the entire late Stage~IV retirement region, while keeping \(\chi_{\rm comp}\equiv 1\) on~\(\mathcal G\) and on the entire F/D arrival and receiver calendar.
+
+\item \emph{Loss shield, positive-rate retarded exterior, shield release, and late zero-Bondi-mass retirement.}
+
+\emph{General late calendar.} With the raw arrival plate date \(T_-=65.84\) and maximum single-stage material-gate and classical-copy durations \(D_{\rm mat},D_{\rm copy}>0\), define the general retimed late calendar with start date \(s_0=s_{\rm col}\ge 830\) and positive stage length
+\begin{equation}\label{sup:ret-cal}
+ d > \frac{4(D_{\rm mat}+D_{\rm copy})}{0.96} ,
+ \qquad
+ I_j^{\rm serv} := \bigl(s_0 + 16(j-3)d,\; s_0 + 16(j-2)d\bigr)
+ \quad (j\in\{3,4,5,6\}) ,
+\end{equation}
+giving total late-programme duration \(64d\) across the four 16-stage service intervals (end date \(T_{\rm prog}:=T_-+s_0+64d\), replacing any fixed special-case horizon).
+Set the single consistent advanced-clock upper guard \(v_{\rm last}:=V^{-1}(T_{\rm prog}+67)+10\) strictly above every finite receiver, replay, mark, and passive-edge date.
+
+\emph{Loss shield.} Choose the loss-shield radius \(R_{\rm sh}>\max(2\Lambda R_{\rm sp},200)\) (independent of~\(\mathsf M\)) so that
+\begin{equation}\label{sup:ret-shield}
+ v_{\rm last}+2 < v_* + 2 R_{\rm sh}^\alpha ,
+ \qquad
+ \inf_{r\ge R_{\rm sh}}\frac{V^{-1}(u_-+2x_+(r))-v_*}{r^\alpha} > 3 ,
+\end{equation}
+with smooth radial shield cutoff \(\zeta_{\rm out}(r)\) (\(0\) on \(r\le R_{\rm sh}\), \(1\) on \(r\ge 2R_{\rm sh}\)), tube radius \(b>4R_{\rm sh}\), and exterior scaling coordinate \(y:=(v-v_*)/r^\alpha\) (as in Section~\ref{sup:geo-metric}).
+For \(u\le u_0\) on \(y\ge 2, r\ge R_{\rm sh}\), set \(B=B_+(r)\) and \(m=(1-\zeta_{\rm out}\chi_{{\rm ret},y}(y)\delta(u))m_+(r)\) with \(\delta'(u)>0\) and \(\delta(u)=\epsilon/(-u)\) for \(u\le -U_0\).
+
+\emph{Retiring exterior gluing.} Let \(\mathfrak s(x)=x+(1-x)\theta_{\rm s}(2x-1)\) be the smooth late saturation function of Section~\ref{sup:geo-metric}. For \(u\ge u_h\) (where \(u_h>\sup_{\rm rec}(t-X(r))+2\) sits strictly after all protected calendar operations and passive falling edges), glue smoothly across \(r=b\) via the regular-centre chart
+\begin{equation}\label{sup:ret-stage4}
+\begin{aligned}
+ g &= M^2\Bigl[-B^2 C\bigl(dt+D\,dr\bigr)^2+C^{-1}dr^2+r^2 d\omega^2\Bigr],
+ \quad u_{\rm reg}:=t-X(r),\\
+ D &:=\zeta_{\rm cen}(r)\Bigl(\frac{1}{BC}-\frac{1}{B_{\rm set}C_{\rm set}}\Bigr),\\
+ m(u,r) &= \begin{cases}
+  \bigl[1-b_{\rm rel}(u,r)(1-\lambda(u))\bigr]\mathfrak s(q(u))\,m_{\rm set}(r), & r\le b,\\
+  \lambda(u)\Bigl[\mathfrak s(q(u))m_+(b)+\int_b^r \mathfrak s\bigl(q(u)A(s)\bigr)m_+'(s)\,ds\Bigr], & r\ge b,
+ \end{cases}
+\end{aligned}
+\end{equation}
+with \(B(u,r)=B(u,b)\exp(-\mathfrak s(q(u))\int_r^b f_{\rm set}(s)\,ds)=B_0(t)\exp(+\mathfrak s(q(u))\int_0^r f_{\rm set}(s)\,ds)\) on \(r\le b\) and \(B(u,r)=\exp(-\int_r^\infty \mathfrak s(q(u)A(s))f_+(s)\,ds)\) on \(r\ge b\), where \(b_{\rm rel}(u,r)=\zeta_{\rm out}(r)+(1-\zeta_{\rm out}(r))\vartheta(u)\) switches smoothly from \(\zeta_{\rm out}\) to~\(1\) on \([u_h,u_0]\), \(\lambda(u)\) decreases smoothly from~\(1\) with \(-\lambda'>0\) to \(\lambda_*>\frac34\) on \(u\ge u_2\), \(q(u)=(1+\int_0^{(u-u_1)/L_{\rm clk}}\theta_{\rm s})^{-\sigma}\asymp u^{-\sigma}\), and \(A(r)=\exp(a\int_b^r \chi_A(s/b)\,ds/s)\) (\(A\equiv 1\) on \(r\le 2b\)).
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/sup_fig3_retimed_stages.pdf}
+\caption{Schematic of the four-stage retimed metric \(g_{\rm ret}\) (Proposition~\ref{sup:ret-annprop}, not to scale): Stage~I static slow-tail seed and bent cut \(\mathcal G\), Stage~II incoming formation pulse \(H(v)\), static receiver annulus (\(56\le X\le 67\), general calendar \(T_-\le T\le T_-+s_0+64d\)), Stage~III pre-\(D\) cylinder \(\mathcal C_{\rm III}\) with conformal Planck pulse (\(\chi_{\rm comp}\equiv 0\)) and bypass ray \(p_{\rm ret}\) clearing the outgoing \(I_F\) and \(I_D\) windows, and Stage~IV loss shield \(r\ge R_{\rm sh}\) and retiring exterior \(u\ge u_h\) (with \(J=-\partial_u m>0\) on \(r\ge 2R_{\rm sh}\) and \(M_B(u)\to 0\)).}
+\label{fig:sup-retimed}
+\end{figure}
+
+\begin{proposition}[Annulus, bypass optical gap, positive-rate shield, zero Bondi mass, and completeness]\label{sup:ret-annprop}
+On the four-stage metric~\(g_{\rm ret}\):
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item \emph{Static receiver annulus.} On the entire retimed calendar \(T_-\le T\le T_{\rm prog}=T_-+s_0+64d\), \(56\le X\le 67\), the metric is strictly static and agrees identically with
+\begin{equation}\label{sup:ret-ann}
+ M^2\bigl[A(X)^2(-dT^2+dX^2)+\rho(X)^2 d\omega^2\bigr],
+ \qquad 41<\rho<69,\quad 0.96<A<1.001,\quad \rho'>0 .
+\end{equation}
+\item \emph{Fixed optical bypass gap.} In normalized \(M\)-units, the outgoing bypass ray \(p_{\rm ret}=S+0.45+o(1)\) stays separated from the occupied \(F\) and \(D\) arrival windows by
+\[\begin{aligned}
+ \operatorname{dist}(p_{\rm ret},I_F)&>1.35,
+ \qquad
+ \operatorname{dist}(p_{\rm ret},I_D)>0.45\\
+ &(\text{normalized gap }>0.44\text{ at }T_-=65.84) .
+\end{aligned}\]
+\item \emph{Positive-rate overlap and zero limiting Bondi mass.} Across the shield-release and late retiring exterior \(r\ge 2R_{\rm sh}\), \(u\ge u_h\), the mass-loss luminosity satisfies
+\begin{equation}\label{sup:ret-lum}
+ J := -\partial_u m
+ \ge m_+(r_b)\Bigl[(-\lambda')\mathfrak s(q)+\lambda(-q')\mathfrak s'(q)\Bigr] > 0 ,
+\end{equation}
+and the Bondi mass \(M_B(u)=\lim_{r\to\infty}m(u,r)\sim\lambda_* M_* q(u)\to 0\) as \(u\to\infty\) with integrable loss.
+\item \emph{Future causal geodesic completeness.} Every future-directed causal geodesic on~\(g_{\rm ret}\) is defined for all positive affine parameter: along every future causal geodesic \(\dot u\ge 0\), and on the retiring region the local energy \(N e\) obeys \(|d\log(Ne)|\lesssim |q'(u)|\,du\) with \(q'\in L^1\), preventing finite-affine blowup.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+\emph{(i)} For \(T\in[T_-,T_{\rm prog}]\) and \(X\in[56,67]\), we have \(V(v)=T+X\le T_{\rm prog}+67\), so \(v<v_{\rm last}\).
+By~\eqref{sup:ret-shield}, the loss shield and Stage~IV retirement are identically inactive there; because \(v>v_H+C\eta\) and \(r<69<R_{\rm sp}\), the metric is strictly the static profile \((m_{\rm rec},B_{\rm rec},C_{\rm rec})\) in \((T,X,\omega)\) with \(X=x_{\rm rec}(r)\) and \(A(X)=B_{\rm rec}\sqrt{C_{\rm rec}}\).
+From \(0.999\le B_{\rm rec}\le 1.001\) and \(|C_{\rm rec}-C_\circ|\le 0.002\) on \([41,69]\), direct Riemann integration gives \(X_{\rm rec}(41)<56\), \(X_{\rm rec}(69)>67\), \(\rho'(X)=B_{\rm rec}C_{\rm rec}>0\), and \(0.96<A(X)<1.001\) on \([56,67]\).
+
+\emph{(ii)--(iii)} The bypass gap follows from the Stage~III pre-\(D\) placement \(t_{\rm q}=V(S+0.45)M\) against \(I_F\subset[S-2.05,S-1.0]\) and \(I_D=[S+1.0,S+1.1]\) (accounting for the \(O(q_* L)=o(M)\) Stage~III flight-time shift).
+Differentiating~\eqref{sup:ret-stage4} in~\(u\) on \(r\ge 2R_{\rm sh}\) (where \(b_{\rm rel}\equiv 1\) and \(m_+'\ge 0\)) yields~\eqref{sup:ret-lum}, which is strictly positive because \(-\lambda'\ge 0\), \(-q'\ge 0\), and their positive supports overlap across \([u_1,u_2]\).
+Taking \(r\to\infty\) in~\eqref{sup:ret-stage4} gives \(M_B(u)=\lambda(u)m_+(b)\mathfrak s(q(u))+\lambda(u)\int_b^\infty \mathfrak s(q(u)A(s))m_+'(s)\,ds\asymp q(u)\to 0\) as \(u\to\infty\) (since \(m_+'(s)\asymp s^{-1-k}\) and \(q A(s)\asymp q s^a\) with \(a<k\) yields dominated convergence \(O(q(u))\)).
+
+\emph{(iv)} On the compact past-to-shield region, global hyperbolicity and bounded metric coefficients prevent finite-affine escape.
+On the retiring exterior \(u\ge u_h\), \(g(\dot\gamma,\dot\gamma)\le 0\) forces \(\dot u\ge 0\) (and \(t\) increases strictly on \(r\le b\)).
+Using the frozen-shift energy \(e=-g(\partial_t,\dot\gamma)\) inside \(r\le 2b\) and \(e=-g(\partial_u,\dot\gamma)\) outside, the geodesic equation gives \(|de/du|\lesssim |q'(u)|e\); since \(q'\in L^1([u_h,\infty))\), \(e\) remains bounded above and below by positive constants along the entire ray, forcing the affine parameter to diverge as \(t\to\infty\) or \(u\to\infty\).
+\end{proof}
+
+\subsection{Pre-centre 4D curved covariant incoming writer and arriving \texorpdfstring{\(H^3\oplus H^2\)}{H3+H2} rails}\label{sup:ret-writer}
+
+Because an occupied free incoming monopole mode \(w_f=Y_{00}[f(v)-f(p)]\) coming from past null infinity \(\mathscr I^-\) carries an unpaid \(O(r^{-2})\) incoming energy flux \(T_{NN}^{\rm in}\sim\frac{Y_{00}^2}{3r^2}(2(f')^2-ff'')\) that cannot be absorbed into the \(r^{-3-k}\) exterior background floor, the arriving \(H^3\oplus H^2\) F/D rails on \(\mathcal K_s\Subset(57,65)\) (gap \(d_*=\frac{0.997}{2n_F}>0\)) are launched by a finite-radius \emph{4D curved covariant pre-centre incoming writer} acting strictly before centre reflection, on species \(\phi_2,\phi_3\).
+
+For each slot \(j\) (centre \(c_j\), half-width \(\ell_j\), \(z_j=(v-c_j)/\ell_j\), \(g_j=z_j f_j\), \(\int f_j g_j'=2\)), the target incoming canonical pair in \(W=r\phi\) is \(Y_f=\frac12(f_j(v),f_j'(v))\), \(Y_g=\frac12(g_j(v),g_j'(v))\) with pointwise Wronskian \(\det(Y_f,Y_g)=f_j(v)^2/(4\ell_j)=a_0(X)^2\).
+\begin{enumerate}[label=(\arabic*), itemsep=2pt]
+\item \emph{Stationary gapped acoustic well with exact exponential tail.}
+On each of two identical independent private rails per slot, prescribe the stationary gapped acoustic well \(K_{\rm ac}:=-c_{\rm ac}^2\partial_X^2+\Omega_j^2+c_{\rm ac}^2 a_{\rm ac}''/a_{\rm ac}\ge\Omega_j^2>0\), where the smooth normalized bound eigenmode \(a_{\rm ac}\in C^\infty\) approximates \(a_0\) on the interior, equals \(c_0\sinh(\mu_{\rm ac}X)\) near \(X=0\) (\(a_{\rm ac}/X\) smooth even), and equals \(c_{\rm tail}e^{-\mu_{\rm ac}X}\) on \(X\ge R_0\), giving an exact compactly supported exterior potential defect \(W_{\rm def}(X)\equiv 0\) on \(X\ge R_0\).
+Load the stationary stock pair \((a_{\rm ac}/\sqrt{\Omega_j},0)\), \((0,\sqrt{\Omega_j}a_{\rm ac})\) with the 1-excitation per-slot input code (\(\sum_{r=1}^2 a_{j,r}^\dagger a_{j,r}=1\), \(\langle a_{j,r}a_{j,r}\rangle=0\)) together with its arbitrary external purification~\(\mathrm{Ref}\).
+
+\item \emph{Pointwise shaping, curved Lagrangian joining, and 4D covariant moving-area action.}
+
+\emph{Pointwise shaping.} With \(L:=f_j'/f_j\), the determinant-one pointwise map
+\[
+ S(X) := \begin{pmatrix}1&0\\L&1\end{pmatrix}
+ \begin{pmatrix}\sqrt{\ell_j}&z_j\sqrt{\ell_j}\\0&1/\sqrt{\ell_j}\end{pmatrix}
+ \begin{pmatrix}\sqrt{\Omega_j}&0\\0&1/\sqrt{\Omega_j}\end{pmatrix},
+\]
+tapered smoothly outside a \(d\)-wide edge collar into \(S_d=O(-J_0)(J_0 P)\), maps the stock pair onto \((Y_f,Y_g)\) up to \(O(d^{5/2})\) forward / \(O(d^{3/2})\) inverse edge errors in \(H^1\oplus L^2\).
+
+\emph{Curved Lagrangian joining and 4D moving-area action.} To join smoothly onto the curved physical metric \(g_*=a^2(-dT^2+dX^2)+r(T,X)^2 d\omega^2\) without violating causality (linear Hamiltonian interpolation of \((A,G)\) can become superluminal), set \(W=s(T,X)\psi_{\rm ac}\) (moving area \(s=X\) on shaping, \(s=r(T,X)\) on the cloned plate) and interpolate the three positive Lagrangian coefficients \((\alpha,G,G_\omega)\) (\(\alpha=A^{-1}\)) along one convex parameter \(\lambda(T,X)\in[0,1]\) preserving the convex cone inequalities \(G\le\alpha\) and \(G_\omega\le\alpha a^2/r^2\), reaching the exact curved physical endpoint \((s,\alpha,G,G_\omega)=(r,1,1,a^2/r^2)\).
+Define the 4D Lorentzian acoustic metric \(a_{\rm sh}=-N_{\rm ac}^2 dT^2+\gamma_X^2 dX^2+\gamma_\omega^2 d\omega^2\) and 4D potential \(V_{4\rm D}\) by
+\begin{equation}\label{sup:ret-4dwriter}
+\begin{gathered}
+ N_{\rm ac}:=s\,G_\omega^{1/2}(G/\alpha)^{1/4},
+ \quad
+ \gamma_X:=s\,G_\omega^{1/2}(G/\alpha)^{-1/4},
+ \quad
+ \gamma_\omega:=s\,(\alpha G)^{1/4},
+ \quad
+ V_{4\rm D}:=\frac{M_{\rm eff}^2}{s^2 G_\omega\sqrt{\alpha G}} ,\\
+ M_{\rm eff}^2:=C-\alpha B^2-\partial_T(\alpha B)+\frac{\partial_T(\alpha s_T)-\partial_X(Gs_X)}{s}
+\end{gathered}
+\end{equation}
+(with \(V_{4\rm D}^{\rm conf}:=V_{4\rm D}-\frac16 R(a_{\rm sh})\)).
+At the curved physical endpoint \((r,1,1,a^2/r^2)\), \((N_{\rm ac},\gamma_X,\gamma_\omega)=(a,a,r)\), so \(a_{j,*}\equiv g_*\) identically across the entire plate.
+
+\item \emph{Calibrated \(\theta_f=-\pi/2\) rotation, positive mass pulse, and Stage~III calendar placement.}
+
+\emph{Rotation and calendar placement.} On the cloned physical-plus-private doublet \(\mathbf w=(w_{\rm phys},w_{\rm ac})^{\mathsf T}\), rotate \(\theta(s)\chi_{\rm rot}(X)\) from \(0\) to the calibrated angle \(\theta_f=-\pi/2\) (so \(O_{-\pi/2}^{-1}=+J_0\) transfers both canonical rows with \(+1\) sign, \(\mathcal F=+\mathcal E\)), paying the rotation driver with the exact positive resonant mass pulse \(m(s)^2:=b(s)^{-4}-b''(s)/b(s)\ge 0\), \(\int_0^{s_f}b^{-2}ds=2\pi n\) (identity monodromy \(\Phi(s_f)=I_2\)).
+Choosing successive widths \((d,a_{\rm ac},\delta_{\rm sh},\delta_{\rm ex})\) strictly before~\(\mathsf M\) yields a finite-rank symplectic correction \(U_{\rm corr}\) keeping the whole-reference trace distance to the exact code at most \(e_{\rm prep}=d_{\rm load}+C\varepsilon_{\rm row}\).
+Place the complete \(F\)-writer at \(t_{0,F}=S-2.50\), \([a_F,b_F]=[0.40,1.55]\), and place the complete \(D\)-writer (duration \(\delta_D\le 0.005\)) strictly \emph{after} the Stage~III returned cut \(\Sigma_{\rm ret}\) (\(S+\frac{17}{40}<T_{\rm ret}<S+\frac{19}{40}\)) at \(T\in[S+0.485,S+0.490]\), \(X\in[0.50,0.63]\).
+
+\emph{Causal separation and arrival properties.} This placement guarantees four consequences:
+\begin{enumerate}[label=(\alph*),itemsep=1pt]
+\item on \(\mathcal U_{\rm III}\), both \(v\) and \(p\) lie inside the same constant-profile gap of each writer, forcing \(W=F(v)-F(p)\equiv 0\) on \(\mathcal U_{\rm III}\);
+\item no null bicharacteristic from \(B(0,2\rho_0)\subset\Sigma_{\rm ret}\) meets the \(D\)-writer (\(v\le S+0.515<S+0.985\le v_{\min}(\mathcal W_D)\) and \(p\ge S+0.385>S-0.010\ge p_{\max}(\mathcal W_D)\));
+\item outside \(J^+(\mathcal W_F\cup\mathcal W_D)\) the physical state equals the homogeneous vacuum identically (zero unpaid \(O(r^{-2})\) incoming flux from \(\mathscr I^-\)); and
+\item after centre reflection, the compensated monopole modes arrive at \(T=T_-\) on \(\mathcal K_F,\mathcal K_D\Subset(57,65)\) in \(H^3\oplus H^2\) with gap \(d_*>0\).
+\end{enumerate}
+\end{enumerate}
+
+The delayed modes \(z^+_{s,h}\) are the solutions whose Cauchy data at \(T_+:=T_-+800\) agree with those of \(z^-_{s,h}\) at \(T_-\) (well-defined because~\eqref{sup:ret-ann} is independent of~\(T\)).
+For two solutions let \(\Omega\) be their conserved symplectic product, and \(\mathsf J(z)\) the field operator with \([\mathsf J(z),\mathsf J(y)]=i\Omega(z,y)\).
+
+\subsection{Moving-patch receiver, \texorpdfstring{\(4\epsilon\)}{4eps} principal/mass mask, and \texorpdfstring{\(2\rho_0 M\)}{2rho0 M} wavefront separation}\label{sup:ret-split}
+
+The arriving modes extend over the whole sphere, while the station is one small body at \(X=65,\ \omega=\omega_{\rm c}\).
+For each of the two rails (\(\phi_2\) and \(\phi_3\)), deploy \(N_{\rm a}\) independently prepared massive acoustic auxiliary scalar fields, writing \(w=(w_0,w_1,\dots,w_{N_{\rm a}})\) for the physical rail and its auxiliary bank.
+
+\paragraph{Overlapping angular plates with the \(4\epsilon\) principal/mass mask.}
+Choose a smooth square partition \(\varsigma_1,\dots,\varsigma_{N_{\rm a}}\) on \(S^2\) with \(\sum_j\varsigma_j^2=1\), each supported within angular radius \(\frac{3}{50}\) of its centre \(\omega_j\) (with transport buffer radius \(\frac{2}{25}\)).
+Let \(\theta(T)\) increase smoothly from~\(0\) to~\(\frac\pi2\) and set \(n:=(\cos\theta,\varsigma_1\sin\theta,\dots,\varsigma_{N_{\rm a}}\sin\theta)\) (\(n^{\mathsf T}n=1\)).
+Choose \(16\epsilon<\min(d_*,\operatorname{dist}(\mathcal K_F\cup\mathcal K_D,\{56,67\}))\).
+Introduce \emph{two nested radial masks}:
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+\item The \emph{connection mask} \(\xi(X)\in C_c^\infty\): equal to~\(1\) on the \(2\epsilon\)-neighbourhood of \(\mathcal K_F\cup\mathcal K_D\) and~\(0\) outside the \(3\epsilon\)-neighbourhood, defining
+\begin{equation}\label{sup:ret-conn}
+ \mathcal A_\mu = n\,\partial_\mu n^{\mathsf T} - (\partial_\mu n)\,n^{\mathsf T},
+ \qquad
+ D_\mu = \partial_\mu + \xi\,\mathcal A_\mu ;
+\end{equation}
+\item The \emph{\(4\epsilon\) principal and mass mask} \(\xi_{\rm pm}(X)\in C_c^\infty\): equal to~\(1\) on the entire \(3\epsilon\)-neighbourhood (containing \(\operatorname{supp}\xi\)) and supported inside the \(4\epsilon\)-neighbourhood of \(\mathcal K_F\cup\mathcal K_D\), on which all \(N_{\rm a}+1\) diagonal principal metrics and common positive mass pulses are matched smoothly to the physical wave operator~\(P_0\) (with zero coupling to the physical rail outside the \(3\epsilon\)-neighbourhood and exact common diagonal principal/mass agreement across the entire support of the connection).
+\end{itemize}
+
+\begin{lemma}[Angular split plate and anisotropic \(H^3_X\oplus H^2_X\) preservation]\label{sup:ret-splitlem}
+In a time shorter than \(\frac25\), the plate~\eqref{sup:ret-conn} with the \(4\epsilon\) principal/mass mask \(\xi_{\rm pm}\) transfers any solution~\(u\) of \(P_0 u=0\) in the physical rail supported in the \(\epsilon\)-neighbourhood of~\(\mathcal K_s\) into a solution whose physical component vanishes identically and whose \(j\)-th auxiliary component is supported within angle \(\frac{7}{100}\) of~\(\omega_j\) and in the \(\frac54\epsilon\)-neighbourhood of~\(\mathcal K_s\).
+The transfer holds for both canonical Cauchy rows, preserves the exact symplectic product \(\sum_j\Omega(w_j,w_j')=\Omega(u,u')\), and propagates the anisotropic regularity \(H^3_X\oplus H^2_X\) with arbitrary finite spherical-rotation order~\(\Omega^\alpha\).
+The same plate read backward from \(T_+=T_-+800\) produces the inverse replay preimages of \(z^+_{s,h}\).
+\end{lemma}
+\begin{proof}
+Where \(\xi=1\), \(n^{\mathsf T}n=1\) gives \((\partial_\mu n)^{\mathsf T}n=0\) and \(D_\mu n=0\), so \(D_\mu(nu)=n\,\partial_\mu u\) and \(nu\) solves the coupled common-principal equation (since \(\xi_{\rm pm}\equiv 1\) throughout \(\operatorname{supp}\xi\)) with covariant normal momentum \(n\pi_u\).
+At \(\theta=\frac\pi2\), \(\mathcal A\) has only angular components \(\varsigma_j d\varsigma_k-\varsigma_k d\varsigma_j\) between auxiliary fields and zero physical row.
+Multiplying \(\mathcal A_\omega\) by a smooth taper \(\eta(T)\) from~\(1\) to~\(0\) leaves the physical component identically zero (homogeneous equation with zero data), while the \(j\)-th auxiliary component satisfies
+\[
+ (P_0 w)_j = -2\eta\mathcal A_j{}^\alpha\partial_\alpha w - \bigl[\nabla^\alpha(\eta\mathcal A_\alpha)+\eta^2\mathcal A^\alpha\mathcal A_\alpha\bigr]_j w ,
+\]
+whose right-hand side is supported strictly in \(\operatorname{supp}\varsigma_j\).
+Finite propagation keeps \(w_j\) inside the \(\frac{7}{100}\) angular buffer and \(\frac54\epsilon\) radial buffer.
+Commuting spherical rotation generators~\(\Omega^\alpha\) first (which commute with the sphere Laplacian) and then radial derivatives \(\partial_X\) up to order~\(3\) shows that the anisotropic class \(H^3_X\oplus H^2_X\otimes H^m(S^2)\) is preserved for every finite~\(m\).
+\end{proof}
+
+\paragraph{Moving-patch transport, station alignment, and \(2\rho_0 M\) wavefront separation.}
+Between the two plates, each auxiliary field~\(j\) is decoupled and carries a smooth effective metric pulled back on its moving patch tube by \(\Psi_j(T,x):=(b(T),F_{j,T}^{-1}(x))\) (with \(b'>0\), \(F_{j,T}=\mathrm{id}\) and \(b'=1\) near the plates, blended outside the tube to the quiet slow massive operator of speed \(<\frac18\), and off-shell constitutive law \(a_j[g,X]=X^*a_{j,*}+\chi_j(X^0)(g-X^*g_*)\) with \(\chi_j\equiv 1\) on the \(4\epsilon\) plate support).
+
+\begin{lemma}[Moving-patch itinerary and station separation]\label{sup:ret-translem}
+The families \((b,F_{j,T})\) can be chosen so that:
+\begin{enumerate}[label=(\alph*), itemsep=1pt]
+\item All effective light cones lie strictly inside the physical light cones of~\eqref{sup:ret-ann}: lowering \(b'\) to \(b_1>0\) takes \(1\) unit, great-circle rotation to \(\omega_{\rm c}\) at fixed~\(X\) takes \(322\) units with optical speed \(\frac{69}{0.96}\frac{1.04\pi}{322}<0.730\), radial and angular contraction by \(\lambda_1>0\) via \(X\mapsto 65+\lambda_1(X-X_D)\) takes \(20\) units with optical speed \(\frac{1.04}{20}\sqrt{9^2+(69\cdot 2/(0.96\cdot 25))^2}<0.556\), and \(1\) unit settles the patch (arrival before \(T_-+345\); reverse trip from \(T_-+405\) ends before \(T_-+750\)).
+\item Across \(T\in[T_-+345,T_-+405]\), \(F_{j,T}\) is independent of~\(T\) and all \(N_{\rm a}\) patches lie strictly inside an arbitrarily small station body around \((X=65,\omega_{\rm c})\).
+\item The transported arriving rows \(a_{s,h}\) and inverse-replay rows \(b_{s,h}\) (\(s\in\{F,D\}\), \(h\in\{1,2\}\)) satisfy \(\Omega(a_{s,1},a_{s,2})=\Omega(b_{s,1},b_{s,2})=1\) and have spatial supports in sets \(L_F,L_D\) separated by at least \(\lambda_1(d_*-4\epsilon)>0\), giving exact symplectic orthogonality
+\begin{equation}\label{sup:ret-orth}
+ \Omega(V_F,V_D)=0,
+ \qquad
+ V_s:=\operatorname{span}(a_{s,1},a_{s,2},b_{s,1},b_{s,2}) .
+\end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+This follows directly from the optical metric \(h_{\rm opt}=dX^2+(\rho/A)^2 d\omega^2\) of~\eqref{sup:ret-ann} and the pulled-back causal velocity \(\dot x=V_{j,T}(x)+b'(T)DF_{j,T}(\xi)\dot\xi\), choosing \(b_1\sup\|DF_{j,T}\|_{\rm opt}<\frac{1}{10}\) last so that the total elapsed reference time \(\int b'\,dT\) stays strictly below the \(\epsilon\)-margin and keeps \(u\circ\Psi_j\) strictly inside the tube.
+\end{proof}
+
+\begin{lemma}[Wavefront separation from the Stage~III \(2\rho_0 M\) ball]\label{sup:ret-wf}
+Let \(\Gamma_{\rm ret}:=S_1 Q_- S_1^{\mathsf T}-S_0 Q_- S_0^{\mathsf T}\) be the Stage~III released two-slot covariance difference on the returned cut \(\Sigma_{\rm ret}\) (supported inside the \(O(BL)\) ball \(B(0,2\rho_0 M)\) around the regular centre, where \(2\rho_0\le 0.04 c_1\)).
+On the bypass propagator \(L_1^C=L_0^C+D_{\rm sw}\) (comprising both \(4\epsilon\) plates, moving patches, and the post-return \(D\)-writer), no null bicharacteristic of the unswitched propagator \(L_0^C\) of either temporal sign starting from \(B(0,2\rho_0 M)\subset\Sigma_{\rm ret}\) ever meets the active supports of the \(4\epsilon\) plates or the \(D\)-writer.
+Consequently:
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item The switched-minus-unswitched difference operator \(D_{\rm sw}:=L_1^C-L_0^C\) is smoothing on the wavefront set of \(\Gamma_{\rm ret}\), mapping the \(B\)-scale released covariance into smooth macroscopic stress with relative price
+\begin{equation}\label{sup:ret-wfprice}
+ \epsilon_B := C\,\frac{\kappa\hbar}{M^2}\,h^{9/2}L^{p_{\rm log}} = o(1) \qquad (h=M/B\asymp(M/q_*)^{1/3}) .
+\end{equation}
+\item Retaining all three switched terms \(D_{\rm sw}\Gamma_{\rm ret}L_0^{\mathsf T}+L_0\Gamma_{\rm ret}D_{\rm sw}^{\mathsf T}+D_{\rm sw}\Gamma_{\rm ret}D_{\rm sw}^{\mathsf T}\) on the macro bypass and station windows keeps every switched-bypass stress piece strictly inside the \(O(\theta h^{9/2}L^{p_{\rm log}})\) and \(O(\theta h^{7/2}L^{p_{\rm log}})\) budgets.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Every point of \(B(0,2\rho_0 M)\subset\Sigma_{\rm ret}\) satisfies \(T_{\rm reg}\in(S+\frac{17}{40},S+\frac{19}{40})\) and \(X_{\rm reg}\le 0.04\), so every outgoing and ingoing radial null ray leaving \(B(0,2\rho_0 M)\) obeys \(p\in(S+0.385,S+0.515)\) and \(v\in(S+0.385,S+0.515)\).
+By contrast, the \(4\epsilon\) plates sit on the \(3\epsilon\)-neighbourhoods of \(\mathcal K_F,\mathcal K_D\) at \(T=T_-\) and \(T=T_+\), whose outgoing coordinates \(p\in I_F+[-4\epsilon,4\epsilon]\) and \(p\in I_D+[-4\epsilon,4\epsilon]\) stay separated from \(p_{\rm ret}\approx S+0.45\) by more than \(0.44 M\) (Proposition~\ref{sup:ret-annprop}(ii)), while the post-return \(D\)-writer sits at \(v\ge S+0.985\) and \(p\le S-0.010\) (Section~\ref{sup:ret-writer}(3)).
+Thus no null bicharacteristic from \(B(0,2\rho_0 M)\) intersects the active supports of \(D_{\rm sw}\).
+By propagation of singularities along the free operator \(L_0^C\), the kernel of \(L_0^C\) restricted between \(B(0,2\rho_0 M)\) and \(\operatorname{supp}(D_{\rm sw})\) is \(C^\infty\), so \(D_{\rm sw}\) gains arbitrary regularity on the short \(B\)-scale slot of \(\Gamma_{\rm ret}\) (bounding its macroscopic energy norm by \(O(h^{-1/2})\) times the short-slot norm), yielding~\eqref{sup:ret-wfprice} and controlling all three switched terms uniformly.
+\end{proof}
+
+\paragraph{Station alignment and exact exchange.}
+At the station \((X=65,\omega_{\rm c})\), couple one ready oscillator \((\mathsf q_s,\mathsf p_s)\) (\([\mathsf q_s,\mathsf p_s]=i\), prepared in its ground state) to each rail of \(s\in\{F,D\}\) via the regulated finite-form-factor drive
+\begin{equation}\label{sup:ret-drive}
+ H_{\rm drive}(T) = \dot\chi(T)\,\mathsf X\,\mathsf J(z),
+ \qquad
+ \mathsf J(z) := \int_{\Sigma_T}\bigl(q_z\Pi-\pi_z\phi\bigr) ,
+\end{equation}
+where \(z\in V_s\) has both Cauchy rows \((q_z,\pi_z)\) supported inside the small station body across \(T\in[T_-+345,T_-+405]\), so \(\mathsf J(z)\) is constant in the free interaction picture and the exact partial pulse is \(\exp(-i(\chi(T)-\chi(T_0))\mathsf X\,\mathsf J(z))\).
+
+\begin{lemma}[Four-loop alignment and three-pulse exchange]\label{sup:ret-align}
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item For any \(z\in V_s\) and \(\lambda=2\alpha\beta\in\mathbb R\), the closed four-pulse commutator loop \(\mathsf U_{z,\lambda}:=e^{-i\alpha\mathsf q\mathsf J(z)}e^{-i\beta\mathsf p\mathsf J(z)}e^{i\alpha\mathsf q\mathsf J(z)}e^{i\beta\mathsf p\mathsf J(z)}=e^{-i\alpha\beta\mathsf J(z)^2}\) leaves the oscillator invariant and acts on field labels by \(\mathsf U_{z,\lambda}\mathsf J(y)\mathsf U_{z,\lambda}^{-1}=\mathsf J(y+\lambda\Omega(z,y)z)\).
+At most four such loops with \(|\lambda|\le 2\) (at most \(16\) pulses, each of proper duration \(<1\) in the available \(19.2M\) proper gap \(T_-+350\) to \(T_-+370\)) produce a symplectic map \(\mathsf R\) sending \((a_{s,1},a_{s,2})\mapsto(b_{s,1},b_{s,2})\).
+\item Setting \((Q,P):=(\mathsf J(b_{s,1}),\mathsf J(b_{s,2}))\), a half-turn of the oscillator followed by \(e^{-iQ\mathsf p}\), \(e^{iP\mathsf q}\), \(e^{-iQ\mathsf p}\) (between \(T_-+369\) and \(T_-+396\)) implements the exact canonical swap \((\mathsf q,\mathsf p,Q,P)\mapsto(Q,P,\mathsf q,\mathsf p)\), equivalently \(\widehat\Phi_{\rm out}=\widehat\Phi_{\rm in}-z_1(\mathsf p-P)+z_2(\mathsf q-Q)\) preserving \([Q_{\rm out},P_{\rm out}]=i\).
+\item Combining plates, moving-patch transport, alignment \(\mathsf R\), and exchange \(\mathsf S\) yields the complete evolution \(\mathcal U\) from \(T_-\) to \(T_+\) obeying, for \(s\in\{F,D\}\), \(h\in\{1,2\}\), and both rails \(\phi_2,\phi_3\),
+\begin{equation}\label{sup:ret-map}
+ \mathcal U^{-1}\,\mathsf m_{s,h}\,\mathcal U = \mathsf J(z^-_{s,h}),
+ \qquad
+ \mathcal U^{-1}\,\mathsf J(z^+_{s,h})\,\mathcal U = \mathsf m_{s,h},
+ \qquad
+ \mathcal U\bigl((D_-\oplus m_-)^\sigma\bigr) = (D_+\oplus m_+)^\sigma .
+\end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For (i), if \(|\Omega(b_1,a_1)|\ge\tfrac12\), take \(z=b_1-a_1\), \(\lambda=1/\Omega(b_1,a_1)\); otherwise step through \(t\in\{a_2,b_2,a_2+b_2\}\) (one of which always gives \(|\Omega(t,a_1)|,|\Omega(b_1,t)|\ge\tfrac12\)).
+After aligning the first vector to \(b_1\), the image~\(v\) of \(a_2\) obeys \(\Omega(b_1,v)=1\), so stepping directly (if \(|\Omega(b_2,v)|\ge\tfrac12\)) or via \(t=v+b_1\) aligns \(v\mapsto b_2\) while fixing~\(b_1\) with \(|\lambda|\le 2\).
+Part~(ii) follows by composing the three linear shears (matching the exact canonical projection \(\widehat\Phi_\parallel=-z_1 P+z_2 Q\)).
+Part~(iii) follows from Lemmas~\ref{sup:ret-splitlem} and~\ref{sup:ret-translem}, exact commutation of the \(F\) and \(D\) generators via~\eqref{sup:ret-orth}, and unitarity of~\(\mathcal U\).
+\end{proof}
+
+\subsection{Late \texorpdfstring{\(\phi_4\)}{phi4} twelve-bundle marks, degree-six collector code, and covariant fuel compensation}\label{sup:ret-prog}
+
+After the receiver places \(F\) and \(D\) in the station oscillators (available from \(T_-+410\)) and the second plate completes the delayed replay at \(T_+=T_-+800\), the late schedule runs over the four 16-stage service intervals \(I_3^{\rm serv},\dots,I_6^{\rm serv}\) of~\eqref{sup:ret-cal} starting at \(T_-+s_0\) (\(s_0\ge 830\)), releasing \(F\), \(D\), \(A\), and the flag of \(A\) in order.
+All early operations (clocks \(0\)--\(2\) on \(\phi_1\) and early relays on \(\phi_4\)) and holder arrivals finish before \(T_-+760\) strictly inside the static annulus.
+
+\paragraph{Occupied-cell release.}
+Using the occupied-cell exchange convention of Section~\ref{sup:nf-prog}, at its designated tick each two-rail arriving oscillator pair (having total occupation number~\(1\) on the ideal code) is transferred into a three-level cell and a tag register via the local unitary generated by \(A_1=\mathrm{generator}(\mathrm{depart},\mathrm{arrive})\), moving the qubit on the unit-occupation sector and routing every off-code sector to the fixed occupied fallback while retiring the unconditional rest charge \(N_s+1\) across \emph{all} sectors without postselection.
+
+\paragraph{Local causal \(\phi_4\) twelve-bundle launch/pickup pads and the degree-six two-rail collector code.}
+At each late mark \(j\in\{3,4,5,6\}\), rather than using a nonlocal regulated drive or a total-one emission code (which breaks two-point quadratic uniformity when live cells are entangled with references and records), every released wire is encoded into a fresh two-rail collector bank on physical species~\(\phi_4\) using the \emph{degree-six two-rail collector code} (implemented on two-rail Fock stocks with cutoff \(n\ge 2\) and maximum occupation level \(n+6\ge 8\)):
+\begin{equation}\label{sup:ret-six}
+ |0_L\rangle := \frac{|6,0\rangle+|0,6\rangle}{\sqrt 2},
+ \qquad
+ |1_L\rangle := |3,3\rangle ,
+\end{equation}
+with logical code projector~\(P_{\rm six}\) obeying the exact uniform moment identities
+\begin{equation}\label{sup:ret-sixid}
+ P_{\rm six} c_\ell P_{\rm six} = 0,
+ \qquad
+ P_{\rm six} c_\ell c_k P_{\rm six} = 0,
+ \qquad
+ P_{\rm six} c_\ell^* c_k P_{\rm six} = 3\,\delta_{\ell k}\,P_{\rm six},
+ \qquad
+ P_{\rm six} c_\ell c_k^* P_{\rm six} = 4\,\delta_{\ell k}\,P_{\rm six}
+\end{equation}
+(\(\ell,k\in\{1,2\}\)).
+Indeed, because every Fock component in~\eqref{sup:ret-six} has total occupation~\(6\) and pairwise single-rail occupations separated by at least~\(3\) (\((6,0),(0,6),(3,3)\)), changing total occupation by~\(1\) or~\(2\) or shifting one excitation between rails maps strictly out of \(\operatorname{Ran}P_{\rm six}\) (giving \(P_{\rm six}c_\ell P_{\rm six}=P_{\rm six}c_\ell c_k P_{\rm six}=0\) and \(P_{\rm six}c_1^*c_2P_{\rm six}=0\)), while both basis states have mean occupation~\(3\) on each rail (giving \(P_{\rm six}c_\ell^* c_\ell P_{\rm six}=3P_{\rm six}\) and, by \([c_\ell,c_k^*]=\delta_{\ell k}\), \(P_{\rm six}c_\ell c_k^*P_{\rm six}=4\delta_{\ell k}P_{\rm six}\)).
+The twelve-bundle late marks are launched into and picked up from~\(\phi_4\) by local causal diagonal-rotated pads (spatial cutoff width \(L_*\) and optical duration \(C_* D_*\) obeying \(\lambda L_*<R_*/4\) and \(\lambda C_* D_*<0.96\,d/4\)) running an exact \(\pi/2\) rotation plateau between a fresh auxiliary bank and~\(\phi_4\), with installed fallback value \(f_{\rm write}=f_{\rm pick}=0\) and distinct emission and pickup wire addresses (\(\mathrm{addr}_{\rm write}\ne\mathrm{addr}_{\rm pick}\)).
+Because~\eqref{sup:ret-sixid} annihilates every linear operator and anomalous quadratic product while reducing every normal quadratic product to a scalar multiple of~\(P_{\rm six}\), every cross-correlation between a freshly emitted degree-six two-rail bank and any arbitrarily entangled reference, spectator, or older record vanishes identically, while the held rest charge of each emitted or picked-up bank is unconditionally \(6+1=7\) across all words and inputs.
+
+\paragraph{Covariant proper-clock fuel compensation and infrared-safe far spectator.}
+All native cell gates, Pauli reads, and idle stages on the four late service intervals are compensated strictly by the covariant proper-clock fuel equation~\eqref{sup:term-fuel}--\eqref{sup:term-fuelinv} (\(dp_s/dq=-a_{j,s}\partial_q g_j\), \(p_s+g_j a_{j,s}\equiv p_{\rm in}\)) paired with the zero-mean messenger copy \(A_{\rm msg}=P_1\otimes X\) on diagonal~\(\sigma_\delta\) (with no auxiliary replacement qubits and no extra dust or register device).
+The single enlarged far spectator \(\mathfrak S_{\rm long}\) placed outside the future of all operations is the exact \(X=A/L^2\) infrared-safe circular spectator \((g_q,g_p)\) of~\eqref{sup:ent-circspect}, satisfying Lemma~\ref{sup:ent-spect}: \(\langle N_{\rm spec}\rangle\le C L^{-1}\le\delta\) and \(\frac12\|\varrho-\varrho_1\otimes|0\rangle\langle 0|\|_1\le\sqrt\delta+\frac\delta2\).
+
+\begin{proposition}[Chronological word outputs and word-independent mean source]\label{sup:ret-words}
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item Let \(e_{\rm prep}\) be the half trace distance between the prepared arriving state (with all references) and the exact code.
+For every \(\eta>0\) and \(\delta>0\), one choice of devices serves every legal word~\(\mathsf w\), every input, and every cut (including the empty word and words that stop early): the physical unnormalized reader table \((Y_c)\) (including all failure records) satisfies
+\[
+ \frac12\sum_c\bigl\|Y_c - \mathsf I X_c\mathsf I^*\otimes|0\rangle\langle 0|\bigr\|_1
+ \le e_{\rm prep}+\eta+\sqrt\delta+\tfrac\delta2 ,
+\]
+where \((X_c)\) is the table of Lean's instrument on \(\rho_{DF\,\mathrm{Ref}\,E_F}\otimes\rho\) and \(\mathsf I\) is the degree-six two-rail emission isometry.
+\item Over the exact code, the unconditioned mean stress \(T_{\rm known}\) and action-derived weak label force \(J_{\rm known}\) of all four scalar species, auxiliary banks, moving-patch tubes, station drives, late \(\phi_4\) pads, and held bodies are identical for every legal word and every input.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Part~(i) follows by induction over the chronological steps using~\eqref{sup:ret-map} (Lemma~\ref{sup:ret-align}) for the exact F/D transfer, occupied-cell release on the unit-occupation sector, exact degree-six \(\phi_4\) emission/pickup on distinct addresses with \(f_{\rm write}=f_{\rm pick}=0\), partial-trace commutation on disjoint factors, and Lemma~\ref{sup:ent-spect} for the circular spectator~\(\mathfrak S_{\rm long}\).
+Part~(ii) follows because all worldlines are word-independent, covariant fuel compensation~\eqref{sup:term-fuelinv} makes all local cell Hamiltonians carry identical on-shell energy \(p_{\rm in}\), the identical-rail 1-excitation arriving F/D code fixes \(\sum_{r=1}^2 a_{j,r}^\dagger a_{j,r}=1\), \(\langle a_{j,r}a_{j,r}\rangle=0\) (eliminating cross-rail \(a_{j,1}^\dagger a_{j,2}\) terms identically since the rails receive identical unmixed controls), and the degree-six moment identities~\eqref{sup:ret-sixid} make all late-mark linear and quadratic field moments state- and word-independent scalars.
+\end{proof}
+
+\subsection{Complete eight-piece stress closure, driven weak Ward identity, and coframe return}\label{sup:ret-stress}
+
+We now assemble the complete renormalized stress tensor, prove the eleven bare primitive limits and driven weak Ward identity, and verify the global positive-coframe Einstein and weak label Euler equations of Definition~\ref{sup:term-def}(iii) across all eight source pieces at one common large mass scale~\(\mathsf M\).
+
+\paragraph{The eight physical source pieces and eleven bare primitives.}
+On the restored four-species history (with species \(\phi_2,\phi_3\) in the compensated F/D channel and species \(\phi_4\oplus\phi_1\) in the collector and unchanged channel), propagate the pre-load covariance \(Q_-=Q_-^{\rm Had,0}+K_F+Q_-^{\rm occ}\) across \([\Sigma_-,\Sigma_{\rm ret}]\) by both \(S_1\) and unloaded \(S_0\), giving the exact released difference \(\Gamma_{\rm ret}=S_1 Q_- S_1^{\mathsf T}-S_0 Q_- S_0^{\mathsf T}\) and the exact two-cut identity before subtraction:
+\begin{equation}\label{sup:ret-twocut}
+ B_1^C + O_1^C + G_1^C = L_1^C S_1 Q_- S_1^{\mathsf T}(L_1^C)^{\mathsf T},
+ \qquad
+ B_i^C = B_i^{\rm hom}+\Delta B_i^F ,
+\end{equation}
+where \(B_i^{\rm hom}=L_i^C S_0 Q_-^{\rm Had,0}S_0^{\mathsf T}(L_i^C)^{\mathsf T}\), \(O_i^C=L_i^C S_0 Q_-^{\rm occ}S_0^{\mathsf T}(L_i^C)^{\mathsf T}\), and \(G_i^C=L_i^C\Gamma_{\rm ret}^C(L_i^C)^{\mathsf T}\).
+Introduce smooth compact active-region cutoffs \(\chi_C,\chi_D\in C_c^\infty\) equal to~\(1\) on neighbourhoods of the operator-changing supports of \((\phi_2,\phi_3)\) and \(\phi_4\) respectively, satisfying the whole-parametrix-germ matching conditions \((1-\chi_C)(H_1^C-H_0^C)=0\) and \((1-\chi_D)(H_1^{(4)}-H_0^{(4)})=0\) (so the combined subtraction \(H_{\chi_C}^C+H_{\chi_D}^{(4)}+H_0^{(1)}\equiv H_1^C+H_1^{(4)}+H_0^{(1)}\) equals the exact physical subtraction everywhere, while outside \(\operatorname{supp}\chi_C\cup\operatorname{supp}\chi_D\) the unloaded homogeneous tensor \(p_0^{\rm bare}\) is rotationally symmetric and obeys quarter-turn invariance).
+The eight physical source pieces (numbered \(0\)--\(7\), indexed in Table~\ref{tab:ret-lean}) are:
+\begin{enumerate}[label=\emph{Piece~\arabic*.}, start=0, itemsep=1pt]
+\item \emph{Four-species homogeneous baseline:} \((1-\chi_C)B_0^{\rm hom}+\chi_C B_1^{\rm hom}-H_{\chi_C}^C + (B_{\chi_D}^{(4)}-H_{\chi_D}^{(4)})+(B_0^{(1)}-H_0^{(1)})\).
+On the early spatial end \(2\le y\le 3\) (including \(J=0\) at \(y=2\)), this baseline is controlled via driven conformal two-slot comparison at metric-derivative order \(J_{\rm comp}=78+2=80\) (providing two derivative slots for \(V_{\rm comp}\)) together with \(O(R^{-4})\) static bounds.
+Across the \(\chi_{\rm end}(u_{\rm reg})\) switch, the effective first-order kernel splits linearly as \(h_1^{\rm eff}=\mathcal I_K[F_D]+\mathcal I_1[F_V]\) into segment-transport integrals driven by the metric-distortion source \(F_D=-2\pi(D''-2)\) and compensating potential source \(F_V=-2\pi\mathcal V=2\pi\chi_{\rm comp}U_{\rm rad}\), placing fractional switch derivatives in the past radial weight \(p_{\rm past}=1+\delta_p\) (\(\delta_p=\frac{k+\sigma}{2}\)) and pricing the off-diagonal nonlinear germ by \((X/Y)^{5/8}Y^{5/4}(1+|\log Y|)\).
+On all sectors (including the zero-effective-potential monopole \(\ell=0\)), physical identification follows from the single-vertex limit \(y\to\infty\) along the nonconjugate tip radial null segment; on the late retiring core, it is bounded by \(O(q(u))\) in the frozen-shift-removed chart \(\tilde t=t+\int_0^r D_*(s)\,ds\).
+\item \emph{Unswitched released difference:} \(G_0^C+G_0^{(4)}+G_0^{(1)}\).
+Controlled by the exact three-block expansion \(\Gamma_{\rm ret}=\chi\Gamma_{\rm ret}\chi^{\mathsf T}+U Q_- S_0^{\mathsf T}(1-\chi)^{\mathsf T}+(1-\chi)S_0 Q_- U^{\mathsf T}\) using short-slot Fourier projective factorization on the padded \(B\)-cube, the scale-weighted \(r^p\) characteristic hierarchy (\(p=\frac74\)) for \(Z_{j,\alpha}=h^{-j-1/2}\partial_w^j\Omega^\alpha P\), the coercive spacelike cap energy (with normalized cap-metric ratio \(a_*z\in[\frac{81}{100},\frac{100}{81}]\)), and the scale-sharp 3D Sobolev inequality \(\|f\|_\infty\le\frac{\sqrt 2}{\pi}\|\nabla f\|_2^{1/2}\|\nabla^2 f\|_2^{1/2}\), yielding compact decay \(C\theta h^4 L^{p_{\rm log}} Y^{-p}\) (zero extra \(h\)-power, \(d=0\)) and exterior bounds at \(b_1=C\theta h^5 L^{p_{\rm log}}\).
+\item \emph{Switched compensated bypass difference:} \((1-\chi_C)(B_1^{\rm hom}-B_0^{\rm hom})+(\Delta B_1^F-\Delta B_0^F)+(O_1^C-O_0^C)+(G_1^C-G_0^C)\), bounded by Lemma~\ref{sup:ret-wf} at \(O(\theta h^{9/2}L^{p_{\rm log}})\).
+\item \emph{Switched \(\phi_4\) collector pad difference:} \((1-\chi_D)(B_1^{(4)}-B_0^{(4)})+(O_1^{(4)}-O_0^{(4)})+(G_1^{(4)}-G_0^{(4)})\), similarly controlled on the compact late-mark supports.
+\item \emph{Installed F/D finite-rank station update:} \(\Delta Q_{\rm rank}=K_{\rm fin}Q_{\rm byp}+Q_{\rm byp}K_{\rm fin}^{\mathsf T}+K_{\rm fin}Q_{\rm byp}K_{\rm fin}^{\mathsf T}+\iota_B Q_{\rm ready}\iota_B^{\mathsf T}\), where \(Q_{\rm byp}=L_1^C Q_-(L_1^C)^{\mathsf T}\) is the post-bypass covariance at the replay cut, \(K_{\rm fin}\) is the finite-rank station transfer operator into \(V_F\oplus V_D\), and \(\iota_B\) embeds the ready station oscillators \(Q_{\rm ready}\) into the bank.
+Because arriving and replayed F/D modes have rough \(H^3\oplus H^2\) cubic fronts, we subtract the rough outgoing lift \(P_{\rm out}=\chi_{\rm out}(r)F(w,\omega)\) at \(T=T_+\), leaving \(P_{\rm rem}\in C_T H^4\cap C^1_T H^3\cap C^2_T H^2\hookrightarrow C^2\) across \(r=0\).
+This closes the coupled reduced cone hierarchy on the index set \(\mathcal I_{\rm red}=\{(j,m):0\le j\le 3,\ j+m\le 10\}\) with full \([0,R]\) radial divergence and square completion \(W_3^2-A_R W_3\ge\frac12 W_3^2-\frac12 A_R^2\) (where \(W_3=\partial_w Z_3\) and \(A_R\) is the lower-order radial flux coefficient in the \(j=3\) boundary flux, never invoking \(j\ge 4\)).
+Pairing against the released factors gives compact decay \(C\theta h^{7/2}L^{p_{\rm log}} Y^{-p}\) and exterior rate \(C\theta h^3 L^{p_{\rm log}}\) (strictly below the late exponent ceiling \(\frac{91}{16}+\frac34 k<6\)).
+\item \emph{Fixed macroscopic preparation and occupied baseline:} \(\mathrm{fixed}+O_0^C+\Delta B_0^F+O_0^{(4)}\), bounded in fixed macro units as \(O(\theta)\).
+\item \emph{Held material bodies, square guide, and dated fees:} Unified active and archived worldline action with the same positive-baseline square guide \(U_{g,j}(X,y)=\bigl[\sqrt{\lambda_j b_j}+\kappa_i(X^i-\widehat Y_j^i)/(2\sqrt{\lambda_j b_j})\bigr]^2\ge 0\) (counted once in the settled material baseline) and frozen static-collar weight \(\rho_j(y):=N_{\rm c}(T_j)/N_{*,j}(T_j,y)\in(0.959,1.043)\) matching metric and label variations identically across the pickup collar:
+\begin{equation}\label{sup:ret-matact}
+ S_{{\rm arch},j}[g,X] = -\int\nu_j(y)\Bigl(\lambda_j(\tau)\,\omega_j\,\rho_j(y)(N_j+1)+U_{g,j}(X,y)\Bigr)N_g(\tau,y)\,dy\,d\tau .
+\end{equation}
+Under \(g_{\mu\nu}=M^2\bar g_{\mu\nu}\), the entrance inventory obeys \(|\kappa M^2 T_{\rm mat}^{(1)}|\le C_{\rm inv}\theta(1+h)L^{p_{\rm log}}=O(\mathsf M^{-5/3}L^{p_{\rm log}})\), and smooth lowering \(\lambda_j(t)\to\epsilon_{\rm m}q(t-H(r_0))(1+t)^{\sigma-1}\) keeps \(|\kappa M^2 T_{\rm mat}|/q\le C\theta(1+h)L^{p_{\rm log}}\) uniformly for all \(T\ge T_{\rm set}\) (the settled retirement onset date) with \(T_{\rm mat}\equiv 0\) outside the compact hull.
+\item \emph{Private acoustic branches and pulse increment:} Coupled via \(a_j[g,X]=X^*a_{j,*}+\chi_j(X^0)(g-X^*g_*)\) (\(\chi_j\equiv 1\) on plates, \(\chi_j=\varepsilon_j\eta(X^0)\) with \(\eta(T)=(1+s\zeta(s))^{-8}\) after \(T_a\)).
+Comparing the stationary ready ground state against the homogeneous calibrated operator via the twice-iterated resolvent identity and bounding the exponential well tails \(O(\theta L^{p_{\rm log}} e^{-\mu_{\rm ac}r})\) pays all compact, active, aged, and exterior bounds simultaneously.
+\end{enumerate}
+
+Let \(v_1(P_V)\) and \(v_1(P_{\rm bun})\) denote the first Hadamard DeWitt--Seeley--Gilkey coefficients of the scalar operator \(P_V=\Box_g-\frac16 R_g-V_{\rm comp}\) and common-principal bundle operator \(P_{\rm bun}=D^\mu D_\mu-\frac16 R I-M(x)\) on the angular plates, and let \(c_Y:=\inf(q(u)Y^\sigma)>0\) on the retiring calendar so that \(U:=c_Y^{-1}\) obeys \(1\le q U Y^\sigma\).
+In Lean's bookkeeping map (Table~\ref{tab:ret-lean}), the eight physical pieces above are decomposed into eleven bare primitives \(p_0^{\rm bare},\dots,p_{10}^{\rm bare}\): \(p_0^{\rm bare}\) is the unloaded four-species homogeneous baseline, \(p_1^{\rm bare},\dots,p_8^{\rm bare}\) are the quantum/switched/occupied/acoustic stress pieces across the four species and released-core windows, \(p_9^{\rm bare}=T_{\rm material}^{\rm probe}+T_{\rm settled}\) is the probe plus settled material baseline (excluding dated pickup and actuator fees, added once by the dated bookkeeping map), and \(p_{10}^{\rm bare}\) is the private-branch pulse increment.
+
+\begin{theorem}[Bare primitive limits, driven weak Ward identity, and coframe closure]\label{sup:ret-ward}
+On the four-stage metric \(g_{\rm ret}\) with the eight source pieces above:
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item \emph{Eleven bare primitives and late \(C^0\) vs.\ early \(L^1_{\rm loc}\) domain.}
+Compressing the continuum Darboux-factored state onto factor-first rectangular Fock spaces (occupation cutoff \(n\ge 2\)) with domain-safe spectator extensions yields graph-norm convergence as \(n\to\infty\) under finite first number moments \(\operatorname{Tr}(\rho(1+N_{\rm act}))<\infty\).
+On the late domain \(T\ge T_-\), all eleven bare primitives \(p_0^{\rm bare},\dots,p_{10}^{\rm bare}\) converge pointwise in \(C^0\); across an early incoming reflection knot at \(r=0\), bare \(H^3\) profiles yield \(L^1_{\rm loc}\) stress integrability (and pointwise convergence for \(C^3_c\subset H^3_c\) profiles).
+\item \emph{Driven weak Ward identity from one common label-space action.}
+Under the common Hadamard subtraction with driven scalar contact \(+\frac{1}{4\pi^2}g_{\mu\nu}[v_1(P_V)]\) and bundle contact \(+\frac{1}{4\pi^2}g_{\mu\nu}\operatorname{tr}[v_1(P_{\rm bun})]\), every setting \(k\in\Omega\) satisfies the weak Ward identity
+\begin{equation}\label{sup:ret-wardid}
+ -\frac12\int\sqrt{-g}\,\delta g^{\mu\nu}\,T_{\mu\nu}^{(k)}\,d^4x = J_k[\eta]
+ \qquad \bigl(J_k[\eta]=+\delta_X S_{\rm known}[\eta]\bigr),
+\end{equation}
+with no hidden trace multiples.
+\item \emph{Global deterministic floors and positive-coframe closure.}
+At one sufficiently large mass scale \(\mathsf M\), the trace-reversed residual \(T:=\operatorname{Ric}-\operatorname{TR}(\kappa T_{\rm known})\) admits a globally continuous pressure \(P\) such that \(K=T+Pg\succ 0\) everywhere across Stages~I--IV, solving the continuous-coefficient weak coframe Einstein and label Euler equations of Section~\ref{sup:action} across the cubic replay fronts.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\emph{(i)} For any domain-safe spectator operator \(A\) with Fock cutoff projection \(\Pi_0\) and complement \(\Pi_\perp=1-\Pi_0\), the symmetric extension \(\widehat A=\Pi_0 A \Pi_0+\Pi_\perp A \Pi_0+(\Pi_\perp A^\dagger \Pi_0)^\dagger\) stays uniformly bounded relative to \((1+N_{\rm act})^{1/2}\), giving graph-norm convergence as \(n\to\infty\) whenever \(\operatorname{Tr}(\rho(1+N_{\rm act}))<\infty\).
+On \(T\ge T_-\), the arriving \(H^3\oplus H^2\) F/D rails are strictly outgoing on \(57<X<65\) and never refocus at \(r=0\), so all eleven bare primitives converge pointwise in \(C^0\).
+Across an early incoming reflection knot at \(r=0\), the \(H^3\) spline profiles remain square-integrable in first derivatives, yielding genuine \(L^1_{\rm loc}\) (though not \(L^\infty_{\rm loc}\)) stress integrability, which suffices for distributional integration in~\eqref{sup:ret-wardid} (while \(C^3_c\subset H^3_c\) profiles give pointwise evaluation).
+
+\emph{(ii)} Evaluating the renormalized divergence of each sector under the common Hadamard subtraction gives:
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+\item on compensated scalar sectors (\(\phi_2,\phi_3\)),
+\[
+ \nabla^\mu T_{\mu\nu} = -\frac12[B]\,\partial_\nu V_{\rm comp} + F_\nu^{\rm fixed} + F_\nu^{\rm controller} ;
+\]
+\item on common-principal plates (including writer cleanup with nonzero \(F_{TX}\)),
+\[
+ \nabla^\mu T_{\mu\nu}^{\rm bun} = \operatorname{tr}\bigl([D_{x'}^\mu B]F_{\mu\nu}\bigr) - \frac12\operatorname{tr}\bigl([B](\nabla_\nu M+[\mathcal A_\nu,M])\bigr) + F_\nu^{\rm fixed},
+\]
+with exact vanishing of the renormalized skew-contact
+\[
+ \operatorname{tr}\bigl(\mathcal A_\nu[P_{{\rm bun},x'}B]\bigr) = -\frac{3}{4\pi^2}\operatorname{tr}\bigl(\mathcal A_\nu[v_1(P_{\rm bun})]\bigr) \equiv 0 ;
+\]
+\item across the partial-pulse sequence~\eqref{sup:ret-drive} for rough \(H^3_c\) fronts, strong \(H^3_c\) smooth approximation of the front and its Hilbert covariance mate \(g=-\mathcal H f\) passes the 4D off-shell additive diffeomorphism identity to the limit in \(L^1_{\rm loc}\) via \(\|uw-\tilde u\tilde w\|_{L^1}\le\|u-\tilde u\|_{L^2}\|w\|_{L^2}+\|\tilde u\|_{L^2}\|w-\tilde w\|_{L^2}\).
+\end{itemize}
+Adding the global dust-absorption force \(\kappa\nabla^\mu T^{\rm d}_{\mu\nu}=\frac{2H(v)\mathsf w'(r)}{Br^2}(dv)_\nu\), the unified \(\rho_j\)-weighted material action~\eqref{sup:ret-matact}, and the susceptibility-coupled acoustic branches~\(a_j[g,X]\) yields~\eqref{sup:ret-wardid} identically for every \(k\in\Omega\) (with the trace-detection check ruling out hidden trace multiples).
+
+\emph{(iii)} Across Stages~I--IV, the deterministic geometric residual satisfies the positive-cone pressure criterion \(t+Y+\sqrt{ab}>0\) on every compact chart (where \(t\) is the angular-plus-mixed trace margin, \(Y\) is the mixed-flux shift, and \(a,b>0\) are the two radial null-frame floors)---using the uniform-in-\(s\) bracket on the retiring core after frozen radial-shift removal \(\tilde t=t+\int_0^r D_*\) and \(p=-\mathcal P_{\rm pulse}\) (the conformal pulse trace shift) on the Stage~III Planck pad---with slack \(c_{\rm geom}q(u)I\).
+On the compact post-archive bend \(K_{\rm bend}\), reserving \(c_K:=\frac12 c_q c_{\rm geom}>0\) (for the core-floor proportionality constant \(c_q>0\)) before choosing the lowering parameter \(\epsilon_{\rm m}>0\) against the bend-stress ceiling \(B_K\) so that \(\epsilon_{\rm m}B_K<\frac12 c_K\) prevents circularity.
+On the exterior, in the null frame \((K,N)\) of the full trace-reversed residual \(T=\operatorname{Ric}-\operatorname{TR}(\kappa T_{\rm known})\), setting
+\[
+ P_\gamma := T_{KN} + \frac{\gamma}{2}\sqrt{T_{KK} T_{NN}}
+\]
+yields strict exterior kinetic positivity \(T+P_\gamma g\succ 0\); simultaneously, at one sufficiently large~\(\mathsf M\), the compact deterministic pressures and the released-region reserve (using \(U=c_Y^{-1}\) and \(h^4/\mathsf M^2=\mathsf M^2/B^4\)) satisfy their respective positivity bounds across all eight source pieces.
+Gluing the compact and exterior pressures convexly via Lemma~\ref{sup:action-glue} gives one globally continuous pressure~\(P\) with \(K=T+Pg\succ 0\) everywhere; Proposition~\ref{sup:actionprop} then solves the continuous-coefficient weak coframe Euler equations across the cubic replay fronts.
+\end{proof}
+
+\subsection{The outgoing field via \texorpdfstring{\(\mathcal Z\)}{Z}-interpolation from the post-clock-six field-off cut}\label{sup:ret-out}
+
+Let \(S_{\rm off,long}:=\{t=T_{\rm off,long}\}\) be a Cauchy surface chosen \emph{strictly after} the final clock-six \(\phi_4\) mark launch and all passive falling edges (in particular, strictly after \(T_{\rm prog}=T_-+s_0+64d\); the \(+800\) inverse replay cut~\(T_+\) is \emph{not} the final field-off cut, since all late twelve-bundle \(\phi_4\) emissions and pickups occur at \(T\ge T_-+s_0\ge T_-+830\)).
+Above~\(S_{\rm off,long}\), all four scalar fields are completely free, and the late metric~\eqref{sup:ret-stage4} satisfies every hypothesis of Proposition~\ref{sup:ent-map}, yielding the symplectic isomorphism
+\[
+ W_{\rm new} : \dot H^{1/2}_u(\mathbb R;L^2(S^2)) \xrightarrow{\;\simeq\;} \mathcal Z(S_{\rm off,long})
+ := \dot H^{1/2}(S_{\rm off,long})\oplus \dot H^{-1/2}(S_{\rm off,long}) .
+\]
+
+Crucially, because the arriving and replayed \(F/D\) station modes on~\(\phi_2,\phi_3\) have \emph{cubic spline edges} in \(H^3\oplus H^2\) (not \(C^\infty\)), strong Weyl continuity on~\(\mathcal Z(S_{\rm off,long})\) cannot be deduced by asserting that every coupling uses smooth test functions.
+Instead, we establish it directly by symplectic \(\mathcal Z\)-interpolation across the finite-energy station rows.
+
+\begin{proposition}[\(\mathcal Z\)-interpolation and zero-error terminal identification]\label{sup:ret-outprop}
+\leavevmode
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item \emph{Two-way \(\mathcal Z\)-isomorphisms across cubic spline rows.}
+Every compactly supported finite-energy station form factor \(z=(q_z,\pi_z)\in H^1_c\oplus L^2_c\) (in particular, every transported \(H^3\oplus H^2\) arriving or inverse-replay row) belongs simultaneously to the energy space \(X=\dot H^1\oplus L^2\) and to its symplectic dual \(Y=L^2\oplus\dot H^{-1}\).
+Indeed, compactly supported \(q_z\in H^1_c\subset L^2\) and compactly supported \(\pi_z\in L^2_c\subset L^{6/5}\hookrightarrow\dot H^{-1}\) by the 3D dual Sobolev embedding.
+Consequently, every partial pulse and every completed finite-rank canonical stage~\(L_a\) acts as a bounded invertible symplectic operator on both \(X\) and~\(Y\), hence by complex interpolation on \(\mathcal Z=[X,Y]_{1/2}\):
+\begin{equation}\label{sup:ret-ziso}
+ \|L_a^{\pm 1}\|_{\mathcal Z\to\mathcal Z}\le C_a,
+ \qquad
+ \mathcal S : \mathcal Z_{\rm pre} \xrightarrow{\;\simeq\;} \mathcal Z(S_{\rm off,long}) .
+\end{equation}
+\item \emph{Zero-error terminal transport of subnormalized blocks and correlations.}
+In the physical representation on~\(S_{\rm off,long}\), the two-point covariance obeys \(|C_{\rm off,long}(z,z')|\le C\|z\|_{\mathcal Z}\,\|z'\|_{\mathcal Z}\) (in the \(\mathcal Z(S_{\rm off,long})\) norm) across all four species, including the \(H^3\oplus H^2\) cubic-edge modes.
+Therefore the Weyl operators extend continuously to all of \(\mathcal Z(S_{\rm off,long})\), pulling back via~\(W_{\rm new}\) identifies \(\mathfrak A_{\rm out}(\Scri)\) identically with the complete field von Neumann algebra on~\(S_{\rm off,long}\) in the same normal GNS representation, and the identity identification transports every unnormalized reading block~\(Y_c\) of Proposition~\ref{sup:ret-words} together with arbitrary complementary correlations without adding any transport error.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For each finite-energy station row \(z=(q_z,\pi_z)\in H^1_c\oplus L^2_c\), the linear functional \(y\mapsto\sigma(z,y)\) is bounded on~\(Y\) (because \(z\in X\)) and bounded on~\(X\) (because \(q_z\in L^2\) and \(\pi_z\in L^{6/5}\hookrightarrow\dot H^{-1}\) yield \(z\in Y\)).
+Therefore every rank-one shear \(y\mapsto y+\lambda\sigma(z,y)z\) and every field--oscillator pulse coupling~\(L_a\) maps \(X\to X\) and \(Y\to Y\) continuously, with the same holding for its inverse~\(L_a^{-1}\) by symplectic preservation.
+Complex interpolation between \(X\) and \(Y\) gives the bounded two-way isomorphism \(L_a^{\pm 1}\) on \(\mathcal Z=[X,Y]_{1/2}\).
+Composing with the smooth background/plate evolution from the pre-programme surface to~\(S_{\rm off,long}\) (bounded on \(X\), \(Y\), and~\(\mathcal Z\) as in Lemma~\ref{sup:ent-cont}) establishes~\eqref{sup:ret-ziso}.
+Pulling the physical covariance back to the pre-programme state (plus finite-second-moment oscillators) yields \(|C_{\rm off,long}(z,z')|\le C\|z\|_{\mathcal Z}\|z'\|_{\mathcal Z}\), which gives strong Weyl continuity on \(\mathcal Z(S_{\rm off,long})\), identifies \(\mathfrak A_{\rm out}(\Scri)\) with the complete field algebra at~\(S_{\rm off,long}\) via~\(W_{\rm new}\), and leaves all material, register, and reference tensor factors completely untouched, preserving every subnormalized block~\(Y_c\) and all complementary correlations identically.
+\end{proof}
+
+\subsection{Partial-pulse locality scope}\label{sup:ret-partial}
+
+Because the station drive~\eqref{sup:ret-drive} couples one local oscillator quadrature~\(\mathsf X\) directly to the spatially extended Green pairing \(\mathsf J(z)\) across the station body, its \emph{completed} map~\eqref{sup:ret-map} respects the physical light cones (the arriving modes lie in the causal past of the station at the first pulse, and the delayed modes lie in the causal future of the last pulse), whereas an \emph{incomplete} partial pulse exhibits a non-causal within-body response.
+
+\begin{proposition}[Partial-pulse operator commutator, reverse test, and causal-replacement defect]\label{sup:ret-pulse}
+Consider the first exchange pulse \(V=\exp(-ia\mathsf X\,\mathsf J(z))\) (\(a=\chi(t)-\chi(s)\ne 0\), \(z=b_{D,1}\ne 0\)) for a rail of~\(D\), where the oscillator is localized in a region spacelike to an auxiliary-field test region \(O\subset L_D\) at time~\(t\) on which \(q_z(t)\ne 0\).
+Let \(y\) have Cauchy data \((0,\pi_y)\) supported in~\(O\) with \(c:=\Omega(z,y)\ne 0\), and let \([\mathsf X,Y_m]=i\).
+Then:
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item \emph{Exact operator-norm spacelike commutator:} For all real \(b,r\in\mathbb R\),
+\begin{equation}\label{sup:ret-comm}
+ V^{-1}\mathsf J(y)V = \mathsf J(y)-ac\,\mathsf X ,
+ \qquad
+ \bigl\|\bigl[e^{ib Y_m},\,V^\dagger e^{ir\mathsf J(y)}V\bigr]\bigr\|
+ = 2\bigl|\sin\!\bigl(\tfrac12 rabc\bigr)\bigr| .
+\end{equation}
+In particular, choosing \(r>0\) with \(\mathsf w:=\langle V^\dagger e^{ir\mathsf J(y)}V\rangle\ne 0\) and \(b=\pi/(rac)\) flips the expectation from \(\mathsf w\) to \(-\mathsf w\) and attains the maximal commutator norm~\(2\).
+\item \emph{Reverse field-to-material test:} Symmetrically, applying the spacelike field Weyl operator \(e^{ir\mathsf J(y)}\) at~\(O\) conjugates the oscillator Weyl operator \(V^\dagger e^{ib Y_m}V=e^{ib(Y_m-a\mathsf J(z))}\) by the phase \(e^{-irabc}\) (with exact operator-norm commutator \(\|[e^{ir\mathsf J(y)},V^\dagger e^{ib Y_m}V]\|=2|\sin(\tfrac12 rabc)|\)), flipping \(\langle V^\dagger e^{ib Y_m}V\rangle\) from \(\mathsf w'\ne 0\) to \(-\mathsf w'\) at \(r=\pi/(bac)\).
+\item \emph{Causal-replacement defect:} Any strictly causal internal controller unitary~\(V_{\rm loc}\) whose support respects microcausality between~\(O\) and the oscillator satisfies \([e^{ib Y_m},V_{\rm loc}^\dagger e^{ir\mathsf J(y)}V_{\rm loc}]=0\), whence the operator-norm distance to the regulated partial pulse obeys
+\begin{equation}\label{sup:ret-defect}
+ \bigl\|V^\dagger e^{ir\mathsf J(y)}V - V_{\rm loc}^\dagger e^{ir\mathsf J(y)}V_{\rm loc}\bigr\|
+ \ge \bigl|\sin\!\bigl(\tfrac12 rabc\bigr)\bigr|
+ \qquad (\text{reaching } 1\text{ at } rabc=\pi) .
+\end{equation}
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Because \(q_z\) cannot vanish identically away from the oscillator location without forcing \(\pi_z=0\) and \(z=0\), there exist \(t\) with \(\dot\chi(t)\ne 0\) and a small region \(O\subset L_D\) spacelike to the oscillator at \(s<t\) on which \(q_z(t)\ne 0\) and \(c=\Omega(z,y)\ne 0\).
+All other simultaneous pulses commute with \(\mathsf J(y)\) by~\eqref{sup:ret-orth} and species separation, so \(V^\dagger\mathsf J(y)V=\mathsf J(y)-ac\mathsf X\).
+Using \(e^{ibY_m}e^{ir(\mathsf J(y)-ac\mathsf X)}e^{-ibY_m}=e^{-irabc}e^{ir(\mathsf J(y)-ac\mathsf X)}\) gives
+\[
+ \bigl[e^{ib Y_m},\,V^\dagger e^{ir\mathsf J(y)}V\bigr]
+ = \bigl(e^{-irabc}-1\bigr)\bigl(V^\dagger e^{ir\mathsf J(y)}V\bigr)e^{ib Y_m} .
+\]
+Since the right-hand factors are unitary, the operator norm equals \(|e^{-irabc}-1|=2|\sin(\frac12 rabc)|\), proving~\eqref{sup:ret-comm}.
+Item~(ii) follows identically from \(V^\dagger Y_m V=Y_m-a\mathsf J(z)\) (since \([i a\mathsf X\mathsf J(z),Y_m]=-a\mathsf J(z)\) for \([\mathsf X,Y_m]=i\)).
+Item~(iii) follows from the triangle inequality applied to \([e^{ibY_m},\,V^\dagger e^{ir\mathsf J(y)}V-V_{\rm loc}^\dagger e^{ir\mathsf J(y)}V_{\rm loc}]\) using \(\|e^{ibY_m}\|=1\).
+\end{proof}
+Thus~\eqref{sup:ret-drive} is explicitly a regulated finite-form-factor controller rather than a microcausal internal model of the station body (Table~\ref{tab:ret-lean}).
+
+\subsection{Assembly proof of Proposition~\ref{P-prop:retimed}}\label{sup:ret-assembly}
+
+\begin{proof}[Proof of Proposition~\ref{P-prop:retimed}]
+Combine the components established in Sections~\ref{sup:ret-geo}--\ref{sup:ret-partial} on the single four-stage spacetime~\(g_{\rm ret}\) at one sufficiently large mass scale~\(\mathsf M\):
+\begin{enumerate}[label=(\arabic*), itemsep=1pt]
+\item \emph{Geometry, loaded Planck-curvature event, calendar, and future completeness:} Proposition~\ref{sup:ret-annprop} establishes the static receiver annulus~\eqref{sup:ret-ann} across the complete general calendar \(s_0+64d\) (\(s_0\ge 830\)), the fixed optical bypass gap, the Stage~III loaded Planck-scale curvature event \(\ell_{\rm P}^2 R_4[g_{\rm ret}]=1\) with zero radiation waste, positive mass-loss rate~\eqref{sup:ret-lum}, vanishing limiting Bondi mass \(M_B(u)\to 0\), and future causal geodesic completeness.
+\item \emph{Pre-centre incoming writer, exact receiver, and chronological word outputs:} Section~\ref{sup:ret-writer} prepares the arriving \(H^3\oplus H^2\) rails on~\(\phi_2,\phi_3\) with zero unpaid \(\mathscr I^-\) flux and whole-reference distance~\(e_{\rm prep}\); Lemmas~\ref{sup:ret-splitlem}, \ref{sup:ret-translem}, and~\ref{sup:ret-align} realize the exact Heisenberg capture and inverse replay~\eqref{sup:ret-map} with the \(4\epsilon\) principal/mass mask; Section~\ref{sup:ret-prog} and Proposition~\ref{sup:ret-words}(i) realize all late \(\phi_4\) twelve-bundle marks via the degree-six two-rail collector code, occupied-cell release, covariant proper-clock fuel compensation, and circular spectator~\(\mathfrak S_{\rm long}\), matching Lean's chronological instrument within \(e_{\rm prep}+\eta+\sqrt\delta+\frac\delta2\) across all legal words and cuts.
+\item \emph{One word-independent Einstein source and driven weak Ward closure:} Proposition~\ref{sup:ret-words}(ii), Lemma~\ref{sup:ret-wf}, and Theorem~\ref{sup:ret-ward} prove that all eight renormalized stress pieces (\(0\)--\(7\)) and all eleven bare primitive limits converge as the occupation cutoff \(n\to\infty\) to one word- and input-independent physical tensor obeying the action-derived weak Ward identity~\eqref{sup:ret-wardid} and closing the global positive-coframe Einstein and weak label Euler equations across the cubic replay fronts.
+\item \emph{Zero-error terminal outgoing identification and explicit partial-pulse scope:} Proposition~\ref{sup:ret-outprop} constructs the symplectic isomorphism~\(W_{\rm new}\) from the true post-clock-six field-off cut~\(S_{\rm off,long}\) via \(\mathcal Z\)-interpolation across the \(H^3\oplus H^2\) spline edges, identifying \(\mathfrak A_{\rm out}(\Scri)\) with the complete field algebra at~\(S_{\rm off,long}\) and carrying every reading table~\(Y_c\) with zero added transport error.
+Proposition~\ref{sup:ret-pulse} records the exact partial-pulse spacelike Weyl commutator~\eqref{sup:ret-comm} and causal-replacement defect~\eqref{sup:ret-defect}.
+\end{enumerate}
+Together these discharge every continuum hypothesis of the retimed master theorem in Table~\ref{tab:ret-lean}, completing the proof of Proposition~\ref{P-prop:retimed}.
+\end{proof}
+
+\subsection{Correspondence with Lean}\label{sup:ret-lean}
+
+All modules below live in \lean{Closure/Smoothness/}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.42\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:ret}.}\label{tab:ret-lean}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{clearance}, \lean{plates}, \lean{stations}, \lean{service}, \lean{chronology} in \lean{RetimedCalendar.lean} & General \(s_0+64d\) late calendar~\eqref{sup:ret-cal}, static annulus~\eqref{sup:ret-ann}, bypass gap, and four 16-stage service intervals (Proposition~\ref{sup:ret-annprop}). \\
+\lean{at\_infinity} in \lean{RetimedBondi.lean}; \lean{retimed\_bondi\_\allowbreak mass\_zero\_\allowbreak and\_remnant\_\allowbreak control} in \lean{RetimedRegulatedHistory.lean} & Stage~IV shield release~\eqref{sup:ret-stage4}, positive luminosity~\eqref{sup:ret-lum}, \(M_B(u)\to 0\), and future causal geodesic completeness (Proposition~\ref{sup:ret-annprop}(iii)--(iv)). \\
+\lean{execute}, \lean{mounted}, \lean{faithful}, \lean{literal} in \lean{RetimedMounted.lean} & Four-loop alignment and three-pulse canonical exchange~\eqref{sup:ret-map} (Lemma~\ref{sup:ret-align}). \\
+\lean{capture}, \lean{cut}, \lean{outgoing} in \lean{RetimedImageSwap.lean}; \lean{Replay}, \lean{Preserved}, \lean{chronology} in \lean{RetimedTwinReplay.lean} & Parallel two-rail capture/replay on \(\phi_2,\phi_3\), orthogonal subspaces~\eqref{sup:ret-orth}, and chronological complement preservation (Lemmas~\ref{sup:ret-splitlem}--\ref{sup:ret-align}). \\
+\lean{OccupiedNativeInlet.lean} (\lean{Raw}, \lean{Tagged}, \lean{A\textsubscript{1}}, \lean{energy}, \lean{on\_code}, \lean{off\_code}, \lean{both}) & Occupied-cell release on the unit-occupation sector, off-code fallback, and unconditional \(N_s+1\) rest charge (Section~\ref{sup:ret-prog}). \\
+\lean{TaggedRadiationContact.lean} (\lean{Stock}, \lean{drive}, \lean{source}, \lean{memory}, \lean{both}, \lean{fallback}); \lean{RetimedWriter.lean} (\lean{writer}, \lean{fresh}, \lean{fresh\_pair}) & Degree-six two-rail collector code~\eqref{sup:ret-six}--\eqref{sup:ret-sixid}, local \(\phi_4\) pads with \(f_{\rm write}=f_{\rm pick}=0\) and \(\mathrm{addr}_{\rm write}\ne\mathrm{addr}_{\rm pick}\). \\
+\lean{issued}, \lean{issued\_price}, \lean{issued\_record} in \lean{RetimedIssuedMasterInput.lean}; \lean{IssuedAll}, \lean{Ready}, \lean{prepare} in \lean{RetimedPreparedCuts.lean}; \lean{Exhaust}, \lean{on\_source}, \lean{full\_source} in \lean{RetimedActualExhaustion.lean}; \lean{retimed\_chronological\_\allowbreak capture\_inverse\_\allowbreak replay\_and\_stress} in \lean{RetimedRegulatedHistory.lean} & Pre-centre incoming writer (Section~\ref{sup:ret-writer}), circular spectator~\(\mathfrak S_{\rm long}\), chronological capture/inverse replay and stress consistency, and reader accuracy (Proposition~\ref{sup:ret-words}). \\
+\lean{Cauchy}, \lean{follow}, \lean{coordinate\_return}, \lean{coordinate\_pair} (\lean{.normal}, \lean{.write}, \lean{.collect}; channels \lean{a.C}, \lean{a.F}/\lean{a.D}) in \lean{RetimedNamedSource.lean} & Chronological unconditioned quadratic moment pullback across normal, writer, and collector steps for the compensated rails (\(\phi_2,\phi_3\)) and the collector/spectator channels (\(\phi_4,\phi_1\)) (Section~\ref{sup:ret-stress}, \eqref{sup:ret-twocut}). \\
+\lean{HistoryAt.fromPhysical}, \lean{primitive\_cost}, \lean{finite\_cost} (\lean{Filter.atTop}, \lean{Tagged}, \lean{Stock}, \lean{Bench.book}, \lean{clock.settled}) in \lean{RetimedPhysicalHistory.lean} & Convergence of all eleven bare primitives \(p_0^{\rm bare},\dots,p_{10}^{\rm bare}\) as the Fock occupation cutoff \(n\to\infty\) on the late \(C^0\) domain via factor-first rectangular compression and domain-safe spectator extensions \(\widehat A\), with dated fees added once to the settled material baseline (Theorem~\ref{sup:ret-ward}(i)). \\
+\lean{HistoryAt.ward}, \lean{trace\_detect} in \lean{RetimedWardSource.lean} & Driven scalar/bundle contact identities, unified \(\rho_j\)-weighted material action~\eqref{sup:ret-matact}, rough \(H^3_c\) \(L^1_{\rm loc}\) pulse convergence, and weak Ward equation~\eqref{sup:ret-wardid} (Theorem~\ref{sup:ret-ward}(ii)). \\
+\lean{RetimedJointExponents.lean} (\lean{B}, \lean{D}, \lean{K}), \lean{RetimedLoadedAge.lean}, \lean{RetimedLatePowers.lean} (\lean{Late.top}) & Fixed graph orders \((B_{\rm gr},D_{\rm gr},K_{\rm gr})\), joint exponent window~\eqref{sup:ret-expwin}, \(d=0,p=\frac74\), and uniform late margin \(\frac{91}{16}+\frac34 k<6\) (Section~\ref{sup:ret-geo}, Piece~4). \\
+\lean{RetimedSourcePieces.lean} (\lean{terms 0..7}); \lean{HistoryAt.inside}, \lean{HistoryAt.released} in \lean{RetimedInteriorWitness.lean}; \lean{HistoryAt.outside} in \lean{RetimedExteriorWitness.lean}; \lean{Released}, \lean{Scale.installed\_load} in \lean{RetimedReleasedReserve.lean} & Simultaneous eight-piece (Pieces~0--7) compact, released (\(U=c_Y^{-1}\), \(h^4/\mathsf M^2=\mathsf M^2/B^4\)), and exterior (\(P_\gamma\)) positive-coframe bounds at one large~\(\mathsf M\) (Section~\ref{sup:ret-stress}, Theorem~\ref{sup:ret-ward}(iii)). \\
+\lean{retimed\_symplectic\_\allowbreak energy\_and\_\allowbreak zero\_error\_\allowbreak terminal\_\allowbreak transport} in \lean{RetimedRegulatedHistory.lean} & Post-clock-six field-off cut~\(S_{\rm off,long}\), \(\mathcal Z\)-interpolation~\eqref{sup:ret-ziso} across \(H^3\oplus H^2\) spline fronts, and zero-error \(\Scri\) algebra identification (Proposition~\ref{sup:ret-outprop}). \\
+\lean{retimed\_partial\_\allowbreak pulse\_\allowbreak spacelike\_\allowbreak weyl\_\allowbreak response}, \lean{retimed\_regulated\_\allowbreak history\_\allowbreak master\_\allowbreak return} in \lean{RetimedRegulatedHistory.lean} & Partial-pulse commutator~\eqref{sup:ret-comm}, reverse test, causal-replacement defect~\eqref{sup:ret-defect} (Proposition~\ref{sup:ret-pulse}), and assembly proof (Section~\ref{sup:ret-assembly}). \\
+\bottomrule
+\end{longtable}
+\end{center}

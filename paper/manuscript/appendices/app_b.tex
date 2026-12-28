@@ -1,0 +1,219 @@
+% Part 1 (this commit): the H0--H9 list owed by Sections 1, 3 and 11. Source: the proposal's
+% companion specification, DICTIONARY_AND_DEMARCATIONS.md section 3.1 (lines 248-261).
+% Further parts (typed layer definitions, translation bounds, closure proofs) follow.
+\section{Typed layer definitions, translation bounds and closure proofs}\label{app:b}
+
+This appendix supports Section~\ref{sec:s03}. Appendix~\ref{app:b-2} gives the typed definitions of
+the constructed finite layer and the bounded translation, and Appendices~\ref{app:b-3}--\ref{app:b-5}
+prove terminal-test completeness (Proposition~\ref{prop:terminal}), the conditional closure theorem
+(Theorem~\ref{thm:closure}) and the approximate finite closure assembly
+(Proposition~\ref{prop:approx}). Appendix~\ref{app:b-1}, at the end, records for reference the hypotheses H0--H9 of the conditional integration theorem that the
+original proposal's companion specification proposes without proof. Section~\ref{sec:s11} reports
+that one requirement of H4, the unequal-law condition, fails on the declared fixed-schedule carrier,
+so the conjunction of H0--H9 cannot be instantiated there.
+
+\subsection{Typed definitions and the bounded translation}\label{app:b-2}
+The objects the constructed finite layer is built from, and what carrying them to the actual radiation keeps.
+
+
+The finite unitary framework of Section~\ref{sec:s03} has \(n\) wires, emitted one per clock in a fixed order. At
+clock \(t\) the first \(t\) wires form the radiation and the rest the hole.
+\begin{description}[leftmargin=1.5em,style=nextline,itemsep=2pt]
+\item[Legal schedule \(\mathcal G\).] A word of Clifford gates for each clock \(t=0,\dots,n-1\), each
+gate acting only on wires still in the hole at that clock. Each word is embedded into the common wire
+coordinates; the compiled word up to clock \(t\) is the concatenation of the embedded words before
+it, and its unitary is the cumulative evolution.
+\item[Typed description.] A map from a declared set of states to a declared set of values. Its type
+fixes which states it applies to and which values it may return; nothing outside the type is in its
+scope.
+\item[Legal chronological instrument.] A word of actions of three kinds, each tied to a clock. A
+\emph{tick} applies the schedule's step at its clock, acting on the live hole, and is the only action
+that advances the clock. A \emph{native instruction} acts on the current radiation and an ancilla
+pool, as a layer of gates or a round of measurements, possibly on several wires at once. An
+\emph{infaller primitive} is a declared action at its clock with its own declared support, which may
+span both sides of the cut. Legality requires the actions to occur in clock order, each at the clock
+reached by the ticks before it.
+\item[Admitted context.] An ancilla count no larger than the cap, together with a legal word starting
+at clock zero that respects declared limits: total word length, counting ticks; number of native
+instructions; gate layers; gates; measurement rounds; \(T\) gates; and infaller primitives.
+Membership is decided by these bounds and the causal order alone; no state, target or success
+condition enters the definition. The empty word is always admitted, so an idle context exists at
+every cap and limit. A separate rule, the handler, may read the visible record of a context.
+\item[Constructed host.] A finite set of preparation labels, admitted contexts and visible histories,
+each history with its state and its probability.
+\item[Whole-prefix instrument.] For an ordered prefix of a specified word, the instrument that runs
+those actions, keeps their visible outcome record, sums over the Kraus histories that are not
+recorded, and keeps the live ancillas so that the run can continue. On a branch of positive
+probability its output, normalized, is the branch's conditional state. The unnormalized output of a branch of probability zero is the zero operator. For such a branch the construction instead returns a fallback density, fixed for the given instrument and input as the output of the outcome-forgetting channel. It is a convention, not the null branch's output and not a physical conditional state.
+\item[Strictness witness.] A pair of admitted inputs, or of supported histories, that a coarser
+description cannot separate while a declared finer description or test law can.
+\end{description}
+
+On the host the layer supplies probability laws, whole-prefix instruments, branches of positive
+probability and strictness witnesses. The bounded translation reads these objects on the actual
+radiation, and its preservation statements are of three kinds.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Relabelling.} Moving a native code to other wire names keeps the same word and exactly
+the same resource bill (ancilla count, depth, gate depth, measurement rounds, gate count, \(T\) count and
+\(T\) depth).
+\item \emph{Embedding.} A decoder acting at cut \(t\) becomes a clock-zero context by prefixing the
+\(t\) ticks that bring the schedule to that cut. The context's length is \(t\) plus the decoder's
+length, so the embedding exists only when the decoder and its tick prefix fit every declared limit,
+the length limit included; fitting the native limits alone is not enough.
+\item \emph{Same output.} Start the embedded context on the initial source, and the decoder on that
+source already evolved to cut \(t\). Their full joint states of reference, hole and selected outputs
+are equal, the outputs being chosen by the decoder's own end selector. The tick prefix is applied
+once, inside the context.
+\end{enumerate}
+The reference registers, the formation register, any formation purifier and the wires still inside
+are kept until their specified discards. Selected quantum outputs belong to this completed output,
+not to the ordinary visible record.
+
+Separately, the translation states the closure targets as a six-coordinate vector. Its coordinates keep their own units. The two prediction coordinates are extended Kullback--Leibler divergences in nats, and the three recovery coordinates are counts of interior wires. The Bell coordinate is the positive part of the shortfall of the pair's fidelity below \(1-\delta\). No coordinate is added to another or given a common unit. For a tolerance with \(0\le\delta\le1\), the vector is zero exactly when the six targets hold; a zero Bell coordinate certifies fidelity at least \(1-\delta\). For \(\delta>0\) this falls short of fidelity one; at \(\delta=0\), together with the bound \(F\le1\), it gives \(F=1\). These are
+Lean-core statements; the layer identifies no physical spacetime.
+
+\subsection{Terminal-test completeness}\label{app:b-3}
+Why the admitted terminal tests see exactly the current radiation state, and no more.
+
+
+Proposition~\ref{prop:terminal} rests on two facts. If the radiation is empty, its density is unique
+and there is nothing to prove. Otherwise, an admitted terminal test can measure each radiation wire
+in the \(X\), \(Y\) or \(Z\) basis: no gate for \(Z\); a Hadamard for \(X\); and an \(S^\dagger\)
+followed by a Hadamard for \(Y\). Doing this on all wires at once takes at most two gate layers before the single round of \(Z\) measurements on the whole register: the \(S^\dagger\) gates on the \(Y\)-wires, then the Hadamards on the \(X\)- and \(Y\)-wires. A free Boolean function of the outcome
+string then gives the indicator of any set of outcomes. The laws of these tests determine the
+expectation of every Pauli string on the radiation, and those expectations determine the radiation
+density operator. Conversely, every admitted test is a measurement of the current radiation alone,
+so its law depends only on that density. Together these give the equivalence at every clock. Two
+layers are what this construction uses; the proposition does not claim that fewer layers fail.
+
+The strictness witness is explicit. At the terminal cut of one fixed schedule, two actual sources
+put two radiation wires in Bell states of opposite phase, \((|00\rangle\pm|11\rangle)/\sqrt2\), next
+to a common spectator. The two radiation states have the same clock and the same full spectrum. Every
+single-wire marginal is the same, so every declared bin of single-wire outcome probabilities agrees,
+at every bin precision. One admitted test separates them. It applies one Hadamard layer on the two paired wires and then the full \(Z\) round. Its handler outputs the parity of the two paired bits: the parity is even with
+probability one for one phase and odd with probability one for the other.
+
+\subsection{Proof of the conditional closure theorem}\label{app:b-4}
+How the three premises of Theorem~\ref{thm:closure} give its six targets, and why the resource result needs only legality and the cap.
+
+
+Write \(y\) for a reading: the clock together with the radiation Rényi-2 entropy, rounded down to an
+integer and capped at the wire count. Write \(h\) for a microscopic history: a clock together with a
+preparation label. Each history has a definite next reading, that of the same label at the next
+clock. The predictive loss of a total kernel \(K\) is the expected Kullback--Leibler (KL) divergence from
+the point law at the history's next reading to \(K\) at its current reading. It splits exactly as
+\begin{equation}\label{eq:c3-loss-split}
+\text{loss}(K)=\text{(intrinsic prediction deficit)}+\text{(law error of }K\text{)}.
+\end{equation}
+The deficit measures what the history adds, beyond the current reading, about the next reading. The
+law error is the expected divergence from the actual conditional row to \(K\) on rows of positive
+probability. The deficit does not depend on \(K\). This argument concerns the rounded-down reading
+of the exact theorem; the approximate assembly of \ref{app:b-5} uses a different rounding.
+
+\emph{Prediction targets.} Premise (i) says that on every row \(y\) of positive probability the
+actual conditional row equals \(\Kisl(y)\). Because \(\Kisl\) is deterministic, every history of
+positive mass at a reading \(y\) moves to the same next reading. Two such histories with the same
+current reading therefore have the same next reading, so the history adds nothing and the deficit is
+zero, which is target (a). The law error of \(\Kisl\) is zero, which is target (b). Since the
+deficit is fixed, a total kernel minimizes the loss exactly when its law error is zero, that is,
+exactly when it agrees with the actual row, and hence with \(\Kisl\), on every row of positive
+probability. Rows of zero probability do not enter the loss, so a minimizer may take any value
+there.
+
+\emph{Recovery and Bell targets.} Targets (c)--(e) assert that each kind of recovery holds at its
+least interior-access budget at the chosen cut. For each kind, the target holds at a budget exactly
+when the budget is at least the schedule's minimum, which is a separately proved fact about the
+schedule; taking the budget equal to the minimum gives the target. Premise (ii) bounds the probability that the reference-bearing Lüders Bell test on the named pair returns YES. That probability equals the Bell fidelity of the pair's state, since the test leaves every reference untouched and its YES effect is the Bell projector; it therefore lies in \([0,1]\). With \(0\le\delta\le1\), premise (ii) is thus the fidelity threshold \(1-\delta\le F\), which is target (f). With
+all six targets, every coordinate of the closure residual is zero: the deficit and law error by (a)
+and (b), the three interior-wire shortfalls because each budget equals its minimum, and the Bell
+shortfall by (f).
+
+\emph{Resource conclusion.} This part uses only legality and premise (iii). Let \(t_\star\) be the
+coherent recovery onset. Before \(t_\star\), no channel on the radiation alone recovers the
+reference-entangled diary exactly, so no native code does, at any depth. From \(t_\star\) on, the
+proof compiles an explicit code in the declared language. It uses exactly \(m\) fresh output wires,
+which premise (iii) allows. Its word has length, and so depth, at most \(m(12s+5)\), where \(s\) is
+the number of radiation wires the code may act on; this is the compiler bound of
+Theorem~\ref{thm:closure}. Among the finitely many depths up to that bound, the least depth \(d\) at
+which an exact code exists is attained, and no code of smaller depth succeeds. A depth budget is then
+sufficient exactly when it is at least \(d\).
+
+\subsection{The approximate finite closure assembly}\label{app:b-5}
+The error formula of Proposition~\ref{prop:approx}, and a proof by counting mispredictions.
+
+
+Take Proposition~\ref{prop:approx} with \(n\) wires and its uniform law on the \(n+1\) clocks, and
+\(\tau(t)\), \(\bar P(t,x)\) and \(A_{\rm err}\) as in its statement, Eq.~\eqref{eq:approx-A}; the shift is
+\(\meff=0\) for the classical catalogue and \(\meff=1\) for the quantum catalogue. We prove that both
+total-variation errors of the proposition are at most \((|W|+A_{\rm err})/(n+1)\).
+
+\emph{Proof.} \emph{Step 1: what a misprediction is.} Before the terminal clock, the finite island law moves from a reading at clock \(c\) to
+the next clock with the island value at that clock, whatever the current entropy. At the terminal
+clock it keeps the whole current reading, which is absorbing; the actual law does the same, so the
+terminal contributes no error. A misprediction is therefore an active transition, from some clock
+\(c\) before the terminal, whose reading at the next cut differs from the island value there. Under
+the uniform clock law each clock has mass \(1/(n+1)\), and distinct active starting clocks have distinct successor cuts.
+
+\emph{Step 2: the exceptional cuts.} The starting clocks whose successor cut lies in \(W\) are charged in full, with all their transitions, which contributes
+at most \(|W|/(n+1)\); \(W\) excludes the terminal. 
+
+\emph{Step 3: the other cuts.} Outside \(W\), the entropy at a cut never exceeds
+\(\tau(t)\), since the radiation of a pure input with \(\meff\) references held outside has at most
+that entropy. If the entropy lies less than a quarter bit below \(\tau(t)\), rounding to the nearest
+integer, ties up, returns \(\tau(t)\), so a misprediction requires a deficit of at least a quarter bit.
+
+
+\emph{Step 4: Markov's inequality.} Let \(X=2^{\tau(t)}\,\mathrm{purity}-1\). It is nonnegative, because purity is at least
+\(2^{-\tau(t)}\). A quarter-bit deficit means purity at least \(2^{-\tau(t)+1/4}\), that is,
+\(X\ge2^{1/4}-1\). Markov's inequality bounds its probability, under the word law, by
+\((2^{\tau(t)}\bar P(t,x)-1)/(2^{1/4}-1)\). Summing over labels bounds the mass under any prior on the
+catalogue. Adding over cuts outside \(W\) and dividing by \(n+1\) gives the bound for the joint-law
+error. The weighted conditional error equals the joint-law error here, because both are the
+probability of a misprediction.
+
+\subsection{The hypotheses of the original integration theorem}\label{app:b-1}
+The ten hypotheses H0--H9 proposed without proof in the companion specification, and why H4 fails on the fixed-schedule carrier.
+
+
+The original proposal's companion specification proposes, without proof, a conditional integration
+theorem for all six puzzles on one finite system: a finite-dimensional unitary system of hole and
+radiation. It evolves through discrete evaporation steps \(t=0,\dots,S_0\), with a declared horizon
+code centre and an exterior radiation algebra at each step. The proposed theorem takes ten declared
+hypotheses, each carrying the full setting of the result it feeds. We summarize them below and give H4 in full. No result of this paper assumes the full H0--H9 package, and the paper proves
+neither the proposed theorem nor a replacement for it (Section~\ref{sec:s11}). Some results do use
+an individual ingredient on their own carriers; for example, the finite lifetime result of
+Section~\ref{sec:s10} uses a production rule of the kind H9 describes, and is proved separately.
+
+In the specification's order, the hypotheses ask for the following.
+\begin{description}[leftmargin=2.2em,style=sameline,itemsep=0pt]
+\item[H0] Compatible maps between the carriers that different parts share.
+\item[H1] A finite microstate catalogue, block-diagonal over the horizon centre, with a separating
+family of continuations.
+\item[H2] A Gibbs cost with a mean-cost budget, and port data for a dissipative step.
+\item[H3] A monoid of loop actions that leave the exterior description unchanged.
+\item[H4] A packaging adapter for the next-step laws.
+\item[H5] An encoded tangent space with a radiation observation map, interior probes and an access
+cover.
+\item[H6] Single-patch maps on a three-qubit carrier.
+\item[H7] A linear encoding into a smaller hole, with record-capacity and surrogate data.
+\item[H8] A finite descent problem for Hayden--Preskill recovery at each step.
+\item[H9] An operational system for the trapped region.
+\end{description} Each hypothesis carries further data for the conclusions it feeds; Section~3.1 of the
+companion specification states them in full, and Appendix~\ref{app:l-3} gives its location in the
+public repository.
+
+The paper tests one clause of H4, the unequal-law condition. In full, H4 asks for the following.
+\begin{quote}
+A finite stochastic packaging adapter at each step: a finite microstate set \(X_t\), a map
+\(f_t\) onto exterior macrostates, a kernel \(P_t\) and a current law \(\mu_t\). In it, \emph{two
+microstates of positive probability in one macrostate have different packaged next-step laws}. This
+is the unequal-law condition of Sections~\ref{sec:s01} and~\ref{sec:s11}. As a separate datum, H4 asks for two states with the same packaged Hawking quotient and different source-diary readouts. It also asks for a two-branch cut model, \(C_\varnothing(t)=t\) and \(C_{\rm
+isl}(t)=S_0-t\), smoothed at a positive scale.
+\end{quote}
+
+The specification states the conclusions the proposed theorem would give, puzzle by puzzle, and
+lists further targets outside the hypotheses, among them the temperature calibration, the physical
+Čech datum and the geometric reading of anti-localization. We do not restate those conclusions. The paper neither proves the proposed joint implication nor uses it. Several individual constituents are proved here separately, on their own carriers and at their own scopes, for example the three-qubit Bell-projector bound of Section~\ref{sec:s06} and the permanent expiry of targets in Section~\ref{sec:s10}.
+
+The unequal-law premise of H4 fails on the fixed-schedule carrier described next. Take a fixed, known legal Clifford schedule, either declared conditioned Pauli-related catalogue on its own, the clock retained and any finite prior. There, microstates of positive probability that share the clock and the radiation Rényi-2 entropy have one packaged next-step law (Sections~\ref{sec:s05} and~\ref{sec:s11}). So the H0--H9 conjunction is not instantiated on that carrier. This settles
+neither the microscopic future law nor H4 on other carriers.

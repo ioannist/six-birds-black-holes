@@ -1,0 +1,5340 @@
+{
+  "cases": [
+    {
+      "common_cutoff": 3,
+      "max_target_lifetime": 2,
+      "name": "seeded_unbounded",
+      "observed_transitions": 6,
+      "original_last_bound": 2,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [
+            0,
+            1
+          ],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 1,
+          "last_any_in_window": 1,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        },
+        {
+          "any_present_rounds": [
+            0,
+            1,
+            2
+          ],
+          "fires": [
+            [
+              0
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 2,
+          "last_any_in_window": 2,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        },
+        {
+          "any_present_rounds": [
+            0,
+            1,
+            2
+          ],
+          "fires": [
+            [
+              0,
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 2,
+          "last_any_in_window": 2,
+          "last_whole": 2,
+          "last_whole_in_window": 2,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            1,
+            2
+          ]
+        },
+        {
+          "any_present_rounds": [
+            0,
+            1,
+            2
+          ],
+          "fires": [
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 2,
+          "last_any_in_window": 2,
+          "last_whole": 1,
+          "last_whole_in_window": 1,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            1
+          ]
+        }
+      ],
+      "seed_lifetime": 1,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": null,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          0,
+          1
+        ],
+        "target": [
+          1,
+          2
+        ]
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            2
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0,
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "fires": [
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 3,
+      "max_target_lifetime": 2,
+      "name": "seeded_0",
+      "observed_transitions": 6,
+      "original_last_bound": 2,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [
+            0,
+            1
+          ],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 1,
+          "last_any_in_window": 1,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        }
+      ],
+      "seed_lifetime": 1,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 0,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          0,
+          1
+        ],
+        "target": [
+          1,
+          2
+        ]
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 3,
+      "max_target_lifetime": 2,
+      "name": "seeded_1",
+      "observed_transitions": 6,
+      "original_last_bound": 2,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [
+            0,
+            1
+          ],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 1,
+          "last_any_in_window": 1,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        },
+        {
+          "any_present_rounds": [
+            0,
+            1,
+            2
+          ],
+          "fires": [
+            [
+              0
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 2,
+          "last_any_in_window": 2,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        },
+        {
+          "any_present_rounds": [
+            0,
+            1,
+            2
+          ],
+          "fires": [
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 2,
+          "last_any_in_window": 2,
+          "last_whole": 1,
+          "last_whole_in_window": 1,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            1
+          ]
+        }
+      ],
+      "seed_lifetime": 1,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 1,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          0,
+          1
+        ],
+        "target": [
+          1,
+          2
+        ]
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "fires": [
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 3,
+      "max_target_lifetime": 2,
+      "name": "seeded_2",
+      "observed_transitions": 6,
+      "original_last_bound": 2,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [
+            0,
+            1
+          ],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 1,
+          "last_any_in_window": 1,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        },
+        {
+          "any_present_rounds": [
+            0,
+            1,
+            2
+          ],
+          "fires": [
+            [
+              0
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 2,
+          "last_any_in_window": 2,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        },
+        {
+          "any_present_rounds": [
+            0,
+            1,
+            2
+          ],
+          "fires": [
+            [
+              0,
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 2,
+          "last_any_in_window": 2,
+          "last_whole": 2,
+          "last_whole_in_window": 2,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            1,
+            2
+          ]
+        },
+        {
+          "any_present_rounds": [
+            0,
+            1,
+            2
+          ],
+          "fires": [
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 2,
+          "last_any_in_window": 2,
+          "last_whole": 1,
+          "last_whole_in_window": 1,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            1
+          ]
+        }
+      ],
+      "seed_lifetime": 1,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 2,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          0,
+          1
+        ],
+        "target": [
+          1,
+          2
+        ]
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            2
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0,
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "fires": [
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 2,
+      "max_target_lifetime": 2,
+      "name": "absent_area_unbounded",
+      "observed_transitions": 6,
+      "original_last_bound": 2,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [
+            0,
+            1
+          ],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 1,
+          "last_any_in_window": 1,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        }
+      ],
+      "seed_lifetime": 0,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": null,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          1
+        ],
+        "target": [
+          1,
+          2
+        ]
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 2,
+      "max_target_lifetime": 2,
+      "name": "absent_area_0",
+      "observed_transitions": 6,
+      "original_last_bound": 2,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [
+            0,
+            1
+          ],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 1,
+          "last_any_in_window": 1,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        }
+      ],
+      "seed_lifetime": 0,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 0,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          1
+        ],
+        "target": [
+          1,
+          2
+        ]
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 2,
+      "max_target_lifetime": 2,
+      "name": "absent_area_1",
+      "observed_transitions": 6,
+      "original_last_bound": 2,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [
+            0,
+            1
+          ],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 1,
+          "last_any_in_window": 1,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        }
+      ],
+      "seed_lifetime": 0,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 1,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          1
+        ],
+        "target": [
+          1,
+          2
+        ]
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 2,
+      "max_target_lifetime": 2,
+      "name": "absent_area_2",
+      "observed_transitions": 6,
+      "original_last_bound": 2,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [
+            0,
+            1
+          ],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": 1,
+          "last_any_in_window": 1,
+          "last_whole": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        }
+      ],
+      "seed_lifetime": 0,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 2,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          1
+        ],
+        "target": [
+          1,
+          2
+        ]
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 1,
+      "max_target_lifetime": 0,
+      "name": "empty_target_unbounded",
+      "observed_transitions": 6,
+      "original_last_bound": 0,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [
+              0
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [
+              0,
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "seed_lifetime": 1,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": null,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          0,
+          1
+        ],
+        "target": []
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            2
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0,
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "fires": [
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 1,
+      "max_target_lifetime": 0,
+      "name": "empty_target_0",
+      "observed_transitions": 6,
+      "original_last_bound": 0,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "seed_lifetime": 1,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 0,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          0,
+          1
+        ],
+        "target": []
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 1,
+      "max_target_lifetime": 0,
+      "name": "empty_target_1",
+      "observed_transitions": 6,
+      "original_last_bound": 0,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [
+              0
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "seed_lifetime": 1,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 1,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          0,
+          1
+        ],
+        "target": []
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "fires": [
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "common_cutoff": 1,
+      "max_target_lifetime": 0,
+      "name": "empty_target_2",
+      "observed_transitions": 6,
+      "original_last_bound": 0,
+      "post_cutoff_closure": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "reachable_states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "round_frontiers": [
+        [
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "runs": [
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [
+              0
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [
+              0,
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "any_present_rounds": [],
+          "fires": [
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any": null,
+          "last_any_in_window": null,
+          "last_whole": "perpetual",
+          "last_whole_in_window": "perpetual",
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "seed_lifetime": 1,
+      "system": {
+        "capabilities": [
+          "area",
+          "wedge",
+          "curvature"
+        ],
+        "capacity": 2,
+        "exterior": [],
+        "lifetimes": [
+          1,
+          2,
+          2
+        ],
+        "rules": [
+          {
+            "output": 1,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          },
+          {
+            "output": 2,
+            "premises": [
+              0,
+              1
+            ],
+            "realizer": 1
+          }
+        ],
+        "seed": [
+          0,
+          1
+        ],
+        "target": []
+      },
+      "transitions": [
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            1,
+            2
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            0,
+            2,
+            2
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "fires": [],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "fires": [
+            0,
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "fires": [
+            1
+          ],
+          "source": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "empty_whole_target": "perpetual even after every capability expires",
+    "false_hypotheses": {
+      "area_renewal": {
+        "hypotheses": {
+          "empty_contract": true,
+          "no_area_output": false,
+          "target_producers_require_area": true
+        },
+        "nominal_cutoff": 3,
+        "supplied_each_transition": [],
+        "system": {
+          "capabilities": [
+            "area",
+            "wedge",
+            "curvature"
+          ],
+          "capacity": null,
+          "exterior": [],
+          "lifetimes": [
+            1,
+            2,
+            2
+          ],
+          "rules": [
+            {
+              "output": 1,
+              "premises": [
+                0,
+                1
+              ],
+              "realizer": 1
+            },
+            {
+              "output": 2,
+              "premises": [
+                0,
+                1
+              ],
+              "realizer": 1
+            },
+            {
+              "output": 0,
+              "premises": [
+                0,
+                1
+              ],
+              "realizer": 1
+            }
+          ],
+          "seed": [
+            0,
+            1
+          ],
+          "target": [
+            1,
+            2
+          ]
+        },
+        "trace": {
+          "any_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "fires": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "last_any_in_window": 6,
+          "last_whole_in_window": 6,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "whole_present_rounds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "violation_round": 3
+      },
+      "nonempty_contract": {
+        "hypotheses": {
+          "empty_contract": false,
+          "no_area_output": true,
+          "target_producers_require_area": true
+        },
+        "nominal_cutoff": 3,
+        "supplied_each_transition": [
+          0
+        ],
+        "system": {
+          "capabilities": [
+            "area",
+            "wedge",
+            "curvature"
+          ],
+          "capacity": null,
+          "exterior": [
+            0
+          ],
+          "lifetimes": [
+            1,
+            2,
+            2
+          ],
+          "rules": [
+            {
+              "output": 1,
+              "premises": [
+                0,
+                1
+              ],
+              "realizer": 1
+            },
+            {
+              "output": 2,
+              "premises": [
+                0,
+                1
+              ],
+              "realizer": 1
+            }
+          ],
+          "seed": [
+            0,
+            1
+          ],
+          "target": [
+            1,
+            2
+          ]
+        },
+        "trace": {
+          "any_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "fires": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "last_any_in_window": 6,
+          "last_whole_in_window": 6,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "whole_present_rounds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "violation_round": 3
+      },
+      "realizer_waived": {
+        "declared_requirements_available": true,
+        "first_illegal_fires": [
+          0,
+          1
+        ],
+        "illegal_declared_only": {
+          "any_present_rounds": [
+            1,
+            2
+          ],
+          "fires": [
+            [
+              0,
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any_in_window": 2,
+          "last_whole_in_window": 2,
+          "states": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": [
+            1,
+            2
+          ]
+        },
+        "legal": {
+          "any_present_rounds": [],
+          "fires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "last_any_in_window": null,
+          "last_whole_in_window": null,
+          "states": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "whole_present_rounds": []
+        },
+        "named_realizer_available": false,
+        "system": {
+          "capabilities": [
+            "area",
+            "wedge",
+            "curvature"
+          ],
+          "capacity": null,
+          "exterior": [],
+          "lifetimes": [
+            1,
+            2,
+            2
+          ],
+          "rules": [
+            {
+              "output": 1,
+              "premises": [
+                0
+              ],
+              "realizer": 1
+            },
+            {
+              "output": 2,
+              "premises": [
+                0
+              ],
+              "realizer": 1
+            }
+          ],
+          "seed": [
+            0
+          ],
+          "target": [
+            1,
+            2
+          ]
+        }
+      },
+      "target_without_area": {
+        "hypotheses": {
+          "empty_contract": true,
+          "no_area_output": true,
+          "target_producers_require_area": false
+        },
+        "nominal_cutoff": 3,
+        "supplied_each_transition": [],
+        "system": {
+          "capabilities": [
+            "area",
+            "wedge",
+            "curvature"
+          ],
+          "capacity": null,
+          "exterior": [],
+          "lifetimes": [
+            1,
+            2,
+            2
+          ],
+          "rules": [
+            {
+              "output": 1,
+              "premises": [
+                1
+              ],
+              "realizer": 1
+            },
+            {
+              "output": 2,
+              "premises": [
+                1
+              ],
+              "realizer": 1
+            }
+          ],
+          "seed": [
+            0,
+            1
+          ],
+          "target": [
+            1,
+            2
+          ]
+        },
+        "trace": {
+          "any_present_rounds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "fires": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "last_any_in_window": 6,
+          "last_whole_in_window": 6,
+          "states": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "whole_present_rounds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "violation_round": 3
+      }
+    },
+    "idle": {
+      "any_present_rounds": [
+        0,
+        1
+      ],
+      "fires": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "last_any_in_window": 1,
+      "last_whole_in_window": null,
+      "states": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "whole_present_rounds": []
+    },
+    "maximal": {
+      "any_present_rounds": [
+        0,
+        1,
+        2
+      ],
+      "fires": [
+        [
+          0,
+          1
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "last_any_in_window": 2,
+      "last_whole_in_window": 2,
+      "states": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "whole_present_rounds": [
+        1,
+        2
+      ]
+    },
+    "permanent_absence_from": 3,
+    "sharp_last_round": 2
+  },
+  "scope": {
+    "F36_completion": false,
+    "actual_empty_contract": true,
+    "all_policy_prefixes_through_six_transitions": true,
+    "all_reachable_states_and_firing_sets": true,
+    "capacities": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "curvature_return": false,
+    "finite_rules": true,
+    "firing_index": "state j is read; outputs reset in state j+1",
+    "full_T9_complete": false,
+    "general_lifetime_theorem": "Lean Singularity.LifetimeExit; not inferred from fixture enumeration",
+    "gravitational_closure": false,
+    "infinite_tail_evidence": "finite reachable post-cutoff closure excludes every target member",
+    "lifetimes": "positive integer remaining lives",
+    "physical_clock": false,
+    "premises": "declared premises union named realizer; read, not consumed"
+  },
+  "version": 1
+}

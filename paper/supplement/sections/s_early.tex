@@ -1,0 +1,497 @@
+\section{The early event and the protected records}\label{sup:early}
+
+This section proves the continuum steps of Theorem~\ref{P-thm:bell} and Proposition~\ref{P-prop:prefix}. Section~\ref{sup:early-kernel} derives the two-mode field state at the capture sites from fixed finite-support wave packets calibrated on the actual marginal sheet. Section~\ref{sup:early-exchange} constructs the covariant finite-body apparatus, the warm-reset two-pointer acquisition, the period-matched filter, the spherically symmetric companion-field writer with its compensator potential, and the recentered chiral acoustic receiver. Section~\ref{sup:early-times} establishes the causal order and arrival calendars for both the early Bell-test records and the late protected \(F/D\) chain. Section~\ref{sup:early-approx} proves the physical approximations and cut ordering consumed by Lean, and Section~\ref{sup:early-protected} proves the within-train full-state telescope and quiet acoustic source bounds for the protected systems.
+
+\subsection{The field at the two capture sites}\label{sup:early-kernel}
+
+To extract a calibrated, nearly pure two-mode entangled resource from the conformally coupled field across the marginal sphere without relying on an idealized eternal horizon, we calibrate the physical sheet coordinate \(q_g\) projectively to the reference affine coordinate \(p_{\rm old}\) in \eqref{sup:early-calmap} so that the Hadamard singular kernel maps identically onto the exact flat Rindler kernel \(\mathsf K\).
+Smearing against four fixed compactly supported logarithmic-band wave packets of half-width \(L=128\) (whose spectral variance constant \(C_0^2=840/151\) is fixed independently of the spacetime scale) then isolates a squeezed vacuum pair whose unsqueezed occupation \(E_{0,\rm actual}\) sits strictly below \(\frac1{400}\).
+
+\paragraph{Coordinates and bulk observables.} On the Jordan-frame early mean pad of Section~\ref{sup:form-band}, the physical metric is
+\[
+ g_J = F_{\rm early}^{-1}\bigl(-B^2C\,dv^2+2B\,dv\,dr+r^2d\omega^2\bigr),\qquad R_J = r\,F_{\rm early}^{-1/2},
+\]
+with \(F_{\rm early}=\Omega=1-\frac16\kappa\chi^2>0\) and \(C\ge c_{\min}>0\). Let \(p(v,r)\) be the outgoing radial null label solving \(r_v|_p=\frac12 BC\), with \(r_p|_v<0\) and \(h=-2Br_p>0\). Then
+\[
+ g_J = F_{\rm early}^{-1}\bigl(-h\,dp\,dv+r^2d\omega^2\bigr),
+\]
+so a curve parametrized by \(v\) is future timelike whenever \(h\,p'(v)>r^2|\omega'(v)|^2\). Let the marginal mark be at \((v_H,r_H)\) with \(p=p_H\) and physical areal radius \(R_J=2M\) (so \(r_H\in(1.98,2.02)\) in units of \(M\)). For the conformally coupled field \(\Phi\), set \(\Psi=R_J\Phi\). The conformal factor \(F_{\rm early}\) cancels in the rescaled metric
+\[
+ \bar g = R_J^{-2}g_J = \gamma+d\omega^2,\qquad \gamma = 2\,dv\,dx+\mathsf H\,dv^2,\qquad \partial_r x = \frac{B}{r^2},
+\]
+with a smooth function \(\mathsf H\), so \(x\) is an affine parameter along every constant-\(v\) radial null generator. On the sheet \(v=v_H\) define the monotone affine coordinate
+\[
+ q_g(p) = x(v_H,r_H)-x\bigl(v_H,r(v_H,p)\bigr),\qquad q_g(p_H)=0,\qquad q_g'(p) = -\frac{B\,r_p}{r^2}>0.
+\]
+Points on \(v=v_H\) with \(p>p_H\) lie on the trapped side inside the marginal sphere, and points with \(p<p_H\) lie on the untrapped exterior side.
+
+Let \(z\) denote the longitudinal profile variable on fixed compact bands in \(z>0\) and \(z<0\), and let \(p_{\rm old}(z)\) be the reference affine map on the sheet, namely \(p_{\rm old}(s)=p_H-4M W_0(-s/(4M))\) near the mark in the principal Lambert branch \(W_0\). Fix a positive calibration scale \(\lambda_{\rm loc}>0\) (equivalently a smooth longitudinal diffeomorphism \(z\mapsto p(z)\) with \(p(0)=p_H\)) by the projective-affine calibration
+\begin{equation}\label{sup:early-calmap}
+ q_g\bigl(p(z)\bigr)-q_g(p_H) = \lambda_{\rm loc}\bigl[p_{\rm old}(z)-p_{\rm old}(0)\bigr],\qquad q(z):=q_g\bigl(p(z)\bigr).
+\end{equation}
+On the \(B\)-station band \(p<p_H\) (with exterior radial scale \(R=M/1000\) and inner cutoff \(a_0=R e^{-256}\) from Lemma~\ref{sup:early-packets}, and outer station optical coordinate \(V\) taking value \(V_H\) at the marginal sheet), this writes \(q_g(\chi(s))-q_g(0)=\frac{q_g'(0)}{p_{\rm old}'(0)}[p_{\rm old}(s)-p_{\rm old}(0)]\) with \(0.98<\chi'<1.02\) onto the fixed exterior station \(-s_0 V=C_B\), where \(C_B=a_0 V_H/16\) and \(|s_0|\in[0.98 a_0,1.02 R]\) with at least \(3a_0\) exterior clearance below the marginal ray. Extending \(z\) off \(v=v_H\) along outgoing radial null rays, let \(f_1,\dots,f_4\) be the four smooth longitudinal profiles supported in fixed compact bands of \(z>0\) (for site \(A\)) and \(z<0\) (for site \(B\)). Let \(h_\theta\) be a smooth real function on \(S^2\) supported in an angular cap of radius \(\theta\) with \(\int h_\theta^2\,d\omega=1\) and \(\int|h_\theta|\,d\omega\le c\,\theta\), and let \(\zeta_i\ge0\) be smooth of compact support with \(\int\zeta_i=1\), supported in \((-\infty,0)\) for site \(A\) and in \((0,\infty)\) for site \(B\). For an advanced width \(\mu_v>0\) put
+\begin{equation}\label{sup:early-J}
+ J_i^{\theta,\mu_v} = J(f_i) := \int f_i'(z)\,h_\theta(\omega)\,\mu_v^{-1}\zeta_i\!\left(\frac{v-v_H}{\mu_v}\right)\Psi(z,v,\omega)\,dz\,dv\,d\omega.
+\end{equation}
+In the physical Jordan volume density \(F_{\rm early}^{-2}B r^2|r_z|\), each \(J_i^{\theta,\mu_v}\) is a smooth compactly supported bulk smearing of \(\Phi\) with smooth weight proportional to \(F_{\rm early}^{3/2}/(Br|r_z|)\). Every point of site \(A\)'s support satisfies \(p_A>p_H>p_B\) and \(v_A<v_H<v_B\) relative to every point of site \(B\)'s support. Since \(p\) and \(v\) are nondecreasing along every future causal curve, the two site supports are strictly spacelike separated and their field operators commute exactly.
+
+\begin{lemma}\label{sup:early-sheet}
+Let the state of \(\Phi\) be a globally Hadamard state with mean zero on the repaired formation geometry. Then for any two fixed profiles \(f_1,f_2\) with compact support in \(z>0\) or \(z<0\),
+\[
+ \lim_{\theta\to0}\limsup_{\mu_v\to0}\Bigl|\langle J(f_1)J(f_2)\rangle-\mathsf K(f_1,f_2)\Bigr|=0,\qquad
+ \mathsf K(f_1,f_2)=-\frac1{4\pi}\iint\frac{f_1(z)f_2(z')\,q'(z)q'(z')}{(q(z)-q(z')-i0)^2}\,dz\,dz'.
+\]
+More precisely, the logarithmic and smooth Hadamard remainders are at most \(C\|f_1'\|_{L^1}\allowbreak\|f_2'\|_{L^1}\,\theta^2(1+|\log\theta|)\), and for each fixed \(\theta>0\) the positive-width remainder is at most \(C_\theta\sqrt{\mu_v}(1+|\log\mu_v|)\). Under \eqref{sup:early-calmap} the projective kernel is identically invariant:
+\[
+ \frac{q'(z)q'(z')}{(q(z)-q(z')-i0)^2} = \frac{p_{\rm old}'(z)p_{\rm old}'(z')}{(p_{\rm old}(z)-p_{\rm old}(z')-i0)^2}.
+\]
+\end{lemma}
+\begin{proof}
+On a small normal neighbourhood of the compact supports in \(\bar g=\gamma+d\omega^2\), the two-point function of \(\Psi=R_J\Phi\) has the Hadamard form
+\[
+ \frac1{8\pi^2}\Bigl[\frac{\mathsf D}{\sigma_+}+\mathsf V\log\sigma_++\mathsf S\Bigr],\qquad \sigma=\sigma_\gamma+\tfrac12\vartheta^2,
+\]
+where \(\sigma\) is half the squared geodesic distance of \(\bar g\), \(\vartheta\) is the spherical distance, \(\sigma_+=\sigma+i0(t-t')\), and \(\mathsf D,\mathsf V,\mathsf S\) are smooth with \(\mathsf D=1\) on the diagonal.
+
+\emph{Radial distance and Van Vleck factor.} Constant-\(v\) lines are radial null geodesics of \(\gamma\) with affine parameter \(x\), so \(\sigma_\gamma=0\) and \(\partial_v\sigma_\gamma=x-x'\) when \(v=v'\). Since \(\sigma_\gamma\) also vanishes when \(z=z'\), one has \(\sigma_\gamma=-(v-v')\mathsf F(z,z',v,v')(z-z')\) with smooth \(\mathsf F>0\) satisfying \(\mathsf F(z-z')=q(z)-q(z')\) at \(v=v'=v_H\). From \(\partial_v\partial_{x'}\sigma_\gamma=-1\) and \(\partial_x\partial_{x'}\sigma_\gamma=0\) on \(v=v_H\), the radial Van Vleck factor equals \(1\) identically on the sheet.
+
+\emph{Principal singular term.} Fix \(\theta>0\). Averaging \(h_\theta(\omega)h_\theta(\omega')\) times the spherical Van Vleck factor over pairs at angular separation \(\vartheta=\sqrt{2s}\) yields \(2\pi\,\mathsf a(s)\,ds\) with smooth compactly supported \(\mathsf a\) and \(\mathsf a(0)=\int h_\theta^2=1\). Integrating in \(s\) gives
+\[
+ \frac{2\pi}{8\pi^2}\int_0^\infty\frac{\mathsf a(s)\,ds}{s+(\sigma_\gamma)_+}=-\frac1{4\pi}\log(\sigma_\gamma)_++\mathsf c_\theta+\mathsf r_\theta(\sigma_\gamma),
+\]
+where splitting the angular integral at \(s\asymp\sqrt{\mu_v}\) bounds the positive-width error (including boundary-pole contributions on the thin slice) by \(C_\theta\sqrt{\mu_v}(1+|\log\mu_v|)\). The constant \(\mathsf c_\theta\) drops out because \(\int f_i'=0\), and the deviation of the radial Van Vleck factor from \(1\) contributes \(O_\theta(\mu_v(1+|\log\mu_v|))\). For \(v>v'\), future timelike separation requires \(z>z'\), giving \(\arg(\sigma_\gamma)_+=\pi\); for \(v<v'\) and \(z<z'\), \(\arg(\sigma_\gamma)_+=-\pi\). Thus
+\[
+ \log(\sigma_\gamma)_+ = \log\bigl(q(z)-q(z')-i0\bigr)+(\text{function of }v,v')+O_\theta\bigl(\sqrt{\mu_v}(1+|\log\mu_v|)\bigr)
+\]
+as an integral against smooth functions. Again \(\int f_i'=0\) removes the function of \((v,v')\), and integration by parts in \(z\) and \(z'\) yields \(\mathsf K(f_1,f_2)\).
+
+\emph{Logarithmic and smooth terms.} Since \(\|h_\theta\|_{L^1}\le c\theta\) and the angular logarithm is integrable, the \(\mathsf V\log\sigma_+\) and \(\mathsf S\) terms contribute at most \(C\|f_1'\|_{L^1}\|f_2'\|_{L^1}\,\theta^2(1+|\log\theta|)\) uniformly as \(\mu_v\to0\). Finally, \eqref{sup:early-calmap} multiplies the numerator of \(\mathsf K\) by \(\lambda_{\rm loc}^2\) and the denominator by \(\lambda_{\rm loc}^2\) with positive \(\lambda_{\rm loc}\), leaving both the real part and the \(i0\) boundary value identically invariant.
+\end{proof}
+
+\begin{lemma}[Fixed finite-support wave packets and exact occupation bound]\label{sup:early-packets}
+Fix the explicit parameters
+\[
+ \omega_0 = \frac{\log 3}{\pi},\qquad \lambda = \frac13,\qquad a = \coth(\pi\omega_0),\qquad b = \operatorname{csch}(\pi\omega_0),\qquad a+b = 2,
+\]
+\[
+ L = 128,\qquad C_0^2 = \frac{840}{151} < 6,\qquad R = \frac{M}{1000},\qquad a_0 = R e^{-256},\qquad v_H-v_S = 8M,\qquad \ell = \frac{M}{100}.
+\]
+Take the four fixed compactly supported smooth wave packets supported in \(|p_{\rm old}(z)-p_{\rm old}(0)|\in[a_0,R]\) on \(z>0\) (site \(A\)) and \(z<0\) (site \(B\)) whose logarithmic-coordinate envelope \(h_L\) is a fixed even compactly supported window of half-width \(L=128\) with spectral probability measure \(d\mu(\nu)=|\widehat h_L(\nu-\omega_0)|^2\,d\nu/(2\pi I)\) obeying \(\int(\nu-\omega_0)\,d\mu=0\) and \(\int(\nu-\omega_0)^2\,d\mu=C_0^2/L^2\). Let \(\mathsf a=(q_A+ip_A)/\sqrt2\) and \(\mathsf b=-(q_B+ip_B)/\sqrt2\) be the resulting canonical modes in the kernel \(\mathsf K\), and set
+\[
+ \mathsf a' = \frac{\mathsf a-\lambda\mathsf b^\dagger}{\sqrt{1-\lambda^2}},\qquad \mathsf b' = \frac{\mathsf b-\lambda\mathsf a^\dagger}{\sqrt{1-\lambda^2}}.
+\]
+Then the exact target-unsqueezed occupation \(E_{0,\rm flat}:=\langle\mathsf a'^\dagger\mathsf a'+\mathsf b'^\dagger\mathsf b'\rangle_{\mathsf K}\) satisfies
+\begin{equation}\label{sup:early-E0flat}
+ 0 \le E_{0,\rm flat} \le \frac{\pi(a+b)\,C_0^2}{3\omega_0 L^2} < \frac{40}{128^2} = \frac{5}{2048}.
+\end{equation}
+If every entry of the \(4\times 4\) symmetrized covariance matrix \(V\) of the actual normalized bulk observables \eqref{sup:early-J} differs from the \(\mathsf K\)-covariance matrix \(V_0\) by less than \(2\times 10^{-6}\), then the actual unsqueezed occupation satisfies
+\begin{equation}\label{sup:early-E0act}
+ 0 \le E_{0,\rm actual} < \frac{5}{2048} + \frac{1}{125000} < \frac{1}{400}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Setting \(q=\pm e^y\) puts the same-side and opposite-side kernels of \(\mathsf K\) in logarithmic coordinates into the thermal and cross-thermal forms
+\[
+ -\frac1{16\pi\sinh^2\bigl(\frac{y-y'}2-i0\bigr)}=\frac1{4\pi}\int_{-\infty}^\infty\frac{\nu\,e^{-i\nu(y-y')}}{1-e^{-2\pi\nu}}\,d\nu,\qquad
+ -\frac1{16\pi\cosh^2\frac{y-y'}2}=-\frac1{4\pi}\int_{-\infty}^\infty\frac{\nu\,e^{-i\nu(y-y')}}{2\sinh\pi\nu}\,d\nu.
+\]
+Evaluating the expectation of \(\mathsf a'^\dagger\mathsf a'+\mathsf b'^\dagger\mathsf b'\) in the measure \(d\mu(\nu)\) (over the entire real line, including the negative-frequency tail of the compactly supported window) yields
+\[
+ E_{0,\rm flat} = \frac{1}{\omega_0}\int_{-\infty}^\infty\bigl(g(\nu)-\omega_0\bigr)\,d\mu(\nu),\qquad
+ g(\nu):=\nu\bigl[a\coth(\pi\nu)-b\operatorname{csch}(\pi\nu)\bigr],
+\]
+with \(g(\omega_0)=\omega_0\) since \(a\coth(\pi\omega_0)-b\operatorname{csch}(\pi\omega_0)=a^2-b^2=1\).
+
+\emph{Elementary global second-derivative bound.} Define \(A(x):=\int_0^1\cosh(tx)\,dt\) and \(f(x):=\cosh(x)/A(x)\) for all \(x\in\mathbb R\). Then \(A(x)=\sinh(x)/x\) for \(x\ne0\) and \(A(x)\ge1\) everywhere, so \(f\) is smooth and even on \(\mathbb R\) with \(f(x)=x\coth x\) for \(x\ne0\). At \(x=0\), \(A(0)=1\), \(A'(0)=0\), \(A''(0)=\int_0^1 t^2\,dt=\frac13\), so \(f(0)=1\), \(f'(0)=0\), and \(f''(0)=1-\frac13=\frac23\). For \(x>0\), direct differentiation gives
+\[
+ f''(x) = \frac{2\bigl(x\cosh x-\sinh x\bigr)}{\sinh^3 x}\ge0,
+\]
+since \(x\cosh x-\sinh x\) vanishes at \(0\) and has derivative \(x\sinh x\ge0\). On \([0,\infty)\) put
+\[
+ H(x) := \sinh x\cosh x + 2\tanh x - 3x.
+\]
+Then \(H(0)=0\) and
+\[
+ H'(x) = \cosh(2x) + 2\operatorname{sech}^2 x - 3 = 2\bigl(\sinh^2 x - \tanh^2 x\bigr) \ge 0
+\]
+because \(\tanh^2 x=\sinh^2 x/\cosh^2 x\) and \(\cosh^2 x\ge1\). Multiplying \(H(x)\ge0\) by \(\cosh x>0\) gives \(\sinh^3 x+3\sinh x-3x\cosh x\ge0\), i.e. \(3(x\cosh x-\sinh x)\le\sinh^3 x\), hence \(f''(x)\le\frac23\). By evenness, \(0\le f''(x)\le\frac23\) for every \(x\in\mathbb R\).
+
+\emph{Spectral remainder.} Using \(x\operatorname{csch} x=2f(x/2)-f(x)\), we obtain the smooth representation
+\[
+ g(\nu) = \frac{(a+b)f(\pi\nu)-2b f(\pi\nu/2)}{\pi},\qquad
+ g''(\nu) = \pi\Bigl[(a+b)f''(\pi\nu)-\frac{b}{2}f''(\pi\nu/2)\Bigr].
+\]
+Both terms inside the brackets are nonnegative and \(0\le\frac b2\le a+b\), so \(0\le f''\le\frac23\) yields
+\[
+ |g''(\nu)| \le \frac{2\pi}{3}(a+b)\qquad\forall\,\nu\in\mathbb R.
+\]
+Because \(g(\omega_0)=\omega_0\) and \(\int(\nu-\omega_0)\,d\mu=0\), Taylor's theorem with global second-derivative bound gives
+\[
+ 0 \le E_{0,\rm flat} \le \frac{1}{2\omega_0}\cdot\frac{2\pi}{3}(a+b)\int_{-\infty}^\infty(\nu-\omega_0)^2\,d\mu(\nu) = \frac{\pi(a+b)\,C_0^2}{3\omega_0 L^2}.
+\]
+For \(\omega_0=\pi^{-1}\log3\), \(a+b=2\), \(C_0^2=840/151<6\), and \(L=128\), using \(\pi^2<10\) and \(\log 3>1\) gives
+\[
+ E_{0,\rm flat} = \frac{\pi^2(a+b)\,C_0^2}{3(\log 3)\,L^2} < \frac{10\cdot 2\cdot 6}{3\cdot 1\cdot 128^2} = \frac{40}{128^2} = \frac{5}{2048}.
+\]
+Finally, since \(\mathsf a'^\dagger\mathsf a'+\mathsf b'^\dagger\mathsf b'=\frac54(\mathsf a^\dagger\mathsf a+\mathsf b^\dagger\mathsf b)+\frac14-\frac34(\mathsf a\mathsf b+\mathsf a^\dagger\mathsf b^\dagger)\), its expectation is \(\frac58\operatorname{tr} V+\frac34(V_{02}-V_{13})-1\). An entrywise perturbation \(e_{\rm entry}<2\times 10^{-6}\) changes this linear functional by at most \(2(a+b)\,e_{\rm entry}=4\,e_{\rm entry}<8\times 10^{-6}=1/125000\). Since \(\frac1{400}-\frac5{2048}=\frac{3}{51200}>\frac1{125000}\), \eqref{sup:early-E0act} follows.
+\end{proof}
+
+\begin{proposition}[Calibration]\label{sup:early-calib}
+With the fixed \(L=128\) packets of Lemma~\ref{sup:early-packets}, for any prescribed two-mode state tolerance \(d_{\rm state}>0\) one can choose an analytical cutoff \(K\), then a cap radius \(\theta>0\), and then an advanced width \(\mu_v>0\) such that:
+\begin{enumerate}[label=(\roman*)]
+\item the two-mode state \(\rho_{\rm actual}\) of the normalized bulk observables \eqref{sup:early-J} satisfies the Weyl--Plancherel Hilbert--Schmidt bound
+\begin{equation}\label{sup:early-HS}
+ d_{\rm state}\bigl(\rho_{\rm actual},\rho_0\bigr)
+ \le \frac12\sqrt{\frac{(K+1)(K+2)}{2}}\sqrt{\frac38}\,m_0^{-2}\|V-V_0\| + 2\sqrt{\frac{\bar n}{K+1}},
+\end{equation}
+where \(\rho_0\) is the Gaussian state with covariance \(V_0\), \(m_0\) is the minimum eigenvalue lower bound on \(V,V_0\), and \(\bar n\) bounds the total occupation in the two modes;
+\item the covariance matrix \(V\) obeys all hypotheses of the Lean calibration theorem (\lean{hV}, \lean{hp}, \lean{ht}, \lean{he}, \lean{filtered}, \lean{Chart}, \lean{h0}, \lean{h$\rho$}), so the state produced by the ideal filters from the actual field is at half trace distance less than \(\frac1{20}\) from the nominal two-qubit-plus-flag state, whose \(B\)-plus-flag marginal has largest eigenvalue \(\frac89\), and whose unconditional ideal YES probability is \(\frac{64}{81}\), giving
+\[
+ \Pr_{\rm actual}(\mathrm{ideal\;YES}) > \frac{64}{81}-\frac{1}{20} = \frac{1199}{1620} = \frac{7}{10} + \frac{13}{324} > \frac{7}{10} + \frac{1}{25}.
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For (i), let \(P_K\) be the projection onto total photon number at most \(K\) in the two modes, whose rank is \((K+1)(K+2)/2\). By the gentle-measurement tail bound, replacing either state by its compression under \(P_K\) costs at most \(\sqrt{\bar n/(K+1)}\) in half trace distance. On the compressed space, the trace norm is bounded by \(\sqrt{\operatorname{rank} P_K}\) times the Hilbert--Schmidt norm. By the Weyl--Plancherel identity for two Gaussian characteristic functions,
+\[
+ \bigl|\exp(-\tfrac12\xi^{\mathsf T} V\xi)-\exp(-\tfrac12\xi^{\mathsf T} V_0\xi)\bigr|
+ \le \tfrac12\|V-V_0\|\,|\xi|^2\exp(-\tfrac12 m_0|\xi|^2),
+\]
+whose \(L^2(\mathbb R^4,d\xi/(2\pi)^2)\) norm evaluates to \(\sqrt{3/8}\,m_0^{-2}\|V-V_0\|\), yielding \eqref{sup:early-HS}. Choosing \(K\) first to make \(2\sqrt{\bar n/(K+1)}\) small, then \(\theta\) and \(\mu_v\) by Lemma~\ref{sup:early-sheet} (and rescaling each pair by the positive square root of its commutator, which tends to \(1\)), makes \(\|V-V_0\|\) arbitrarily small and in particular makes every entry error below \(2\times 10^{-6}\).
+
+For (ii), by \eqref{sup:early-E0act}, Lean's functional \(\lean{energy}\,V=\frac58\operatorname{tr}V+\frac34(V_{02}-V_{13})-1=E_{0,\rm actual}<\frac1{400}\), giving \lean{hV}. Since a Hadamard state is normal on finitely many modes, the two-mode state is a density operator with occupation law \(p_n\) for \(\mathsf a'^\dagger\mathsf a'+\mathsf b'^\dagger\mathsf b'\), supplying \lean{hp}, \lean{ht}, and \lean{he}. Let \(x_0\) be a purification of the two modes together with all retained systems, and let \(\Omega'\) be the vacuum of \((\mathsf a',\mathsf b')\). Writing the projection of \(x_0\) onto \(\Omega'\) as \(\Omega'\otimes\kappa\) with \(\|\kappa\|^2=p_0>0\) (since \(E_{0,\rm actual}<\frac1{400}\)), the isometric dilation \(\mathsf W\) of the ideal local \(n<2\) filters (moving \(n=0,1\) coherently to the qubit with success flag and leaving the oscillator in \(|0\rangle\), and mapping \(n\ge2\) to the fixed failure state while leaving \(n\) in the oscillator) satisfies
+\[
+ (\mathsf W\otimes 1)\bigl(\Omega'\otimes\kappa/\|\kappa\|\bigr) = \sqrt{\tfrac89}\,J_{00}v + \tfrac13\sqrt{\tfrac89}\,J_{11}v + \tfrac19 J_{\rm fail}w,
+\]
+with \(v=|0,0\rangle\otimes\kappa/\|\kappa\|\perp w=\mathsf r\otimes\kappa/\|\kappa\|\) and \(\mathsf r=9\sqrt{8/9}\sum_{n\ge2}3^{-n}|n,n\rangle\). Setting \(x=(\mathsf W\otimes1)x_0\) verifies \lean{filtered}, \lean{Chart}, \lean{h0}, and \lean{h$\rho$}. Lean deduces half trace distance \(<\sqrt{E_{0,\rm actual}}<\frac1{20}\) from the nominal state. In the nominal squeezed vacuum (\(\lambda=\frac13\)), the filter succeeds with probability \(\frac{80}{81}\), the largest eigenvalue of the \(B\)-plus-flag marginal is \(\frac89\), and the unconditional YES probability is \(\frac12(1-\lambda^2)(1+\lambda)^2=\frac{64}{81}\), leaving \(\frac{64}{81}-\frac1{20}=\frac{1199}{1620}\) and margin \(\frac{13}{324}>\frac1{25}\).
+\end{proof}
+
+\subsection{Finite-body apparatus, warm acquisition, and acoustic transfer}\label{sup:early-exchange}
+
+To implement the early Bell test and the protected \(F/D\) transport as honest local physics whose total variational source \((T,J)\) is independent of the observer setting, the apparatus is assembled from four modular pieces: (i) finite-body processors with compensated proper-clock fuel, zero-mean diagonal classical copies, and strictly subluminal private massive acoustic carriers; (ii) a held exterior warm Gibbs reset resource \(E_w\) spaced outside the acquisition cones; (iii) a one-pass two-pointer acquisition and period-matched filter transferring the calibrated field modes to local oscillators; and (iv) a spherically symmetric two-rail writer, regular-axis compensator potential, and recentred chiral acoustic receiver protecting \(F\) and \(D\) through the settled collar.
+
+\paragraph{Covariant finite-body apparatus, compensated fuel, and setting-blind Ward law.} All apparatus components are finitely many covariant charged bodies, oscillators, qubits, and private massive acoustic fields \(C_k\) carried along smooth timelike worldtubes of strictly positive proper duration, with finite smooth compactly supported couplings whose rest masses, fuel reserves, and spatial widths are fixed before the final physical scale \(M=\mathsf M\ell_{\rm P}\).
+\begin{itemize}
+\item \emph{Private massive acoustic fields.} Each private carrier \(C_k\) is governed by a strictly subluminal effective metric
+\begin{equation}\label{sup:early-acmet}
+ a_j[g,X] = X^*a_{j,*} + \varepsilon_j\,\eta_{\rm ac}(X^0)\bigl(g - X^*g_{\rm target}\bigr),
+\end{equation}
+where \(a_{j,*}\) is the prescribed quiet acoustic metric on the target geometry, \(\eta_{\rm ac}\) is a smooth cutoff equal to \(1\) on the quiet hull \(H_{\rm ax}\), and \(a_j[g_{\rm target},\mathrm{id}]\equiv a_{j,*}\) on-shell. All field-to-private switches are smooth and compactly supported, and vanish identically on \(H_{\rm ax}\).
+\item \emph{Compensated proper fuel and faithful diagonal copies.} On each isolated internal processor stage with Hermitian coupling \(g_j(q,y)A_j\) (including both programme blocks of the native read \(c_2\) and the fine Bell-parity test \(c_Y\)), the compensated proper-mass law enforces
+\begin{equation}\label{sup:early-fuel}
+ \frac{d}{d\sigma}\langle A_j\rangle = 0,\qquad \dot p = -\partial_q g_j\,\langle A_j\rangle,\qquad p + g_j\langle A_j\rangle = p_{\rm stage,in},
+\end{equation}
+with fixed positive fuel reserve \(p_{\rm in}>\sum_j\|g_j A_j\|\) and fixed transport/idle offsets. At each interbody classical record copy, the target is an independent occupied diagonal finite-temperature carrier \(\sigma_\delta=(1-\delta)|0\rangle\langle0|+\delta|1\rangle\langle1|\) driven by \(g_{\rm ov}\,P_1\otimes X\). Because \(\operatorname{Tr}(\sigma_\delta X)=0\) and \(P_1\otimes X\) commutes with itself, \(\langle P_1\otimes X\rangle\equiv 0\) throughout the pulse, so every metric or placement derivative of \(g_{\rm ov}\) multiplies zero. The induced channel is a \((1-\delta,\delta)\) mixture of an exact bit copy and a bit flip, costing at most \(\delta\) in reference-extended half trace distance.
+\item \emph{Setting-blind source identity.} All field-on contacts, acoustic readiness pulses, and guide loads belong to the common producer prefix, and the two Bell ancilla pairs for \(c_Y\) are predeployed in the common laboratory and kept dormant under \(c_2\). Because local trace-preserving gates on field-off processors leave the unconditioned radiation marginal invariant, \eqref{sup:early-fuel} and the zero-expectation overlap identity yield the setting-blind source and Ward-force identity on the early slab:
+\begin{equation}\label{sup:early-ward}
+ (T,J)_{\rho,c_2} = (T,J)_{\rho,c_Y} = (T,J)_{\rm pre+comp}.
+\end{equation}
+\item \emph{Warm Gibbs reset \(E_w\) and uniform core convergence.} The reset resource consists of two actual held exterior canonical rows \(E_w\) prepared on a bent outer cut with finite prefront lead \(p\le S-D\) exceeding the uniform core optical delay plus flight to radius \(4\) before formation departure, and strictly spacelike to the entire padded \(A/B\) acquisition supports:
+\[
+ \sup p_{E_w} < \inf p_{\rm acq},\qquad \inf v_{E_w} > \sup v_{\rm acq}.
+\]
+Hence the \(A/B\) field operators commute identically with both \(E_w\) rows. For the isolated Gibbs oscillator \(a_{\rm w}\), conjugating the passive swap \(U_{w,a_{\rm w}}\) by the priced finite-dimensional symplectic alignment of \(w\) with \(E_w\) produces the analytical comparison swap \(U_{E_w,a_{\rm w}}\), which satisfies on bounded products \(Z\) of the \(A/B\) factor, \(X\) in \(E_w\), and \(Y\) on retained untouched material/protected/reference factors (excluding spent \(a_{\rm w}\)):
+\begin{equation}\label{sup:early-swap}
+ \omega_{\rm ref}(ZXY) = \omega_{\rm in,field}(Z)\,\operatorname{Tr}\bigl[\rho_{\rm in,mat}(X_{a_{\rm w}}Y)\bigr].
+\end{equation}
+On the stationary exterior comparison for the repaired core at parameter \(a_{\rm core}\), the radial form bound \(q_{a_{\rm core}}(w)\ge c\int_{r_b^{\rm core}}^\infty|w'|^2\,dr+\frac{c}{a_{\rm core}}|w(r_b^{\rm core})|^2\) gives \(|w(r)|^2\le C(1+r)q_{a_{\rm core}}(w)\), so the reduced exterior source \(f_t=O(r^{-3})\) supported on \(r\asymp 1+|t|\) satisfies \(\|A_{a_{\rm core}}^{-1/2}f_t\|=O((1+|t|)^{-5/2})\) and \(\|A_{a_{\rm core}}^{-1/4}f_t\|=O((1+|t|)^{-11/4})\) uniformly across the compact admissible lapse/stock/splice neighbourhoods. Choosing \(a_{\rm core}\le a_{\rm core}(b_{\rm core})\) at Stage~2 (Section~\ref{sup:form-metric}) makes the core correction to the held two-row reset error \(d_{\rm core}<b_{\rm core}\), keeping \(d_{\rm warm}\le e_{\rm warm,used}+d_{\rm core}<b_{\rm warm}\) strictly inside its allocated budget before selecting the lapse, splice, and dynamic train.
+\end{itemize}
+
+\begin{lemma}[One-pass warm-bank two-pointer acquisition and period-matched filter]\label{sup:early-shear}
+Let each of the four bulk smears \eqref{sup:early-J} be partitioned across a finite small-body cover of its compact support, and let the fanout pointer bank consist of \(n_b\) independently prepared proper warm thermal Gaussian oscillators with initial covariance \(\nu_0 I\) (initial exponential number moment \((2-e^t)^{-n_b}\) for \(0<t<\log 2\)) subjected to a finite local squeeze \(u>0\) yielding commuting variance \(\nu=\nu_0 e^{-2u}\), conjugate variance \(\nu_0^2/\nu\), and budgeted squeeze work \(\hbar\Omega\nu_0(\cosh(2u)-1)\) per mode. Then:
+\begin{enumerate}[label=(\alph*)]
+\item In one timelike passage through each support (distributing commuting pointer coordinates \(X_a\) from the local bay, coupling smoothly to the partitioned field pieces, collecting back to the bay, and applying the local quadratic phase compensation \(X_a^2\)), the two-pointer acquisition transfers each calibrated field mode to a stored local oscillator with whole-reference half trace distance bounded by
+\[
+ d_{\rm acq} \le \sqrt{S_*\,\|\mathcal N\|} + d_{\rm row} + d_{\rm clock} + d_{\rm ctrl},
+\]
+where \(S_*\) is the finite field-moment sum on the actual smooth state (including the warm release tail), \(\|\mathcal N\|\propto\nu\) is the squeezed pointer covariance, and the finite squeeze energy \(\frac12\hbar\Omega(\nu+\nu_0^2/\nu)\) per mode is explicitly charged to the compact apparatus stress before choosing \(M\).
+\item On the stored oscillators, the driven/full-Rabi period-matched \(j=0,1\) selector with divisible-by-four integer period ratio \(q_{\rm sel}\) (\(4\mid q_{\rm sel}\)) has per-pulse period error at most \(\pi/(4q_{\rm sel})\) and realizes the complete subnormalized filter branches (retaining all external references and failure flags)
+\begin{equation}\label{sup:early-filter}
+ F_s(X) = V P_2 X P_2 V^*,\qquad F_f(X) = |r_B\rangle\langle r_B|\otimes\operatorname{Tr}_{\rm occ}\bigl[(I-P_2)X(I-P_2)\bigr]
+\end{equation}
+within any prescribed positive tolerance \(d_{\rm filt}>0\), where \(P_2\) projects onto \(n\in\{0,1\}\) and \(V:|n\rangle\mapsto|n\rangle_{\rm port}\) on \(n=0,1\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For (a), during the linear passage the Heisenberg field is the incoming free field plus the finite sum of retarded smooth profile responses multiplied by the commuting prepared pointer coordinates. Because the smooth bulk smears \eqref{sup:early-J} have finite moments of all orders in the actual Hadamard state (together with the finite warm-release correction), the Gaussian characteristic-function displacement and complement-residual error depend only on the squeezed variance \(\nu=\nu_0 e^{-2u}\), yielding \(\sqrt{S_*\|\mathcal N\|}\), while the finite-time fanout, inverse fanout, proper-clock conversion, and \(X_a^2\) phase compensation are all executed in the local bay with finite positive proper durations and budgeted squeeze work \(\hbar\Omega\nu_0(\cosh(2u)-1)\). Because all parameters \(\nu_0,u\) are fixed in dimensionless units before choosing \(M=\mathsf M\ell_{\rm P}\), the conjugate energy \(\frac12\hbar\Omega\nu_0^2/\nu\) scales as \(\hbar M^{-4}\) in physical orthonormal units (\(\mathsf M^{-4}\) in Planck units, up to fixed logarithms of \(\mathsf M\)) and is paid inside the compact coframe reserve at large \(\mathsf M\).
+
+For (b), the local selector acts on the already finite-moment stored oscillator with its period-matched driven/full-Rabi pulses in the three central orbital tours (resonant revolutions inside the one-charge carrier trap), followed by two all-orbital flavour SWAPs (each a three-CNOT word exchanging the logical qubit across all orbital levels) into the outside carriers. Taking \(q_{\rm sel}\) a sufficiently large multiple of \(4\) and choosing the driven pulse accuracy on this finite occupation class brings the complete reference-extended channel within \(d_{\rm filt}\) of \eqref{sup:early-filter}, preserving all failure flags and leaving the original warm occupants as accounted waste.
+\end{proof}
+
+\begin{lemma}[Protected \(F/D\) spherical-wave writer, compensator potential, and recentred chiral acoustic receiver]\label{sup:early-recv}
+Let \(\phi_2,\phi_3\) be the two companion conformally coupled scalar species assigned to the two rails of the protected systems \(F\) and \(D\) (disjoint from the early reporter species \(\phi_1\) and the late emitting species \(\phi_4\)). Write the spherical metric in double-null orbit coordinates as \(g_J=h_J+R_J(p,v)^2d\omega^2\) with \(h_J=-2\Omega(p,v)^2dp\,dv=2\Omega(p,v)^2(-dT_{\rm in}^2+dY^2)\), \(T_{\rm in}=\frac12(p+v)\), \(Y=\frac12(v-p)\), and \(p=v\) at \(r=0\). Install the compactly supported coframe-label compensator potential
+\begin{equation}\label{sup:early-comp}
+ \mathcal V(p,v) := -\chi(p,v)\!\left[\frac{\Box_{h_J}R_J}{R_J}+\frac{\mathcal R_{g_J}}{6}\right],\qquad V_{\rm phys}(X):=M^{-2}\mathcal V(X),
+\end{equation}
+where \(\chi\in C_c^\infty(M)\) is smooth even in \(r\) across \(r=0\) and equals \(1\) on a compact causal plateau covering the padded incident and reflected \(F/D\) supports from the writing slices (\(r>4\), \(v\le S+1.1\)) through the settled raw arrival plate \(T=T_-=65.84\). Then:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Smoothness at \(r=0\) and exact \(\ell=0\) reflection.} The potential \(\mathcal V\) is smooth even at \(r=0\) (the \(1/r\) pole in \(\Box_{h_J}R_J/R_J\) cancels identically). On the \(\chi\equiv1\) plateau, writing \(\phi=\frac{W}{R_J}Y_{\ell m}\) gives \(\partial_p\partial_v W=0\) for \(\ell=0\) while leaving the positive centrifugal term \(+\ell(\ell+1)/R_J^2\) intact for all \(\ell\ge1\). Imposing regularity \(W|_{p=v}=0\) yields the exact reflected \(\ell=0\) wave
+\[
+ W_h(p,v) = \tfrac12 Y_{00}\bigl[h(v)-h(p)\bigr],
+\]
+which on the raw arrival plate \(T=T_-=65.84\) (over the strips \(X_k\in(57.1,61.2)\) where \(V(v)-p_H=T_-+X>122.94\gg\sup_{\operatorname{supp}h}(V(v)-p_H)\), so \(h(v)\equiv0\) and \(p=p_*(T_--X)\) with \(p_*=U_{\rm n}^{-1}\)) satisfies
+\[
+ W_h\big|_{T=T_-} = -\tfrac12 Y_{00}\,h\bigl(p_*(T_--X)\bigr),\quad
+ \Pi_h\big|_{T=T_-} = -\partial_X W_h = -\tfrac12 Y_{00}\,h'\bigl(p_*(T_--X)\bigr)\,p_*'(T_--X),
+\]
+preserving the exact canonical bracket \(\sigma_{\rm area}((W_{f_j},\Pi_{f_j}),(W_{g_j},\Pi_{g_j}))=+1\) whenever \(\int f_j g_j'\,dv=2\).
+\item \emph{Local acoustic \(SO(2)\) writer, metaplectic alignment, and rail compression.} Preparing the unknown \(F/D\) input in the one-excitation two-rail code \(P_{\mathcal C}(n_{j,1}+n_{j,2})P_{\mathcal C}=P_{\mathcal C}\) on each disjoint writing annulus (\(r>4\), \(v\le S+1.1\)), transitioning the acoustic well convexly to the matched cone, and applying a compactly supported \(SO(2)\) rotation \(O_\theta(s,x)\) with compensating positive mass pulse \(\delta^{-2}(b^{-4}-b''/b)\ge0\) yields a finite-rank symplectic alignment \(S_{\rm corr}\) between the literal pulled-back scalar frame and the ideal stationary frame such that, on the full purified state with arbitrary untouched references \(\mathcal R=\mathrm{Ref}\otimes E_F\),
+\[
+ D_{1/2}\bigl(\rho_{\rm raw}^{\rm actual},\rho_{\rm raw}^{\rm exact\,frame}\bigr)\le d_{\rm load}+C_{n_F}\varepsilon_{\rm row}.
+\]
+Because the coupled propagator is rail-identical and block-diagonal across the two rails, every summed quadratic local stress operator compresses on \(P_{\mathcal C}(n_{j,1}+n_{j,2})P_{\mathcal C}=P_{\mathcal C}\) to an input-independent scalar, yielding compact load stress at most \(C_{\rm load}\mathsf M^{-2}(1+|\log\mathsf M|)^P\) in curvature-normalized units (equivalently \(C_{\rm load}'\kappa\hbar M^{-2}(1+|\log\mathsf M|)^P\)).
+\item \emph{Recentred chiral acoustic receiver, ground-state factorization, and 4th-moment bound.} On the settled exterior collar where \(0.997<U_{\rm n}'(p)<1.004\) and \(X_k\in(57.1,61.2)\), pulling back the chiral pair \(d_1=(f,-f')\), \(d_2=(\zeta f,-(\zeta f)')\) with \(\zeta(Y):=p_*(T_--Y)/\ell_{\rm aff}\) gives
+\begin{equation}\label{sup:early-chiral}
+ \zeta' = -\frac{1}{\ell_{\rm aff}U_{\rm n}'},\qquad \det(d_1,d_2) = -\zeta' f^2,\qquad \int -\zeta' f^2\,dY = 1,
+\end{equation}
+preserving \(H^3\oplus H^2\) regularity on both rails. Smoothing \(\sqrt{-\zeta'}f\) with strictly positive exponential tails yields a smooth ground profile \(a_\eta>0\) whose quiet acoustic operator satisfies the exact ground-state factorization
+\begin{equation}\label{sup:early-Kc}
+ K_c := -c^2\Delta + \Omega_k^2 + c^2\frac{\Delta a_\eta}{a_\eta},\qquad
+ \langle f,K_c f\rangle_{L^2} = \Omega_k^2\|f\|_{L^2}^2 + c^2\int_{\mathbb R^3}a_\eta^2\bigl|\nabla(f/a_\eta)\bigr|^2d^3x \ge \Omega_k^2\|f\|_{L^2}^2,
+\end{equation}
+giving ready-ground preparation error at most \(C_{n_F}\eta_{\rm ready}\). The compensated chiral advancement and three paid rotations define a global invertible symplectomorphism \(\mathcal S_{\rm n}\) obeying
+\begin{equation}\label{sup:early-Sn}
+ \mathcal S_{\rm n}z_{k,i}^- = m_{k,i}^+,\qquad \mathcal S_{\rm n}m_{k,i}^- = z_{k,i}^+,\qquad
+ \mathcal S_{\rm n}\bigl(P_-\oplus M_-\bigr)^\sigma = \bigl(P_+\oplus M_+\bigr)^\sigma,
+\end{equation}
+and on the detached \(+410\) inlet half-order phase chart \(\mathcal Z\), every real row \(z\) satisfies the uniform commuting Wick plus finite-occupation Fock 4th-moment bound
+\begin{equation}\label{sup:early-4th}
+ \bigl\langle\Phi_k(z)^2\bigr\rangle^{1/2} + \bigl\langle\Phi_k(z)^4\bigr\rangle^{1/4} \le C_{\rm n}\,\|z\|_{\mathcal Z},
+\end{equation}
+with \(C_{\rm n}\) independent of \(M\) and \(\mathcal R\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For (a), direct evaluation of \(R_J(\Box_{g_J}-\frac16\mathcal R_{g_J}-\mathcal V)(W Y_{\ell m}/R_J)\) gives \([\Box_{h_J}W-(\Box_{h_J}R_J/R_J+\frac16\mathcal R_{g_J}+\mathcal V+\ell(\ell+1)/R_J^2)W]Y_{\ell m}\). In regular axis coordinates \((t,r)\) where \(R_J=A_0(t)r+A_3(t)r^3+O(r^5)\), \(N=N_0(t)+N_2(t)r^2+O(r^4)\), and \(B=B_0(t)+B_2(t)r^2+O(r^4)\), expanding \(\Box_{h_J}R_J/R_J\) yields
+\[
+ \frac{\Box_{h_J}R_J}{R_J} = \left[-\frac{\ddot A_0}{A_0 N_0^2}-\frac{\dot A_0\dot B_0}{A_0 B_0 N_0^2}+\frac{\dot A_0\dot N_0}{A_0 N_0^3}+\frac{6A_3}{A_0 B_0^2}-\frac{2B_2}{B_0^3}+\frac{2N_2}{B_0^2N_0}\right]+O_{\rm even}(r^2),
+\]
+cancelling the \(1/r\) singularity identically. On \(\chi\equiv1\), \(\Box_{h_J}W=-2\Omega^{-2}\partial_p\partial_v W=0\) for \(\ell=0\), whose unique solution vanishing on \(p=v\) is \(W_h=\frac12 Y_{00}[h(v)-h(p)]\). On the write slice \(T_{\rm in}=T_w\) (where \(h(p)\equiv0\)), \(\sigma_{\rm area}((W_{f_j},\Pi_{f_j}),(W_{g_j},\Pi_{g_j}))=\frac14\int(f_j g_j'-f_j'g_j)\,dv=\frac12\int f_j g_j'\,dv=+1\); on \(T=T_-=65.84\) (where \(h(v)\equiv0\)), substituting \(p=p_*(T_--X)\) (\(dp=-p_*'dX\), reversing limits) reproduces the exact same integral \(+1\).
+
+For (b), the local writer keeps the backward causal cones of the incident \(F/D\) rows inside the \(\theta\equiv\frac\pi2\) rotation plateau with row mismatch \(\varepsilon_{\rm row}\) in the \(K_{\rm ac}^{1/4}\oplus K_{\rm ac}^{-1/4}\) phase norm. On the finite-dimensional \(J\)-invariant span of the ideal and literal frames \(\mathcal E,\mathcal F\), the alignment \(S_{\rm corr}|_{\mathcal E}:\mathcal E\to\mathcal F\) and \(S_{\rm corr}|_{\mathcal E^\sigma}=AB^{-1/2}\) (with \(A=(1-P_{\mathcal F})|_{\mathcal E^\sigma}\) and \(B=I+O(\varepsilon_{\rm row})\) symplectically self-adjoint) has quadratic metaplectic generator obeying \(\|(U_{\rm corr}-I)\Psi\|\le C\varepsilon_{\rm row}\|(N+1)\Psi\|\). Bounded total occupation \(\|(N+1)\Psi_{\rm init}\|\le C_{n_F}\) yields \(D_{1/2}\le d_{\rm load}+C_{n_F}\varepsilon_{\rm row}\). On the active subregions, local Hadamard renormalization uses the potential-matched parametrix \(H_{V_{\rm phys}}\) on \(\operatorname{supp}\chi\) (obeying the fixed-label Ward identity \(\nabla^\mu\langle T^{\rm full}_{\mu\nu}\rangle_{\rm ren}=-\frac12\langle\phi^2\rangle_{\rm ren}\nabla_\nu V_{\rm phys}\) balanced by the opposite coframe force), the local-metric parametrix \(H_{a_j(s)}\) on cone-blend buffers, and the conjugated matrix parametrix \(O_\vartheta(x)^{\mathsf T}H_0(x,y)O_\vartheta(y)\) on matched rotation pads, matching identically on separating free collars and scaling as \(\mathsf M^{-4}(1+|\log\mathsf M|)^P\) in Planck orthonormal units.
+
+For (c), differentiating \(\zeta(Y)=p_*(T_--Y)/\ell_{\rm aff}\) gives \(\zeta'=-(\ell_{\rm aff}U_{\rm n}')^{-1}\) and \(\det(d_1,d_2)=-f(\zeta f)'+(\zeta f)f'=-\zeta' f^2\). Since \(0.997<U_{\rm n}'<1.004\) is smooth, \(H^3\oplus H^2\) regularity is preserved. For \(f\in C_c^\infty(\mathbb R^3)\),
+\[
+ |\nabla f|^2+\frac{\Delta a_\eta}{a_\eta}|f|^2 = a_\eta^2\bigl|\nabla(f/a_\eta)\bigr|^2+\nabla\cdot\!\left(\frac{\nabla a_\eta}{a_\eta}|f|^2\right),
+\]
+which integrates to \eqref{sup:early-Kc} and extends to \(H^1(\mathbb R^3)\) by density since \(\Delta a_\eta/a_\eta\in C^\infty\cap L^\infty\). Because every linear hyperbolic/acoustic/switch map prior to \(+410\) has uniform two-way \(H^1\oplus L^2\) energy bounds and dual \(L^2\oplus H^{-1}\) bounds by symplectic Green duality, complex interpolation bounds the pullback \(z\mapsto(z_q,z_c)\) into the initial half-order chart \(\mathcal Z_{\rm in}\) by \(\|z_q\|_{\mathcal Z_{\rm quiet}}\le C_1\|z\|_{\mathcal Z}\) and \(\|z_c\|_{\rm stock}\le C_2\|z\|_{\mathcal Z}\). Decomposing \(\Phi_k(z)=A+B+cI\) into commuting independent quiet-Gaussian (\(A\)) and finite-occupation code (\(B\), supported on \(N_{\rm stock}\le N_{\max}\)) operators, the GNS triangle bound \(\langle(A+B+c)^4\rangle^{1/4}\le\langle A^4\rangle^{1/4}+\langle B^4\rangle^{1/4}+|c|\), Wick's identity \(\langle A^4\rangle=3\langle A^2\rangle^2\), and Fock bounds \(\|B^2\Omega\|\le 4\sqrt{(N_{\max}+1)(N_{\max}+2)}\|z_c\|^2\) yield \eqref{sup:early-4th} with \(C_{\rm n}=2(3^{1/4}C_q C_1+2[(N_{\max}+1)(N_{\max}+2)]^{1/4}C_2+C_m)\).
+\end{proof}
+
+\subsection{Order of the operations and arrival times}\label{sup:early-times}
+
+Let \(\gamma(s)\) be the force-free reference geodesic of the central handler with \(\gamma(0)\) at the marginal mark \((v_H,r_H)\) and proper time \(s\) in units of \(M\). Both \(p\) and \(v\) increase strictly along \(\gamma\). Choose \(\mathsf w>0\) with \(8\mathsf w<\frac{21}{100}\) so that \(\gamma([0,8\mathsf w])\) lies inside the regular mean pad and the paid early strip \(T=\frac12(p+v)<S+2.045\), and put \(s_i=i\mathsf w\), \(p_i=p(\gamma(s_i))\), \(v_i=v(\gamma(s_i))\) (\(p_0=p_H\), \(v_0=v_H\)).
+
+\begin{lemma}\label{sup:early-timeslem}
+The operations of the early Bell test, the bare radiation cuts, and the late protected \(F/D\) chain satisfy the following causal placements and strict arrival margins:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Early \(A/B\) split acquisition and warm reset.} Choosing \(\lambda_{\rm loc}\) in \eqref{sup:early-calmap} places the full \(L=128\) \(A\)-capture band strictly inside \(p_H<p<p_1\), \(v<v_H\), and the full \(B\)-capture band strictly inside \(p<p_H\), \(v_H<v<v_1\) (onto the fixed exterior station \(-s_B V=C_B\)), with both bands spacelike separated from each other and strictly opposite-ordered to the held exterior reset rows (\(\sup p_{E_w}<\inf p_{\rm acq}\), \(\inf v_{E_w}>\sup v_{\rm acq}\)).
+\item \emph{Early \(B\) handoffs, dispatch, and handler receipt.} After local bay collection and filtering, \(B\) and its flag are handed off into outside carriers at marks \(11\)--\(22\) in \(p<p_H\), \(v_1<v<v_2\). Site \(A\) dispatches its classical records from \(p_1<p<p_2\), \(v_H<v<v_1\) (last-launch target \(s_A<0.0145M\)), and site \(B\) from \(p<p_H\), \(v_2<v<v_3\) (last-launch target \(v_B<v_H+0.0025M\)), with finite local parity-routine durations \(T_A,T_B<M/4000\). At the reference arrival check \(\tau=0.09M\), writing \(s_\gamma(\tau):=p(\gamma(\tau))-p_H\) and \(v_\gamma(\tau):=v(\gamma(\tau))\) for the handler's outgoing and advanced optical coordinates along \(\gamma\), both coordinates have strict positive excess:
+\begin{equation}\label{sup:early-wiregap}
+ s_\gamma(0.09M)-0.0145M > \frac{11}{2000}M,\quad v_\gamma(0.09M)-(v_H+0.0025M) > \frac{203}{5200}M,
+\end{equation}
+so timelike guided carriers deliver all six classical records (two filter flags and four parity bits) to the handler before \(s_4\), which completes reversible processing in \(s_4<s<s_5\) within its \(M/100\) proper reservation. Tracking \(\gamma\) in \(C^1\) keeps the handler's actual proper time at receipt below \(5\mathsf w+3\mathsf w=8\mathsf w<\frac{21}{100}M\).
+\item \emph{Exterior hold face.} From \(v_6\) to \(v_7\) (\(p<p_H\)), \(B\) and its flag are held at marks \(23\)--\(33\), strictly spacelike to the entire central receipt and processing pad \(0<s\le s_5\).
+\item \emph{Late protected \(F/D\) calendar and raw clearance.} On the settled exterior collar (\(T_-=65.84\), settled proper-to-coordinate time-scaling ratio \(A_c\in(0.96,1.001)\), strips \(X_k\in(57.1,61.2)\), and normalized collar proper clock \(\sigma_{\rm n}(p)\)):
+\begin{itemize}
+\item the entire padded raw \(F/D\) capture (including the reflected leg and last \(D\) write at \(v\le S+1.1\)) obeys the exact raw clearance \eqref{sup:geo-clearance} of Section~\ref{sup:geo-shell} (\(T-X<13.04<13.78215<\inf_{H_{\rm ax}} U_{\rm n}\)), placing it strictly outside \(J^+(H_{\rm ax})\), whereas outgoing rays from \(H_{\rm ax}\) cross the collector radius before \(s_{\rm ray}(65)<26\ll 800\);
+\item relative to \(T_-=65.84\), the first stop completes by \(+344\), first central contact occurs after \(+373.8\), all central visits and recovery finish by \(370+(65-57.19)+16/0.96+3.75=29867/75\approx 398.23<399\), and every detached receiver shell \(C_k\) is isolated inside the slow private shell \(4\le\rho\le 5\) behind the one-way guide surface \(Y-s_{\rm ref}=55.5\) by \(+405\);
+\item during \([410,430]\), choosing station compression \(\lambda<1/4096\) gives padded bay diameter \(d_{\rm bay}\le 2(196/4096+0.02)=1737/12800<0.136\) and a \(\frac13\)-speed cruise time \(t_{\rm cruise}\le 3d_{\rm bay}\le 0.40711<0.5\) (strictly below the regular Cartesian \(\widehat R\)-chart angular cone speed \(>0.65\)), fitting all three export strokes cleanly inside \([410+6j,416+6j]\) (\(j=0,1,2\));
+\item the two-way flight and radial shift obey strict subluminal speed margins
+\[
+ v_{\rm flight} = \frac{1.04(84+112)}{340} = \frac{1274}{2125} < 0.600 < 0.65,\quad
+ v_{\rm shift} = \frac{1.04(30.55)}{40} = \frac{7943}{10000} < 0.80,
+\]
+finishing the shift by \(+785<+800\) prior to replay at \(T_+=T_-+800\) via \(E_{\rm n}(p)=\sigma_{\rm n}^{-1}(\sigma_{\rm n}(p)+800 A_c M)\) and the \(16\)-stage post-replay collector at \(s_{\rm col}\ge 830\).
+\end{itemize}
+\end{enumerate}
+In particular, the schedule order agrees everywhere with the causal order.
+\end{lemma}
+\begin{proof}
+For (a), compactness of the fixed \(L=128\) bands in \eqref{sup:early-calmap} allows \(\lambda_{\rm loc}>0\) to place the padded \(A\)-band in \((p_H,p_1)\) and the padded \(B\)-band in \(p<p_H\) inside the outer bay; choosing the bulk widths \(\mu_v\) and angular caps \(\theta\) inside the strict timelike cone \(h\,p'(v)>r^2|\omega'(v)|^2\) keeps all collection paths timelike and strictly separated from the bent \(E_w\) cut.
+
+For (b), \eqref{sup:early-wiregap} shows that both optical coordinates increase strictly from each send pad to \(\gamma(0.09M)\) (outgoing from \(A\), ingoing from \(B\)), so smooth timelike guide tubes with positive proper duration and angular padding connect both senders to the handler before \(s_4\); the \(C^1\)-close handler trajectory gives Lean's inputs \lean{hstep}, \lean{hr}, and \lean{ha} with \(\lean{step}=\mathsf w\) and \(\lean{scale}=M\).
+
+Part (c) holds because \(v>v_6>v(\gamma(s))\) and \(p<p_H<p(\gamma(s))\) for \(0<s\le s_5\).
+
+Part (d) combines the exact clearance \eqref{sup:geo-clearance} from Section~\ref{sup:geo-shell} with the direct rational bounds on the regular Cartesian chart \(\widehat R(\rho)=R(\rho)+b\sqrt a\,g(\rho/a)\) (where radial speed \(\ge1\) and angular speed \(A\widehat R/\rho>0.65\) everywhere through \(r=0\)), leaving \(0.5-0.40711>0.0928\) per export stroke for smooth acceleration ramps and stationary endpoint windows, and keeping each three-visit group width \(<3.12+3.75=6.87<7.35<8/1.001\le 8/A_c\) so total reference advance is \(\Delta<30.55\).
+\end{proof}
+
+\subsection{The physical approximations}\label{sup:early-approx}
+
+\paragraph{What Lean assumes.} The finite schedule generated by exact code consists of local rows (pulses, gates, faithful diagonal copies, preparations, and reversible handler steps on finitely many levels) and field rows (warm Gibbs reset, one-pass two-pointer acquisition, driven/full-Rabi filtering, held and idle intervals, timelike transport, and the protected \(F/D\) write, acoustic reception, three-stroke export, replay, and collector stages). Lean assumes two quantified approximations whose words share a common prefix:
+\begin{enumerate}[label=(\Alph*)]
+\item \emph{Bell test.} For each \(\varepsilon>0\) there are a common-prefix word, a continuation word for the rest of the test, and a number \(\mathsf r\) such that the physical output is within \(\mathsf r\) of the word output and \(\mathsf r\) plus the word's field-row errors is at most \(\frac{33}{64000}+\varepsilon\).
+\item \emph{Bare radiation.} For each \(\varepsilon>0\) and each cut there are a finite-dimensional density \(\rho_{\rm raw}\) on the marked systems and spectators and a spectator-level weight \(k\ge0\) (\(k\ge1\) off level zero) whose purity is within \(\varepsilon\) of the physical purity and whose mean of \(k\) is at most \(2^{-22}\); for this \(\rho_{\rm raw}\) and each \(\delta'>0\) there is a word whose output is within \(\mathsf r\) of the marked marginal, with \(\mathsf r\) plus field-row errors at most \(\frac1{256}+\varepsilon+\delta'\).
+\end{enumerate}
+
+\begin{lemma}[Five-stage physical execution telescope]\label{sup:early-exec}
+For the common producer and the two alternative observer words (\(c_Y\) and native \(c_2\)) acting on the designated original input with untouched references \(\mathcal R=\mathrm{Ref}\otimes E_F\), complete-channel contractivity on the unnormalized flagged outcome sum gives the five-stage physical telescope matching \lean{InstalledReadouts.Field}:
+\begin{equation}\label{sup:early-5stage}
+ D_{1/2}\bigl(X_{\rm phys}(c_Y),X_{\rm old}(c_Y)\bigr)
+ \le d_{\rm prefix}+d_{\rm ready}+d_{\rm gates}+d_{\rm records}+d_{\rm handler}
+ \le \frac{33}{64000},
+\end{equation}
+where:
+\begin{enumerate}[label=(\arabic*)]
+\item \(d_{\rm prefix}\) charges once the warm reset error \(d_{\rm warm}\le e_{\rm warm,used}+d_{\rm core}<b_{\rm warm}\) (via the scoped swap \eqref{sup:early-swap} and Stage~2 core choice \(a_{\rm core}\le a_{\rm core}(b_{\rm core})\)), the two-mode field state error \(d_{\rm state}\) of Proposition~\ref{sup:early-calib}, the one-pass two-pointer acquisition error \(d_{\rm acq}\) and period-matched filter error \(d_{\rm filt}\) of Lemma~\ref{sup:early-shear}, and the early flag/handoff errors before either observer word;
+\item \(d_{\rm ready}\) charges the independent parity-bank preparation and predeployment;
+\item \(d_{\rm gates}\) charges the finite local gate matrices with their actual proper-clock phases;
+\item \(d_{\rm records}\) charges the sum \(\sum_j\delta_j\) of faithful diagonal copy errors and guided wire/record transfer errors;
+\item \(d_{\rm handler}\) charges the \(C^1\) handler tracking, timing, and reversible processing tolerances.
+\end{enumerate}
+Consequently the completed physical YES probability satisfies
+\begin{equation}\label{sup:early-yes}
+ \Pr_{\rm phys}(c_Y) > \frac{1199}{1620}-\frac{7}{250}-\frac{33}{64000} = \frac{147559}{207360} = \frac{7}{10}+\frac{2407}{207360} > \frac{7}{10}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Each physical stage is a trace-preserving completely positive map on the direct sum over all filter records \(s=(s_A,s_B)\) and all \(16\) parity records \(\xi=(z_A,z_B,x_A,x_B)\) (retaining all failure branches and \(\mathcal R\) without post-selection). Replacing the five stage groups sequentially by their ideal counterparts in the order (1)--(5) and applying contractivity of \(D_{1/2}(X,Y)=\frac12\sum_{s,\xi}\|X_{s,\xi}-Y_{s,\xi}\|_1\) yields \eqref{sup:early-5stage} directly, with each shared preparation counted once. Because the five terms are controlled independently by \(a_{\rm core}\) and warm lead, \((\theta,\mu_v)\), \((u,q_{\rm sel})\), finite parity readiness, gate accuracy, diagonal copy weights \(\delta_j\), and proper-clock margins, their sum can be placed strictly inside \(\frac{33}{64000}\) before choosing the final scale \(M\). Combining \eqref{sup:early-5stage} with Proposition~\ref{sup:early-calib} (\(\frac{1199}{1620}\)) and the ideal finite-word implementation margin (\(\frac{7}{250}\)) yields \eqref{sup:early-yes}.
+\end{proof}
+
+\begin{lemma}[Ideal output of the finite schedule]\label{sup:early-out}
+In the ideal comparison process (using the exact filter \eqref{sup:early-filter}, exact local gates and diagonal copies, and the exact symplectic transfer \(\mathcal S_{\rm n}\) of \eqref{sup:early-Sn}), for each filter record \(s=(s_A,s_B)\) with unnormalized post-filter state \(\rho_s\) and each four-bit parity record \(\xi=(z_A,z_B,x_A,x_B)\), the local \(ZZ\) and \(H\)-conjugated \(XX\) routines commute across the two sites even on the shared parity ancillas and yield the complete ideal block
+\[
+ K_\xi = \tfrac12 P_{z_A\oplus z_B,\,x_A\oplus x_B},\qquad
+ X_{s,\xi} = (K_\xi\otimes I_{\rm protected})\rho_s(K_\xi\otimes I_{\rm protected})^*,
+\]
+with the handler appending the conjunction of both-success and parity \(00\) to the six classical records. On the protected \(F/D\) chain, the exact symplectic map \(\mathcal S_{\rm n}\) transfers the arriving one-excitation rail states to the stored replay oscillators and then via the three-stroke export and \(+800\) replay into the \(s_{\rm col}\ge 830\) collector without disturbing the spent modes or references.
+\end{lemma}
+\begin{proof}
+At each site the local gate order is fixed, and operators on site \(A\) commute with those on site \(B\) on the tensor product of local ports and predeployed Bell ancilla halves, so the two proper schedules yield the same \(16\)-record Kraus family \(K_\xi\), acting identically on failure branches as well as success branches. On the protected chain, \eqref{sup:early-Sn} maps \(z_{k,i}^-\mapsto m_{k,i}^+\) and \(m_{k,i}^-\mapsto z_{k,i}^+\) while preserving \((P_\pm\oplus M_\pm)^\sigma\), so the stored rails pass through the schedule's local operations and three-stroke export cleanly.
+\end{proof}
+
+\paragraph{The \(45\) designated cuts and retimed Page ordering.} Transporting the full outgoing support bands of the early \(B/\mathrm{flagB}\) face and the late \(D\) release through a settled annulus \(r_*<R_{\rm sh}\) on the common normalized ray map gives \(u(p)=V(v_{\rm ann}(p))-2x_0(r_*)\) with strictly positive derivative \(u'(p)=V'(v_{\rm ann})(-\rho_p)/(BC/2)>0\). The \(45\) designated bare cuts are ordered monotonically by \(u(p)\) and map onto the release sequence \(B,\mathrm{flagB},F,D,A,\mathrm{flagA}\) (clocks \(j_b\in\{0,\dots,6\}\) in Sections~\ref{sup:ent} and~\ref{sup:term}) as recorded in Table~\ref{tab:early-45cuts}; the later releases \(A,\mathrm{flagA}\) at \(j_b=5,6\) and the terminal \(X_D\) comparison at \(j_b=6\) lie downstream of cut~\(44\) and carry no separate bare-Page marks in this \(45\)-cut list.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.09\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.47\linewidth}@{}}
+\caption{The \(45\) designated bare cuts and their alignment with the seven-clock release sequence \(j_b\in\{0,\dots,6\}\) (bare marks run through clock \(j_b=4\); later releases \(A,\mathrm{flagA}\) and the terminal \(X_D\) check occur at \(j_b=5,6\)).}\label{tab:early-45cuts}\\
+\toprule
+Index & Clock \(j_b\) & Marked modes & Causal placement \\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{Table~\ref{tab:early-45cuts}, continued.}}\\
+\toprule
+Index & Clock \(j_b\) & Marked modes & Causal placement \\
+\midrule
+\endhead
+0--10 & \(j_b=0\) & none & before the first \(B\) mark \\
+11--21 & \(j_b=1\) & \(B\) & exterior \(p<p_H\), \(v_1<v<v_2\), before \(B\) dispatches records \\
+22 & \(j_b=2\) & \(B\) and its flag & same exterior band, after marks 11--21 (end of common prefix) \\
+23--32 & \(j_b=2\) (hold) & \(B\) and its flag & exterior hold face, \(p<p_H\), \(v_6<v<v_7\) \\
+33 & \(j_b=2\) (paired) & \(B\) and its flag & bent cut pairing the hold face with the handler's receipt (\(<0.21M\)) \\
+34--43 & \(j_b=3\) & \(B\), its flag, \(F\) & late protected three-factor \(F\) marks after \(+800\) replay \\
+44 & \(j_b=4\) & \(B\), its flag, \(F\), \(D\) & retimed post-replay collector release of \(D\) at \(s_{\rm col}\ge 830\) \\
+\bottomrule
+\end{longtable}
+\end{center}
+Cut \(33\) is a bent spacelike surface passing through the exterior hold face \(p<p_H\), \(v_6<v<v_7\) and the handler's central receipt, which exists by Lemma~\ref{sup:early-timeslem}(c). Because the early \(B/\mathrm{flagB}\) end has \(p<p_H\) while cut \(44\) lies on the strictly later retimed collector band \(s_{\rm col}\ge 830\), strict monotonicity \(u'(p)>0\) places the paired early receipt strictly before the bare \(D\) release.
+
+\emph{Deferred spectator discharge.} Statement~(B) and the purity bounds~\eqref{sup:early-purity} below consume the circular-spectator occupation bound \(m_{\rm s}\delta_{\rm s}\le 2^{-22}\) (\(a_{\rm sp}<\frac1{1024}\)), which is proved independently in Lemma~\ref{sup:ent-spect} (Section~\ref{sup:ent-rel}) using only the static past seed on the far bent end.
+
+\begin{proposition}\label{sup:early-approxprop}
+The apparatus can be chosen so that (A) and (B) hold on every member of the family with the port state \(\rho\) of Proposition~\ref{sup:early-calib}, and the bare Page purities obey the exact rational margins
+\begin{equation}\label{sup:early-purity}
+\begin{gathered}
+ P_{\rm early}^{\rm bare} > a_-^2 - \frac{1}{128} - 2a_{\rm sp} > \frac{17341187}{25920000} > \frac{2}{3},\\
+ P_D^{\rm bare} < \frac12\bigl[a_+^2+(1-a_+)^2\bigr] + \frac{1}{128} + 2a_{\rm sp} < \frac{12073037}{25920000} < \frac{15}{32},
+\end{gathered}
+\end{equation}
+where \(a_\pm=\frac89\pm\frac{13}{200}\) and the reader spectator allowance satisfies \(a_{\rm sp}<\frac{1}{1024}\).
+\end{proposition}
+\begin{proof}
+\emph{Five-stage prices in Lean.} Lean's \lean{InstalledReadouts.Field} compares the physical output \(X\) to the word output \(Y\) through a five-step chain of normal functionals (\lean{physical}, \lean{normal}) whose price sum is bounded by \(\mathsf r\). The five physical errors of Lemma~\ref{sup:early-exec} (\(d_{\rm prefix}\), \(d_{\rm ready}\), \(d_{\rm gates}\), \(d_{\rm records}\), \(d_{\rm handler}\)) supply these five steps directly, with sum \(\le\frac{33}{64000}\).
+
+\emph{Word inputs and finite-to-all-\(n\) reduction for \lean{hunits} and \lean{hsum}.} Define the word's initial density \(\rho_0=(\mathsf T\otimes 1)(\rho_{\rm in})\otimes\text{(nominal auxiliaries)}\), where \(\mathsf T\) acts as the identity on occupation numbers below \(n+7\) in each captured mode and incoherently maps every higher number to one extra level. Because the filter \eqref{sup:early-filter} sends every \(n\ge2\) to the identical failure state of the qubit and flag, the post-filter state of ports, records, and references is identical for \(\rho_0\) and \(\rho_{\rm in}\) for every \(n\in\mathbb N\), namely the port state \(\rho\) of Proposition~\ref{sup:early-calib}. Defining Lean's \lean{T\_unit} and \lean{B\_unit} as the word output on each matrix unit \(|x\rangle\langle y|\) gives \lean{hunits} by definition. For \lean{hsum}, exact code verifies the finite schedule on occupation numbers \(n\in\{0,1,2,3\}\) (all \(4096\) cut pairs of the two modes with \(F\) and \(D\), and all \(256\) Bell-test pairs of the two modes with \(F=D=\mathrm{ref}=0\)). The extension to arbitrary \(n\in\mathbb N\) and arbitrary spectator values \((F,D,\mathrm{ref})\) in the Bell test is established here by the following symmetry and projection reduction (and is not mechanized in the finite-register code check):
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Bell-test spectators.} No row of the Bell-test word (including the common first \(3469\) rows) acts on \(F\), \(D\), or the diary's reference; hence the output on any spectator matrix unit is the computed \((F=D=\mathrm{ref}=0)\) output tensored with that matrix unit (where retained) or its trace (where traced out).
+\item \emph{All occupation numbers \(n\in\mathbb N\).} The word touches the captured mode oscillators only in the filter \eqref{sup:early-filter}, which depends on \(n\) solely via the projections onto \(n=0\), \(n=1\), and \(n\ge2\), leaving \(n\ge2\) in the oscillator that is subsequently traced out. For any injection \(\varsigma:\mathbb N\to\mathbb N\) fixing \(0,1\) and mapping \(\{n\ge2\}\) into \(\{n\ge2\}\), every Kraus operator \(\mathsf K\) of the complete word satisfies \(\mathsf K\mathsf S_\varsigma=\mathsf S'_\varsigma\mathsf K\) with an isometry \(\mathsf S'_\varsigma\) acting solely on traced-out oscillators. Every pair \((x,y)\in\mathbb N^2\) is the image under such a \(\varsigma\) of one of the pairs in \(\{0,1,2,3\}^2\) (mapping equal pairs \(\ge2\) from \((2,2)\) and distinct pairs \(\ge2\) from \((2,3)\) or \((3,2)\)), so the matrix-unit output on every \((x,y)\) equals one of the code-verified outputs.
+\end{enumerate}
+By linearity, \lean{hsum} holds for every \(n\in\mathbb N\).
+
+\emph{Proof of (A), (B), and purity margins \eqref{sup:early-purity}.} Statement (A) follows directly from Lemma~\ref{sup:early-exec} with common control accuracy \(\mathsf u\le 10^{-4}\). For (B), let \(k\) be the total spectator occupation (Section~\ref{sup:ent-rel}), whose actual mean is strictly below \(2^{-22}\); projecting the physical joint state onto level \(n\) and \(k\le m\) and normalizing gives \(\rho_{\rm raw}\) converging in trace norm as \(n,m\to\infty\), with bare execution error allocated inside \(\le\frac1{256}\) and common first \(3469\) rows supplying \lean{prefixSplit}. At cut \(44\), the ideal marked marginal is the product of the unconditioned filtered \(B\)-plus-flag marginal, the pure \(F\) word, and \(\frac12\mathbf 1_D\) in the frame \lean{diary}. With \(a_\pm=\frac89\pm\frac{13}{200}\) and \(a_{\rm sp}<\frac{1}{1024}\), direct rational arithmetic gives
+\[
+ a_-^2-\frac{1}{128}-\frac{2}{1024} = \frac{17341187}{25920000} = \frac23 + \frac{61187}{25920000} > \frac23,
+\]
+\[
+ \frac12\bigl[a_+^2+(1-a_+)^2\bigr]+\frac{1}{128}+\frac{2}{1024} = \frac{12073037}{25920000} = \frac{15}{32} - \frac{76963}{25920000} < \frac{15}{32},
+\]
+proving \eqref{sup:early-purity}.
+\end{proof}
+
+At cuts \(0\)--\(10\) before the first \(B\) mark, the marked factor is trivial and the purity reduces to that of the spectators, supplying Lean's \lean{idle}; the spectator occupation bound is proved in Section~\ref{sup:ent-rel}.
+
+\subsection{The protected systems}\label{sup:early-protected}
+
+\paragraph{Guarded propagation and three-stroke detached export.} On the unified spacetime \(g^{(a_{\rm tr},\mathsf M)}=F_{\rm opt}^{-2}M^2\bar g_{\rm train,ax}^{(a_{\rm tr})}\) of Section~\ref{sup:geo}:
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Raw capture and holder routes.} By the raw clearance \eqref{sup:geo-clearance} (Lemma~\ref{sup:early-timeslem}(d)), the raw \(F/D\) capture lies strictly outside \(J^+(H_{\rm ax})\), so the dynamic train and curvature shell inside \(H_{\rm ax}\) cannot reach it. Detached \(A/\mathrm{flagA}\) owners stay on the \(v-p>1\) holder routes with no wire back from the infalling geodesic.
+\item \emph{Detached isolation and three-stroke export \([410,430]\).} Through the \(+373.8\)--\(+405\) central exchange and isolation, the slow private shell \(4\le\rho\le 5\), the one-way guide surface \(Y-s_{\rm ref}=55.5\), the on-shell acoustic metric \(a_j[g^{(a_{\rm tr},\mathsf M)},\mathrm{id}]\equiv a_{j,*}\), and the switch-free hull \(H_{\rm ax}\) shield every participating carrier and returned probe. On \([410,430]\), the detached export transfers each stored rail \((a,b)\) into a fresh acoustic/field mode \((Q,P)\) by the literal three-stroke shear word \lean{qa}, \lean{pb}, \lean{qa} matching \lean{DetachedExport.lean} (mapping \((Q,P,a,b)\mapsto(b,-a,P,-Q)\)), realized on \([410+6j,416+6j]\) (\(j=0,1,2\)) by approximating the propagated \(H^3\oplus H^2\) time-slice rows \([P_k,\chi_j]d_{k,i}\) by smooth compactly supported rows inside the existing pads and applying Duhamel's formula together with independent squeezed probes of variance \(\tau_\ell>0\). The quadratic generator difference is controlled in \(L^2(\Omega_{\rm GNS})\) directly by the 4th-moment bound \eqref{sup:early-4th}, driving the full-state export error below any allocated \(\varepsilon_{\rm exp}>0\).
+\item \emph{\(+800\) replay and \(s_{\rm col}\ge 830\) collector.} At \(T_+=T_-+800\), the selected replay plane pulls back entirely into the protected plane \(M_-\) via \eqref{sup:early-Sn}. At \(s_{\rm col}\ge 830\), the backward-padded \(\pi/2\) launch footprint (including reciprocal retrievals) and the no-spent-stock-reuse guard in the \(16\)-stage collector annihilate any \(H_{\rm ax}\)-scattered scalar leg, so every tested detached export row and guarded record satisfies exact operator and reduced-state equality between the train history and the train-free baseline:
+\begin{equation}\label{sup:early-guardeq}
+ \Phi_k^{(a_{\rm tr})}(z)\equiv\Phi_k^{(0)}(z),\qquad \Delta\rho_{b,c;\mathfrak L_b^{(m)}\mathfrak R}\equiv 0.
+\end{equation}
+\item \emph{Nonzero quiet acoustic stress and \(g_{\rm opt}\)-covariant Ward divergence on the curvature shell.} Because \(H_{\rm ax}\) is switch-free and its duration \(T_{\rm ax}^-+T_{\rm ax}^+\) is chosen strictly below the minimum two-way causal transit time from \(H_{\rm ax}\) to every remote switch \(W_{\rm rem}\) overlapping \([t_{\rm train}^-,t_{\rm Pl}^+]\) and back, no train-perturbed scalar-to-private return can enter the backward acoustic past of the curvature shell \(\mathcal P_{\rm Pl}^{\rm opt}\). Hence \(V_{j,\mu\nu}[\bar g]\equiv V_{j,\mu\nu}[g_0]\) across \(\mathcal P_{\rm Pl}^{\rm opt}\). Under \(g_{\rm opt}=F_{\rm opt}^{-2}\bar g\), the on-shell quiet acoustic stress transforms as \(V_{j,\mu\nu}[g_{\rm opt}]=V_{j,\mu\nu}[\bar g]\), \(V_{j,\hat a\hat b}[g_{\rm opt}]=F_{\rm opt}^2V_{j,\hat a\hat b}[\bar g]\), and obeys the exact \(g_{\rm opt}\)-covariant divergence identity
+\begin{equation}\label{sup:early-acward}
+ \nabla^{(g_{\rm opt})\mu}V_{j,\mu\nu}[g_{\rm opt}]
+ = F_{\rm opt}^2\nabla^{(\bar g)\mu}V_{j,\mu\nu}[\bar g]
+ - 2F_{\rm opt}\,V_{j,\nu}{}^\sigma\partial_\sigma F_{\rm opt}
+ + F_{\rm opt}\,(\operatorname{tr}_{\bar g}V_j)\,\partial_\nu F_{\rm opt}.
+\end{equation}
+Since \(F_{\rm opt}=1+O(\epsilon_1 c_c)\) and \(|\partial_{\rm Pl}F_{\rm opt}|=O(\epsilon_1\mathsf M^{-1})\) uniformly across both scaling zones of \(\mathcal P_{\rm Pl}^{\rm opt}\) (Section~\ref{sup:geo-shell}), the nonzero quiet acoustic stress and its covariant Ward divergence satisfy in Planck units
+\begin{equation}\label{sup:early-acbound}
+ \kappa\bigl\|V_{j,\hat a\hat b}[g_{\rm opt}]\bigr\|_{\rm Pl} = O\!\left(\mathsf M^{-4}(1+\log\mathsf M)^P\right),\qquad
+ \kappa\bigl\|\nabla^{(g_{\rm opt})\mu}V_{j,\mu\nu}[g_{\rm opt}]\bigr\|_{\rm Pl} = O\!\left(\mathsf M^{-5}(1+\log\mathsf M)^P\right),
+\end{equation}
+both strictly below the shell reserve \(d=\Theta(\mathsf M^{-2})\) (matching the nonzero \lean{quiet} slot of \lean{MatchedSourceOpticalShell.lean}).
+\end{enumerate}
+
+\begin{proposition}\label{sup:early-protprop}
+On the unified train history \(g^{(a_{\rm tr},\mathsf M)}\), evaluating the actual-versus-ideal comparison within that single history (retaining the actual train-evolved complementary field, replay, spent material, and \(\mathcal R=\mathrm{Ref}\otimes E_F\) on both sides) satisfies all hypotheses of Lean's \lean{ArrivingSignalReturn} and \lean{DetachedExport} theorems with the aggregate full-state half-distance telescope
+\begin{equation}\label{sup:early-protbound}
+ D_{1/2}\!\left(\rho_{\rm full}^{\rm actual}\bigl(g^{(a_{\rm tr},\mathsf M)}\bigr),\,\rho_{\rm full}^{\rm ideal}\bigl(g^{(a_{\rm tr},\mathsf M)}\bigr)\right)
+ \le d_{\rm load} + C_{n_F}\varepsilon_{\rm row} + C_{n_F}\eta_{\rm ready} + \varepsilon_{\rm exp},
+\end{equation}
+which can be made arbitrarily small. The baseline two-rail receiver stress is input-independent on \(P_{\mathcal C}(n_{j,1}+n_{j,2})P_{\mathcal C}=P_{\mathcal C}\) and bounded by \(C_{\rm rec}\mathsf M^{-4}(1+|\log\mathsf M|)^P\) in Planck orthonormal units (equivalently \(C_{\rm rec}'\hbar M^{-4}(1+|\log\mathsf M|)^P\)), while all train-affected complementary stress increments are bounded by \(O(a_{\rm tr}^{8/3-47\beta_{\rm tr}})\) in Section~\ref{sup:stress}.
+\end{proposition}
+\begin{proof}
+Let \(\mathcal K\) be the tensor product of the finite-occupation domain of the arriving, replay, and fresh modes with \(\mathbb C^4\) (the holder of \(A\) and its flag) and \(\mathcal K'\) (containing the actual train-evolved complementary field, records, references \(\mathcal R\), and spent apparatus). The symplectic transfer \(U=\mathcal S_{\rm n}^{(a_{\rm tr})}\) agrees identically with \(\mathcal S_{\rm n}\) of \eqref{sup:early-Sn} on the protected planes \(P_\pm\oplus M_\pm\) and acts as a common invertible symplectic automorphism on the true train-history complement \((P_\pm\oplus M_\pm)^\sigma\), while the ideal export unitary \(V\) is the orthogonal three-stroke shear composition \lean{qa}, \lean{pb}, \lean{qa} of \lean{DetachedExport.lean} acting on the replay and fresh modes and trivially on \(\mathbb C^4\otimes\mathcal K'\). This verifies \lean{hU}, \lean{hV}, \lean{hq}, \lean{hp}, \lean{hc}, and \lean{Ground} (\lean{hv}, \lean{hr}, \lean{hP}, \lean{hP'}).
+
+We form the four within-train-history comparison states (carrying the true train-evolved complement on both sides of every step):
+\begin{enumerate}[label=(\arabic*),start=0,itemsep=1pt]
+\item the ideal \(VU\)-image of the finite-rank truncation \(X\) of the occupied code with its ready bank and train-evolved complement;
+\item the \(VU\)-image of the actual normal input after the pre-raw \(F/D\) load (\lean{hload}: bounded by \(d_{\rm load}\), since the raw capture is disjoint from \(J^+(H_{\rm ax})\));
+\item replacing the ideal frame by the literal pulled-back scalar frame via \(S_{\rm corr}\) (\lean{hrow}: bounded by \(C_{n_F}\varepsilon_{\rm row}\) by Lemma~\ref{sup:early-recv}(b));
+\item replacing the ideal ready ground by the manufactured \(K_c\)-ground \eqref{sup:early-Kc} (\lean{hready}: bounded by \(C_{n_F}\eta_{\rm ready}\) by Lemma~\ref{sup:early-recv}(c));
+\item replacing the ideal three-stroke export \(V\) by the physical three-stroke Duhamel plus squeezed-probe export on \([410,430]\) (\lean{hexp}: bounded by \(\varepsilon_{\rm exp}\) via \eqref{sup:early-4th} and \eqref{sup:early-guardeq}).
+\end{enumerate}
+The symplectic receiver transfer \(U=\mathcal S_{\rm n}^{(a_{\rm tr})}\) is unitary on the full space and adds zero half-distance. Summing the four step prices gives \eqref{sup:early-protbound} on the complete physical state \(\mu\), retaining all references, records, and complementary fields.
+\end{proof}
+
+\subsection{Correspondence with Lean}\label{sup:early-lean}
+
+The files are in \lean{Closure/Smoothness/} unless another directory is shown.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.58\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:early}.}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{FieldPortCalibration.lean}: \lean{hV}, \lean{hp}, \lean{ht}, \lean{he}, \lean{filtered}, \lean{Chart}, \lean{h0}, \lean{h$\rho$} & Lemma~\ref{sup:early-packets} (fixed \(L=128\), \(C_0^2=840/151\), \(E_{0,\rm actual}<1/400\)) and Proposition~\ref{sup:early-calib} (half trace distance \(<1/20\), ideal YES \(64/81\), actual \(>1199/1620\)). \\
+\lean{ExecutedReplayTransfer.lean}: \lean{hc}, \lean{hbell}, \lean{DerivedBellApproximation}, \lean{early}, \lean{paired}, \lean{last}, \lean{DerivedBareApproximation}, \lean{anchor}, \lean{SharedCorrelatedAnchor} & Propositions~\ref{sup:early-calib} and~\ref{sup:early-approxprop} (statements (A) and (B), common \(3469\)-row prefix, exact purity margins \eqref{sup:early-purity}). \\
+\lean{ExecutedReplayWord.lean}: \lean{WordStep}; \lean{ExecutedReplayTransfer.lean}: \lean{hunits}, \lean{hsum} & Proof of Proposition~\ref{sup:early-approxprop}. Exact code checks \(n\in\{0,1,2,3\}\) (\(4096\) cut pairs; \(256\) Bell-test pairs with \(F=D=\mathrm{ref}=0\)); the extension to arbitrary \(n\in\mathbb N\) and arbitrary Bell spectators is proved in prose in Proposition~\ref{sup:early-approxprop} and is not part of the finite code check. \\
+\lean{ExecutedReplayTransfer.lean}: \lean{idle}, \lean{hf}, \lean{hfirst}, \lean{hboth}, \lean{cal}, \lean{hM}, \lean{hstep}, \lean{hr}, \lean{ha} & Lemma~\ref{sup:early-timeslem} (handler proper deadline \(8\mathsf w<21/100\), wire gaps \eqref{sup:early-wiregap}) and Table~\ref{tab:early-45cuts} (monotone in \(u(p)\), retimed \(D\) release at \(s_{\rm col}\ge 830\)). \\
+\lean{InstalledReadouts.lean}: \lean{Field}, \lean{physical}, \lean{normal} & Lemma~\ref{sup:early-exec} (five-stage physical telescope \(d_{\rm prefix}+d_{\rm ready}+d_{\rm gates}+d_{\rm records}+d_{\rm handler}\le 33/64000\)). \\
+\lean{DetachedExport.lean}: \lean{exportRows}, \lean{Strokes} (\lean{qa}, \lean{pb}, \lean{qa}) & Section~\ref{sup:early-protected} and Lemma~\ref{sup:early-timeslem}(d) (three-stroke detached acoustic export on \([410,430]\) with \(d_{\rm bay}<0.136\) and \(t_{\rm cruise}<0.5\)). \\
+\lean{ArrivingSignalReturn.lean}: \lean{hU}, \lean{hV}, \lean{hq}, \lean{hp}, \lean{hP}, \lean{hP'}, \lean{hv}, \lean{hr}, \lean{hc}, \lean{hload}, \lean{hrow}, \lean{hready}, \lean{hexp} & Lemma~\ref{sup:early-recv} and Proposition~\ref{sup:early-protprop} (within-train-history full-state telescope \eqref{sup:early-protbound} carrying the actual train-evolved complement on both sides). \\
+\lean{Singularity/}\allowbreak\lean{MatchedSourceDelay.lean} & Lemma~\ref{sup:early-timeslem}(d) (delay and raw-capture clearance \(13.04<13.78215\) paired with \lean{UnifiedFourDMatchedHistory.lean}). \\
+\bottomrule
+\end{longtable}
+\end{center}
+Exact code verifies the finite schedule on its checked occupation levels and ideal outputs; the continuum approximations and the finite-to-all-\(n\) reduction are proved in this section.

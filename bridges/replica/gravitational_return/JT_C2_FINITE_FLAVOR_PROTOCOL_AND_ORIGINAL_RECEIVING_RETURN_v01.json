@@ -1,0 +1,104 @@
+{
+  "accepted_reviews_repeated": 0,
+  "actual_source_domain_obstruction": {
+    "path": "review/work/P7_EVAPORATION/JTNonautonomousResummedEvolution_20261110_v01.md",
+    "sha256": "e4fed2e853fa13ccec5ca935836b29dfd8b5d64e587776fce71000e94e24607d"
+  },
+  "after": "A full actual C2 renormalized unitary propagator and original bounded receiving heat limit now exist for every fixed finite N, modulo the exact known physical scalar phase. Full-flavor signed stability/static identification also proved.",
+  "before": "Full STATIC quantum heat and original nested receiver return only for N=1. Smooth coupling changes singular form domains; a bounded nonunitary coordinate connection did not give a propagator. Full-flavor stability was unpaid.",
+  "controls": {
+    "counts": {
+      "root_discriminators": 7,
+      "root_exact": 17,
+      "smooth_filter_sanity": 3,
+      "weighted_polar_protocol_comparison": 20
+    },
+    "finite_flavor_reuses_weighted_polar_controls_without_rerun": true,
+    "new_signed_flavor_resolvent": {
+      "path": "review/work/P7_EVAPORATION/jt_finite_flavor_signed_controls_v01.json",
+      "sha256": "3b7a3275752e3e744c3a2baa7e53127632637bef231278e4f8aed52468c0150a"
+    },
+    "new_smooth_filter_exchange": {
+      "path": "review/work/P7_EVAPORATION/jt_subcritical_exchange_energy_controls_v01.json",
+      "sha256": "4d2ce0d166ab32457aa922bd952a97f4cf784fb535745ed930a0d4ec6b743287"
+    },
+    "new_weighted_polar_protocol": {
+      "path": "review/work/P7_EVAPORATION/jt_nonautonomous_domain_transport_20261110/CHECKS.json",
+      "sha256": "d82cd0a3d3ad022be73f051d4a610725e4b75b1ee57ca25d8dd1fbcf5c39e6bd"
+    },
+    "scope": "Finite algebra/sign/filter and matrix comparison checks. Analytic continuum proof is separate; no full quantum-JT numerical predictions."
+  },
+  "critical_scope_limits": [
+    "Fixed finite N, C,beta,delta and finite times; no uniform N(C) or simultaneous bath/source/semiclassical estimate",
+    "No unbounded work/energy convergence inferred from strong state convergence",
+    "Known scalar phase removal is not accepted full gravitational phase/both-port matching",
+    "No saddle, continuation, all-topology, Einstein, original island-law or Gamma independence conclusion",
+    "Analytic proofs with focused finite controls; zero new Lean formalizations/compiler runs"
+  ],
+  "finite_flavor_signed_protocol_proof": {
+    "path": "review/work/P7_EVAPORATION/JTFiniteFlavorCommonFormProtocol_20261110_v01.md",
+    "sha256": "8ee40a454d2d3d580880ad3b0dd5b89bd4df6be469d6f690e925a04ef6c5df1c"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "direct_actual_C2_protocol_and_original_nested_receiver_target_gain",
+    "direct_fixed_finite_N_signed_source_stability_and_static_extension",
+    "strategy_changing_actual_source_bare_domain_obstruction"
+  ],
+  "independent_reviews_started": 0,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Return the ACTUAL smoothly switched canonical JT source to its required joint heat/source/bath/semiclassical regime and physical work/accepted phase/both-port payload, then the ORIGINAL normalized mixed gravitational saddle/continuation/uniform remainder. Full static and C2 strong heat limits, exact changing-domain transport and original nested finite receiving densities/F22 are PAID at every FIXED FINITE N, fixed C,beta,delta; do not add further static/protocol/finite-flavor helpers or fixed-order examples. Use the actual source and original preparation/packet seam; a global all-state bath-point limit is sufficient, not an extra gate if the requested bounded receiving limit can be proved directly. Keep the previously proved fixed-positive-heat large-C freezing/mismatch obstruction: no iterated fixed-heat semiclassical argument or guessed a(C) rate. Derive a lawful joint family and quantitative return, or a source-specific obstruction that changes the route. Growing-N dependence, unbounded work and both ports require their own estimates; strong state convergence alone does not supply them. All-topology/finite-island/source-independence/observer/Einstein/C4 duties remain at their original criteria. Reuse the accepted clock and Stage1 release; no model/preparation/normalizer fit or paper writing.",
+  "novelty": "Source-specific construction; no priority claim for general polar/form/spectral/CAR laws or checked common-form literature.",
+  "parents": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_STATIC_QUANTUM_HEAT_AND_NESTED_RECEIVING_RETURN_v01.json",
+      "sha256": "4c68780ea2b1cc77c1cbe2594f04d08f9906be0b89b7509994fc9fdf7ad461d7"
+    },
+    {
+      "path": "review/execution/P6_JT_STATIC_QUANTUM_RECEIVING_20261110_v01/INTEGRATION_CHECK.json",
+      "sha256": "ef7dd6f10247cff6079dba3dc81eb9fedbe1f65cb9726860f59bd0fd72a63acb"
+    }
+  ],
+  "proved_returns": {
+    "all_N_static_stability": "Signed pulled-back perturbation is infinitesimally K-form bounded; exact B*B metric and one finite analysis shift yield uniformly coercive normalized Q_a. Actual resolvent B_a K^-1/2 Q_a^-1 K^-1/2 B_a* converges strongly.",
+    "bare_route_obstruction": "Actual HH/sea source creation has logarithmically infinite bare K form energy. Dressed core vectors separate every pair of coupling domains; direct identity-domain/bare connection-energy refinement is ruled out at its stated scope, not the repaired unitary construction.",
+    "exact_unitary_transport": "Weighted polar B_a K^-1/2=R_a U_a gives U_a QK=B_a QK; gapless Sylvester integral earns norm-C1 coupling derivative and K^v smoothing for every v<1/2.",
+    "full_actual_C2": "Bounded selfadjoint connection -D I-i lambda_prime U_a* S_a U_a has actual strong limit. Its interaction-picture factorial series constructs the full physical C2 propagator; finite-a identity/Volterra uniqueness return it to the actual source.",
+    "original_nested_receiving": "Same HH/sea preparation and actual physical-u packets: complete rho_L converges in trace norm with error<=2ray-error, rho_E its actual partial trace for E subset L; full nested F22 error<=8ray-error. Early/late covariance retained.",
+    "physical_phase": "U_a^physical(t,s)=exp[i c_a integral_s^t lambda(u)^2du] U_a^ren(t,s), c_a=N r_delta^2 f_(2a)(mu)/(2pi). Receiving phases cancel exactly. This is not the remaining work/accepted gravitational phase matching.",
+    "signed_all_finite_N": "Bilinear high exchange plus bounded full low/filter repair and double spectral bands give bounded strong tau_a=K^-v T_a^ren K^-v. No isolated signed T positivity or spectral absolute-value-domain claim.",
+    "subcritical_N1": "Positive complete P_a obeys ||P_a^1/2 psi||<=D_v||K^v psi|| for every 1/4<v<1/2, full Fock, uniformly actualheat.",
+    "time_refinement": "Complete signed common form is C1/coercive after one fixed analysis shift. Uniform squared error <=2LT(mesh_pi+mesh_sigma)C_T^2||phi||_V^2; fixed actual static limit followed by refinement pays full base evolution.",
+    "whole_canonical_gravity": "The accepted exact finite-a complete canonical contour functional equals the actual bounded F22 for the same C2 controller, all finite N and Z(beta)^4. Therefore its whole heat limit exists by the receiving theorem; no termwise Dyson or saddle-limit exchange."
+  },
+  "recorded_utc": "2026-11-10T22:04:40.210919+00:00",
+  "review": "Complementary constructors each used distinct self-passes; root read full new source/domain/protocol proofs and checked sign, exact domains, gapless polar derivative, strong adjoints, all-N counterterm, fixed versus growing mesh, bounded connection versus physical contact Dyson, finite-a identity and original receiving scope. No independent original-milestone review or old review replay.",
+  "root_energy_and_signed_static_proof": {
+    "path": "review/work/P7_EVAPORATION/JTSubcriticalActualHeatExchangeEnergy_20261110_v01.md",
+    "sha256": "dbd5ace9851ff835c6275b490b754bc5a2e0f3c002bc7badb974d939ec1cad26"
+  },
+  "schema": "jt-c2-finite-flavor-actual-protocol-return-v1",
+  "scope": "Every FIXED finite N of actual complex Dirac flavors; fixed C,beta,delta>0, actual source heat 0<a<=a0 and earned a=0 limit, physical compact C2 coupling/time ranges, full source/bath Hilbert and original finite nested banks. Strong, not operator-norm or growing-N/joint-C convergence.",
+  "six_birds_certificate": {
+    "applicability": "Every source term and both charged/flavor orientations retained. Exact G_a=F_a G F_a; full extracted-particle plus spectator dilation; crossed filters repaired, no physical frequency cutoff; 1/4<v<1/2; actual N counterterm; genuine unitary trivializer, not polar(B) or nonunitary B substituted in a unitary theorem.",
+    "chosen_moves": "P1/P3 weighted polar of B K^-1/2 supplies actual unitary domain transport; P2/P4 exact smooth low/high split prices full exchange by physical energy; P4 double dyadic staging obtains a strict subcritical signed form; P6 coercive common forms pay uniform temporal mesh; P5 scalar-phase quotient plus actual bounded original receiving return.",
+    "independent_laws": "Actual CAR and extracted exchange-kernel bound, smooth multiplicative Lipschitz control and Brownian Schur, spectral dyadic Cauchy--Schwarz, bounded polar range/Sylvester ODE, fractional interpolation, signed KLMN and normalized resolvent, form-overlap energy estimate, bounded connection Volterra uniqueness and trace-norm contraction.",
+    "original_endpoint": "Specified same-source continuum replica observable with actual smooth physical protocol, required joint source/semiclassical/bath/work/both-port and original gravitational return.",
+    "remaining_return": "Return the ACTUAL smoothly switched canonical JT source to its required joint heat/source/bath/semiclassical regime and physical work/accepted phase/both-port payload, then the ORIGINAL normalized mixed gravitational saddle/continuation/uniform remainder. Full static and C2 strong heat limits, exact changing-domain transport and original nested finite receiving densities/F22 are PAID at every FIXED FINITE N, fixed C,beta,delta; do not add further static/protocol/finite-flavor helpers or fixed-order examples. Use the actual source and original preparation/packet seam; a global all-state bath-point limit is sufficient, not an extra gate if the requested bounded receiving limit can be proved directly. Keep the previously proved fixed-positive-heat large-C freezing/mismatch obstruction: no iterated fixed-heat semiclassical argument or guessed a(C) rate. Derive a lawful joint family and quantitative return, or a source-specific obstruction that changes the route. Growing-N dependence, unbounded work and both ports require their own estimates; strong state convergence alone does not supply them. All-topology/finite-island/source-independence/observer/Einstein/C4 duties remain at their original criteria. Reuse the accepted clock and Stage1 release; no model/preparation/normalizer fit or paper writing.",
+    "return": "Actual finite-a identity identifies the constructed propagator with the physical C2 source. Uniform heat mesh and bounded connection limits give full strong state/ray return; physical CAR/SWAP returns complete original E subset L density/F22. Whole canonical JT contour functional has the same bounded receiving limit by its accepted finite-a equality, without termwise Dyson interchange.",
+    "unpaid_requirement_before": "Actual C2 evolution through singular coupling-dependent form domains; full static limits or fixed finite concatenations did not pay temporal refinement."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_C2_FINITE_FLAVOR_PROTOCOL_20261110_v01/SOURCE_PINS.json",
+    "sha256": "74f0ac239f09063e1e6b463da579984f25c44043768cf02956ce726a507aa418"
+  },
+  "status": "proved_actual_full_C2_heat_and_original_nested_receiving_return_every_fixed_finite_N;joint_work_gravity_open",
+  "weighted_polar_and_uniform_mesh_proof": {
+    "path": "review/work/P7_EVAPORATION/JTNonautonomousDomainTransport_20261110_v01.md",
+    "sha256": "4a5f6051ae7d7dcfa8261c5feb8c458aa4339fa42fdc82c0ef3e931c60184671"
+  }
+}

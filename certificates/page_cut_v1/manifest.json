@@ -1,0 +1,15 @@
+{
+  "artifacts": {
+    "certificates/page_cut_v1/models.json": "516529a8069668e8b2907e5e1e49e8a333760e29ad628dfb167faedcf7619e7a"
+  },
+  "sources": {
+    "docs/sources/P39_PAGECUT_PROMOTION.json": "ccdcfb40472671f9ac193f55f50c33f1561f73b85b8e1edc3bafc02b86a8576c",
+    "docs/sources/P39_TOY_CONSTRUCTION.json": "b6fbb299b3ee3056c9976ba2b3b1b7ac43a8b8ea2b1331d245c0e5cb3d8286f8",
+    "lean/SixBirdsBH/Dictionary/PageCut.lean": "3647958e6f93bab5080c411bf76644d169b5ad94d83bd3a865166077e550154b",
+    "lean/SixBirdsBH/Dictionary/SoftMin.lean": "38e0af9ef0ce091685bf03428aa3727c79de644826d6757f55adeed40846daf8",
+    "scripts/check_page_cut_models.py": "85ca4152f6a71e206b6a8fa228da45fa6152dddcfdc456049cca07e385848bdc",
+    "scripts/run_page_cut_models.py": "3dc286b9da88275770e342fbde0b4bc607865a1a14fb80b0ed2f9625d968849e",
+    "src/six_birds_bh/page_cut.py": "f581b58be0ca4518d8e136cc84cb5659ecc3e954d24a08977f824b58227b3a14",
+    "tests/test_page_cut.py": "0bb2a74502eaf11177e1b23c5d1fc247d97d886f404f369d4c330f043cdc4a6c"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "classical_accepted_carry": {
+    "acceptance": "review/P210_ROOT_ACCEPTANCE_v01.json",
+    "formal_ownership": "review/execution/P231_FORMAL_INTEGRATED.json",
+    "original_source": "N4,m1,k1,conditioned classical d=f=0",
+    "owned_entry": "SixBirdsBH.Prediction.EntropyAmbiguity.Source.Return",
+    "rerun_or_repeat_review": false,
+    "return": "actual five one-time entropy laws equal; supported rows and joint TV1"
+  },
+  "date": "2026-11-01T11:56:24.736253+00:00",
+  "entry_point": "SixBirdsBH.Replica.TwoTime",
+  "focused_evidence": "review/execution/P6_TWO_TIME_v01/FINITE_SOURCE_CHECK.json",
+  "full_goal_complete": false,
+  "geometric_host": {
+    "clock": "integer emission clock0..4 with absorbing terminal; source label retained",
+    "finite_host_return": "actual original schedule host and genuine finite PhysicalNormalizerChannel host under the PUSHED local-code law, not a uniform-channel assertion",
+    "full_path": "Ref/E_F retained in the joint path before radiation entropy; later hole operations preserve earlier emitted marginals",
+    "graph": "four-wire finite isometric Y graph root(0,2),left(0,1),right(2,3)",
+    "input": "arbitrary DF/reference/environment density with the two actual physical blanks zero; full-state return precedes tracing",
+    "integer_exactness_scope": "arbitrary-state host/grid transport is unconditional; equality of integer grid index with entropy uses earned Clifford preparation",
+    "primitive_sample": "actual local Clifford words only; no entropy-path or desired-row field",
+    "readout": "original radiation marginal Renyi2 bits then original EntropyGrid4 map; exact on earned prepared inputs",
+    "rows": "actual Bayes disintegration, positive support ratio, original-prior fallback on unsupported observations, supported terminal rows",
+    "source_law": "arbitrary predeclared finite law on local-word samples, retained across clocks",
+    "source_variants": "actual classical, conditioned Bell-quantum, classical formation-purified and coherent E_F input adapters"
+  },
+  "mechanization": {
+    "actual_exit0_reaped_current": true,
+    "axioms": "standard three only or none",
+    "new_public_theorems": 92,
+    "proof_leaves": 7,
+    "public_axiom_roots": 160
+  },
+  "milestone": "P6.TWO_TIME",
+  "new_exact_model": {
+    "certificate": "certificates/quantum_two_time_v1.json",
+    "clocks_per_source": 5,
+    "column_scope": "all four original DF input columns with the two physical blanks fixed to zero; not all16arbitrary-blank physical columns",
+    "controls": [
+      "independent clock resampling retains one-time laws but joint TV1/2 from either retained law",
+      "singleton qA fixes a point joint",
+      "actual deletion of qA root SWAP destroys equality",
+      "full original Ref coherences and all original operator columns/phases checked",
+      "unsupported ablation rows use the original finite-law next-marginal fallback"
+    ],
+    "corruption_rejections": 13,
+    "forecasts": "asserted only after actual state/purity derivation",
+    "full_Ref_density_dimension": 32,
+    "method": "producer local bond contraction; auditor independent literal-gate propagation and actual partial trace; exact Fraction Q(sqrt2,i)",
+    "old_fixture_entrypoints_run": false,
+    "original_operator_columns_per_clock": 4,
+    "receipt": "review/execution/P6_TWO_TIME_v01/QUANTUM_TWO_TIME_TOY_a2.json",
+    "sources": 4
+  },
+  "next_external_research_consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P6.SCR_SOURCE",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "nonclaims": [
+    "equality of one-time quantum density laws",
+    "non-Markovity of either individual process",
+    "reconstruction of two-time rows from an entropy curve or annealed entropy alone",
+    "JT/end-of-world-brane replica path-integral identification",
+    "replica continuation, quenched concentration, instance typicality or a gravitational transition law",
+    "a large-N result from the finite four-wire witness",
+    "formation-averaged quantum entropy path from the conditioned source",
+    "new kernel auditing or repeated reviews of unchanged accepted classical/graph components",
+    "new literature priority claim"
+  ],
+  "original_criterion": "Actual joint rows, one-time-data ambiguity control and finite-host comparison; geometric-code scope explicit.",
+  "quantum_witness": {
+    "ensembles": {
+      "muL": "fair retained qA/qB",
+      "muR": "fair retained qC/qD"
+    },
+    "entropy_derivation": "actual local graph columns -> full Ref-retaining density -> physical/radiation partial traces -> exact purity -> Renyi2 -> exact original grid index",
+    "joint_1_2": "muL diagonal,muR antidiagonal; each nonzero mass1/2; joint TV1",
+    "non_descent": "no function of all five one-time entropy laws reconstructs both actual supported-row systems",
+    "numeric_chart": "Certificate integer index16*r+8*p0+4*p1+2*p2+p3 is Ref-first. Formal joint entries are indexed by(p,refBasis.symm r), with physical p:Basis(Fin4); the factors are related by Equiv.prodComm. Free DF columns are2*d+f. The physical wire labels and chronological local words agree; no raw JSON-entry kernel import is asserted.",
+    "one_time": "all five entropy LAWS equal: point0 at0, fair0/1 at1,2, point1 at3,4; compute entropy per member BEFORE source averaging",
+    "paths_are_inputs_to_Lean_source_proof": false,
+    "physical_layout": "diary0,formation1,blanks2,3; inaccessible one-qubit Ref",
+    "physical_paths": {
+      "qA": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "qB": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "qC": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "qD": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "physical_return": "the witness laws and rows return to actual geometric observations and the genuine finite channel host under their own pushed source laws",
+    "schedules": {
+      "qA": {
+        "left": "I",
+        "root": "SWAP(0,2)"
+      },
+      "qB": {
+        "left": "I",
+        "root": "I"
+      },
+      "qC": {
+        "left": "SWAP(0,1)",
+        "root": "I"
+      },
+      "qD": {
+        "left": "H0;CX(0,1)",
+        "root": "SWAP(0,2)"
+      }
+    },
+    "source": "original quantumScheduleInitial with Bell Ref/diary, conditioned formation f0=false, two original zero blanks; no formation averaging or substituted initialization",
+    "supported_next_rows": "each current value0,1 has mass1/2; left stays,right flips; TV1 in each row",
+    "terminal_source_check": "full physical entropy is1, preserving the inaccessible Bell reference; no classical terminal0 substitution",
+    "word_chronology": "root then left before first emission; right empty; SWAP is three actual CX primitives"
+  },
+  "review": {
+    "accepted_classical_and_generic_foundations_reviewed_again": false,
+    "after_all_scoped_checks": true,
+    "count": 1,
+    "path": "review/P6_TWO_TIME_ACCEPTANCE_REVIEW_v01.md",
+    "sha256": "480dcb2ee490e33daa5e5a74908b8b314376f785facd1f50701c2b63950b7259"
+  },
+  "schema": "p6-two-time-original-source-return-v1",
+  "status": "accepted_proved_finite_geometric_quantum_source_return"
+}

@@ -1,0 +1,109 @@
+\section{Zero shear and news of the spherical mean metrics}\label{sup:shear}
+
+Section~\ref{P-sec:s11} of the paper says that three histories have mean metrics with zero
+gravitational shear and news: the four-dimensional history, the normal-flux history and the retimed
+history. Lean proves this for any metric with a spherically symmetric angular block in areal
+normalization. What remains is that the three exteriors have the chart that the Lean theorem assumes.
+
+\begin{lemma}\label{sup:lem-chart}
+Suppose that for each \(u\in\mathbb R\) there is a radius \(R(u)\), bounded for \(u\) in bounded intervals, such that
+for \(r\ge R(u)\) a metric has the form
+\begin{equation}\label{sup:eq-chart}
+ g=\Omega_0^2\bigl(-B^2C\,du^2-2B\,du\,dr+r^2d\omega^2\bigr),\qquad C=1-\frac{2m}r ,
+\end{equation}
+with \(\Omega_0>0\) constant and \(m,B\) smooth functions of \((u,r)\), \(B>0\). Suppose that, as \(r\to\infty\) at fixed
+\(u\), \(m\to M(u)\) and \(r(B-1)\to0\). Then \(\hat u=\Omega_0u\) and \(\hat r=\Omega_0r\) are Bondi coordinates for
+\(g\), with mass aspect \(\Omega_0M(u)\). In the orthonormal frame of the unit round sphere the angular block is
+\(\hat r^2\) times the identity for all \(\hat r\ge\Omega_0R(u)\). Its shear is zero for every \(u\), and so is its news.
+\end{lemma}
+\begin{proof}
+In the new coordinates \(g=-B^2C\,d\hat u^2-2B\,d\hat u\,d\hat r+\hat r^2d\omega^2\). The vector
+\(\partial_{\hat r}\) is null and orthogonal to the spheres, so \(\hat u\) labels outgoing null cones, and
+\(\hat r\) is the areal radius. There are no cross terms with the angles, so this is Bondi's form of the
+metric. The two hypotheses give its expansion:
+\[
+ B=1+o(\hat r^{-1}),\qquad -g_{\hat u\hat u}=B^2C=1-\frac{2\Omega_0M(u)}{\hat r}+o(\hat r^{-1}).
+\]
+So \(\hat u\) is normalized at infinity and the mass aspect is as stated. The angular block is
+\(\hat r^2I\) exactly. The shear is the limit of \((\hat r^2I-\hat r^2I)/\hat r\), which is zero for every
+\(\hat u\), and the news is its \(\hat u\) derivative.
+\end{proof}
+
+\paragraph{The three exteriors.} Each metric is spherical. We check the hypotheses of the lemma for each.
+
+\emph{(i) The four-dimensional history (Section~\ref{sup:geo-metric}).} The physical metric is a conformal multiple of a spherical
+metric, and the conformal factors equal one for \(r\ge2b\) (Section~\ref{sup:geo-metric}). For every fixed \(u\) the
+variable \(y\) of that section tends to infinity with \(r\), because \(v=u+2r+O(\log r)\) and \(\alpha<1\). So for large \(r\) the
+metric is \eqref{sup:geo-ret} with the coefficients \eqref{sup:geo-loss} for early \(u\) and
+\eqref{sup:geo-late} for late \(u\). In both, \(m\) has a finite limit as \(r\to\infty\). By \eqref{sup:geo-tail},
+\(|\log B|\le C\int_r^\infty s^{a-2-k}\,ds=O(r^{a-1-k})\), and \(a<k\), so \(r(B-1)\to0\).
+
+\emph{(ii) The normal-flux history (Section~\ref{sup:nf}).} Its physical metric is a constant multiple of the metric below, outside
+the region of an early compact pulse. We describe that metric for the member that disperses; the member
+with a fixed core comes after it. Let \(m_0(r)\) be its smooth static mass function, with
+\(0\le m_0'\le K(1+r)^{-2}\log(2+r)\) and \(2m_0/r<1/5\). For \(Q\in[0,1]\) put
+\[
+ m_Q=Qm_0,\quad C_Q=1-\frac{2m_Q}r,\quad
+ B_Q=\exp\Bigl(-\int_r^\infty\frac{Qm_0'}{sC_Q}\,ds\Bigr),\quad a_Q=B_QC_Q .
+\]
+Let \(s(r)\in[0,1]\) be smooth and nondecreasing, zero near the centre and one for \(r\ge R_0\). Put \(H(0)=0\), \(H'=s/a_1\), where \(a_1\) is
+\(a_Q\) at \(Q=1\), and let \(q:\mathbb R\to(0,1]\) be smooth and nonincreasing. On all of \(\mathbb R\times\mathbb R^3\) the metric is
+\begin{equation}\label{sup:eq-nf}
+ g_{\rm E}=-B_Q^2C_Q(dt+D_Q\,dr)^2+C_Q^{-1}dr^2+r^2d\omega^2,\qquad
+ D_Q=s\Bigl(\frac1{a_Q}-\frac1{a_1}\Bigr),\qquad Q=q(t-H(r)).
+\end{equation}
+While \(q=1\), \(D_Q=0\) and this is the static metric. For \(r\ge R_0\) put \(u=t-H(r)\), so \(dt=du+dr/a_1\) and
+\(dt+D_Q\,dr=du+dr/a_Q\). The \(dr^2\) terms cancel, since \(B_Q^2C_Q/a_Q^2=C_Q^{-1}\), and the cross term is
+\(-2(B_Q^2C_Q/a_Q)\,du\,dr=-2B_Q\,du\,dr\). So
+\[
+ g_{\rm E}=-B_Q^2C_Q\,du^2-2B_Q\,du\,dr+r^2d\omega^2,\qquad Q=q(u).
+\]
+No derivative of \(q\) enters, because \(Q\) is held as a function and only the coordinate \(t\) is replaced. This holds for
+every \(u\in\mathbb R\) and all \(r\ge R_0\). There \(m\to q(u)m_0(\infty)\), and \(\log B_Q=O(r^{-2}\log r)\). The member with a
+fixed core has the same retarded form for \(r\ge R_0\), with \(m=m_0-Eh(u)\chi(r)\). Here \(E>0\) is small, \(h\) is a smooth release
+function with values in \([0,1]\), \(\chi\) is a radial switch equal to one for \(r\ge R_1\), and \((\log B)_r=m_r/(rC)\) with
+\(B(u,\infty)=1\). So \(m\to m_0(\infty)-Eh(u)\) and again \(\log B=O(r^{-2}\log r)\). The pulse is compact in space, so its
+region does not meet \(r\ge R(u)\) for suitable \(R(u)\).
+
+\emph{(iii) The retimed history (Section~\ref{sup:ret}).} At each \(u\) its far mass and lapse have the form of \eqref{sup:geo-late}: the
+saturated radial integral with its own tail functions \(p,f_+\), and a separate multiplier \(\lambda(u)>0\),
+\[
+ m(u,r)=\lambda(u)\Bigl[\mathfrak s(q)m_+(b)+\int_b^r\mathfrak s\bigl(q(u)A(s)\bigr)p(s)\,ds\Bigr].
+\]
+Retiming changes the schedules \(q,\lambda\), the interior and the radius beyond which the form holds; this
+radius is bounded on bounded intervals of \(u\). Since \(q(u)>0\) and \(A\to\infty\), the saturation equals one beyond a
+radius \(R(u)\). From there on
+\[
+ m(u,r)=M_B(u)-\lambda(u)\int_r^\infty p\,ds ,
+\]
+which is the formula of Appendix~\ref{P-app:j-3} of the paper. So \(m\to M_B(u)\), and \(B\to1\) at the rate found in (i).
+
+\medskip
+Lemma~\ref{sup:lem-chart} therefore applies to all three, at every retarded time.
+
+\paragraph{Scope.} The statement concerns the mean metric only. It says nothing about metric
+fluctuations, or about the news of the quantum fields that these histories carry.
+
+\subsection{Correspondence with Lean}\label{sup:shear-lean}
+
+The theorem \lean{shear\_and\_news} is in the module
+\lean{Singularity/}\allowbreak\lean{SphericalBondiNews.lean}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.69\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:shear}.}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{G u r} & The angular block of \(g\) in the round orthonormal frame, at Bondi time \(u\in\mathbb R\) and areal radius \(r\), that is \(\hat u\) and \(\hat r\) above. \\
+\lean{hgeom} & The block is \(r^2I\) for \(r\) large (Lemma~\ref{sup:lem-chart}): symmetric, invariant under a quarter turn, with nonnegative first diagonal entry and determinant \(r^4\). \\
+\lean{hbondi} & \lean{C} is by definition the limit of \((G-r^2I)/r\), the Bondi shear; the limit exists by the same lemma. \\
+\bottomrule
+\end{longtable}
+\end{center}

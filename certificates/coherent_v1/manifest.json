@@ -1,0 +1,12 @@
+{
+  "artifacts": {
+    "certificates/coherent_v1/models.json": "6c1abc44b6d2175f7bc0df25bdf94dba0c8e70c1820b3408a1e6a10ad4cd7802"
+  },
+  "sources": {
+    "scripts/run_coherent_models.py": "d4ed66b214d9d05c8049402cbdc2ef0c77365b015e4b7100628733afc11ba26a",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/coherent.py": "fd73e2fa65aa72b4e85992aa0f9a8dcfaab1d625598401ab0d8e3c3b01ce6d81",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9",
+    "src/six_birds_bh/stabilizer.py": "80bb65b73df3e09e8fc051bbf5f5dcaed5fd87fc549bddc8d971991fe8cbb8bd"
+  }
+}

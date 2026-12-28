@@ -1,0 +1,120 @@
+{
+  "accepted_parent": {
+    "path": "bridges/replica/gravitational_return/ACTUAL_FERMION_SOURCE_AND_FLUCTUATION_RETURN_v01.json",
+    "sha256": "78d5d8e26965ad92687abcfa5e570f74debd479ab797e69f8ea9f5779d1804c4",
+    "status": "Carried unchanged, including actual source, clip interface, norm and normalization reviews"
+  },
+  "accepted_results": {
+    "XOR_higher_chaos": "Exact nonzero atom bound for the fixed-weight XOR convolution gives every order r>=3 return <=(1/M+4p/(N-2p))/M. No independent-overlap approximation.",
+    "actual_HH_ratios": "For Q_t,N=z_(beta0+t),N/z_beta0,N, the denominator and fourth-moment bounds pay an L2 ratio remainder O(1/M_A). The joint leading response h_t is explicit and positive for beta0,t>0. Atq4/5,beta0*c=t*c1, lim M_A VarQ_t,N=h_t^2/2>=exp(-8)/800>1/5248800.",
+    "analytic_full_heat": "Uniform first-cyclic-derivative majorants pay full fixed analytic readout tails on the actual bounded clipped fields. L2 radial approximation gives the full covariance and joint CLT.",
+    "finer_sphere_UNCUT": "A derived fourth-harmonic marked response, exact radial correction and uniform Pizzetti whole-heat tail prove liminf M_A^2 Var_sphere(z_uncut)>0. Atq4/5,beta*c1 the strict safe lower is1/288000000. Finite-N uncut energy need not be positive; no sphere-clipped conclusion is claimed.",
+    "leading_actual_source_kernel": "For fixed analytic O_i on the positive regulated source, M_A Cov_*(F_i,F_j)->m_A(O_i)*conjugate(m_A(O_j))/2, m_A=phi(D_A^cyc O[A]). Joint sqrt(M_A) fluctuations are one shared real Gaussian; rank at most one, nondegenerate for positive thermal readouts.",
+    "mixed_polynomial": "Exact two-radius second chaos; colored higher residual M_A||E_P||_2^2<=C_P[1/M_A+8p/(N-4p)], N>12p. M_A/M_B->0 suppresses the B radius at this leading scale; complex covariance conventions explicit.",
+    "native_sphere_clip_candidate": "The native clipped response coefficient agrees with the positive uncut derivative by a square-root-edge mass estimate. This does NOT prove finite-N scaled signed-harmonic clipping control.",
+    "positive_clipping": "Gaussian Poincare/Bessel and a genuine HS derivative defect bound prove M_A Var(trace P(clipped)-trace P(raw))->0 for fixed P. This transfers centered fluctuations at1/M_A only, not native bias or finer angular/D scales.",
+    "thermal_two_boundary": "For z_beta,N=tr exp(-beta Ehat_N), M_A Cov(z_beta,N,z_gamma,N)->m_beta*m_gamma/2>0, with explicit native integral. Physical covariance of Z=D*z is(D^2/M_A)[m_beta*m_gamma/2+o(1)]; original edge disk coefficient D*Bcal is retained.",
+    "univariate_polynomial": "Exact second chaos (g_f,N/2)(R_A,dis^2-1), higher residual M Var<=C_f(1/M+rho_N), and common-real-Gaussian polynomial covariance/CLT."
+  },
+  "artifact_sha256": {
+    "review/P6_REPLICA_ACTUAL_FERMION_THERMAL_JOINING_REVIEW_v01.md": "037e8aeb23bd38716be2b4eb2f6118406ea9771d950d7a1536e729d30821b8ad",
+    "review/execution/P6_ACTUAL_FERMION_THERMAL_JOINING_ACCEPTANCE_INPUT_20261107_v01.json": "65f249fdd77a5499e2c529d3e1affcb4ec6bc97ef78b12218c19d754fd9eec54",
+    "review/work/P6_REPLICA/source_selection_dssyk_mixed_radial_clt_return_v01.md": "9c460c701e9d5663829f208b78d216ee115cd76759f419f1e149f2302421775e",
+    "review/work/P6_REPLICA/source_selection_dssyk_radial_clt_controls_v01.json": "0b61a74c4faeb375e7dd00418e97295c6a845d77e5800071f0da3db1aa0850f5",
+    "review/work/P6_REPLICA/source_selection_dssyk_radial_clt_controls_v01.py": "29049e5adf31331697f67d7d48f43714367880c8972e3694b4a235d5decd8a59",
+    "review/work/P6_REPLICA/source_selection_dssyk_radial_clt_return_v01.md": "9df33c6274ab7cceefdd459c5259bfb65231584b7d98cc4e4527699165a6838e",
+    "review/work/P6_REPLICA/source_selection_dssyk_sphere_thermal_response_v01.md": "371bdb50305e6d26d4781ceff465547ee29a749c8cfe166c10f975e878524ebe",
+    "review/work/P6_REPLICA/source_selection_dssyk_thermal_joining_controls_v01.json": "9817eba0b759cb39b0f5e356543fcee39c5156025cdb646a6a87c65e275b64a5",
+    "review/work/P6_REPLICA/source_selection_dssyk_thermal_joining_controls_v01.py": "33c466ea79791b9f11523cfd6ed6ceba35206b5bf977fad05d0c6b73b39b8e6f",
+    "review/work/P6_REPLICA/source_selection_dssyk_thermal_joining_return_v01.md": "6718c0d9fd4f451f3536b4968846ed1c110003fd12482ce1f097050293a887d4"
+  },
+  "centering": "All CLTs use EXACT finite-N annealed means (or the justified finite-N ratio-of-means equivalent). The O(N^-1/2) native bias is not a fluctuation-scale centering error.",
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "actual_XOR_execution": "ca13a2: PASS,8281actual subset pairs plus four exact rational atom/a3/a4 cases",
+    "control_scope": "Normalization/mechanism checks; all limits and whole tails rest on the reviewed mathematical proofs.",
+    "syntax_and_pins": "daadf6:PASS eight new inputs,two scripts,two JSONs,accepted parent hash unchanged",
+    "thermal_HH_execution": "e63982: PASS,actualq4/5 moments/response identities through degree12, missing-clock-shift negative control, new radius composition reading accepted JSON only, rational HH bound1/5248800"
+  },
+  "foundation": "Reviewed written mathematical constructions plus exact XOR/native-q normalization controls; not new Lean mechanization.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Target gain on the actual source two-boundary law and normalized HH return; strategy-changing evidence against specified conventional-D joining shortcuts. The full gravitational return is unproved.",
+  "independent_review": {
+    "accepted_parent_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_ACTUAL_FERMION_THERMAL_JOINING_REVIEW_v01.md",
+    "producers_or_controls_replayed": 0,
+    "reasoning": "high",
+    "reviewer_authored_new_proofs": false,
+    "sha256": "037e8aeb23bd38716be2b4eb2f6118406ea9771d950d7a1536e729d30821b8ad",
+    "substantive_repairs_required": 0,
+    "verdict": "ACCEPT"
+  },
+  "new_Lean_builds": 0,
+  "new_Lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Resolve the original positive-energy FIXED-RADIUS angular thermal joining edge estimate, or construct a genuinely original-target-compatible gravitational joining/completion that explicitly retains the actual microscopic disorder modes and disk normalization. Precise current child: for the accepted fourth harmonic Q and original clip, prove M^2*Cov_sphere(Q,tr(f_clip-f_uncut)(Hhat))->0 (or an equally strong direct clipped response return). Its native candidate coefficient is already positive; missing is the finite-N signed-harmonic edge control. Ordinary disk errors, the accepted coarse 1/M centered clip transfer, a moving beta, or smoothing with an unpaid delta^-3 bill do not pay it. Do not expand more coarse CLT families or rederive radial/HH/XOR/uncut-heat laws. Compact-MS global selection still needs a different full mixed resummation or global inequality; raw-word heads remain stopped. Preserve original normalized JT/Einstein/UV/saddle, evaporation/clock/radiation/observer, supported finite/island rows, source independence and C2/C4 duties. No paper writing.",
+  "not_proved": [
+    "A CLT centered at the native mean without a fluctuation-scale bias estimate",
+    "Fixed-radius ORIGINAL CLIPPED thermal angular obstruction",
+    "A residual conventional D-size/JT cylinder after retaining/removing the leading radius",
+    "Uniform q->1 or growing-time limit",
+    "Compact-MS native/Gibbs selection",
+    "Full normalized continuum JT/Einstein/gravitational joining or saddle return",
+    "Physical evaporation/observer/operation/resource recognition",
+    "Actual matched supported finite and island transition rows",
+    "WCE exposure/source independence",
+    "External C2/C4 delivery/applicability",
+    "Full original goal completion"
+  ],
+  "novelty": "Unverified against literature. Standard Gaussian, Hermite, Clifford, Poincare and harmonic laws are not claimed as new general discoveries.",
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "paid_subobligations": [
+    "Actual complete leading microscopic source covariance and joint CLT, beyond a variance lower bound",
+    "Quantitative mixed-polynomial joining at the physical coupling-count scale",
+    "Second-order transfer through ORIGINAL positive-energy clipping at that leading scale",
+    "Actual fixed heat/matter and per-draw HH ratio fluctuation return with original clock/normalization",
+    "Nonzero finer fixed-radius thermal angular obstruction for the specified UNCUT readout"
+  ],
+  "parameters": {
+    "D": "2^(N/2)",
+    "M_A": "binom(N,p)",
+    "M_B": "binom(N,2p)",
+    "N": "Physical even fermion count",
+    "native_source": "SAME probability-normalized Q=(q,q^2,q^4), with original Bcal/a_lambda/HH/clock",
+    "p": "Positive even interaction length; matter length2p",
+    "physical_limit": "2p^2/N ->lambda>0, q=exp(-lambda), fixed lambda and fixed readouts/times"
+  },
+  "recorded_utc": "2026-11-07T04:05:52.592323+00:00",
+  "schema": "accepted-actual-fermion-thermal-joining-return-v1",
+  "scope": "Actual original Gaussian p/2p fermion source: complete leading coupling-count polynomial/positive-clipped analytic heat and HH covariance/joint CLT. Separate finer fixed-radius UNCUT angular thermal lower only.",
+  "status": "accepted_component",
+  "unpaid_exact_child": {
+    "expression": "M_A^2 Cov_sphere(Q(U),tr[(f_clip-f_uncut)(Hhat)]) ->0",
+    "reason_not_paid": "Current signed-harmonic bound uses four derivatives; the original clip has a first-derivative jump and smoothing costs delta^-3. Coarse1/M_A or ordinary disk accuracy is insufficient.",
+    "scope": "Original fixed-radius positive CLIPPED thermal angular return",
+    "sufficient_stronger_estimate": "Centered L2 norm of tr[(f_clip-f_uncut)(Hhat)] is o(1/M_A)."
+  }
+}

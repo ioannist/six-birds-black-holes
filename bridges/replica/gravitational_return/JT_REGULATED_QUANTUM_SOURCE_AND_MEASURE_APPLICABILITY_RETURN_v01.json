@@ -1,0 +1,116 @@
+{
+  "after": "Actual canonical one-Dirac-insertion half-disk defines an affiliated right field; specified bounded transform and physical bath smear give exact coupled quantum Hamiltonian/state/unitary preserving left ADM and parity. Physical finite receiver and four-copy readout have a uniform fixed-regulator Dyson error. Independent Schwarzian measure law has a proved rough-history Shale obstruction to naive source averaging; its genuine LDP is retained at native Euclidean finite-observable scope.",
+  "before": "Proper-cutoff JT and fixed-history covariant field actions were supplied; quantum gravity source amplitudes/state/contact Hamiltonian and gravity-integration applicability remained unspecified.",
+  "broad_original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "canonical_source": {
+    "path": "review/work/P7_EVAPORATION/JTQuantumCanonicalContact_20261110_v01.md",
+    "sha256": "586be912958ded2cc556c94642712730a78e59b370acb70227a5e3104c4e8450"
+  },
+  "control_source": {
+    "path": "review/work/P7_EVAPORATION/jt_quantum_source_readout_controls_v01.py",
+    "sha256": "ff9c1f828117b9a9a6716e2fc14b37e1146a7e67a26b56fc7df918e37a5c4db0"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_quantum_source_readout_controls_v01.json",
+    "sha256": "ddbabe2a824745db385cfaad982eaa4ecc5c875c9df2ee710669e80910b4f02e"
+  },
+  "critical_limits": {
+    "contact": "R->infinity, a->0, delta->0 remain unpaid; fixed regulated contact is not asserted equal to exact point SO2 scattering.",
+    "initial_tail": "||T_a-B_a,R||tauL2 ->0 and HH vector bound; not a coupled evolution Cauchy theorem.",
+    "measure": "Naive product/bounded absolutely continuous native Euclidean measure reweightings obstructed; no global no-go and no extra all-path Fock criterion imposed on canonical route.",
+    "replica": "Physical four-copy readout kept; oldsource/catalog/bin/island rows and source selection/exposure remain unproved.",
+    "semiclassical": "HH energy variance and true coupled dynamics/source return remain in required budget; no mean-clock substitution."
+  },
+  "discriminating_controls": 3,
+  "exact_identities": 12,
+  "finite_Dyson_comparison_cases": 4,
+  "finite_control_scope": "32-dimensional coherent source/4-fermion CAR control, NOT JT numerical output; tests quantum density vs Gaussian-of-covariance and full physical four-copy readout.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "target_gain_actual_regulated_quantum_gravity_source_and_normalized_receiver_child",
+    "strategy_changing_measure_applicability_obstruction"
+  ],
+  "independent_reviews_started": 0,
+  "measure_route": {
+    "path": "review/work/P7_EVAPORATION/JTQuantumGravityMeasureReturn_20261110_v01.md",
+    "sha256": "97a9f8fd3437e77eeae65a303f3d87f26cc265a971f0e2a9b8be054de05adbf8"
+  },
+  "new_JT_numerical_values": 0,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Remove the ACTUAL canonical contact cutoffs on the coupled source, starting with amplitude R at fixed positive heat a and bath width delta. Prove a source-specific heat-sandwich operator/energy bound or a closed interacting realization that gives a quantitative Cauchy estimate for U_a,R,delta AND its adjoint on a dense actual-source domain; initial tau-L2 tail alone is insufficient. Then remove a/delta in a declared order, recover both gravitational ports, original SO2 source/work/u and phase-fixed influence, and control the selected semiclassical mixed-replica saddle/continuation with uniform remainder. The native product Schwarzian smooth-history Fock integral is ruled out at its stated scope, not every quantum gravity quantization. Do not add generic clock averages, arbitrary emitters, more finite-cutoff examples or repeated parent reviews. Preserve full original source/finite-island/independence/observer/Einstein/validity/C4 duties; no paperwriting.",
+  "novelty": "No priority claim; independent laws imported at stated scope, assembled regulated source and rough-history return constructed here.",
+  "old_scientific_producers_or_reviews_replayed": 0,
+  "original_requirements_waived": false,
+  "parents": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_MATCHED_PROPER_CUTOFF_AND_COVARIANT_ACTION_RETURN_v01.json",
+      "sha256": "fb7c70bcc57ad94716bbe8c29082cb32f5ecac460070f06b5769a40bbc6f00a0"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_OFF_DIAGONAL_CAR_PROPAGATION_PHASE_AND_WARD_RETURN_v01.json",
+      "sha256": "9dc9df07062274bd1883f31e628057d866ed7c5db5390b55f07a6e47ab0fba50"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_FINITE_JUNCTION_AND_EVAPORATION_CLOCK_RETURN_v01.json",
+      "sha256": "765b7d9757dc2e95cbd2b50634072ec0dbe0393580b310581503943b9ca1df56"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/JTCanonicalGravityReturn_20261110_v01.md",
+      "sha256": "ea759114d2d2a9ee6c5407643d7c4463c38ef0ddecd290432e2f11aaafbdd442"
+    }
+  ],
+  "primary_receipts": [
+    {
+      "path": "review/work/P7_EVAPORATION/jt_quantum_canonical_20261110/MANIFEST.json",
+      "sha256": "5941a22b48dbdc347693fc9710a0e77019380a1208a4a1d1c86bbdc96402b734"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/jt_quantum_measure_20261110/SOURCE_RECEIPTS.json",
+      "sha256": "011577b83d54f93e897ec832abdc7c4122cbe4a27d97c482c481517912a12aa5"
+    }
+  ],
+  "proved_returns": {
+    "actual_preparation": "xi_beta=e^-betaH/2/sqrt(Zbeta) in actual canonical L2, tensor true bath vacuum. Physical state norm1; no type-I Gibbs trace or clock prior.",
+    "actual_source_vector": "T_a from canonical one-Dirac half-disk, m2(a)=(4pi C)^-1 integral rho(s)rho(t)Gamma_half exp[-2a(E_s+E_t)], Gamma_half=pi\u00b2/(cosh pi(s+t)cosh pi(s-t)); all fixed-a energy moments finite.",
+    "infinite_spectator_hinge": "Raw physical SWAP K retained. Only in separately-even source sandwich, even-copy projection equals (I+Pi_E1 Pi_E2)U_E/2: two finite-rank Gaussian terms per pair/four for F22. Exact16x16 new control checks it.",
+    "native_LDP_scope": "Actual normalized Euclidean Schwarzian good LDP gives exponential concentration for bounded continuous gauge-invariant finite tests. No driven SK source/quantum purity/smoothing-removal adapter is inferred.",
+    "native_measure_obstruction": "Actual finite Schwarzian quotient law has Brownian log derivative; direct independent-cell variance and nonlinear remainder prove local non-HS relative Hardy differences a.s. Naive independent native-history source amplitudes and finite physical receiver amplitudes vanish under any C1 smooth approximation.",
+    "physical_receiver": "Full quantum density restriction to actual outgoing packet CAR; finite operational F22=Tr rho_E\u00b2 Tr rho_L\u00b2 with physical spectator/SWAP identification. Equality to older conditional/disorder/shared-cap/topology observables remains separate.",
+    "regulated_quantum_contact": "||B_a,R||<=R, odd charge-1 and affiliated with actual M_R. V=lambda sum i(bhat*Bhat-Bhat*bhat), ||V||<=N|lambda|R||g||2/sqrt(delta). H0+V selfadjoint on common domain and exact unitary; H_L/constraints/parity preserved.",
+    "source_normalization": "A=Psi_D/sqrt(C)=O_R^K,CAR/sqrt(2C)=F_R^K,unit/sqrt(4pi C); K unit correlator has no factor2 inside sin.",
+    "uniform_evolution_error": "Lambda=N R r_delta integral|lambda|; norm-Dyson tail epsilon_K=Lambda^(K+1)/(K+1)!; polar unitary approximation error<=2epsilon_K and four-copy readout error<=16epsilon_K. Uniform beta/C/source-state only at fixed regulator/N/T.",
+    "work": "d<H>/du=lambda prime <V0>; |Delta<H>|<=N R r_delta TV(lambda). No unproved equality to old classical switching work."
+  },
+  "readout_and_Dyson": {
+    "path": "review/work/P7_EVAPORATION/JTQuantumSourceReadoutAndDysonReturn_20261110_v01.md",
+    "sha256": "f476db715adba5e3f393350ea5872bc06596fcbe19c4f06a43045fe73f65e2c2"
+  },
+  "recorded_utc": "2026-11-10T18:32:51.192195+00:00",
+  "review": "Distinct source/root/measure adversarial self-review. One specific new infinite-spectator hinge repaired before freeze; actual full-copy parity projection checked. No new independent milestone acceptance/review; accepted parents carry.",
+  "schema": "jt-regulated-quantum-source-measure-applicability-return-v1",
+  "scope": "Canonical JT with actual NS Dirac right-field insertion and actual continuum bath; fixed a>0,R>0,delta>0, finite N/T, beta>0. Full contact/semiclassical/replica limit unproved.",
+  "six_birds_certificate": {
+    "applicability": "Source-vector Gamma_half and trace normalization fixed independently; affiliation and Klein-twisted opposite action preserve strong H_L commutation; CAR gives exact norm N R r_delta; actual physical packets/SWAP retained.",
+    "construction": "T_a from the specified charged half-disk vector, B_a,R=T_a(1+T_a* T_a/R\u00b2)^-1/2, actual b(g_delta), original lambda=2tan(theta/2), canonical xi_beta and exact Dyson evolution.",
+    "exact_unpaid_input_before": "Fixed-history field actions do not construct quantum gravity amplitudes or a valid measure/contact sewing.",
+    "independent_laws": "PW/K constrained canonical/standard-trace/half-disk law, actual free-Dirac NS graded adapter; semifinite L2 completion and affiliated polar calculus; bounded even perturbation; true Schwarzian measure and LDP; direct Brownian kernel proof.",
+    "original_endpoint": "Specified continuum same-source mixed replica observable, controlled gravitational saddle/limit and uniform remainder.",
+    "remaining_return": "Quantitative cutoff removal on coupled-evolved states, actual original classical/point-contact source return and mixed gravitational saddle/continuation/limit uniform remainder.",
+    "return": "Positive normalized quantum receiving density and operational F22; finite-time norm approximation and work law at fixed cutoffs. No invented clock law or assumed U.",
+    "selected_moves": "P2/P4 construct the ACTUAL boundary insertion in the canonical standard trace Hilbert; P5 keep the full coupled quantum state until restriction; P6 control norm-Dyson and readout error. Complementary P3/P4 tests actual Schwarzian support before integration."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_QUANTUM_SOURCE_20261110_v01/SOURCE_PINS.json",
+    "sha256": "41e2b22b28ddf18ef8811ac3d3d6e34d7b78b8788ac32c3aff0f3fdd707e6722"
+  },
+  "status": "proved_actual_fixed_regulator_quantum_source_readout_and_scoped_measure_obstruction"
+}

@@ -1,0 +1,109 @@
+{
+  "expected_canonical_modules": [
+    {
+      "module": "Continuum/EinsteinDictionary",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/EinsteinDictionary.lean",
+      "present": false,
+      "sha256": null
+    },
+    {
+      "module": "Continuum/EinsteinLocal",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/EinsteinLocal.lean",
+      "present": false,
+      "sha256": null
+    },
+    {
+      "module": "Continuum/EinsteinGlobal",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/EinsteinGlobal.lean",
+      "present": false,
+      "sha256": null
+    },
+    {
+      "module": "Continuum/C4Obstruction",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/C4Obstruction.lean",
+      "present": false,
+      "sha256": null
+    }
+  ],
+  "external_node": "E.C4",
+  "full_goal_complete": false,
+  "independent_review_requested": false,
+  "local_action": "No import, build or parent review: without the required consuming theorem this would not close the adapter. Carry accepted local conditional bridges unchanged.",
+  "marginal_negative_inference": false,
+  "milestone": "P7.C4_ADAPTER",
+  "milestone_complete": false,
+  "new_lean_roots": 0,
+  "next_local_step_when_delivered": "Inspect and hash-pin exact delivered source and transitive import closure, copy selected sources locally without sibling cache mutation, kernel check, and apply the accepted two-shell/global-curve adapters with actual recognition proofs.",
+  "observation_scope": "Current authoritative selected C2/C4 obligation rows and their named canonical modules. Not a corpus-wide absence or foreclosure theorem.",
+  "observed_utc": "2026-11-03T01:58:55.149879+00:00",
+  "owner": "six-birds-qg-gr",
+  "partial_upstream_progress": "Existing conditional Einstein/coefficient signatures assume the coefficient; no absolute BH coefficient/source-unit delivery inferred.",
+  "previous_observation": "bridges/temperature/c4_adapter/AVAILABILITY_v01.json",
+  "previous_observation_sha256": "ca4c82fb99ef72d049334398c59eeffe6aa76bd8385e3039c3757d7e55bc3d56",
+  "schema": "bh-external-availability-v2",
+  "selected_upstream_rows": [
+    {
+      "current_evidence_tail": "",
+      "depends_on": [
+        "V2.D3.RECONSTRUCT",
+        "V2.C2.FAMILY"
+      ],
+      "id": "V2.C4.DICTIONARY",
+      "lean_modules": [
+        "Continuum/EinsteinDictionary"
+      ],
+      "statement": "Construct volume/area/entropy/energy/tangent dictionary with units, coefficient 1/(4G_N*hbar), reference entropy and selected D3 convention; export matched consumer rule.",
+      "status": "planned"
+    },
+    {
+      "current_evidence_tail": "",
+      "depends_on": [
+        "V2.C4.DICTIONARY"
+      ],
+      "id": "V2.C4.LOCAL",
+      "lean_modules": [
+        "Continuum/EinsteinLocal"
+      ],
+      "statement": "Prove conditional Jacobson implication with all local conformal-vacuum small-ball fixed-volume premises explicit and separately construct analytic applicability.",
+      "status": "planned"
+    },
+    {
+      "current_evidence_tail": "",
+      "depends_on": [
+        "V2.C4.LOCAL",
+        "V2.C3.BRACKETS"
+      ],
+      "id": "V2.C4.GLOBAL",
+      "lean_modules": [
+        "Continuum/EinsteinGlobal"
+      ],
+      "statement": "Prove all-point/all-ball nonlinear/global return with regularity/boundaries and Lambda term; Lambda=0 requires named additional premise.",
+      "status": "planned"
+    },
+    {
+      "current_evidence_tail": "",
+      "depends_on": [
+        "V2.C4.DICTIONARY"
+      ],
+      "id": "V2.C4.NEGATIVE",
+      "lean_modules": [
+        "Continuum/C4Obstruction"
+      ],
+      "statement": "Construct the scoped negative-certificate interface over a frozen admissible embedding family, with coverage and original-payload obstruction soundness; deliver actual foreclosure only with an accepted certificate, or refute that obstruction with a matching lawful positive witness.",
+      "status": "planned"
+    }
+  ],
+  "sibling_mutated": false,
+  "source_bindings": [
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/plans/theorem_backlog.json",
+      "sha256": "d6e425aa7055d9c358a0ca077a0a0797a9e92d65633b13889829cc307ec5cff6"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/STATE.md",
+      "sha256": "8c61566044ebb86da692d726d30c7c72d155fad10ff4bc89a9b0bab271b2bcae"
+    }
+  ],
+  "source_or_model_runtime_performed": false,
+  "status": "matching_consumer_not_delivered_at_bounded_snapshot"
+}

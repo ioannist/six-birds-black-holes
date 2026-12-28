@@ -1,0 +1,59 @@
+{
+  "schema": "six-birds-bh-physical-child-return-v1",
+  "id": "ACTUAL_STATIC_GROUND_FULL_ANGULAR_FINITE_CONE_TEST_STATE",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_REGULAR_FINITE_DOMAIN_FORMING_TEST_FIELD_GRADE",
+  "accepted_utc": "2026-11-14T23:22:38.711650+00:00",
+  "parent_obligation": "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION",
+  "parent_full_obligation_complete": false,
+  "statement": "Actual finite-C5.5 static ground pulls through one early outgoing cone to a regular positive full-angular quasifree state of the explicitly defined forming test theory on its natural regular characteristic development. It obeys true conformal field equation, actual causal CCR, finite compact linear-current variance and exact actual-ground equality on its static overlap. Original incoming finite algebra has its unchanged covariance in the joint actual-ground host, not an already paid future acquisition.",
+  "quantifiers": "For each actual prepared static solution and fixed original smooth forming metric coefficients, sufficiently early regular outgoing cone; every compact bulk test in its regular globally hyperbolic cone development. All angular modes. No all-orders smoothness, spectral gap or global I-minus completion assumed.",
+  "state_construction": "Compact forming cone trace -> constructed compact actual-static H1 x L2 Goursat data -> actual ground half-power covariance. Three-dimensional HLS at exponent3/2 pays threshold; physical cone angular-gradient energy pays all angular channels. Independent KG flux gives CCR, characteristic uniqueness gives static-overlap equality.",
+  "new_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/characteristic_completion/ActualStaticGroundConePullbackState_v01.md",
+      "sha256": "b5ac108f14a65cfa0e950d52927b313f461bf8c70ab10139b00e9d45b0b05a36"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/characteristic_completion/SELF_REVIEW.md",
+      "sha256": "263459515f2940c09cd998d05fd55a1c0d87e05f838a6e5d082fbddd8c85ffd7"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/characteristic_completion/EXACT_ALGEBRA_CHECKS.json",
+      "sha256": "ce0043d286d13fab7bd1e81e562eba18443e9aced8305c99c0a373af9d478961"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/characteristic_completion/RESULT.md",
+      "sha256": "abc73061754a36efbc68e127311f97ec5fffc10f788c6112ca10d37b5f31deb6"
+    }
+  ],
+  "independent_acceptance": {
+    "path": "review/P9_FINITE_CONE_STATE_REVIEW_20261114_v01.md",
+    "sha256": "47217138dfd5e0e4c9941077e295c6cc933102e94c7b7e9ae45d84a0510b0e58"
+  },
+  "accepted_evidence_reused": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/JointPreparedEinsteinReturn.md",
+      "sha256": "19de70fe274e97027da005de46374998080885981b4a6cc070fb5a28a8163b00"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/PreparedSolutionRegularityReturn.md",
+      "sha256": "432373ebf75ed2fa7925553b7fa91a8bf1d814259a15eabbce7f63deb0b71376"
+    }
+  ],
+  "checks": "Seven algebra controls PASS; analytical proof and focused acceptance provide construction. No compiler/Lean claim or new numerical model.",
+  "not_claimed": [
+    "Whole static spacetime or global I-minus incoming state",
+    "Hadamard extension or renormalized stress across cone",
+    "Physical material/pump/controller source or Einstein formation",
+    "Future local acquisition, unknown DF/Ref/EF histories, full original finite process",
+    "Whole radiation, global evaporation or full retained physical duty"
+  ],
+  "mechanization": "Analytic construction and independent mathematical acceptance; not Lean mechanized.",
+  "next_action": "Actual original source/control and finite receiver/process return on this state; no new angular/threshold/decay helper list.",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_physical_children": 1,
+  "new_models": 0,
+  "new_Fable_calls": 0,
+  "accepted_reviews_repeated": 0
+}

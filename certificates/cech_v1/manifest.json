@@ -1,0 +1,38 @@
+{
+  "artifacts": {
+    "certificates/cech_v1/models.json": "6d9a4eeb5bd87fe81ef0f61be16c78c10e725dc3e6cd6eb625901e25e0441112"
+  },
+  "sources": {
+    "docs/sources/P48_T5_CHECKER_CONSTRUCTION.json": "0364b24dcc8b308e4c150bc6a97be0ea30dee94579089ab720cd049cf6c03456",
+    "docs/sources/P48_T5_PROMOTION.json": "07a42ca3f4b64646f4b238d89e9f60c90331cb7fc159c9e45eeb5f8f836c289c",
+    "docs/sources/P48_T5_TOY_CONSTRUCTION.json": "c2645faa0da925ed7dfdc69da6a3abecbfe10b44255fa185682bd8b7358d357e",
+    "lean/SixBirdsBH/Access/Cech.lean": "7d628ba32772390479afd67153f32c2585631c1c09b1c1ff5a0125da8c789b6e",
+    "lean/SixBirdsBH/Access/Cech/Comparison.lean": "e7c727a2097e4d5a75f4db307f11be08f3903f83001059b09b85a0416ad75f5a",
+    "lean/SixBirdsBH/Access/Cech/Numbers.lean": "2e3851faf76896f5a97f1c198768de11948472ba3c466a673fe9b35c3a0d1b14",
+    "lean/SixBirdsBH/Access/Cech/Presheaf.lean": "986dc9c77536981e08cafc0465aae5da4d920eea7fec18961420e3774606a63d",
+    "lean/SixBirdsBH/Access/Cech/Return.lean": "58586139d0df958a1fe3b4053a102991c7a4f1970fad286f12209936fc630921",
+    "lean/SixBirdsBH/Access/Cech/Support/Core.lean": "ae8dd4f7c50f7671570bd43aaf86b6bff49437a582684a10e4aab3b9e6558771",
+    "lean/SixBirdsBH/Access/Cech/Support/Endpoints.lean": "9e9bcb3b73d2eded068a54cbd18e23e9ab77b45d18a9d54bb35429037ee6103c",
+    "lean/SixBirdsBH/Access/Cech/Support/Forest.lean": "81421eff19c7284824959cfaa3f199c2ffdf1c9e12b66223bb6cdc9df3732fe7",
+    "lean/SixBirdsBH/Access/Cech/Support/Law.lean": "56ca3b5bf523eedb8d038ae41d78b9ead1fb5e8f23e57cd7f9a603cff227a71e",
+    "lean/SixBirdsBH/Access/Cech/Support/Positive.lean": "f71f3384ba7ea432a600da49508473a42f6512bdad91a5df2cf949664e220ef9",
+    "lean/SixBirdsBH/Access/Cech/Support/Quantum.lean": "f0154b3f0d903e32ec621d044ca3e15a4bf3e486cb026c8ec73c2853226d651e",
+    "lean/SixBirdsBH/Access/Cech/Support/Restrictions.lean": "6c8f236edeca996fbaf6d9c009b6f2fb16cf31dc63837e7b5b952ce08f6cafb5",
+    "lean/SixBirdsBH/Access/Island/Code.lean": "d8bbf17db3bfc48dd5ef659b7f7e47954ecc8c24156bd06ba4376ac9771a09b9",
+    "lean/SixBirdsBH/Access/Island/Controls.lean": "63c577ee87f804d29373c62eff5f7d91850168d69f7a20836d7dccec48775e6c",
+    "lean/SixBirdsBH/Access/Island/Core.lean": "eac916ec8112f37142715d4b3c5a41a29a0e8f479fff509ee2e443bd4f20e504",
+    "lean/SixBirdsBH/Access/IslandGrowth.lean": "03c58c91e0fd07cbbed3b2736688cc3a14e545afcb63bf892bb27de7661dec4f",
+    "scripts/check_cech_comparison_core.py": "0ccc0311c268ec8164d9786e78506750bd7378bb5852355266893119e9099b65",
+    "scripts/check_cech_models.py": "3f8b86aa5aea66a404a5b68631edfa90c7c5a56e13c2434af3d1a83f79b9ea69",
+    "scripts/check_cech_support_core.py": "dcbd994b6cb853a13030592c3121a155a4b75dde9750604f116728077272c6b5",
+    "scripts/check_island_growth_core.py": "66ec0ab7425bbf0caa7d9021d21cb83eed0b6def5874cd7d388aa0af720091b4",
+    "scripts/check_island_growth_models.py": "5ed4513dd63eeee97f49c5906d7b303e2d32a3596dc0707dfcbac998451f48f2",
+    "scripts/check_t5_sources.py": "d9ce1e209e514fbc4d299f5ccc6389fbeecdf736014a8710d61a3c3938a2467f",
+    "scripts/run_cech_models.py": "aac0bdfa38002918c3bd50699ef9156f68dfe12bc534e8082d9fe431e1be4ced",
+    "scripts/run_island_growth_models.py": "4c53d650d99dee6a164ab9244e2e90fd0ce18d43eb73450b7bf333a485f47b1c",
+    "src/six_birds_bh/cech_comparison.py": "2dd7dc5a3f257bb93d7fe8b1c9186f808baf5bb4c00ae16a090f0de26a500724",
+    "src/six_birds_bh/cech_support.py": "f9833b102effcad26d21324e576fd0f21d97b78c60b5e8c3b9f4a66d304fa737",
+    "src/six_birds_bh/island_growth.py": "8ee88fbb8a634f6b45e1ae03e18709db4e3f3d4a9cd0cc623b74fc70d1852589",
+    "tests/test_t5_models.py": "310032e7d89bfe7cf43266119bc75d4ee2c11b5081efe22c9ef68c3c3be5c89a"
+  }
+}

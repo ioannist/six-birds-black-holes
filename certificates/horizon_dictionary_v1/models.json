@@ -1,0 +1,2595 @@
+{
+  "fixtures": [
+    {
+      "catalog": [
+        {
+          "current": {
+            "entries": [
+              [
+                1,
+                1,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              4,
+              4
+            ]
+          },
+          "diary": 1,
+          "initial": {
+            "entries": [
+              [
+                1,
+                1,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "label": 0,
+          "prepared": {
+            "entries": [
+              [
+                17,
+                17,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "terminal_Z": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "terminal_density": {
+            "entries": [
+              [
+                5,
+                5,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "zero_cut": {
+            "entries": [
+              [
+                0,
+                0,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "current": {
+            "entries": [
+              [
+                2,
+                2,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              4,
+              4
+            ]
+          },
+          "diary": 2,
+          "initial": {
+            "entries": [
+              [
+                2,
+                2,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "label": 1,
+          "prepared": {
+            "entries": [
+              [
+                34,
+                34,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "terminal_Z": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "terminal_density": {
+            "entries": [
+              [
+                10,
+                10,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "zero_cut": {
+            "entries": [
+              [
+                0,
+                0,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "current": {
+            "entries": [
+              [
+                2,
+                2,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              4,
+              4
+            ]
+          },
+          "diary": 4,
+          "initial": {
+            "entries": [
+              [
+                4,
+                4,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "label": 2,
+          "prepared": {
+            "entries": [
+              [
+                36,
+                36,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "terminal_Z": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "terminal_density": {
+            "entries": [
+              [
+                18,
+                18,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "zero_cut": {
+            "entries": [
+              [
+                0,
+                0,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "current": {
+            "entries": [
+              [
+                2,
+                2,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              4,
+              4
+            ]
+          },
+          "diary": 8,
+          "initial": {
+            "entries": [
+              [
+                8,
+                8,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "label": 3,
+          "prepared": {
+            "entries": [
+              [
+                40,
+                40,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "terminal_Z": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "terminal_density": {
+            "entries": [
+              [
+                34,
+                34,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              64,
+              64
+            ]
+          },
+          "zero_cut": {
+            "entries": [
+              [
+                0,
+                0,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "code": {
+        "exterior_sector_dimension": 2,
+        "full_exterior_matrix_unit_compressions": [
+          {
+            "exterior_column": 0,
+            "exterior_row": 0,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 1,
+            "exterior_row": 0,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 2,
+            "exterior_row": 0,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 3,
+            "exterior_row": 0,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 0,
+            "exterior_row": 1,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 1,
+            "exterior_row": 1,
+            "logical": {
+              "entries": [
+                [
+                  0,
+                  0,
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ]
+              ],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 2,
+            "exterior_row": 1,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 3,
+            "exterior_row": 1,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 0,
+            "exterior_row": 2,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 1,
+            "exterior_row": 2,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 2,
+            "exterior_row": 2,
+            "logical": {
+              "entries": [
+                [
+                  1,
+                  1,
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ],
+                [
+                  2,
+                  2,
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ],
+                [
+                  3,
+                  3,
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ]
+              ],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 3,
+            "exterior_row": 2,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 0,
+            "exterior_row": 3,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 1,
+            "exterior_row": 3,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 2,
+            "exterior_row": 3,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "exterior_column": 3,
+            "exterior_row": 3,
+            "logical": {
+              "entries": [],
+              "shape": [
+                4,
+                4
+              ]
+            }
+          }
+        ],
+        "logical_dimension": 4,
+        "one_hot_embedding": {
+          "entries": [
+            [
+              17,
+              0,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              18,
+              1,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              20,
+              2,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              24,
+              3,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              33,
+              4,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              34,
+              5,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              36,
+              6,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              40,
+              7,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            64,
+            8
+          ]
+        },
+        "physical_encoding": {
+          "entries": [
+            [
+              17,
+              0,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              34,
+              1,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              36,
+              2,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              40,
+              3,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            64,
+            4
+          ]
+        },
+        "sector_dimensions": [
+          1,
+          3
+        ],
+        "sector_encoding": {
+          "entries": [
+            [
+              0,
+              0,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              5,
+              1,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              6,
+              2,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              7,
+              3,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            8,
+            4
+          ]
+        }
+      },
+      "controls": {
+        "identity_only": {
+          "continuations": [
+            "identity at fixed cut"
+          ],
+          "cut": 2,
+          "partition": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "separates_catalog": false
+        },
+        "nonuniform_within_fiber": {
+          "actual_conditional_shannon": [
+            [
+              2,
+              "-1/4"
+            ],
+            [
+              3,
+              "3/4"
+            ]
+          ],
+          "catalog_shannon": [
+            [
+              2,
+              "7/4"
+            ]
+          ],
+          "current_mean": {
+            "entries": [
+              [
+                1,
+                1,
+                [
+                  "1/4",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              [
+                2,
+                2,
+                [
+                  "3/4",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              4,
+              4
+            ]
+          },
+          "current_shannon": [
+            [
+              2,
+              "2"
+            ],
+            [
+              3,
+              "-3/4"
+            ]
+          ],
+          "prior": [
+            "1/4",
+            "1/2",
+            "1/8",
+            "1/8"
+          ],
+          "sector_probabilities": [
+            "1/4",
+            "3/4"
+          ],
+          "uniform_conditional_on_each_sector": false,
+          "uniform_logfiber_formula_gap": [
+            [
+              2,
+              "1/4"
+            ]
+          ],
+          "weighted_log_fiber": [
+            [
+              3,
+              "3/4"
+            ]
+          ]
+        },
+        "singleton_fibers": false,
+        "zero_resolution": {
+          "current_shannon": [],
+          "cut": 0,
+          "fiber_volume": [
+            [
+              2,
+              "2"
+            ]
+          ],
+          "partition": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "radiation_wires": []
+        }
+      },
+      "current_cut": 2,
+      "current_hole": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "current_partition": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "current_radiation": [
+        4,
+        5
+      ],
+      "forget_map": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "name": "uneven_1_3",
+      "predictive_partition": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "same_current_different_future": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "sector": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "sector_count": 2,
+      "spec": {
+        "emission_order": [
+          4,
+          5,
+          0,
+          1,
+          2,
+          3
+        ],
+        "k": 0,
+        "m": 4,
+        "n": 6,
+        "purify_formation": false,
+        "quantum_diary": false,
+        "schedule": [
+          {
+            "emitted": 4,
+            "gates": [
+              {
+                "name": "cx",
+                "wires": [
+                  0,
+                  4
+                ]
+              },
+              {
+                "name": "cx",
+                "wires": [
+                  1,
+                  5
+                ]
+              },
+              {
+                "name": "cx",
+                "wires": [
+                  2,
+                  5
+                ]
+              },
+              {
+                "name": "cx",
+                "wires": [
+                  3,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "emitted": 5,
+            "gates": []
+          },
+          {
+            "emitted": 0,
+            "gates": []
+          },
+          {
+            "emitted": 1,
+            "gates": []
+          },
+          {
+            "emitted": 2,
+            "gates": []
+          },
+          {
+            "emitted": 3,
+            "gates": []
+          }
+        ]
+      },
+      "statistics": {
+        "catalog_shannon": [
+          [
+            2,
+            "2"
+          ]
+        ],
+        "current_fiber_volume": [
+          [
+            3,
+            "3/4"
+          ]
+        ],
+        "current_mean": {
+          "entries": [
+            [
+              1,
+              1,
+              [
+                "1/4",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              2,
+              2,
+              [
+                "3/4",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            4,
+            4
+          ]
+        },
+        "current_shannon": [
+          [
+            2,
+            "2"
+          ],
+          [
+            3,
+            "-3/4"
+          ]
+        ],
+        "current_spectrum": [
+          "0",
+          "0",
+          "1/4",
+          "3/4"
+        ],
+        "declared_area_expectation": [
+          [
+            3,
+            "3/4"
+          ]
+        ],
+        "hidden_conditional_shannon": [
+          [
+            3,
+            "3/4"
+          ]
+        ],
+        "mixing": [
+          [
+            3,
+            "3/4"
+          ]
+        ],
+        "predictive_fiber_volume": [],
+        "prior": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "radiation_purity": "5/8",
+        "radiation_renyi2_nats": [
+          [
+            2,
+            "3"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ],
+        "sector_probabilities": [
+          "1/4",
+          "3/4"
+        ]
+      },
+      "terminal_readout": {
+        "axes": [
+          "z",
+          "z",
+          "z",
+          "z",
+          "z",
+          "z"
+        ],
+        "decode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "decoded_laws": [
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "record": "actual measured bits only",
+        "resources": {
+          "ancillas": 0,
+          "free_classical_processing": true,
+          "gate_depth": 0,
+          "instruction_depth": 1,
+          "measured_qubits": 6,
+          "measurement_rounds": 1
+        },
+        "wires": [
+          4,
+          5,
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "catalog": [
+        {
+          "current": {
+            "entries": [
+              [
+                1,
+                1,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              4,
+              4
+            ]
+          },
+          "diary": 1,
+          "initial": {
+            "entries": [
+              [
+                1,
+                1,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              16,
+              16
+            ]
+          },
+          "label": 0,
+          "prepared": {
+            "entries": [
+              [
+                5,
+                5,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              16,
+              16
+            ]
+          },
+          "terminal_Z": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "terminal_density": {
+            "entries": [
+              [
+                5,
+                5,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              16,
+              16
+            ]
+          },
+          "zero_cut": {
+            "entries": [
+              [
+                0,
+                0,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "current": {
+            "entries": [
+              [
+                2,
+                2,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              4,
+              4
+            ]
+          },
+          "diary": 2,
+          "initial": {
+            "entries": [
+              [
+                2,
+                2,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              16,
+              16
+            ]
+          },
+          "label": 1,
+          "prepared": {
+            "entries": [
+              [
+                10,
+                10,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              16,
+              16
+            ]
+          },
+          "terminal_Z": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "terminal_density": {
+            "entries": [
+              [
+                10,
+                10,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              16,
+              16
+            ]
+          },
+          "zero_cut": {
+            "entries": [
+              [
+                0,
+                0,
+                [
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ]
+            ],
+            "shape": [
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "code": {
+        "exterior_sector_dimension": 2,
+        "full_exterior_matrix_unit_compressions": [
+          {
+            "exterior_column": 0,
+            "exterior_row": 0,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 1,
+            "exterior_row": 0,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 2,
+            "exterior_row": 0,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 3,
+            "exterior_row": 0,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 0,
+            "exterior_row": 1,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 1,
+            "exterior_row": 1,
+            "logical": {
+              "entries": [
+                [
+                  0,
+                  0,
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ]
+              ],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 2,
+            "exterior_row": 1,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 3,
+            "exterior_row": 1,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 0,
+            "exterior_row": 2,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 1,
+            "exterior_row": 2,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 2,
+            "exterior_row": 2,
+            "logical": {
+              "entries": [
+                [
+                  1,
+                  1,
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ]
+              ],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 3,
+            "exterior_row": 2,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 0,
+            "exterior_row": 3,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 1,
+            "exterior_row": 3,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 2,
+            "exterior_row": 3,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "exterior_column": 3,
+            "exterior_row": 3,
+            "logical": {
+              "entries": [],
+              "shape": [
+                2,
+                2
+              ]
+            }
+          }
+        ],
+        "logical_dimension": 2,
+        "one_hot_embedding": {
+          "entries": [
+            [
+              5,
+              0,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              6,
+              1,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              9,
+              2,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              10,
+              3,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            16,
+            4
+          ]
+        },
+        "physical_encoding": {
+          "entries": [
+            [
+              5,
+              0,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              10,
+              1,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            16,
+            2
+          ]
+        },
+        "sector_dimensions": [
+          1,
+          1
+        ],
+        "sector_encoding": {
+          "entries": [
+            [
+              0,
+              0,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              3,
+              1,
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            4,
+            2
+          ]
+        }
+      },
+      "controls": {
+        "identity_only": {
+          "continuations": [
+            "identity at fixed cut"
+          ],
+          "cut": 2,
+          "partition": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "separates_catalog": true
+        },
+        "singleton_fibers": true,
+        "zero_resolution": {
+          "current_shannon": [],
+          "cut": 0,
+          "fiber_volume": [
+            [
+              2,
+              "1"
+            ]
+          ],
+          "partition": [
+            [
+              0,
+              1
+            ]
+          ],
+          "radiation_wires": []
+        }
+      },
+      "current_cut": 2,
+      "current_hole": [
+        0,
+        1
+      ],
+      "current_partition": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "current_radiation": [
+        2,
+        3
+      ],
+      "forget_map": [
+        0,
+        1
+      ],
+      "name": "singleton_fibers",
+      "predictive_partition": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "same_current_different_future": [],
+      "sector": [
+        0,
+        1
+      ],
+      "sector_count": 2,
+      "spec": {
+        "emission_order": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "k": 0,
+        "m": 2,
+        "n": 4,
+        "purify_formation": false,
+        "quantum_diary": false,
+        "schedule": [
+          {
+            "emitted": 2,
+            "gates": [
+              {
+                "name": "cx",
+                "wires": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "name": "cx",
+                "wires": [
+                  1,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "emitted": 3,
+            "gates": []
+          },
+          {
+            "emitted": 0,
+            "gates": []
+          },
+          {
+            "emitted": 1,
+            "gates": []
+          }
+        ]
+      },
+      "statistics": {
+        "catalog_shannon": [
+          [
+            2,
+            "1"
+          ]
+        ],
+        "current_fiber_volume": [],
+        "current_mean": {
+          "entries": [
+            [
+              1,
+              1,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              2,
+              2,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            4,
+            4
+          ]
+        },
+        "current_shannon": [
+          [
+            2,
+            "1"
+          ]
+        ],
+        "current_spectrum": [
+          "0",
+          "0",
+          "1/2",
+          "1/2"
+        ],
+        "declared_area_expectation": [],
+        "hidden_conditional_shannon": [],
+        "mixing": [],
+        "predictive_fiber_volume": [],
+        "prior": [
+          "1/2",
+          "1/2"
+        ],
+        "radiation_purity": "1/2",
+        "radiation_renyi2_nats": [
+          [
+            2,
+            "1"
+          ]
+        ],
+        "sector_probabilities": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      "terminal_readout": {
+        "axes": [
+          "z",
+          "z",
+          "z",
+          "z"
+        ],
+        "decode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "decoded_laws": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "record": "actual measured bits only",
+        "resources": {
+          "ancillas": 0,
+          "free_classical_processing": true,
+          "gate_depth": 0,
+          "instruction_depth": 1,
+          "measured_qubits": 4,
+          "measurement_rounds": 1
+        },
+        "wires": [
+          2,
+          3,
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "intersector_coherence": {
+    "catalog_scope": "intersector coherent preparations, outside H1",
+    "current_equal": true,
+    "dimension_only_full_density_claim": false,
+    "full_states_distinct": true,
+    "rows": [
+      {
+        "current": {
+          "entries": [
+            [
+              0,
+              0,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              1,
+              1,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            2,
+            2
+          ]
+        },
+        "diary": 0,
+        "full": {
+          "entries": [
+            [
+              0,
+              0,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              0,
+              3,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              3,
+              0,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              3,
+              3,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            4,
+            4
+          ]
+        },
+        "terminal_decoded_Z": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "current": {
+          "entries": [
+            [
+              0,
+              0,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              1,
+              1,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            2,
+            2
+          ]
+        },
+        "diary": 1,
+        "full": {
+          "entries": [
+            [
+              0,
+              0,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              0,
+              3,
+              [
+                "-1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              3,
+              0,
+              [
+                "-1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              3,
+              3,
+              [
+                "1/2",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "shape": [
+            4,
+            4
+          ]
+        },
+        "terminal_decoded_Z": [
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "sector_dimensions": [
+      1,
+      1
+    ],
+    "spec": {
+      "emission_order": [
+        1,
+        0
+      ],
+      "k": 0,
+      "m": 1,
+      "n": 2,
+      "schedule": [
+        {
+          "emitted": 1,
+          "gates": [
+            {
+              "name": "h",
+              "wires": [
+                0
+              ]
+            },
+            {
+              "name": "cx",
+              "wires": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "emitted": 0,
+          "gates": []
+        }
+      ]
+    },
+    "terminal_decoder": [
+      {
+        "name": "cx",
+        "wires": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "h",
+        "wires": [
+          0
+        ]
+      }
+    ]
+  },
+  "reached_image_control": {
+    "cartesian_product": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "is_cartesian_product": false,
+    "joint_image": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "missing_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "scope": {
+    "catalog": "sector-diagonal one-hot computational basis catalog",
+    "common_source_independent_schedule": true,
+    "current_access": "only emitted sector wires at sector cut",
+    "declared_area": "log fiber dimension only",
+    "entropy_units": "nats; exact rational linear combinations of prime logarithms",
+    "equivalence": "complete exact experimental laws; no single-sample density oracle",
+    "exterior_algebra": "actual full exterior algebra compressed to sector-constant logical diagonals",
+    "full_T1_all_models_exhausted": false,
+    "full_density_dimension_criterion": false,
+    "gravitational_closure": false,
+    "hawking_temperature": false,
+    "original_legal_preparations": true,
+    "physical_area_law": false,
+    "predictive_access": "fixed legal remaining schedule then actual terminal Z law",
+    "prior": "uniform catalog for unweighted fiber-volume/Shannon equality",
+    "reached_image": "actual constrained image; no automatic Cartesian-product identification",
+    "semiclassical_formed_layer": false
+  },
+  "version": 1
+}

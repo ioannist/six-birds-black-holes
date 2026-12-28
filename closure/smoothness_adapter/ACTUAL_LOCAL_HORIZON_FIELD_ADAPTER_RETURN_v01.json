@@ -1,0 +1,105 @@
+{
+  "schema": "six-birds-bh-local-mathematical-input-return-v01",
+  "id": "ACTUAL_LOCAL_HORIZON_FIELD_ADAPTER_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_FINITE_LOCAL_ANGULAR_CAP_BULK_FIELD_SCALING_FAMILY",
+  "accepted_utc": "2026-11-16T17:57:26.483637+00:00",
+  "statement": "In the SAME accepted centered quasifree Hadamard W_G on its prescribed protected outer trapping-horizon patch, every tolerance admits finite smooth compact bulk tests in one fixed smooth angular cap. Exterior/interior supports are exactly spacelike separated, local normalization earns exact canonical oscillator pairs, and their Gaussian density approaches the original corrected AFFINE-current comparison in trace norm. Sufficiently small finite choices have squared TMS fidelity >399/400 and unconditional completed n<2/Bell YES probability >1199/1620 >7/10.",
+  "input_scope": {
+    "static_smoothness": {
+      "path": "closure/smoothness_adapter/ACTUAL_STATIC_SMOOTH_BOOTSTRAP_RETURN_v01.json",
+      "sha256": "73f8bb880803a16315dbcd8886191b4928b4aba57ec750c712ea65f88c26f949"
+    },
+    "actual_test_state": {
+      "path": "closure/smoothness_adapter/ACTUAL_POSITIVE_CONE_TEST_SOURCE_RETURN_v01.json",
+      "sha256": "995382e994f16271455021eca6814301865e3a3a0a0c3e13271be3f92bb69a31"
+    },
+    "state": "Same W_G and original field order, P convention, incoming preparation and fixed prescription; no state reset, transpose or replacement vacuum.",
+    "actual_geometry": {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/ActualOuterHorizonGeometry_WORKING.md",
+      "sha256": "3ef0728a89b30c4547f364479e9906321a92d59915733950b4c822b1193ac4d7"
+    },
+    "parameter_scope": "One fixed normalized smooth angular cap. First choose a simultaneous smooth canonical approximation of the original finite H1 profiles, then a base dilation fitting the chart, then finite mu, then finite lambda for that mu. Parameters are qualitative and chosen before input.",
+    "reference_scope": "Completed bounded marginal effect; product-resource CPTP comparison uniform over input/reference only for a genuinely independent product resource. No comparison of arbitrary correlated joint histories."
+  },
+  "independent_laws": [
+    "KPV arXiv2102.11547 Theorem4.1 and complete proof, with physical i0 translation and replacement of its overbroad measurable-rho lemma only at the two actual product-geometric uses.",
+    "Support-preserving H1 profile density, exact microcausality and continuous block-local canonical normalization.",
+    "Finite canonical Gaussian normality and covariance-to-trace-norm continuity using uniform number expectation and a finite Fock cutoff.",
+    "Unchanged accepted inverse-squeezed number and unconditional completed-effect inequalities at their affine-comparison applicability."
+  ],
+  "new_applicability": [
+    "Actual simple future outer horizon, correct future affine U, causal convexity and exact double-null world-function factorization.",
+    "Angle-independent polar logarithmic bound and exact two-null factorization replace the false unrestricted source lemma; full complex phase gives physical -i0 and original CCR.",
+    "Ordered mixed side mollifiers give exactly commuting finite bulk modes in a fixed local angular cap; no global Darboux support mixing.",
+    "Finite covariance, local CCR and selected-number tail control pay the actual bounded effect, including every failure record."
+  ],
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/actual_horizon_field_adapter_20261116/DERIVATION.md",
+    "sha256": "ee2283926f95a64033cd5ee772f08f168c56fab3e551e7be1878307f1f5c0a50"
+  },
+  "result": {
+    "path": "review/work/P9_SMOOTHNESS/actual_horizon_field_adapter_20261116/RESULT.md",
+    "sha256": "2ef3d2fe19d43cda1680ba4b567416abf0cfb010b81f32de6c05a3763f339a1c"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/actual_horizon_field_adapter_20261116/SELF_PASS.md",
+    "sha256": "af156f039188fbf6755eaf191f3630c7a6f119149d13d01bb875e8bdf55223e1"
+  },
+  "geometric_input": {
+    "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/ActualOuterHorizonGeometry_WORKING.md",
+    "sha256": "3ef0728a89b30c4547f364479e9906321a92d59915733950b4c822b1193ac4d7"
+  },
+  "source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/actual_horizon_field_adapter_20261116/SOURCE_PINS.json",
+    "sha256": "2563e519d00933cfad54d9f3677a4b18de3fb828a6083ff2fd35d073c8c0a8e9"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_LOCAL_HORIZON_FIELD_ADAPTER_REVIEW_20261116_v01.md",
+    "sha256": "92af52c2b128b713025654b715358fa862d004fe6685825ad3bf561c11193b37"
+  },
+  "controls": {
+    "script": {
+      "path": "review/work/P9_SMOOTHNESS/actual_horizon_field_adapter_20261116/check_mode_algebra.py",
+      "sha256": "958247a6c71b8a306e2feccd3bd14271e1dc2c9c48c83d7daa07804ac5ba462b"
+    },
+    "receipt": {
+      "path": "review/work/P9_SMOOTHNESS/actual_horizon_field_adapter_20261116/CONTROLS.json",
+      "sha256": "525ba411949325da689bff2c76ba5d9fde2759c984a3443c546af15c0a146b28"
+    },
+    "status": "PASS",
+    "arithmetic": "exact fractions",
+    "source_pins_checked_at_integration": 20,
+    "reviewed_proof_hashes_match": true,
+    "suites_rerun_at_integration": 0,
+    "scope": "Finite algebra/sign/normalization/threshold controls do not certify analytic scaling or physical resources."
+  },
+  "review_lifecycle": {
+    "owner": "/root/local_horizon_field_acceptance_20261116",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "status": "COMPLETE_ACCEPT_ROOT_READ_FULL_AND_INTEGRATED",
+    "scope": "ONE new local bulk-field applicability and finite readout question; accepted static, cone, radial and number/effect reviews carried unchanged.",
+    "unchanged_reviews_repeated": 0,
+    "controls_or_builds_repeated": 0,
+    "no_further_review_for_unchanged_result": true
+  },
+  "classification": "ACTUAL_LOCAL_FIELD_AND_BOUNDED_READOUT_COMPONENT_GAIN; ORIGINAL_INSTRUMENT_AND_FULL_PHYSICAL_RETURN_UNPAID",
+  "not_paid": [
+    "Numerical lambda/mu, old literal fixed R/M=1/1000 smear certificate or equality with old p-distorted incoming operators and histories.",
+    "Actual extraction, number filtering/Bell apparatus, native register/compiler and affordable source/controller resources.",
+    "ONE named original infalling instrument, unknown DF/Ref/exterior-record joint process, pre-Page event and actual clock identification.",
+    "Coupled formation/endpoint, full radiation match, complete 4D/transverse recognition and external physical C4."
+  ],
+  "next_original_target_return": "Embed this accepted finite local-field result into ONE named original outgoing/interior infalling instrument at its required pre-Page event, with actual algebra/channel, input/reference/exterior-record compatibility and charged error/resource return. Stop at a concrete unmatched map or budget if it does not apply; no cap/profile/scaling helper expansion.",
+  "literature_novelty": "UNVERIFIED",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_core_physical_children": 0,
+  "new_accepted_model_families": 0,
+  "new_accepted_local_field_inputs": 1,
+  "new_Lean_exports": 0,
+  "new_independent_acceptance_reviews": 1,
+  "new_Fable_calls": 0,
+  "full_goal_complete": false
+}

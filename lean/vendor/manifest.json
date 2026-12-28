@@ -1,0 +1,93 @@
+{
+  "files": [
+    {
+      "module": "SixBirdsQGGR.Entropy.Rectangular",
+      "sha256": "dcfe882421f9ab896fcde94d95932627b7b23998964a1771d549fb776adbbf94",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/Rectangular.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Entropy/Rectangular.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Entropy.Renyi",
+      "sha256": "4e2b7aa6868b3284878e45d1909c6219d6193bcbb63a1831093f380944c4da46",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/Renyi.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Entropy/Renyi.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Entropy.SupportedLog",
+      "sha256": "36b5a37b07e8eb834d168d92b59ab3b04289f2d293e344e6d31df5ddf33ea546",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/SupportedLog.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Entropy/SupportedLog.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Entropy.VonNeumann",
+      "sha256": "0c220cab0c26b46df85677399a4b0657ab59911db2c5128c3ae77387fde7f3e2",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/VonNeumann.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Entropy/VonNeumann.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.Frobenius",
+      "sha256": "1b4ea2c6327f614c01c640d3f583ab80e69644c961816bd457f4ff6099c40ca1",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Frobenius.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Frobenius.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.Negativity",
+      "sha256": "84a2013c8f9a1230fa0f285ad676575517706bab10d55f826e26a17a91c84af2",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Negativity.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Negativity.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.PartialTrace",
+      "sha256": "ef7ea074077509e6f9cc302ed4d889d85fea1109bacef72dec9937fea67d2212",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/PartialTrace.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/PartialTrace.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.PartialTraceTransport",
+      "sha256": "e71cf06a47a5336a08b44c09e7e0b2e51d6b32556179ace8b9ff822e8078e22c",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/PartialTraceTransport.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/PartialTraceTransport.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.Quantum",
+      "sha256": "8bb932fe8d2234c7b20337b99d45b8b2f47d388f86277bbf34c4f44acc50104f",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Quantum.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Quantum.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.States",
+      "sha256": "13e50e8b44c6ce08e1eb9e09c637adf4308fb1e56ae76c1fb4ad33f0a5f842df",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/States.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/States.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Tensors.CutReduction",
+      "sha256": "435dbb9aadfe2b18ec341e4371531f58bffe833af8558571e3a6571c6bf6f847",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Tensors/CutReduction.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Tensors/CutReduction.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Tensors.FiniteProduct",
+      "sha256": "391befcd5ad06d2ede1e6c53234fbd6b59544a1289213566535d5906f1794329",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Tensors/FiniteProduct.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Tensors/FiniteProduct.lean"
+    }
+  ],
+  "mathlib_revision": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "provenance_note": "Unmodified worktree copies from the QG-GR owner; module roots preserved. No root LICENSE file was present; no new license is asserted. No XiCore or tower module is imported by this selected quantum closure.",
+  "roots": [
+    "SixBirdsQGGR.Foundation.PartialTraceTransport",
+    "SixBirdsQGGR.Entropy.Renyi",
+    "SixBirdsQGGR.Foundation.Frobenius",
+    "SixBirdsQGGR.Tensors.CutReduction"
+  ],
+  "schema_version": 1,
+  "source_configuration_sha256": {
+    "lake-manifest.json": "173bf6e8c45e3c92d19e99ff4dad912afd5c50c3526fd365dc5c02f7f1e71355",
+    "lakefile.toml": "87294474a40ba17aa9227018aee12fce32d4a3f3c4f780db012204d5e52653f6",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+  },
+  "source_head": null,
+  "source_repository": "/home/repos/six-birds-qg-gr",
+  "toolchain": "leanprover/lean4:v4.28.0"
+}

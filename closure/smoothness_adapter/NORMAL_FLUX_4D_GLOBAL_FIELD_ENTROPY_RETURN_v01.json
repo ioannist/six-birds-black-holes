@@ -1,0 +1,100 @@
+{
+  "schema": "bh-actual4d-global-field-native-entropy-return-v1",
+  "id": "NORMAL_FLUX_ACTUAL_4D_GLOBAL_FIELD_NATIVE_ENTROPY_SEPARATION",
+  "accepted_utc": "2026-11-18T08:18:21.114632+00:00",
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_4D_GLOBAL_COMPLETE_FIELD_VERSUS_NATIVE_RAW_ENTROPY_COMPONENT",
+  "full_goal_complete": false,
+  "statement": "One fixed member of the independently accepted complete finite normal-flux4D source family, at its actual complete postcapture/sourceclock2 Cauchy cut before first DF handoff, has finite raw von Neumann entropy of the COMPLETE four-species GLOBAL Cauchy FIELD factor at least4bits, while the actual emitted native B/flagB prefix has entropy at most2bits. The whole-density operator bound includes all field correlations and is uniform over the original input/reference class. A separate complete-field half-trace comparison<=1/32 retains entropy>=log2(32/3)>3bits. No regional field trace or original full-duty completion is asserted.",
+  "accepted_parent": {
+    "path": "closure/smoothness_adapter/NORMAL_FLUX_COMPLETE_FINITE_PROGRAMME_COUPLED_RETURN_v01.json",
+    "sha256": "f261bb4fb299ba21b6ab78bd26d4e1716e357707dd5e93b0f4a0eb574c5eb6b5"
+  },
+  "accepted_same_cut_readout": {
+    "path": "closure/smoothness_adapter/NORMAL_FLUX_4D_FIELD_MEMORY_RECOVERY_RETURN_v01.json",
+    "sha256": "5ceedf1fff4c0a0fe58f65ddb018cc2fb034597c68188dbcd4cbc998d107d219"
+  },
+  "model_grade": "Engineered classical continuum/material, classical programmed phase-matched finite commuting-control field blocks, quantum internal currents and unconditional semiclassical mean. Written source-specific finite-cut result, no new quantum-gravity recognition or independent microscopic realization.",
+  "algebra_and_trace": {
+    "global_field": "Full Cauchy Weyl/Fock closure B(F(H)) of all4actual species in the fixed initial pure centered-ground/own affine-driver representation. No material or original Ref/E_F included. This is a global factor, not a proper local outgoing region.",
+    "trace": "Canonical semifinite trace normalized on rank-one projections, with Tr(rho_F)=1; never Tr(I)=1. Raw entropy -Tr(rho_F log2 rho_F), no counterterm/reference subtraction or spatial cutoff.",
+    "finite_entropy": "Actual finite commuting-control stage list leaves a finite COMPLEX span K of all actual/reference field labels; rho_F=rho_K tensor pure untouched vacuum. All angular content retained. Actual finite-code/Gaussian-row occupation bound E gives S_global<=d*g(E/d)<infinity.",
+    "native": "Actual normalized emitted B+flagB density, including every failure, has dimension4 and raw entropy<=2bits at the SAME sourceclock2 cut. No AB/TMS entropy continuity or successful-branch normalization."
+  },
+  "independent_law_and_application": {
+    "whole_density_law": "For any normal mode+arbitrary-rest state and additive REAL quadrature noise N>=1, heterodyne followed by displaced thermal preparation represents A_N tensor id_rest. Thermal maximum eigenvalue1/N and conditional rest density<=I imply full operator norm<=1/N. Further whole-field random Weyl conjugations preserve it.",
+    "actual_receiver": "Existing last D one-pass receiver, with actual bare fanout Z_a=X_a+g_a Q_l, commuting within each phase-matched block. Actual profiles/gains give CCR c>=1/2; finite squeeze tolerance gives lambda_min V_Q>=1/(8nu), so N>=1/(16nu)>=16 for nu<=1/256. No new noise/detector/source/input is installed.",
+    "reference_and_error": "Pointer-only phases/inverse fanout/decoder/fallback after the last field coupling are TP on material and leave the field marginal unchanged. Optional complete-field trace distance delta gives actual norm<=1/N+delta by rank-one effects, so S>=-log2(1/N+delta), without entropy continuity.",
+    "source_currency": "Rail-identical choices preserve exact all-input source compression. Actual gain/profile/squeeze/work budgets are finite, fixed before final M and unknown input. Tighter memory acquisition improves rather than opposes the field-noise lower bound.",
+    "calibration_scope": "Actual finite-label structured-control member. General noncommuting time-dependent quadrature misalignment is not asserted to preserve finite entropy; finite occupation proof is separate from trace-distance lower bound.",
+    "computation": "Given fixed member control/Gram/input data, global active density entries follow finite Gaussian-row/Weyl matrix coefficients. Occupation cutoff P_L with p<=E/(L+1) gives (1-p)S(rho_L)<=S<=that+h2(p)+p*d*g(E/(d*p)), whose width tends0. No unpinned numeric full entropy is claimed."
+  },
+  "bounds": {
+    "exact_actual_member": "4<=S_global<=d*g(E/d)<infinity; S_native<=2; entropy gap>=2bits.",
+    "separate_full_field_comparison": "delta<=1/32 and N>=16 yield norm<=3/32, S_global>=log2(32/3)>3 and native gap>=log2(8/3)>1bit."
+  },
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/normal_flux_global_field_entropy_20261118/GlobalTraceAndNativeReturn_WORKING.md",
+      "sha256": "265e9a1c8c742d54414ea5edc0c8e4af3bae98fe4003f84c1fc0b3bc9a88cbdf"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/normal_flux_global_field_entropy_20261118/SELF_PASS_WORKING.md",
+      "sha256": "602d3c19ddbdca0ad19fc806e0bab19d62353a72124b7c33896547604e713624"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/normal_flux_global_field_entropy_20261118/WHOLE_RESULT_SELF_PASS.md",
+      "sha256": "a0a1ad44b46d188aff6c345924aa704d648023f144d227ea7aa632ac7a2eadda"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/fresh_sol62_physical_unblock_20261118/whole_field_entropy_followup/DERIVATION.md",
+      "sha256": "12d9fdcfa3112b9f4e3fd8fa639a80c57930369d31f61698b5ee6c7a68920ec8"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/fresh_sol62_physical_unblock_20261118/whole_field_entropy_followup/RESULT.md",
+      "sha256": "322e0bc4545895d0bff2bf454068041c1551192523bc20f4132a4e1c2747a3b5"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/fresh_sol62_physical_unblock_20261118/whole_field_entropy_followup/SELF_PASS.md",
+      "sha256": "e6385b3f13848da05b864f4f01b7a2bed0e3075bac28c1bb89fa26646633c282"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/fresh_sol62_physical_unblock_20261118/whole_field_entropy_followup/SOURCE_PINS.json",
+      "sha256": "092642b355d0224a90e1bb7541680be9af2ab987e7ec4cd5b5ae17de755739c0"
+    }
+  ],
+  "independent_review": {
+    "path": "review/P9_NORMAL_FLUX_GLOBAL_FIELD_ENTROPY_REVIEW_20261118_v01.md",
+    "sha256": "1e42158bf89f95d23a0f87e23fee40cff4dd55b94a29f741c14ec78d997a0970"
+  },
+  "review_pins": {
+    "path": "review/P9_NORMAL_FLUX_GLOBAL_FIELD_ENTROPY_REVIEW_20261118_v01_SOURCE_PINS.json",
+    "sha256": "ee1651da7f6c1d28d2a5caa1ff3a848999f997276951d35b0c0f45828a63b86b"
+  },
+  "reviewer": {
+    "owner": "/root/normal_flux_finite_programme_acceptance_20261118",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "context": "Reused independent parent/readout reviewer for NEW actual entropy trace/spectrum/control/native applicability only. Accepted parent source/readout reviews were not repeated."
+  },
+  "root_acceptance": "Complete569word report read; all9actual input+1report pins match. Root read full author proof/result/distinct self-pass and matched9+3author pins, constructed separate trace/native and whole-result self-passes and checked exact rational thresholds. No mathematical repair during review, suite/build/paid tool/Fable or repeated accepted proof review.",
+  "counts": {
+    "new_accepted_mathematical_inputs": 1,
+    "new_actual_whole_field_entropy_children": 1,
+    "new_partial4D_children": 1,
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_full_model_families": 0,
+    "new_core_children": 0,
+    "new_Lean_exports": 0,
+    "new_independent_acceptances": 1,
+    "interpretation": "ONE actual entropy result tracked under physical4D and radiation categories. Partial4D9->10, whole-field children6->7; original85/core12/fullfamilies2/three open full physical duties unchanged."
+  },
+  "not_established": [
+    "Proper outgoing/exterior regional entropy or a canonical trace on a typeIII spatial algebra",
+    "Actual bare/inserted regional Page/island entropy-history matching",
+    "All-future quantum source/evaporation/global endpoint",
+    "Full physical/historical/quantum-gravity recognition and external C4",
+    "New general Gaussian entropy law or Lean mechanization/novelty claim"
+  ],
+  "next_return": "Freeze this ONE source-specific global algebra/raw entropy return and carry its review. No stronger entropy/noise/tail/current/receiver helper sequel. Actual regional radiation entropy and global quantum-source/endpoint/recognition duties retain their original scope."
+}

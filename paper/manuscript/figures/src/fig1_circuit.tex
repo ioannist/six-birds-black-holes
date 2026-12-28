@@ -1,0 +1,99 @@
+% Figure 1: the five-qubit circuit and its conditioned Rényi-2 Page paths.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usetikzlibrary{positioning,calc}
+\input{data/fig1_values.tex}
+\definecolor{cblue}{gray}{0.12}
+\definecolor{cverm}{gray}{0.30}
+\definecolor{cgrey}{gray}{0.6}
+\newcommand{\w}[1]{\mathsf{#1}}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[x=1.05cm,y=0.62cm,
+  gate/.style={draw,fill=white,minimum size=11pt,inner sep=0pt,font=\scriptsize},
+  ctrl/.style={circle,fill,inner sep=1.3pt},
+  targ/.style={circle,draw,inner sep=0pt,minimum size=7pt,path picture={
+    \draw (path picture bounding box.north)--(path picture bounding box.south)
+          (path picture bounding box.west)--(path picture bounding box.east);}},
+  tagF/.style={circle,fill=black,text=white,inner sep=0.6pt,minimum size=10.5pt,font=\scriptsize\bfseries},
+  tagO/.style={circle,draw,thick,fill=white,inner sep=0.6pt,minimum size=10.5pt,font=\scriptsize\bfseries}]
+% wire rows: C=4, L=3, D=2, B=1, A=0; cut positions
+\def\cutzero{0.35}\def\cutone{2.75}\def\cuttwo{4.25}\def\cutthree{5.0}\def\cutfour{6.65}\def\cutfive{7.4}
+% the hole: each wire is grey until it is emitted
+\foreach \y/\xe in {4/\cutone,3/\cuttwo,2/\cutthree,1/\cutfour,0/\cutfive}
+  \fill[cgrey!22] (\cutzero,\y-0.36) rectangle (\xe,\y+0.36);
+% wires
+\foreach \y/\n/\r in {4/C/,3/L/formation,2/D/diary,1/B/,0/A/formation}{
+  \draw (\cutzero-0.15,\y)--(\cutfive+0.55,\y);
+  \node[anchor=east] at (\cutzero-0.18,\y) {$\w{\n}$};
+  \node[anchor=east,text=black!75,font=\scriptsize] at (\cutzero-0.48,\y) {\r};
+}
+% cuts
+\foreach \x/\t in {\cutzero/0,\cutone/1,\cuttwo/2,\cutthree/3,\cutfour/4,\cutfive/5}{
+  \draw[densely dashed,black!60] (\x,-0.6)--(\x,4.55);
+  \node[below] at (\x,-0.6) {$\t$};
+}
+\node[anchor=north east,font=\scriptsize] at (\cutzero-0.18,-0.65) {cut};
+% gates before cut 1
+\node[gate] at (0.8,4) {$H$}; \node[gate] at (1.75,3) {$H$}; \node[gate] at (2.4,2) {$H$};
+\draw (1.4,4)--(1.4,1); \node[ctrl] at (1.4,4) {}; \node[targ,fill=white] at (1.4,1) {};
+\draw (2.1,3)--(2.1,0); \node[ctrl] at (2.1,3) {}; \node[targ,fill=white] at (2.1,0) {};
+% between cuts 1 and 2
+\draw (3.15,1)--(3.15,3); \node[ctrl] at (3.15,1) {}; \node[targ,fill=white] at (3.15,3) {};
+\node[gate] at (3.8,1) {$H$};
+% between cuts 3 and 4
+\node[gate] at (5.5,0) {$H$}; \node[gate] at (6.15,0) {$S$};
+% emission arrows
+\foreach \y/\x in {4/\cutone,3/\cuttwo,2/\cutthree,1/\cutfour,0/\cutfive}
+  \draw[-latex,black!65] (\x+0.05,\y+0.22)--(\x+0.32,\y+0.42);
+% region labels
+\node[font=\scriptsize,text=black!75] at (1.55,4.85) {hole (grey)};
+\node[font=\scriptsize,text=black!75,anchor=east] at (\cutfive+0.55,4.85) {radiation};
+% readout tags: cut-specific badges at y=5.55; global tag 2 spans cuts 0-5 cleanly above at y=6.35
+\node[tagO] at (\cutone-0.48,5.55) {3}; \node[tagO] at (\cutone+0.0,5.55) {4}; \node[tagO] at (\cutone+0.48,5.55) {5};
+\draw[densely dotted,thick] (\cutone+0.18,4)--(\cutone+0.18,1);
+\draw[black!65,thin] (\cutzero,6.12)--(\cutfive,6.12);
+\draw[black!65,thin] (\cutzero,5.96)--(\cutzero,6.12); \draw[black!65,thin] (\cutfive,5.96)--(\cutfive,6.12);
+\node[tagF] at (3.88,6.50) {2};
+\node[font=\scriptsize,text=black!75,anchor=west] at (4.18,6.50) {cuts 0--5};
+\node[tagO] at (\cutfour-0.24,5.55) {5}; \node[tagO] at (\cutfour+0.24,5.55) {6};
+\draw[black!55] (\cutfour-0.24,5.20)--(\cutfour-0.24,1.38);
+\node[font=\bfseries] at (-1.3,6.50) {(a)};
+% key, under both panels (balanced two-column layout)
+\node[anchor=north west,font=\scriptsize,inner sep=0pt] at (-1.45,-1.35) {%
+\begin{tabular}{@{}c@{\hspace{4pt}}p{7.65cm}@{\hspace{10pt}}c@{\hspace{4pt}}p{7.65cm}@{}}
+\tikz\node[tagF]{1}; & Page and finite island laws at every cut, on $P_1$ and $P_2$ (panel~b). &
+\tikz\node[tagO]{4}; & Hair: at cut 1, with formation $01$, two orders of hole operations leave the radiation unchanged and end in different decoded records.\\[3pt]
+\tikz\node[tagF]{2}; & Recovery budgets (cuts 0--5): least hole-wire counts for descriptive and classical tasks on $P_1$ and coherent decoding on $P_4$; radiation-only coherent decoding begins at cut 3 with depth one layer at cuts 3--5. &
+\tikz\node[tagO]{5}; & Firewall: $\w C,\w B$ Bell pair at cut 1 on all four families (dotted). Just before $\w B$ leaves at cut 4, fixing both outcome blocks of the $\w A\w B$ Bell test caps the summed Bell overlap of $\w B$ with $\w C_{\rm dec}$ at $5/8$ (attained on $P_4$).\\[3pt]
+\tikz\node[tagO]{3}; & Entropy: the eight $P_1$ inputs share one cut-1 radiation state (3 bits on the uniform catalogue). At cut 5, undoing the schedule recovers each input and returns a Gibbs prior at mean cost $0<b<3/4$. &
+\tikz\node[tagO]{6}; & Lifetime: from cut 4 on, $\w B$ and $\w A$ never share the hole. At cut 1, with formation $00$, every nonzero vector of a declared rank-two span has $1/4$ of its squared norm in each of four cells; both capacities are $1/2<1$.\\[4pt]
+\multicolumn{4}{@{}p{16.5cm}@{}}{Filled tags: readouts of the kinds proved in general. Open tags: restricted readouts. Preparations: $P_1$ conditioned classical; $P_2$ conditioned quantum, diary Bell-paired with a reference; $P_3$ classical with formation register purified; $P_4$ fully purified.}
+\end{tabular}};
+% panel (b)
+\begin{scope}[shift={(9.75cm,0.0cm)}]
+\begin{axis}[width=5.6cm,height=4.55cm,xmin=-0.3,xmax=5.3,ymin=-0.3,ymax=3.6,
+  xtick={0,...,5},ytick={0,...,3},xlabel={cut $t$},ylabel={$S_2$ (bits)},
+  tick label style={font=\scriptsize},label style={font=\scriptsize},
+  legend style={font=\scriptsize,draw=none,fill=none,at={(0.5,1.03)},anchor=south,legend columns=1},
+  legend cell align=left,clip=false]
+\addplot[cgrey!70,thin,forget plot,domain=0:5,samples=6] {min(x,5-x)};
+\addplot[cgrey!70,thin,densely dashed,forget plot,domain=0:5,samples=6] {min(x,6-x)};
+\addplot[cblue,thick,mark=*,mark size=1.6pt] coordinates {\FigOneClassical};
+\addlegendentry{classical, $m_{\rm eff}=0$}
+\addplot[cverm,thick,densely dashed,mark=square*,mark size=1.6pt] coordinates {\FigOneQuantum};
+\addlegendentry{quantum, $m_{\rm eff}=1$}
+\draw[-latex,thin] (axis cs:2.0,0.75)--(axis cs:2.0,1.8);
+\node[font=\scriptsize,align=center,anchor=north] at (axis cs:2.0,0.75) {same-cut\\obstruction};
+\end{axis}
+\node[font=\bfseries] at (-0.95,6.50) {(b)};
+\node[tagF] at (3.65,6.50) {1};
+\end{scope}
+\end{tikzpicture}
+\end{document}

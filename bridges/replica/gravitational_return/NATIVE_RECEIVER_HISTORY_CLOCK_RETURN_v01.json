@@ -1,0 +1,38 @@
+{
+  "actual_return": {
+    "fixed_k_body_history": "halfdiamond<=min(1,(2k+3)p tau/128)",
+    "fixed_k_records_only": "halfdiamond<=min(1,(2k+2)p tau/128)",
+    "joint_laws": "Common finite readout has TV<=appropriate delta_k.",
+    "single_future_body": "sup_s>=0 halfdiamond(body_receiver,T+D+s,body_baseline,T+D+s)<=2q L_T+2epsilon_P<=3p tau/128",
+    "supported_rows": "Baseline P(X=x)>=w>delta gives received row exists and TV conditional<=min(1,2delta/w)."
+  },
+  "consumers": [
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "equal_clock": "t=T+D+s; baseline has no receiver and SAME physical time. Independently paid D h0<=epsilon_P.",
+  "history_class": "Fixed identical supplied body/history unitary dilations at arbitrary later clocks; adaptive ONLY to own earlier history records. Receiver Q/flag not read by later body process.",
+  "independent_review": "review/P6_REPLICA_CANONICAL_FUTURE_BODY_HISTORY_REVIEW_v01.md",
+  "new_original_row_credit": 0,
+  "next_construction": "Actual spatial/exterior field support and original source/history/clock/bin matching; preserve every original duty.",
+  "not_proved": [
+    "Success-conditioned body privacy or receiver-record-fed body process nondisturbance.",
+    "Uniform arbitrary unbounded-history process estimate.",
+    "Original finite evaporation/Hawking/island source/catalogue/prior/bin/clock law matching; comparison is WITH-vs-WITHOUT receiver in SAME native dynamics.",
+    "Full body evaporation, geometrical/local/material/autonomous detector or physical proper-clock matching."
+  ],
+  "original_atom": "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_source_sha256": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "proof": "review/work/P6_REPLICA/CanonicalJTNativeReceiverFutureBodyReturn.md",
+  "proof_sha256": "9675a79478aa3e1e134c838e068205cf963ed4cd3df2e26fc262ce41b912de6c",
+  "proved_component": "Approximate one-way receiving: actual selected native pulse programme has quantitative unconditional full-body/Ref, finite-history, joint-law and supported conditional-row returns at the SAME physical clocks.",
+  "quantifiers": "All original logical/Ref inputs, all failures retained, all later single observation times; each fixed finite k with explicit k price.",
+  "recorded_utc": "2026-11-06T02:25:54.202499+00:00",
+  "return_evidence": "review/execution/P6_REPLICA_CANONICAL_FUTURE_BODY_HISTORY_RETURN_v01.json",
+  "schema": "bh-native-receiver-history-clock-return-v1",
+  "source": "SAME original HH/Cuntz source, polars, full body/left/Ref, q_mu and previously selected finite capture programme. No source, packet, time or work rebudgeting."
+}

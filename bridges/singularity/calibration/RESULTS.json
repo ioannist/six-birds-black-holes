@@ -1,0 +1,63 @@
+{
+  "schema": "bh-spacetime-calibration-results-v1",
+  "milestone": "P7.CALIBRATION",
+  "criterion": "Spacetime/congruence, affine normalization, discretization and rounds-to-affine relation independently specified.",
+  "scientific_status": "Constructed local coordinate metric/geodesic and independent geometric-acquisition/H9 calibration on the declared stationary sampler. Standard Schwarzschild geometry is an inherited physical recognition input; the new contribution is its checked metric/connection/source/lens/clock return, not a new GR solution.",
+  "domain": "Schwarzschild ingoing EF regular patch r>0,sin(theta)!=0, G=c=1, positive mass with initial0<r0<2M, positive kappa/delta and fixed advanced/angular labels. Generic coordinate identities state their precise nonzero/regular hypotheses. Finite symbolic/rational sampler specialization is explicit; no arbitrary-real finite-bit storage claim.",
+  "claims": [
+    {
+      "id": "actual_lorentz_metric_connection",
+      "roots": ["SixBirdsBH.Singularity.Calibration.metric_component_contDiffAt", "SixBirdsBH.Singularity.Calibration.metricPartial_hasDerivAt", "SixBirdsBH.Singularity.Calibration.metric_mulVec_injective", "SixBirdsBH.Singularity.Calibration.metric_has_lorentz_frame", "SixBirdsBH.Singularity.Calibration.christoffel_torsion_free", "SixBirdsBH.Singularity.Calibration.christoffel_metric_compatible"],
+      "return": "Actual smooth metric coefficients, two-sided inverse and invertible frame with frame.transpose*metric*frame=diag(-1,1,1,1) establish the nondegenerate local Lorentz metric, including regular horizon points. The connection is computed from ACTUAL coordinate derivatives; existence of those derivatives, torsion-freeness and metric compatibility are proved. These are local coordinate Levi-Civita certificates, not a new global manifold or Einstein-equation formalization."
+    },
+    {
+      "id": "actual_normalized_affine_congruence",
+      "roots": ["SixBirdsBH.Singularity.Calibration.christoffel_radial_radial", "SixBirdsBH.Singularity.Calibration.point_hasDerivAt", "SixBirdsBH.Singularity.Calibration.point_second_hasDerivAt", "SixBirdsBH.Singularity.Calibration.point_geodesic_equation", "SixBirdsBH.Singularity.Calibration.inward_null", "SixBirdsBH.Singularity.Calibration.inward_killing_normalization", "SixBirdsBH.Singularity.Calibration.radial_curve_radius_unique"],
+      "return": "The derivative-defined radial-radial connection coefficients vanish. Actual first and second curve derivatives give the affine geodesic equation for k=-kappa*d_r, nullness and -g(d_v,k)=kappa. The stationary field's asymptotic time convention is inherited from the classical source. Conversely, a differentiable radial curve on a connected open parameter domain with initial radius and the fixed Killing normalization has r(t)=r0-kappa*t. The endpoint is derived from this law, not supplied as a desired lifetime."
+    },
+    {
+      "id": "regular_trapped_clock_and_chart_return",
+      "roots": ["SixBirdsBH.Singularity.Calibration.point_regular_before", "SixBirdsBH.Singularity.Calibration.point_trapped_before", "SixBirdsBH.Singularity.Calibration.point_not_regular_at_or_after", "SixBirdsBH.Singularity.Calibration.point_at_mesh", "SixBirdsBH.Singularity.Calibration.point_mesh_advance", "SixBirdsBH.Singularity.Calibration.static_to_ef_pairing"],
+      "return": "Every t>=0 before r0/kappa lies on the regular trapped congruence; r=0 and later total coordinate expressions are outside the patch. A spatial delta advance is exactly affine duration delta/kappa, with full point equality at j*delta/kappa. The full static Q=0 RN bilinear form transforms to the chosen EF form where lapse!=0; EF metric regularity does not require that static-chart hypothesis."
+    },
+    {
+      "id": "independent_geometric_source_and_rule_square",
+      "roots": ["SixBirdsBH.Singularity.Calibration.Sampling.legal_iff_lt_count", "SixBirdsBH.Singularity.Calibration.Sampling.sample_payload_at_affine", "SixBirdsBH.Singularity.Calibration.Sampling.mem_remainingSupport", "SixBirdsBH.Singularity.Calibration.Sampling.acquisition_rules_eq", "SixBirdsBH.Singularity.Calibration.Sampling.source_fires_eq_enabled", "SixBirdsBH.Singularity.Calibration.Sampling.encode_source_step", "SixBirdsBH.Singularity.Calibration.Sampling.encode_source_trace"],
+      "return": "Independent positive-radius spatial crossings define acquisitions containing actual point, metric, tangent and frame. Remaining spatial support cardinality and source receipt encode the actual area/screen state. Source enablement equals the original rule enablement; source step and entire initial trajectory commute with the unchanged H9 decrement/reset system. N=ceil(r0/delta) is spatial and contains no affine endpoint/H9 output input."
+    },
+    {
+      "id": "full_current_geometric_lens_and_finite_instances",
+      "roots": ["SixBirdsBH.Singularity.Calibration.Sampling.actual_state_lens_eq_source", "SixBirdsBH.Singularity.Calibration.Sampling.actual_lens_at_round", "SixBirdsBH.Singularity.Calibration.Sampling.geometric_target_iff_current_sample", "SixBirdsBH.Singularity.Calibration.Sampling.endpoint_receipt_without_point", "SixBirdsBH.Singularity.Calibration.Sampling.actual_lens_absorbing_absence", "SixBirdsBH.Singularity.Calibration.Sampling.rational_sampler_current_lens"],
+      "return": "At EVERY round the actual H9 state lens equals the independent geometric source lens, and whole-target presence iff a full current sample exists. A screen receipt survives at N while neither source nor state emits a current point; absence remains permanent. The finite-description specialization uses six rational inputs and fixed angle pi/2. Fixed experiment labels are retained; this does not price physical exact-real measurement or cover all observer protocols."
+    }
+  ],
+  "mechanization": {
+    "new_proof_leaves": 3,
+    "new_shared_definition_modules": 1,
+    "new_public_theorems": 65,
+    "new_ordered_roots": 102,
+    "carried_prototype_curated_roots": 27,
+    "owned_audit_roots": 129,
+    "owned_import": "SixBirdsBH.Singularity.OperationalCalibration",
+    "owned_audit": "SixBirdsBH.Singularity.OperationalCalibrationAudit",
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "prototype_promotion": "Four accepted mathematical sources are byte-identical proper local imports, with an explicit RadialPrototype Lake library. Necessary proper-import checks grant zero new theorem credit and do not repeat their accepted mathematical review.",
+    "boundary": "New coordinate metric/connection/geodesic and actual source/lens/clock identities are kernel checked. Standard classical geometry/coordinate interpretation is a recognized mathematical/physical input; no new global Einstein/manifold/inextendibility proof. Exact rational/jet/JSON/Python interpretation and the angle-jet interpretation are not newly kernel formalized."
+  },
+  "exact_model": {
+    "certificate": "certificates/spacetime_calibration_v1.json",
+    "receipt": "review/execution/P7_CALIBRATION_v01/CALIBRATION_TOY_a1.json",
+    "code": ["src/six_birds_bh/spacetime_calibration.py", "scripts/check_spacetime_calibration.py"],
+    "checks": {"experiments": 3, "full_metric_points": 13, "connection_entries": 832, "metric_compatibility_identities": 832, "actual_source_states": 16, "actual_transitions": 13, "encoding_squares": 32, "live_affine_payloads": 10, "controls": 8, "corruptions_rejected": 16},
+    "scope": "Exact local geometric tensors and source/H9 trajectory/encoding/current-lens checks, including regular horizon, partial-cell and N=1 cases. Dummy cursor advancement after the no-point marker is bookkeeping, not a spacetime continuation. Finite angles and experiment metadata are explicit. No old96-case toy or accepted source review is rerun."
+  },
+  "proof_notes": ["review/work/P7_CALIBRATION/Metric.md", "review/work/P7_CALIBRATION/Geodesic.md", "review/work/P7_CALIBRATION/Operational.md", "review/work/P7_CALIBRATION/ExactSourceControls.md"],
+  "retained_original_obligations": [
+    {"consumer": "P7.EXIT_LIMIT", "status": "unproved_original_consuming_gate", "obligation": "Apply the accepted actual optional-last-round rate/limit to the newly identified metric/source/lens/clock; this record does not separately accept that original milestone."},
+    {"consumer": "P7.CURVATURE", "status": "unproved", "obligation": "Actual capacity-limit/localization/curvature/F36 typed payloads and required bounds; a calibrated coordinate clock does not supply them."},
+    {"consumer": "P9.TRANSLATION/P9.RESIDUE", "status": "unproved", "obligation": "Identify the declared sampler with the physical black-hole observer/operation/resource class and original full geometric lens where claimed; no all-J_D/quantum self-carriage, measurement tariff, arbitrary dynamical/evaporating or global physical source return follows from the sampler construction."},
+    {"consumer": "scope_boundary", "status": "not_claimed", "obligation": "No new Einstein equation solution, global spacetime atlas/gluing, curvature/geodesic-inextendibility or regular-caustic theorem; r=0 is the excluded boundary/focusing-bound interpretation of the declared known geometry."}
+  ],
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false
+}

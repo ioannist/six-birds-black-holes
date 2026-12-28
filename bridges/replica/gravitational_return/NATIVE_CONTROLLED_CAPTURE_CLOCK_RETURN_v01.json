@@ -1,0 +1,55 @@
+{
+  "actual_dynamics": "H alone through selected T; H minus declared field/ancilla forces during finite pulses; SAME original H alone after capture. Eta is never released. Receiver forces perform explicitly charged external work.",
+  "actual_return": {
+    "absolute_work": "sum actual <|control Hamiltonian jump|> <=finite recursively computed W_budget, including vacuum fluctuations and all failures",
+    "all_input_success_probability": "p(1-u)<=p_actual<=p(1+u)",
+    "conditional_field_energy": "<HB>_success(t)<=2E_final/[p(1-u)] for t>=t_capture",
+    "conditional_unknown_qubit_and_Ref": "half_trace_error<=u/(1-u)<tau",
+    "success_map": "||S_actual-p Id||diamond<=p u,u<7tau/64",
+    "time": "finite t_capture chosen AFTER packets; captured Q/flag/Ref marginal exactly fixed for ALL later native times"
+  },
+  "constructed_component": "Finite-time field/ancilla quantum receiving programme with an actual kept-on native interaction and a finite absolute-quench work bound; isolated recorded output persists afterward.",
+  "consumers": [
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "declared_limits": [
+    "Finite-program existence, not a furnished numerical native JT packet/gate list or efficient native compiler.",
+    "Positive possibly tiny success yield; no uniform yield or unconditional reliable recovery.",
+    "Externally timed mean-work controller class; no autonomous work reservoir, local material detector, proper-clock calibration or entropy-reset cost supplied.",
+    "No real-world-experiment gate added."
+  ],
+  "earlier_static_boundaries": "Passive exact terminal/approximate fixedinterval recovery barriers remain unchanged; this is approximate HERALDED ACTIVE capture into an added isolated memory.",
+  "independent_reviews": [
+    "review/P6_REPLICA_CANONICAL_FINITE_RECEIVER_CIRCUIT_REVIEW_v01.md",
+    "review/P6_REPLICA_CANONICAL_FINITE_CAPTURE_WORK_REVIEW_v01.md"
+  ],
+  "new_original_row_credit": 0,
+  "next_construction": "Actual matching original finite evaporation source/history/catalogue/clock/bin maps and supported-law comparison, retaining the physical evaporation and source-selection duties.",
+  "original_atom": "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_source_sha256": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "proof": "review/work/P6_REPLICA/CanonicalJTNativeFiniteCaptureWorkReturn.md",
+  "proof_sha256": "02a97a5d116aa1948c5570c23f2692cf4259fc3509124ce63d43151d1f55f3ba",
+  "recorded_utc": "2026-11-06T01:57:27.036056+00:00",
+  "remaining_original_payload": [
+    "Matching actual original finite evaporation histories/catalogues/entropy bins/clock/radiation maps to the selected gravitational source.",
+    "Actual body evaporation/terminal recognition or its proved scoped failure, rather than received-qubit storage alone.",
+    "Continuum gravitational saddle/island and selected-source matching at their retained consuming clauses."
+  ],
+  "return_evidence": "review/execution/P6_REPLICA_CANONICAL_FINITE_CAPTURE_WORK_RETURN_v01.json",
+  "same_native_source": "Original HH/Cuntz source and fixed polars, full body/left/arbitrary Ref, original full Ohmic H at prescribed nonzero q_mu.",
+  "schema": "bh-native-controlled-capture-clock-return-v1",
+  "selection_order": [
+    "Accepted actual outgoing bounded rows and their bills fix p>0 at tau_id=tau/4.",
+    "Strong source compilation at epsilon_circ=p tau/128 fixes a finite controlled-Weyl circuit.",
+    "Freeze circuit packets/amplitudes/branch maxima/ancillas/C_N.",
+    "Choose T=max(1,[256q C_N/((N-1)p tau)]^(1/(N-1))),N>=2.",
+    "Use original actual source graphs and finite prefix packet constants to choose delta_j=epsilon_P/[m(E_ref+L_j)] with epsilon_P=p tau/128.",
+    "Actual t_capture=T+sum delta_j; controls off afterward, detector memory and successflag retained."
+  ],
+  "status": "proved_actual_controlled_receiving_component_original_atom_unproved"
+}

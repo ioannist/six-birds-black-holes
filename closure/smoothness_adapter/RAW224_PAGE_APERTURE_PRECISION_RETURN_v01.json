@@ -1,0 +1,107 @@
+{
+  "schema": "bh-raw224-page-aperture-actual-precision-return-v1",
+  "id": "RAW224_PAGE_APERTURE_ACTUAL_PRECISION",
+  "status": "ACCEPTED_AT_EXISTING_FINITE_RAW_APERTURE_CRITERION",
+  "accepted_utc": "2026-11-13T03:47:06.178779+00:00",
+  "original_required_child": "PhysicalPagePrefixReturn4(17)/(17a), ActualPageMarginReturn5-6: actual retuned raw224 capture/export/storage errors for the original unfiltered finite Page aperture.",
+  "parent_obligation": "SMOOTH_WHOLE_FIELD_RADIATION_MATCH",
+  "accepted_statement": "Actual normalized full-reference raw Page-aperture prefix/history return has direct error<2^-108<epsilon_Page2^-104, for originalm1/f1 and arbitraryDF/Ref/ORIGINAL_E_F, fixed occupation digits with true overflow/flags and physical release ownership.",
+  "source_setting": "Raw acquisition: earlier AB extraction/filter/fine waveforms OFF, physical inactive apparatus/species/warm states/quiet loads retained, original DF encoders/reset word/references and incoming source law unchanged. Actual ideal X0,V0 computed for this word. Earlier-B-SWAP setting is separately distinguished by raw nonvacuum probability gap>11/180 minus earlier implementation errors.",
+  "geometry_grade": "Prescribed regular onto1+1 source/collector worldtubes and regulated finite material/source model; actual collector clock r_O retained. No actual coupled Einstein/dilaton endpoint, whole continuum or4D claim.",
+  "parameters": {
+    "raw_bits_per_AB_oscillator": 224,
+    "source_diary_m": 1,
+    "formation_f": 1,
+    "source_outputs": 452,
+    "literal_total_length": 468,
+    "cap": 1,
+    "native_gate_bound": 8,
+    "native_measurement_bound": 2,
+    "global_read_multiplicity": 906,
+    "d_cap": "2^-188",
+    "profile_error": "<2^-128",
+    "zeta": "2^-124",
+    "actual_port_storage_error": "<2^-108",
+    "Page_target": "2^-104",
+    "preparation_and_resource_order": "Dimensionless finite profiles/compiled words, m,a, local gaps, guard before covarianceN, source/host/preparation/pump/clock/holding calibration then final physicalM. All new species/work/waste retained."
+  },
+  "acceptance_repair": "Full total-Hamiltonian release uses boundary/defect-bond off, common positive onsite C*N_total+H_edge, input-independent number phase correction and restored defects BEFORE release. Exact full-CAR operations are distinct from approximate host leakage constants. Paid finite H_slot covers native/read/routing and whole holding horizon.",
+  "optional_host_scope": "Finite Gaussian background/preparer13-14 is a comparison only. Direct bound12 supplies this child without a literal original whole-host identity.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/page_actual_precision_20261113/Raw224ActualPrecisionReturn_v02.md",
+    "sha256": "7dcdc778fd22f94e2ea1ed2eb163a3a19aba9c014e3035812fb995555f435a76"
+  },
+  "preserved_v01": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/page_actual_precision_20261113/Raw224ActualPrecisionReturn_v01.md",
+    "sha256": "e7cf1f716023b2f03169429432012e89286990e4fb44e1333d825df6834e92a9"
+  },
+  "new_scalar_controls": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/page_actual_precision_20261113/RAW224_PRECISION_EXACT_CHECK_v01.json",
+    "sha256": "c55cbe8fc568e957dcfcc0e35a32e16c072dd5c8f85f4076cbe03d90cfbb7238"
+  },
+  "bounded_release_controls": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/page_actual_precision_20261113/RAW224_RELEASE_REPAIR_CHECK_v01.json",
+    "sha256": "8548eafc6d05c1546dd9c8bc4260e0c914d4b6cb239a4b27116dd8f9771620ac"
+  },
+  "independent_review_transaction": [
+    {
+      "path": "review/P9_RAW224_PAGE_PRECISION_ACCEPTANCE_20261113_v01.md",
+      "sha256": "4d56dc9ec1025b5889b47bfef9eacc85710c460051696c0ea5e6b6ca0dadd06a"
+    },
+    {
+      "path": "review/P9_RAW224_PAGE_PRECISION_ACCEPTANCE_20261113_v02.md",
+      "sha256": "74fe37d18d75469978d07a6f33a7e3edeb0b4fd1ec56c8b4933eda868d44dafa"
+    }
+  ],
+  "review_reuse": "ONE fresh Sol/high acceptance transaction; sole hinge repaired then only changed paragraphs checked; all unchanged accepted generic hardware/export/source reviews reused.",
+  "source_inputs": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/PhysicalPagePrefixReturn.md",
+      "sha256": "f0bffaf173a8e2496c322cb61629fb2f71ba2aed476723734aafd63f988fc14a"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/ActualPageMarginReturn.md",
+      "sha256": "40033809034df45249dfeac86685deb022f51de9c305e64e54410033f0968407"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/NativeOccupationExportReturn.md",
+      "sha256": "dadc356dbbf03eed57ab1fffb1d3cb5b7bf1a9e90e9e73ac50405d7758c9dccf"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_actual_source_quantum_20261111/FullOriginalContextSourceErrorReturn_20261111_v01.md",
+      "sha256": "2ba8dba830ed638edf6d6bfc9583c56f7bbae175c88d62b2bb303a4b27d55034"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_full_network_source_20261111/FullNetworkCommonSourceReturn_20261111_v01.md",
+      "sha256": "f19e35146da795f46ac4a538c15d6a66006829e1cdf54d6c1daf499b130cb6fc"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_combined_propagation_20261111/LocalQuadratureDistributionAndCombinedPropagation_20261111_v01.md",
+      "sha256": "1eff989c29d684c2beab6bddd8ea8272587e43dafc4fbd3a068be5323ae716a7"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_finite_preparation_20261111/FinitePreparationReservoirAssembly_20261111_v01.md",
+      "sha256": "84b444d49e715055a3ab6c41fc00dcabf8e8022f82f80ba273024950280508c3"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_record_transport_20261111/MaterialRecordTransportReturn_20261111_v01.md",
+      "sha256": "6ac58a7e30133c3d2820ed13d735dd04757b6782a1eab79563c0e540c14b4097"
+    }
+  ],
+  "evidence_grade": "Written analytic/constructive microscopic model proof with exact finite control algebra and scalar inequalities. No new Lean proof, numerical prototype or coupled-global simulation.",
+  "not_claimed": [
+    "Simultaneously inserted old early AB/fine history",
+    "Old filteredn6 source identified with raw452-port source",
+    "Unrestricted whole-continuum radiation/entropy prefixes",
+    "Original closed-host pure-extra-wire identity",
+    "Derived coupled global collector access/formation/endpoint/inserted total stress",
+    "Stronger all-hardware physical observer ceiling or4D recognition"
+  ],
+  "gain": {
+    "existing_named_required_precision_clauses_closed": 1,
+    "original85_rows_closed": 0,
+    "full_physical_atoms_closed": 0,
+    "all_five_full_physical_duties": "OPEN"
+  },
+  "full_goal_complete": false
+}

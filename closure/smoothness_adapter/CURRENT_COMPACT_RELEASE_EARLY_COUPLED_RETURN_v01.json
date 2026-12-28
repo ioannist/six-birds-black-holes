@@ -1,0 +1,171 @@
+{
+  "accepted_utc": "2026-11-17T20:06:35.255256+00:00",
+  "candidate_freeze": {
+    "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/COMPACT_RELEASE_EARLY_COUPLED_CANDIDATE_PINS_20261117.json",
+    "sha256": "2b8f8998916b645bc7c37615e55e56f56c0c3b27ee320ef3918135e6a2074541"
+  },
+  "counts": {
+    "count_interpretation": "ONE early coupled result, consumed under the partial4D duty. Original core children12 remain; partial4D children5->6. No full-duty or full-family credit.",
+    "new_Lean_exports": 0,
+    "new_accepted_core_physical_children": 0,
+    "new_accepted_early_components": 1,
+    "new_accepted_mathematical_inputs": 1,
+    "new_full_model_families": 0,
+    "new_full_physical_duties": 0,
+    "new_independent_acceptances": 1,
+    "new_original85_rows": 0,
+    "new_partial4D_children": 1
+  },
+  "full_goal_complete": false,
+  "id": "COMPACT_RELEASE_ACTUAL_EARLY_COUPLED_4D_INSTRUMENT",
+  "independent_laws_and_applicability": [
+    "Explicit static/dust/release/glue reference has ordinary all-component Ricci positivity, nondegenerate outer trapping signs and corrected positive r^-4(1+log r) tail.",
+    "Fixed-B initial-metric rescaling lies in the actual static source-value domain; bilocal all-component source law carries with all contacts, without importing the old particular fixed-point metric.",
+    "Actual positive static Cauchy covariance propagates on both legs; outside the finite causal hull it equals the same static covariance near the diagonal. Fixed reference state and finite compact-current producer give M-independent compact-source coefficients.",
+    "Actual finite guided material and triangular charged core satisfy complete loaded Eulers. Source coefficients including quadratic guide obey (hbar/M4)C(P)exp(3Z); constitutive quantum correction is exp(-Z)poly(Z2).",
+    "Exact internal-stage clock compensation and fresh-diagonal-target zero-mean real copies yield a common complete T,J for every early density/setting.",
+    "Complete source subtraction gives ONE positive frozen support K. Trace reversal gives all Einstein components; sourced Ward plus Bianchi and invertible dX give all support Eulers.",
+    "Complete finite flat template, whole-template boost, local two-leg Hadamard scaling and actual loaded flows return the original early full-reference native/fine/record instrument; total error<13/648 preserves YES>7/10."
+  ],
+  "independent_review": {
+    "path": "review/P9_COMPACT_RELEASE_EARLY_COUPLED_REVIEW_20261117_v01.md",
+    "sha256": "98dda641d61f89cd97760b5d931125c38aec138d639528ed1ad88ad958e9a3ad"
+  },
+  "model_scope": {
+    "fields": "N=4 massless conformal quantum species, physical fixed counterterms; captured phi1 static-ground Cauchy evolution, phi2 no actuator current, actual fixed-target-potential phi3/4 evolution and full Born/current/Wick chain retained.",
+    "grade": "Unconditioned semiclassical mean-source model; no microscopic QED or fully quantum apparatus-gravity derivation, conditioned stress identity or stability theorem.",
+    "gravity": "Actual complete early semiclassical Einstein solution on the engineered finite-preparation geometry, not supplied future G. A local future outer trapping neighborhood and regular cut, without a global event-horizon assertion.",
+    "matter": "Explicit changed classical positive continuum support/coframe scalars, positive square guides and relaxed elastic clock/fuel/probe/messenger media; actual Gauss/charged core; specified finite smooth-current internal quantum Hamiltonians.",
+    "resources": "Finite total initial energy including macroscopic O(M/G) support plus all auxiliary hardware/work/records/waste. Auxiliary bound (hbar/M)C(P)exp(3Z); positive-cone ratio C(P)exp(3Z-2Z^2) tends to zero."
+  },
+  "next_return": "Freeze this accepted early component and carry its review. Work must next address the actual full late/global evolving geometry/state/source and original radiation/observer return, or an applicable original-source failure. No automatic local-body/static-source/profile/clock/host/selector helper extension.",
+  "not_paid": [
+    "Original full late D/F/native contexts and later field captures; inside A/flagA and terminal releases",
+    "Full global evaporation/continuation/endpoint and event-horizon claims where required",
+    "Historical source/action identity and physical-world/microscopic recognition",
+    "Whole-field radiation and complete entropy/Page/observer identification",
+    "External matching QG-GR C4 delivery; stronger physical premises remain tracked"
+  ],
+  "original_return": "Direct partial4D coupled early model/instrument gain under the retained recognition duty. It does not identify the engineered material with the historical original source or close a full family/duty.",
+  "proof_evidence": [
+    {
+      "bytes": 22666,
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/CompactReleaseCoupledSourceReturn_WORKING.md",
+      "sha256": "44487a39935f99e0957a0b8c19c6dc0dd0ad24097d8ea69e3953142bbab3f7ce"
+    },
+    {
+      "bytes": 5579,
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/CompactReleaseCoupledSourceReturn_SELF_PASS.md",
+      "sha256": "2c9f453e716987c8b8c71ad8f3775051870be9ee030fcfc0df52cedba2590b85"
+    },
+    {
+      "bytes": 25038,
+      "path": "review/work/P9_SMOOTHNESS/compact_release_classical_reference_20261117/DERIVATION.md",
+      "sha256": "83c8495f981888a990136d3b784b2e7e5bdcbff5e498e8879821c7f3b7dcb3d4"
+    },
+    {
+      "bytes": 2716,
+      "path": "review/work/P9_SMOOTHNESS/compact_release_classical_reference_20261117/RESULT.md",
+      "sha256": "9473a1cdc80a96c619cc4077ac7407026647b921e39291121211222592abed54"
+    },
+    {
+      "bytes": 4833,
+      "path": "review/work/P9_SMOOTHNESS/compact_release_classical_reference_20261117/SELF_PASS.md",
+      "sha256": "d4a5f855b5d0bdc447f1d8a4f191305278c811105f237263926f654064059868"
+    },
+    {
+      "bytes": 7464,
+      "path": "review/work/P9_SMOOTHNESS/compact_release_classical_reference_20261117/SOURCE_PINS.json",
+      "sha256": "8e5126f6de3ae003e6ffbdcbbdbb03490a8123e74ec0b2cbc4bbe859564c7c8b"
+    },
+    {
+      "bytes": 1296,
+      "path": "review/work/P9_SMOOTHNESS/compact_release_classical_reference_20261117/CHECKS.json",
+      "sha256": "d034a4812fba118e6fe44f634582e1e8bc3a507f001756add0fbbf556d6f2673"
+    },
+    {
+      "bytes": 405,
+      "path": "review/work/P9_SMOOTHNESS/compact_release_classical_reference_20261117/TAIL_CHECKS.json",
+      "sha256": "709625c49344858eedd125f20390bbaa6cbc09daa13d2b049f4c1404889531ba"
+    },
+    {
+      "bytes": 39516,
+      "path": "review/work/P9_SMOOTHNESS/covariant_guiding_support_20261117/DERIVATION.md",
+      "sha256": "b46c01ddddb37a018b82ab16e01b9d2e9923115c0c18b3b61bebbdcbd3ced3c1"
+    },
+    {
+      "bytes": 3216,
+      "path": "review/work/P9_SMOOTHNESS/covariant_guiding_support_20261117/RESULT.md",
+      "sha256": "9295512ad922ebd09798f7491d7942ecab73cd364cfc0e81161e26e7436712dd"
+    },
+    {
+      "bytes": 7127,
+      "path": "review/work/P9_SMOOTHNESS/covariant_guiding_support_20261117/SELF_PASS.md",
+      "sha256": "eaf8dda035e486909c9a5802358110c2b34691ae45ffe71e4109d96efe173dd9"
+    },
+    {
+      "bytes": 9030,
+      "path": "review/work/P9_SMOOTHNESS/covariant_guiding_support_20261117/SOURCE_PINS.json",
+      "sha256": "7b44cda9f0879a7e18b9cfb295d0a6f8fc9546795ad2c946600977da000b28c0"
+    },
+    {
+      "bytes": 1349,
+      "path": "review/work/P9_SMOOTHNESS/covariant_guiding_support_20261117/CHECKS.json",
+      "sha256": "ab33359693459758b9623a348efa4e3fbf9ad594914ec754cb0d308fedd07a11"
+    },
+    {
+      "bytes": 31138,
+      "path": "review/work/P9_SMOOTHNESS/local_hadamard_trapped_instrument_20261117/DERIVATION.md",
+      "sha256": "44c64a992103af9619f0d7126fa4b27c82cc0ce3f2e2ab2fc9ba5f76e59c970f"
+    },
+    {
+      "bytes": 2418,
+      "path": "review/work/P9_SMOOTHNESS/local_hadamard_trapped_instrument_20261117/RESULT.md",
+      "sha256": "b629a64e909dd4f07032564256340d754d000b4a20942685e80dd000f5dfd483"
+    },
+    {
+      "bytes": 5786,
+      "path": "review/work/P9_SMOOTHNESS/local_hadamard_trapped_instrument_20261117/SELF_PASS.md",
+      "sha256": "f954f4536c934c0323bef12759d767b952ea38ad72defd5475f381fa9f6201ab"
+    },
+    {
+      "bytes": 7864,
+      "path": "review/work/P9_SMOOTHNESS/local_hadamard_trapped_instrument_20261117/SOURCE_PINS.json",
+      "sha256": "d1682b8deb0d1032aa2ede06ef498b4cc3d720843d213407d6135f36f642c3bf"
+    },
+    {
+      "bytes": 1019,
+      "path": "review/work/P9_SMOOTHNESS/local_hadamard_trapped_instrument_20261117/CONTROLS.json",
+      "sha256": "74567fe968ca426877101e94224bdf81b57cb6d8d00168b801aa0596e281e556"
+    },
+    {
+      "bytes": 43869,
+      "path": "review/work/P9_SMOOTHNESS/JointPreparedEinsteinReturn.md",
+      "sha256": "19de70fe274e97027da005de46374998080885981b4a6cc070fb5a28a8163b00"
+    },
+    {
+      "bytes": 32529,
+      "path": "review/work/P9_SMOOTHNESS/global_static_source_tame_return_20261117/DERIVATION.md",
+      "sha256": "e78f245bfbf60e15eaab84fda217ed7fd3c259cdf59369f73be9f131f6c9fe8a"
+    }
+  ],
+  "quantifiers": {
+    "design": "Fixed finite original EARLY context dictionary, arbitrary admitted DF/Ref/ORIGINAL_E_F density, all records/failures retained, chosen positive error; all geometry/profile/layout/boost/sigma/control data fixed before final M and unknown input/settings",
+    "mass": "There exists a sufficiently large finite Z with M=ell_p exp(Z^2), Q^2=hbar exp(Z), positive rest/guide/fuel exp(2Z) scales, paid constitutive and full-source margins",
+    "source": "ONE actual common unconditional mean T,J and ONE frozen residual K for the whole admitted early class; no K per context"
+  },
+  "review_pins": {
+    "path": "review/P9_COMPACT_RELEASE_EARLY_COUPLED_REVIEW_PINS_20261117_v01.json",
+    "sha256": "0b61666648ac99cba5df9825e9db594c7688def639c73c72e4a2092eb2a3c7bf"
+  },
+  "reviewer": {
+    "clean_context": true,
+    "model": "gpt-6.1-sol",
+    "owner": "/root/compact_release_early_coupled_acceptance_20261117",
+    "reasoning_effort": "high"
+  },
+  "root_acceptance": "Full report read; all34 review/report pins match before manager updates. All20 frozen candidate pins match. Complete root intake/distinct self-pass carried; no substantive reviewer repair or repeat acceptance. Exact finite controls remain algebraic evidence only.",
+  "schema": "six-birds-bh-accepted-compact-release-early-coupled4d-return-v01",
+  "statement": "For each fixed finite admitted EARLY dictionary and allowed positive trace tolerance, sufficiently large finite M yields one smooth geometry, actual four-quantum-species Cauchy-state evolution and one frozen covariant guide/material/support action solving all known/support Eulers and all ten semiclassical Einstein equations through a complete regular early cut. The SAME action/geometry works for every admitted unknown DF/reference density and early setting, with the original full CQ error controlled and completed unconditioned Bell YES>7/10. No supplied evolving-G or prescribed-body Euler premise remains inside this conclusion.",
+  "status": "INDEPENDENTLY_ACCEPTED_ENGINEERED_CLASSICAL_CONTINUUM_FINITE_CURRENT_UNCONDITIONED_MEAN_EARLY_COUPLED_GRADE"
+}

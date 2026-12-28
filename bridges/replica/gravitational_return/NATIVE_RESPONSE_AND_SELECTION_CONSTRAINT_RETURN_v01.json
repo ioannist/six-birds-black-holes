@@ -1,0 +1,216 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/NATIVE_FREDHOLM_ANALYTIC_TRACE_RETURN_v01.json": "93e4f046ba0ebb3dc17a9b7560bdb34fa933a2c841deab1097c82c9644a86f70",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T10:17:18.782270+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_DENSITY_RELAXATION_AND_RESPONSE_BILL_REVIEW_v01.md": "6f459c51497ec30e1af7240aa02f59c09c9367923574c03e528d18f84d5727bb",
+    "review/P6_REPLICA_NATIVE_RESPONSE_AND_VARIATIONAL_REVIEW_v01.md": "b60d1af1d08177e1bff641c6e8c817b9578c87ef04bc3b1f1b862e22cc2e31a7",
+    "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5440_NATIVE_RESPONSE.json": "5aa3af0c9edd4cea18bbbfc459f2fc0c5a49aa043c427e013e82b909b3dcad37",
+    "review/work/P6_REPLICA/CanonicalJTFiniteMatrixVariationalReturn.md": "ff0a4099952f0e1151b5c0eea772337d549cae9eb03f28905a19e64d972bcbc2",
+    "review/work/P6_REPLICA/CanonicalJTNativeDensitySelection.md": "0e8a61614b1048069a666ee8d3f2f3d1d9902b176e9b8bc567a325a555b9be3e",
+    "review/work/P6_REPLICA/CanonicalJTNativeShearHessian.md": "8f655bf27f6a31c2f0d82a4da55c1c62296be5e04260322c5177716a8f398323",
+    "review/work/P6_REPLICA/CompactMatrixSelectionControls.json": "795bd36e6b862c8d16f6df34e9967cd5cb87d10ba81cefd4edc53d685d7c7dac",
+    "review/work/P6_REPLICA/NativeShearSpectrumControls.json": "9e1410aca28f20964b2f195c2ed1fc83ebb2cfc85c57443a502272ffcdf36223",
+    "review/work/P6_REPLICA/check_compact_matrix_flow.py": "dc070b2f4ad26e3a5073652f0f746f56d28e3e3a7ef120f968d4693c00569852",
+    "review/work/P6_REPLICA/check_native_shear_spectrum.py": "b4ae632d4a5da05570097d7c00a36224d651aacee54d127d5f086e1c55cd5c2f"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": {
+    "fresh_read_only_observations": 1,
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_current_header": "P5440",
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5440_NATIVE_RESPONSE.json",
+    "sha256": "5aa3af0c9edd4cea18bbbfc459f2fc0c5a49aa043c427e013e82b909b3dcad37",
+    "sibling_mutations": 0
+  },
+  "final_binding_check": {
+    "accepted_parent_reviews_repeated": 0,
+    "accepted_parent_scientific_replays": 0,
+    "checked_utc": "2026-11-06T10:17:51.418359+00:00",
+    "current_density_patch_independently_accepted": true,
+    "distinct_bounded_acceptances": 2,
+    "explicit_historical_scope_annotation_exceptions": 1,
+    "full_goal_complete": false,
+    "full_physical_curvature_and_Gibbs_selection": "unproved",
+    "immutable_pins_checked": 17,
+    "new_lean_theorem_credit": 0,
+    "new_original_row_credit": 0,
+    "original_continuum_atom": "unproved",
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "report_execution_source_pins_checked": 6,
+    "status": "PASS"
+  },
+  "focused_checks": {
+    "compact_matrix_flow": {
+      "counts": {
+        "finite_positive_Jensen_cases": 3,
+        "invalid_plain_shear_control": 1,
+        "native_full_pair_Jacobians": 2,
+        "real_Hermitian_divergence_cases": 3,
+        "strict_conditional_variance_case": 1
+      },
+      "final_chunk_id": "54b72c",
+      "final_status": "PASS",
+      "focused_diagnostic": {
+        "chunk_id": "904ef0",
+        "scope": "256/512-node quadrature convergence after retained tolerance miss",
+        "terminal_exit_code": 0
+      },
+      "initial_chunk_id": "b85c65",
+      "invocations": 2,
+      "numerical_repair": "Increase quadrature 256 to512 nodes; no threshold weakening.",
+      "report": "review/work/P6_REPLICA/CompactMatrixSelectionControls.json",
+      "script": "review/work/P6_REPLICA/check_compact_matrix_flow.py",
+      "terminal_exit_codes": [
+        1,
+        0
+      ]
+    },
+    "native_response_spectrum": {
+      "accepted_AW_library_entrypoint_replayed": false,
+      "counts": {
+        "Christoffel_generating_identity": 1,
+        "asymptotic_partial_fraction_identities": 8,
+        "exact_Rogers_norm_cases": 81,
+        "exact_physical_remainder_bills": 3,
+        "independent_Lambert_Rogers_comparisons": 9,
+        "native_diagonal_response_grids": 6,
+        "telescoper_boundary_identity": 1,
+        "universal_residue_identities": 4
+      },
+      "final_status": "PASS",
+      "initial_chunk_id": "74eed7",
+      "invocations": 1,
+      "report": "review/work/P6_REPLICA/NativeShearSpectrumControls.json",
+      "script": "review/work/P6_REPLICA/check_native_shear_spectrum.py",
+      "terminal_chunk_id": "c318ed",
+      "terminal_exit_codes": [
+        0
+      ]
+    },
+    "new_exploratory_probes": [
+      {
+        "chunk_ids": [
+          "47d9dd",
+          "4ece6c"
+        ],
+        "scope": "New response grids; prompted exact spectral construction.",
+        "terminal_exit_code": 0
+      },
+      {
+        "chunk_ids": [
+          "77285f"
+        ],
+        "scope": "New response eigenvector diagnostic.",
+        "terminal_exit_code": 0
+      },
+      {
+        "chunk_ids": [
+          "80d5eb"
+        ],
+        "scope": "Exact rational telescoper pilot; promoted into new final helper.",
+        "terminal_exit_code": 0
+      }
+    ],
+    "scope": "Exact rational identities and finite controls support their stated steps. Floating grids and finite Jensen/variance fixtures do not evaluate the native full physical curvature or large-D equilibrium."
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "previous_goal_turn": "Actual sewn/ordinary-Fredholm/fusion trace and analytic complete-product cutoff return accepted; positive large-D source selection remained unpaid.",
+    "previous_goal_turn_classification": "progress",
+    "remaining_target": "Evaluate the complete physical source curvature or establish actual positive Gibbs selection with its original normalized gravitational/UV/genus return. No instability or equilibrium conclusion follows from the first response alone.",
+    "this_goal_turn": "Exact source-action response spectrum and actual contour-preserving selection theorem force a large higher-order curvature bill at physical epsilon=q4. Actual conditional-pressure relaxation is nonzero in a finite-D small-epsilon scope.",
+    "this_goal_turn_classification": "strategy_changing_evaluated_response_and_enabling_selection_constraint"
+  },
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_DENSITY_RELAXATION_AND_RESPONSE_BILL_REVIEW_v01.md": "Capture independently accepts candidate density note and root section6; own response and root sections1-5 excluded. Only two scope clarifications inspected after initial review.",
+    "review/P6_REPLICA_NATIVE_RESPONSE_AND_VARIATIONAL_REVIEW_v01.md": "Candidate independently accepts capture response note and root variational sections1-5; own density note and root section6 excluded."
+  },
+  "mathematical_formula_repairs": 0,
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Compute the ALL-ORDER actual S(q,q4)[f_star] or its R2 remainder, or the actual conditional-relaxation/Gibbs selection with required applicability. Do not substitute first-order negativity, generic selection wrappers or accepted trace/response replays. Preserve original gravitational/physical recognition and C2/C4 duties.",
+  "not_proved": [
+    "Complete S(q,q4)[f_star] sign, actual R2(q,q4) value, source stability/instability, or Gibbs-source selection.",
+    "Dimension-uniform coupled spectral/Schur contour return or products-of-traces convergence from annealed word means.",
+    "Positive D^-2 conditional score-variance bound at physical q4, at large D, or uniformly in the UV.",
+    "Original D/S0/genus identification, normalized continuum mixed boundaries and gravitational saddle/UV remainder.",
+    "Actual physical source, evaporation, clock, radiation, observer/material/resource recognition; matched original finite/island supported rows; source independence/exposure.",
+    "External C2/C4 delivery and matching black-hole applicability."
+  ],
+  "numerical_implementation_repairs": 1,
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": [
+    "Actual first marked-leg action response with native/probability normalization: S0[f]=integral f^2/kdiag; S1[f]=-<f/sqrt(kdiag),C_q f/sqrt(kdiag)>.",
+    "Exact Rogers/diagonal-q6j identity via universal rational telescoper; complete trace-class diagonal response spectrum lambda_n=q^(2n)/(1-q^(n+2)).",
+    "Explicit f_star=kdiag/sqrt(Z), Z=1/(1-q2), gives S0=1 and S1=-Z.",
+    "Actual compact positive Gibbs law plus even annealed word convergence implies nonnegative complete A-fixed B-shear curvature. Smooth hard-contour flow and vanishing normalized real Jacobian require no norm concentration.",
+    "Therefore selected native source at epsilon=q4 requires R2(q,q4)>=q4/(1-q2)-1. This is positive above q=sqrt((sqrt(5)-1)/2), with leading 1/(2lambda) near q=exp(-lambda)->1.",
+    "Exact real finite-matrix spectral/Schur Jacobian and populated source-trial curvature; its limiting necessary inequality retains coupled-flow and product-marginal applicability hypotheses.",
+    "Exact conditional-pressure second derivative E W_second-Var(W_first). Native nonzero quartic score gives strictly positive variance only at fixed finite D and sufficiently small nonzero epsilon."
+  ],
+  "physical_premise_scope": "Unfinished mathematical limits and applicability proofs remain distinct from empirical justification that the chosen source, clock, radiation and observer describe real black holes. The former are not waiting on a real-world experiment.",
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "6984e6"
+  },
+  "post_check_scope_annotation": {
+    "accepted_current_sha256": "0e8a61614b1048069a666ee8d3f2f3d1d9902b176e9b8bc567a325a555b9be3e",
+    "changes": [
+      "A-fixed B-shear theorem does not pay coupled spectral/Schur contour applicability.",
+      "Jacobian source limit requires deterministic microstates or explicit product-of-normalized-A-trace convergence."
+    ],
+    "check_rerun_for_annotation": false,
+    "checked_version_sha256": "366de06a77b272d3a4d92750d00008fc1143c78fed20941d6a901ae75ded5c04",
+    "current_patch_acceptance": "review/P6_REPLICA_DENSITY_RELAXATION_AND_RESPONSE_BILL_REVIEW_v01.md",
+    "formulas_fixtures_or_code_changed": false,
+    "historical_execution_pin_preserved": true,
+    "path": "review/work/P6_REPLICA/CanonicalJTNativeDensitySelection.md"
+  },
+  "primary_pins_sha256": {
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.pdf": "74f8f1819e214134c0a9463dda95a0b947a7db0edd343b38368caf33f71f541c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "docs/sources/external/miyagawa_speicher_2203_00547v3.pdf": "4224280662acc8844e7b108bd4b3b055776f8a35d10c2053e9e586b5bff78729",
+    "docs/sources/external/miyagawa_speicher_2203_00547v3.txt": "216d9846436d7adb6f29c2899c70f5085ca8171ca2f84d18629f533cea1f7237"
+  },
+  "schema": "bh-native-response-and-selection-constraint-return-v1",
+  "scope": "Actual fixed-q native source-action first response, contour-preserving finite-matrix necessary selection test, source-trial curvature and conditional-relaxation defect. Full physical shear sign and Gibbs selection remain unproved.",
+  "scope_clarifications": 2,
+  "status": "component_accepted"
+}

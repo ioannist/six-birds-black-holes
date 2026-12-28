@@ -1,0 +1,47 @@
+% Macros shared by the manuscript. Packages are loaded in main.tex
+% (the programme's shared paper template, ../paper-template). Theorems share one global counter, so
+% the numbering in the frozen text (Theorem 1, Propositions 2--5, Theorem 7) is kept.
+
+% A defined term at its gloss (lint check a1 reads this marker).
+\newcommand{\defterm}[1]{\emph{#1}}
+% Wires of the five-qubit circuit are sans-serif.
+\newcommand{\wire}[1]{\mathsf{#1}}
+\newcommand{\Cdec}{C_{\mathrm{dec}}}
+\newcommand{\wCdec}{\mathsf{C}_{\mathrm{dec}}}% decoded wire of the five-qubit circuit
+\newcommand{\meff}{m_{\mathrm{eff}}}
+\newcommand{\Cstab}{C_{\mathrm{stab}}}
+\newcommand{\rhoref}{\rho_{\mathrm{ref}}}
+\newcommand{\Kisl}{K_{\mathrm{isl}}}
+\newcommand{\Scri}{\mathcal{I}^{+}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem*{definition*}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% Keep a statement's header with its first lines.
+\BeforeBeginEnvironment{theorem}{\Needspace{8\baselineskip}}
+\BeforeBeginEnvironment{proposition}{\Needspace{8\baselineskip}}
+\BeforeBeginEnvironment{lemma}{\Needspace{5\baselineskip}}
+\BeforeBeginEnvironment{definition}{\Needspace{6\baselineskip}}
+\BeforeBeginEnvironment{definition*}{\Needspace{6\baselineskip}}
+\AtEndEnvironment{definition*}{\par\nopagebreak\vspace{-2pt}\noindent\hfill{\scriptsize$\diamond$}\par\addvspace{4pt}}
+
+% Subtle visual part divider (no blank page, clean PDF bookmark).
+\newcommand{\paperpart}[3]{%
+  \FloatBarrier\Needspace{10\baselineskip}\vspace{1.2em}%
+  \pdfbookmark[0]{Part #1: #2}{part:#1}%
+  \noindent{\large\bfseries Part~#1\quad #2}\par\vspace{2pt}%
+  \noindent\rule{\linewidth}{0.4pt}\par\vspace{4pt}%
+  \noindent{\small\itshape #3}\par\vspace{0.8em}%
+}
+
+% Evidence grade of a statement, set on its own line under the header.
+\newcommand{\grade}[1]{{\upshape\small[\textit{#1}]}\par\noindent\ignorespaces}
+
+% Keep a run-in paragraph heading with its first lines.
+\pretocmd{\paragraph}{\Needspace{4\baselineskip}}{}{}

@@ -1,0 +1,91 @@
+% Figure 3: conformal diagram of the constructed four-dimensional history, qualitative, not to scale.
+% split calendar: the marginal surface follows an outgoing null label on the early plateau; A (inside)
+% and B (outside) sample at spacelike separation; each record is dispatched after its sampling, A's
+% outgoing (parallel to the marginal surface) and B's ingoing; A's receipt precedes B's; the event is
+% completed after both. The reference infaller starts at the marginal anchor and reaches the regular
+% centre in finite time; the later strip surrounds its plateau segment; the displaced path starts on
+% its outward side. No coordinate is plotted.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{patterns,arrows.meta,shapes.geometric}
+\definecolor{cblue}{gray}{0.15}
+\definecolor{cverm}{gray}{0.22}
+\definecolor{cgrey}{gray}{0.55}
+\definecolor{cgreen}{gray}{0.55}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[x=1.95cm,y=1.95cm]
+\coordinate (im) at (0,-2.0); \coordinate (ip) at (0,4.0); \coordinate (i0) at (3.0,1.0);
+\draw[thick] (im)--(i0)--(ip);
+\draw[thick,densely dashed] (im)--(ip);
+\node[below] at (im) {$i^-$}; \node[above] at (ip) {$i^+$}; \node[right] at (i0) {$i^0$};
+\node[rotate=-45,font=\scriptsize,anchor=south] at (2.74,1.32) {$\mathcal I^+$};
+\node[rotate=45,font=\scriptsize,anchor=north] at (1.72,-0.32) {$\mathcal I^-$};
+\node[rotate=90,font=\scriptsize,fill=white,inner sep=1.2pt] at (0,-0.95) {centre $r=0$};
+% formation pulse (ingoing)
+\fill[black!12] (1.2,-0.8)--(1.5,-0.5)--(0.0,1.0)--(0.0,0.4)--cycle;
+\fill[pattern=dots,pattern color=black!55] (1.2,-0.8)--(1.5,-0.5)--(0.0,1.0)--(0.0,0.4)--cycle;
+\node[font=\scriptsize,rotate=-45,text=black,fill=white,inner sep=1pt] at (0.92,-0.22) {formation pulse};
+% early trapped band: bounded by the marginal surface, an outgoing null segment
+\fill[black!35] (0.28,0.35)--(0.65,0.35)--(1.15,0.85)--(0.78,0.85)--cycle;
+\draw[very thick,dash dot] (0.65,0.35)--(1.15,0.85);
+% sampling, dispatch and receipt. A samples before the ingoing null line through the marginal anchor
+% (dotted) and dispatches after it; B dispatches later. Local collection paths are not drawn.
+\draw[dotted,semithick,black!65] (0.98,0.68)--(0.0,1.66);
+\fill (0.54,0.48) circle (1.6pt) node[left=3pt,font=\scriptsize,fill=white,fill opacity=0.95,text opacity=1,inner sep=1.2pt] {$A$};
+\fill (1.62,0.48) circle (1.6pt) node[right=2pt,font=\scriptsize] {$B$};
+\draw[thick] (0.56,1.18) circle (1.8pt); \draw[thick] (1.92,1.12) circle (1.8pt);
+\node[font=\scriptsize,anchor=east] (aslab) at (-0.14,1.18) {$A$ sends};
+\draw[black!65,thin] (aslab.east)--(0.50,1.18);
+\node[font=\scriptsize,anchor=west] at (1.98,1.12) {$B$ sends};
+\draw[densely dashed,-{Stealth[length=4.5pt]}] (0.59,1.21)--(1.17,1.84);
+\draw[densely dashed,-{Stealth[length=4.5pt]}] (1.89,1.16)--(1.21,1.97);
+\draw[double,double distance=1.3pt,thick] (1.19,0.96)--(1.19,2.28) node[above,font=\scriptsize] {handler};
+\fill[white] (1.19,2.08) circle (2.6pt); \draw[thick] (1.19,2.08) circle (2.6pt); \fill (1.19,2.08) circle (1.1pt);
+\draw[black!85,thin] (1.25,2.06)--(2.28,1.98) node[right,font=\scriptsize,text=black,align=left,fill=white,inner sep=0.8pt] {completed\\Bell event};
+% reference infaller from the marginal anchor to the centre, and the later strip around it.
+% The strip lies at larger advanced labels (x+y >= 3.32) than the completed Bell event (x+y = 3.23).
+\fill[pattern=north east lines,pattern color=black!80] (0.26,3.04)--(0.56,3.04)--(0.34,3.44)--(0.04,3.44)--cycle;
+\draw[black!85,semithick] (0.26,3.04)--(0.56,3.04)--(0.34,3.44)--(0.04,3.44)--cycle;
+\draw[thick] (0.98,0.68)--(0.88,1.32)--(0.74,2.02)--(0.54,2.68)--(0.36,3.12)--(0.18,3.44)--(0,3.70);
+\node[diamond,draw=black,fill=white,thick,inner sep=1.3pt] at (0.98,0.68) {};
+\node[font=\scriptsize,anchor=east,align=right] (rilab) at (-0.14,2.02) {reference\\infaller};
+\draw[black!65,thin] (rilab.east)--(0.68,2.02);
+\node[font=\scriptsize,anchor=east,align=right] (hslab) at (-0.14,3.24) {high-curvature\\strip};
+\draw[black!65,thin] (hslab.east)--(0.15,3.24);
+% displaced timelike path starting on the outward side of the reference infaller to the strip edge (clearly separated!)
+\draw[very thick,black,-{Stealth[length=4.5pt]}] (0.72,2.74)--(0.54,3.04);
+% outgoing radiation reaching scri-plus (x+y=4), clear of handler and leader line, terminating ON I^+
+\draw[-{Stealth[length=4.5pt]},black!80,semithick] (1.44,2.20)--(1.62,2.38);
+\draw[-{Stealth[length=4.5pt]},black!80,semithick] (1.98,1.66)--(2.16,1.84);
+\node[rotate=-45,font=\scriptsize,text=black!90,align=center] at (1.76,2.86) {prescribed late mass loss;\\Bondi mass $\to 0$};
+% legend positioned cleanly alongside the diagram
+\begin{scope}[shift={(3.25,1.05)},x=1cm,y=1cm]
+\node[anchor=west,font=\scriptsize] at (0.38,2.15) {formation pulse (dotted fill)};
+  \fill[black!12] (0,2.07) rectangle (0.28,2.23); \fill[pattern=dots,pattern color=black!55] (0,2.07) rectangle (0.28,2.23);
+\node[anchor=west,font=\scriptsize] at (0.38,1.72) {early trapped band (dash-dotted edge)};
+  \fill[black!35] (0,1.64) rectangle (0.28,1.80); \draw[very thick,dash dot] (0.28,1.60)--(0.28,1.84);
+\node[anchor=west,font=\scriptsize] at (0.38,1.29) {marginal surface (outgoing null)};
+  \draw[very thick,dash dot] (0,1.29)--(0.28,1.29);
+\node[anchor=west,font=\scriptsize] at (0.38,0.86) {high-curvature strip};
+  \fill[pattern=north east lines,pattern color=black!80] (0,0.78) rectangle (0.28,0.94); \draw[black!85] (0,0.78) rectangle (0.28,0.94);
+\node[anchor=west,font=\scriptsize] at (0.38,0.43) {reference infaller (diamond: marginal anchor)};
+  \draw[thick] (0,0.43)--(0.28,0.43); \node[diamond,draw=black,fill=white,thick,inner sep=1.1pt] at (0.04,0.43) {};
+\node[anchor=west,font=\scriptsize] at (0.38,0.00) {displaced timelike path to strip edge};
+  \draw[very thick,black,-{Stealth[length=4pt]}] (0,0.00)--(0.30,0.00);
+\node[anchor=west,font=\scriptsize] at (0.38,-0.43) {guarded record routes ($A$ out, $B$ in)};
+  \draw[densely dashed,-{Stealth[length=4pt]}] (0,-0.43)--(0.30,-0.43);
+\node[anchor=west,font=\scriptsize] at (0.38,-0.86) {handler (double line)};
+  \draw[double,double distance=1.3pt,thick] (0,-0.86)--(0.28,-0.86);
+\node[anchor=west,font=\scriptsize] at (0.38,-1.29) {ingoing null line through anchor};
+  \draw[dotted,semithick,black!65] (0,-1.29)--(0.28,-1.29);
+\node[anchor=west,font=\scriptsize] at (0.38,-1.72) {outgoing radiation to $\mathcal I^+$};
+  \draw[-{Stealth[length=4pt]},black!80,semithick] (0,-1.72)--(0.30,-1.72);
+\node[anchor=west,font=\scriptsize,text=black!75] at (0,-2.16) {qualitative diagram; not to scale};
+\end{scope}
+\end{tikzpicture}
+\end{document}

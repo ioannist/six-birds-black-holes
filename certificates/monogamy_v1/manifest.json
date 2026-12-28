@@ -1,0 +1,12 @@
+{
+  "artifacts": {
+    "certificates/monogamy_v1/models.json": "e800901f03ac7698d6564f5f554a3f2be1bac30d9fe6eff8a902b3ed235e6e2b"
+  },
+  "sources": {
+    "scripts/run_monogamy_models.py": "be4d3ea978212fdb4218563956aa94f00f84278eda9b803c2ce6a811f36c8ee0",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/classical_adequacy.py": "81b85053992477c682b97fb7832548762a0522b62a5aee56c02136354b678df3",
+    "src/six_birds_bh/monogamy.py": "13f94e3aa9531c949ad7ab1083647b4ca6ce9d26a301414a704b140cca5a745c",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9"
+  }
+}

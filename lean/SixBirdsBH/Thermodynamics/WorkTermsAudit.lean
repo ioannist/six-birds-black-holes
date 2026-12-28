@@ -1,0 +1,46 @@
+import SixBirdsBH.Thermodynamics.WorkTerms
+
+/-! Ordered audit of the new charge-work payload only. -/
+#print axioms SixBirdsBH.Thermodynamics.Work.entropyExtension
+#print axioms SixBirdsBH.Thermodynamics.Work.temperature
+#print axioms SixBirdsBH.Thermodynamics.Work.inverseTemperature
+#print axioms SixBirdsBH.Thermodynamics.Work.potential
+#print axioms SixBirdsBH.Thermodynamics.Work.radialCoefficient
+#print axioms SixBirdsBH.Thermodynamics.Work.finiteTemperature
+#print axioms SixBirdsBH.Thermodynamics.Work.finitePotential
+#print axioms SixBirdsBH.Thermodynamics.Work.mass_curve_hasDerivAt
+#print axioms SixBirdsBH.Thermodynamics.Work.mass_radius_hasDerivAt
+#print axioms SixBirdsBH.Thermodynamics.Work.mass_charge_hasDerivAt
+#print axioms SixBirdsBH.Thermodynamics.Work.entropyExtension_hasDerivAt
+#print axioms SixBirdsBH.Thermodynamics.Work.entropy_curve_hasDerivAt
+#print axioms SixBirdsBH.Thermodynamics.Work.temperature_entropy_radial
+#print axioms SixBirdsBH.Thermodynamics.Work.firstLaw_curve
+#print axioms SixBirdsBH.Thermodynamics.Work.temperature_pos
+#print axioms SixBirdsBH.Thermodynamics.Work.inverseTemperature_consistent
+#print axioms SixBirdsBH.Thermodynamics.Work.extremal_temperature_zero
+#print axioms SixBirdsBH.Thermodynamics.Work.shifted_reference_entropy_hasDerivAt
+#print axioms SixBirdsBH.Thermodynamics.Work.shifted_reference_firstLaw_curve
+#print axioms SixBirdsBH.Thermodynamics.Work.shifted_reference_oldPotential_iff
+#print axioms SixBirdsBH.Thermodynamics.Work.constant_reference_firstLaw_curve
+#print axioms SixBirdsBH.Thermodynamics.Work.fixed_radius_mass_chord
+#print axioms SixBirdsBH.Thermodynamics.Work.fixed_charge_mass_chord
+#print axioms SixBirdsBH.Thermodynamics.Work.finite_first_law
+#print axioms SixBirdsBH.Thermodynamics.Work.finiteTemperature_pos
+#print axioms SixBirdsBH.Thermodynamics.Work.finite_entropy_first_law
+#print axioms SixBirdsBH.Thermodynamics.Work.finite_entropy_first_law_reciprocal
+#print axioms SixBirdsBH.Thermodynamics.Work.finiteTemperature_diagonal
+#print axioms SixBirdsBH.Thermodynamics.Work.finitePotential_diagonal
+#print axioms SixBirdsBH.Thermodynamics.Work.finitePotential_lower_correction
+#print axioms SixBirdsBH.Thermodynamics.Work.finite_first_law_lower_potential_residual
+#print axioms SixBirdsBH.Thermodynamics.Work.finite_first_law_affine_reference
+#print axioms SixBirdsBH.Thermodynamics.Work.radius_charge_independent
+#print axioms SixBirdsBH.Thermodynamics.Work.entropy_charge_independent
+#print axioms SixBirdsBH.Thermodynamics.Work.source_entropy_extension
+#print axioms SixBirdsBH.Thermodynamics.Work.source_finite_energy_first_law
+#print axioms SixBirdsBH.Thermodynamics.Work.source_radial_energy_first_law
+#print axioms SixBirdsBH.Thermodynamics.Work.source_directional_inverse_temperature
+#print axioms SixBirdsBH.Thermodynamics.Work.source_finite_entropy_first_law
+#print axioms SixBirdsBH.Thermodynamics.Work.source_catalog_first_law
+#print axioms SixBirdsBH.Thermodynamics.Work.source_native_first_law
+#print axioms SixBirdsBH.Thermodynamics.Work.source_joint_entropy
+#print axioms SixBirdsBH.Thermodynamics.Work.source_joint_first_law

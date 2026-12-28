@@ -1,0 +1,66 @@
+{
+  "schema": "bh-temperature-normalization-results-v1",
+  "milestone": "P7.TEMP_NORM",
+  "criterion": "Coefficient conditional on M(A), units, reference entropy and C4 match; no independent absolute-area claim.",
+  "scientific_status": "Relative conditional normalization for the constructed source. Established calculus/geometry is instantiated with actual shell counts and explicit recognition premises; no new absolute gravitational coefficient is asserted.",
+  "source_domain": "K>=1 for an actual adjacent pair; positive area spacing a; natural-log entropy. Neutral C=0 supplies the unchanged whole physical joint-fiber interpretation. Generic labeled-sector identities do not identify duplicate neutral slots with the whole joint fiber. Stationary Schwarzschild mass/area recognition carries from accepted P7.SHELLS/P7.TEMP_SIGN.",
+  "claims": [
+    {
+      "id": "actual_source_coefficient",
+      "roots": ["SixBirdsBH.Thermodynamics.Norm.source_entropy_area", "SixBirdsBH.Thermodynamics.Norm.source_density_ratio", "SixBirdsBH.Thermodynamics.Norm.source_difference_coefficient"],
+      "return": "Actual original entropy=n*log(2), area=a*n and independent mass give lambda=log(2)/a. Two actual adjacent affine entropy/area values identify that coefficient while cancelling their common reference constant. A single reference value does not identify the slope."
+    },
+    {
+      "id": "finite_midpoint_and_conditional_calibration",
+      "roots": ["SixBirdsBH.Thermodynamics.Norm.neutral_finite_midpoint_exact", "SixBirdsBH.Thermodynamics.Norm.neutral_finite_midpoint_calibration_iff", "SixBirdsBH.Thermodynamics.Norm.neutral_beta_spacing_iff", "SixBirdsBH.Thermodynamics.Norm.neutral_matched_lower_error"],
+      "return": "The original finite DeltaS/DeltaM equals the source-matching continuum beta at the arithmetic midpoint of its actual masses. At positive mass beta=8*pi*M iff lambda=1/4 iff a=4*log(2). This is a conditional test, not a chosen physical spacing. At matched normalization the lower-end error remains strictly positive and <=1/(4n); the accepted relative-error limit carries unchanged."
+    },
+    {
+      "id": "arbitrary_function_area_derivative_equivalence",
+      "roots": ["SixBirdsBH.Thermodynamics.Norm.EntropyConstant.derivative_iff_area_constant", "SixBirdsBH.Thermodynamics.Norm.EntropyConstant.hawking_derivative_iff_area_constant", "SixBirdsBH.Thermodynamics.Norm.EntropyConstant.reference_normalization", "SixBirdsBH.Thermodynamics.Norm.EntropyConstant.actual_shell_reference_return", "SixBirdsBH.Thermodynamics.Norm.EntropyConstant.endpoint_free_control"],
+      "return": "For ANY real function S on the connected branch M>0, derivative32*pi*lambda*M at every positive mass iff S=lambda*(16*pi*M^2)+C on that branch. Residual derivative-zero constancy constructs C; the reverse direction uses equality on a neighborhood within the branch. A positive reference fixes C=Sref-lambda*Aref, with actual source-shell return. M=0 and negative masses remain unconstrained. At fixed charge the constant may depend on the charge branch."
+    },
+    {
+      "id": "reference_source_dependence",
+      "roots": ["SixBirdsBH.Thermodynamics.Norm.actual_source_reference_constant", "SixBirdsBH.Thermodynamics.Norm.shifted_uniform_entropy", "SixBirdsBH.Thermodynamics.Norm.shifted_beta_unchanged", "SixBirdsBH.Thermodynamics.Norm.shifted_reference_constant"],
+      "return": "The original count fixes its actual affine reference constant to0. A positive integer D supplies an explicitly changed source Fin(D)*Interior, with actual uniform entropy log(D)+S, identical finite temperature increments and reference log(D). D=1 recovers the original source; D=0 is not normalized. Temperature alone cannot determine that baseline."
+    },
+    {
+      "id": "units_and_external_coefficient_matching",
+      "roots": ["SixBirdsBH.Thermodynamics.Norm.external_two_shell_difference", "SixBirdsBH.Thermodynamics.Norm.recognized_external_coefficient", "SixBirdsBH.Thermodynamics.Norm.reference_entropy_return", "SixBirdsBH.Thermodynamics.Norm.physicalBeta_hawking_iff", "SixBirdsBH.Thermodynamics.Norm.recognized_normalization_return"],
+      "return": "Positive area/mass/entropy scales alpha,mu,sigma give physical lambda=sigma*log(2)/(alpha*a). An independent external affine law plus recognition of TWO actual source shells earns the coefficient; one source reference earns the offset. With alpha=G^2*mu^2 and G,hbar>0, matching the supplied external coefficient1/(4G*hbar) earns a=4G*hbar*sigma*log(2)/alpha and beta_phys=8*pi*G*Mphys/hbar. Both entropy/mass conversions are explicit. The law and recognitions are hypotheses, not constructed C4 physics."
+    },
+    {
+      "id": "actual_external_curve_return",
+      "roots": ["SixBirdsBH.Thermodynamics.Norm.PhysicalCurve.external_curve_hasDerivAt", "SixBirdsBH.Thermodynamics.Norm.PhysicalCurve.external_curve_reference", "SixBirdsBH.Thermodynamics.Norm.PhysicalCurve.actual_source_curve_return"],
+      "return": "For arbitrary actual Aphys,Sphys, the GLOBAL laws Aphys(M)=16*pi*G^2*M^2 and Sphys(M)=Aphys(M)/(4G*hbar)+C on M>0 earn HasDerivAt Sphys (8*pi*G*M/hbar) M. Unit/source recognitions identify this with the independently normalized source beta at every actual positive physical source mass and return its reference. Finite source recognition alone does not establish this global curve law or derivative."
+    }
+  ],
+  "mechanization": {
+    "proof_leaves": 4,
+    "public_theorems": 46,
+    "ordered_axiom_roots": 60,
+    "owned_import": "SixBirdsBH.Thermodynamics.Normalization",
+    "owned_audit": "SixBirdsBH.Thermodynamics.NormalizationAudit",
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "boundary": "The new Lean target identities, arbitrary-function equivalence and explicit conditional curve returns are kernel checked. The exact JSON/Python interpreter and the new rational log-tail integration justification are not newly formalized. Accepted quantum-source and imported geometry proofs/reviews carry unchanged."
+  },
+  "exact_model": {
+    "certificate": "certificates/temperature_normalization_v1.json",
+    "receipt": "review/execution/P7_TEMP_NORM_v01/TEMP_NORM_TOY_a1.json",
+    "scope": "Actual finite product catalogs, diagonal density eigenvalues, natural-log entropy, positive mass/finite quotients, slope/reference/unit identities, conditional hypothesis fixtures and mathematical controls. Original a=4*pi and9*pi fail the coefficient match; the a=c*log(2) fixtures are explicitly conditional controls, not physical fits.",
+    "code": ["src/six_birds_bh/temperature_normalization.py", "scripts/check_temperature_normalization.py"],
+    "arithmetic": "Exact rational arithmetic with validated log(2)/log(3) series/remainder bounds, established3<pi<4 and independently checked square-root enclosure/grid inequalities. Input uncertainty remains in root interval widths. All numerical inequalities use bounds.",
+    "checks": {"source_shells": 18, "actual_density_eigenvalues": 140, "actual_finite_quotients": 12, "unit_fixtures": 3, "unit_source_returns": 9, "controls": 9, "corruptions_rejected": 16},
+    "positive_fixture_scope": "Consistent finite matching/unit hypotheses only; no physical delivery of C4 or global curve recognition. The actual external derivative return is the separate global conditional Lean theorem.",
+    "control_curve": "Adding P(M^2), P(x)=(x-1/4)(x-1/2)(x-3/4), to the original source-matching curve preserves all three sampled entropies and changes the derivative at M=1/2 by1/8. This is an arbitrary-real-curve control of finite recognition, not a constructed physical entropy."
+  },
+  "proof_notes": ["review/work/P7_TEMP_NORM/ShellCoefficientAndReference.md", "review/work/P7_TEMP_NORM/DerivativeAreaLawEquivalence.md", "review/work/P7_TEMP_NORM/UnitsAndExternalCoefficient.md", "review/work/P7_TEMP_NORM/ExactNormalizationControls.md"],
+  "retained_original_obligations": [
+    {"consumer": "P7.C4_ADAPTER", "status": "unpaid_external", "obligation": "Actual delivered/hash-pinned absolute coefficient theorem and physical area/entropy/unit recognition. Neither the conditional match nor a consistent fixture supplies it."},
+    {"consumer": "P7.FIRST_LAW", "status": "unproved", "obligation": "Charge-work potentials and the consistent declared finite/continuum first law. The entanglement-area tangent law is a different theorem."},
+    {"consumer": "P9.TRANSLATION/P9.RESIDUE", "status": "unproved", "obligation": "Actual physical global entropy/area curve, source recognition and stationary-to-evaporating matching; any common normalization across charge branches needs its own reference/recognition."}
+  ],
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false
+}

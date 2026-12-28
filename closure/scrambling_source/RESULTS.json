@@ -1,0 +1,75 @@
+{
+  "schema": "scrambling-source-result-map-v1",
+  "milestone": "P6.SCR_SOURCE",
+  "status": "accepted_proved_declared_MM_relative_frame_design",
+  "original_milestone_complete": true,
+  "public_theorems": 28,
+  "ordered_axiom_roots": 37,
+  "claim_chain": [
+    "Accepted actual gravitational Gaussian/fullGram source",
+    "Derived gauge-invariant relative unitary and exact all-order Haar law",
+    "Original finite native-history pushforward with explicit moment-channel error and declared changed prior",
+    "Actual original Ref/EF complement two-copy mean and quantitative trace-tail/CPTP recovery",
+    "Conditioned entropy/rank/grid fluctuation bounds with explicit finite-size/design/ensemble failure terms"
+  ],
+  "contract": "closure/scrambling_source/CONTRACT.json",
+  "contract_sha256": "c2c730b3648007cec4f6faef6a37136f6f11a3c72c4e3ce3a88459fbaf09702a",
+  "scoped_component_check": "review/execution/P6_SCR_SOURCE_v01/SCOPED_COMPONENT_CHECK.json",
+  "scoped_component_check_sha256": "656fa2158dd5d96052890762deb2fa482b036c029cd8cb8925b5a64a89890a53",
+  "source_notes": {
+    "review/work/P6_SCR_SOURCE/DecouplingAndFluctuations.md": "d2a0548b30587426c2063ab67ab1028215d4f7a79ec704b20a52a6b50cecdc37",
+    "review/work/P6_SCR_SOURCE/RelativeFrameDesign.md": "276a68c5de499eca52847d20ec2d158e1a40314f399cecf8354687ae531dc1a2"
+  },
+  "primary_recovery_sources": "docs/sources/SCRAMBLING_RECOVERY_SOURCES.json",
+  "exact_model": "certificates/scrambling_source_v1.json",
+  "exact_model_sha256": "4efa78a07ff249ef3678f1dc32204b83f7802985287ea933bdae0e15c06f7271",
+  "model_audit": {
+    "coherent_source_moment_cases": 8,
+    "exact_unitaries": 24,
+    "full_radiation_recoveries": 24,
+    "full_two_copy_channel_entries": 256,
+    "independent_frame_pairs": 576,
+    "locked_frame_pairs": 24,
+    "physical_gram_returns": 24,
+    "rejected_corruptions": 13,
+    "source_sha256": {
+      "scripts/check_scrambling_source.py": "43e3340773b329857a7276c85747f47ce08df98d58e39c2957c03272b5d857dd",
+      "scripts/check_status_core.py": "bb2a54c0be27430a31a9525e6fe2541b8bcc354cd46ae5e0eb163856ba63095b",
+      "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+      "src/six_birds_bh/native_source.py": "edc51b98666d38e60db1058933b504209035d008bd1055717714ba3f7a73d218",
+      "src/six_birds_bh/scrambling_source.py": "4f4e2ea2e95e4c959d31a42faf02ac85c38af4d95cf7385019528fdf666d86e4",
+      "src/six_birds_bh/statuses.py": "524c7ae0afb44859d2af83ee4f32d1e182c20f2eba3d6306d65b3a9f37df9b66"
+    },
+    "state_column_split_pairs": 1,
+    "status": "PASS"
+  },
+  "owned_import": "SixBirdsBH.Replica.Scrambling",
+  "actual_kernel_root_examples": [
+    "relativeFrame_common_gauge",
+    "relativeFrame_isEncoding",
+    "relativeFrame_of_factorizations",
+    "decouplingEnergy_trace",
+    "decouplingEnergy_zero_iff",
+    "coherent_energy_zero_iff_recovery",
+    "haar_energy_factor",
+    "haar_energy_upper",
+    "decoupling_tail_of_mean"
+  ],
+  "mathematical_mechanization_boundary": "Lean proves full-Gram relative-unitary/gauge algebra and actual finite-state complement/HS/zero/Markov returns. Gaussian Haar law, measurable finite native-net approximation, two-copy integration and trace-norm inequalities, entropy margins and approximate CPTP Uhlmann/Fuchs return are explicit mathematical derivations/import applications, not new kernel probability/diamond/fidelity formalizations.",
+  "retained_unproved": [
+    "MM Lorentzian evaporation or localUV control implementation",
+    "Equality with old raw-block preparation or primary iid nativeprior",
+    "Logical AandXandnotGamma independence witness or final source selection",
+    "Decoder hardness/nonClifford resources or infaller smoothness",
+    "NearPage vanishing, exact islandlaw, or new kernel Haar/Uhlmann probability proof"
+  ],
+  "impact": "Target gain: a gravitational unitary-design observable, an original finite-host design approximation and actual recovery/fluctuation estimates. This is not an acceptance of full physicalGamma on the intended layer.",
+  "novelty": "Known Gaussian/Haar and decoupling tools; new declared-model construction/application. No literature novelty claim.",
+  "accepted_parent_reviews_repeated": false,
+  "old_models_or_canonical_build_rerun": false,
+  "independent_acceptance_review": "review/P6_SCR_SOURCE_ACCEPTANCE_REVIEW_v01.md",
+  "independent_acceptance_review_sha256": "12d94c40d16cee58740601e7fa4c82d703de8ca898cc50fabe816704a4aacb3a",
+  "acceptance_date": "2026-11-01T15:52:11.707036+00:00",
+  "retained_scrambling_obligations": "closure/scrambling_source/RETAINED_OBLIGATIONS.json",
+  "retained_scrambling_obligations_sha256": "baf7a04136c1c1932aabbee083009b73f51df4f510bc3a6ce213c9f2acde15bf"
+}

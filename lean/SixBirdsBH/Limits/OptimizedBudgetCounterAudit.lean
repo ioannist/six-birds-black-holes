@@ -1,0 +1,16 @@
+import SixBirdsBH.Limits.OptimizedBudget.CounterLimit
+
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.size_and_time
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.normalized_time
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.ball_positive
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.classical_tail_bound
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.operational_tail_bound
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.coherent_tail_bound
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.initial_budgets
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.classical_tail_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.operational_tail_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.coherent_tail_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.coherent_small_implies_separation
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.coherent_deviation_lower
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.coherent_deviation_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.not_linear_quarter_convergence

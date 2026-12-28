@@ -1,0 +1,46 @@
+{
+  "geometry_scale_and_clock": {
+    "actual_optical_clock_potential": true,
+    "curvature_square_contractions": 2,
+    "fixed_scale_linear_coefficient": "-N*hbar*log(nu)/(720*pi^2)",
+    "full_Levi_Civita_nonzero_curvature_entries": 36,
+    "physical_radial_endpoint_cancellation": true,
+    "radial_scale_functional": "2*(a_second+a_prime^2-a_prime/r)^2",
+    "scale_functional_linear_density": "4*Delta^2 a"
+  },
+  "heat_restoration": {
+    "constant_potential_energy_force_normalization": true,
+    "density_and_force_auxiliary_cutoff_derivatives": "0",
+    "flat_bubble_parameter_log": "-2",
+    "free_conformal_Wick_heat_order_one": "0",
+    "joint_relative_log_coefficient": "-exp(a)*U^2/2",
+    "relative_heat_jets_and_first_variation": true
+  },
+  "milestone_accepted": false,
+  "nonlinear_Einstein_solution": false,
+  "physical_Weyl_and_material": {
+    "canonical_H2_selfmap_and_H1_contraction_bill": true,
+    "natural_traction": "a_ref*R^2*n*v_prime",
+    "physical_Weyl_force_and_density": true,
+    "proper_radius_nonlinear_shape_Hessian": true,
+    "redshifted_material_Hessian_coefficients": 3
+  },
+  "schema": "bh-curved-source-return-v1",
+  "scope": "Exact curved heat/contact, Weyl/material, full4D curvature-scale and spatial-integrability identities only. Continuum proof estimates are written analysis, not inferred by this checker.",
+  "source_hashes": {
+    "review/work/P9_SMOOTHNESS/BulkVacuumSpatialReturn.md": "252e6f1a94aab7d8e5c7077380d9127da450488b39431c99babd655898b46ef9",
+    "review/work/P9_SMOOTHNESS/CurvedMaterialEquilibriumReturn.md": "11491474f642dcc65b49f8999301c08639216d1e164788fa47ddcac45e80f80b",
+    "review/work/P9_SMOOTHNESS/CurvedMaterialRegionReturn.md": "763e5e273c821b5f945d7895ee590810d07266316ba870c80618b96083665784",
+    "review/work/P9_SMOOTHNESS/DressedVacuumSourceReturn.md": "3d000039ca8535dbd2d3160998522eaaa48b023077d1360521c420c63228480e",
+    "scripts/check_curved_source_return.py": "c4693c8e1240d52784fd4beb689d5867c8b1e704adfc295a63d2c16736bb68a3"
+  },
+  "spatial_bills": {
+    "Cauchy_and_canonical_free_energy_bills": true,
+    "actual_nonlinear_spatial_range": "r^-4 log r and gradient r^-5 log r",
+    "bulk_density_integral": "1/3 + log(2)/3 + 11/18",
+    "bulk_gradient_integral": "1/12 + log(2)/12 + 13/144",
+    "complex_heat_radius": "2^-256",
+    "radial_heat_Kato_weight_integral": 1,
+    "sharp_r_minus_6_bulk_tail_claimed": false
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "bh-charge-work-results-v1",
+  "milestone": "P7.FIRST_LAW",
+  "criterion": "Conjugate potentials and finite/continuum difference or derivative convention proved; distinct from entanglement-area law.",
+  "scientific_status": "Checked source instantiation of standard stationary RN thermodynamics, with actual finite charge-work return and explicit reference/convention controls. No new gravitational dynamics or absolute coefficient is asserted.",
+  "domain": "Independently constructed RN mass and actual shell counts in G=c=kB=1, positive a and lambda=log(2)/a, natural-log entropy. J=0 is fixed. Generic algebraic identities need nonzero/positive radii and coefficient as stated; positive physical temperature and reciprocal beta require strict outer applicability. Original global charge-range bound earns that condition for all actual catalog points.",
+  "claims": [
+    {
+      "id": "derived_continuum_mass_entropy_work",
+      "roots": ["SixBirdsBH.Thermodynamics.Work.mass_curve_hasDerivAt", "SixBirdsBH.Thermodynamics.Work.mass_radius_hasDerivAt", "SixBirdsBH.Thermodynamics.Work.mass_charge_hasDerivAt", "SixBirdsBH.Thermodynamics.Work.entropy_curve_hasDerivAt", "SixBirdsBH.Thermodynamics.Work.firstLaw_curve"],
+      "return": "Differentiate the unchanged independent RN mass M=r/2+Q^2/(2r), obtaining radial derivative(r^2-Q^2)/(2r^2) and Phi=Q/r. The explicit source-matching entropy extension S=4*pi*lambda*r^2+S0 earns its derivative. The derived T=(r^2-Q^2)/(16*pi*lambda*r^3) then yields dM=T*dS+Phi*dQ along arbitrary differentiable radius/charge curves. Derivative existence is constructed, not inferred from totalized deriv. This is a law of the declared extension, not recognition of an arbitrary physical entropy curve."
+    },
+    {
+      "id": "outer_inverse_domain",
+      "roots": ["SixBirdsBH.Thermodynamics.Work.temperature_pos", "SixBirdsBH.Thermodynamics.Work.inverseTemperature_consistent", "SixBirdsBH.Thermodynamics.Work.extremal_temperature_zero", "SixBirdsBH.Thermodynamics.Work.finiteTemperature_pos"],
+      "return": "Positive lambda/r and strict outer |Q|<r earn positive continuum temperature and a genuine positive reciprocal beta. At Q^2=r^2 only T=0 is asserted. The finite chord has its separate earned positivity domain and is not replaced by that endpoint derivative."
+    },
+    {
+      "id": "exact_finite_ordered_charge_work",
+      "roots": ["SixBirdsBH.Thermodynamics.Work.fixed_radius_mass_chord", "SixBirdsBH.Thermodynamics.Work.fixed_charge_mass_chord", "SixBirdsBH.Thermodynamics.Work.finite_first_law", "SixBirdsBH.Thermodynamics.Work.finite_entropy_first_law_reciprocal", "SixBirdsBH.Thermodynamics.Work.finiteTemperature_diagonal", "SixBirdsBH.Thermodynamics.Work.finitePotential_diagonal"],
+      "return": "The exact convention is radial r0->r1 at Q0, then charge Q0->Q1 at r1. Its T_f=(1-Q0^2/(r0*r1))/(8*pi*lambda*(r0+r1)) and Phi_f=(Q0+Q1)/(2*r1) give DeltaM=T_f*DeltaS+Phi_f*DeltaQ. Dividing only after positive/nonzero T is earned gives the entropy form. Diagonal coefficients agree with continuum T and Phi; no additional uniform limit or finite-lower-end equality is claimed."
+    },
+    {
+      "id": "reference_and_endpoint_controls",
+      "roots": ["SixBirdsBH.Thermodynamics.Work.finite_first_law_lower_potential_residual", "SixBirdsBH.Thermodynamics.Work.finite_first_law_affine_reference", "SixBirdsBH.Thermodynamics.Work.shifted_reference_firstLaw_curve", "SixBirdsBH.Thermodynamics.Work.shifted_reference_oldPotential_iff", "SixBirdsBH.Thermodynamics.Work.constant_reference_firstLaw_curve"],
+      "return": "Lower charge endpoint substitution leaves exactly(DeltaQ)^2/(2*r1). A finite affine charge entropy reference kappa*Q requires Phi_f-T_f*kappa; an arbitrary differentiable reference c(Q) requires Phi-T*c'(Q). Retaining the old continuum potential is valid exactly when T*c'(Q)*Q'=0. A common global constant contributes no correction."
+    },
+    {
+      "id": "original_shell_native_and_whole_fiber_return",
+      "roots": ["SixBirdsBH.Thermodynamics.Work.source_entropy_extension", "SixBirdsBH.Thermodynamics.Work.source_directional_inverse_temperature", "SixBirdsBH.Thermodynamics.Work.source_catalog_first_law", "SixBirdsBH.Thermodynamics.Work.source_native_first_law", "SixBirdsBH.Thermodynamics.Work.source_joint_first_law"],
+      "return": "The constant0 area-entropy extension matches original counts at every charge slot. For each actual adjacent shell and arbitrary actual q0,q1, the ORIGINAL fixed-Q0 directionalInverseTemperature equals1/T_f and satisfies DeltaS_original=beta_original*(DeltaM_original-Phi_f*DeltaQ_original). The independent global catalog bound earns outer legality; h=0 and DeltaQ=0 require no charge division. The same equation returns through actual original-cut native trace readouts. Full actual(M,Q) JointFiber entropy additionally requires h!=0 OR C=0; duplicate neutral slots retain only their finer sector law."
+    }
+  ],
+  "mechanization": {
+    "proof_leaves": 3,
+    "shared_definition_modules": 1,
+    "public_theorems": 36,
+    "ordered_axiom_roots": 43,
+    "owned_import": "SixBirdsBH.Thermodynamics.WorkTerms",
+    "owned_audit": "SixBirdsBH.Thermodynamics.WorkTermsAudit",
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "boundary": "New mass/entropy derivatives, finite identities, reference corrections and original/native/whole-fiber returns are kernel checked. The exact Q(sqrt2) and JSON/Python interpreters are not newly kernel formalized. Accepted code, independent RN geometry, count/readout and normalization proofs/reviews carry unchanged."
+  },
+  "exact_model": {
+    "certificate": "certificates/charge_work_v1.json",
+    "receipt": "review/execution/P7_FIRST_LAW_v01/FIRST_LAW_TOY_a1.json",
+    "code": ["src/six_birds_bh/charge_work.py", "scripts/check_charge_work.py"],
+    "arithmetic": "Exact rational-pair arithmetic in Q(sqrt2), positive-root interpretation and exact rational square comparisons; log2 remains a positive symbolic factor in natural-log entropy. No floating arithmetic or interval-zero equality inference.",
+    "checks": {"source_shells": 18, "source_density_eigenvalues": 54, "exact_finite_rectangles": 17, "continuum_tangent_returns": 72, "controls": 8, "changed_reference_states": 4, "changed_reference_eigenvalues": 18, "corruptions_rejected": 16},
+    "changed_source_scope": "The reference control adds q actual interior qubits, changes diagonal catalog dimension to2^(n+q) and entropy to(n+q)*log2, and tests the required potential correction. It is a finite diagonal source control, not the unchanged native embedding.",
+    "reuse": "Accepted full quantum-code/operator/readout models are hash-bound and carried; no repeated full matrix/source run or accepted review. New finite geometric/entropy/work data and tangent contractions are independently reconstructed."
+  },
+  "proof_notes": ["review/work/P7_FIRST_LAW/Continuum.md", "review/work/P7_FIRST_LAW/Finite.md", "review/work/P7_FIRST_LAW/Source.md", "review/work/P7_FIRST_LAW/ExactSourceControls.md"],
+  "retained_original_obligations": [
+    {"consumer": "P7.C4_ADAPTER/E.C4", "status": "waiting_external", "obligation": "Delivered absolute coefficient plus actual physical area/entropy/unit/reference recognition. The current sibling availability audit retains this input; the thermodynamic identity does not supply it."},
+    {"consumer": "P9.TRANSLATION/P9.RESIDUE", "status": "unproved", "obligation": "Actual physical entropy/geometry/source recognition and stationary-to-evaporating return. The declared extension's derivative is not the derivative of an arbitrary external physical entropy from finite samples."},
+    {"consumer": "scope_boundary", "status": "not_claimed", "obligation": "J is fixed0; no rotating/Kerr work potential, moving-wall work law, universal charge-family reference or entanglement-area tangent identification is inferred."}
+  ],
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false
+}

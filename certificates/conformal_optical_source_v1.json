@@ -1,0 +1,39 @@
+{
+  "checked": {
+    "anomaly_coefficients": 3,
+    "canonical_material_stiffness_bill": true,
+    "complete_noncommuting_cubic_determinant": true,
+    "complete_optical_vertices": 3,
+    "dropped_term_controls": 2,
+    "full_levi_civita_curvature": true,
+    "full_spherical_ward_return": true,
+    "material_action_and_Ward": true,
+    "nonlinear_advected_profile_Hessian": true,
+    "physical_frequency_conjugation": true,
+    "physical_source_jacobians": 2,
+    "physical_versus_flat_trace_control": true,
+    "radial_action_variations": 2,
+    "renormalized_loop_log_coefficients": 3,
+    "weak_regular_AF_coercivity_witness": true,
+    "weighted_Newton_identity": true
+  },
+  "old_model_runs": 0,
+  "schema": "bh-conformal-optical-source-v1",
+  "scope": {
+    "accepted_milestones": 77,
+    "actual_nonlinear_vacuum_bound": false,
+    "coupled_preparation_complete": false,
+    "nonlocal_trace_projection_replaced_by_physical_trace": true,
+    "original_formation_history_return": false,
+    "total_milestones": 85
+  },
+  "source": {
+    "a": "A-B",
+    "b": "B+a/3",
+    "combined_anomaly_over_hbar": "(Riem^2-Ric^2+BoxR)/(2880pi^2)-BoxV/(96pi^2)+V^2/(32pi^2)",
+    "kernel_endpoint": "exp(-B-a/2)",
+    "optical_operator": "q^2*(1+16piG*cN*q^2*log(q^2/muN^2))",
+    "physical_trace_equation": "-Delta b=Q/3-(4piG/3)exp(2B)*T",
+    "potential": "Vbar=exp(2B)*V"
+  }
+}

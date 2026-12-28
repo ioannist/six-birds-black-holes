@@ -1,0 +1,84 @@
+% Proof Supplement Figure 5: Global JT AdS_2 strip, shifted apparent horizon, collector, and cuts.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,patterns}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[
+  ax/.style={-{Stealth[length=6pt]},thick},
+  lbl/.style={font=\scriptsize,align=left}
+]
+% Strip boundaries sigma = -pi/2 and +pi/2
+\fill[black!4] (-3.2,0) rectangle (3.2,7.4);
+\draw[very thick,black] (-3.2,0) -- (-3.2,7.4);
+\draw[very thick,black] (3.2,0) -- (3.2,7.4);
+
+% Axes and ticks (tau axis cleanly left of strip)
+\draw[ax] (-3.85,0) -- (3.9,0) node[right] {\(\sigma\)};
+\draw[ax] (-3.85,0) -- (-3.85,7.7) node[above] {\(\tau\)};
+\node[below,font=\scriptsize] at (-3.2,-0.08) {\(-\frac{\pi}{2}\)};
+\node[below,font=\scriptsize] at (0,-0.08) {\(0\)};
+\node[below,font=\scriptsize] at (0.68,-0.08) {\(\sigma_{\rm c}\)};
+\node[below,font=\scriptsize] at (3.2,-0.08) {\(+\frac{\pi}{2}\)};
+
+% Unshifted throat sigma = 0
+\draw[dashed,black!55,semithick] (0,0) -- (0,7.4);
+\node[font=\tiny,rotate=90,above] at (-0.08,5.95) {throat \(\sigma=0\)};
+
+% Shifted timelike apparent horizon P(p,m) = 0 in sigma < 0
+\draw[very thick,dash dot,black] (-0.15,0.4) .. controls (-0.65,2.0) and (-1.05,4.2) .. (-1.35,7.2);
+\node[lbl,anchor=west,fill=white,inner sep=1.5pt] at (-3.08,6.78) {shifted timelike\\apparent horizon\\\(P(p,m)=0\) (\(\sigma<0\))};
+
+% Collector worldline sigma = sigma_c = 1/20
+\draw[very thick,black] (0.68,0) -- (0.68,7.4);
+\node[lbl,anchor=west,fill=white,inner sep=1.2pt] at (0.85,6.95) {collector \(\sigma_{\rm c}=\tfrac1{20}\)};
+
+% Early operations near v_H and holder paths A and B boarding before v = p_H + 14.1M
+\fill (-0.45,0.65) circle (1.8pt) node[left,font=\scriptsize\bfseries] {\(A\)};
+\fill (0.24,0.65) circle (1.8pt) node[below right,font=\scriptsize\bfseries] {\(B\)};
+\draw[-{Stealth[length=4.5pt]},thick,black] (-0.45,0.65) .. controls (-0.02,1.25) and (0.36,1.55) .. (0.68,1.85);
+\draw[-{Stealth[length=4.5pt]},thick,black!75] (0.24,0.65) .. controls (0.44,1.10) and (0.58,1.40) .. (0.68,1.65);
+\node[lbl,anchor=west,fill=white,inner sep=1.5pt] (hb) at (-3.08,2.40) {holders board\\before \(v=p_H+14.1M\)};
+\draw[-{Stealth[length=4pt]},semithick] (-1.55,2.00) -- (-0.42,1.05);
+
+% Outgoing F/D null rays (drawn BEFORE cuts; label placed cleanly between tau=34/25 and tau_JT=69/50!)
+\draw[-{Stealth[length=4.5pt]},semithick,dotted,black!85] (-1.45,0.75) -- (0.68,2.75);
+\draw[-{Stealth[length=4.5pt]},semithick,dotted,black!85] (-0.85,0.75) -- (0.68,2.15);
+\draw[-{Stealth[length=4.5pt]},semithick,dotted,black!85] (0.68,2.75) -- (2.25,5.95);
+\draw[-{Stealth[length=4.5pt]},semithick,dotted,black!85] (0.68,2.15) -- (2.35,5.55);
+
+% CORRECTED ORDER OF COMPLETED-OPERATION CUTS: 4/3 < 101/75 < 34/25 < 69/50 < 1.47!
+\draw[semithick,dashed,black] (-3.2,3.15) -- (3.2,3.15);
+\node[left,font=\scriptsize] at (-3.90,3.15) {\(\tau_{\rm dec}=\tfrac{101}{75}\)};
+
+\draw[semithick,dashed,black] (-3.2,3.85) -- (3.2,3.85);
+\node[left,font=\scriptsize] at (-3.90,3.85) {\(\tau=\tfrac{34}{25}\)};
+
+\draw[very thick,black] (-3.2,5.08) -- (3.2,5.08);
+\node[left,font=\scriptsize\bfseries] at (-3.90,5.08) {\(\tau_{\rm JT}=\tfrac{69}{50}\)};
+
+% Outgoing F/D label cleanly inside open band 3.85 < y < 5.08 with opaque white fill (zero line collisions!)
+\node[font=\tiny,align=center,fill=white,inner sep=1.2pt,draw=black!35,rounded corners=1pt] at (1.92,4.46) {outgoing \(F,D\)\\(\(D\) in \(\sigma<0.285\))};
+
+\node[draw=black,rounded corners=2pt,fill=white,text=black,inner sep=3pt,font=\scriptsize,align=left,anchor=west] at (3.45,5.08) {\textbf{Common cut \(\tau_{\rm JT}=69/50\):}\\empty context, original Bell(\(D\),\(\mathrm{Ref}\)):\\held memory on \(\sigma_{\rm c}\) (\(\ge\tfrac{63999}{64000}\)) vs.\\every simultaneous normal decoder\\on commuting outgoing algebra (\(\le\tfrac{32001}{64000}\))};
+
+% Late ticks on collector (v >= p_H + 248M, tau > 1.47)
+\fill (0.68,6.25) circle (2pt);
+\node[left,font=\scriptsize] at (-3.90,6.25) {\(\tau>1.47\)};
+\draw[dotted,black!55] (-3.2,6.25) -- (3.35,6.25);
+\node[lbl,anchor=west] at (3.45,6.30) {late ticks on \(\sigma_{\rm c}\)\\(\(v\ge p_H+248M\))};
+
+% Right-side annotations for other cuts & exterior signs (well separated vertically!)
+\node[lbl,anchor=west] at (3.45,3.15) {post-decode, pre-handoff cut};
+\node[lbl,anchor=west] at (3.45,3.85) {capture, counterphase \& handoff done};
+\node[lbl,anchor=west] at (3.45,1.80) {\textbf{Right exterior} (\(\sigma>0\)):\\reference \(\Phi_{0,p}>0>\Phi_{0,m}\); actual signs\\kept on occupied compact regions};
+
+% External flat Dirac wire ring coupled across BOTH strip ends sigma = +/- pi/2 (well clear of +/-pi/2 ticks!)
+\draw[semithick,dashed,black!80] (-3.2,0.55) -- (-3.55,0.55) -- (-3.55,-0.88) -- (3.55,-0.88) -- (3.55,0.55) -- (3.2,0.55);
+\node[fill=white,inner sep=1.2pt,font=\scriptsize] at (0,-0.88) {external flat auxiliary Dirac wire coupled at both ends \(\sigma=\pm\frac{\pi}{2}\) (antiperiodic ring)};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,300 @@
+% Sources: CLAIMS C-01, C-02, C-03a, N4, Part A2; OUTLINE U3.1-U3.3.
+\section{One framework and conditional finite closure}\label{sec:s03}
+
+% --- U3.1: framework, constructed finite layer, translation, terminal-test completeness and strictness. Rows: C-01.
+Which dynamical ingredients actually force the finite island law, exact recovery, and a Bell
+threshold to hold together—and is rapid scrambling strictly necessary? This section answers both
+questions. The conditional closure theorem (Theorem~\ref{thm:closure}) isolates three exact premises
+that yield all six finite closure targets with zero residual, met by the five-qubit circuit and by a
+separate rainbow circuit. Section~\ref{sec:s03-scrambling} then shows on a padded rainbow family that
+all six targets hold even when a two-copy scrambling test fails. A separate approximate assembly
+bounds island-law error where exact agreement fails, with an instance on 127 qubits.
+
+\subsection{The finite unitary framework and the constructed finite layer}\label{sec:s03-layer}
+
+Ordinary quantum-circuit statements treat coarse entropy predictions and gate-level decoding costs in
+separate formalisms. Putting both on one accountable footing—so an abstract theorem speaks directly
+about the same gate words, outcomes, and resource caps read on actual emitted radiation—requires a
+typed finite layer built on one-way emission.
+
+The theorem lives in a finite unitary framework generalizing two features of the five-qubit circuit:
+gates touch only qubits still in the hole, and qubits leave the hole once and for all. On this
+framework rests the constructed finite layer of Section~\ref{sec:s01}, using the following terms
+(formalized in Appendix~\ref{app:b}).
+
+\begin{definition*}[Terms of the constructed finite layer]\leavevmode
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item A \defterm{typed description} declares which states it applies to and which values it can return.
+\item A \defterm{legal chronological instrument} lists its gates and measurements, the qubits it may
+act on at each clock, and its resource budgets; legality is the one-way rule of Section~\ref{sec:s01}.
+On the five-qubit circuit, instructions come from the declared gate language, and the decoder's
+ancilla cap of~1 is one of the declared budgets.
+\item The \defterm{constructed host} is a finite space of preparation labels, admitted settings, and
+visible histories, each with its state and probability; it carries probability laws, branches of
+positive probability, and the instruments and witnesses below.
+\item A \defterm{whole-prefix instrument} runs the lawful operations up to a chosen clock, keeps their
+visible outcome record, and sums over unrecorded Kraus histories while keeping live ancillas so the
+run can continue.
+\item A \defterm{strictness witness} is a pair of admitted inputs, or of supported histories, that a
+coarser view cannot tell apart while a declared finer view or test law can.
+\item An \defterm{admitted context} fixes an allowed sequence of operations with its ancilla pool; a
+separate rule may read its visible record.
+\end{itemize}
+\end{definition*}
+
+A bounded translation carries these objects to the radiation. Within admitted contexts and its stated
+bounds (Appendix~\ref{app:b}), the translation preserves the native gate sequence, the selected outputs
+and the resource costs. It also keeps the retained blocks, namely the reference registers, the
+formation register, any formation purifier and the wires still inside, until their specified discards.
+The existence of these objects and the preservation properties of the translation are Lean-core
+results. The layer is a finite construction and identifies no physical spacetime.
+
+On a known schedule, the admitted terminal tests—every bounded measurement allowed on the final
+emitted radiation—see exactly the current radiation state (Lean-theory,
+Appendix~\ref{sec:s03-terminal}). The same result supplies one of the layer's strictness witnesses: a
+pair of sources that clock, spectrum, and single-wire \(Z\)-outcome distributions (single-wire bins)
+do not separate, but that one admitted test does.
+
+\subsection{The conditional closure theorem}\label{sec:s03-exact}
+
+% --- U3.2: the exact conditional closure theorem; premise supply by the five-qubit and rainbow circuits; the padded rainbow circuits (O2). Rows: C-02 (exact clause), with C-03a and C-13 pointers.
+Figure~\ref{fig:closure} maps the logic of the conditional closure theorem, previewed in
+Section~\ref{sec:s01}, which is an exact implication about legal schedules.
+
+\begin{definition*}[Terms of Theorem~\ref{thm:closure}]\leavevmode
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \(m\) is the number of diary qubits, and \(\delta\in[0,1]\) is the Bell tolerance.
+\item \(\Kisl\) is the deterministic finite island law at nonnegative integer shift \(\meff\): from
+each reading it moves with probability one to a single successor.
+\item The statistical observation here pairs the clock with the radiation Rényi-2 entropy rounded down
+(floored) to an integer and capped at the wire count.
+\item A \emph{total kernel} assigns a next-step law to every row, including rows that never occur;
+Theorem~\ref{thm:closure} compares total kernels by their predictive KL loss.
+\item A \defterm{valid cut} is a clock at which the named pair exists, one wire in the radiation and
+one in the hole.
+\end{itemize}
+\end{definition*}
+
+
+\begin{theorem}[The conditional closure theorem]\label{thm:closure}
+\grade{Lean-core}
+Fix a legal finite schedule, a preparation family, and a joint finite law on clocks and preparation
+labels. Fix a valid cut, a named pair at that cut, and a member of the family for the Bell test.
+Assume three premises.
+\begin{enumerate}
+\item[(i)] \emph{Rows.} On every row of positive probability, the schedule's actual transition row
+equals \(\Kisl\).
+\item[(ii)] \emph{Bell test.} The actual Bell test on the named pair, with any retained reference of
+the chosen member included, returns YES with probability at least \(1-\delta\), where
+\(0\le\delta\le1\).
+\item[(iii)] \emph{Cap.} The coherent decoder may use at least \(m\) fresh ancillas.
+\end{enumerate}
+Recovery is measured on the schedule's primary preparations. Descriptive recovery uses the
+conditioned classical catalogue of diary and formation values. Classical operational recovery uses
+one measurement on the formation-purified classical preparations, with the purifier out of reach.
+Coherent recovery uses one channel that keeps the reference of a Bell-entangled diary, again with the
+formation purifier out of reach. Then the following hold.
+\begin{enumerate}
+\item \emph{Derived predictive conclusions (from premise~(i) and determinism of \(\Kisl\)).} The
+intrinsic prediction deficit vanishes, and the total kernels of least predictive KL loss are exactly
+those that agree with \(\Kisl\) on every row of positive probability.
+\item \emph{Derived resource attainment (from legality and premise~(iii) alone).} Call the first clock
+at which the reference-entangled diary can be recovered exactly without any hole wire the
+\defterm{coherent recovery onset}. Before it, no radiation-only channel or native code recovers
+exactly. From it on, an explicit code in the declared language attains the least gate depth at the
+fixed cap, obeying the compiler bound of Appendix~\ref{app:b}. At those clocks a \defterm{depth budget},
+an allowed number of gate layers, is sufficient exactly when it is at least the attained least depth,
+and insufficient exactly when it is smaller.
+\item \emph{Assembled zero-residual certificate (all six finite closure targets).} Combining the derived
+predictive conclusion with premises~(i)--(ii) and the schedule's separately proved least
+interior-access budgets yields all six finite closure targets in order. They are (a)~zero intrinsic
+prediction deficit (derived above) and (b)~exact row agreement with \(\Kisl\) on positive-probability
+rows (premise~(i)). They are joined by (c)~descriptive, (d)~classical operational, and (e)~coherent
+recovery at their least interior-access budgets at the chosen cut, and (f)~Bell YES probability at
+least \(1-\delta\) on the named pair (premise~(ii)). The six-coordinate \defterm{closure residual}—intrinsic
+prediction deficit, island-law error, the three interior-wire shortfalls, and the Bell-threshold
+shortfall—is therefore zero.
+\end{enumerate}
+\end{theorem}
+
+The structure of the theorem makes explicit which premise does what. Two conclusions are derived from
+the premises rather than restated. Zero intrinsic prediction deficit and the optimal-kernel
+characterization follow from (i) together with the determinism of \(\Kisl\). Native decoding-depth
+attainment follows from legality and the cap~(iii) alone and therefore survives a failure of
+premise~(i). The assembled certificate in item~3 packages only the derived zero intrinsic prediction deficit~(a)
+with the two supplied targets and the three separately proved least interior-access budgets~(c)--(e).
+Here row agreement~(b) comes from~(i) and the Bell threshold~(f) from~(ii); together they form one
+zero residual. The KL-optimal kernel characterization and the resource attainment of item~2 remain
+separate conclusions.
+
+In words: if the actual next-step law equals the finite island law wherever the current clock and
+entropy occur, the description loses nothing for prediction and the finite island law makes no
+error. With the Bell and cap premises as well, prediction, recovery and the Bell target hold together
+on one schedule with zero residual. An optimal kernel may still differ from \(\Kisl\) on rows that
+never occur. When the rows do disagree, Section~\ref{sec:s05} shows that on a row of positive
+probability the actual conditional law reaches the predictive minimum and \(\Kisl\) does not.
+
+\begin{proof}[Proof sketch]
+Fix a row of positive probability. \(\Kisl\) is deterministic and agrees with the actual law there,
+so every history of positive probability on that row has the same next reading. The microscopic history
+then adds nothing to the prediction, and the finite island law has zero error on the rows of positive probability;
+these give (a) and (b). The Bell premise gives (f), and the separately proved least budgets give
+(c)--(e), so the residual vanishes. Legality and the cap give the resource conclusion. The full proof
+is in Appendix~\ref{app:b}.
+\end{proof}
+
+The ingredients have precedents. Osuga and Page model evaporation by unitary qubit
+transport~\cite{osuga2018qubit}. Penington treats an evaporating AdS/CFT black hole with absorbing
+boundary conditions~\cite{penington2020entanglement}. He obtains its radiation entropy curve from the
+transition of the quantum extremal surface, and the Hayden--Preskill recovery criterion from
+entanglement wedge reconstruction. Akers et al.\ build a microscopic model with Page behaviour, a
+quantum-extremal-surface match and Hayden--Preskill recovery~\cite{akers2024black}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig10_closure.pdf}
+\caption{\textbf{Conditional closure separates derived conclusions from the assembled zero-residual
+certificate.} Logical map of Theorem~\ref{thm:closure} (Lean-core). Premise~1 and determinism of
+\(\Kisl\) derive zero intrinsic prediction deficit~(a) and characterize KL-optimal kernels (top).
+Legality and Premise~3 alone derive native decoding-depth attainment from coherent recovery onset
+(dashed, bottom). Separately, combining derived~(a) with supplied Premises~1--2 and the schedule's
+separately proved least interior-access budgets assembles the six-coordinate zero closure residual
+(middle). Both the five-qubit circuit (\(\delta=3/10\), cap~1) and the rainbow circuit meet all three
+premises; Section~\ref{sec:s03-approx} gives the separate approximate assembly and 127-qubit instance.}
+\label{fig:closure}
+\end{figure}
+\FloatBarrier
+
+\subsection{Two circuits that meet the premises}\label{sec:s03-instances}
+
+The theorem is not vacuous: the five-qubit circuit of Section~\ref{sec:s02} meets all three premises
+of Theorem~\ref{thm:closure}, and the theorem then gives a joint conclusion.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{Statistical premise.} The computed entropy paths establish it on every row of positive
+probability, the supported absorbing terminal row included: at shift~0 on \(P_1\) and at shift~1 on
+\(P_2\).
+\item \emph{Bell premise.} Both applications use the threshold \(7/10\). At cut~1 the Bell projection
+on \(\wire{C},\wire{B}\), extended by the identity on any retained reference, accepts with probability
+one in all four families.
+\item \emph{Ancilla cap.} The cap is 1, matching the single diary qubit.
+\end{itemize}
+
+There are two applications, one on \(P_1\) and one on \(P_2\). Each uses its own statistical input
+and its own Bell test, with threshold \(7/10\) and cap~1. Within each, the theorem measures recovery
+on three preparations: descriptive recovery on \(P_1\), classical operational recovery on the formation-purified \(P_3\), and
+coherent recovery on \(P_4\). Classical operational recovery on \(P_3\) is the criterion that
+Theorem~\ref{thm:one} applies on \(P_1\), tested on the accessible marginal with the formation
+purifier out of reach. One measurement is exact on that marginal exactly when it is exact on every
+formation component, so on this circuit the two tests have the same least interior-access budget. 
+
+From the three premises, each application yields all six closure targets—among them exact island
+transitions on positive-probability rows—with a vanishing closure residual, plus the resource
+conclusion at cap~1. From the first clock at which exact recovery needs no hole wire, a native code
+(Section~\ref{sec:s02}) reaches the least depth at that cap. The interior-access budgets in
+Table~\ref{tab:readouts} (computing classical operational recovery on \(P_1\)) and the least decoding
+depth of one layer at cuts 3--5 are separate theorems on this circuit (Sections~\ref{sec:s02}
+and~\ref{sec:s07}).
+
+The rainbow circuit is a second, independent instance: a five-wire schedule with one diary qubit and
+no formation register that prepares two Bell pairs and applies one Hadamard to the diary. Lean-core
+proofs give its classical and quantum Page paths and row agreement at shifts 0 and 1. In the quantum
+branch the named Bell test at cut~1 returns YES with probability one, so at threshold \(7/10\) and
+cap~1 the theorem yields all six targets. A separate Lean-core result fixes its least decoding depth
+at cut~3: one gate layer at every ancilla cap including 0, with no depth-0 decoder succeeding.
+
+The two applications stay separate. Each circuit brings its own paths, Bell test and cap, and each has
+its own targets and its own decoding result. That the rainbow decodes in one layer says nothing about
+how hard decoding is in general (Section~\ref{sec:s07}).
+
+\subsection{Scrambling and gravitational wedges}\label{sec:s03-scrambling}
+
+Is scrambling needed for these conclusions? Hayden and Preskill assume rapid mixing in their analysis
+of recovery~\cite{hayden2007black}. A padded rainbow family tests this. For each \(b\ge2\) it has
+\(n=2b+1\) wires and \(b\) Bell pairs; the first halves leave before the diary and the second halves
+after it, and the diary keeps its single Hadamard.
+
+On the class of sources common to the comparison,
+the law of this fixed gate word still yields all the closure conclusions. Its two-copy moment
+channel, however, is farther than \(1/(4\cdot2^n)\) in diamond norm from the Haar two-copy moment
+channel. That distance is the tolerance of the selected test, which asks whether the circuit is close
+to a two-copy design. So on this source class, the closure conclusions do not require the selected
+two-copy scrambling premise. A symbolic calculation in exact code covers every \(b\): it computes both laws and the Bell readout,
+and exhibits one input on which the two moment channels differ by more than the tolerance.
+
+Could a gravitational wedge supply premise (i) instead? The premise is a finite statistical payload,
+earned here on explicit schedules. A wedge would have to be recognized as such, shown independent of
+the readout it is meant to explain, exposed on the source, and matched from source to readout; each
+of these needs evidence of its own (Section~\ref{sec:s11}).
+
+\subsection{Approximate finite closure and the 127-qubit instance}\label{sec:s03-approx}
+
+Theorem~\ref{thm:closure} requires exact row agreement. A separate approximate finite closure assembly
+starts from supplied upper bounds on mean radiation purities and bounds the total-variation (TV) error
+of the finite island law. One native word is applied at the outset and emission alone advances the
+clock; the observation rounds Rényi-2 entropy to the nearest integer, ties up (rather than down as in
+Theorem~\ref{thm:closure}), which is what the purity bounds control.
+
+\begin{proposition}[The approximate finite closure assembly]\label{prop:approx}
+\grade{Lean-core}
+Let \(n\) be the total wire count. Use the declared preparation catalogues, with one diary qubit and
+no formation qubits, and fix the length of the initial native word. Draw independently a word from
+any finite law on the admitted class, a preparation label from any prior on its catalogue, and a
+clock uniform over all \(n+1\) clocks, the absorbing terminal included. Later gate suffixes are empty,
+and the next clock keeps the same word and label.
+
+Supply upper bounds on the mean radiation purity under the word law, at each cut and label. Let \(W\)
+be a set of exceptional cuts that excludes the terminal. Take the finite island law at shift zero for
+the classical catalogue and shift one for the quantum catalogue. Two TV errors are then at most
+\((|W|+A_{\rm err})/(n+1)\): the joint-law TV against the actual current marginal followed by \(\Kisl\),
+and the conditional TV weighted by the actual probabilities of the current rows. Here \(A_{\rm err}\)
+sums, over labels and over cuts outside \(W\), the bounds that the purity bounds give on the
+probability of an entropy deficit of at least \(1/4\) bit, the proposition's fixed threshold. In
+formulas,
+\begin{equation}
+A_{\rm err}=\sum_{x}\ \sum_{t\notin W}\frac{2^{\tau(t)}\,\bar P(t,x)-1}{2^{1/4}-1},\label{eq:approx-A}
+\end{equation}
+where \(x\) runs over the labels and \(\tau(t)=\min\{t,n-t+\meff\}\), with \(\meff\) the shift above.
+The supplied bound on the mean radiation purity at cut \(t\) for label \(x\) is \(\bar P(t,x)\).
+Appendix~\ref{app:b-5} gives the proof.
+\end{proposition}
+
+Both TV errors equal the probability that \(\Kisl\) mispredicts under the full law; the mean-purity
+bounds are inputs to Proposition~\ref{prop:approx}, not outputs.
+
+An explicit finite instance arises at \(n=127\) from a native-circuit ensemble built out of the
+fixed-\(Z\) brane-overlap Gram matrix of Marolf and Maxfield~\cite{marolf2020transcending}, in the
+sector where their one-boundary partition-function operator has eigenvalue \(2^n\). Among the checked
+odd sizes (\(19,31,63,127,511\)), \(n=127\) is the smallest certifying both joint failure probability
+below \(1/100\) and full-clock TV error below \(1/8\). Each drawn circuit faces six checks: radiation entropy against the island profile, absence of early
+exact-recovery leakage, and a subset recovery lower bound across cuts. The remaining three check late
+native recovery, a zero-gate control, and a Bell test on a prescribed \defterm{receiver}. Here the receiver is a prescribed \(1+1\)-dimensional model acting on
+the remaining interior wires, distinct from the four-dimensional receiver of Section~\ref{sec:s04}.
+
+\begin{proposition}[127-qubit instance]\label{prop:instance}
+\leavevmode
+\begin{enumerate}[label=(\roman*)]
+\item \emph{(Lean-focused.)} Under the unchanged circuit law, the declared preparation law, and clocks
+uniform through the absorbing terminal, the joint-law TV and the conditional TV weighted by actual
+current rows are each at most \(57355/524288<0.11\) against the finite island law.
+\item \emph{(Lean-focused, with a published concentration input.)} A single circuit drawn from that law
+passes all six checks with probability above \(99/100\).
+\item \emph{(Lean-focused, with exact code, for a stated allowance on the physical operation.)} On a
+circuit that passes, the prescribed receiver's completed Bell YES probability is at least \(383/512\)
+(about \(0.748\)), about five points above the \(7/10\) threshold. This allows a native synthesis error
+of \(1/1024\) and, separately, an error of at most \(1/1024\) in the physical operation of the
+receiver.
+\end{enumerate}
+\end{proposition}
+
+The concentration bound in (ii) uses Meckes and Meckes~\cite{meckes2013spectral} as a published input,
+and the physical-operation allowance in (iii) is a stated experimental allowance rather than a derived
+error. Because a positive-probability subset of draws breaks the clock-zero island row under both
+roundings, exact Theorem~\ref{thm:closure} does not apply here; Appendix~\ref{sec:s03-approx-notes}
+records the full construction details and module pointers, and Appendix~\ref{sec:s03-terminal} states
+terminal-test completeness and strictness.
+
+\paragraph*{Where this section leads.}
+Part~I established all six readouts on one five-qubit circuit and proved when three finite premises
+assemble into closure. Part~II now tests each puzzle beyond that circuit on general finite carriers
+and stationary spacetimes, following the order of Theorem~\ref{thm:one} and starting with information
+loss and the Page curve in Section~\ref{sec:s05}.

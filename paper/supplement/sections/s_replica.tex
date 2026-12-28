@@ -1,0 +1,759 @@
+\section{The gravitational replica models}\label{sup:rep}
+
+This section proves the continuum steps of Proposition~\ref{P-prop:replica}(iv)--(vi) and of the Dirac/JT comparison that follows it. Section~\ref{sup:rep-tfd} treats the interacting thermofield double of two JT systems, item~(vi), first because its canonical JT gauge~\eqref{sup:rep-gauge} and heated-field norm bound (Lemma~\ref{sup:rep-heat}) are reused directly in Section~\ref{sup:thermal}. Sections~\ref{sup:rep-rh}--\ref{sup:rep-coeff} construct the limiting point process of the matrix model near its spectral edge and its expansion, items~(iv) and~(v). Section~\ref{sup:rep-djt} treats the Dirac/JT comparison; its trumpet boundary measure and complex-arc bound (Lemma~\ref{sup:djt-complex}) are reused in Section~\ref{sup:moduli}.
+
+\subsection{The interacting thermofield double}\label{sup:rep-tfd}
+
+\paragraph{One system.} We use canonical JT gravity with matter as constructed in~\cite{penington2023algebras,kolchmeyer2023von}. The matter is a finite number of free Dirac fields. Let \(\mathsf C>0\) be the gravitational coupling, \(\mathsf C=2\phi_b\) in the notation of~\cite{penington2023algebras} (written \(\mathsf C=2\Phi\) with renormalized length \(\mathsf l=2\log2-2\chi\) in Section~\ref{sup:th-model} below). Strings of boundary fields, separated by factors \(e^{-sH}\) with \(s>0\), have a trace \(\tau\): the disc path integral with the string on its boundary. The product \(\langle\mathsf a,\mathsf b\rangle=\tau(\mathsf a^*\mathsf b)\) is the inner product of the two
+half-disc states, so it is positive. The completion is the Hilbert space \(L^2(\mathsf M,\tau)\) of the two-sided system. Left multiplication by strings generates the right boundary algebra \(\mathsf M\), and \(\tau\) extends to a faithful normal semifinite trace on it. The ADM Hamiltonian \(H\ge0\) of the right boundary is affiliated with \(\mathsf M\), and
+\begin{equation}\label{sup:rep-Z}
+ Z(s)=\tau(e^{-sH})=\int_0^\infty\frac{x\sinh2\pi x}{\pi^2}\,e^{-sx^2/2\mathsf C}\,dx<\infty\qquad(s>0).
+\end{equation}
+For fermions the circle has the antiperiodic spin structure, and \(\tau\) is an ordinary trace, not a supertrace. Fermion parity is an automorphism of \(\mathsf M\) that preserves \(\tau\). It is implemented on \(L^2(\mathsf M,\tau)\) by a unitary \(\Gamma\) with \(\Gamma^2=1\), so \(\tau\) vanishes on odd elements. The space is separable, since countably many strings are dense.
+
+The fields of the interaction are the heated fields \(T=e^{-aH}Ae^{-aH}\) with \(a>0\). Here \(A\) is one of the Dirac boundary fields, normalized to unit flux.
+
+\begin{lemma}\label{sup:rep-heat}
+\(\|T\|\le(\pi a)^{-1/2}e^{a/(24\mathsf C)}\).
+\end{lemma}
+\begin{proof}
+We first pass to the gauge~\eqref{sup:rep-gauge} in which \(H\) is a one-dimensional Schr\"odinger operator coupled to the positive translation generator \(L\) of the boundary Dirac field, then mollify \(\psi_p(0)\) and apply the Feynman--Kac formula together with Jensen's inequality to obtain a uniform \(\epsilon\)-independent operator bound, and finally identify the weak limit on the dense span \(\mathcal D\) of boundary strings with left multiplication by the disc insertion \(T\).
+
+In the canonical description the physical space is \(L^2(\mathbb R,d\chi)\otimes\mathcal H_{\rm matter}\), and
+\[
+ \mathsf CH=\tfrac18(p_\chi-J_3)^2+\tfrac12e^\chi L+\tfrac12e^{2\chi},\qquad A=\mathsf C^{-1/2}e^{\chi/2}\psi(0).
+\]
+Here \(L\ge0\) is the generator \(-(J_1+J_2)\) of the matter conformal group, \([J_3,L]=iL\), and \(\psi\) is the global Dirac boundary field of weight \(\frac12\) with \([J_3,\psi(0)]=\frac i2\psi(0)\)~\cite{penington2023algebras}. Let \(\mathsf U=e^{i\chi J_3}\), a unitary that acts at each \(\chi\). Then \(\mathsf U^*(p_\chi-J_3)\mathsf U=p_\chi\), \(\mathsf U^*L\,\mathsf U=e^\chi L\) and \(\mathsf U^*\psi(0)\,\mathsf U=e^{\chi/2}\psi(0)\). With \(\mathsf q=(2\mathsf C)^{-1/2}e^\chi\) and the field
+\(\psi_p(0)=\sqrt2\,\psi(0)\) in the coordinate \(p=\tan(T/2)\) of the global time \(T\),
+\begin{equation}\label{sup:rep-gauge}
+ \mathsf U^*H\,\mathsf U=\frac{p_\chi^2}{8\mathsf C}+\mathsf q^2(L+1),\qquad \mathsf U^*A\,\mathsf U=\mathsf q\,\psi_p(0).
+\end{equation}
+For the field in the coordinate \(p\), \(L\) generates translations. In its Fock space
+\[
+ \psi_p(p)=(2\pi)^{-1/2}\int_0^\infty\bigl(\mathsf a(k)e^{-ikp}+\mathsf b^*(k)e^{ikp}\bigr)dk,\qquad L=\int_0^\infty k\,(\mathsf a^*\mathsf a+\mathsf b^*\mathsf b)\,dk .
+\]
+Moving \(e^{-tL}\) through \(\mathsf a(k)\) gives a factor \(e^{-tk}\), and the norm of \(\mathsf a(f)\) is \(\|f\|_2\). So for \(s,t>0\)
+\begin{equation}\label{sup:rep-car}
+ \|e^{-sL}\psi_p(0)e^{-tL}\|\le(4\pi t)^{-1/2}+(4\pi s)^{-1/2}.
+\end{equation}
+By the Feynman--Kac formula \(\mathsf U^*T\,\mathsf U\) has an operator-valued kernel in \(\chi\). It is an integral over Brownian paths \(\chi_\sigma\), \(-a\le\sigma\le a\), with variance \(1/(4\mathsf C)\) per unit time. On each path the matter operator is, up to the scalar factor \(e^{-s-t}\le1\),
+\[
+ \mathsf q_0\,e^{-sL}\psi_p(0)e^{-tL},\qquad \mathsf q_\sigma=(2\mathsf C)^{-1/2}e^{\chi_\sigma},\quad s=\int_{-a}^0\mathsf q_\sigma^2\,d\sigma,\quad t=\int_0^a\mathsf q_\sigma^2\,d\sigma .
+\]
+By Jensen's inequality for the exponential, \(\mathsf q_0\,t^{-1/2}\le a^{-1/2}\exp\bigl(-\frac1a\int_0^a(\chi_\sigma-\chi_0)\,d\sigma\bigr)\). So the part of \eqref{sup:rep-car} with \(t\) is bounded by a positive kernel. It is the product of the free heat kernel on the interval \([-a,0]\), a contraction, and a kernel that is invariant under translations of \(\chi\). The norm of the second one is at most its integral,
+\[
+ (4\pi a)^{-1/2}\,\mathbb E\exp\Bigl(-\frac1a\int_0^a(\chi_\sigma-\chi_0)\,d\sigma\Bigr)=(4\pi a)^{-1/2}e^{a/(24\mathsf C)},
+\]
+because the exponent is Gaussian with variance \(\frac{1}{4\mathsf C}\cdot\frac a3\). The part with \(s\) is the same. The sum is the bound of the lemma.
+
+The field \(\psi_p(0)\) is a distribution. We therefore first replace it by \(\psi_\epsilon=\int\eta_\epsilon(p)\psi_p(p)\,dp\) with a mollifier \(\eta_\epsilon\ge0\) of integral one. In the momentum \(k\) this multiplies \(\mathsf a(k)\), \(\mathsf b^*(k)\) by \(\hat\eta_\epsilon(\mp k)\), with modulus at most one and with the limit one. So all bounds hold uniformly in \(\epsilon\). Let \(T_\epsilon\) be the bounded operator obtained in this way, for this insertion.
+
+\emph{The limit is the disc insertion.} Let \(\mathcal D\) be the span of the strings of boundary fields with positive factors \(e^{-sH}\) between them and at their ends, as vectors of \(L^2(\mathsf M,\tau)\). The path integral on a half-disc, with the string \(S\) on its asymptotic boundary, gives a vector \(\Psi_S\) of the canonical space \(L^2(\mathbb R,d\chi)\otimes\mathcal H_{\rm matter}\), where \(-2\chi\) is the renormalized length of the geodesic that bounds the half-disc. Cutting the disc along the geodesic between the two ends of the strings gives \(\tau(S'^*S)=\langle\Psi_{S'},\Psi_S\rangle\), and the matrix element of a string between two such vectors is the
+path integral on the region between their geodesics, so \(S\Psi_{S'}=\Psi_{SS'}\)~\cite[Section~3.3]{penington2023algebras}. This is how \(L^2(\mathsf M,\tau)\) is identified with the canonical space. The trace \(\tau\) is not the trace of operators on that space, which would diverge in the direction \(\chi\to-\infty\). In what follows the ends of the \(\chi\)-paths carry the normalizable functions \(\Psi_S\).
+
+Let \(\xi,\xi'\in\mathcal D\), written as functions of \(\chi\) with values in the Fock space, in the gauge \eqref{sup:rep-gauge}. The path integral for the string \(e^{-aH}Ae^{-aH}\) between them is
+\[
+ \int\!\!\int d\chi\,d\chi'\int\mathbb P_{\chi\chi'}(d\chi_\sigma)\;e^{-s-t}\,\bigl\langle\xi(\chi),\,\mathsf q_0\,e^{-sL}\psi_p(0)e^{-tL}\,\xi'(\chi')\bigr\rangle ,
+\]
+where \(\mathbb P_{\chi\chi'}\) is the measure of the paths from \(\chi\) to \(\chi'\) with total mass the heat kernel of \(p_\chi^2/8\mathsf C\) at time \(2a\). For almost every path \(s,t>0\), and then \(e^{-sL}\psi_p(0)e^{-tL}\) is a bounded operator, by \eqref{sup:rep-car}. With \(\psi_\epsilon\) in place of \(\psi_p(0)\) the integral is \(\langle\xi,T_\epsilon\xi'\rangle\). For a fixed path the inner product converges as \(\epsilon\to0\): the factors \(\hat\eta_\epsilon(\mp k)\) converge boundedly, so the operators converge strongly. For all \(\epsilon\) the integrand is at most
+\(\|\xi(\chi)\|\,\|\xi'(\chi')\|\,\mathsf q_0\,((4\pi s)^{-1/2}+(4\pi t)^{-1/2})\). Its integral over the paths is \(\|\xi(\chi)\|\,\mathsf k(\chi,\chi')\,\|\xi'(\chi')\|\) with the positive kernel \(\mathsf k\) found above, which defines a bounded operator on \(L^2(\mathbb R)\). As \(\|\xi(\cdot)\|\) and \(\|\xi'(\cdot)\|\) lie in \(L^2(\mathbb R)\), the majorant is integrable. By dominated convergence \(\langle\xi,T_\epsilon\xi'\rangle\) tends to the path integral for the string \(e^{-aH}Ae^{-aH}\), which is \(\langle\xi,T\xi'\rangle\).
+
+The \(T_\epsilon\) are uniformly bounded and \(\mathcal D\) is dense, so they converge weakly to a bounded operator \(F\) with the bound of the lemma and with \(\langle\xi,F\xi'\rangle=\langle\xi,T\xi'\rangle\) on \(\mathcal D\). Hence \(T\xi'=F\xi'\) for \(\xi'\in\mathcal D\). The operator \(T\) lies in \(L^2(\mathsf M,\tau)\), so left multiplication by it is closed. For \(\xi\) in \(L^2\) take \(\xi_n\in\mathcal D\) with \(\xi_n\to\xi\). Then \(T\xi_n=F\xi_n\to F\xi\), so \(T\xi=F\xi\).
+\end{proof}
+
+\paragraph{The coupled system.} Take two such systems, with \(\mathsf M_i\), \(\tau_i\), \(H_i\), \(Z_i\) and \(\Gamma_i\), \(i=1,2\), and heated fields \(T_{i,j}\) with \(\|T_{i,j}\|\le m_{i,j}\), \(j\in J\) finite. Write \(\mathsf H_i=L^2(\mathsf M_i,\tau_i)\). The graded product \(\mathsf M_1\hat\otimes\mathsf M_2\) has the rules
+\[
+ (\mathsf a\hat\otimes\mathsf b)(\mathsf c\hat\otimes\mathsf d)=(-1)^{|\mathsf b||\mathsf c|}\,\mathsf a\mathsf c\hat\otimes\mathsf b\mathsf d,\qquad (\mathsf a\hat\otimes\mathsf b)^*=(-1)^{|\mathsf a||\mathsf b|}\,\mathsf a^*\hat\otimes\mathsf b^*,\qquad \tau_{12}(\mathsf a\hat\otimes\mathsf b)=\tau_1(\mathsf a)\tau_2(\mathsf b).
+\]
+In \(\tau_{12}((\mathsf a\hat\otimes\mathsf b)^*(\mathsf c\hat\otimes\mathsf d))\) the two signs are \((-1)^{|\mathsf a||\mathsf b|}\) and \((-1)^{|\mathsf b||\mathsf c|}\). The product \(\tau_1(\mathsf a^*\mathsf c)\) vanishes unless \(|\mathsf a|=|\mathsf c|\), so they cancel. Hence
+\begin{equation}\label{sup:rep-W}
+ \mathsf W:L^2(\mathsf M_1\hat\otimes\mathsf M_2,\tau_{12})\to\mathsf H_1\otimes\mathsf H_2,\qquad \mathsf a\hat\otimes\mathsf b\mapsto\mathsf a\otimes\mathsf b,
+\end{equation}
+is unitary, and \(\tau_{12}\) is a faithful positive trace; it extends to a normal semifinite trace on the von Neumann algebra that acts by left multiplication. The space \(\mathsf H_1\) contains both boundaries of the first system. 
+
+\paragraph{The left boundary.} We fix the action of the fields of the left boundary, first for one system. Let \(R(\mathsf a)\xi=\xi\mathsf a\) be the right multiplication. It commutes with \(\mathsf M\), and \(R(\mathsf a)^*=R(\mathsf a^*)\), because \(\tau\) is a trace. Fermi fields on the two boundaries of a system anticommute. So for even and odd \(\mathsf a\) put
+\begin{equation}\label{sup:rep-left}
+ \mathsf L(\mathsf a)=R(\mathsf a)\quad(\mathsf a\text{ even}),\qquad \mathsf L(\mathsf a)=i\,R(\mathsf a)\,\Gamma\quad(\mathsf a\text{ odd}).
+\end{equation}
+For odd \(\mathsf a\), \(\Gamma R(\mathsf a)=-R(\mathsf a)\Gamma\). Hence \(\mathsf L(\mathsf a)^*=-i\,\Gamma R(\mathsf a^*)=i\,R(\mathsf a^*)\Gamma=\mathsf L(\mathsf a^*)\), and for odd \(\mathsf a,\mathsf b\), \(\mathsf L(\mathsf a)\mathsf L(\mathsf b)=-R(\mathsf a)\Gamma R(\mathsf b)\Gamma=R(\mathsf a)R(\mathsf b)=\mathsf L(\mathsf b\mathsf a)\). The products of an even and an odd element are clear. So \(\mathsf L\) is linear, respects the adjoint and reverses products, and \(\mathsf L(\mathsf a)\) anticommutes with the
+odd elements of \(\mathsf M\) if \(\mathsf a\) is odd.
+
+The factor \(i\) and the parity are those of the disc with the antiperiodic spin structure. A half-disc state is an even string \(\mathsf x\) such as \(e^{-\beta H/2}\), and \(\mathsf L(\mathsf a)\mathsf x=i\,\mathsf x\mathsf a\). Thus a field on the left boundary is the same field inserted at the other end of the string, rotated by the angle \(\pi\) along the boundary circle, and a component of weight \(\frac12\) gets the factor \(e^{i\pi/2}\) by this rotation. Rotating once around the circle gives \(i^2=-1\), the antiperiodic sign. In the trace \(\tau\) no further sign occurs, since it is cyclic for the string on the circle. So \eqref{sup:rep-left} is the canonical field of the
+left boundary for the same dressed odd fields that enter the disc amplitudes and the interaction. The opposite orientation replaces \(i\) by \(-i\), which is the conjugation by \(\Gamma\) and changes nothing below.
+
+In the coupled system the same rule holds with the right multiplication of \(\mathsf M_1\hat\otimes\mathsf M_2\) and the total parity, which is \(\Gamma_1\otimes\Gamma_2\) under \(\mathsf W\). For odd \(\mathsf a\in\mathsf M_1\) the graded product gives \((\mathsf x\hat\otimes\mathsf y)(\mathsf a\hat\otimes1)=(-1)^{|\mathsf y|}\mathsf x\mathsf a\hat\otimes\mathsf y\), so this right multiplication is \(R(\mathsf a)\otimes\Gamma_2\) under \(\mathsf W\), and
+\[
+ \mathsf L_{12}(\mathsf a\hat\otimes1)=i\,\bigl(R(\mathsf a)\otimes\Gamma_2\bigr)(\Gamma_1\otimes\Gamma_2)=\mathsf L_1(\mathsf a)\otimes1 .
+\]
+Left multiplication by \(\mathsf a\hat\otimes1\) is \(\mathsf a\otimes1\). So both boundary algebras of the first system act on the first factor alone, and there exactly as without the second system. The state of the first system, both boundaries included, is therefore given by the reduced density operator on \(\mathsf H_1\), which is obtained by tracing out \(\mathsf H_2\).
+
+
+The interacting Hamiltonian is
+\begin{equation}\label{sup:rep-h}
+ h=H_1+H_2+\lambda V,\qquad V=i\sum_{j\in J}\bigl(T_{2,j}^*T_{1,j}-T_{1,j}^*T_{2,j}\bigr)=-i\sum_{\mathsf w\in\{\pm\}\times J}Q_{1}(\mathsf w)\hat\otimes Q_{2}(\mathsf w),
+\end{equation}
+where \((Q_1,Q_2)(+,j)=(T_{1,j},T_{2,j}^*)\) and \((Q_1,Q_2)(-,j)=(T_{1,j}^*,T_{2,j})\). The operator \(V\) is self-adjoint, even and bounded. So \(h\) is self-adjoint, bounded below and affiliated with the product algebra. Put
+\[
+ h_0=H_1+H_2,\qquad Z_{12}=\tau_{12}(e^{-\beta h}),\qquad w=2|\lambda|\sum_jm_{1,j}m_{2,j}\ge\|\lambda V\|,\qquad \beta>0 .
+\]
+
+\begin{proposition}\label{sup:rep-tfdprop}
+Let \(z=\frac\beta2+it\) with \(t\) real, and let \(X=\mathsf W(e^{-zh})\in\mathsf H_1\otimes\mathsf H_2\).
+\begin{enumerate}[label=(\roman*)]
+\item \(e^{-\beta w}Z_1(\beta)Z_2(\beta)\le Z_{12}\le e^{\beta w}Z_1(\beta)Z_2(\beta)\), and \(\|X\|^2=Z_{12}\).
+\item For \(1\ge s_1\ge\dots\ge s_k\ge0\) and \(\mathsf w_1,\dots,\mathsf w_k\in\{\pm\}\times J\) put
+\[
+ W_i(\mathsf w;s)=e^{-(1-s_1)zH_i}Q_i(\mathsf w_1)e^{-(s_1-s_2)zH_i}Q_i(\mathsf w_2)\cdots Q_i(\mathsf w_k)e^{-s_kzH_i}.
+\]
+These are elements of \(\mathsf H_i\), depend continuously on \(s\), have parity \((-1)^k\), and
+\(\|W_i(\mathsf w;s)\|\le Z_i(\beta)^{1/2}\prod_lm_{i,j(\mathsf w_l)}\). For \(k=0\), \(\|W_i\|^2=Z_i(\beta)\). The inner product \(\langle W_i(\mathsf w;s),W_i(\mathsf w';s')\rangle\) is the disc amplitude of system \(i\) with the string \(W_i(\mathsf w;s)^*W_i(\mathsf w';s')\) on its boundary.
+\item With \(\sigma_k=(-i)^k(-1)^{k(k-1)/2}\) and \(\Delta_k\) the simplex of (ii), for every \(K\ge0\)
+\[
+ \Bigl\|X-\sum_{k=0}^K(-z\lambda)^k\sigma_k\sum_{\mathsf w}\int_{\Delta_k}W_1(\mathsf w;s)\otimes W_2(\mathsf w;s)\,ds\Bigr\|\le Z_{12}^{1/2}\,e^{\beta w/2}\,\frac{(w|z|)^{K+1}}{(K+1)!}.
+\]
+\item There are numbers \(p_k\ge0\) with sum one and vectors \(u_k\in\mathsf H_1\), \(v_k\in\mathsf H_2\), \(k\in\mathbb N\), with \(X=\sum_k(Z_{12}p_k)^{1/2}u_k\otimes v_k\) in norm. The \(u_k\) with \(p_k>0\) are orthonormal, and so are the \(v_k\); the others are zero. The \(p_k\) are the eigenvalues of the reduced density operator of the first system in the state \(Z_{12}^{-1/2}X\).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(ii) In \(L^p(\mathsf M_i,\tau_i)\), \(\|e^{-rzH_i}\|_{2/r}=Z_i(\beta)^{r/2}\) for \(0<r\le1\), because the real part of \(z\) is \(\beta/2\). For \(r=0\) the operator norm is one. The gaps \(1-s_1,\ s_1-s_2,\dots,s_k\) add up to one, so Hölder's inequality for the trace gives the bound, and equality for \(k=0\). \emph{Continuity.} At a given \(s\) some gap is positive, say at least \(2\rho\) near \(s\). Then \(W_i\) is a product \(\mathsf L\,e^{-\rho zH_i}\,\mathsf R\), where \(\mathsf L\) and \(\mathsf R\) are
+bounded and they and their adjoints depend strongly continuously on \(s\). Since \(e^{-\rho zH_i}\in L^2\), left multiplication by \(\mathsf L\) and right multiplication by \(\mathsf R\) act on it continuously. The parity is clear, as each \(Q_i\) is odd. The last statement is the definition of the trace. In that string every arc between two insertions contains the factor \(e^{-(a_i+a_i)H_i}\) of the heated fields, so the real parts of all arcs are positive, with sum \(\beta+2a_i(k+k')\).
+
+(i) The expansion of \(e^{-\beta h}\) in \(\lambda V\) has a \(k\)-th term with \(L^1\)-norm at most \(Z_1(\beta)Z_2(\beta)(\beta w)^k/k!\), by Hölder's inequality with \(\tau_{12}(e^{-\beta h_0})=Z_1(\beta)Z_2(\beta)\). This proves the upper bound. The lower bound follows in the same way with \(h\) and \(h_0\) exchanged. Finally \(\|X\|^2=\tau_{12}(e^{-\bar zh}e^{-zh})=Z_{12}\).
+
+(iii) Iterate Duhamel's formula \(e^{-zh}=e^{-zh_0}-z\int_0^1e^{-szh}\lambda V\,e^{-(1-s)zh_0}ds\). After \(K+1\) steps the remainder is an integral over a simplex of volume \(1/(K+1)!\). Its integrand has one factor \(e^{-r_0zh}\), \(K+1\) factors \(\lambda V\), and factors \(e^{-r_lzh_0}\), with \(\sum r_l=1\). By Hölder's inequality its norm is at most
+\[
+ (w|z|)^{K+1}Z_{12}^{r_0/2}\bigl(Z_1(\beta)Z_2(\beta)\bigr)^{(1-r_0)/2}\le(w|z|)^{K+1}Z_{12}^{1/2}e^{\beta w/2},
+\]
+where the last step is (i). In the \(k\)-th term insert the second form of \(V\) in \eqref{sup:rep-h}. The factors \(e^{-rzh_0}=e^{-rzH_1}\hat\otimes e^{-rzH_2}\) are even. Moving the \(k\) odd factors \(Q_1\) to the left through the factors \(Q_2\) gives the sign \((-1)^{k(k-1)/2}\). So the integrand is \((-i)^k(-1)^{k(k-1)/2}\,W_1\hat\otimes W_2\), and \(\mathsf W\) maps it to \(\sigma_kW_1\otimes W_2\). No other parity factor
+appears, because \eqref{sup:rep-W} contains none.
+
+(iv) The vector \(X\) defines a Hilbert--Schmidt operator from the conjugate space of \(\mathsf H_2\) to \(\mathsf H_1\), with Hilbert--Schmidt norm \(\|X\|=Z_{12}^{1/2}\). Its singular value decomposition is the stated sum, with singular values \((Z_{12}p_k)^{1/2}\). If there are finitely many, the sequences are continued by zero. The reduced density operator is this operator times its adjoint, divided by \(Z_{12}\).
+\end{proof}
+
+Lean derives from the proposition everything that item (vi) states: the bound \(\sum_kp_k^{1/2}\le e^{(|z|+\beta/2)w}\), the replica moments as limits of sums over products of disc amplitudes joined along the replica cycles, the continuation of \(\sum p_k^s\) to \(\operatorname{Re}s>\frac12\), and the entropy as minus its derivative at \(s=1\). The odd terms of the expansion are kept: in a replica cycle the bra and ket strings can all be odd.
+
+\subsection{The matrix model near its edge}\label{sup:rep-rh}
+
+This and the next two subsections prove the continuum inputs of items (iv) and (v): the limit of the native-wall matrix model at fixed gravitational strength, and its expansion for large strength. The method is the steepest-descent analysis of orthogonal polynomials~\cite{deift1999uniform}, made uniform in the parameter \(\ell\to0\) in which the two edges of the spectrum move infinitely far apart.
+
+\paragraph{The ensemble.} To construct a finite-\(M\) one-cut matrix ensemble whose spectral edge density converges as \(\ell\to 0\) to the JT disc density \(\sinh(2\pi\sqrt{2E})/(2\pi^2)\) in \eqref{sup:rep-theta}, let \(0<\ell\le1\), \(q=e^{-\ell}\), \(\mathsf Q=\prod_{m\ge1}(1-q^m)\), and \(a=2(1-q)^{-1/2}\). The potential is
+\[
+ V(x)=-\sum_{k\ge1}(-1)^kq^{k(k-1)/2}\,\frac{1+q^k}{k}\,T_{2k}(x/a),
+\]
+where \(T_{2k}\) denotes the Chebyshev polynomial of the first kind of degree \(2k\). This potential is an entire function, and the \(M\) eigenvalues have joint density proportional to \(\prod_{i<j}(x_i-x_j)^2\prod_ie^{-MV(x_i)}\) on \([-b,b]^M\), \(b=a(1+\ell^2/32)\). (Lean's wall is the smaller of two expressions; since \(\cosh(\ell/2)-1\ge\ell^2/8\), it is this one.) The physical energy is \(E=(a-x)/(a\ell^2)\), so the upper edge \(x=a\) is \(E=0\), the lower edge is \(E=L\) with \(L=2/\ell^2\), and the walls lie at \(E=-\frac1{32}\) and \(E=L+\frac1{32}\).
+Put
+\[
+ \kappa=2M\ell\,\mathsf Q^3(1-q)^2 .
+\]
+In this subsection \(\kappa\) denotes this number, and \(M\) is an integer. On Lean's path \(\ell=1/(n+1)\) and \(M\) is the least integer for which this number is at least the prescribed value, so it converges to the prescribed value from above.
+
+\begin{lemma}\label{sup:rep-eq}
+Write \(x=a\cosh u\). The equilibrium measure \(\mu\) of \(V\) is supported on \([-a,a]\). The function \(\Phi=V-2\int\log(\cdot-y)\,\mu(dy)+\text{const}\), with the constant that makes it vanish at \(x=a\), is
+\[
+ \Phi=4\mathsf Q^3\int_0^u\sinh^2v\;\mathsf P(v)\,dv,\qquad \mathsf P(v)=\prod_{m\ge1}\Bigl(1-\frac{\sinh^2v}{\sinh^2(\ell m/2)}\Bigr).
+\]
+\end{lemma}
+\begin{proof}
+For \(x=a\cos\theta\) and \(y=a\cos\varphi\), \(\log|x-y|=\log\frac a2-\sum_{j\ge1}\frac2j\cos j\theta\cos j\varphi\). So the even measure with \(\int\cos2k\varphi\,d\mu=\frac12(-1)^kq^{k(k-1)/2}(1+q^k)\) satisfies \(2\int\log|x-y|\mu(dy)-V=\) const on \([-a,a]\). Its density in \(\varphi\in[0,\pi]\) is \(\frac1\pi\sum_{k\in\mathbb Z}(-1)^kq^{k(k-1)/2}e^{2ik\varphi}\) up to the symmetrization \(\varphi\to-\varphi\). By Jacobi's triple product it equals
+\(\frac1{2\pi}\mathsf Q\,|1-e^{2i\varphi}|^2\prod_{m\ge1}|1-q^me^{2i\varphi}|^2=\frac2\pi\mathsf Q^3\sin^2\varphi\,\mathsf P(i\varphi)\), because \(|1-q^me^{2i\varphi}|^2=(1-q^m)^2(1+\sin^2\varphi/\sinh^2(\ell m/2))\). It is positive, so \(\mu\) is a probability measure. On the cut, \(\Phi(a\cosh i\theta)=-2\pi i\mu([a\cos\theta,a])\), which is the stated integral. Both sides are analytic in \(u\) for \(0<\operatorname{Re}u\) and in a neighbourhood of the imaginary segment, so they agree. For real \(0<u<\ell/2\) every factor of \(\mathsf P\) is positive, so \(\Phi>0\) between the edge and the wall. Hence \(\mu\) is the equilibrium measure.
+\end{proof}
+
+At the left edge \(\Phi=\mp2\pi i\) on the two sides of the cut. As \(M\) is an integer, \(e^{M\Phi}\) has the same form at both edges. In physical variables \(M\Phi=-2\kappa\int_0^EY_\ell(z)\,dz\), where \(Y_\ell\) converges with all derivatives, uniformly on compact sets of the cut plane, to \((2\pi)^{-1}\sin(2\pi\sqrt{-2z})\), as follows from the product by \(\sinh v\simeq\ell\sqrt{-2z}\) and \((1-q)\simeq\ell\). The boundary value from \(\operatorname{Im}x>0\), which is \(\operatorname{Im}E<0\), is
+\begin{equation}\label{sup:rep-theta}
+ \theta_\ell(E):=\tfrac12M\Phi=-i\kappa\,\Xi_\ell(E),\qquad \Xi_\ell'=\pi\nu_\ell>0,\qquad \nu_\ell\to\nu(E)=\frac{\sinh(2\pi\sqrt{2E})}{2\pi^2}.
+\end{equation}
+Here \(\kappa\nu_\ell\,dE\) is \(M\mu\). The limit \(\nu\) is Lean's \lean{disk}, and \(\Xi(E)-\Xi(1)\) is \lean{phaseXi}.
+
+\paragraph{The contour.} Fix \(r=\frac1{128}\) and \(\tau=r/1024\). The error contour \(\Gamma\) consists of the circles \(|E|=r\) and \(|E-L|=r\); the wall segments \([-\frac1{32},-r]\) and their reflections; and the parts outside the circles of the two lens arcs \(u=\tau\ell\pm i\varphi\), \(0<\varphi<\pi\) (Figure~\ref{fig:sup-rh}). Let \(d\) be the distance from a point of the lens to the nearer edge.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/sup_fig4_rh_contour.pdf}
+\caption{Schematic of the steepest-descent error contour \(\Gamma\) in the complex \(E\)-plane (not to scale): branch cut \([0,L]\) (\(L=2/\ell^2\)), Airy edge circles \(|E|=r\) and \(|E-L|=r\) (\(r=1/128\)), wall segments, upper and lower lens arcs \(u=\tau\ell\mp i\varphi\) (for \(\operatorname{Im}E\gtrless 0\)), and the bounding \(\bar\partial\)-support strip \([1,2]\times\operatorname{supp}\chi\supset\operatorname{supp}\widetilde w\) (the quantities \(\bar\partial\mathsf S=\mathsf S\mathsf W\), \(\widetilde w\), the lens height \(\ge\tau/2\) over \([\frac12,3]\), and the left/right gauges \(\mathsf G_\ell,\mathsf G_\ell^{-1}\) shown in the figure are defined in the next two paragraphs).}
+\label{fig:sup-rh}
+\end{figure}
+
+\begin{lemma}\label{sup:rep-phase}
+For \(0<\ell\le1\): \(|e^{M\Phi}|\le e^{-\kappa\tau d/4}\) on the lens arcs; the arclength on them is at most \(2\,|dd|\); and \(e^{-M\Phi}\le e^{-\kappa|E|^{3/2}/6}\) on the wall segment at \(E<0\), and likewise at the other wall. For small \(\ell\), uniformly in \(M\), \(\zeta=(\frac32\cdot\frac12M\Phi)^{2/3}\) is a univalent coordinate \(\zeta=\kappa^{2/3}F_\ell(E)\) on \(|E|\le r\), with \(|F_\ell|\ge\frac12 2^{1/3}|E|\), and \(F_\ell\) converges with \(\ell\to0\).
+\end{lemma}
+\begin{proof}
+\emph{Lens.} Let \(s=\sin\varphi\), \(0\le t\le\tau\ell\) and \(A_m=\sinh^2(\ell m/2)+s^2\). Then \(\mathsf P(t+i\varphi)/\mathsf P(i\varphi)=\prod_m(1-e_m)\) with \(e_m=[\sinh^2t\cos2\varphi+\frac i2\sinh2t\sin2\varphi]/A_m\). The two distances are \(2[\sinh^2(\tau\ell/2)+\sin^2(\varphi/2)]/\ell^2\), and the same with the cosine. Outside the circles this gives \(s\ge\ell(r/2)^{1/2}\). Also \(\sum_mA_m^{-1}\le\int_0^\infty[(\ell m/2)^2+s^2]^{-1}dm=\pi/(\ell s)\). Hence \(\sup_m|e_m|\) and \(\sum_m|e_m|\) are at most \(\frac1{100}\), and so is \(|1+\sinh^2(t+i\varphi)/s^2|\). The argument of \(-\sinh^2(t+i\varphi)\mathsf P(t+i\varphi)\) is therefore at most \(\frac18\), and its modulus is at least \(e^{-1/8}s^2\mathsf P(i\varphi)\), so its real part is at least \(\frac14s^2\mathsf P(i\varphi)\ge\frac14s^2\).
+Integrate from \(i\varphi\), where \(\operatorname{Re}\Phi=0\), to \(\tau\ell+i\varphi\): \(-M\operatorname{Re}\Phi\ge M\mathsf Q^3\tau\ell s^2=\kappa\tau s^2/(2(1-q)^2)\ge\kappa\tau s^2/(2\ell^2)\). With \(v=\min(\sin^2\frac\varphi2,\cos^2\frac\varphi2)\), \(s^2\ge2v\) and \(2v/\ell^2=d-2\sinh^2(\tau\ell/2)/\ell^2\ge d/2\). This is the first claim. The arclength element is \(\ell^{-2}(\sinh^2\tau\ell+s^2)^{1/2}d\varphi\), and \(|dd|=\ell^{-2}s\,d\varphi\).
+
+\emph{Walls.} Put \(u=\ell t\). Then \(|E|=(\cosh\ell t-1)/\ell^2\in[t^2/2,t^2]\) and \(t\le\frac3{10}\) up to the wall. As \(\sinh\ell t\le\frac{16}{15}\ell t\), \(\mathsf P(\ell t)\ge\prod_m(1-(\frac{32}{15}t/m)^2)=\sin(c t)/(ct)\) with \(c=\frac{32}{15}\pi\) and \(ct<\frac{2\pi}3\), so \(\mathsf P\ge\frac14\). Since \(\sinh(\ell z)\ge(1-q)z\), \(M\Phi=2\kappa\int_0^t\sinh^2(\ell z)(1-q)^{-2}\mathsf P\,dz\ge\kappa t^3/6\).
+
+\emph{Edge.} \(\frac12M\Phi=-\kappa\int_0^EY_\ell\) and \(Y_\ell=\sqrt{-2z}\,H_\ell(z)\) with \(H_\ell\) analytic and convergent to \(H_0=\sin(2\pi\sqrt{-2z})/(2\pi\sqrt{-2z})\). On \(|z|\le r\) the argument of the sine is at most \(\pi/4\) in modulus, so \(|H_0-1|<\frac18\). Therefore \(F_0=-2^{1/3}E\,(1+\epsilon(E))\) with \(|F_0'/(-2^{1/3})-1|<\frac14\). For small \(\ell\) the same holds for \(F_\ell\) with \(\frac12\), which gives injectivity and the lower bound.
+\end{proof}
+
+\paragraph{The transformed problem.} Let \(w\colon\mathbb R\to\mathbb R\) be of class \(C^{24}\) with support in \([1,2]\), and let \(z\in\mathbb C\), \(|z|\le\rho_w\), where \(\rho_w=\rho_0/(1+\|w\|_{C^{24}})\) and \(\rho_0>0\) is a small fixed number. So \(zw\) is bounded in \(C^{24}\) by \(\rho_0\), and no constant below depends on \(w\). Consider the weight \(e^{-MV(x)}e^{zw(E(x))}\) on \([-b,b]\). Its orthogonal polynomials are encoded in the matrix \(\mathsf Y\) that is analytic off \([-b,b]\), has the jump \(\mathsf Y_+=\mathsf Y_-\begin{psmallmatrix}1&e^{-MV+zw}\\0&1\end{psmallmatrix}\), behaves as \((1+O(1/x))x^{M\sigma_3}\) at infinity, and has at most logarithmic singularities at \(\pm b\). For \(z=0\) it exists because the weight is positive.
+
+Let \(\beta(x)=(\frac{x-a}{x+a})^{1/4}\) and \(N=\frac{\beta+\beta^{-1}}2+\frac{\beta-\beta^{-1}}2\sigma_2=H\operatorname{diag}(\beta,\beta^{-1})H^{-1}\), with \(H\) a constant matrix. It has the jump \(J_0=\begin{psmallmatrix}0&1\\-1&0\end{psmallmatrix}\) on the cut. Let
+\begin{equation}\label{sup:rep-szego}
+ \log D(E)=\frac{S(E)}{2\pi i}\int_1^2\frac{z\,w(s)}{S_+(s)(s-E)}\,ds,\qquad S(E)=\sqrt{E(E-L)},
+\end{equation}
+so that \(D_+D_-=e^{zw}\) on the cut. It is linear in \(z\) and bounded, uniformly in \(E\) and \(\ell\), by a fixed constant. Here \(S_+\) is the value from \(\operatorname{Im}s>0\). For large \(|E|\) the ratio \(S(E)/S(s)\) grows at most as \(|E|^{1/2}\) up to \(|E|\sim L\) and as \(|E|/\sqrt L\) beyond. It has a limit as \(\ell\to0\), and \(\log D(\infty)=O(\ell)\). Finally extend \(w\) to the complex plane by
+\[
+ \widetilde w(x_1+ix_2)=\chi(x_2)\sum_{j=0}^{12}\frac{(ix_2)^j}{j!}w^{(j)}(x_1),\qquad|\bar\partial\widetilde w|\le C|x_2|^{12},
+\]
+with \(\chi=1\) near zero and support so small that \(\widetilde w=0\) on the lens arcs. Their height over \([\frac12,3]\) is at least \(\tau/2\).
+
+With \(g=\int\log(\cdot-y)\mu(dy)\) and the constant \(l\) of Lemma~\ref{sup:rep-eq}, put \(\mathsf T=e^{-Ml\sigma_3/2}\,\mathsf Y\,e^{-M(g-l/2)\sigma_3}\). Between the cut and the lens arc with \(\operatorname{Im}x>0\) multiply \(\mathsf TD^{\sigma_3}\) on the right by
+\(\begin{psmallmatrix}1&0\\-e^{M\Phi}D^2e^{-z\widetilde w}&1\end{psmallmatrix}\), and on the other side by the corresponding matrix with the opposite sign. The result \(\mathsf S\) has the jump \(J_0\) on the cut, jumps that differ from the identity by one off-diagonal entry \(\pm e^{M\Phi}D^2\) on the lens arcs and \(e^{-M\Phi}D^{-2}\) on the walls, and in the support of \(\widetilde w\) it satisfies \(\bar\partial\mathsf S=\mathsf S\mathsf W\) with
+\begin{equation}\label{sup:rep-dbar}
+ |\mathsf W|\le C|x_2|^{12}e^{-c\kappa|x_2|},
+\end{equation}
+because \(\operatorname{Re}M\Phi=-2\pi\kappa\nu_\ell|x_2|+O(\kappa x_2^2)\) there by \eqref{sup:rep-theta}.
+
+\emph{Local Airy parametrix and error matrix \(\mathsf R\).} Near each edge \(D_+D_-=1\). So the Airy parametrix of the untilted problem, multiplied on the right by \(D^{\sigma_3}\) and with the analytic prefactor \(ND^{-\sigma_3}(\dots)\), solves the jumps in the disc. On the circle it differs from \(N\) by the factor
+\begin{equation}\label{sup:rep-match}
+ ND^{-\sigma_3}\Bigl(1+\sum_{m=1}^{3}\zeta^{-3m/2}\mathsf a_m+O(\zeta^{-6})\Bigr)D^{\sigma_3}N^{-1},\qquad|\zeta|^{3/2}\ge c\kappa,
+\end{equation}
+with constant matrices \(\mathsf a_m\), by the asymptotic series of the Airy function. The exact factor is \(ND^{-\sigma_3}\,\Omega(\zeta)\,D^{\sigma_3}N^{-1}\) with
+\[
+ \Omega(\zeta)=\bigl(H\operatorname{diag}(\zeta^{1/4},\zeta^{-1/4})H^{-1}\bigr)^{-1}\,\mathsf{Ai}(\zeta).
+\]
+Here \(\mathsf{Ai}\) is the standard matrix of Airy functions~\cite{deift1999uniform} with the jumps \(J_0\) for \(\zeta<0\), \(\begin{psmallmatrix}1&e^{-4\zeta^{3/2}/3}\\0&1\end{psmallmatrix}\) for \(\zeta>0\), and \(\begin{psmallmatrix}1&0\\e^{4\zeta^{3/2}/3}&1\end{psmallmatrix}\) on the two lens arcs, which we continue inside the disc to the edge. It is given by one fixed function above and one below the real axis outside the lens. Between the lens arc and the cut this function is multiplied by the last matrix or its inverse, so there also it is a fixed function of \(\zeta\).
+All of them are continuous on closed sectors away from \(\zeta=0\). The analytic prefactor of the parametrix is \(ND^{-\sigma_3}(H\operatorname{diag}(\zeta^{1/4},\zeta^{-1/4})H^{-1})^{-1}\); it has no jump, since both \(ND^{-\sigma_3}\) and the inverse of the last factor have the jump \(J_0\) on the cut, up to \(D_+D_-=1\). Define \(\mathsf R=D(\infty)^{-\sigma_3}\mathsf S\,(\text{parametrix})^{-1}\), with the parametrix \(N\) outside the discs. It tends to the identity at infinity.
+
+\paragraph{The two gauges.} Near the right edge \(\beta=\ell^{1/2}b_\ell(E)\) with \(b_\ell=[-E/(2-\ell^2E)]^{1/4}\), so \(N=\mathsf G_\ell\,n_\ell(E)\) with gauge matrix \(\mathsf G_\ell=H\operatorname{diag}(\ell^{1/2},\ell^{-1/2})H^{-1}\) and \(n_\ell=H\operatorname{diag}(b_\ell,b_\ell^{-1})H^{-1}\) bounded on compact sets away from \(E=0\). Near the left edge the same holds with \(\mathsf G_\ell^{-1}\) and a fixed reflection. Norms on the half of \(\Gamma\) nearer to an edge are taken after conjugation with the matrix \(\mathsf G_\ell\) or \(\mathsf G_\ell^{-1}\) of that edge.
+
+Put \(p=1\) on the circles and walls, and \(p=e^{-\tau(d-r)/16}\) on the lens arcs. Let \(\Delta\) be the jump of \(\mathsf R\) minus one and let \(\Delta_j\) be its conjugate in the gauge of the edge \(j\). By Lemma~\ref{sup:rep-phase} and \eqref{sup:rep-match}, for \(\kappa\) above a fixed number,
+\begin{equation}\label{sup:rep-jump}
+ \Delta_j=p^2B_j,\qquad\sup|B_j|\le C/\kappa,\qquad |B_j|\le Ce^{-c\kappa}\text{ off the circles.}
+\end{equation}
+Indeed conjugation with \(n_\ell\) costs at most \(C(1+d)^{1/2}\) on a lens arc, and \(\frac14\kappa\tau d\ge\frac18\tau(d-r)+\frac18\kappa\tau d\) for \(\kappa\ge1\). Moreover \(\|p\|_{L^2(\Gamma)}\le C\), by the bound on the arclength. All constants are independent of \(\ell\), \(M\) and \(z\).
+
+\paragraph{The data at finite strength.} \emph{Let \(\ell\to0\) and let \(\kappa\ge\kappa_*\) converge to a finite value. Then the matrices \(B_j\) converge almost everywhere on \(\Gamma\), uniformly on compact sets away from the junctions, and \(pB_j\) converges in \(L^2(\Gamma)\).} At finite \(\kappa\) the jumps on the circles do not become small, and the expansion \eqref{sup:rep-match} does not give their limit. But they are explicit. In the gauge of the right edge \(N=\mathsf G_\ell\,n_\ell\), and \(\mathsf G_\ell\) cancels:
+\[
+ \mathsf G_\ell^{-1}\bigl(ND^{-\sigma_3}\Omega D^{\sigma_3}N^{-1}\bigr)\mathsf G_\ell=n_\ell\,D^{-\sigma_3}\,\Omega\bigl(\kappa^{2/3}F_\ell(E)\bigr)\,D^{\sigma_3}\,n_\ell^{-1}\qquad(|E|=r).
+\]
+By Lemma~\ref{sup:rep-phase} \(F_\ell\to F_0\) uniformly on the circle and \(|\kappa^{2/3}F_\ell|\) is bounded below; \(n_\ell\) and \(D\) converge uniformly there. The points in which the lens arcs meet the circle converge, and \(\Omega\) is continuous in each closed sector. So this matrix converges uniformly, except for arcs between the old and the new junctions, whose length tends to zero and on which it is bounded. On the lens arcs and the wall the jump is
+\(n_\ell\,(1\pm e^{M\Phi}D^2\mathsf e_{21})\,n_\ell^{-1}\), respectively \(n_\ell(1+e^{-M\Phi}D^{-2}\mathsf e_{12})n_\ell^{-1}\), with the matrix units \(\mathsf e_{21},\mathsf e_{12}\). Here \(M\Phi=-2\kappa\int_0^EY_\ell\) converges uniformly on compact sets of distances \(d\), by \eqref{sup:rep-theta} and the sentence before it. For large \(d\) use the bound \(p^2|B_j|\) and the integrability of \(p^2\). At the left edge all formulas are the same after the reflection \(x\mapsto-x\): \(V\) is even, \(N(-x)=\sigma_3N(x)\sigma_3\), and \(e^{M\Phi}\) has the same form because \(M\) is an integer. Both gauges are kept, so the jumps at the two edges converge separately, each in its own gauge, and the coupling between the edges is in the operator of the next lemma.
+
+\begin{lemma}\label{sup:rep-cauchy}
+Let \(C_-\) be the boundary value of the Cauchy integral on \(\Gamma\). In the gauges just described, the operator \(h\mapsto p\,C_-(p\,h)\) on \(L^2(\Gamma)\) is bounded uniformly for small \(\ell\). As \(\ell\to0\) it converges strongly, after the arcs are identified by arclength from their circle.
+\end{lemma}
+\begin{proof}
+\emph{One lens half.} Write it as a graph \(y(x)\), \(x\ge x_0\ge r/2\), \(x\) being the real part of the distance to the edge. From \(\ell^2x=1-\cosh(\tau\ell)\cos\varphi\) and \(\ell^2y=-\sinh(\tau\ell)\sin\varphi\) one finds \(y'=-\tanh(\tau\ell)\cot\varphi\). As \(\sin^2\varphi\ge\ell^2x\), \(|y'|\le\tau x^{-1/2}\) and \(|y''|\le\tau x^{-3/2}\). With \(\gamma(x)=x+iy(x)\) and \(m=(y(s)-y(t))/(s-t)\),
+\[
+ \frac{\gamma'(s)}{\gamma(s)-\gamma(t)}-\frac1{s-t}=\frac{i(y'(s)-m)}{(s-t)(1+im)} .
+\]
+For \(\frac t2<s<2t\) use the mean value theorem for \(y'\), otherwise the bound of \(y'\). The difference is at most \(C\tau r^{-1/2}/\max(s,t)\). By Schur's test with the weight \(t^{-1/2}\) this kernel is bounded on \(L^2(0,\infty)\). The Cauchy projection of the line has norm one. For a whole lens arc, split \(y'\) at the midpoint, where it vanishes, into the contributions of the two halves. Each has a bound of the same kind.
+
+\emph{Other pairs at one edge.} The projection on a circle and on a segment has norm at most one. Lens arcs and walls meet the circles at angles bounded below, so near a common endpoint the kernel is at most \(C/(s+t)\), which is bounded on \(L^2\). The upper and lower arcs have a distance of at least \(\tau r^{1/2}\) that increases with \(d\), and the weights on both sides make the kernel Hilbert--Schmidt. The remaining pairs are separated, with an integrable kernel.
+
+\emph{The two edges.} Let \(E=E_{\rm R}\) and \(E_{\rm L}=L-E\) be the distances from the two edges. In \(u=x/a\) the kernel from the left to the right edge is \(\ell^2dE_{\rm L}/(\ell^2(E_{\rm L}+E_{\rm R})-2)\), and the change of gauge conjugates with \(\mathsf G_\ell^{-2}=H\operatorname{diag}(\ell^{-1},\ell)H^{-1}\). In the basis given by \(H\) the matrix entries are multiplied by \(\ell^2\), \(\ell^2\), \(1\) and \(\ell^4\). So the product is bounded where both distances are at most \(L/4\), and with the weights it is Hilbert--Schmidt. One off-diagonal entry survives the limit: the edges do not decouple. If one of the distances exceeds \(L/4\), its weight is at most \(e^{-\tau(L/4-r)/16}\). The gauges and the full unweighted Cauchy operator, whose norm is at most \(C(1+L)\) by the bounds above, cost only powers of \(\ell^{-1}\).
+
+\emph{Strong convergence.} By the uniform bound it is enough to consider continuously differentiable \(h\) supported in a compact part of one arc away from the junctions. There the arcs converge with two derivatives, so the principal values and all separated kernels converge uniformly on compact sets. The weights and the integrable kernels bound the tails of the image uniformly.
+\end{proof}
+
+\begin{proposition}\label{sup:rep-rhprop}
+There are \(\kappa_*\ge1\) and \(\ell_*>0\), independent of \(w\), such that for \(\ell\le\ell_*\), \(\kappa\ge\kappa_*\) and \(|z|\le\rho_w\) the matrix \(\mathsf Y\) exists. On a fixed complex neighbourhood \(U\) of \([\frac12,3]\) for \(z=0\), and on \([\frac12,3]\) in general, \(\mathsf E:=\mathsf G_\ell^{-1}\mathsf R\,\mathsf G_\ell\) satisfies
+\[
+ \mathsf E=1+\kappa^{-1}\mathsf E_1+\kappa^{-2}\mathsf E_2+O(\kappa^{-3}),
+\]
+with its first derivative, and for \(z=0\) with every derivative. The constants are independent of \(\ell\), \(M\), \(z\) and \(w\). The \(\mathsf E_j\) depend on \(\ell\), \(E\) and \(z\) but not on \(M\), and are bounded. Everything is analytic in \(z\). If \(\ell\to0\) and \(\kappa\) converges, \(\mathsf E\) and its derivatives converge, uniformly in \(z\), and so do the \(\mathsf E_j\).
+\end{proposition}
+\begin{proof}
+We factor the error problem into a pure Riemann--Hilbert jump matrix \(\mathsf R^0\) (solved by a uniform Neumann series in the two edge gauges via Lemma~\ref{sup:rep-cauchy}) and a smooth \(\bar\partial\)-correction \(\mathsf O=1+O(\kappa^{-11})\) supported away from \(\Gamma\), then undo the lens transformation to reconstruct the unique orthogonal-polynomial matrix \(\mathsf Y\).
+
+\emph{The jump problem.} First omit \(\mathsf W\). The density \(f=\mathsf R_-\Delta\) satisfies \(f=\Delta+C_-(f)\Delta\). With \(f=ph\) in the gauges, \(h=pB+[p\,C_-(ph)]B\). By \eqref{sup:rep-jump} and Lemma~\ref{sup:rep-cauchy} the operator on the right has norm at most \(C/\kappa\le\frac12\) for \(\kappa\ge\kappa_*\). So there is a unique solution, \(\|h\|\le C/\kappa\), and \(\mathsf R^0=1+C(f)\). The determinant of \(\mathsf R^0\) has no jump, tends to one at infinity, and has at the ends and junctions of \(\Gamma\) singularities weaker than a pole. So \(\det\mathsf R^0=1\), and \(\mathsf R^0\) is invertible.
+
+On \(U\) the Cauchy integral is evaluated at a positive distance from \(\Gamma\). The part from the other edge is bounded by the computation in Lemma~\ref{sup:rep-cauchy}. This bounds \(\mathsf E-1\) and all derivatives by \(C/\kappa\). On the circles \(\Delta\) has the expansion \eqref{sup:rep-match} in powers of \(\kappa^{-1}\), with coefficients independent of \(M\). The other jumps are \(O(e^{-c\kappa})\). Iteration of the equation gives the expansion of \(\mathsf E\). As \(\ell\to0\), the operators \(h\mapsto p\,C_-(ph)\) converge strongly by Lemma~\ref{sup:rep-cauchy}, multiplication by the bounded matrices \(B_j\) converges strongly and \(pB_j\) converges in \(L^2\) by the paragraph on the data, and the evaluation kernels converge locally uniformly with uniform tails. All norms are at most \(\frac12\), so the Neumann series converges term by term, at every fixed limit of \(\kappa\).
+
+\emph{The \(\bar\partial\) problem.} Now include \(\mathsf W\), which vanishes for \(z=0\). We look for a continuous matrix \(\mathsf O\) that tends to one at infinity and satisfies \(\bar\partial\mathsf O=\mathsf O\,(\mathsf R^0N)\mathsf W(\mathsf R^0N)^{-1}\). In the gauge of the right edge the matrix on the right is bounded by \eqref{sup:rep-dbar}. The Cauchy--Green equation for \(\mathsf G_\ell^{-1}\mathsf O\mathsf G_\ell\) has an operator of norm at most
+\[
+ C\sup_{E}\int\frac{|x_2|^{12}e^{-c\kappa|x_2|}}{|x_1+ix_2-E|}\,dx_1dx_2\le C\kappa^{-12},
+\]
+where the \(x_1\)-integral over a bounded interval gives at most a logarithm. At real \(E\) the derivative costs one more power of \(|x_2|^{-1}\), since \(\int dx_1/|x_1+ix_2-E|^2=\pi/|x_2|\). So there is a unique \(\mathsf O=1+O(\kappa^{-11})\), with one derivative and analytic in \(z\); compare~\cite{mclaughlin2006dbar}. It converges as \(\ell\to0\) by dominated convergence.
+
+\emph{Reconstruction.} Put \(\mathsf R=\mathsf O\mathsf R^0\) and let \(\mathsf S\) be \(D(\infty)^{\sigma_3}\mathsf R\) times the parametrix. The support of \(\mathsf W\) does not meet \(\Gamma\) or the discs, and there the parametrix is \(N\). As \(\mathsf O\) is continuous and multiplies from the left, \(\mathsf S\) has all jumps of the transformed problem, and off the contours \(\bar\partial\mathsf S=\mathsf S\mathsf W\). Undo the lens and the other transformations and call the result \(\mathsf Y\). The \(\bar\partial\)-derivative of the triangular lens factor cancels \(\mathsf W\) by the definition of \(\mathsf W\), so \(\bar\partial\mathsf Y=0\) off \([-b,b]\). It has the
+jump and the behaviour at infinity of the orthogonal-polynomial problem for the tilted weight, and square-integrable boundary values at \(\pm b\). Its first column is holomorphic without a jump and is therefore polynomial. Its second column is the Cauchy transform of the first times the weight. Hence \(\mathsf Y\) solves the tilted problem, with logarithmic singularities at \(\pm b\), and it is the only solution, since the determinant of a solution is one.
+\end{proof}
+
+\subsection{The limiting process and its expansion}\label{sup:rep-packet}
+
+\paragraph{The kernel.} Let \(d_\pm\) be the boundary values of \(\log D\), with \(+\) from \(\operatorname{Im}x>0\), and \(\eta=\frac12(d_+-d_-)\). Undoing the transformations at two real points of \([\frac12,3]\) in the Christoffel--Darboux formula gives the kernel of the tilted ensemble with respect to \(dE\), up to a factor \(e^{s(E)-s(F)}\) that does not change the determinants. With \(\mathsf A=\mathsf E n_\ell\) and \(\upsilon=-\theta_\ell-\eta\),
+\begin{equation}\label{sup:rep-kernel}
+ K(E,F)=\frac{(-e^{-\upsilon(F)},\,e^{\upsilon(F)})\,\mathsf A(F)^{-1}\mathsf A(E)\,(e^{\upsilon(E)},\,e^{-\upsilon(E)})^{\mathsf T}}{2\pi i(F-E)} .
+\end{equation}
+The constant matrices \(\mathsf G_\ell\), \(e^{Ml\sigma_3/2}\) and \(D(\infty)^{\sigma_3}\) have cancelled. On the diagonal, with \(\mathsf t=\mathsf A^{-1}\partial_E\mathsf A\), which has trace zero,
+\begin{equation}\label{sup:rep-diag}
+ K(E,E)=\kappa\nu_\ell-\frac{\eta'}{\pi i}+\frac{\mathsf t_{11}}{\pi i}+\frac{e^{-2\upsilon}\mathsf t_{12}-e^{2\upsilon}\mathsf t_{21}}{2\pi i} .
+\end{equation}
+
+\begin{proposition}\label{sup:rep-dpp}
+For each prescribed \(\kappa\ge\kappa_*\) Lean's sequence of ensembles has the following limit. The kernels converge uniformly on \([1,2]^2\) to a continuous kernel \(K_\kappa\). There is a point process on \([1,2]\), almost surely finite, whose Laplace functional is \(\det(1-K_\kappa(1-e^{-\varphi}))\) for continuous \(\varphi\ge0\).
+\end{proposition}
+\begin{proof}
+Take \(z=0\). All factors of \eqref{sup:rep-kernel} converge with their derivatives on \([1,2]\) by Proposition~\ref{sup:rep-rhprop} and \eqref{sup:rep-theta}; near \(E=F\) write the numerator, which vanishes on the diagonal, as an integral of its derivative. Hence \(K_\ell\to K_\kappa\) in \(C^1([1,2]^2)\), where \(K_\kappa\) is continuous, real and symmetric.
+
+Each finite kernel \(K_\ell|_{[1,2]}\) is the compression to \([1,2]\) of an orthogonal-polynomial projection on \([-b,b]\), so \(0\le K_\ell|_{[1,2]}\le I\) on \(L^2(1,2)\). Uniform kernel convergence implies weak operator convergence, hence \(0\le K_\kappa\le I\). To verify that \(K_\kappa\) is trace class with trace \(\int_1^2 K_\kappa(E,E)\,dE\), complete the linear span of formal vectors \(k_E\) (\(E\in[1,2]\)) under the inner product \(\langle k_E,k_F\rangle=K_\kappa(E,F)\). The map \(f\mapsto\int_1^2 f(E)k_E\,dE\) has squared Hilbert--Schmidt norm \(\int_1^2 K_\kappa(E,E)\,dE<\infty\) and its adjoint composition is \(K_\kappa\), establishing both claims.
+
+Moreover \(\|K_\ell|_{[1,2]}-K_\kappa\|_1\to0\). Given \(\epsilon>0\), choose a finite-rank orthogonal projection \(P\) on \(L^2(1,2)\) with \(\operatorname{Tr}((I-P)K_\kappa)<\epsilon\). Weak convergence together with convergence of the diagonal integrals \(\operatorname{Tr}(K_\ell|_{[1,2]})\to\operatorname{Tr}K_\kappa\) implies \(\operatorname{Tr}((I-P)K_\ell|_{[1,2]})<2\epsilon\) for small \(\ell\). The finite-rank block \(P(K_\ell|_{[1,2]}-K_\kappa)P\) converges to zero in trace norm, while positivity bounds each off-diagonal block's trace norm by the square root of the product of its diagonal block traces, giving \(\limsup_{\ell\to0}\|K_\ell|_{[1,2]}-K_\kappa\|_1\le C\bigl(\epsilon+\sqrt{\epsilon\sup_\ell\operatorname{Tr}K_\ell|_{[1,2]}}\bigr)\); letting \(\epsilon\downarrow0\) proves trace-norm convergence.
+
+Existence of the limiting point process is explicit. Diagonalize the trace-class positive contraction as \(K_\kappa=\sum_j\lambda_j|\phi_j\rangle\langle\phi_j|\) with \(0\le\lambda_j\le1\) and \(\sum_j\lambda_j<\infty\), draw independent Bernoulli variables \(B_j\in\{0,1\}\) with \(\mathbb P(B_j=1)=\lambda_j\), and let \(S=\{j:B_j=1\}\). Since \(\sum_j\lambda_j<\infty\), the cardinality \(N=|S|\) is finite almost surely. Conditional on \(S\), sample the finite-rank determinantal projection process on \([1,2]^N\) with symmetric joint density \((N!)^{-1}\det\bigl[\sum_{j\in S}\phi_j(E_a)\phi_j(E_b)\bigr]_{a,b=1}^N\) (the empty configuration when \(N=0\)). For any continuous \(\varphi\ge0\), the conditional Laplace functional is \(\det\bigl[\delta_{jk}-\langle\phi_j,(1-e^{-\varphi})\phi_k\rangle\bigr]_{j,k\in S}\); averaging over the independent Bernoulli choices yields \(\det(1-K_\kappa(1-e^{-\varphi}))\), which by trace-norm convergence is the limit of the finite-\(M\) Fredholm Laplace functionals \(\det(1-K_\ell|_{[1,2]}(1-e^{-\varphi}))\).
+\end{proof}
+
+\begin{proposition}\label{sup:rep-expansion}
+Let \(\kappa\ge\kappa_*\).
+\begin{enumerate}[label=(\roman*),nosep]
+\item On \([1,2]\), \(K_\kappa(E,E)=\kappa\nu+d_0+\kappa^{-1}d_1+\kappa^{-2}d_2+\operatorname{Re}\frac{e^{2i\kappa\Xi}o_+-e^{-2i\kappa\Xi}o_-}{2\pi i}+O(\kappa^{-3})\), with continuous \(d_j\) independent of \(\kappa\), and with \(o_\pm\) smooth on \((\frac12,3)\) and bounded there with three derivatives, uniformly in \(\kappa\).
+\item Let \(w\) be as above, and let \(\mathsf L_w\) be the sum of \(w\) over the points. For \(|z|\le\rho_w\),
+\[
+ \log\mathbb E\,e^{z\mathsf L_w}=\kappa z\!\int\!w\,\nu\,dE+\tfrac12C_0z^2+\kappa^{-1}G_1(z)+O(\kappa^{-2}),
+\]
+where \(C_0\) is real, \(G_1\) is analytic and bounded, and the remainder is analytic in \(z\).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) Take \(z=0\) in \eqref{sup:rep-diag}. Then \(\mathsf t=n^{-1}n'+n^{-1}\mathsf E^{-1}\mathsf E'n\), and \(n^{-1}n'\) is a multiple of \(\sigma_2\). So \(\mathsf t_{11}/(\pi i)\) has an expansion in \(\kappa^{-1}\) by Proposition~\ref{sup:rep-rhprop}, with \(d_0=0\). Take real parts, as \(K_\kappa\) is real. The amplitudes are \(o_+=-\mathsf t_{21}\) and \(o_-=-\mathsf t_{12}\).
+
+(ii) At finite \(M\) let \(\mathsf F(z)=\mathbb Ee^{z\mathsf L_w}=\det(1+K(e^{zw}-1))\). Since \(e^{\rho_w\max|w|}\le\frac32\), the operator \(K(e^{zw}-1)\) has norm at most \(\frac12\). So \(\mathsf F\ne0\) and \(\log\mathsf F\) is defined. As \(\mathsf F\) is a ratio of Hankel determinants, \(\mathsf F'/\mathsf F=\int wK^{(z)}(E,E)\,dE\) with the kernel \(K^{(z)}\) of the tilted weight. Insert \eqref{sup:rep-diag}. The second term is linear in \(z\) and independent of \(\kappa\). The third is \(\kappa^{-1}\) times an analytic function of \(z\) plus \(O(\kappa^{-2})\). The matrix \(n\) enters \(\mathsf t_{11}\) alone through \(n^{-1}n'\), which has no diagonal, and the tilt enters through \(\mathsf E\).
+In the last term, \(|\partial_E(2\theta_\ell)|\ge c\kappa\). Integrate by parts; there are no boundary terms. For the part of \(\mathsf E\) from \(\mathsf R^0\), which has derivatives of all orders, three integrations give \(O(\kappa^{-3})\). The part from \(\mathsf O\) is \(O(\kappa^{-11})\). Integration from \(0\) to \(z\) gives the expansion at finite \(M\), with coefficients \(C_{0,\ell}\) and \(G_{1,\ell}\) that converge as \(\ell\to0\), and with uniform constants. The limit \(\mathbb Ee^{z\mathsf L_w}\) of \(\mathsf F\) exists by Proposition~\ref{sup:rep-dpp} and is nonzero for the same reason. The remainder is analytic as a difference of analytic functions. \(C_0\) is real because \(\log\mathsf F\) is real for real \(z\).
+\end{proof}
+
+\subsection{The coefficients at fixed \texorpdfstring{\(\ell\)}{l}}\label{sup:rep-coeff}
+
+Lean identifies the coefficients \(d_0,d_1,d_2\), \(C_0\) and \(G_1''(0)\) by comparison with the expansion of Borot and Guionnet~\cite{borot2013asymptotic} at fixed \(\ell\). It has proved the hypotheses of that theorem for this ensemble. The comparison needs an expansion of means and covariances that covers both polynomials and functions of compact support. Now \(\ell>0\) is arbitrary and fixed, and constants may depend on it. The analysis of Section~\ref{sup:rep-rh} at \(z=0\) applies with circles of a small fixed radius in \(x\), the lens \(u=\epsilon\pm i\varphi\) with small \(\epsilon\), and no gauges, as all contours are compact and \(\mathsf P>0\) for \(0\le u<\ell/2\) and on the imaginary segment. So \(\mathsf R\) has an expansion \(1+\sum_{k\ge1}M^{-k}\mathsf R_k\) to every order, with all derivatives, uniformly on every set at a positive distance from the contour. The circles and the lens can be varied, so this covers every closed set that does not contain \(\pm a\) and does not meet the wall segments \(a\le|x|\le b\). At \(\pm b\) itself \(\mathsf R\) has a logarithmic singularity with an exponentially small coefficient, and no uniformity is claimed there.
+
+\begin{lemma}\label{sup:rep-poles}
+Outside the discs \(\mathsf R_k\) is the restriction of a rational matrix function that vanishes at infinity and has poles only at \(\pm a\), of order at most \(2k\).
+\end{lemma}
+\begin{proof}
+On the circle at \(a\) the jump has the expansion \(1+\sum_mM^{-m}\delta_m\), where \(\delta_m=N\mathsf a_m(\frac34\Phi)^{-m}N^{-1}\), since \(\zeta^{3/2}=\frac34M\Phi\). We first show that \(\delta_m\) is meromorphic in the disc with a pole at \(a\) of order at most \((3m+1)/2\le2m\). On the two sides of \(\zeta<0\) the function \(\zeta^{3/2}\) differs by a sign, and the expansion of \(\Omega\) holds on both sides. The jump \(J_0\) of \(\mathsf{Ai}\) and of \(H\operatorname{diag}(\zeta^{1/4},\zeta^{-1/4})H^{-1}\) gives \(\Omega_+=J_0^{-1}\Omega_-J_0\), up to exponentially small terms. Hence \(J_0^{-1}\mathsf a_mJ_0=(-1)^m\mathsf a_m\). As
+\(J_0=H\operatorname{diag}(i,-i)H^{-1}\), the matrix \(H^{-1}\mathsf a_mH\) is diagonal for even \(m\) and off-diagonal for odd \(m\). Conjugation with \(\operatorname{diag}(\beta,\beta^{-1})\) does not change a diagonal matrix and multiplies the off-diagonal entries by \(\beta^{\pm2}\). Now \(\Phi\) is \((x-a)^{3/2}\) and \(\beta^2\) is \((x-a)^{1/2}\), each times an analytic function without zeros near \(a\). So for even \(m\) the powers of \(x-a\) are integers, at least \(-\frac{3m}2\). For odd \(m\) they are \(-\frac{3m}2\pm\frac12\), also integers. The same holds at \(-a\).
+
+The other jumps are exponentially small in \(M\). So the expansions \(\mathsf R^{\rm out}\) and \(\mathsf R^{\rm in}\) of \(\mathsf R\) outside and inside a disc satisfy \(\mathsf R^{\rm in}=\mathsf R^{\rm out}(1+\sum_mM^{-m}\delta_m)\) on the circle, or the same with the inverse series, according to the orientation. The coefficients of the inverse series are sums of products of the \(\delta_m\) with the same total index, so they obey the same bound. By induction let \(\mathsf R_i^{\rm out}\), \(i<k\), be rational with poles of order at most \(2i\). Then
+\(\mathsf R_k^{\rm out}=\mathsf R_k^{\rm in}-\sum_{i<k}\mathsf R_i^{\rm out}\delta_{k-i}\), where \(\mathsf R_k^{\rm in}\) is analytic in the disc. So \(\mathsf R_k^{\rm out}\) continues into the disc with a pole of order at most \(2i+2(k-i)=2k\). It is analytic elsewhere and vanishes at infinity.
+\end{proof}
+
+Fix \(K=10000\) and introduce the weighted \(C^{24}\) space
+\[
+ X_\ell=\bigl\{f(x)=(a^2-x^2)^Kh(x):h\in C^{24}([-b,b])\bigr\},\qquad\|f\|_{X_\ell}=\|h\|_{C^{24}([-b,b])}.
+\]
+Every function supported compactly in \((-a,a)\) of class \(C^{24}\) belongs to \(X_\ell\), since \((a^2-x^2)^{-K}\) is smooth on its support, and every weighted polynomial \(W_p(x)=(a^2-x^2)^Kp(x)\) belongs to \(X_\ell\).
+
+We define the fixed-\(\ell\) Riemann--Hilbert coefficient functionals directly from the finite-order circle recursion of Lemma~\ref{sup:rep-poles}. At \(z=0\), writing \(\mathsf A=\mathsf R N\) on \((-a,a)\) and \(\mathsf t=\mathsf A^{-1}\partial_x\mathsf A\), the nonoscillatory diagonal of the orthogonal-polynomial kernel in the raw variable \(x\) (where \(\partial_x=-(a\ell^2)^{-1}\partial_E\) reverses the sign of the derivative terms in \eqref{sup:rep-diag}) is
+\[
+ K^{\rm raw}_{\rm smooth}(x,x)=M\mu'(x)-\frac{\mathsf t_{11}(x)}{\pi i}=\sum_{k=-1}^2M^{-k}d_{k,\ell}^{\rm raw}(x)+O\bigl(M^{-3}\operatorname{dist}(x,\{\pm a\})^{-100}\bigr),
+\]
+where \(d_{-1,\ell}^{\rm raw}=\mu'\) and \(d_{k,\ell}^{\rm raw}\) (\(k=0,1,2\)) are constructed from \(\mathsf R_j\) (\(j\le2\)), \(N\), their inverses and first derivatives. By Lemma~\ref{sup:rep-poles} each \(\mathsf R_j\) (\(j\le3\)) is rational with poles only at \(\pm a\) of order at most \(2j\le6\), and \(N\) has quarter-root singularities at \(\pm a\); thus through order \(M^{-2}\) every coefficient \(d_{k,\ell}^{\rm raw}\) and remainder prefactor has edge singularity order at most \(100\) at \(\pm a\) (constants may depend on the fixed \(\ell\)). Put
+\[
+ \mathsf m_k[f]=\int_{-a}^a f(x)\,d_{k,\ell}^{\rm raw}(x)\,dx\qquad(k=-1,0,1,2).
+\]
+
+For the covariance functionals, let \(f\in X_\ell\) and consider the scalar Szeg\H{o} factor associated with the linear tilt \(t\,f\) on \((-a,a)\),
+\[
+ d_{1,\ell}[f](x)=\frac{\sqrt{x^2-a^2}}{2\pi i}\int_{-a}^a\frac{f(s)}{\sqrt{s^2-a^2}_+\,(s-x)}\,ds,\qquad D_{t,\ell}[f]=e^{t\,d_{1,\ell}[f]},
+\]
+where \(\sqrt{x^2-a^2}\sim x\) at infinity and the subscript \(+\) denotes the boundary value from \(\operatorname{Im}s>0\). Because \(f=(a^2-x^2)^Kh\) vanishes to order \(K=10000\) at \(\pm a\), \(d_{1,\ell}[f]\) admits convergent square-root expansions near \(\pm a\) whose jets through order \(100\) are finite linear combinations of endpoint integrals \(\int_{-a}^a f(s)(a\mp s)^{-\alpha}ds\) with \(\alpha\le101\), while its boundary values \(d_{1,\ell,\pm}[f]\) on \((-a,a)\) are controlled in \(C^{23}\) by \(\|h\|_{C^{24}([-b,b])}\) via standard Cauchy--Hilbert bounds. For \(t\) small, substituting \(D_{t,\ell}[f]\) into the fixed-\(\ell\) circle matching \eqref{sup:rep-match} yields the tilted finite-order circle recursion \(\mathsf R_k^{(t)}\) and nonoscillatory diagonal density \(K^{(t)}_{\rm smooth}(x,x)\). Taking the first \(t\)-derivative at \(t=0\) defines the linear response densities
+\[
+ r_{0,\ell}[f](x)=\frac{2\partial_xd_{1,\ell,+}[f](x)-f'(x)}{2\pi i},\qquad
+ r_{1,\ell}[f](x)=-\frac{1}{\pi i}\Bigl(N^{-1}\partial_x\bigl(\partial_t|_{t=0}\mathsf R_1^{(t)}\bigr)N\Bigr)_{11}(x),
+\]
+and the bilinear functionals
+\[
+ \mathsf c_k[f,g]=\int_{-a}^a g(x)\,r_{k,\ell}[f](x)\,dx\qquad(k=0,1).
+\]
+In the circle recursion, analytic parts inside the matching discs have zero exterior Cauchy projection, so \(\partial_t|_{t=0}\mathsf R_1^{(t)}\) depends on \(f\) only through finitely many principal-part coefficients at \(\pm a\) of order at most \(100\), each given by endpoint jets of \(d_{1,\ell}[f]\).
+
+\begin{proposition}\label{sup:rep-fixed}
+\begin{enumerate}[label=(\roman*),nosep]
+\item The functionals \(\mathsf m_k\) (\(k=-1,0,1,2\)) and \(\mathsf c_k\) (\(k=0,1\)) are finite on \(X_\ell\), and there is a constant \(C_\ell\) such that for all \(f=(a^2-x^2)^Kh\) and \(g=(a^2-x^2)^Kh'\) in \(X_\ell\),
+\[
+ |\mathsf m_k[f]|\le C_\ell\|h\|_{C^{24}([-b,b])},\qquad |\mathsf c_k[f,g]|\le C_\ell\|h\|_{C^{24}([-b,b])}\,\|h'\|_{C^{24}([-b,b])}.
+\]
+\item For every pair of real polynomials \(p,r\) and the weighted polynomials \(W_p(x)=(a^2-x^2)^Kp(x)\) and \(W_r(x)=(a^2-x^2)^Kr(x)\), as \(M\to\infty\) at fixed \(\ell\),
+\begin{gather*}
+ \mathbb E\sum_{i=1}^MW_p(x_i)=\sum_{k=-1}^2M^{-k}\mathsf m_k[W_p]+o(M^{-2}),\\
+ \operatorname{Cov}\Bigl(\sum_{i=1}^MW_p(x_i),\,\sum_{i=1}^MW_r(x_i)\Bigr)=\mathsf c_0[W_p,W_r]+M^{-1}\mathsf c_1[W_p,W_r]+o(M^{-1}).
+\end{gather*}
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Part~(i) uses the \(K=10000\) endpoint zeros of \(X_\ell\) to absorb all finite-order edge singularities of the circle recursion and Szeg\H{o} jets; part~(ii) splits \([-b,b]\) at distance \(M^{-1/1000}\) from \(\pm a\) so that ten-fold oscillatory integration by parts controls the interior while the \(K\)-th power zeros suppress the Airy edge layers and exterior walls, and repeats the split after one tilt derivative for the covariance.
+
+(i) The factor \((a^2-x^2)^K\) with \(K=10000\) dominates every edge singularity of order at most \(101\) in \(d_{k,\ell}^{\rm raw}\) and in the finite endpoint-jet kernels determining \(\partial_t|_{t=0}\mathsf R_1^{(t)}\), so all endpoint integrals are bounded by \(C_\ell\|h\|_\infty\). On the interior \((-a,a)\), Cauchy--Hilbert bounds control \(r_{0,\ell}[f]\) in terms of \(\|h\|_{C^{24}([-b,b])}\), and the rational principal parts of \(\partial_t|_{t=0}\mathsf R_1^{(t)}\) have edge singularities of order at most \(100\) against \(g=(a^2-x^2)^Kh'\). Pairing against \(g\) gives both bounds.
+
+(ii) \emph{Mean via edge-layer splitting.} Split the interval \([-b,b]\) into the interior \(I_M=[-a+M^{-1/1000},a-M^{-1/1000}]\), the two edge layers \(E_M^\pm\) of width \(M^{-1/1000}\) around \(\pm a\), and the exterior wall segments \([-b,-a-M^{-1/1000}]\cup[a+M^{-1/1000},b]\).
+
+On \(I_M\), the local Airy expansion and finite circle recursion yield the exact kernel diagonal \(K^{\rm raw}(x,x)=\sum_{k=-1}^2M^{-k}d_{k,\ell}^{\rm raw}(x)+K^{\rm raw}_{\rm osc}(x,x)+O(M^{-3}\operatorname{dist}(x,\{\pm a\})^{-100})\). Integrating the remainder over \(I_M\) gives \(O(M^{-3+100/1000})=O(M^{-2.9})\). The oscillatory part \(K^{\rm raw}_{\rm osc}\) has phases \(e^{\pm2iM\Xi_\ell^{\rm raw}(x)}\) whose derivatives satisfy \(|M(\Xi_\ell^{\rm raw})'(x)|\ge cM\operatorname{dist}(x,\{\pm a\})^{1/2}\). Integrating by parts ten times against \(W_p\) costs at most a finite negative power of \(\operatorname{dist}(x,\{\pm a\})\) still dominated by the \(K=10000\) zeros of \(W_p\), so both the residual integral and the boundary terms at the artificial layer endpoints \(\pm(a-M^{-1/1000})\) are \(o(M^{-2})\).
+
+On each edge layer \(E_M^\pm\), the local Airy parametrix bounds the orthogonal-polynomial diagonal density on the negative-argument side by \(CM^{2/3}(1+M^{2/3}\operatorname{dist})^{1/2}\le CM\), and on the positive-argument side it decays exponentially with the exterior phase, while the analytic error matrix and prefactor are uniformly bounded at fixed \(\ell\). Because \(|W_p(x)|\le C(M^{-1/1000})^K\) on \(E_M^\pm\), the actual layer integral is at most \(CM(M^{-1/1000})^{K+1}=O(M^{-9.001})\). By the same finite edge-power count, the omitted formal integrals \(\int_{E_M^\pm}W_p\,d_{k,\ell}^{\rm raw}\,dx\) are \(o(M^{-2})\).
+
+On the exterior wall segments beyond \(E_M^\pm\), the first column of the Airy parametrix is the decaying Airy column and the exterior equilibrium phase obeys \(M\Phi(x)\ge cM\operatorname{dist}(x,\{\pm a\})^{3/2}\). The resulting contributions are superalgebraically small in \(M\), including up to the unchanged hard walls \(\pm b\). Summing the three regions proves the mean expansion.
+
+\emph{Covariance via one tilt derivative.} For \(t\) in a small fixed complex circle around \(0\), consider the tilted weight \(e^{-MV(x)+tW_p(x)}\) on \([-b,b]\). Because \(W_p\) is entire, the lens opening introduces no \(\bar\partial\) source. Near \(\pm a\), \(e^{tW_p(x)}=1+O(\operatorname{dist}^K)\) and \(D_{t,\ell}[W_p]\) has a convergent square-root expansion, so conjugating the Airy model by \(ND_{t,\ell}[W_p]^{-\sigma_3}\) leaves a removable analytic prefactor without increasing the finite edge pole order \(100\) at fixed \(\ell\). Since \(\operatorname{Cov}(\sum_iW_p(x_i),\sum_iW_r(x_i))=\partial_t|_{t=0}\mathbb E_t\sum_iW_r(x_i)=\partial_t|_{t=0}\int_{-b}^bW_r(x)K^{(t)}(x,x)\,dx\), taking one Cauchy derivative in \(t\) at \(t=0\) and applying the identical \(M^{-1/1000}\) edge-layer split, ten-fold oscillatory integration by parts, local Airy bound and exterior wall decay to \(\partial_t|_{t=0}K^{(t)}(x,x)\) yields \(\mathsf c_0[W_p,W_r]+M^{-1}\mathsf c_1[W_p,W_r]+o(M^{-1})\).
+\end{proof}
+
+\begin{proposition}\label{sup:rep-compat}
+Let \(w\in C^{24}\) have support in \([1,2]\), let \(f(x)=w(E(x))\), and let \(b_\ell=\kappa/M=2\ell\mathsf Q^3(1-q)^2\). As \(\ell\to0\),
+\[
+ b_\ell^{\,j}\,\mathsf m_j[f]\to\int w\,d_j\,dE\quad(j=0,1,2),\qquad\mathsf c_0[f,f]\to C_0,\qquad b_\ell\,\mathsf c_1[f,f]\to G_1''(0).
+\]
+\end{proposition}
+\begin{proof}
+At fixed \(\ell\le\ell_*\), the compactly supported function \(f(x)=w(E(x))\) lies in \(X_\ell\), and the expansions of Proposition~\ref{sup:rep-expansion} before taking \(\ell\to0\) have coefficients \(d_{j,\ell}\), \(C_{0,\ell}\) and \(G_{1,\ell}''(0)\) determined by the same fixed-\(\ell\) circle recursion and scalar Szeg\H{o} factor \eqref{sup:rep-szego} (the constant gauge \(\mathsf G_\ell\) cancels from the diagonal and from the Szeg\H{o} response). Thus \(b_\ell^j\mathsf m_j[f]=\int w\,d_{j,\ell}\,dE\), \(\mathsf c_0[f,f]=C_{0,\ell}\) and \(b_\ell\mathsf c_1[f,f]=G_{1,\ell}''(0)\). Approximating \(h(x)=(a^2-x^2)^{-K}f(x)\) in \(C^{24}([-b,b])\) by polynomials \(p_n\) (obtained by uniformly approximating \(h^{(24)}\) and integrating \(24\) times) gives \(W_{p_n}\to f\) in \(X_\ell\), so the continuity of Proposition~\ref{sup:rep-fixed}(i) transports the polynomial coefficient identities of~\cite{borot2013asymptotic} directly to \(f\) without transferring any \(M\)-dependent remainder. Letting \(\ell\to0\), the right sides converge by Proposition~\ref{sup:rep-rhprop}.
+\end{proof}
+
+From these statements and the published expansion Lean derives that \(d_0\), \(d_2\) and \(G_1''(0)\) vanish, the explicit densities of the handle and of the annulus, and the moment estimates of the packet weights.
+
+\subsection{The Dirac/JT comparison}\label{sup:rep-djt}
+
+The comparison after Proposition~\ref{P-prop:replica} uses one JT coefficient that is computed independently of the matrix source: the contribution of the annulus and of the torus with one boundary, with reflecting Dirac matter. This section defines its ingredients and proves the properties that Lean takes as hypotheses. Fix the coupling \(\mathsf C>0\), the number \(N\ge1\) of Dirac fields, \(b_0>0\), \(\beta>0\), \(a>0\). The regulator is the condition that \emph{every primitive closed geodesic, a geodesic boundary included, has length at least \(b_0\)}. Put
+\[
+ T_{\mathsf C}(B,L)=\Bigl(\frac{\mathsf C}{2\pi B}\Bigr)^{1/2}e^{-\mathsf CL^2/2B},\qquad G_{\rm v}(x)=\frac1{4\pi\sinh(x/2)},\qquad h(y)=\frac y{2\sinh(y/2)},\quad h(0)=1 .
+\]
+
+\paragraph{The boundary of a trumpet.} A trumpet is the annulus between a closed geodesic of length \(L\) and an asymptotic boundary of renormalized length \(B\). Its boundary curve is given by an increasing function \(\tau\) of the boundary length \(u\), with \(\tau(u+B)=\tau(u)+L\): the distance along the geodesic. The JT integral over these curves has the action \(\frac{\mathsf C}2\int((\tau''/\tau')^2+\tau'^2)\,du\), and one divides by the translations of \(\tau\). In~\cite[Section~3.3]{saad2019jt} the measure is the formal volume of the symplectic form (114) there, and the result (126) for the trumpet is \(T_{\mathsf C}(B,L)\).
+
+\emph{Definition of the measure.} The formal volume does not by itself determine a measure on paths, and (126) fixes only its total mass; we also need the law of the boundary curve because of the marks. We use the canonical boundary-particle trumpet transfer of~\cite[(2.30), (2.38)--(2.41), Appendix~D]{kolchmeyer2023von}, equivalently the probabilistic Schwarzian Brownian-bridge representation of~\cite[(40), (41), (80), (83)]{bauerschmidt2024schwarzian}. Put
+\[
+ \tau'=\frac2{\mathsf C}e^{-\omega}.\qquad\text{Then the action is }\ \frac{\mathsf C}2\int\omega'^2du+\frac2{\mathsf C}\int e^{-2\omega}du .
+\]
+In the boundary-particle representation~\cite[(D.3)--(D.6)]{kolchmeyer2023von}, the rescaled trumpet propagator \(\mathcal K_t(x;w,w')=\frac12e^{(w+w')/2}K_t^{\rm tr}(x,w';0,w)\) has Laplace transform in \(x\) equal to the heat kernel of \(\mathsf C^{-1}(-\frac12\partial_w^2+2\mu e^{-w}+2e^{-2w})\) (\(\mu\ge0\)). By the Feynman--Kac formula and Laplace uniqueness, for \(t>0\), \(\mathcal K_t(x;w,w')\) is the density, with respect to \(dx\,dw'\), of the Brownian paths \(\omega\) from \(w\) to \(w'\) in the time \(t\), with variance \(1/\mathsf C\) per unit length and the killing weight \(\exp(-\frac2{\mathsf C}\int e^{-2\omega})\), for which the geodesic displacement is \(\frac2{\mathsf C}\int e^{-\omega}=x\). \emph{The boundary measure of the trumpet is \(c(B,L)\) times the measure with this weight on closed paths \(\omega(B)=\omega(0)=w\) of total displacement \(L\), integrated over \(dw\), where \(c(B,L)\) restores the trumpet normalization \(T_{\mathsf C}(B,L)\).} The value \(\tau(0)\) does not occur, since geodesic translations are divided out.
+
+\emph{The Brownian-bridge representation.} Let \(\xi\) be the Brownian bridge from \(0\) to \(0\) in time \(B\) with variance \(1/\mathsf C\) per unit time, and set
+\[
+ I_t=\int_0^te^{-\xi},\qquad I=I_B,\qquad \mathsf J=\int_0^Be^{-2\xi},\qquad \varphi_t=I_t/I .
+\]
+We establish the bridge change of variables before computing the trumpet normalization factor \(c(B,L)\).
+
+\begin{lemma}[Brownian-bridge change of variables]\label{sup:djt-bridgelem}
+Let \(\mathbb E_L\) be the expectation for the Brownian bridge \(\eta\) from \(0\) to \(L\) in time \(B\) with variance \(1/\mathsf C\) per unit time, and set \(J_L=2\sinh(L/2)/L\). Then for every \(0<L<1\) and every measurable \(F\ge0\),
+\begin{equation}\label{sup:djt-bridgeid}
+ J_L\,\mathbb E\Bigl[\exp\Bigl(-\frac{\mathsf CL^2\mathsf J}{2I^2}\Bigr)F(\xi+L\varphi)\Bigr]=\exp\Bigl(-\frac{\mathsf CL^2}{2B}\Bigr)\mathbb E_L[F(\eta)].
+\end{equation}
+\end{lemma}
+\begin{proof}
+Take a uniform partition of \([0,B]\) into \(N\) intervals of width \(\Delta t=B/N\) with interior nodes \(t_j=j\Delta t\) (\(1\le j\le N-1\)), and let \(\xi_N\) be the polygonal interpolation of \(\xi\) on this partition. Form \(I,\varphi\) from \(\xi_N\) by the exact exponential integrals, and map the interior coordinates \(\xi_j=\xi_N(t_j)\) to \(\zeta_j=\xi_j+L\varphi(t_j)\). Varying \(\xi_k\) with its piecewise-linear hat basis function \(w_k\) gives the derivative matrix \(I+LM\), where
+\[
+ M_{jk}=-\int_0^{t_j}\varphi'(u)w_k(u)\,du+\varphi(t_j)\int_0^B\varphi'(u)w_k(u)\,du.
+\]
+Setting \(\mu_k=\int_0^B\varphi'(u)w_k(u)\,du>0\), we have \(|M_{jk}|\le\mu_k\) and \(\sum_k\mu_k\le1\). Hence the node map \(\xi\mapsto\varphi(\xi)\) has global sup-norm Lipschitz constant at most \(1\). For \(0<L<1\), the fixed-point equation \(\xi=\zeta-L\varphi(\xi)\) therefore has a unique contraction inverse, so \(\xi\mapsto\zeta\) is a global smooth diffeomorphism with positive Jacobian \(\det(I+LM)\). With the diagonal similarity \(S=\operatorname{diag}(\sqrt{\mu_j})\), the entries of \(SMS^{-1}\) are bounded by \(\sqrt{\mu_j\mu_k}\), so \(\|SMS^{-1}\|_{\rm HS}\le1\) and \(\|SMS^{-1}\|_{\rm op}\le1\). Also \(|\operatorname{Tr}M|\le1\). For fixed \(0<L<1\), the regularized determinant bound gives \(|\log\det(I+LM)|\le L+L^2/(2(1-L))\) uniformly in \(N\) and in the path.
+
+The discrete Gaussian action changes by
+\[
+ \sum_{j=1}^N\frac{(\Delta\zeta_j)^2-(\Delta\xi_j)^2}{\Delta t}=L^2\sum_{j=1}^N\frac{(\Delta\varphi_j)^2}{\Delta t},
+\]
+because the cross term is \(2L\int_0^B\xi_N'(u)\varphi'(u)\,du=-(2L/I)\bigl(e^{-\xi_N(B)}-e^{-\xi_N(0)}\bigr)=0\) by the equal endpoints \(\xi_N(0)=\xi_N(B)=0\). As \(N\to\infty\), \(\xi_N\to\xi\) uniformly and the right side tends to \(L^2\mathsf J/I^2\).
+
+To identify the limit of \(\det(I+LM)\), define the Hilbert--Schmidt operator \(K=-V+\varphi\otimes\varphi'\) on \(L^2(0,B)\), where \((Vg)(t)=\int_0^t\varphi'(u)g(u)\,du\). Let \(P_N\) be the orthogonal projection onto the interior hat-function subspace, \(K_N\) the operator of the same form built from \(\xi_N\), and \(I_N\) nodal piecewise-linear interpolation on the interior grid. Then \(I_NK_NP_N\) has matrix \(M\) on the hat subspace and vanishes on its orthogonal complement. Interpolating the triangular kernel costs \(O(\sqrt{\Delta t})\) in Hilbert--Schmidt norm with pathwise bounded coefficients, \(K_N\to K\) in Hilbert--Schmidt norm, and \(P_N\to I\) strongly, so \(I_NK_NP_N\to K\) in Hilbert--Schmidt norm. For the trace, on each subinterval only the hat centred at its right endpoint contributes to \(\sum_j1_{u\le t_j}w_j(u)\), ramping linearly from \(0\) to \(1\); integrating against \(\varphi'\) tends to \(\frac12\int_0^B\varphi'=\frac12\) with sign \(-1\), while the rank-one term contributes \(\int_0^B\varphi\varphi'=\frac12\), so \(\operatorname{Tr}M\to-\frac12+\frac12=0\). Hence \(\det(I+LM)\to\det_2(I+LK)\). Because the Volterra operator \(V\) is quasinilpotent, \(\det_2(I-LV)=1\), and solving \((I-LV)f=\varphi\) gives \(f=(e^{L\varphi}-1)/L\). By the rank-one update formula for \(\det_2\) with \(\int_0^B\varphi\varphi'=\frac12\),
+\[
+ \det{}_2(I+LK)=e^{-L/2}\Bigl(1+L\int_0^B\varphi'\,(I-LV)^{-1}\varphi\Bigr)=e^{-L/2}\,\frac{e^L-1}L=J_L.
+\]
+Coupling the polygonal paths to the continuous bridge, the uniform Jacobian bound, the discrete action identity and the endpoint heat-density ratio \(e^{-\mathsf CL^2/(2B)}\) permit dominated convergence in the finite-dimensional Gaussian change of variables for every bounded continuous \(F\), establishing \eqref{sup:djt-bridgeid} for \(0<L<1\). Measure equality extends \eqref{sup:djt-bridgeid} to all measurable \(F\ge0\).
+\end{proof}
+
+\emph{The factor.} Substituting \(\omega=\xi+w\) and integrating over \(w\) with the total-displacement constraint \(\frac2{\mathsf C}e^{-w}I=L\) gives
+\[
+ \int\mathcal K_B(L;w,w)\,dw=\frac1L\Bigl(\frac{\mathsf C}{2\pi B}\Bigr)^{1/2}\mathbb E\,e^{-\mathsf CL^2\mathsf J/2I^2}.
+\]
+Applying Lemma~\ref{sup:djt-bridgelem} (\eqref{sup:djt-bridgeid}) with \(F=1\), first for \(0<L<1\) and then for all \(L>0\) by analytic continuation on the sector \(\{\operatorname{Re}L>0,\ |\arg L|<\pi/4\}\) (where \(\operatorname{Re}(L^2)>0\), so \(|e^{-\mathsf CL^2\mathsf J/2I^2}|\le1\)), evaluates this integral to
+\[
+ \int\mathcal K_B(L;w,w)\,dw=\frac{T_{\mathsf C}(B,L)}{2\sinh(L/2)} ,\qquad\text{so}\qquad c(B,L)=2\sinh\frac L2 .
+\]
+This agrees with the unmarked trumpet normalization of~\cite[(2.38), (2.41)]{kolchmeyer2023von} and~\cite[Proposition~21]{bauerschmidt2024schwarzian} (for \(\alpha=iL/2\), \(\sigma^2=B/\mathsf C\)).
+
+\paragraph{Two marks.} Mark two points on the boundary, which divide it into arcs of lengths \(S\) and \(T\), \(S+T=B\). Let \(x\in(0,L)\) be the distance that belongs to the arc \(T\). Brownian paths have the Markov property, so cutting the measure at the marks replaces \(\mathcal K_B(L;w,w)\) by \(\mathcal K_T(x;w,w')\mathcal K_S(L-x;w',w)\). A field of weight \(\frac12\) on the boundary, normalized with respect to the length \(u\), is \((\tau')^{1/2}\) times the field normalized with respect to \(\tau\). The two factors give \(\frac2{\mathsf C}e^{-(w+w')/2}\). What remains is the contraction as a function of \(x\), with the pole \(1/2\pi x\). It is \(G_{\rm v}(x)\) for the single passage from one mark to the other. So the measure of the distance is
+\begin{equation}\label{sup:djt-W}
+ W_{S,T,L}(dx)=\frac4{\mathsf C}\sinh\frac L2\;dx\iint e^{-(w+w')/2}\,\mathcal K_T(x;w,w')\,\mathcal K_S(L-x;w',w)\,dw\,dw' .
+\end{equation}
+For a surface with a funnel at a closed geodesic of length \(L\) the JT integral is defined by gluing a trumpet to the rest of the surface~\cite[Section~3.4, (127)--(131)]{saad2019jt}. So the boundary measure is the same, and only the contraction of the fields depends on the rest of the surface.
+Under the same substitution \(\omega=\xi+w\) and integration over \(w\) with the total-distance constraint, for \(g\ge0\),
+\begin{equation}\label{sup:djt-bridge}
+ \int g\,dW_{S,T,L}=2\sinh\frac L2\Bigl(\frac{\mathsf C}{2\pi B}\Bigr)^{1/2}\mathbb E\Bigl[\exp\Bigl(-\frac{\mathsf CL^2\mathsf J}{2I^2}\Bigr)\frac{e^{-\xi_T/2}}{I}\,g(L\varphi_T)\Bigr].
+\end{equation}
+
+\begin{lemma}\label{sup:djt-real}
+Let \(S,T>0\), \(B=S+T\) and \(L>0\).
+\begin{enumerate}[label=(\roman*),nosep]
+\item \(W_{S,T,L}\) has the total mass at most \(\dfrac{2\sinh(L/2)}B\,T_{\mathsf C}(B,L)\exp\dfrac{S^2-ST+T^2}{24\mathsf CB}\).
+\item With a standard normal variable \(\mathsf z\) and \(\sigma^2=ST/(\mathsf CB)\),
+\[
+ \int\bigl(G_{\rm v}(x)+G_{\rm v}(L-x)\bigr)W_{S,T,L}(dx)=\frac{T_{\mathsf C}(B,L)}{2\pi}\Bigl(\frac1T\,\mathbb E\,h\bigl(\tfrac{LT}B+\sigma\mathsf z\bigr)+\frac1S\,\mathbb E\,h\bigl(\tfrac{LS}B+\sigma\mathsf z\bigr)\Bigr).
+\]
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) By the Cauchy--Schwarz inequality \(\mathsf J/I^2\ge1/B\), which gives \(T_{\mathsf C}(B,L)\). By Jensen's inequality \(I\ge B\exp(-\bar\xi)\) with the mean \(\bar\xi=\frac1B\int\xi\). The variable \(\bar\xi-\frac12\xi_T\) is Gaussian with variance
+\[
+ \frac1{\mathsf C}\Bigl(\frac B{12}-\frac{ST}{2B}+\frac{ST}{4B}\Bigr)=\frac{S^2-ST+T^2}{12\,\mathsf CB},
+\]
+so \(\mathbb E\,e^{-\xi_T/2}/I\le\frac1B\exp\bigl((S^2-ST+T^2)/24\mathsf CB\bigr)\).
+
+(ii) We evaluate the reciprocal exponential-bridge integral \eqref{sup:djt-recip} by cyclic increment shifts, apply Lemma~\ref{sup:djt-bridgelem} (\eqref{sup:djt-bridgeid}) to \eqref{sup:djt-bridge} to prove (ii) for \(0<L<1\), and continue both sides analytically across the sector \(\{\operatorname{Re}L>0,\,|\arg L|<\pi/4\}\) to all \(L>0\).
+
+\emph{The reciprocal integral.} For a bridge \(\eta\) from \(0\) to \(y\) in time \(t\), of any variance, and \(A=\int_0^te^{-\eta}\),
+\begin{equation}\label{sup:djt-recip}
+ \mathbb E\,\frac{e^{-y/2}}A=\frac{h(y)}t .
+\end{equation}
+Indeed the cyclic shift of the increments by \(u\) preserves the law, and it changes \(A\) to \(e^{\eta_u}[A+(e^{-y}-1)\int_0^ue^{-\eta}]\). For \(y=0\) this is \(e^{\eta_u}A\), and the mean over \(u\in[0,t]\) of its reciprocal is \(\frac1{tA}\int_0^te^{-\eta_u}du=\frac1t\). For \(y\ne0\) the reciprocal is \((e^{-y}-1)^{-1}\) times the derivative in \(u\) of the logarithm of the bracket. Its integral over \(u\) is \(-y/(e^{-y}-1)\).
+
+\emph{Conclusion and analytic continuation to all \(L>0\).} In \eqref{sup:djt-bridge} put \(x=L\varphi_T\) and \(\eta=\xi+L\varphi\). Then \(\int_0^Te^{-\eta}=\frac IL(1-e^{-x})\) and \(\int_T^Be^{-\eta}=\frac IL(e^{-x}-e^{-L})\). Hence
+\[
+ \frac{L\,e^{-\xi_T/2}}I\,G_{\rm v}(x)=\frac1{2\pi}\,\frac{e^{-\eta_T/2}}{\int_0^Te^{-\eta}},\qquad
+ \frac{L\,e^{-\xi_T/2}}I\,G_{\rm v}(L-x)=\frac1{2\pi}\,\frac{e^{-(L-\eta_T)/2}}{\int_T^Be^{-(\eta_u-\eta_T)}du}.
+\]
+Under \(\mathbb E_L\), \(\eta_T\) is normal with mean \(LT/B\) and variance \(ST/(\mathsf CB)\). Given \(\eta_T\), the two pieces are independent bridges, to which \eqref{sup:djt-recip} applies. Multiplying by \(p_B=(\mathsf C/2\pi B)^{1/2}\) and inserting \eqref{sup:djt-bridgeid} proves (ii) for \(0<L<1\).
+
+To extend (ii) to all \(L>0\), observe that on the sector \(\{\operatorname{Re}L>0,\ |\arg L|<\pi/4\}\) we have \(\operatorname{Re}(L^2)>0\), so \(|\exp(-\mathsf CL^2\mathsf J/(2I^2))|\le1\), and \(|G_{\rm v}(L\varphi_T)|+|G_{\rm v}(L(1-\varphi_T))|\le C(\operatorname{Re}L)^{-1}(\varphi_T^{-1}+(1-\varphi_T)^{-1})\) locally uniformly. Since \(e^{-\xi_T/2}(I_T^{-1}+I_S^{-1})\) is integrable (as follows by conditioning on \(\xi_T\) and applying \eqref{sup:djt-recip} to the two independent segment bridges), the left side of (ii), defined via \eqref{sup:djt-bridge}, is holomorphic on this sector. On the right side of (ii), \(h(z)=z/(2\sinh(z/2))\) has poles only at \(2\pi i\mathbb Z\setminus\{0\}\), so the Gaussian expectation is holomorphic in a strip around \((0,\infty)\). Their intersection is connected and contains \((0,\infty)\); by the identity theorem, (ii) holds for every \(L>0\).
+
+\emph{A check with the disc.} In the energy representation \(T_{\mathsf C}(t,k)=\frac1{2\pi}\int e^{iks-ts^2/2\mathsf C}ds\). The disc two-point function contains the factor \(Q_t(s)=\int_0^\infty\varrho(r)\,\mathsf k(s,r)\,e^{-tr^2/2\mathsf C}dr\), where \(\varrho(r)=r\sinh(2\pi r)/\pi^2\) (the same JT spectral density written \(\rho\) in Section~\ref{sup:th-model} below) and \(\mathsf k(s,r)=\pi/(2\mathsf C(\cosh2\pi s+\cosh2\pi r))\), and \(\int e^{iks}Q_t(s)ds=h(k)T_{\mathsf C}(t,k)/t\). By the convolution formula the right side of (ii) is
+\[
+ \frac1{2\pi}\int e^{iLs}\bigl(e^{-Ss^2/2\mathsf C}Q_T(s)+e^{-Ts^2/2\mathsf C}Q_S(s)\bigr)ds ,
+\]
+the first-order change of the disc function under the change of the density that gives \(T_{\mathsf C}(B,L)\) for the partition function. So the normalization of \eqref{sup:djt-W} agrees with the one of the disc.
+\end{proof}
+
+\begin{lemma}[Complex arcs]\label{sup:djt-complex}
+\(\mathcal K_t(x;w,w')\) extends to an analytic function of \(t\), \(\operatorname{Re}t>0\). For every compact subset \(\mathsf G\) of this half-plane there are \(\tau>0\) and \(D\) with
+\[
+ |\mathcal K_t(x;w,w')|\le D\,\mathcal K_\tau(x;w,w')\qquad(t\in\mathsf G,\ x>0,\ w,w'\in\mathbb R).
+\]
+\(\tau\) may be any sufficiently large number.
+\end{lemma}
+\begin{proof}
+We factor out the \(t\)-independent positive coordinate prefactor from \(\mathcal K_t\), reducing the problem to bounding the spectral integral ratio \(|F_t(Q)|/F_\tau(Q)\) across three regimes of \(Q>0\): for large \(Q\ge Q_+\) via Bessel comparison against \(K_0(4Q)\); for small \(Q\le Q_-\) by comparing a shifted-contour upper bound on \(|F_t(Q)|\) against an explicit Brownian-bridge clock lower bound on \(J_\tau(x;0,0)\); and on the compact intermediate range \(Q\in[Q_-,Q_+]\) by an explicit positive lower bound on the same bridge clock density.
+
+By the boundary-particle spectral representation~\cite[(2.30), (2.38)--(2.41), Appendix~D]{kolchmeyer2023von},
+\begin{gather*}
+ \mathcal K_t(x;w,w')=\frac{\exp\bigl(-2(e^{-w}+e^{-w'})\coth\frac x2\bigr)}{\pi^2\sinh(x/2)}\,F_t(Q),\qquad Q=\frac{e^{-(w+w')/2}}{\sinh(x/2)}>0,\\
+ F_t(Q)=\int_0^\infty s\sinh(2\pi s)\,e^{-ts^2/(2\mathsf C)}\,K_{2is}(4Q)\,ds .
+\end{gather*}
+The coordinate prefactor is real, positive and independent of \(t\). Because \(|K_{2is}(4Q)|\le K_0(4Q)\), \(F_t(Q)\) is analytic for \(\operatorname{Re}t>0\), and it suffices to prove \(|F_t(Q)|\le D\,F_\tau(Q)\) uniformly for \(Q>0\) and \(t\in\mathsf G\). Put
+\[
+ \sigma=\inf_{\mathsf G}\operatorname{Re}t>0,\quad H=\sup_{\mathsf G}|\operatorname{Im}t|,\quad U\ge\sup_{\mathsf G}\frac{|t|^2}{\operatorname{Re}t},\quad \tau=16U,\quad A=\frac{\mathsf C}{2U},\quad \epsilon=\frac{\log2}4.
+\]
+Increasing \(U\) accommodates any sufficiently large \(\tau\).
+
+\emph{Large \(Q\).} Set \(I_r=\int_0^\infty s\sinh(2\pi s)e^{-rs^2/(2\mathsf C)}ds\) and \(J_r=\int_0^\infty s^3\sinh(2\pi s)e^{-rs^2/(2\mathsf C)}ds\) for \(r>0\). From \(K_{2is}(X)=\int_0^\infty e^{-X\cosh v}\cos(2sv)\,dv\), we have \(|K_{2is}(X)|\le K_0(X)\). For the probability measure proportional to \(e^{-X\cosh v}\) on \(\mathbb R\), integrating \((v e^{-X\cosh v})'\) gives \(\mathbb E[v\sinh v]=1/X\), hence \(\mathbb E[v^2]\le1/X\) and \(|K_{2is}(X)-K_0(X)|\le(2s^2/X)K_0(X)\). Thus \(F_\tau(Q)\ge K_0(4Q)(I_\tau-J_\tau/(2Q))\). Setting \(Q_+=\max(\frac12,J_\tau/I_\tau)\), we obtain for \(Q\ge Q_+\) that \(F_\tau(Q)\ge(I_\tau/2)K_0(4Q)\) and \(|F_t(Q)|/F_\tau(Q)\le2I_\sigma/I_\tau\).
+
+\emph{Small \(Q\): spectral contour upper bound.} Let \(0<Q\le\frac12\) and \(l=-2\log(2Q)\ge0\). Using \(K_{2is}=\frac{\pi}{2i\sinh(2\pi s)}(I_{-2is}-I_{2is})\) and evenness of the integrand gives
+\[
+ F_t(Q)=\frac{\pi}{2i}\int_{\mathbb R}s\,e^{-ts^2/(2\mathsf C)}I_{-2is}(4Q)\,ds,\qquad I_{-2is}(4Q)=\sum_{n\ge0}\frac{(2Q)^{2n}e^{isl}}{n!\,\Gamma(n+1-2is)}.
+\]
+The integrand is entire in \(s\) because \(1/\Gamma\) is entire. Shift the contour to \(s=r+i\eta\) with \(\eta=\mathsf C(\operatorname{Re}t)l/|t|^2\ge0\); Gaussian decay in horizontal strips kills the vertical sides. On the shifted line \(\operatorname{Re}(n+1-2is)=n+1+2\eta\ge1\). For \(x\ge1\), the Euler product gives
+\[
+ \frac{\Gamma(x)}{|\Gamma(x+iy)|}=\prod_{j\ge0}\Bigl(1+\frac{y^2}{(x+j)^2}\Bigr)^{1/2}\le\Bigl(\frac{\sinh(\pi|y|)}{\pi|y|}\Bigr)^{1/2}\le e^{\pi|y|/2}.
+\]
+Also \(\Gamma(n+1+2\eta)\ge n!\,\Gamma(1+2\eta)\ge n!\,e^{-1}\), so the \(I\)-series sum in modulus is bounded by \(e\,e^{\pi|r|}I_0(4Q)\le e^3e^{\pi|r|}\). Completing the square in \(r\) around \(r_0=(\operatorname{Im}t)\eta/\operatorname{Re}t\) yields the real Gaussian exponent \(-\mathsf C(\operatorname{Re}t)l^2/(2|t|^2)\le-Al^2\) plus a linear term \(\pi|r_0|\le Bl\) with \(B=\pi\mathsf CH/\sigma^2\), giving
+\[
+ |F_t(Q)|\le C_F(1+l)\,e^{-Al^2+Bl}.
+\]
+
+\emph{Real lower bound from the clock density.} At real time \(\tau\) and endpoints \(w=w'=0\), the Feynman--Kac representation gives the continuous clock density
+\[
+ J_\tau(x;0,0):=\mathcal K_\tau(x;0,0)=\frac{e^{-4\coth(x/2)}}{\pi^2}\,Q\,F_\tau(Q),\qquad Q=\frac1{\sinh(x/2)},
+\]
+of the additive functional \(x=\frac2{\mathsf C}\int_0^\tau e^{-W_s}ds\) with killing weight \(\exp(-\frac2{\mathsf C}\int_0^\tau e^{-2W_s}ds)\) and free bridge factor \(p_\tau=(\mathsf C/(2\pi\tau))^{1/2}\) for a zero-endpoint Brownian bridge \(W\) on \([0,\tau]\) of variance rate \(1/\mathsf C\). Decompose \(W=Zh+\eta\), where \(Z=\frac12(W_{\tau/4}+W_{3\tau/4})\), \(h(s)=4s/\tau\) on \([0,\tau/4]\), \(h(s)=1\) on \([\tau/4,3\tau/4]\), and \(h(s)=4(\tau-s)/\tau\) on \([3\tau/4,\tau]\). Direct evaluation of the bridge covariance shows \(\operatorname{Var}Z=v:=\tau/(8\mathsf C)\) and \(\operatorname{Cov}(W_s,Z)=v\,h(s)\), so \(Z\) and the continuous Gaussian residual \(\eta\) are independent.
+
+Put \(p_\eta=\mathbb P(\|\eta\|_\infty\le\epsilon)\). Since \(\|W\|_\infty\le\epsilon/2\) implies \(\|\eta\|_\infty\le\epsilon\), retaining the first positive Dirichlet eigenmode of the heat kernel killed at \(\pm\epsilon/2\) and dividing by \(p_\tau\) gives the explicit lower bound
+\[
+ p_\eta\ge\frac{2\sqrt{2\pi\tau/\mathsf C}}\epsilon\,\exp\Bigl(-\frac{\pi^2\tau}{2\mathsf C\epsilon^2}\Bigr)>0.
+\]
+Conditional on \(\eta\), the clock \(x(Z)=\frac2{\mathsf C}\int_0^\tau e^{-Zh(s)-\eta(s)}ds\) is strictly decreasing from \(\infty\) to \(0\) with \(|\partial_Zx|\le x\) (since \(0\le h\le1\)), so its conditional density Jacobian is at least \(1/x\). On \(\{\|\eta\|_\infty\le\epsilon\}\), let \(x\ge x_0:=2\tau e^\epsilon/\mathsf C\). Then the root \(Z=-y\) is nonpositive, the plateau \([\tau/4,3\tau/4]\) of length \(L=\tau/2\) yields \(x\ge\frac2{\mathsf C}Le^{y-\epsilon}\), so \(0\le y\le\log(\mathsf Cx/\tau)+\epsilon\), and \(\frac2{\mathsf C}\int_0^\tau e^{-2W_s}ds\le\frac{2\tau}{\mathsf C}e^{2y+2\epsilon}\le\frac{4\mathsf C}{\tau}x^2\) (using \(e^{4\epsilon}=2\)). Changing variables in the single independent Gaussian \(Z\) gives
+\[
+ J_\tau(x;0,0)\ge\frac{p_\tau p_\eta}{\sqrt{2\pi v}\,x}\,\exp\Bigl(-D_0x^2-g\bigl(\log(\mathsf Cx/\tau)+\epsilon\bigr)^2\Bigr),\qquad D_0=g=\frac{4\mathsf C}\tau=\frac A2,
+\]
+first almost everywhere and then pointwise by continuity of \(J_\tau(\cdot;0,0)\). Put \(h_0=2\operatorname{arsinh}2\), \(L_0=\max(1,x_0)\) and \(Q_-=\frac12e^{-L_0/2}\). For \(0<Q\le Q_-\) we have \(l\ge L_0\) and \(x=2\operatorname{arsinh}(1/Q)\in[l,l+h_0]\). Since \(Q\le1\) and \(e^{4\coth(x/2)}\ge1\), \(F_\tau(Q)\ge\pi^2J_\tau(x;0,0)\). Because \((\log y)^2\le y\) for \(y=e^\epsilon\mathsf Cx/\tau>1\) and \(D_0=A/2<A\), the quadratic exponent \(-Al^2\) in the upper bound beats \(-(A/2)l^2\) in the lower bound, yielding a finite constant \(D_{\rm small}\) with \(|F_t(Q)|/F_\tau(Q)\le D_{\rm small}\) for all \(0<Q\le Q_-\).
+
+\emph{Middle range \(Q\in[Q_-,Q_+]\).} Put \(x_\pm=2\operatorname{arsinh}(1/Q_\mp)\) and \(I_\pm=\mathsf Cx_\pm/2\). On \(\{\|\eta\|_\infty\le\epsilon\}\), for any \(x\in[x_-,x_+]\) the clock root satisfies \(|Z|\le R:=\max(1,\epsilon+\log(I_+/L),e^\epsilon\tau/I_-)\): for \(Z\ge1\) this follows from \(\int_0^\tau e^{-Zh}\le L/Z+Le^{-Z}\le\tau/Z\), and for \(Z\le0\) from the plateau lower bound. The same conditional Jacobian therefore yields the explicit positive lower bound
+\[
+ J_\tau(x;0,0)\ge j_{\rm mid}:=\frac{p_\tau p_\eta}{\sqrt{2\pi v}\,x_+}\,\exp\Bigl(-\frac{R^2}{2v}-\frac{2\tau}{\mathsf C}e^{2R+2\epsilon}\Bigr)>0\qquad(x\in[x_-,x_+]).
+\]
+Hence \(F_\tau(Q)\ge\pi^2j_{\rm mid}/Q_+\), while \(|F_t(Q)|\le I_\sigma K_0(4Q_-)\) directly from the Bessel integral. Taking \(D=\max(1,D_{\rm small},I_\sigma K_0(4Q_-)Q_+/(\pi^2j_{\rm mid}),2I_\sigma/I_\tau)\) completes the proof.
+\end{proof}
+
+For complex \(S,T\) with positive real parts define \(W_{S,T,L}\) by \eqref{sup:djt-W}. By the lemma \(|W_{S,T,L}|\le D^2W_{\tau,\tau,L}\) on compact sets, with one \(\tau\) for both arcs. The mass of \(W_{\tau,\tau,L}\) is at most a constant times \(2\sinh(L/2)\,e^{-\mathsf CL^2/4\tau}\), as \(B=2\tau\).
+
+\paragraph{The annulus.} Let \(b\ge b_0\) be the length of its closed geodesic. The reflecting boundary condition and the antiperiodic spin structure give one chiral field per species on the doubled strip, with the modes \(n+\frac12\). The determinant weight and the contraction of two fields on one boundary at distance \(x\) are
+\begin{gather*}
+ Z_{\rm Dir}(b)=\prod_{n\ge0}\bigl(1+e^{-(n+1/2)b}\bigr)^{2N},\\
+ G_b(x)=\frac1{2\pi}\sum_{n\ge0}\frac{e^{-(n+1/2)x}+e^{-(n+1/2)(b-x)}}{1+e^{-(n+1/2)b}}=\sum_{j\in\mathbb Z}(-1)^jG_{\rm v}(x+jb)\qquad(0<x<b).
+\end{gather*}
+\(Z_{\rm Dir}\) is continuous and \(1\le Z_{\rm Dir}(b)\le Z_{\rm Dir}(b_0)\) for \(b\ge b_0\). Put
+\[
+ M_{\rm geo}(b;S,T)=\int G_b\,dW_{S,T,b}.
+\]
+
+\begin{proposition}\label{sup:djt-annulus}
+\begin{enumerate}[label=(\roman*),nosep]
+\item For \(S,T>0\) the difference of \(M_{\rm geo}(b;S,T)\) and the right side of Lemma~\ref{sup:djt-real}(ii) at \(L=b\) is the integral over \(W_{S,T,b}(dx)\) of
+\[
+ \sum_{k\ge1}(-1)^k\bigl(G_{\rm v}(x+kb)+G_{\rm v}((k+1)b-x)\bigr).
+\]
+\item \(M_{\rm geo}\) is analytic in \((S,T)\) for positive real parts, jointly continuous in \((b,S,T)\) on \(b\ge b_0\), the endpoint included, and on compact sets of \((S,T)\)
+\[
+ |M_{\rm geo}(b;S,T)|\le c\cdot2\sinh(b/2)\,e^{-\mathsf Cb^2/4\tau}.
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) The terms \(j=0\) and \(j=-1\) of the image sum are \(G_{\rm v}(x)+G_{\rm v}(b-x)\), because \(G_{\rm v}\) is odd. The terms \(j=k\) and \(j=-k-1\) are the summand with index \(k\). The sum over \(k\ge1\) converges absolutely and is bounded in \(x\), and \(W_{S,T,b}\) is finite.
+
+(ii) From the mode sum \(0<G_b(x)\le G_{\rm v}(x)+G_{\rm v}(b-x)=:G^{\rm pr}_b(x)\). So the integrand of \(M_{\rm geo}\) in \((x,w,w')\) is dominated on compact sets by \(D^2\) times the one of \(\int G^{\rm pr}_b\,dW_{\tau,\tau,b}\). By Lemma~\ref{sup:djt-real}(ii) and \(0<h\le1\) this integral is at most \(T_{\mathsf C}(2\tau,b)/(\pi\tau)\), which gives the bound, since \(2\sinh(b/2)\ge2\sinh(b_0/2)\). The domination gives analyticity. \emph{Continuity.} Substitute \(x=by\), \(0<y<1\). The integrand is then continuous in \((b,S,T)\) for fixed \((y,w,w')\). Its majorant depends on \(b\), is also continuous, and has the integral given by Lemma~\ref{sup:djt-real}(ii), which is continuous in \(b>0\). By the generalized dominated convergence theorem \(M_{\rm geo}\) is continuous for \(b>0\), in particular at \(b_0\).
+\end{proof}
+
+\paragraph{The torus with one boundary: the matter weight.} Let \(X\) be a hyperbolic torus with one geodesic boundary of length \(L\) and with its funnel attached. In the funnel the metric is \(d\varrho^2+\cosh^2\!\varrho\,du^2\), \(u\in\mathbb R/L\mathbb Z\). With \(y=\arctan\sinh\varrho\in[0,\frac\pi2)\) it is \(\sec^2\!y\,(du^2+dy^2)\), and adding the circle \(y=\frac\pi2\) gives a compact surface \(\bar X\). Its boundary is the asymptotic boundary, not the geodesic. Fix a spin structure on \(X\) that is antiperiodic along the boundary. Let \(\hat g=e^{-2\sigma}g_{\rm hyp}\) be smooth on
+\(\bar X\) and equal to \(du^2+dy^2\) near the boundary. The Dirac operator \(\mathsf D_+\) of \(\hat g\) has the reflecting boundary condition \(\mathsf B\psi=\psi\), \(\mathsf B=c(\nu)\Gamma\), with the chirality \(\Gamma\) and the skew Clifford multiplication \(c(\nu)\) by the inward normal. It is self-adjoint and elliptic~\cite{raulot2007green}.
+
+\emph{There are no zero modes.} If \(\mathsf D_+\psi=0\), Green's formula for \(\psi\) and \(\Gamma\psi\) gives \(0=\int_{\partial\bar X}\langle c(\nu)\psi,\Gamma\psi\rangle=-\int_{\partial\bar X}|\psi|^2\). So \(\psi\) vanishes on the boundary, its extension by zero is a weak solution, and \(\psi=0\) by unique continuation.
+
+The weight of the \(N\) species is the determinant in the hyperbolic metric, obtained from the one of \(\hat g\) with the conformal anomaly. For \(\hat g\) as above
+\[
+ \log\det{}_\zeta(\mathsf D_{e^{2f}\hat g}^2)^{1/2}-\log\det{}_\zeta(\mathsf D_{\hat g}^2)^{1/2}=\frac1{24\pi}\Bigl(\int|\nabla f|^2+R_{\hat g}f\Bigr)
+\]
+plus a boundary term with the geodesic curvature of the boundary in \(\hat g\), which vanishes here. This follows from the constant heat coefficient \(-\frac1{24\pi}(\int Rf+2\int kf)\) for these boundary conditions~\cite{esposito2005heat}. On the hyperbolic metric cut off at \(\varrho=\varrho_1\) the integral is a multiple of the length of the cut plus a finite part \(\mathsf w(X,\hat g)\) as \(\varrho_1\to\infty\). As usual the first is removed by a boundary counterterm. So the weight is
+\begin{equation}\label{sup:djt-weight}
+ \mathsf D_X=\mathsf c_0\,\bigl(\det{}_\zeta\mathsf D_+^2\bigr)^{N/2}\,e^{N\mathsf w(X,\hat g)/24\pi},
+\end{equation}
+which does not depend on \(\hat g\). The constant \(\mathsf c_0>0\) depends only on the Euler characteristic and is fixed by the disc. It is positive because \(\sigma_1\) times complex conjugation, in a local frame with \(c(\nu)=i\sigma_1\) and \(c(\text{tangent})=i\sigma_2\), respects the boundary condition and anticommutes with \(\mathsf D_+\), so that the eigenvalues come in pairs \(\pm\lambda\). \emph{Check on the annulus:} there \(\hat g=du^2+dy^2\) on a strip of width \(\pi\). The chiral field on the doubled circle of length \(2\pi\) has the
+partition function \(e^{Nb/24}Z_{\rm Dir}(b)\). Each funnel has the finite part \(-\frac\pi2b\), computed below, so the anomaly gives \(e^{-Nb/24}\), and the weight is \(Z_{\rm Dir}(b)\).
+
+Let \(P_X(u,u')\) be \(\mathsf D_X\) times the contraction of the two fields of one species, one at \(u\) and its adjoint at \(u'\), on the asymptotic boundary, with the frame factor \((\cosh\varrho)^{1/2}\) of a field of weight \(\frac12\). We make this precise.
+
+\emph{The adjoint field.} Let \(\mathsf t\) be the unit tangent in the direction of \(u\). The action of the field is \(\int\bar\psi\,\mathsf D_+\psi\), so \(\langle\psi(p)\bar\psi(p')\rangle=\mathsf D_+^{-1}(p,p')\). The adjoint field with respect to the Euclidean time \(u\) along the boundary is the one for which the action begins with \(\int\psi^\dagger\partial_u\psi\). As \(\mathsf D_+\) begins with \(c(\mathsf t)\partial_u\) and \(c(\mathsf t)^2=-1\), this means \(\psi^\dagger=\bar\psi\,c(\mathsf t)\). So
+\[
+ \langle\psi^\dagger(p')\psi(p)\rangle=-\mathsf D_+^{-1}(p,p')\,c(\mathsf t),
+\]
+as a matrix in the spinor indices. On the boundary \(\psi\) lies in the line \(\mathsf B\psi=\psi\), on which \(c(\mathsf t)\) acts, since it commutes with \(\mathsf B\). Let \(e\) be a unit vector of this line and \(\psi=2^{1/2}\chi\,e\). The factor is the usual one: reflection at the boundary unfolds the two components of \(\psi\) into the one chiral field \(\chi\) on the doubled surface, so that \(\int|\psi|^2=\int|\chi|^2\), and at the boundary both components are equal in modulus to \(\chi\). \(P_X(u,u')\) is \(\mathsf D_X\langle\chi^\dagger(u')\chi(u)\rangle=-\frac12\mathsf D_X\langle e,\mathsf D_+^{-1}(u,u')c(\mathsf t)e\rangle\). In the flat metric the inverse on the plane is \(-c(p-p')/2\pi|p-p'|^2\). The boundary condition doubles it on the boundary, so \(-\frac12\langle e,\mathsf D_+^{-1}c(\mathsf t)e\rangle\) has the pole \(-c(\mathsf t)^2/2\pi(u'-u)=1/2\pi(u'-u)\), with the sign and the residue of \(G_L\). For the annulus \(\chi\) is the chiral field with the modes \(n+\frac12\), and \(\langle\chi^\dagger(u+x)\chi(u)\rangle=G_b(x)\). The conformal factor of the Green function in \(g_{\rm hyp}\) is \(e^{-\sigma/2}=(\cosh\varrho)^{-1/2}\) at each point, so the frame factors cancel it. \(P_X\) is real: the antiunitary map above anticommutes with \(\mathsf D_+\) and with \(c(\mathsf t)\), so it commutes with \(\mathsf D_+^{-1}c(\mathsf t)\), and it maps \(e\) to a multiple of \(e\) of modulus one, which cancels in the matrix element.
+
+\begin{lemma}\label{sup:djt-weightbound}
+There are \(K\) and \(\eta\), depending on \(b_0\) and \(N\) only, such that for all \(X\) with the regulator and all spin structures
+\[
+ 0<\mathsf D_X\le Ke^{\eta L},\qquad \sup_{u,\;0<x<L}\bigl|P_X(u,u+x)-\mathsf D_X\,G_L(x)\bigr|\le Ke^{\eta L}.
+\]
+For fixed topology of the spin structure both are continuous in \(X\).
+\end{lemma}
+\begin{proof}
+We conformally deform the funnel to a flat boundary collar so that the doubled genus-two surface \(\hat X\) has area \(4\pi+A_1L\) and geometry bounded uniformly by \(b_0\), then split the Dirac spectrum at \(|\lambda|=1\): small eigenvalues cannot blow up either \(\mathsf D_X\) or \(\mathsf D_X\mathsf D_+^{-1}\) because \(N\ge1\), while eigenvalues above \(1\) are controlled by uniform local heat-kernel bounds on the flat collar.
+
+\emph{A good metric.} Let \(\chi(y)\) be a smooth cutoff, one for \(y\le\frac\pi{16}\) and zero for \(y\ge\frac\pi8\), and \(\mathsf h=\chi\log\sec y\). Let \(\hat g\) be the hyperbolic metric on the core and \(e^{2\mathsf h}(du^2+dy^2)\) in the funnel. It is smooth and flat near the boundary, so its double \(\hat X\) over the boundary is a closed surface of genus two with a smooth metric. The core has area \(2\pi\), so \(\operatorname{area}(\hat X)=4\pi+A_1L\) with a fixed \(A_1\). The geometry is bounded uniformly in \(X\): a nontrivial deck transformation of the hyperbolic surface moves every point by at least \(b_0\), so the core and
+the funnel up to \(y=\frac\pi{16}\) are covered by embedded hyperbolic discs of a fixed radius. The rest of the double is covered by rectangles of a fixed size in the coordinates \((u,y)\), embedded because \(L\ge b_0\), on which \(\mathsf h\) and its derivatives are bounded. So the injectivity radius is bounded below and all derivatives of the curvature are bounded. The spin structure changes only signs in the transition functions, so these bounds hold for all of them.
+
+\emph{The finite part.} \(\sigma=\log\sec y-\mathsf h\) in the funnel and \(\sigma=0\) on the core. With \(f=\log\sec y\) and \(R\,d{\rm vol}=-2\mathsf h''\,du\,dy\) the integral up to \(y_1\) is
+\(L\int_0^{y_1}[(f'-\mathsf h')^2-2\mathsf h''(f-\mathsf h)]dy=L\int_0^{y_1}(f'^2-\mathsf h'^2)dy\), by integration by parts, as \(\mathsf h=f\) and \(f(0)=f'(0)=0\) at \(y=0\). Since \(\int_0^{y_1}\tan^2=\tan y_1-y_1\) and \(L\tan y_1\) differs from the length of the cut by a quantity that tends to zero,
+\[
+ \mathsf w(X,\hat g)=-L\Bigl(\frac\pi2+\int_0^{\pi/2}\mathsf h'^2dy\Bigr)<0 .
+\]
+For \(\mathsf h=0\) this is the number used for the annulus. So the anomaly factor is at most one.
+
+\emph{The double.} Gluing with \(\mathsf B\) doubles the spin bundle, and the reflection \(\mathsf r\) commutes with the Dirac operator \(\hat{\mathsf D}\) of \(\hat X\). Its even and odd parts are \(\mathsf D_+\) and the operator \(\mathsf D_-\) with the opposite sign of \(\mathsf B\), and \(\mathsf D_-=-\Gamma\mathsf D_+\Gamma\). So \(\hat{\mathsf D}^2\) has the spectrum of \(\mathsf D_+^2\) twice, and the Green function of \(\mathsf D_+\) is \(\hat G(p,p')+\hat G(p,\mathsf rp')\mathsf B\).
+
+\emph{Heat kernel.} Let \(\mathsf A\) be the area of \(\hat X\). By the local parametrix, uniform for bounded geometry, \(\operatorname{tr}e^{-t\hat{\mathsf D}^2}(p,p)\le c/t\) for \(t\le1\), and
+\[
+ \operatorname{Tr}e^{-t\hat{\mathsf D}^2}=\frac{\mathsf A}{2\pi t}+\mathsf A_0+\mathsf R(t),\qquad|\mathsf A_0|\le c\mathsf A,\quad|\mathsf R(t)|\le c\mathsf At\quad(t\le1),
+\]
+with Gaussian bounds off the diagonal, also for one derivative. The number \(\mathsf n\) of eigenvalues of \(\hat{\mathsf D}^2\) in \([0,1]\) is at most \(e\operatorname{Tr}e^{-\hat{\mathsf D}^2}\le c\mathsf A\).
+
+\emph{The determinant.} Separate the eigenvalues at most one. For the others the trace \(\mathsf H(t)\) is \(\frac{\mathsf A}{2\pi t}+\mathsf A_0-\mathsf n+\mathsf R_1(t)\) with \(|\mathsf R_1|\le c\mathsf At\) for \(t\le1\), and at most \(c\mathsf Ae^{-(t-1)}\) for \(t\ge1\). With the Mellin transform and \(1/\Gamma(s)=s+\gamma s^2+\dots\) the logarithm of their determinant is
+\[
+ \frac{\mathsf A}{2\pi}-\gamma(\mathsf A_0-\mathsf n)-\int_0^1\mathsf R_1\frac{dt}t-\int_1^\infty\mathsf H\frac{dt}t,
+\]
+which is at most \(c\mathsf A\) in modulus. The other eigenvalues are at most one and lower the determinant. So \((\det\mathsf D_+^2)^{N/2}\le e^{c\mathsf A}\), which is the first bound. No lower bound for the small eigenvalues is used.
+
+\emph{The contraction.} Split the Green function of \(\mathsf D_+\) in the same way. On the eigenvalues \(|\lambda|\le1\) of \(\mathsf D_+\) the product of the determinant factor \(\prod_k|\lambda_k|^N\) with the inverse has the norm \(\max_j|\lambda_j|^{N-1}\prod_{k\ne j}|\lambda_k|^N\le1\), as \(N\ge1\). The evaluation of the spectral subspace at a point has the norm squared at most \(e\operatorname{tr}e^{-\hat{\mathsf D}^2}(p,p)\le c\). So this part of the weighted contraction is at most \(ce^{c\mathsf A}\), at all pairs of points and however small the eigenvalues are. The other part of the inverse is
+\(\int_0^\infty\hat{\mathsf D}e^{-t\hat{\mathsf D}^2}\Pi_{>1}dt\). For \(t\ge1\) it is bounded by the spectral theorem and the bounds at time one, with an exponential decay. For \(t\le1\) compare the full kernel \(\hat{\mathsf D}e^{-t\hat{\mathsf D}^2}\) with the flat one in the flat collar of the boundary circle: the difference is \(O(t^{-k}e^{-c/t})\), because the metric is flat up to a fixed distance. The part on the small eigenvalues, which has to be subtracted, is not small, but it is bounded by a constant. Both are integrable over \(t\le1\). Two points of the circle at periodic distance at least \(\frac{b_0}8\) have in \(\hat X\) at least a fixed distance, as a path that leaves the collar has at least twice its width. So
+this part differs from the cut-off pole \(1/2\pi x\), and its antiperiodic continuation at \(x=L\), by a bounded function. \(G_L\) differs from the same pole by a function that is bounded for \(L\ge b_0\), by the image sum. The two contributions to the half-surface Green function coincide on the boundary; in \(-\frac12\langle e,\mathsf D_+^{-1}c(\mathsf t)e\rangle\) their sum has the residue \(1/2\pi\) of \(G_L\), as computed above. Multiplying with the determinant proves the second bound.
+
+\emph{Continuity.} On a compact family of surfaces with a locally constant spin structure \(\mathsf D_+\) has a common spectral gap, because it has no zero modes and its eigenvalues are continuous. So the zeta determinant and the Green function without its pole are continuous.
+\end{proof}
+
+\paragraph{The torus: the integrals.} Let \(\mathcal M(L)\) be the moduli space of these tori with its Weil--Petersson measure, whose total volume is \(V(L)=(L^2+4\pi^2)/48\), including the factor of the elliptic involution~\cite{saad2019jt}. Let \(\mathcal M_{b_0}(L)\) be the part allowed by the regulator. The spin structures that are antiperiodic on the boundary form a finite covering. We choose one of them, \(\varsigma(X)\), measurably on a fundamental domain in Fenchel--Nielsen coordinates, once for all and before \(\beta\) and the times are given. This is the declared handle spin. It is a choice and not a sum; the following holds for every such choice. For \(S,T\) with positive real parts let
+\begin{gather*}
+ \mathsf D(L)=\int_{\mathcal M_{b_0}(L)}\mathsf D_X,\qquad \mathsf H(L;S,T)=\int_{\mathcal M_{b_0}(L)}\frac1L\int_0^Ldu\int P_X(u,u+x)\,W_{S,T,L}(dx),\\
+ P_0(L)=\mathsf D(L),\qquad P_1(L)=\int_{\mathcal M_{b_0}(L)}\sup_{u,x}\bigl|P_X(u,u+x)-\mathsf D_XG_L(x)\bigr| .
+\end{gather*}
+The mean over \(u\) comes from the gluing. The Weil--Petersson measure for the length and the twist \(\mathsf s\) of the geodesic is \(dL\,d\mathsf s\), \(0\le\mathsf s<L\), and a twist translates the marks relative to the core. The translations of \(\tau\) were divided out in \(W_{S,T,L}\). So the integral over \(\mathsf s\) is \(L\) times the mean over \(u\), and it occurs once. Without marks nothing depends on \(\mathsf s\), which gives the measure \(L\,dL\) of~\cite[(131)]{saad2019jt}.
+
+\begin{proposition}\label{sup:djt-handle}
+\begin{enumerate}[label=(\roman*),nosep]
+\item \(P_0(L)+P_1(L)\le2K\,V(L)\,e^{\eta L}\) for \(L\ge b_0\), and \(\mathsf D\) and \(\mathsf H(\cdot;S,T)\) are measurable.
+\item For \(S,T>0\): \(|\mathsf H(L;S,T)-\mathsf D(L)M_{\rm geo}(L;S,T)|\le P_1(L)\,W_{S,T,L}(0,L)\).
+\item \(\mathsf H(L;\cdot,\cdot)\) is analytic for positive real parts, and on compact sets
+\[
+ |\mathsf H(L;S,T)|\le c\cdot2\sinh(L/2)\,e^{-\mathsf CL^2/4\tau}\,(P_0(L)+P_1(L)).
+\]
+\item \(\mathsf D(L)\ge0\), and \(\mathsf D(L)>0\) for \(L\) in an open interval in \((b_0,\infty)\).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) is Lemma~\ref{sup:djt-weightbound} and Fubini's theorem: in Fenchel--Nielsen coordinates the family of all \(X\) is a product with the variable \(L\), the regulator is a closed condition, and the integrands are continuous on each sheet of the covering.
+
+(ii) Insert \(P_X=\mathsf D_XG_L+(P_X-\mathsf D_XG_L)\). The first term does not depend on \(u\) and gives \(\mathsf D_XM_{\rm geo}\). The second is bounded by its supremum times the mass.
+
+(iii) The same decomposition with \(|W_{S,T,L}|\le D^2W_{\tau,\tau,L}\), the bound of Proposition~\ref{sup:djt-annulus}(ii) and the mass in Lemma~\ref{sup:djt-real}(i). The domination gives analyticity.
+
+(iv) \(\mathsf D_X>0\), so we need a nonempty open set of allowed surfaces. Let \(\mathsf l=b_0+2\). Take the pair of pants with boundary lengths \(\mathsf l,\mathsf l,4\mathsf l\) and glue the two equal boundaries to a curve \(\gamma\), without twist. Every closed geodesic is at least as long as some simple one, a boundary included, because at a self-intersection it contains a shorter essential loop. So it is enough to consider simple ones. A simple closed geodesic of a pair of pants is a boundary. So each one other than \(\gamma\) and the boundary crosses \(\gamma\), and it contains an essential arc of the pants with both ends on the two copies \(\gamma_1,\gamma_2\) of \(\gamma\). An arc from \(\gamma_1\) to \(\gamma_2\) has at least the length \(d\) with
+\[
+ \cosh d=\frac{\cosh^2(\mathsf l/2)+\cosh2\mathsf l}{\sinh^2(\mathsf l/2)}\ge2e^{\mathsf l},
+\]
+so \(d>\mathsf l\) and \(\sinh d\ge\frac{99}{100}e^{\mathsf l}\). An essential arc from \(\gamma_1\) to itself meets the common perpendicular of \(\gamma_2\) and the third boundary, since cutting along this perpendicular leaves an annulus around \(\gamma_1\). So it has at least the length \(2\delta\), where \(\delta\) is the distance from \(\gamma_1\) to this perpendicular. In the right-angled pentagon \(\cosh\delta=\sinh d\,\sinh(\mathsf l/2)\ge\frac25e^{3\mathsf l/2}\), and \(2\delta\ge3\mathsf l-2>\mathsf l\). So every closed geodesic has length at least \(\mathsf l>b_0\). The lengths depend continuously on the Fenchel--Nielsen coordinates and only finitely many are below any bound, locally uniformly. So the condition holds in an open set, which contains surfaces for all \(L\) near \(4\mathsf l\).
+\end{proof}
+
+With these functions the annulus and the torus contribute to the normalized observable
+\begin{gather*}
+ g_Z(\beta)=\tfrac12\int_{b_0}^\infty\!L\,T_{\mathsf C}(\beta,L)\,\mathsf D(L)\,dL,\qquad g_F(S,T)=\tfrac12\int_{b_0}^\infty\!L\,\mathsf H(L;S,T)\,dL,\\
+ C_{FZ}(S,T;\beta)=\int_{b_0}^\infty\!b\,Z_{\rm Dir}(b)\,T_{\mathsf C}(\beta,b)\,M_{\rm geo}(b;S,T)\,db,\qquad C_{ZZ}=\int_{b_0}^\infty\!b\,Z_{\rm Dir}(b)\,T_{\mathsf C}(\beta,b)^2\,db .
+\end{gather*}
+The factor \(\frac12\) comes from the Euler characteristic: with the density of~\eqref{sup:rep-Z}, twice the one of~\cite{saad2019jt}, \(e^{S_0}=2\kappa\), and \(\kappa^{-1}e^{-S_0}=\frac12\kappa^{-2}\). By the propositions all integrals converge absolutely, and without a cutoff at large \(L\): the Gaussian dominates \(e^{(\eta+1/2)L}\). Lean proves this convergence from the bounds, and from there on everything that Appendix~\ref{P-app:d-7} of the paper states on the comparison: the expansion with the own denominator, the limit at a short arc, its positive sign, the holomorphy in the arc and the conclusion for two open intervals of times.
+
+\begin{proposition}[Assembly of Proposition~\ref{P-prop:replica}(iv)--(vi) and the Dirac/JT comparison]\label{sup:rep-assembly}
+The continuum constructions of Sections~\ref{sup:rep-tfd}--\ref{sup:rep-djt} discharge every continuum hypothesis of Proposition~\ref{P-prop:replica}(iv)--(vi) and of the Dirac/JT comparison in Appendix~\ref{P-app:d-7} of the paper (indexed in Table~\ref{tab:rep-lean}):
+\begin{enumerate}[label=(\roman*),itemsep=1pt]
+\item Item~(vi) (interacting two-system JT thermofield double) is discharged by Lemma~\ref{sup:rep-heat} and Proposition~\ref{sup:rep-tfdprop}.
+\item Items~(iv) and~(v) (limiting edge determinantal point process and large-\(\kappa\) expansion matching Borot--Guionnet) are discharged by Lemmas~\ref{sup:rep-eq}--\ref{sup:rep-cauchy}, Lemma~\ref{sup:rep-poles}, and Propositions~\ref{sup:rep-rhprop}--\ref{sup:rep-compat}.
+\item The regulated Dirac/JT annulus and handle comparison is discharged by Lemmas~\ref{sup:djt-bridgelem}--\ref{sup:djt-complex}, Lemma~\ref{sup:djt-weightbound}, and Propositions~\ref{sup:djt-annulus} and~\ref{sup:djt-handle}.
+\end{enumerate}
+\end{proposition}
+
+\subsection{Correspondence with Lean}\label{sup:rep-lean}
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.54\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:rep}.}\label{tab:rep-lean}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\multicolumn{2}{@{}l}{\emph{Item (vi): \lean{CanonicalStandardFormSource} in \lean{Replica/Gravitational/ReplicaContinuumReturn.lean}}}\\
+\lean{T} & The tensor product \(\mathsf H_1\otimes\mathsf H_2\), reached from the coupled system by \eqref{sup:rep-W}. \\
+\lean{G$_1$} & \lean{parity} is \(\Gamma_1\). \lean{kleinRight} is the identity: the parity factors of the fermions are already in \(\sigma_k\), Lean's \lean{vertexPhase}. \\
+\lean{e$_1$}, \lean{e$_2$}, \lean{hparseval$_1$}, \lean{hparseval$_2$} & Orthonormal bases of the separable spaces \(\mathsf H_1\), \(\mathsf H_2\). \\
+\lean{h$\beta$}, \lean{ha$_1$}, \lean{ha$_2$}, \lean{hZ$_1$}, \lean{hZ$_2$}, \lean{hZ$_{12}$}, \lean{hm$_1$}, \lean{hm$_2$} & \(\beta>0\); the widths \(a_i\) of the heated fields; \eqref{sup:rep-Z} and faithfulness of the traces; the bounds of Lemma~\ref{sup:rep-heat}. \\
+\lean{hpart\_lb}, \lean{hpart\_ub} & Proposition~\ref{sup:rep-tfdprop}(i). \\
+\lean{W$_1$\_raw}, \lean{W$_2$}, and the fields \lean{\_cont}, \lean{\_parity}, \lean{\_vac}, \lean{\_holder} & Part (ii). Lean's functions are defined for all real \(s\). Outside the simplex take the value at the point obtained by replacing \(s_1\) by the nearest point of \([0,1]\) and then each \(s_{l+1}\) by the nearest point of \([0,s_l]\). This map is continuous and fixes the simplex, so continuity and parity hold for all \(s\). \\
+\lean{diskOverlap$_1$}, \lean{diskOverlap$_2$}, \lean{hdisk$_1$}, \lean{hdisk$_2$} & The disc amplitudes of part (ii), at the points just described. \\
+\lean{hX$_1$\_dyson}, \lean{hX$_2$\_dyson} & Part (iii) at the times \(t_1\) and \(t_2\). \lean{iteratedSimplexIntegral} is the integral over \(\Delta_k\). \\
+\lean{u}, \lean{v}, \lean{p}, \lean{hschmidt$_1$}, \lean{hschmidt$_2$} and their properties & Part (iv) at the two times. \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Items (iv) and (v): the packet interfaces in \lean{Replica/Gravitational/}}}\\
+\lean{NativeLimitingDpp} (\lean{PacketNativeKernel.lean}) & Proposition~\ref{sup:rep-dpp}. Lean's \lean{K} is defined on the whole plane: take the value of \(K_\kappa\) at the nearest point of \([1,2]^2\). \lean{$\mu$} is the law of the finite set of points, listed in increasing order. Lean needs it for \(\kappa\) above one threshold \lean{K\_src}, here \(\kappa_*\). \\
+\lean{WeightedRHFixedEllExpansion} (\lean{PacketBGCoefficients.lean}) & Proposition~\ref{sup:rep-fixed}: \lean{meanCoeff} and \lean{covCoeff} are \(\mathsf m_k\) and \(\mathsf c_k\) on functions with the weight \((a^2-x^2)^{10000}\), and zero for other \(k\). On \([-a,a]\) such a function determines the functional, so no choice of \(h\) enters. \\
+\lean{LimitingContourInterface} (\lean{PacketContourTransfer.lean}) & Proposition~\ref{sup:rep-expansion}(i): \lean{diagSmoothCoeff} is \(d_j\), \lean{oscPos} and \lean{oscNeg} are \(o_\pm e^{\pm2i\kappa\Xi(1)}\), \lean{$\kappa_0$} is \(\kappa_*\). \lean{hDiag\_compat} is Proposition~\ref{sup:rep-compat}; Lean's \lean{physicalHandleScale} is \(b_\ell\). The bounds here have no separate exponential term, so the constants \lean{B\_diagWall} and \lean{B\_wall} are zero and \lean{c\_wall} is one. \\
+\lean{TiltedContourData} (same file) & Proposition~\ref{sup:rep-expansion}(ii) with \lean{r} \(=\rho_w\): \lean{logDet} is \(\log\mathbb Ee^{z\mathsf L_w}\), which is real for real \(z\), and \lean{hCov0\_compat}, \lean{hCov1\_compat} are Proposition~\ref{sup:rep-compat}. \\
+\lean{BGProp11Input} (\lean{PacketBGExpansion.lean}) & Published input: Proposition~1.1 and equation (1-5) of~\cite{borot2013asymptotic} for \(\beta=2\) and one or two points. Lean proves its hypotheses (\lean{native\_wall\_bg\_hyp}). \\
+\lean{hd}, \lean{p}, \lean{hg}, \lean{hT} in \lean{PacketDatedReturn.lean} and \lean{EulerRayJets.lean} & Free choices of the apparatus and of the cut: a positive time, the two native words, a positive floor \lean{g} and a trace budget \lean{T} above \(20\,\)\lean{g}. The spectral estimates in these files are derived in Lean from the interfaces above. \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Dirac/JT: \lean{LiteralQJTGravitationalData} in \lean{ReplicaQJTSourceReturn.lean}}}\\
+\lean{C}, \lean{b$_0$}, \lean{N}, \lean{$\beta$}, \lean{a}, \lean{r}, \lean{$\sigma$} & The parameters of Section~\ref{sup:rep-djt}; \lean{r} is the limit of the ratio of the two scales \(\kappa\); \lean{$\sigma$} is the choice \(\varsigma\) of the handle spin. \\
+\lean{Z\_Dir}, \lean{Z\_dirac\_C} and their fields & \(Z_{\rm Dir}\), with \lean{Z$_0$} \(=\) \lean{K\_ann} \(=Z_{\rm Dir}(b_0)\) and \lean{$\eta$\_ann} \(=0\). \\
+\lean{D\_int\_R}, \lean{D\_int\_C}, \lean{H\_int\_R}, \lean{H\_int\_C} & \(\mathsf D(L)\) and \(\mathsf H(L;S,T)\). The real functions are the restrictions to positive arcs: \(W_{S,T,L}\) and \(P_X\) are real there. \\
+\lean{P$_0$}, \lean{P$_1$}, \lean{hP\_bd}, \lean{hD\_meas}, \lean{hH\_meas\_real}, \lean{hH\_meas\_strip} & Proposition~\ref{sup:djt-handle}(i), with Lean's constant \lean{K} equal to twice the constant \(K\) of Lemma~\ref{sup:djt-weightbound}. \lean{wpVolume11} is \(V(L)\). \\
+\lean{hD\_nn}, \lean{hpatch} & Proposition~\ref{sup:djt-handle}(iv). \\
+\lean{F$_0$\_C}, \lean{hF$_0$\_real}, \lean{hF$_0$\_hol} & The disc function \(\iint\varrho(s)\varrho(r)\mathsf k(s,r)e^{-(Ss^2+Tr^2)/2\mathsf C}ds\,dr\), analytic for positive real parts, since \(\mathsf k\le\pi/4\mathsf C\). \\
+\lean{$\mu$\_fk}, \lean{h$\mu$\_fin}, \lean{h$\mu$\_mass} & \(W_{S,T,L}\) and Lemma~\ref{sup:djt-real}(i). \\
+\lean{M\_geo\_R}, \lean{M\_geo\_C}, \lean{hM\_fk} & \(M_{\rm geo}\) and Proposition~\ref{sup:djt-annulus}(i); \lean{primMarkedKernel} is the right side of Lemma~\ref{sup:djt-real}(ii). \\
+\lean{hM\_hol}, \lean{hM\_cont\_strip}, \lean{hM\_compact\_bd}, \lean{hM\_meas} & Proposition~\ref{sup:djt-annulus}(ii). On Lean's strip \(S=2a+\alpha\) and \(T=2a+\beta-\alpha\) have positive real parts. \\
+\lean{hH\_decomp}, \lean{hH\_hol}, \lean{hH\_compact\_bd} & Proposition~\ref{sup:djt-handle}(ii) and (iii). \\
+\bottomrule
+\end{longtable}
+\end{center}

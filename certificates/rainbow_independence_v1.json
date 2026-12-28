@@ -1,0 +1,133 @@
+{
+  "cases": [
+    {
+      "Hawking_weighted_TV": [
+        "1/2",
+        "1/4"
+      ],
+      "actual_Bell_overlap": "1",
+      "classical_first_Page": 1,
+      "classical_paths": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "common_MM_exposure_domain": false,
+      "fixed_verification_probability_gap": "7/8",
+      "full_diamond_tolerance": "1/32",
+      "h": 1,
+      "island_weighted_TV": [
+        "0",
+        "0"
+      ],
+      "moment_HS_tolerance": "1/4",
+      "moment_test_squared_norm": "16",
+      "n": 3,
+      "one_H_recovery_fidelity": "1",
+      "physical_dimension": 8,
+      "quantum_coherence_control_fidelity": "1/2",
+      "quantum_first_Page": 2,
+      "quantum_path": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "quantum_source_sha256": "d7fdc22182f864b536dcc771194850a1473b782a09014ee1486f541f1959b093",
+      "same_current_different_future": true,
+      "zero_gate_fresh_output_fidelity": "1/4",
+      "zero_gate_original_output_fidelities": [
+        "1/4",
+        "0",
+        "1/4"
+      ]
+    },
+    {
+      "Hawking_weighted_TV": [
+        "1/2",
+        "1/3"
+      ],
+      "actual_Bell_overlap": "1",
+      "classical_first_Page": 2,
+      "classical_paths": [
+        [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "common_MM_exposure_domain": true,
+      "fixed_verification_probability_gap": "31/32",
+      "full_diamond_tolerance": "1/128",
+      "h": 2,
+      "island_weighted_TV": [
+        "0",
+        "0"
+      ],
+      "moment_HS_tolerance": "1/4",
+      "moment_test_squared_norm": "64",
+      "n": 5,
+      "one_H_recovery_fidelity": "1",
+      "physical_dimension": 32,
+      "quantum_coherence_control_fidelity": "1/2",
+      "quantum_first_Page": 3,
+      "quantum_path": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "quantum_source_sha256": "7f6889970e7e17ee085c3157dcb8d0073a6babe8c9f9c07ab68a65f044ba7629",
+      "same_current_different_future": true,
+      "zero_gate_fresh_output_fidelity": "1/4",
+      "zero_gate_original_output_fidelities": [
+        "1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "1/4"
+      ]
+    }
+  ],
+  "exact_coverage": {
+    "coherence_and_nonscrambling_controls": true,
+    "deterministic_source_not_design": true,
+    "full_source_entries": 6528,
+    "physical_sizes": [
+      3,
+      5
+    ],
+    "unknown_diary_matrix_unit_returns": 8
+  },
+  "milestone": "P9.INDEPENDENCE",
+  "milestone_accepted": false,
+  "old_model_runs": 0,
+  "original_milestones_complete": 78,
+  "schema": "bh-rainbow-independence-v1",
+  "scope": "New exact bare-source/island/named-pair/recovery-output/moment controls. Not a growing-family proof, exhaustive native-code lower bound, physical MM/source recognition or all original A conjunction.",
+  "source_hashes": {
+    "scripts/check_rainbow_independence.py": "23beac6b21d354673db254393e428ad1d4fdefbbcca3ff230adb94de48d3513f"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "six-birds-bh-accepted-static-current-carrier-source-input-v1",
+  "id": "CURRENT_ENRICHED_FLUX_STATIC_SOURCE",
+  "status": "INDEPENDENTLY_ACCEPTED_NEW_FINITE_GRADE_STATIC_CORE_CARRIER_N4_EINSTEIN_SUBSYSTEM",
+  "accepted_utc": "2026-11-17T02:50:28.035053+00:00",
+  "statement": "At fixed physical G,hbar and frozen smooth dimensionless charge/material/areal-profile shapes, every sufficiently large finite parameter t admits a NEW self-consistent spherical static finite-grade X semiclassical mean Einstein metric, positive charged elastic core, classical Born carrier and actual N4 ground source. The strict local conserved-current discriminator realizes the complete target scalar potential at that same metric, with full anisotropic electromagnetic and quantum chain stress and finite positive ADM energy.",
+  "quantifiers_and_model": "M=lp exp(t^2), Rc=cM (0<c<=1/8), Q^2/hbar=exp(t/2), kappa_core=(hbar/M^4)exp(3t/4), B*=beta Q/M^2. Classical continuum charged core/carrier are NEW physical model sectors, not fixed ordinary charged particles; no host/controller is included. No metric uniqueness, smooth parameter branch or quantized EM sector is asserted.",
+  "independent_law": "Exact fixed-charge Born energy variation/convexity, positive regular-center elastic inverse with actual free collar and curved contraction; Gauss law and conserved material current; accepted static source estimates/weighted inverse and compact fixed point.",
+  "applicability": "Uniform strict profile/current branch on an independent X metric ball exp(-t^2/4), actual core contraction retaining 1024 gravitational rest force, full areal-profile pullback, compact FULL Wick chain-pressure bound, admitted r^-4 Born tail, finite-power source coefficients and weaker-graph continuity. exp(-2t^2) pays all finite-power coefficients; free alpha^2 cancellation remains exact.",
+  "return": "A NEW metric/core/ground stationary subsystem solves the full static spherical Einstein equations, using actual Lorentz/profile Ward cancellation, component tails and regular center. Complete old areal scalar profile is realized globally at the new metric. The historical old metric/density is not retained or substituted.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/current_enriched_flux_source_20261117/STATIC_EINSTEIN_RETURN_WORKING.md",
+    "sha256": "14e42bc5144579695123650695fb8ec627e743e079c151b8458f0d4ad31d96f5"
+  },
+  "core_derivation": {
+    "path": "review/work/P9_SMOOTHNESS/current_enriched_flux_source_20261117/DERIVATION.md",
+    "sha256": "18e66183ba846f3db744282ab5a4d1188a3c9f45f4dec3f2c807dbf0d0926a64"
+  },
+  "core_result": {
+    "path": "review/work/P9_SMOOTHNESS/current_enriched_flux_source_20261117/RESULT.md",
+    "sha256": "1ed5aa56e3a9dcc12d8f9961cd9450454596ca8a3236fdca8db1ae55ef32f85f"
+  },
+  "core_self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/current_enriched_flux_source_20261117/SELF_PASS.md",
+    "sha256": "a20b3e5051a38110776eedac70679d52b864a6b053b29bb53893e653e764db35"
+  },
+  "core_source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/current_enriched_flux_source_20261117/SOURCE_PINS.json",
+    "sha256": "59e610e67e08cb296ee2e7322c2e166a22655eaa9afa8d50ca2cefbf26f3aa40"
+  },
+  "static_source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/current_enriched_flux_source_20261117/STATIC_RETURN_SOURCE_PINS.json",
+    "sha256": "64bdbadd9ab3dcd218760513cf7967fc44b2ad7476c37d23002168b951ee913b"
+  },
+  "global_profile_repair": {
+    "path": "review/work/P9_SMOOTHNESS/actual_moving_composition_return_20261117/CurrentEnrichedFluxProfile_WORKING.md",
+    "sha256": "1c5409a9f58dfd419ced65a1f80c09b38656d9d49dd62ff2f4ee02025795d349"
+  },
+  "quantum_chain_tensor": {
+    "path": "review/work/P9_SMOOTHNESS/actual_moving_composition_return_20261117/FluxQuantumStressReturn_WORKING.md",
+    "sha256": "3e555f7a7d8baea1682415170d4a45e8aa3719ed65db9632b0d767d785cbb84a"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_CURRENT_ENRICHED_FLUX_STATIC_SOURCE_REVIEW_20261117_v01.md",
+    "sha256": "5454a9c819e9af5b0a33b56e81d66158586b732bae9b645976c9c899dbafac02"
+  },
+  "root_acceptance": "Root read complete changed constructor/result/self-pass, global profile and chain stress, new static return and full independent report.14 constructor pins,13 whole-pair pins,11 earlier flux pins verified before checkpoint changes;5 core author symbolic identities reused. All11 reviewed artifact hashes match. One focused new-result Sol/HIGH acceptance; no repeated parent proof review, build/suite or Fable.",
+  "not_paid": [
+    "All-orders smoothness/Hadamard upgrade for this changed finite-grade source; full retarded quantum hyperbolicity.",
+    "Historical source/density/ground identity and original source-specific consumers; simultaneous host/free-clock/autonomous interaction/active source adaptation.",
+    "Original constrained forming Einstein solution and derived ray map; charged-body future and original loaded controller/probe/worldtube/reference-valued instrument.",
+    "Whole radiation/entropy/Page/evaporation/endpoint and complete4D/transverse physical identification; all3full physical duties and external C4."
+  ],
+  "classification": "DIRECT_NEW_INITIAL_STATIC_SOURCE_GAIN; ENABLING_FOR_ORIGINAL_FULL_PHYSICAL_HISTORY; NO_FULL_DUTY_COMPLETION",
+  "counts": {
+    "new_original85_rows": 0,
+    "new_accepted_core_physical_children": 0,
+    "new_accepted_model_families": 0,
+    "new_full_physical_duties": 0,
+    "new_Lean_exports": 0,
+    "new_accepted_mathematical_inputs": 1,
+    "new_independent_delta_reviews": 1,
+    "unchanged_reviews_repeated": 0
+  },
+  "full_goal_complete": false
+}

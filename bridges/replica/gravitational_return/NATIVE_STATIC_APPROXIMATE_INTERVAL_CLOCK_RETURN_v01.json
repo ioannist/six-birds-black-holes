@@ -1,0 +1,41 @@
+{
+  "adapter_payload_requirement": "The bound concerns the actual returned decoder on N_t after all model/receiver/source matching errors; convergence of an unrelated regulator alone is not tested.",
+  "consumers": [
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "new_original_row_credit": 0,
+  "next_construction": "For a chosen approximate physical endpoint return its actual decoder/source/clock/radiation errors, retain this floor if parameters fixed, or justify moving clocks/changed dynamics with their own matching return.",
+  "not_excluded": [
+    "controlled approximate errors above this floor",
+    "endpoints moving with requested accuracy",
+    "mu-changing large-system limits",
+    "shrinking intervals/isolated or discrete clocks",
+    "changed/released future dynamics",
+    "actual outgoing/asymptotic recovery",
+    "sufficiently rare heralding"
+  ],
+  "not_new_scope_requirement": "Uniform-interval recovery is this tested route condition, not imposed on every allowed original clock adapter.",
+  "numerical_scope": "Exact analytic formula is proved positive; finite samples/quadrature are not interval-certified numerical enclosures. Store log floors without zero rounding.",
+  "original_atom": "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_source_sha256": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "populated_bound": {
+    "delta": "h^2/16>0",
+    "ell": "min(L,b)",
+    "h": "M exp[-log(M/2)/w]",
+    "herald_return": "At one same source time, p(1-2epsilon_success)<=sqrt(1-h^2/4) with failures retained",
+    "normal_decoder_return": "inf_Dt sup_tinI completeBellerror >=delta and halfdiamonderror >=delta",
+    "source_constants": "proof eq1, all native Z,C,q,epsilon instantiated; no unknown analytic bound",
+    "w": "ell/(pi b)*log coth(pi(T+ell)/(4b))"
+  },
+  "recorded_utc": "2026-11-06T01:06:12.151413+00:00",
+  "remaining_payload": "Lawful matching source, clock and radiation maps, with actual emission/receiving or retained-bath dynamics when claimed",
+  "return_evidence": "review/execution/P6_REPLICA_CANONICAL_APPROXIMATE_ENDPOINT_INTERVAL_RETURN_v01.json",
+  "schema": "bh-native-static-approximate-interval-clock-return-v1",
+  "tested_route": "SAME actual source/H/fixedmu/fixedphysical interval I=[T,T+L],T>0,L>0; precision/regulator/receiver refinements returning actual complete normal radiation decoders with uniform error tending to0",
+  "tested_route_status": "proved_incompatible_below_explicit_positive_interval_floor"
+}

@@ -1,0 +1,101 @@
+{
+  "schema": "bh-actual-programme-global-future-source-return-v1",
+  "id": "NORMAL_FLUX_ACTUAL_PROGRAMME_GLOBAL_FUTURE_STRESS",
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_4D_PROGRAMME_STRESS_DIFFERENCE_GLOBAL_FUTURE_WEIGHTED",
+  "accepted_utc": "2026-11-18T15:16:33.668400+00:00",
+  "original_consumer": "Actual future quantum source in SMOOTH_COUPLED_FORMATION_ENDPOINT / SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION",
+  "actual_statement": "For the accepted fixed finite structured normal-flux programme on the specified weak asymptotically flat radiating member, one allowed slow release with a strict onset gap before EVERY field-coupled current gives a finite C(P) such that, on the ENTIRE future of the completed cut and at ALL radii, |TR(T_programme^g-T_baseline^g)(z,z)| <= C(P)*hbar/M^4*[W(r)|z|ordinary^2+hprime(u)/r^2*(z0-z1)^2]. Both states use the SAME metric, evolved inherited baseline, affine species4 mean and physical subtraction. All angular/tensor components, finite complex old-ground partners, anomalous moments and original input/reference correlations are retained; no Gaussian input assumption.",
+  "weights": {
+    "W": "(1+r^2)^-2*[1+log(2+r^2)]",
+    "release": "hprime proportional to exp(-1/s)*(1+s)^(-3/2), s=(u-u0)/L>0; zero for s<=0; L chosen after spatial parameters and finite hierarchy",
+    "onset": "uP>u0, where uP includes all field-coupled currents and warmup",
+    "uniformity": "One constant for the fixed allowed programme/profile and all post-cut time/radius/tensor slots; programme inputs range over the already admitted finite moment class."
+  },
+  "before_after": "The accepted held-compact programme-source bound is extended to the COMPLETE exterior, escaping outgoing part and full future with the original diagonal-plus-null weights. This pays the entire finite programme contribution to the current source equation; the infinite-rank evolved vacuum is still unpaid.",
+  "source_grade": "Actual algebraic four-field state functional on the specified proposed radiating geometry; engineered classical-coframe/material and quantum-internal-current model grade. This does not construct a globally coupled future or prove astrophysical identification.",
+  "proofs": {
+    "programme": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_rp_return_20261118/DERIVATION.md",
+      "sha256": "74d4929447419da05b30745dbfb418a5f4e5017fc720fc29a0f89cf5963baea9"
+    },
+    "geometry_and_actual_initial_data": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_geometry_20261118/DERIVATION.md",
+      "sha256": "44c8580a329e15a2aa01bf06c80189067e3d1d25c8be625c15b9d60c1f76ff6e"
+    }
+  },
+  "focused_controls": {
+    "check_multiplier.py": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_geometry_20261118/check_multiplier.py",
+      "sha256": "69213d733ce487f927e396b0237352fbbeefda7fcd2c522c4f95e3926146dabc"
+    },
+    "check_stress.py": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_geometry_20261118/check_stress.py",
+      "sha256": "05161b44f6dd45f950e084959b9c9e12b623705569651a08ae8825fc1a137874"
+    },
+    "EXACT_CONTROLS.json": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_geometry_20261118/EXACT_CONTROLS.json",
+      "sha256": "9b5dd33aaaefee18781c2b44542cf2651d31e5890b22a65ab30be2773a682b57"
+    },
+    "EXACT_STRESS_CONTROLS.json": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_geometry_20261118/EXACT_STRESS_CONTROLS.json",
+      "sha256": "3653d8a103bb682b689a8974e368d66ceeceab6132163060dd72311628bdfc5e"
+    }
+  },
+  "independent_review": {
+    "path": "review/P9_ACTUAL_PROGRAMME_GLOBAL_SOURCE_REVIEW_20261118_v01.md",
+    "sha256": "949f11ba8ffaec2e95009d20cbe5fa82f93620da82286d7e4b8a942b2c78bb89"
+  },
+  "review_pins": {
+    "path": "review/P9_ACTUAL_PROGRAMME_GLOBAL_SOURCE_REVIEW_20261118_v01_SOURCE_PINS.json",
+    "sha256": "4dce179f9d1999ef7294d774985d9b316786d8c432b5cb4a94f9ef4dd7a42713"
+  },
+  "accepted_parents": [
+    {
+      "path": "closure/smoothness_adapter/NORMAL_FLUX_PROGRAMME_COMPACT_FUTURE_SOURCE_RETURN_v01.json",
+      "sha256": "c823158c93328d5d126d62c3a02cce6c91ef1de3f073ee6f86e65e16751ceee2"
+    },
+    {
+      "path": "closure/smoothness_adapter/NORMAL_FLUX_COMPLETE_FINITE_PROGRAMME_COUPLED_RETURN_v01.json",
+      "sha256": "f261bb4fb299ba21b6ab78bd26d4e1716e357707dd5e93b0f4a0eb574c5eb6b5"
+    }
+  ],
+  "finite_review_clarification": {
+    "preserved_author": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_rp_return_20261118/DERIVATION_AUTHOR_v01.md",
+      "sha256": "dadc7bac2044509f7390b3b4b8675ecde210e7650b1aecf7fac0e42b6b31174c"
+    },
+    "current_derivation": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_rp_return_20261118/DERIVATION.md",
+      "sha256": "74d4929447419da05b30745dbfb418a5f4e5017fc720fc29a0f89cf5963baea9"
+    },
+    "archival_author_receipt": {
+      "path": "review/work/P9_SMOOTHNESS/actual_programme_global_rp_return_20261118/SOURCE_PINS.json",
+      "sha256": "03db80b523305cc1f99864c43f584c470c3542052435d919206651540d344135"
+    },
+    "change": "Only the radiation-flux paragraph: use corrected unweighted total order<=4, successive boundary fields<=5 and two angular Sobolev rotations within weighted N=7; a common radial sequence and radial limit before terminal-time limit. No eighth-order trace.",
+    "receipt_resolution": "The original receipt keeps its original dadc7bac DERIVATION.md output hash; resolve that entry to the preserved DERIVATION_AUTHOR_v01.md. The current 74d49294 derivation is separately pinned. All11 author receipt inputs/outputs resolve; no archival repinning."
+  },
+  "root_acceptance": "Entire current global proof and full878word acceptance read. All36review-source/report pins verified, including11 author input/output hashes via the explicit original-snapshot resolution. Exact algebra controls PASS and retained. Same reviewer checked only the finite radiation-order clarification; accepted parents carried unchanged. No repeated proof review, compiler/build or broad suite.",
+  "proof_mode": "Written analytic source-specific theorem with exact symbolic controls, not new Lean/PDE mechanization.",
+  "classification": "DIRECT_ACTUAL_SOURCE_PARTIAL_TARGET_GAIN; COMPLETE_PROGRAMME_SOURCE_PART; NOT_COMPLETE_VACUUM_OR_ORIGINAL_PHYSICAL_DUTY",
+  "novelty": "No literature novelty claim. Actual-family application and return of weighted wave estimates and conformal tensor cancellations.",
+  "count_credit": {
+    "new_accepted_mathematical_inputs": 1,
+    "new_partial4D_children": 1,
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_core_radial_children": 0,
+    "new_global_model_families": 0,
+    "new_Lean_exports": 0,
+    "meaning": "One stronger source-return theorem extends the earlier compact stage; supporting children are not independent physical-duty completion counts."
+  },
+  "still_unpaid": [
+    "Absolute infinite-rank inherited-vacuum stress after evolution on the moving geometry, including its sufficient one-sided source bound.",
+    "Positive COMPLETE quantum/source residual and actual all-future coupled formation/evaporation/endpoint.",
+    "Original whole-field radiation identification/entropy, physical four-dimensional recognition, and external positive C4 black-hole shell matching."
+  ],
+  "stop_rule": "FREEZE the global programme return and weighted/initial-data/ray/tensor helpers. No new compact/control/profile sequel or repeat accepted review. The absolute inherited vacuum is the remaining term in THIS source equation; other original global/radiation/recognition/C4 duties remain separately open.",
+  "Astra_calls_this_continuation": 0,
+  "Fable_calls_this_continuation": 0,
+  "full_goal_complete": false
+}

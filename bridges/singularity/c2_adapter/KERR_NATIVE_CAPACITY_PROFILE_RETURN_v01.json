@@ -1,0 +1,104 @@
+{
+  "after": "Actual BH raw profiles converge in the real product topology; exact native positive-sector and all-stage site covers, cofinal windows, full-index surjectivity and correct receiver-clock transport are proved.",
+  "artifacts_sha256": {
+    "lean/SixBirdsBH/Singularity/C2/KerrCapacityConsumer.lean": "7cb7f1e753e0b93d89620d76a4a7b3bf759ef6c4054c744d5e448bf2c1f6adc7",
+    "lean/SixBirdsBH/Theory.lean": "92767551bc4a81dd7885b617584d609a78fbb156bf097888b4f55f32cfd4dd4f",
+    "lean/vendor/c2_kerr_capacity_manifest.json": "1f1dbd1b49c053374fb130a5a04434b3883b125c693a3a0bf2846d25e3fd27d0",
+    "review/execution/P7_C2_KERR_CAPACITY_20261110_v01/AXIOM_CHECK_a2.log": "0c92fc6f8f11e6c45e200111569fca00ef6f0efd26b4b06a2f088bfdb8fe1158",
+    "review/execution/P7_C2_KERR_CAPACITY_20261110_v01/IMPORT_CHECK.json": "48e72bc7a6cc88e9caf9d7e273204d9b3187d7b4f2815690d4ae7c0795ef458c",
+    "review/execution/P7_C2_KERR_CAPACITY_20261110_v01/KerrCapacityAxioms.lean": "b46995417ed38a0d660f890b33c78e09befc21d73b441e57487c8b2b4773c79e",
+    "review/execution/P7_C2_KERR_CAPACITY_20261110_v01/SOURCE_AND_AXIOM_CHECK_a2.json": "ce023a2409636efc1de7a421b7a187df5dd589ffb22262239d8afcb94d5c7a3b",
+    "review/execution/P7_C2_KERR_CAPACITY_20261110_v01/UMBRELLA_JOIN.json": "87c28272522d6501574f51374a2a186b2473cfcc30fde4b9163b5826a89791d9",
+    "review/work/P7_C2/KerrCapacityReturn_20261110_v01.md": "11285e43c97f0e421e0e8d55a1b1e5863472c783c0ce5e75ffbfbb3f7155af5f"
+  },
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 53557,
+    "roots": 128
+  },
+  "before": "Delivered native capacity law had not been applied here to independently declared BH physical parameters, three contexts, complete request/query profile, original finite readout and same-volume continuum readout.",
+  "controls": [
+    "Surjective full-index adaptation prevents a narrowed subprofile.",
+    "Actual triple overlap for every sphere angle excludes a false triple-free T5 access-cover reading.",
+    "Receiver cutoff moves under stationary flow.",
+    "A constant source cannot equal m0-kappa*t for nonzero kappa at all real times."
+  ],
+  "current_umbrella_join": {
+    "path": "review/execution/P7_C2_KERR_CAPACITY_20261110_v01/UMBRELLA_JOIN.json",
+    "sha256": "87c28272522d6501574f51374a2a186b2473cfcc30fde4b9163b5826a89791d9"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "target_gain_on_original_rotating_stationary_native_capacity_profile_child",
+  "independent_acceptance_review": false,
+  "literature_novelty": "Not claimed; actual original-target application of independently established geometric laws.",
+  "local_import_check": {
+    "path": "review/execution/P7_C2_KERR_CAPACITY_20261110_v01/IMPORT_CHECK.json",
+    "sha256": "48e72bc7a6cc88e9caf9d7e273204d9b3187d7b4f2815690d4ae7c0795ef458c"
+  },
+  "new_import_modules_compiled": 259,
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 18,
+  "nonvacuity": "Concrete M=2,a=1,receiver=5,infall=6,early=0; every allowed rotating parameter pair has a source.",
+  "not_proved": [
+    "Full Lorentzian causal-cover convergence or complete P7.C2_ADAPTER.",
+    "Maximal analytic Kerr recognition, global event/Cauchy horizons or full nonpositive-radius attached cover.",
+    "Genuine evaporation, physical Hawking radiation, quantum-record/anti-localization capacity or C4 area/entropy normalization."
+  ],
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "proof": {
+    "path": "review/work/P7_C2/KerrCapacityReturn_20261110_v01.md",
+    "sha256": "11285e43c97f0e421e0e8d55a1b1e5863472c783c0ce5e75ffbfbb3f7155af5f"
+  },
+  "public_theorem_names": [
+    "every_rotating_parameter_admitted",
+    "physical_source_nonempty",
+    "mass_spin_return",
+    "context_match",
+    "context_open",
+    "exact_source_cover",
+    "original_site_cover",
+    "overlap_all_angles",
+    "nativeIndex_surjective",
+    "finite_readout_match",
+    "continuum_readout_match",
+    "native_capacity_profile_tendsto",
+    "windows_cofinal",
+    "exterior_stationary",
+    "infall_stationary",
+    "receiver_clock_transport",
+    "stationary_not_mass_loss",
+    "stationary_capacity_return"
+  ],
+  "recorded_utc": "2026-11-10T12:39:23.004273+00:00",
+  "review": "Author and root focused self-review; root repaired missing namespace opens and Borel instances only. No new independent milestone review or accepted parent review replay.",
+  "schema": "bh-stationary-kerr-native-capacity-profile-return-v1",
+  "scope": "Every M>0, a nonzero, a^2<M^2; actual attached Kerr positive-radius sector, geometric ext/infall/specified outgoing-EF rad receiver. Entire cofinal local request/query profile frozen before stage n; convergence in ordinary real product topology, not an unbounded-context global minimum or uniform norm. Native spacetime-volume-squared capacity.",
+  "six_birds_return": {
+    "actual_return": "native_capacity_profile_tendsto; exact_source_cover; original_site_cover; windows_cofinal; receiver_clock_transport; stationary_capacity_return.",
+    "constructed_applicability": "Source contains raw mass/spin/thresholds only; every allowed rotating parameter is admitted. Contexts and raw finite/continuum readouts match; nativeIndex_surjective retains the entire original profile.",
+    "currency": "Unchanged nativeVolume products of whole original cell volumes and whole chosenPath, including zero-weight labels; no area/entropy or quantum-record identification.",
+    "independent_law": "C2KerrStationaryBHConsumer.full_native_context_profile_tendsto, proved via original_full_continuum_minimum_basis and earned native causal windows; no limit input field.",
+    "target": "Unchanged original C2 rotating stationary native cover/capacity-profile/topology/regime matching child."
+  },
+  "source": {
+    "path": "lean/SixBirdsBH/Singularity/C2/KerrCapacityConsumer.lean",
+    "sha256": "7cb7f1e753e0b93d89620d76a4a7b3bf759ef6c4054c744d5e448bf2c1f6adc7"
+  },
+  "source_and_axioms": {
+    "path": "review/execution/P7_C2_KERR_CAPACITY_20261110_v01/SOURCE_AND_AXIOM_CHECK_a2.json",
+    "sha256": "ce023a2409636efc1de7a421b7a187df5dd589ffb22262239d8afcb94d5c7a3b"
+  },
+  "status": "kernel_checked_original_native_stationary_rotating_Kerr_capacity_profile_return",
+  "unchanged_local_source_modules_reused": 19,
+  "vendor_manifest": {
+    "path": "lean/vendor/c2_kerr_capacity_manifest.json",
+    "sha256": "1f1dbd1b49c053374fb130a5a04434b3883b125c693a3a0bf2846d25e3fd27d0"
+  }
+}

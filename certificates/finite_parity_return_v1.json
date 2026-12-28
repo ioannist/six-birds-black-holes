@@ -1,0 +1,137 @@
+{
+  "actual_return": {
+    "comparison_distance_upper": "1/20",
+    "event": "both local success flags AND Bell YES",
+    "implementation_error_allowance": "1/25",
+    "margin_after_implementation_error": "1/8100",
+    "strict_margin_lower": "13/324",
+    "threshold": "7/10",
+    "unconditional_bell_lower_strict": "1199/1620"
+  },
+  "comparison": {
+    "conditional_bell": "4/5",
+    "failure_mass": "1/81",
+    "label": "filtered TMS comparison only",
+    "local_flag_probabilities": {
+      "00": "80/81",
+      "11": "1/81"
+    },
+    "matrix_scope": "qubit marginal after tracing retained local flags",
+    "output_matrix": [
+      [
+        "8/9",
+        "0",
+        "0",
+        "8/27"
+      ],
+      [
+        "0",
+        "1/81",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "8/27",
+        "0",
+        "0",
+        "8/81"
+      ]
+    ],
+    "success_mass": "80/81",
+    "unconditional_bell": "64/81"
+  },
+  "dephasing_control": {
+    "output_matrix": [
+      [
+        "8/9",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/81",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "8/81"
+      ]
+    ],
+    "same_local_populations": true,
+    "threshold_passes": false,
+    "unconditional_bell": "40/81"
+  },
+  "earned_inputs": {
+    "C0_squared": "840/151",
+    "C0_squared_upper": "6",
+    "I0": "151/630",
+    "all_entry_source_error_upper": "1/500000",
+    "cosh_2r": "5/4",
+    "exp_2r": "2",
+    "global_f_second_upper": "2/3",
+    "log3_lower": "1",
+    "pi_squared_upper": "10",
+    "sinh_2r": "3/4"
+  },
+  "local_filter": {
+    "A_fallback": 0,
+    "B_fallback": 1,
+    "B_phase_correction": "Z on captured B qubit after local filter",
+    "all_failures_included": true,
+    "bell_yes_requires_both_success_flags": true,
+    "failure_flag_retained": true,
+    "failure_kraus": "|fallback><n| for every n>=2",
+    "kept_levels": [
+      0,
+      1
+    ],
+    "postselected": false,
+    "success_kraus": "|0><0|+|1><1|"
+  },
+  "missing_phase_control": {
+    "threshold_passes": false,
+    "unconditional_bell": "16/81"
+  },
+  "modes": {
+    "L": 128,
+    "envelope": "beta3(2y/L), compact C2",
+    "inner_gap_over_M": "exp(-256)/1000",
+    "lambda_exact": "1/3",
+    "norm_squared_interval": [
+      "93209258404877906657741/250000000000000000000000",
+      "5825578650304869166109/15625000000000000000000"
+    ],
+    "omega": "log(3)/pi",
+    "omega_interval": [
+      "34969915256605977799747/100000000000000000000000",
+      "13987966102642391119899/40000000000000000000000"
+    ],
+    "physical_killing_frequency": "log(3)/(4*pi*M)",
+    "radius_over_M": "1/1000"
+  },
+  "number_return": {
+    "actual_number_upper": "78381/32000000",
+    "flat_number_upper": "5/2048",
+    "source_number_error_upper": "1/125000",
+    "trace_distance_upper": "1/20"
+  },
+  "schema": "bh-finite-collapse-parity-return-v1",
+  "scope": "Finite actual-source number/trace-distance/Born bound with completed local algebraic filter. No assumed actual TMS, postselection, zero occupation failure, physical filter/native bill, old finite-host/clock/pre-Page or 4D recognition.",
+  "source": "actual canonical modes of the past-vacuum 1+1 conformal null-shell field"
+}

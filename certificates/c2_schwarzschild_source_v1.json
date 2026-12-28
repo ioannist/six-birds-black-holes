@@ -1,0 +1,179 @@
+{
+  "absent_original_points": [
+    {
+      "experiment": "exact_cells",
+      "native_point": null,
+      "round": 4
+    },
+    {
+      "experiment": "exact_cells",
+      "native_point": null,
+      "round": 5
+    },
+    {
+      "experiment": "partial_cell",
+      "native_point": null,
+      "round": 5
+    },
+    {
+      "experiment": "partial_cell",
+      "native_point": null,
+      "round": 6
+    },
+    {
+      "experiment": "single_cell",
+      "native_point": null,
+      "round": 1
+    },
+    {
+      "experiment": "single_cell",
+      "native_point": null,
+      "round": 2
+    }
+  ],
+  "actual_last_H9_returns": [
+    {
+      "last_radius": "3/8",
+      "last_time": "9/8",
+      "native_point_present": true,
+      "native_radius_escape": false,
+      "original_H9_index": 3,
+      "same_affine_gap": "3/8",
+      "source_payload": "exact_cells:3"
+    },
+    {
+      "last_radius": "1/15",
+      "last_time": "16/15",
+      "native_point_present": true,
+      "native_radius_escape": false,
+      "original_H9_index": 4,
+      "same_affine_gap": "2/45",
+      "source_payload": "partial_cell:4"
+    },
+    {
+      "last_radius": "1/2",
+      "last_time": "0",
+      "native_point_present": true,
+      "native_radius_escape": false,
+      "original_H9_index": 0,
+      "same_affine_gap": "1/4",
+      "source_payload": "single_cell:0"
+    }
+  ],
+  "rejected_returns": [
+    "wrong_EF_sign",
+    "doubled_metric_coefficient",
+    "doubled_clock_normalization",
+    "zero_radius_endpoint_as_point"
+  ],
+  "returned_original_points": [
+    {
+      "U": "exp(3/4)/4",
+      "V": "1",
+      "affine_time": "0",
+      "areal_radius": "3/2",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "exact_cells:0"
+    },
+    {
+      "U": "7*exp(9/16)/16",
+      "V": "1",
+      "affine_time": "3/8",
+      "areal_radius": "9/8",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "exact_cells:1"
+    },
+    {
+      "U": "5*exp(3/8)/8",
+      "V": "1",
+      "affine_time": "3/4",
+      "areal_radius": "3/4",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "exact_cells:2"
+    },
+    {
+      "U": "13*exp(3/16)/16",
+      "V": "1",
+      "affine_time": "9/8",
+      "areal_radius": "3/8",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "exact_cells:3"
+    },
+    {
+      "U": "7*exp(3/8)/12",
+      "V": "exp(1/24)",
+      "affine_time": "0",
+      "areal_radius": "5/3",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "partial_cell:0"
+    },
+    {
+      "U": "41*exp(11/40)/60",
+      "V": "exp(1/24)",
+      "affine_time": "4/15",
+      "areal_radius": "19/15",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "partial_cell:1"
+    },
+    {
+      "U": "47*exp(7/40)/60",
+      "V": "exp(1/24)",
+      "affine_time": "8/15",
+      "areal_radius": "13/15",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "partial_cell:2"
+    },
+    {
+      "U": "53*exp(3/40)/60",
+      "V": "exp(1/24)",
+      "affine_time": "4/5",
+      "areal_radius": "7/15",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "partial_cell:3"
+    },
+    {
+      "U": "59*exp(-1/40)/60",
+      "V": "exp(1/24)",
+      "affine_time": "16/15",
+      "areal_radius": "1/15",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "partial_cell:4"
+    },
+    {
+      "U": "3*exp(3/4)/4",
+      "V": "exp(-1/2)",
+      "affine_time": "0",
+      "areal_radius": "1/2",
+      "metric_matches_original_cache": true,
+      "native_radius_escape": false,
+      "source_payload": "single_cell:0"
+    }
+  ],
+  "schema": "bh-c2-schwarzschild-source-controls-v1",
+  "scope": "Exact symbolic identities and new transformations of immutable existing samples; no old model run, physical Hawking/radiation interpretation, capacity identification or continuum Einstein inference.",
+  "source_sha256": {
+    "certificates/exit_calibration_v1.json": "69eeb06f8e7323dc9aa330f95d8f171d7aabbd050538c6915e3aec292c520057",
+    "certificates/spacetime_calibration_v1.json": "f8397d1195cecfb88435bcdb988a8d0feef98b7d8039fd9944c80287f5af5112",
+    "lean/SixBirdsBH/Singularity/C2/SchwarzschildSource.lean": "d7dddab0e8da0d51ed6c269a28ba85fa9304b90c1d5c2f410be4e59bef7a4055",
+    "lean/vendor/c2_schwarzschild_manifest.json": "0313efd8c72a941ac6ae24451fce0e8b0c4b23d530e6067cb24da88a2121857b",
+    "scripts/check_c2_schwarzschild_source.py": "673d393004bd6a222f1aece13040cae159404385702b6e1aa0e0cd77f518a57c"
+  },
+  "status": "PASS",
+  "symbolic_controls": [
+    "full_mixed_metric",
+    "actual_sphere_derivative",
+    "transported_null_tangent",
+    "original_Killing_scale",
+    "original_metric_determinant",
+    "regular_horizon"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema": "bh-spacetime-calibration-contract-v1",
+  "milestone": "P7.CALIBRATION",
+  "original_criterion": "Spacetime/congruence, affine normalization, discretization and rounds-to-affine relation independently specified.",
+  "status": "frozen_protocol",
+  "target_gain": "Supply the missing actual coordinate Lorentz/Levi-Civita, affine-geodesic and operational/full-geometric-lens bridges on a declared stationary radial sampler, carrying the accepted P287 mesh/limit mathematics unchanged.",
+  "spacetime": "Positive-mass neutral RN/Schwarzschild geometry, G=c=1, ingoing EF regular coordinate patch r>0 and sin(theta)!=0. Actual metric, inverse and explicit Lorentz frame; derivative-defined connection with coefficient smoothness, torsion-free and metric-compatibility proofs. Classical GR solution recognition carries from the accepted primary RN source, not a new Einstein proof.",
+  "congruence": "Constant advanced/angle labels and inward tangent -kappa*d_r, kappa>0, initial0<r0<2M. Fix affine scale by -g(d_v,k)=kappa under the inherited asymptotic stationary time convention. Derive affine geodesic and r=r0-kappa*t; include the normalized-radial-curve uniqueness return. r=0 is excluded, not a regular caustic point.",
+  "operational_source": "Spatial positive-radius crossings r0-j*delta>0 determine cells and their full point/metric/tangent/frame acquisitions independently of H9 target presence. A source cursor and one-round receipt generate the acquisition protocol. Remaining spatial support cardinality encodes area TTL; receipt encodes screen. Prove enablement, one-step and full-trajectory squares and EVERY-round equality of independent source and actual H9 geometric lenses. Retained screen at N is not a current spacetime point.",
+  "clock": "Choose delta>0 spatially before the endpoint/clock comparison; N=ceil(r0/delta) depends on spatial geometry only. Actual normalized inward speed gives round duration delta/kappa. All emitted source points lie on the same affine curve at j*delta/kappa. The accepted exact H9 last-round/mesh-rate/limit will be consumed under the separate P7.EXIT_LIMIT criterion.",
+  "finite_description": "Generic mathematical identities permit real parameters. A concrete finite symbolic family uses six rational parameters and theta=pi/2. No arbitrary-real finite-bit encoding, numerical accuracy tariff or quantum observer implementation is inferred.",
+  "accepted_prototype": "review/execution/P7_CALIBRATION_v01/ACCEPTED_PROTOTYPE_IMPORT_SOURCE.json",
+  "frozen_exact_model_protocol": {
+    "arithmetic": "Exact Fraction arithmetic. Metric derivatives are produced by rational first-order jets; the independent checker differentiates the original coefficient formulas and reconstructs the inverse by exact elimination. Known finite angle descriptions supply exact sin/cos jets, not an assumed Christoffel table.",
+    "experiments": [
+      {
+        "name": "exact_cells",
+        "M": "1",
+        "r0": "3/2",
+        "delta": "3/8",
+        "kappa": "1",
+        "v0": "0",
+        "phi0": "0",
+        "angle": "pi/2",
+        "sin": "1",
+        "cos": "0"
+      },
+      {
+        "name": "partial_cell",
+        "M": "2",
+        "r0": "5/3",
+        "delta": "2/5",
+        "kappa": "3/2",
+        "v0": "1/3",
+        "phi0": "1/7",
+        "angle": "arcsin(3/5)",
+        "sin": "3/5",
+        "cos": "4/5"
+      },
+      {
+        "name": "single_cell",
+        "M": "1",
+        "r0": "1/2",
+        "delta": "3/4",
+        "kappa": "2",
+        "v0": "-2",
+        "phi0": "0",
+        "angle": "pi/2",
+        "sin": "1",
+        "cos": "0"
+      }
+    ],
+    "diagnostic_points": [
+      {
+        "name": "horizon",
+        "M": "1",
+        "r": "2",
+        "sin": "1",
+        "cos": "0",
+        "kappa": "1"
+      },
+      {
+        "name": "exterior",
+        "M": "1",
+        "r": "3",
+        "sin": "1",
+        "cos": "0",
+        "kappa": "1"
+      },
+      {
+        "name": "interior",
+        "M": "1",
+        "r": "1",
+        "sin": "1",
+        "cos": "0",
+        "kappa": "1"
+      }
+    ],
+    "source_coverage": "Actual source and H9 trajectories through N+1, both receipt values at every cursor0..N+1 for step/lens encoding squares. Current payloads resolve to independently checked full geometric tensors. No current geometric event is emitted for nonpositive radius.",
+    "metric_coverage": "Full4x4 metric/inverse/frame, all4 coordinate derivative matrices, all64 connection entries, metric-compatibility/torsion identities, actual null tangent/Killing normalization and affine acceleration at every live crossing and diagnostic point.",
+    "controls": [
+      "Wrong affine duration changes the original spatial readout.",
+      "Screen-only receipt at N cannot emit a current point.",
+      "Same radius with different M gives different full metrics; experiment metadata must be retained.",
+      "Same radius/M with different angular label gives different full metric components.",
+      "Nonlinear reparametrization preserves a null ray but is not affine.",
+      "EF geometry is regular at the horizon while the static coordinate transformation requires nonzero lapse.",
+      "Angular coordinate pole is a chart failure, not a proved physical singularity.",
+      "Deleting acquisition breaks current geometric-lens agreement even before the boundary.",
+      "Targeted source/metric/connection/clock/record corruption rejection."
+    ],
+    "reuse": "Carry old27-root prototype and its96-case finite evidence/reviews by hash; no repeat old model, proof review or full-canonical build. Byte-identical source promotion is solely for the new proper imports and grants zero new mathematical credit."
+  },
+  "retained_original_obligations": [
+    "P7.EXIT_LIMIT: consume the actual metric/source/lens/clock identification in the original optional-last-round convergence and rate theorem; prior arithmetic convergence remains accepted.",
+    "P7.CURVATURE: capacity-limit, localization-to-curvature and F36 payloads are not supplied by this clock.",
+    "P9.TRANSLATION/P9.RESIDUE: physical black-hole observer/protocol/J_D/resource recognition, arbitrary dynamical/evaporating spacetime and global physical source matching. The declared exact-description sampler is not every physical observer.",
+    "No new global Einstein/manifold/inextendibility/regular-caustic or quantum self-carriage theorem is claimed by coordinate chart construction."
+  ],
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false,
+  "parent_evidence": [
+    {
+      "path": "review/P287_ROOT_FOUR_LEAF_RAW_ACCEPTANCE_v01.json",
+      "sha256": "1e782fe7b2fed5998d0b5994f92ee304db080beade42fb25f178987e5bb48fc5"
+    },
+    {
+      "path": "review/P287_RADIAL_EXPANDED_PROOF_REVIEW_v01.md",
+      "sha256": "93d045445a552596019f40b663d27b7a3cade00075596d861b27df40ee4bb2ab"
+    },
+    {
+      "path": "review/exploration/P287_RADIAL_CALIBRATION_TOY_v01.json",
+      "sha256": "8853f97886d7156175a97a1fb174dcf82dec6d503971c08d7723d0d92239a6e2"
+    },
+    {
+      "path": "review/execution/P7_CALIBRATION_v01/ACCEPTED_PROTOTYPE_IMPORT_SOURCE.json",
+      "sha256": "10c819cc65321fa95b337dc77f99b8e02a99d9c44a691f390c48b9490742285a"
+    },
+    {
+      "path": "docs/sources/P7_SHELL_GEOMETRY_SOURCES.json",
+      "sha256": "69908d770639cb1ac7b0aab9e5f5be831f15898b163e335032759d9e598934d6"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "actual_geometry_return": "Canonical boundary-particle two-arc integral with physical Delta1/2 unit-flux fields and full ordinary thermal Dirac contraction, including all occupation/winding terms. Positive FK representation pays endpoints and large lengths. Exact Ew_C=b/(2sinh(b/2)) retained in the semiclassical limit.",
+  "actual_source_return": "Exact Gamma_half two-energy measure and ALL window/tail cross terms; generalized Ward response with W rather than sqrt(W), coordinate/Hessian and clipped-mode errors; full physical energy/length tail control. Qhat_t(k)=k T_C(t,k)/(2t sinh(k/2)).",
+  "after": "Both actual marked kernels have been derived. A strict full-covariance gap at sufficiently large finite C rejects the unchanged spectral-only response, preserving EMPTY matching and leading coupled return.",
+  "before": "One actual positive source matched EMPTY Dirac annuli and returned its leading coupled quantum cap; first even marked comparison was unpaid.",
+  "common_covariance": "A=int_(b0)^infinity b db Z_Dir,N(b)T_C(gamma,b)M_C(b;S,T); actual raw centered covariance, no fitted quotient or averaged normalizer.",
+  "full_goal_complete": false,
+  "geometry_and_comparison": {
+    "path": "review/work/P6_REPLICA/JTDiracMarkedTwoPointAnnularKernel_20261111_v01.md",
+    "sha256": "42566b3c810086404c4ba22501b8ce76d09eb82c2a9bb40568ebea446a2c09c1"
+  },
+  "geometry_interface": {
+    "path": "review/work/P6_REPLICA/jt_dirac_marked_two_point_annular_kernel_20261111/GEOMETRIC_OUTPUT_AND_COMPARISON_v01.json",
+    "sha256": "8452df3656bf79605c67e57a8f72b58867ae39332a2341ed740a36c4d69c94a1"
+  },
+  "goal_status": "active",
+  "impact_classification": [
+    "strategy_changing_actual_same_channel_source_geometry_counterexample",
+    "enabling_actual_marked_kernel_and_response_for_targeted_repair"
+  ],
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_independent_reviews": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Construct a marked relative-operator enrichment of the SAME actual Dirac source, retaining its per-draw EMPTY thermal traces and complete leading coupled quantum return. Source owner derives actual operator response and seeks one before-input family giving M_geo-M_src across positive S,T,b, with controlled tails and quantum applicability. Test range before higher words. A source-dependent unitary conjugation of H with bare A fixed is a candidate, not an accepted repair. No per-temperature fit, random Gaussian replacement, or change of c1/b0/physical C. Full OWN-Z12 F22, higher marked/genus/saddle, global spin/sewing, physical S0, cutoff and original finite/island/independence duties remain.",
+  "novelty": "No literature priority claim; actual comparison and candidate-specific rejection at the declared scope.",
+  "old_scientific_producers_replayed": 0,
+  "original_endpoint": "REPLICA_CONTINUUM_JT_EINSTEIN actual mixed-time interacting two-JT F22, same draw and OWN Z12; original acceptance unchanged.",
+  "preserved": {
+    "EMPTY_and_complete_leading_quantum_return": {
+      "path": "bridges/replica/gravitational_return/JT_DIRAC_ANNULAR_MATCHED_POSITIVE_COUPLED_SOURCE_RETURN_v01.json",
+      "sha256": "4a71d5b2176fb8eda7f30f9953d7b2526dfc1abf7bb2bff73e192b0dc8e30644"
+    },
+    "spin_scope": "No odd-odd Schmidt projection, fitted spin average or c1->c2 change."
+  },
+  "recorded_utc": "2026-11-11T01:33:01.055232+00:00",
+  "repeated_accepted_reviews": 0,
+  "root_mathematical_check": "Carried completed root check of these new notes: full equations and constants, actual Gamma Fourier transform, physical mark/Jacobian, FK tilt and tails, source Gaussian convolution, strict symmetric sign and endpoint Laplace return. Scope checked against the actual primary canonical transfer. No second review or repeat of accepted parents.",
+  "schema": "jt-dirac-first-even-marked-source-geometry-comparison-v1",
+  "scope": "c1 no-spin-sum reflecting NS, one conjugate pair on SAME boundary, other boundary empty; fixed b0>0 and positive physical heat collars; actual Dfirst thenell source limit at each fixed C, then analytic C->infinity comparison.",
+  "six_birds_certificate": {
+    "actual_return": "Strict actual marked covariance discrepancy excludes only the spectral-only candidate; does not exclude all richer sources or prove full F22 failure.",
+    "applicability": "Same physical C, true Delta1/2 marks, same source in both readouts, positive actual collars, full window/tail response and full wiggle integrals, c1 convention unchanged.",
+    "next_intervention": "Retain relative operator information on a richer actual source; require one legal simultaneous response to the independently derived residual before higher-word construction.",
+    "observation": "Current source records fluctuating energies but fixes relative field matrix elements.",
+    "paid_independent_laws": "Canonical Dirac Gamma kernel, true NS thermal trace, Ward covariance, canonical trumpet transfer/Feynman-Kac and full Gaussian tails."
+  },
+  "source": {
+    "path": "review/work/P6_REPLICA/JTDiracMarkedTwoPointSourceCovariance_20261111_v01.md",
+    "sha256": "0b5caed121e3c80e5a463be1d0e65991ccfbcb5b8f270c0f49ebfdd0dd9a89b1"
+  },
+  "source_interface": {
+    "path": "review/work/P6_REPLICA/jt_dirac_marked_two_point_source_covariance_20261111/SOURCE_OUTPUT_INTERFACE_v01.json",
+    "sha256": "064c22d6d472b4a9411e2f0da1956d934a6db0504ccc3a7a8bb713a9851ef096"
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_DIRAC_FIRST_EVEN_MARKED_COMPARISON_20261111_v01/SOURCE_PINS.json",
+    "sha256": "cd2e20005c076050a61f619e1dd44d74137945a9e653ec99415d09351dc834da"
+  },
+  "status": "root_checked_actual_first_even_marked_source_and_geometry;current_spectral_only_family_rejected_at_this_channel",
+  "strict_test": {
+    "finite_scope": "For every fixed declared b0,N,B,gamma, all sufficiently large finite C fail the first even marked matching. No explicit numerical C threshold is asserted.",
+    "full_covariance": "k=(1/B+1/gamma)/2; exp(C k b0^2)(A_geo-A_src) -> Z_Dir,N(b0)[g_B(b0)-s_B(b0)]/[4pi k sqrt(Bgamma)]>0.",
+    "geometry_feature": "g_B(b)=b/(2piB) sum_(n>=0)sech((n+1/2)b/2)",
+    "parameters": "S=T=B/2, any a in (0,B/4), u=v=B/2-2a>0; fixed b0,N,B,gamma>0.",
+    "sign": "g_B(b)>s_B(b) at EVERY b>0; ratio tends to pi/2 at b->0 and 2 at b->infinity, so constant field normalization cannot repair it.",
+    "source_feature": "s_B(b)=b/(4piB sinh(b/4))=b/(2piB)sum_(n>=0)exp(-(n+1/2)b/2)"
+  },
+  "unpaid_original_duties": [
+    "full OWN-normalized mixed F22 and geometric saddle/remainder",
+    "higher marked and correlated normalizer coefficients",
+    "genus mean and nonperturbative/source selection",
+    "relative spin sewing and global positive bulk completion",
+    "physical S0 and b0 removal/replacement",
+    "original finite/island row comparison and source independence",
+    "remaining physical observer and external C4 requirements"
+  ]
+}

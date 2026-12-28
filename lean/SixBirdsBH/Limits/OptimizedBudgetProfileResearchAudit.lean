@@ -1,0 +1,64 @@
+import SixBirdsBH.Limits.OptimizedBudget.BinomialEntropy
+import SixBirdsBH.Limits.OptimizedBudget.BallEntropy
+import SixBirdsBH.Limits.OptimizedBudget.ProfileRoot
+import SixBirdsBH.Limits.OptimizedBudget.VolumeRate
+import SixBirdsBH.Limits.OptimizedBudget.MeanGrowth
+import SixBirdsBH.Limits.OptimizedBudget.SourceLimits
+import SixBirdsBH.Limits.OptimizedBudget.AntiPair
+import SixBirdsBH.Limits.OptimizedBudget.PairBall
+import SixBirdsBH.Limits.OptimizedBudget.CoherentFirstMoment
+
+/-! Focused axiom checks for new profile research components only.
+No completed physical budget profile or original milestone promotion is asserted. -/
+
+#print axioms SixBirdsBH.Limits.OptimizedBudget.choose_entropy_bounds
+#print axioms SixBirdsBH.Limits.OptimizedBudget.weighted_layer_entropy_bounds
+#print axioms SixBirdsBH.Limits.OptimizedBudget.truncated_ball_entropy_bounds
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volume_plus_one_eq
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volume_plus_one_entropy_bounds
+#print axioms SixBirdsBH.Limits.OptimizedBudget.log_four_eq_two_log_two
+#print axioms SixBirdsBH.Limits.OptimizedBudget.qary_four_peak
+#print axioms SixBirdsBH.Limits.OptimizedBudget.profile_exponent_continuous
+#print axioms SixBirdsBH.Limits.OptimizedBudget.profile_exponent_zero
+#print axioms SixBirdsBH.Limits.OptimizedBudget.profile_exponent_cap
+#print axioms SixBirdsBH.Limits.OptimizedBudget.profile_exponent_strictMono
+#print axioms SixBirdsBH.Limits.OptimizedBudget.profile_root_exists_unique
+#print axioms SixBirdsBH.Limits.OptimizedBudget.classical_profile_zero
+#print axioms SixBirdsBH.Limits.OptimizedBudget.classical_profile_positive_spec
+#print axioms SixBirdsBH.Limits.OptimizedBudget.classical_profile_range
+#print axioms SixBirdsBH.Limits.OptimizedBudget.exponent_below_profile
+#print axioms SixBirdsBH.Limits.OptimizedBudget.exponent_above_profile
+#print axioms SixBirdsBH.Limits.OptimizedBudget.fast_exponent_zero_positive
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volume_log_sandwich
+#print axioms SixBirdsBH.Limits.OptimizedBudget.polynomial_log_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.hole_fraction_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volume_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volumeMean_eq_nat
+#print axioms SixBirdsBH.Limits.OptimizedBudget.mean_zero_of_negative_log_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.mean_top_of_positive_log_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.finite_size_error_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_lower_tail_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_operational_lower_tail_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_upper_tail_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_operational_upper_tail_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.anti_left_nonzero
+#print axioms SixBirdsBH.Limits.OptimizedBudget.anti_right_nonzero
+#print axioms SixBirdsBH.Limits.OptimizedBudget.anti_distinct
+#print axioms SixBirdsBH.Limits.OptimizedBudget.signed_anti_pair_transitive
+#print axioms SixBirdsBH.Limits.OptimizedBudget.antiAction_mul
+#print axioms SixBirdsBH.Limits.OptimizedBudget.antiAction_injective
+#print axioms SixBirdsBH.Limits.OptimizedBudget.actual_anti_action_transitive
+#print axioms SixBirdsBH.Limits.OptimizedBudget.antiLaw_mass_equal
+#print axioms SixBirdsBH.Limits.OptimizedBudget.antiLaw_mass
+#print axioms SixBirdsBH.Limits.OptimizedBudget.anti_pair_card
+#print axioms SixBirdsBH.Limits.OptimizedBudget.PairBall.full_pair_ball_card
+#print axioms SixBirdsBH.Limits.OptimizedBudget.PairBall.anti_pair_ball_card_le
+#print axioms SixBirdsBH.Limits.OptimizedBudget.PairBall.anti_pair_ball_volume_le
+#print axioms SixBirdsBH.Limits.OptimizedBudget.anti_pair_ball_probability
+#print axioms SixBirdsBH.Limits.OptimizedBudget.anti_pair_ball_probability_upper
+#print axioms SixBirdsBH.Limits.OptimizedBudget.corrected_pair_first_moment
+#print axioms SixBirdsBH.Limits.OptimizedBudget.coherent_budget_le_iff_pair_support
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_union_prefix_return
+#print axioms SixBirdsBH.Limits.OptimizedBudget.coherent_pair_small_iff_prefix
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_coherent_pair_law
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_coherent_budget_lower_tail

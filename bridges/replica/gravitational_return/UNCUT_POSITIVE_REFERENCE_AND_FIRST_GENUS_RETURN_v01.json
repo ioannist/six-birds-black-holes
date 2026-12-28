@@ -1,0 +1,121 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/ACTUAL_HARD_SOFT_GENUS_OBSTRUCTION_RETURN_v01.json": "f386aa1e7dd54e1b0108b01a6dcc998347b07f902d8a82c6a153316666fd9ff3",
+    "bridges/replica/gravitational_return/HAWKING_SPECTRUM_AND_SEMICLASSICAL_EVAPORATION_RETURN_v01.json": "72b2fadb787a1ff1657e7f00c81af76aacafdcd85009b0a976f3b62a501f4938",
+    "bridges/replica/gravitational_return/RADIATION_NATIVE_KINETIC_RETURN_v01.json": "45350126dd8dbe0b6cbcbf7b3d26aee270fad90e112c7e7673e05f2f3ba9f800",
+    "review/P6_REPLICA_HARDCLIP_RAW_MEAN_GENUS_REVIEW_v01.md": "921036b1bb41745eabe76bbde2ad811304c717cf9f93416b359dc766521f7fc4",
+    "review/work/P6_REPLICA/source_selection_energy_conserving_radiation_instrument_v01.md": "423010b47a9d377f11a9779e81cb06afe15810b69890fc560c485a5a882699a4",
+    "review/work/P6_REPLICA/source_selection_outgoing_quantum_dark_recovery_dichotomy_v01.md": "8f56a5eb059f2110548dc252278840956f4f27ff713b9db41cbebf07c0477aaf",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bg11071167_primary.txt": "02d76e99a4a2e6726a18c1b92992f4a49557b2dfbd54c53a3509a88d9be19397",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_raw_mean_and_genus_compatibility_v02.md": "fb5c1c41c2e9cbdad85bf6c8f8d4169ee2f9e3bdf499608de4dba6efd7bd804c",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_soft_uniform_recovery_clock_v01.md": "0b4abc45f0923a07da690072f2e6def24aced801e3b500c3e95d6b3e84b219b5",
+    "review/work/P6_REPLICA/source_selection_streaming_quantum_decoder_cost_v01.md": "00a1aa4412eb1fab972b4a8d77844b9cc2d2d129eba691677364a6955eb05f61",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5",
+    "src/six_birds_bh/radiation_instrument.py": "9446a0b62205b4024894e8b0546c1235c30fc58d195154799b5a77711d7f6e9a"
+  },
+  "accepted_results": {
+    "UV_coefficient": "Z1_lambda=Bcal*b_q(f_beta); finite actual UV coefficient is explicit old term beta^1.5/(192sqrt(pi)Phi^1.5)+pi\u00b2sqrt(beta)/(48sqrt(pi)sqrt(Phi)) plus two A(b)/rho heat integrals. All energy tails including UPPER spectral edge and all mode tails paid. No compact-only UV passage.",
+    "connected_option": "One independent shared eta_conn exp(-D)T_D beforeinputs gives actual positive direct-ground rate and deterministic high-probability clock exp(O_q(D\u00b2logD)), with accepted general receiver/quantum resource theorem applicable at stated advice/encoding scope. Connectivity noise is smaller than all algebraic orders; it preserves coefficients only when actual raw/B expansion exists.",
+    "covered_relative_returns": "Actual indexed-edge trace-norm overshoot extends to EVERY fixed Lp O(D^-1/2), paying all covered UNNORMALIZED relative-energy regular/HH mean/covariance/fixed-time returns, actual rate row/column and declared thermal/conditioned-history/native/UV law. Not arbitrary-input channel diamond continuity under degeneracy splitting.",
+    "genus_mean": "For ACTUAL raw scalar source ETr f(y)=D mu(f)+D^-1 b_q(f)+o(D^-1), b_q=b_BG+\u03a3A_m C_q(T_m,f_prime phi_m)+(1/8)\u03a3m A_m\u00b2 mu(f_doubleprime phi_m\u00b2). Fixed contour, clip bias D^-9/8, true displacement L3/Taylor O(D^-2), and dominated whole mode/double sums pay this formula.",
+    "old_coefficient": "Actual BG loop/Tricomi inverse yields W1^genus1=a\u00b2/[4h(a)(z\u00b2-a\u00b2)^(5/2)]-a h_prime(a)/[8h(a)\u00b2(z\u00b2-a\u00b2)^(3/2)]. Heat coefficient and endpoint qproducts/derivatives populated, not an unspecified symbol.",
+    "positive_model": "Retain t,y/mode/Bp law; Htot=diag[c(1-y/a)]+MrefI, Mref=1/(2Phi) on explicit Dref tail, Htot>=15/(64Phi). An explicitly deterministic larger finite-prefix reference gives allD positivity if desired. Reference is NEW model input, not a fitted disk/S0 or physical mass identification.",
+    "readout_and_clock": "Bohr gaps and collective radiation channels identical under reference with B fixed; retained isometries differ only by global phase. Partition gains exp(-betaMref), Gibbs ratios for FIXED X are invariant. Absolute filtered HH with total arc beta+4epsilon gains exp(-4epsilonMref); relative-energy filters return raw exactly. No hidden scale retuning.",
+    "remaining_geometry": "Bp base/diagonal/winding/pair still contain literal clipped z: mixed-genus analyticity NOT repaired. Cylinder cutoff and Zsc(b) do NOT uniquely supply once-bordered-torus scalar determinant, FP/WP measure, local counterterms and cutoff prescription. Actual source coefficient is fixed; gravity comparison still needs independently specified target."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T13:17:33.514202+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/ACTUAL_HARD_SOFT_GENUS_OBSTRUCTION_RETURN_v01.json": "f386aa1e7dd54e1b0108b01a6dcc998347b07f902d8a82c6a153316666fd9ff3",
+    "bridges/replica/gravitational_return/HAWKING_SPECTRUM_AND_SEMICLASSICAL_EVAPORATION_RETURN_v01.json": "72b2fadb787a1ff1657e7f00c81af76aacafdcd85009b0a976f3b62a501f4938",
+    "bridges/replica/gravitational_return/RADIATION_NATIVE_KINETIC_RETURN_v01.json": "45350126dd8dbe0b6cbcbf7b3d26aee270fad90e112c7e7673e05f2f3ba9f800",
+    "review/P6_REPLICA_HARDCLIP_RAW_MEAN_GENUS_REVIEW_v01.md": "921036b1bb41745eabe76bbde2ad811304c717cf9f93416b359dc766521f7fc4",
+    "review/P6_REPLICA_UNCUT_REFERENCE_FIRST_GENUS_REVIEW_v01.md": "3c2aeacb2c628e88df19663920dc93b213709862798223040b2c2c08e7dcc657",
+    "review/execution/P6_UNCUT_REFERENCE_FIRST_GENUS_ACCEPTANCE_INPUT_20261107_v01.json": "ab64f76f4a4bf3219beee4a38e6375345751155f03c41cb9fa0649893ff7296e",
+    "review/work/P6_REPLICA/source_selection_energy_conserving_radiation_instrument_v01.md": "423010b47a9d377f11a9779e81cb06afe15810b69890fc560c485a5a882699a4",
+    "review/work/P6_REPLICA/source_selection_outgoing_quantum_dark_recovery_dichotomy_v01.md": "8f56a5eb059f2110548dc252278840956f4f27ff713b9db41cbebf07c0477aaf",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bg11071167_primary.txt": "02d76e99a4a2e6726a18c1b92992f4a49557b2dfbd54c53a3509a88d9be19397",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_raw_mean_and_genus_compatibility_v02.md": "fb5c1c41c2e9cbdad85bf6c8f8d4169ee2f9e3bdf499608de4dba6efd7bd804c",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_soft_uniform_recovery_clock_v01.md": "0b4abc45f0923a07da690072f2e6def24aced801e3b500c3e95d6b3e84b219b5",
+    "review/work/P6_REPLICA/source_selection_streaming_quantum_decoder_cost_v01.md": "00a1aa4412eb1fab972b4a8d77844b9cc2d2d129eba691677364a6955eb05f61",
+    "review/work/P6_REPLICA/source_selection_uncut_first_genus_heat_return_v01.md": "7fe78d19e612927ebe21889eeaff28cffd11bedfb73990ec9521a58e75e27d73",
+    "review/work/P6_REPLICA/source_selection_uncut_positive_reference_completion_v01.md": "5235dbfb2f71c4763d224d4078f876b956321fb4343b7a79efaa5ccff19d72b7",
+    "review/work/P6_REPLICA/source_selection_uncut_reference_genus_controls_v01.json": "cb6f104c315d4331325c6128adaadd748b685415ee2e0fc9f221581df082b920",
+    "review/work/P6_REPLICA/source_selection_uncut_reference_genus_controls_v01.py": "b51e4c500320f8a0774a8b35b6764d713c9ae1655ef33395c32060118e395f53",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5",
+    "src/six_birds_bh/radiation_instrument.py": "9446a0b62205b4024894e8b0546c1235c30fc58d195154799b5a77711d7f6e9a"
+  },
+  "consumer_scope": "Positive total-energy model with explicit reference-relative/absolute maps and actual scalar first genus mean/UV. Reference/source physical identification, clipped primary-field mixed genus and independent higher-genus gravity receiving amplitude are still unpaid.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "Exact actual two-reference energy/free-phase/4matrixunit/Ref/filtered-HH cases;6 exact finite-GUE second/fourth transported moments;GUE moment-to-Bessel checks;5 original BG/qproduct UV normalization cases;2 refined numerical transport coefficient evaluations",
+      "execution": "860c19",
+      "exit_code": 0,
+      "scope": "Exact synthetic/reference/Gaussian identities and new coefficient evaluations. Not native sampling, full source-mean proof, rigorous quadrature bounds or an independently identified higher-genus gravity target.",
+      "session": 60944,
+      "status": "PASS",
+      "terminal_poll": "8c13e7"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "The proved pure-H clipping defect now has an explicit positive TOTAL-energy repair retaining the analytic relative excitation and mapped radiation/readouts. Its actual first pure-heat coefficient is computed through the original full UV limit, including transport; gravity equality is not supplied by coefficient existence.",
+  "impact_classification": "target_gain_at_actual_positive_source_edge_repair_and_computed_first_heat_genus_coefficient; independent_gravity_and_mixed_return_remain_unproved",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_UNCUT_REFERENCE_FIRST_GENUS_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "3c2aeacb2c628e88df19663920dc93b213709862798223040b2c2c08e7dcc657",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Remove the remaining literal clipped z arguments from the ACTUAL conditional primary Bp using the earned common analytic domain, real/positive kernel branches, Gaussian feature covariance and all-Lp/projective Schur/nuclear trace returns; no wall change if the actual fields already cover the full raw wall. Separately establish whether the ACTUAL first source genus coefficient violates necessary positive geometric receiving conditions for large fixed cutoff, with an analytic threshold rather than numerical sign. Keep the independently normalized once-bordered-torus JT-plus-scalar determinant/WP/FP/cutoff prescription as a precise receiving target to construct; cylinder data do not supply it. Do not infer full mixed grading/matching, select a target to equal the source, fit S0, or choose cutoff after evaluating desired results. Preserve all original physical/island/source/observer/Einstein/C2C4 duties. No paper writing.",
+  "not_proved": [
+    "Physical reference mass/source/observer/Einstein/infall recognition",
+    "Full mixed/all-genus/source independence/WCE/island/finite-host or C2/C4",
+    "Equality with unspecified higher-genus gravitational target, automatic pureJT match or numerical certified sign",
+    "Source-uniform efficient learning/precision/runtime or numeric original gate budget",
+    "Joint D/q/UV/late-time return or new Lean/original-row credit"
+  ],
+  "novelty": "No literature novelty claim; actual chosen-source repair/coefficient/UV applicability recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model quantum clock/radiation and kinetic subreturn carried, physical applicability remains open",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved; covered asymptotic regular means/covariances/coarse kinetics do not imply full original A-and-X_BH/WCE independence"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "preacceptance_control_repairs": "Initial rational nontrivial-phase structural simplification did not canonicalize principal roots; final fixture uses exact +/-i phases and still checks actual channel/Ref and absolute filter factors. Python integer division in the exact GUE expected expression was replaced by SymPy integers. These are NEW control fixture/arithmetic repairs, no accepted proof/model/producer change or rerun.",
+  "schema": "accepted-uncut-positive-reference-and-first-genus-return-v1",
+  "scope": "Explicit positive TOTAL-Hamiltonian completion retaining ACTUAL uncut excitation and exact reference maps/relative-readout/kinetic/recovery return; ACTUAL first pure-heat genus coefficient including all-mode transport, populated old BG residue and original-normalization UV limit. Independent gravity target/mixed-genus remain unpaid.",
+  "status": "accepted_component"
+}

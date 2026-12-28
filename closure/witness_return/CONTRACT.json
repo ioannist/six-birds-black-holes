@@ -1,0 +1,43 @@
+{
+  "schema": "bh-witness-instance-contract-v1",
+  "milestone": "P6.WITNESS_INSTANCE",
+  "status": "proved_at_original_instance_criterion",
+  "original_milestone_complete": true,
+  "original_criterion": "Compactness/closed validity or fixed finite pools plus exact consuming payload; no inference of capacity estimates from compactness.",
+  "source": "Original P43 normalized plus/minus route densities at native resolutionj+2; actual capacity and population operator, all source/controls unchanged",
+  "quantifiers": "For EACH branch b, ONE witness from the SAME fixed Bool pool serves ALL consumed quantum tests. Not one sign-valued witness for both opposite signs.",
+  "quantum_completion": "Actual finite fields return to a positive unital state on [K(l2(cells))+C I] tensor M2; limiting internal density rhoPlus=[[1/2,1/2],[1/2,1/2]], singular spatial part",
+  "quantum_test_family": "All repeated uniform internal2x2 complex matrices plus all fixed finitely supported complex matrices on sites; preserve full finite coherences and identity",
+  "critical_fidelity_repair": "Scalar unitization alone omits the original uniform internalX protocol. It remains a restriction/control with no milestone credit. Full cell completion must return Xto1,Y/Zto0 from the original source.",
+  "full_payload": {
+    "Q": "Actual quantum functional evaluations including repeated internalqubit protocols",
+    "G": "Original rankone route symmetric capacities; independent P43 bound<=4/K and limit0",
+    "A": "Original source-independent renormalized population-observable trace+1/-1, retained explicitly because it does not descend to limiting quantum state"
+  },
+  "witness_return": "Construct accepted state validity, genuine product topology, closed accepted/payload validity, vanishing epsilon=sqrt(1/K), finite simultaneous coverage and application of delivered compact/fixedpool API; no desired return field",
+  "current_evidence": {
+    "vendor": "review/execution/P6_WITNESS_INSTANCE_v01/VENDORED_API_SOURCE.json",
+    "quantum_pass": "review/execution/P6_WITNESS_INSTANCE_v01/Quantum_a3.json",
+    "exact_full_cell_control": "certificates/witness_return_v2.json",
+    "exact_control_receipt": "review/execution/P6_WITNESS_INSTANCE_v01/WITNESS_TOY_a2.json",
+    "scalar_disposition": "review/execution/P6_WITNESS_INSTANCE_v01/SCALAR_PROTOTYPE_DISPOSITION.json",
+    "capacity_helper_pass": "review/execution/P6_WITNESS_INSTANCE_v01/CapacityReturn_a2.json",
+    "cell_quantum_pass": "review/execution/P6_WITNESS_INSTANCE_v01/CellQuantum_a4.json",
+    "cell_capacity_pass": "review/execution/P6_WITNESS_INSTANCE_v01/CellCapacityReturn_a2.json",
+    "claim_map": "closure/witness_return/RESULTS.json",
+    "scoped_checks": "review/execution/P6_WITNESS_INSTANCE_v01/SCOPED_COMPONENT_CHECK.json",
+    "independent_acceptance_review": "review/P6_WITNESS_INSTANCE_ACCEPTANCE_REVIEW_v01.md",
+    "acceptance_record": "review/execution/P6_WITNESS_INSTANCE_ACCEPTANCE_v01.json"
+  },
+  "retained_unproved": [
+    "Normal density/vector return in original infinite spatial Hilbert space (obstructed for this family)",
+    "Physical/geometric recognition, calibrated exit time, curvature map",
+    "All bounded spatial observables or arbitrary j-dependent probes beyond declared algebra",
+    "Safety of coherent route unions; original P43 union needle/capacity failure remains valid",
+    "Full goal and closure/source-independence"
+  ],
+  "independent_acceptance_review_requested": true,
+  "accepted_component_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false,
+  "review_scope": "One new-original-milestone review after all relevant checks; accepted parents unchanged."
+}

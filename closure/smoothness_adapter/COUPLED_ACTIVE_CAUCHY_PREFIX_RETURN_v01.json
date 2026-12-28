@@ -1,0 +1,103 @@
+{
+  "schema": "coupled-active-cauchy-prefix-return-v1",
+  "accepted_utc": "2026-11-14T02:34:35.918882+00:00",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_REGULATED_PER_STATE_H4_H3_ACTIVE_CANONICAL_CAUCHY_PREFIX_GRADE",
+  "parent": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_complete": false,
+  "scope": "Actual simultaneous full-source regulated per-state semiclassical H4/H3 ACTIVE-CANONICAL-CAUCHY development on D0={Ti<=T<=S+d*, p<=v: v<=S OR p<=S-5}, 0<d*<=1/4, from corrected constrained original canonical data. All original finite-rank apparatus history and actual total species retained. Finite gains and source/geometry bounds fixed before eta. This does not identify the canonical input with physical-affine preparation or prove the forming-core event, late owners or global endpoint.",
+  "candidate": {
+    "path": "review/work/P9_SMOOTHNESS/coupled_prefix_energy_20261114/CANDIDATE_v01.json",
+    "sha256": "e6c45a2224eba5402d275020d7fc19799ded0abe7b1719322bd9d04c767f2a78"
+  },
+  "candidate_status_note": "Frozen candidate retains its historical pre-review status. The pinned independent ACCEPT supplies current component acceptance.",
+  "proofs": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/coupled_prefix_energy_20261114/KnownDataCoupledPrefixBound_v01.md",
+      "sha256": "e5a7962f42083765aa8d2899232cb8b11761bac592841dcbfaf09569e23b27f5"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/coupled_prefix_energy_20261114/SELF_REVIEW_v01.md",
+      "sha256": "e31ebc925380dad071f6edde9d3b5be2a8d42ac771f79536d024a8beb474f426"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_native_annulus_20261114/core_energy/ClosedWeightedPreformingCoreTransfer_v01.md",
+      "sha256": "dfc16162d2fcd73d0fa38b1c45e0974a5cbd5a77818acb7ff260cb16b0f86fcb"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_native_annulus_20261114/core_energy/SELF_REVIEW_v01.md",
+      "sha256": "b92047e5fd460ef8ce06444759c016f5bb9c369a5edb9cf0ce907b4f65784d8a"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/coupled_local_existence_20261114/FixedEtaFullPrincipalCoupledLocalReturn_v01.md",
+      "sha256": "f6404ce4548ce7c92a12e545dae0bcf9b1498a8195e3b4a38215bf736861a72f"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/coupled_local_existence_20261114/SelfReview_v01.md",
+      "sha256": "65ad9154d9881611fa0d67e4dedb27bae62106f424b58135f51407235c4eab20"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_matching_20261114/InitialAxisCompatibilityReturn_v03.md",
+      "sha256": "03b9dc89f6cd2ab2bcf12e6483aa484cf4f97b461687c722bbd5b657613764d9"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_matching_20261114/ReferenceCollarAndPulseCalendarReturn_v02.md",
+      "sha256": "64bfebb14ac99e3f68a4edbca3712d7133244a6554bc1d9fe64a36b7810b7c0c"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_matching_20261114/SlidingFreeCollarChiralJetReturn_v01.md",
+      "sha256": "057845ec1783c301aa4edf47e9cb2b726a11ce10c8d6f9985b3f07e331dfa57a"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_native_annulus_20261114/CompleteSourceCompensatedGravityAndReconstructionStop_v03.md",
+      "sha256": "8db512c0ed93904fdd6ab0382dbf2e2d4a29ebf62df814431db7c9626034868f"
+    }
+  ],
+  "accepted_source_return": {
+    "path": "closure/smoothness_adapter/SMOOTH_INSERTED_TOTAL_STRESS_RETURN_v01.json",
+    "sha256": "c7c2e6e6850cfad35b85cc019326c01ee57559f886678a99daae137f30110a99"
+  },
+  "accepted_source_review": {
+    "path": "review/P9_SMOOTH_COMPLETE_SOURCE_ACCEPTANCE_20261113_v01.md",
+    "sha256": "0c7f99a6c775fca43d9e2fdbd0ed991873aa6d60ac79f8a803cb87288fd667e3"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_COUPLED_ACTIVE_CAUCHY_PREFIX_REVIEW_20261114_v01.md",
+    "sha256": "9817ee58166619f877f364f3af4c8b9e405897cfda1fa1d030766677f8f6d88d"
+  },
+  "actual_return": {
+    "known_data": "Classical canonical full-J comparison with actual N0 and exterior mass M0<1.01; all source/matter/geometry constants chosen on its specified ball before eta.",
+    "feedback": "Charged reflecting weighted core, free-collar characteristic H3 time traces and exterior H3 energy close to first-jet error C[eta^(1/4)+eta(1+B_R)], with all tracking/chart/principal cutoffs improved.",
+    "existence": "Fixed-eta full-principal independent-mass local construction, own-state delayed limit, then Ward and homogeneous constraints; actual restart covers D0. No eta-uniform local lifespan is assumed.",
+    "source_inventory": "Complete original mixed, dilaton, finite-rank and shared-inverse source retained; no high-time source moment, future Q/hull premise, vacuum/species/input replacement or global-untrappedness assumption."
+  },
+  "root_derived_later_application": {
+    "proof": {
+      "path": "review/work/P9_SMOOTHNESS/coupled_prefix_energy_20261114/ActualNativeAndFrozenCoreSourceReturn_v01.md",
+      "sha256": "1d13053b2a46b945c705c87728c3617fd288d98d1d2ad358e8f2cdedcc6ae2e5"
+    },
+    "self_review": {
+      "path": "review/work/P9_SMOOTHNESS/coupled_prefix_energy_20261114/NativeSourceApplication_SELF_REVIEW_v01.md",
+      "sha256": "3c623f6cc08a6b6eecfab2e234a0448119353e0c162f27dc25553de197dbfaca"
+    },
+    "scope": "Actual R3 native cut, one original joint-state restriction and QEI/fold-safe clock admission for every attained free forming-core cut. Whole core solution/event remains unpaid.",
+    "independent_review_scope": "This corollary postdates the independent prefix review; it is a root-checked application, not covered by that review."
+  },
+  "remaining_required_consumers": [
+    "Physical-affine incoming pulse/state/past and original preparation/handover matching",
+    "Original smooth nonlinear forming-core continuation and Planck-curvature event; no comparison-only transfer",
+    "Original late A/flagA/F/D availability and full evaporation/global endpoint",
+    "Whole-field radiation and distinct raw-Page source/readout matching",
+    "Actual scalar4D/transverse/source recognition",
+    "Positive external QG-GR C4"
+  ],
+  "classification": "DIRECT_ORIGINAL_DOMAIN_COUPLED_CAUCHY_APPLICABILITY_GAIN",
+  "novelty": "Not assessed against literature; component progress is not a novelty claim.",
+  "proof_grade": "Constructive written analytic theorem with one independent component review; no new Lean theorem or numerical gravitational trajectory.",
+  "acceptance_reuse": "All frozen parent reviews and proofs carry unchanged. Routine integration and the later direct corollary do not trigger another review.",
+  "counts": {
+    "new_original85_rows_closed": 0,
+    "new_full_retained_duties_closed": 0,
+    "retained_full_duties_open": 3
+  },
+  "full_original_goal_complete": false
+}

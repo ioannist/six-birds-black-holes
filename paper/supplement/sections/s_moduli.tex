@@ -1,0 +1,181 @@
+\section{Hyperbolic surfaces in the cooling source}\label{sup:moduli}
+
+The source of Proposition~\ref{P-prop:cooling}(iii) is a finite random matrix whose law contains deterministic corrections that vanish as \(D\to\infty\). Three of their ingredients are taken from two-dimensional gravity with a scalar field: the integral of a determinant over the moduli of a torus with one boundary, a correlation kernel on that boundary, and a four-point coefficient. Lean takes the geometry behind these numbers as input and proves everything that follows from it. This section defines the three objects and proves the properties that Lean uses (reusing the JT boundary-measure propagators of Section~\ref{sup:rep-djt}, Lemma~\ref{sup:djt-complex}, in Section~\ref{sup:mod-four}). It needs them at one fixed \(\lambda>0\); no limit \(\lambda\to0\) is taken in part (iii).
+
+Fix \(b_0>0\). Let \(X=\Gamma\backslash\mathbb H\) be a complete oriented hyperbolic surface, whose convex core \(X_{\rm c}\) is a torus with one geodesic boundary of length \(L\). It is the core with a funnel \(ds^2=d\varrho^2+\cosh^2\!\varrho\,d\vartheta^2\), \(\vartheta\in\mathbb R/L\mathbb Z\), \(\varrho\ge0\), attached. \(\Gamma\) is a free group of rank two without elliptic or parabolic elements. We call \(X\) \emph{regular} if every primitive closed geodesic, the boundary of the core included, has length at least \(b_0\).
+
+\subsection{The measured family of surfaces}\label{sup:mod-family}
+
+Let \(\mathcal N=\{(\ell,\tau,L):\ell,L>0,\ \tau\in\mathbb R\}\), the Fenchel--Nielsen coordinates of the marked surfaces \(X\). The mapping class group acts on \(\mathcal N\) through a countable group that keeps \(L\), and the action is properly discontinuous. So it has a Borel fundamental domain \(\mathcal F\subset\mathcal N\). For \(L>0\) let \(\mathsf w_L\) be the measure on \(\mathcal N\) that is \(\frac12\,d\ell\,d\tau\) on \(\mathcal F\cap\{L\}\) and zero elsewhere, and \(\mathsf w_L=0\) for \(L\le0\). The factor \(\frac12\) accounts for the elliptic
+involution, which every surface has. This is the Weil--Petersson measure in the convention of~\cite{saad2019jt}, equations (59) and (67) and note~18, and its mass is
+\[
+ \mathsf w_L(\mathcal N)=\frac{L^2+4\pi^2}{48}.
+\]
+\(L\mapsto\mathsf w_L(\mathcal B)\) is measurable for every Borel set \(\mathcal B\), by Tonelli's theorem.
+
+The oriented closed geodesics of \(X\) are the conjugacy classes of \(\Gamma\setminus\{1\}\). A primitive class is not conjugate to its inverse: a conjugating element would reverse the axis and so be elliptic. Number the pairs of a primitive class and its inverse once for all, \(i=0,1,2,\dots\), in the free group. The length \(l_i(X)\) of the geodesic is a continuous function on \(\mathcal N\), since \(2\cosh(l_i/2)\) is the absolute value of a trace. So \(l=(l_i)\) is measurable, and it lists every unoriented primitive closed geodesic once, the boundary included.
+
+\begin{proposition}\label{sup:mod-funnel}
+Let \(X\in\mathcal F\) with boundary length \(L\ge b_0\), let \(X\) be regular, and \(r_0=b_0/8\).
+\begin{enumerate}[label=(\roman*),nosep]
+\item The set \(\mathcal C=\{p:\operatorname{dist}(p,X_{\rm c})\le r_0\}\) has the area \(2\pi+L\sinh r_0\).
+\item Choose a point \(p_i\) on each geodesic \(i\). The ball of radius \(r_0\) around \(p_i\) lies in \(\mathcal C\) and is isometric to a ball of \(\mathbb H\), so its area is \(2\pi(\cosh r_0-1)\).
+\item For every \(p\in X\), with a lift \(\tilde p\), and every \(i\) there are a lift \(\tilde p_i\) of \(p_i\) with \(\operatorname{dist}(\tilde p,\tilde p_i)=\operatorname{dist}(p,p_i)\) and an element \(\gamma_{p,i}\in\Gamma\) with \(\operatorname{dist}(\tilde p_i,\gamma_{p,i}\tilde p_i)=l_i\). For fixed \(p\) the \(\gamma_{p,i}\) are distinct.
+\item For \(\gamma\ne\gamma'\) in \(\Gamma\) and \(y\in\mathbb H\) there is an \(i\) with \(\operatorname{dist}(\gamma y,\gamma'y)\ge l_i\).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) The core has area \(2\pi\) by the Gauss--Bonnet theorem, and the funnel up to \(\varrho=r_0\) has area \(L\sinh r_0\). (ii) Closed geodesics lie in the core. By (iv) and regularity \(\Gamma\) moves every point by at least \(b_0\), so balls of radius less than \(b_0/2\) are embedded. (iii) The distance in \(X\) is the minimum over the lifts, which is attained. Through \(\tilde p_i\) runs an axis that projects to the geodesic \(i\); \(\gamma_{p,i}\) is a primitive translation along it. Different \(i\) give elements that are not conjugate. (iv) \(\gamma^{-1}\gamma'\ne1\) is the \(k\)-th power of a primitive element, \(k\ge1\), and its displacement is at least its translation length \(kl_i\).
+\end{proof}
+
+\paragraph{The determinant.} Physically, a real scalar field with operator \(\Delta_X+2\) on a regular surface \(X\) has partition function \(\det(\Delta_X+2)^{-1/2}\). Subtracting from the heat kernel of \(X\) the heat kernel of \(\mathbb H\) (the identity term in the sum over \(\Gamma\)) leaves the positive series
+\[
+ \log\mathsf Z_X=\frac12\int_0^\infty\frac{dt}t\,e^{-2t}\int_X\sum_{\gamma\ne1}k_t\bigl(\operatorname{dist}(\tilde p,\gamma\tilde p)\bigr)\,dp .
+\]
+Unfolding the sum over a conjugacy class to the quotient by its centralizer (a cylinder of primitive length \(l_i\)) gives \(\dfrac{l_i}{2\sinh(kl_i/2)}\,\dfrac{e^{-t/4-k^2l_i^2/4t}}{\sqrt{4\pi t}}\) for the \(k\)-th power; primitive classes and their inverses contribute equally (cancelling \(\frac12\)), and integrating over \(t\) yields
+\[
+ \log\mathsf Z_X=\sum_i\sum_{k\ge1}\frac{e^{-2kl_i}}{k(1-e^{-kl_i})},
+\]
+or equivalently the Selberg-type product
+\begin{equation}\label{sup:mod-det}
+ \mathsf Z_X=\prod_i\prod_{n\ge0}\bigl(1-e^{-(n+2)l_i}\bigr)^{-1}.
+\end{equation}
+For a cylinder of length \(b\) the same formula gives \(\mathsf Z(b)=\prod_{j\ge2}(1-e^{-jb})^{-1}\). From Proposition~\ref{sup:mod-funnel} alone (without needing the heat-kernel identification above as a hypothesis), Lean proves the convergence of \eqref{sup:mod-det} and the bound \(1\le\mathsf Z_X\le e^{c(1+L)}\), with \(c\) depending on \(b_0\) only.
+
+\subsection{The boundary kernel}\label{sup:mod-kernel}
+
+To control short-distance mark collisions in the four-point amplitudes of Section~\ref{sup:mod-four}, we split the boundary-to-boundary scalar Green function \(K_X\) into its universal funnel image sum and a uniformly bounded non-collar residual \(K^{\rm nc}_X\). The Green function of \(\Delta+2\) on \(\mathbb H\) is \(Q_1(\cosh d)/2\pi\) at distance \(d\), with the Legendre function \(Q_1(z)=\sum_{n\ge1}z^{-2n}/(2n+1)\). On \(X\) it is the sum over \(\Gamma\). Its normalized boundary value is
+\begin{equation}\label{sup:mod-K}
+ K_X(\vartheta,\vartheta')=\frac{3\pi}2\lim_{\varrho,\varrho'\to\infty}e^{2\varrho+2\varrho'}\frac1{2\pi}\sum_{\gamma\in\Gamma}Q_1\bigl(\cosh\operatorname{dist}(p_\varrho,\gamma p'_{\varrho'})\bigr),
+\end{equation}
+where \(p_\varrho,p'_{\varrho'}\) are lifts of the points \((\varrho,\vartheta)\), \((\varrho',\vartheta')\) in one lift \(\mathbb P\) of the funnel, a half-plane.
+
+\begin{proposition}\label{sup:mod-residual}
+Let \(X\) be regular. For \(0<d<L\) the limit \eqref{sup:mod-K} exists, and
+\[
+ K_X(\vartheta,\vartheta+d)=\sum_{n\in\mathbb Z}\sinh^{-4}\frac{d+nL}2+K^{\rm nc}_X(\vartheta,d),\qquad 0\le K^{\rm nc}_X\le\frac{64\,e^{b_0/2}}{\cosh(b_0/2)-1}.
+\]
+Here \(K^{\rm nc}_X(\vartheta,d)\) is the part of \eqref{sup:mod-K} with \(\gamma\) outside the stabilizer of \(\mathbb P\) and \(\vartheta'=\vartheta+d\). Its limit exists, with the same bounds, for every \(d\in\mathbb R\), and it is a Borel function of \((X,\vartheta,d)\) on the regular surfaces times \(\mathbb R^2\).
+\end{proposition}
+\begin{proof}
+\emph{The stabilizer of \(\mathbb P\)} is generated by the translation by \(L\). For its elements \(\cosh\operatorname{dist}=\cosh\varrho\cosh\varrho'\cosh z-\sinh\varrho\sinh\varrho'\) with \(z=d+nL\). As \(Q_1(\zeta)=\frac1{3\zeta^2}(1+O(\zeta^{-2}))\), the term converges to \(\frac34\cdot\frac43\sinh^{-4}\frac z2\). Since \(\cosh\operatorname{dist}-1\ge2\cosh\varrho\cosh\varrho'\sinh^2\frac z2\) and \(Q_1(\zeta)\le\frac1{3(\zeta-1)^2}\), it is also bounded by \(\sinh^{-4}\frac z2\), and the sum over \(n\) converges.
+
+\emph{The other elements.} Here \(d\) is any real number. In the hyperboloid model let \(p,p'\) be the points with \(\varrho=\varrho'=0\), \(q=\gamma p'\), and \(\mathsf n,\mathsf n'\) the unit normals of the boundaries of \(\mathbb P\) and \(\gamma\mathbb P\) that point into these half-planes. Then \(p_\varrho=\cosh\varrho\,p+\sinh\varrho\,\mathsf n\), and correspondingly for \(\gamma p'_{\varrho'}\). The two half-planes are disjoint. So \(\langle p,\mathsf n'\rangle\le0\), \(\langle\mathsf n,q\rangle\le0\) and \(\langle\mathsf n,\mathsf n'\rangle\le-1\), and
+\[
+ \cosh\operatorname{dist}(p_\varrho,\gamma p'_{\varrho'})=-\langle p_\varrho,\gamma p'_{\varrho'}\rangle\ge\cosh\varrho\cosh\varrho'\cosh\operatorname{dist}(p,\gamma p').
+\]
+For \(\varrho,\varrho'\ge1\) this is at least two, and there \(Q_1(\zeta)\le\frac4{9\zeta^2}\). With \(e^{2\varrho}\le4\cosh^2\!\varrho\) the term, with its factor \(\frac34e^{2\varrho+2\varrho'}\), is at most
+\(\frac{16}{3}\cosh^{-2}\operatorname{dist}(p,\gamma p')\le32\,e^{-2\operatorname{dist}(p,\gamma p')}\). The limit of each term exists by the expansion of \(-\langle p_\varrho,\gamma p'_{\varrho'}\rangle\), whose leading coefficient is positive.
+
+\emph{Counting.} The points \(\gamma p'\) have mutual distances at least \(b_0\), so the balls of radius \(b_0/2\) around them are disjoint. The number of them within the distance \(R\) of \(p\) is at most \((\cosh(R+\frac{b_0}2)-1)/(\cosh\frac{b_0}2-1)\le e^{R+b_0/2}/(\cosh\frac{b_0}2-1)\). Hence
+\[
+ \sum_\gamma e^{-2\operatorname{dist}(p,\gamma p')}=\int_0^\infty2e^{-2R}\,\#\{\gamma:\operatorname{dist}(p,\gamma p')\le R\}\,dR\le\frac{2e^{b_0/2}}{\cosh(b_0/2)-1}.
+\]
+This dominates the sum before the limit, which proves the bound. The terms are positive and continuous in \((X,\vartheta,d)\), so their sum is a Borel function.
+\end{proof}
+
+The kernel in Lean is the mean \(\overline K^{\rm nc}_X(d)=\frac1L\int_0^LK_X^{\rm nc}(\vartheta,d)\,d\vartheta\), which corresponds to the integral over the twist between the core and the funnel. It is defined for all real \(d\), is nonnegative and has the same bound. In Lean \(X\), \(L\) and \(d\) are independent arguments: put the kernel equal to zero if \(L\) is not the boundary length of \(X\), or \(X\) is not regular. These two conditions define a Borel set of pairs \((X,L)\), because the lengths are continuous on \(\mathcal N\). So the kernel is a Borel function on all of \(\mathcal N\times\mathbb R\times\mathbb R\).
+
+\subsection{The four-point coefficients}\label{sup:mod-four}
+
+\paragraph{Definitions.} Let \(\varrho_0(k)=k\sinh(2\pi k)/\pi^2\) (the same JT spectral density written \(\rho\) in Section~\ref{sup:th-model} and \(\varrho\) in Section~\ref{sup:rep-djt}). For an even entire function \(F\) with Gaussian decay in horizontal strips let
+\[
+ W_F(z)=2\int_0^\infty\varrho_0(k)F(k)K_{2ik}(2z)\,dk\qquad(z>0).
+\]
+Four marks on a boundary of length \(b\) have the gaps \(d_1,\dots,d_4>0\) with sum \(b\) and the radial variables \(Z_1,\dots,Z_4>0\); the indices are cyclic. The amplitude of four boundary segments with the multipliers \(F_1,\dots,F_4\), four fields of weight two and the kernel \(K\) of the scalar field is
+\begin{equation}\label{sup:mod-A4}
+\begin{gathered}
+ \mathcal A_b[K;F]=\frac{\sinh(b/2)}8\int\!dd_1dd_2dd_3\;\bigl\langle K_{12}K_{34}+K_{13}K_{24}+K_{14}K_{23}\bigr\rangle\,\mathcal R(d;F),\\
+ \mathcal R(d;F)=\int\prod_{i=1}^4dZ_i\,e^{-(Z_i+Z_{i+1})\coth(d_i/2)}\,z_iW_{F_i}(z_i),
+ z_i=\frac{\sqrt{Z_iZ_{i+1}}}{\sinh(d_i/2)} .
+\end{gathered}
+\end{equation}
+\(K_{ij}\) is the kernel at the positions of the marks \(i,j\), and \(\langle\cdot\rangle\) is the mean over the common origin of the four marks. 
+
+\emph{The normalization.} Formula \eqref{sup:mod-A4} is the four-point amplitude of the boundary measure defined in Section~\ref{sup:rep-djt}. To see this, let \(\mathsf C=2\Phi\), \(F_i(k)=e^{-S_ik^2/4\Phi}\) and \(Z_i=2e^{-w_i}\). The formula for \(\mathcal K_t\) in the proof of Lemma~\ref{sup:djt-complex} gives
+\[
+ e^{-(Z_i+Z_{i+1})\coth(d_i/2)}\,z_iW_{F_i}(z_i)=2\sqrt{Z_iZ_{i+1}}\;\mathcal K_{S_i}(d_i;w_i,w_{i+1}),
+\]
+and with \(dZ_i=Z_i\,dw_i\), up to the orientation,
+\[
+ \frac{\sinh(b/2)}8\prod_idZ_i\prod_ie^{-(Z_i+Z_{i+1})\coth(d_i/2)}z_iW_{F_i}(z_i)=2\sinh\frac b2\;\prod_iZ_i^2\,\mathcal K_{S_i}(d_i;w_i,w_{i+1})\,dw_i .
+\]
+The factor \(2\sinh\frac b2\) and the four propagators are the measure of the trumpet with four marks. The factors \(Z_i^2\) belong to the four fields of weight two. In Section~\ref{sup:rep-djt} the boundary speed is \(\tau'=Z/\mathsf C\) with respect to the length \(u\). Here the fields are normalized with respect to the rescaled length \(u/\mathsf C\), for which the speed is \(Z\), so that a field of weight two gives \(Z^2\). With fields normalized with respect to \(u\) the amplitude would have the additional constant factor \(\mathsf C^{-8}\). The contraction of two fields is normalized by \eqref{sup:mod-K}, so that it is \(\sinh^{-4}(d/2)\) for a single passage. For other multipliers \(F_i\) the same formula, which is linear in each \(F_i\), is the definition of the amplitude.
+
+The finite random-matrix cooling source of Proposition~\ref{P-prop:cooling}(iii) expands its target boundary spectrum in Chebyshev modes \(T_{k_i}(\cos(\lambda u))=\cos(k_i\lambda u)\) damped by the Gaussian window \(e^{-4\lambda u^2}\), which makes the trumpet integrals converge uniformly in \(k_i\) at fixed \(\lambda>0\). For \(k=(k_1,\dots,k_4)\in\mathbb N^4\) take the multipliers \(F_i(u)=e^{-4\lambda u^2}\cos(k_i\lambda u)\). With \(R_\lambda=b_0+1+\frac1{64}\log^+\frac1\lambda\) let
+\begin{gather*}
+ \mathcal L_\lambda(k)=\frac12\int_{b_0}^{R_\lambda}L\,dL\int_{X\ \rm regular}\mathsf Z_X\,\mathcal A_L[K_X;F]\,d\mathsf w_L(X),\\
+ \mathcal A_{4,\lambda,b}(k)=\mathcal A_b[K_b^{\rm cyl};F],\qquad K_b^{\rm cyl}(d)=\sum_{n\in\mathbb Z}\sinh^{-4}\frac{d+nb}2 .
+\end{gather*}
+These are the coefficients that the finite source uses: the connected torus with four marks, and the annulus with four marks on one boundary. They are fixed numbers, independent of the draw.
+
+\begin{lemma}\label{sup:mod-packet}
+For every \(\lambda>0\) there is \(\mathsf a_\lambda\) such that \(|W_F(z)|\le\mathsf a_\lambda e^{5\lambda m}z^{10}\) for \(F(u)=e^{-4\lambda u^2}\cos(m\lambda u)\), all \(m\in\mathbb N\) and all \(z>0\).
+\end{lemma}
+\begin{proof}
+As \(K_{2iu}=\frac{\pi}{2i\sinh2\pi u}(I_{-2iu}-I_{2iu})\) and \(F\) is even,
+\[
+ W_F(z)=\frac1{i\pi}\int_{\mathbb R}uF(u)I_{-2iu}(2z)\,du .
+\]
+Let \(z\le1\). The integrand is entire in \(u\), and the Gaussian allows the shift to \(u=x+5i\). There \(I_{10-2ix}(2z)=\sum_l z^{10-2ix+2l}/(l!\,\Gamma(l+11-2ix))\), and \(|\Gamma(l+11-2ix)|^{-1}\le e^{\pi|x|}/(l+10)!\). So \(|I_{10-2ix}(2z)|\le e\,z^{10}e^{\pi|x|}\). Moreover \(|\cos(m\lambda(x+5i))|\le e^{5\lambda m}\), and the integral over \(x\) of \((|x|+5)e^{\pi|x|}|e^{-4\lambda(x+5i)^2}|\) is finite. For \(z\ge1\) use \(|2K_{2iu}(2z)|\le2K_0(2z)\le1\le z^{10}\) on the real line, where \(|F|\le e^{-4\lambda u^2}\).
+\end{proof}
+
+\begin{proposition}\label{sup:mod-fourbound}
+For every \(\lambda>0\) there is a constant \(\mathsf c\) such that for all \(k\in\mathbb N^4\) and \(b\in[b_0,R_\lambda]\) the integrals converge absolutely and
+\[
+ |\mathcal L_\lambda(k)|\le\mathsf c\,e^{5\lambda(k_1+k_2+k_3+k_4)},\qquad|\mathcal A_{4,\lambda,b}(k)|\le\mathsf c\,e^{5\lambda(k_1+k_2+k_3+k_4)} .
+\]
+\(b\mapsto\mathcal A_{4,\lambda,b}(k)\) is continuous on \([b_0,R_\lambda]\).
+\end{proposition}
+\begin{proof}
+Constants \(c\) depend on \(\lambda\) and \(b_0\) only. Write \(s_i=\sinh(d_i/2)\) and use the lemma for each segment. The integral over the radial variables is then at most \(\prod_i\mathsf a_\lambda e^{5\lambda k_i}\) times
+\[
+ \prod_is_i^{-11}\prod_i\int_0^\infty Z^{11}e^{-H_iZ}dZ,\qquad H_i=\coth\frac{d_{i-1}}2+\coth\frac{d_i}2=\frac{\sinh((d_{i-1}+d_i)/2)}{s_{i-1}s_i},
+\]
+which is \((11!)^4\prod_is_i^{13}\big/\prod_i\sinh^{12}\frac{d_{i-1}+d_i}2\le c\prod_id_i^{13}\big/\prod_i(d_{i-1}+d_i)^{12}\), because \(b\le R_\lambda\).
+
+\emph{Collisions.} By the cyclic symmetry let \(d_4\) be a largest gap, so \(d_4\ge b/4\ge b_0/4\). The two denominators that contain \(d_4\) are bounded below. For the others \(d_1+d_2\ge d_1^{2/3}d_2^{1/3}\) and \(d_2+d_3\ge d_2^{1/3}d_3^{2/3}\). So the quotient is at most \(c\,(d_1d_2d_3)^5\).
+
+\emph{The kernels.} By Proposition~\ref{sup:mod-residual} and the convergence of the sum over \(n\), uniform for \(b\ge b_0\), both \(K_X\) and \(K^{\rm cyl}_b\) at two marks are at most \(c\,(1+\delta^{-4}+(b-\delta)^{-4})\), if \(\delta\) is the length of the path between them that does not contain the gap \(d_4\). As \(b-\delta\ge d_4\), this is at most \(c\,\delta^{-4}\), and \(\delta\ge d_i\) for every gap \(d_i\) on the path. The paths of the two pairs contain the gaps
+\[
+ \{1\},\{3\}\ \text{ for }(12)(34);\qquad\{1,2\},\{2,3\}\ \text{ for }(13)(24);\qquad\{1,2,3\},\{2\}\ \text{ for }(14)(23).
+\]
+In each case we may choose two different gaps \(i\ne j\), so the product of the two kernels is at most \(c\,d_i^{-4}d_j^{-4}\), uniformly in the origin. With \((d_1d_2d_3)^5\) only positive powers remain. So \(|\mathcal A_b|\le c\prod_ie^{5\lambda k_i}\), for \(K_X\) uniformly in all regular \(X\) with \(L\in[b_0,R_\lambda]\).
+
+The integrand of \(\mathcal L_\lambda\) is measurable by Section~\ref{sup:mod-family} and Proposition~\ref{sup:mod-residual}. With \(\mathsf Z_X\le e^{c(1+L)}\) and the finite mass of \(\mathsf w_L\) the first bound follows. For the continuity put \(d_i=bx_i\). The integrand is continuous in \(b\) for fixed \(x_i,Z_i\). For \(b\) in the compact interval it is dominated by an integrable function: in the bounds above \(H_i\) may be replaced by its minimum over \(b\), which is at least \(c/x_{i-1}+c/x_i\), and \(s_i\) lies between constant multiples of \(x_i\).
+\end{proof}
+
+\begin{proposition}[Assembly of Proposition~\ref{P-prop:cooling}(iii)]\label{sup:mod-assembly}
+Sections~\ref{sup:mod-family}--\ref{sup:mod-four} supply all measured moduli-space, non-collar boundary-kernel, and four-point-amplitude hypotheses consumed by \lean{WallEmitterReturn.lean} (Table~\ref{tab:mod-lean}), completing the continuum geometric ingredients of Proposition~\ref{P-prop:cooling}(iii).
+\end{proposition}
+\begin{proof}
+Section~\ref{sup:mod-family} and Proposition~\ref{sup:mod-funnel} supply the Weil--Petersson kernel \(\mathsf w_L\), measurable geodesic lengths \(l_i\), and funnel-collar geometry (\lean{hg}); Proposition~\ref{sup:mod-residual} and the twist-averaging convention supply the bounded Borel non-collar kernel \(\overline K^{\rm nc}_X\) (\lean{nc}); and Lemma~\ref{sup:mod-packet} together with Proposition~\ref{sup:mod-fourbound} supplies the convergence, exponential growth, and continuity bounds on \(\mathcal L_\lambda\) and \(\mathcal A_{4,\lambda,b}\) (\lean{td}).
+\end{proof}
+
+\subsection{Correspondence with Lean}\label{sup:mod-lean}
+
+The files are in \lean{Replica/Gravitational/}, and the theorem is \lean{m5\_cooling\_tagged\_emitter\_return} in \lean{WallEmitterReturn.lean}. Lean's \lean{b$_0$} is \(b_0\).
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.58\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:moduli}.}\label{tab:mod-lean}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{N}, \lean{w}, \lean{hvol} & \(\mathcal N\), the kernel \(L\mapsto\mathsf w_L\) and its mass (Section~\ref{sup:mod-family}). \\
+\lean{l}, \lean{hm} & The lengths \(l_i\) and their measurability. \\
+\lean{hg}: \lean{marked}, \lean{Funnel} (\lean{WallOrbitMark.lean}, \lean{WallOrbitLift.lean}) & Proposition~\ref{sup:mod-funnel}, for every regular \(X\) in the support of \(\mathsf w_L\). \lean{surface} and \lean{plane} are the areas of \(X\) and \(\mathbb H\); \lean{collar}, \lean{collar\_area} are (i); \lean{point}, \lean{tube}, \lean{embedded} are (ii); \lean{base}, \lean{axis}, \lean{nearest}, \lean{move}, \lean{lift\_deck}, \lean{translation}, \lean{distinct} are (iii); \lean{deck} is \(\Gamma\) and \lean{primitive} is (iv). \\
+\lean{nc}: \lean{ResCollarSpec} (\lean{WallGramResidual.lean}) & \(\overline K^{\rm nc}_X\) with the convention after Proposition~\ref{sup:mod-residual}. \lean{cMark} is the bound there. Lean's \lean{imageSum} contains the terms \(n\ne0,-1\) of the cyclic sum. \\
+\lean{td}: \lean{FourPrimaryTargetData} (\lean{WallRootReturn.lean}) & \lean{rawIntegral} is \(\mathcal L_\lambda\) and \lean{capKernel} is \(\mathcal A_{4,\lambda,b}\), put equal to zero for \(b\) outside \([b_0,R_\lambda]\). \lean{targetLengthCap} is \(R_\lambda\). \lean{rawConst} and the constant function \lean{capProfile} are \(\mathsf c\). The six properties are Proposition~\ref{sup:mod-fourbound}. \\
+\lean{bey} & Published input: Theorem~2.4 of~\cite{bourgade2014edge}. \\
+\lean{published} & Published input: Corollary~17 of~\cite{meckes2013spectral}. \\
+\bottomrule
+\end{longtable}
+\end{center}

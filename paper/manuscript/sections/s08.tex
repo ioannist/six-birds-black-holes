@@ -1,0 +1,317 @@
+% Sources: CLAIMS C-07-C-10, C-08a, N1, C-03; OUTLINE U8.0-U8.4.
+\section{Entropy and thermodynamics}\label{sec:s08}
+
+% --- U8.0: the question, what a finite answer is, the circuit and history recalled. Rows: --.
+Bekenstein proposed that a black hole's entropy is proportional to its horizon
+area~\cite{bekenstein1973black}, and Hawking found that it radiates at a temperature proportional to
+its surface gravity~\cite{hawking1975particle}. The puzzle has several parts. Which states does that
+entropy count? How do a first law and the sign of the heat capacity follow from such a count? And do
+thermal emission and cooling determine the late quantum state of the radiation?
+
+A finite answer is an exact identity, law or limit on a declared catalogue or source. Examples are a
+split of total entropy into an exterior part and a part hidden within a class, and a discrete first
+law with a sign criterion. Others are limit theorems for emission and cooling, together with what
+those limits leave undecided about late recovery. Where the Bekenstein--Hawking coefficient appears below, it is a supplied premise of one
+conditional theorem (Proposition~\ref{prop:normalization}), never a conclusion.
+
+In the terms of the opening question of Section~\ref{sec:s01}, the five-qubit circuit places the missing distinction for entropy in the outside variables: the current radiation cannot
+identify the hidden formation label (Theorem~\ref{thm:one}, item~3).
+
+The code models carry declared area observables (Figure~\ref{fig:senses}). The stationary shell
+catalogue and the separate Dyck code (a balanced-parenthesis lattice code with \(\mathrm{Cat}_\ell\)
+states at size \(\ell\), Appendix~\ref{sec:s08-catalan}) have their own prescribed model areas, and
+physical area \(A_{\rm phys}\) appears only in the external premise of Section~\ref{sec:s08-shells}.
+
+The four-dimensional history bounds radiation entropies from below (Theorem~\ref{thm:entropy}). It
+also has Bondi balance (Section~\ref{sec:s04-entropy}): the total sourced outgoing flux is a rate on
+future null infinity, and its integral over retarded time, from a late cut \(u_0\) to \(u\to\infty\), equals the Bondi mass at \(u_0\). The Bondi mass is the mass at that cut of future
+null infinity.
+% gloss: Bondi mass
+% gloss: Bondi balance
+That total flux gives no Hawking spectrum, so the emission models of Appendix~\ref{sec:s08-emission}
+are separate carriers.
+
+The plan is as follows. Section~\ref{sec:s08-fibre} gives the within-class entropy identity, the
+Gibbs law and an exact storage balance. Section~\ref{sec:s08-shells} gives stationary shells and the conditional normalization, and
+Appendix~\ref{sec:s08-catalan} a separate entropy law on a code. Appendix~\ref{sec:s08-emission}
+gives emission and cooling limits, and Appendix~\ref{sec:s08-spectral} a spectral entropy limit.
+
+% --- U8.1: within-class entropy, Gibbs weights and energy-matched transport. Rows: C-07.
+\subsection{Within-class entropy, Gibbs weights and energy-matched transport}\label{sec:s08-fibre}
+
+The five-qubit circuit shows the idea in miniature (Section~\ref{sec:s02}). Its eight classical
+preparations share one radiation state at the first cut and so, under the uniform catalogue, hide
+three bits, and its Gibbs prior on
+the four formation labels has the explicit weights of Table~\ref{tab:readouts}. The ends of that
+prior's range of mean cost are the ground and uniform means of part (ii) below.
+
+The general results need a few terms. A code sector (Section~\ref{sec:s01}) is here a block of the declared direct-sum decomposition of the
+code. The identity uses a uniform catalogue of \defterm{one-hot encodings}, in which each encoded factor has
+one occupied basis position (such as \(0001\) or \(0010\)), and the exterior label is constant within
+a code sector. At the \defterm{sector-first cut}, after the exterior-label wires have left and before
+the interior-label wires, two catalogue entries give the same complete exterior state exactly when
+they lie in the same sector. The terminal readout still distinguishes the full label, interior part
+included.
+
+For the Gibbs law, take a nonconstant finite cost \(w\) on the labels, and let \(V(b)\) be the largest
+Shannon entropy among probability laws whose mean cost is at most \(b\). The ground mean is
+\(\min w\), and the uniform mean is the average cost under the
+uniform law. For \(b\) strictly between them, the unique optimizer has weights proportional to
+\(\exp(-\lambda^\star w)\) with \(\lambda^\star>0\), and its mean cost is \(b\). We call
+\(\lambda^\star\) the Gibbs multiplier, and write \(\operatorname{Var}_{\lambda^\star}(w)\) for the
+variance of \(w\) under these weights.
+
+\begin{proposition}[Within-class entropy and constrained Gibbs weights]\label{prop:fibre}
+\grade{Lean-core, with exact code on the stated finite instances}
+\begin{enumerate}
+\item[(i)] On this uniform one-hot catalogue, the total Shannon entropy is the entropy of the reached
+exterior class plus the mean within-class entropy, and the latter is the expectation of the central
+log-interior-dimension observable.
+\item[(ii)] For a nonconstant finite cost \(w\) and \(b\) strictly between the ground and uniform
+means, the optimizer of \(V(b)\) is unique and has mean cost \(b\). Moreover
+\begin{equation}
+V'(b)=\lambda^\star,\qquad d\lambda^\star/db=-1/\operatorname{Var}_{\lambda^\star}(w).
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+Part~(i) says what the exterior leaves unknown. On a uniform catalogue the law within a reached class
+is uniform, so its within-class entropy is \(\ln\) of the class size (in nats), and the average of
+those logarithms is the expectation of the central observable. Part~(ii) says that the multiplier is
+the entropy gained per unit of allowed mean cost, and that its derivative is minus the reciprocal of
+the cost variance. At the uniform mean the multiplier is zero; at the ground mean the optimizer is
+uniform on the cheapest states, and no finite multiplier reaches that mean for a nonconstant cost.
+
+Black-hole thermodynamics pairs state counting with exact energy conservation across discrete
+updates. To isolate that discrete energy bookkeeping without continuum error, a separate finite
+rational port system pairs quadratic storage \(H(x)=\tfrac12 x^{\mathsf T}Sx\) with skew
+interconnection \(J\), symmetric positive-semidefinite resistance \(R\), drift \(A=(J-R)S\), and port
+matrix \(B\). Its midpoint update \(x'\) solves \(x'-x=Av+Bu\) at midpoint \(v=(x+x')/2\), with
+port output \(y=B^{\mathsf T}Sv\).
+
+\begin{proposition}[Exact discrete storage balance]\label{prop:midpoint}
+\grade{Lean-core, with exact code}
+For the finite rational port system with symmetric positive-definite storage \(S\), skew
+interconnection \(J\), and symmetric positive-semidefinite resistance \(R\), the midpoint update
+\(x'\) exists and is unique, and its change of storage equals port supply minus loss exactly:
+\begin{equation}
+H(x')-H(x)=y^{\mathsf T}u-(Sv)^{\mathsf T}R(Sv).
+\end{equation}
+\end{proposition}
+
+Proposition~\ref{prop:midpoint} closes the energy balance of the discrete step with no residual. Its
+zero-input step also serves Appendix~\ref{sec:s02-companions}: item~(i) of
+Proposition~\ref{prop:companions-models} uses the contraction of storage to rule out a square
+isometric intertwiner on an encoding whose full squared norm equals that storage.
+
+A fourth finite carrier tests whether thermal packaging preserves predictive information. The separate
+six-wire number-energy source emits four sector wires before the two wires that encode the diary,
+measures energy by expected occupation number, and admits a final-cut radiation basis readout of the
+diary bit.
+
+\begin{proposition}[Gibbs packaging deficit on a six-wire source]\label{prop:gibbs-deficit}
+\grade{Lean-core, with exact code}
+On the six-wire source, give each reached radiation density the diagonal Gibbs density on the same
+basis with the same expected excitation count. Under the uniform prior on both diary values and cuts
+four to six, this exact Gibbs description, used to predict the next description, has intrinsic
+prediction deficit (Section~\ref{sec:s05-repair}) \((\ln 2)/3\). The native terminal radiation also
+admits a diary readout.
+\end{proposition}
+
+Proposition~\ref{prop:gibbs-deficit} separates two things that are easily run together: packaging the
+radiation as a Gibbs density keeps the expected excitation count, yet that description loses
+\((\ln 2)/3\) of predictive information about the next description. The diary readout is on the native
+radiation and the deficit concerns the exact Gibbs descriptions (neither is a measurement made on an
+actual Gibbs output), and because the Gibbs multiplier is dimensionless it supplies no physical
+temperature.
+
+Donnelly and Harlow give entropy decompositions with central
+terms~\cite{donnelly2012decomposition,harlow2017ryutakayanagi}. Nielsen and Garcia give the
+exponential-family identities behind the inverse-variance derivative~\cite{nielsen2009statistical}.
+Kotyczka and Lefèvre give the exact midpoint energy balance for constant structure and quadratic
+storage~\cite{kotyczka2019discretetime}. Propositions~\ref{prop:fibre}--\ref{prop:gibbs-deficit} add four things. They give the identity on the
+uniform one-hot catalogue, the constrained optimizer with uniqueness and \(V'(b)=\lambda^\star\) on the
+active interval, existence and uniqueness of the rational midpoint update under its hypotheses, and
+the six-wire deficit with its terminal readout. Appendix~\ref{app:g} gives the proofs.
+
+% --- U8.2: shell first laws, the Catalan entropy law and conditional normalization; N1. Rows: C-08, C-08a.
+\subsection{Shell first laws and conditional normalization}\label{sec:s08-shells}
+
+A catalogue of stationary charged shells gives finite first laws, with an exact criterion for the sign
+of the change of inverse temperature and an exact matching criterion in code units. A distinct Dyck code obeys a different entropy law
+(Appendix~\ref{sec:s08-catalan}). A conditional theorem then converts the shell inverse temperature
+to physical units, under supplied premises. The shell catalogue and the Dyck code are separate carriers.
+
+\begin{definition*}[Terms]
+\leavevmode
+\begin{itemize}
+\item Index the admitted shells by \(j\). At fixed charge, raising the index by one adds one bit of
+counting entropy.
+\item A shell sector is a pair \((j,q)\) of the index \(j\) and a \defterm{charge slot} \(q\). The slot
+carries the charge \(Q=hq\), where \(h\) is the catalogue's charge spacing.
+\item The declared shell area is \(A_j=aj=4\pi r^2\) with supplied \(a>0\): the geometric area of the
+outer horizon sphere, in code units. Physical area and entropy normalization enter only later, as
+separate premises.
+\item The stationary Reissner--Nordström geometry of mass \(M\) and charge \(Q\)
+has~\cite{makela1998quantum}
+\begin{equation}
+M=\frac{r}{2}+\frac{Q^2}{2r},
+\end{equation}
+where \(r\) is the outer horizon radius. \defterm{Strictly outer} means \(r>|Q|\), on the outer branch
+away from extremality.
+\item An inverse-temperature \defterm{secant} is \(\Delta S/\Delta M\) at fixed charge between
+successive shells.
+\item \(R\) is the fixed radius of a cavity wall, and \(\beta_\infty\) is the continuum inverse
+temperature of the neutral source in \defterm{asymptotic code time}. That is the stationary time
+normalized at infinity, before any conversion to physical units and distinct from proper time at a
+cavity wall.
+\item In part (ii) a step goes from radius \(r_0\) and charge \(Q_0\) to radius \(r_1\) and charge
+\(Q_1\).
+\end{itemize}
+\end{definition*}
+
+\begin{proposition}[Stationary shell first laws]\label{prop:shells}
+\grade{Lean-core (i)--(vi), with exact code; Lean-focused (vii)}
+\begin{enumerate}
+\item[(i)] With distinct charge labels across slots, or a single charge slot, the admitted strictly
+outer stationary catalogue identifies the joint shell of fixed exterior with its native class. The
+class has \(2^j\) states, \(S_j=j\ln2\) and \(A_j=aj\).
+\item[(ii)] The finite charged first law is
+\begin{equation}
+\Delta M=T_f\Delta S+\Phi_f\Delta Q.
+\end{equation}
+First change the radius from \(r_0\) to \(r_1\) at the initial charge \(Q_0\); \(T_f\) is the ratio
+of the mass change to the entropy change on that leg. Then change the charge at the final radius
+\(r_1\), with \(\Phi_f=(Q_0+Q_1)/(2r_1)\).
+\item[(iii)] For successive shells at fixed \(Q\), with \(|Q|<r_0<r_1<r_2\) and equally spaced
+squared radii, the later inverse-temperature secant is greater than, equal to or smaller than the
+earlier one as \(Q^2\) is below, equal to or above \(r_0r_1r_2/(r_0+r_1+r_2)\).
+\item[(iv)] At zero charge the secant equals the neutral continuum inverse temperature at the
+arithmetic midpoint of the two masses.
+\item[(v)] The neutral cavity with a fixed wall has positive heat capacity for \(R/3<M<R/2\) and
+negative heat capacity for \(0<M<R/3\).
+\item[(vi)] At positive neutral mass, \(\beta_\infty=8\pi M\) in the stated code units exactly when
+\(a=4\ln2\).
+\item[(vii)] Along differentiable strictly outer curves of radius and charge, the continuum law is
+\begin{equation}
+dM=T\,dS+\frac{Q}{r}\,dQ,
+\end{equation}
+with \(Q/r\) the derivative of the mass with respect to charge at fixed \(r\).
+\end{enumerate}
+\end{proposition}
+
+Part (i) counts inside the admitted native catalogue: under its charge-slot and strictly outer
+hypotheses, the catalogue states sharing one stationary exterior at index \(j\) are exactly the
+\(2^j\) states of its native class, so the shell entropy is \(j\ln2\). It is not a count of physical
+microstates. Each shell step obeys a discrete first law, taken in a fixed order: first the radial part,
+then the charge part; \(T_f\) and \(\Phi_f\) are defined for that order. Taken charge first, the
+potential is \((Q_0+Q_1)/(2r_0)\) and the radial secant is taken at \(Q_1\); the total mass difference
+is the same.
+
+Part (vii) is the continuum version of (ii), with electric potential \(Q/r\). Part (iii) is a sharp
+test, illustrated in Figure~\ref{fig:shells}: comparing successive inverse-temperature secants at
+fixed charge against the threshold
+\begin{equation}
+Q^2\ \lesseqgtr\ \frac{r_0 r_1 r_2}{r_0+r_1+r_2}
+\end{equation}
+determines whether the later secant is larger, equal, or smaller. The threshold lies strictly between
+\(r_0^2/3\) and \(r_2^2/3\) and tends to \(r^2/3\) as the three radii merge at \(r\), the turning
+point of the continuum comparison at fixed charge. On the neutral branch the continuum inverse
+temperature is linear in mass, so the secant equals its value at the midpoint
+(Figure~\ref{fig:shells}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.62\linewidth]{figures/fig11_shells.pdf}
+\caption{\textbf{In the plotted charged example (\(Q=0.6\)), shell secants first fall and then rise;
+neutral secants match the continuum midpoint.} Illustration of Proposition~\ref{prop:shells}(iii)--(iv)
+in code units with entropy \(\ln2\) per step and \(a=4\ln2\). At \(Q=0.6\) the secant hits its minimum
+at \(j=4\to5\) and then rises; smaller nonzero charges can give secants that rise throughout, according
+to the threshold \(Q^2\lesseqgtr r_0r_1r_2/(r_0+r_1+r_2)\). At \(Q=0\) each secant equals \(8\pi M\)
+at the midpoint mass. Computed from the stated formulas; no physical entropy--area match is implied.}
+\label{fig:shells}
+\end{figure}
+
+
+Part (v) is a separate response of a cavity with fixed wall: the heat capacity of the quasilocal energy with respect to the wall temperature is positive when the
+horizon radius \(2M\) satisfies \(2R/3<2M<R\), and negative when \(0<2M<2R/3\).
+
+Part (vi) is a matching criterion in code units. Each bit of entropy comes with an area increment
+\(a\), so \(S_j=(\ln2/a)A_j\), and the neutral source reproduces the inverse-temperature function \(8\pi M\) exactly when
+\(a=4\ln2\). That spacing is the statement \(S=A/4\) in the stated code units. So in those units the code's inverse
+temperature is \(8\pi M\) exactly when its area spacing is the Bekenstein--Hawking one; nothing here
+derives either, and nothing here is yet in physical units.
+The secant criterion and the matching criterion are
+finite conclusions in their own right, not restatements of that window.
+
+Bekenstein and Mukhanov give \(4\ln2\) as the area spacing of one bit~\cite{bekenstein1995spectroscopy}.
+André and Lemos give the heat capacity of the fixed-wall cavity whose four-dimensional sign window
+part (v) uses, on its open intervals~\cite{andre2021thermodynamics}. Fernandes and Lemos derive a
+quasilocal first law for a cavity with a wall potential~\cite{fernandes2023grand}. Our \(Q/r\) is the
+derivative of the stated Reissner--Nordström mass with respect to charge at fixed horizon radius.
+
+
+
+So far everything is in code units with a supplied spacing. Proposition~\ref{prop:normalization}
+serves as a sharp diagnostic: it pinpoints the minimal external recognition gap still separating
+code-unit shell laws from physical thermodynamics. Its \defterm{conditional normalization} connects code units to physical units under four premises.
+They are an external affine law \(S_{\rm sh}=A_{\rm phys}/(4G\hbar)+s_0\), separate
+\defterm{recognitions} of entropy and area at two adjacent same-charge shells (supplied equalities
+between converted code and physical values), positive unit scales, and \(\alpha=G^2\mu^2\). Here
+\(\mu\) converts mass, \(\alpha\) converts area, \(\sigma\) scales code entropy, \(s_{\rm conv}\) is
+the additive entropy shift, \(S_{\rm sh}\) is the converted physical shell entropy, and \(s_0\) is the
+external entropy offset.
+
+\begin{proposition}[Conditional normalization]\label{prop:normalization}
+\grade{Lean-core, with exact code}
+Assume the external affine law \(S_{\rm sh}=A_{\rm phys}/(4G\hbar)+s_0\), separate recognitions of
+entropy and area at two consecutive shell states of the same charge, positive unit scales and
+\(\alpha=G^2\mu^2\). Write
+\begin{equation}
+M_{\rm phys}=\mu M_{\rm code},\qquad A_{\rm phys}=\alpha A_{\rm code},\qquad S_{\rm sh}=\sigma S_{\rm code}+s_{\rm conv},
+\end{equation}
+with positive conversion scales. The recognized
+shell differences give \(\sigma\ln2/(\alpha a)=1/(4G\hbar)\), the recognized reference value gives
+\(s_{\rm conv}=s_0\), and the spacing is \(a=4G\hbar\,\sigma\ln2/\alpha\). For the converted function of
+the neutral stationary source, \(\beta_{\rm phys}(M)=8\pi GM/\hbar\). To identify this function with
+the derivative of the external entropy curve at all positive masses, assume also the global area curve
+\(A_{\rm phys}(M)=16\pi G^2M^2\) and the external affine law along it. Comparison at actual source
+masses also assumes the stated recognition of source entropy.
+\end{proposition}
+
+Grant the Bekenstein--Hawking law as an external premise, recognize two consecutive shells of equal
+charge as physical states with their physical entropy and area, and take positive unit scales with
+\(\alpha=G^2\mu^2\). Then the unit conversion fixes the area spacing and neutral inverse temperature:
+\begin{equation}
+\frac{\sigma\ln 2}{\alpha a}=\frac{1}{4G\hbar},\qquad
+a=\frac{4G\hbar\,\sigma\ln 2}{\alpha},\qquad
+\beta_{\rm phys}(M)=\frac{8\pi GM}{\hbar}.
+\end{equation}
+The coefficient \(1/(4G\hbar)\) is taken from the
+supplied law; the theorem derives the spacing and the converted inverse temperature from it. Without
+the two recognitions and the conversion of units, Proposition~\ref{prop:shells} stays in code units.
+The Dyck result of Appendix~\ref{sec:s08-catalan} keeps its declared scales whatever these premises
+are.
+
+The recognitions are not supplied, and this is a limit of the paper's scope: the match of physical
+entropy to area, with units, for two adjacent same-charge shells remains open.
+
+The companion programme has established a match on every admitted ball of its constructed common
+geometry, with the volume of the ball fixed along the selected source variation~\cite{tsiokos2026qggr}.
+It holds at fixed \(G/\hbar\), with the native limit taken before the physical one. In that
+limit, the companion programme's \defterm{selected-native Harlow readout} has the same value at zero source variation as
+\(A/(4G\hbar)\), and the same ordinary first derivative there. That readout is the native expectation of the selected ancillary-edge entropy under the regional
+interaction, with its reference-density subtraction and offset. This is not an equality at a finite
+stage or along a finite variation, and it supplies no two-shell match.
+% availability record, bridges/temperature/c4_adapter/AVAILABILITY_v03.json, lines 21-27 (Appendix L or
+% the availability statement).
+
+In our search of the programme's records, we found no two-shell match, and no separate
+identification of the curve at all positive masses on the four-dimensional history;
+Section~\ref{sec:s11} states the coverage of that search.
+Appendix~\ref{app:g} gives the proofs of Propositions~\ref{prop:shells}--\ref{prop:normalization}.
+
+\paragraph*{Where this section leads.}
+Table~\ref{tab:s08-further} in Appendix~\ref{app:o} lists this section's further results on emission
+and spectral entropy. Section~\ref{sec:s09} asks what a hole can hide from its whole exterior and
+reveal later, the finite counterpart of hair.

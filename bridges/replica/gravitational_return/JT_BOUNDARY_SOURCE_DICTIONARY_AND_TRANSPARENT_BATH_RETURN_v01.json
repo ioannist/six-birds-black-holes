@@ -1,0 +1,148 @@
+{
+  "after": "Exact older-source disk/on-shell dictionary is earned with massive-source/UV/adiabatic gaps explicit. Independent transparent-CFT semiclassical JT has constructed positive post-region source, actual sourced bulk, monotone physical clock, derived energy/flux law and scoped global signal/horizon return.",
+  "artifacts_sha256": {
+    "lean/SixBirdsBH/Evaporation/JTTransparentBath.lean": "90a7e13848219b2868d531ad6863054cb01addcca14dacd8f6c315f3017e9c97",
+    "review/P7_JT_BULK_CLOCK_SPECIFIC_REVIEW_20261110_v01.md": "79cc591df8c40fdd7bdaa1a33c1d82cc4f313f4d07e86b8dbd09cc18e50ddf70",
+    "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/AXIOM_CHECK_a3.log": "82449eb0207ca552ecf4bc6f50d02980690dc2ebe705b0e557fea361906f33d1",
+    "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/JTTransparentBathAxioms.lean": "5a200567dfe1ace2789bc9f1e4df179642abb94946b33b175b7a7781ded9975e",
+    "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/SOURCE_AND_AXIOM_CHECK_a3.json": "ea2ca198ee6a00afab50c9cccf0d24ed479dfb2842a0268c89229ee8edde1a63",
+    "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/SOURCE_CHECK_a3.log": "2dbdac28e6ce0bb31c5facdaf0f6ea81a81e8bd53e0e32b085a6f02da45559db",
+    "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/SOURCE_PINS.json": "89ae01e830da54d2a391fdb7f0a31c6b538a41cfc2f1a23d239b833518998d19",
+    "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/UMBRELLA_JOIN.json": "b59b2fe01bde2abf1ed8e49afef877c795c441febf95e231b861a8fb493d9f17",
+    "review/work/P7_EVAPORATION/JTSourceClockReturn_20261110_v01.md": "81e2e9ae905a2d84970e3861e5e83b18e0ba123635bef680313adfe3027c8661",
+    "review/work/P7_EVAPORATION/JTTransparentBathBulkReturn_20261110_v01.md": "a85138c8d8bf87d9fe77581c1a70fc4b21dbab9fe676d71a81a7ccfbcf962d8e",
+    "review/work/P7_EVAPORATION/jt_source_clock_20261110/SOURCE_RECEIPTS.json": "acea0466380f026cb6485fce426ae4a3480afc0ab94915709c6b45bb3cf657db",
+    "review/work/P7_EVAPORATION/jt_transparent_bath_controls_v01.json": "956b61d41295a7fa13a528ea2ad557297b5528c42bdf15c300a33e766d3e5f70",
+    "review/work/P7_EVAPORATION/jt_transparent_bath_controls_v01.py": "f98a7115636bf84c1a229ead22a46c2c65ae7154de182a1858326fc92118bf98"
+  },
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 35836,
+    "roots": 81
+  },
+  "before": "Selected Delta2 emission and stationary C2 geometry were accepted; actual receiving JT charge/time/operator applicability and this sourced nonstationary geometric branch were unpaid.",
+  "broad_original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "current_umbrella_join": {
+    "path": "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/UMBRELLA_JOIN.json",
+    "sha256": "b59b2fe01bde2abf1ed8e49afef877c795c441febf95e231b861a8fb493d9f17"
+  },
+  "exact_controls": {
+    "discriminating_controls": 4,
+    "exit_code": 0,
+    "identities": 20,
+    "reaped": true,
+    "record": {
+      "path": "review/work/P7_EVAPORATION/jt_transparent_bath_controls_v01.json",
+      "sha256": "956b61d41295a7fa13a528ea2ad557297b5528c42bdf15c300a33e766d3e5f70"
+    },
+    "scope": "Exact new metric/JT/trace/clock/normalization/shock/Delta2 controls; not global existence, microscopic preparation or replica proof.",
+    "session": 33043
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": {
+    "novelty": "No new general physical law claimed; known primary model with explicit constructed/formal/applicability returns.",
+    "strategy_changing": "Massive-source charge/UV/adiabatic assumptions cannot be omitted; distinct transparent source does not identify older source.",
+    "target_gain": "Actual JT action/dictionary population interface and a separately specified nonstationary sourced semiclassical gravitational branch/physical-clock return."
+  },
+  "mechanization_scope": "21public Lean proofs from actual derivative/dilaton/anomaly inputs: genuine Schwarzian identification, earned energyODE, uniqueness/positivity/flux integrals/limits. Bulk/source applicability/global clock/horizon are written mathematics and verified primary imports, not newly mechanized GR or full coupled quantum source.",
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 21,
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumers": [
+    "P9.TRANSLATION",
+    "P9.RESIDUE",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK:model-level_geometric_clock_child"
+  ],
+  "original_requirements_waived": false,
+  "primary_and_dictionary": {
+    "path": "review/work/P7_EVAPORATION/JTSourceClockReturn_20261110_v01.md",
+    "sha256": "81e2e9ae905a2d84970e3861e5e83b18e0ba123635bef680313adfe3027c8661"
+  },
+  "proof": {
+    "path": "review/work/P7_EVAPORATION/JTTransparentBathBulkReturn_20261110_v01.md",
+    "sha256": "a85138c8d8bf87d9fe77581c1a70fc4b21dbab9fe676d71a81a7ccfbcf962d8e"
+  },
+  "proved_returns": {
+    "actual_source_gaps": "MSY unsourced ADM formula has massive-source/asymptotic hypotheses. Delta2 chi=j/z produces phi=A/z-4piG*j\u00b2/z\u00b2; selected J_Omega needs its microscopic UV/Lamb-shift/interaction-charge prescription. Fixed-g high-U drift is not uniformly quasistatic.",
+    "constructed_bulk_clock": "Positive global w solves w2=a\u00b2 exp(-ku)w; f=int w^-2, sourced dilaton integral solves all JT equations and W=V earns actual boundary condition. Trace anomaly and shock included correctly; local Dirac CAR source positivity constructed.",
+    "derived_energy": "Actual bulk V3=-T/C and anomaly derive the energy ODE, energy=E1 exp(-ku), outgoing flux=kE and actual emitted integral E1-E.",
+    "dictionary": "alpha=4Phi,C=2Phi,E=u\u00b2/(4Phi),rho_E=(2Phi/pi\u00b2)sinh(2piu); O_sel=alpha\u00b2O_can,g_can=alpha\u00b2g, exact original physical-frequency/bath/on-shell coefficient.",
+    "horizon": "Within declared post-region, all-locally-Lipschitz future-bath past is p<L with L=int_0\u221ew^-2; frontier p=L. Horizon excitation is positive, strictly decreasing to zero in specified continuation; generator future affine length infinite. k>0 has L>1/a, unlike static proxy.",
+    "source_distinction": "Transparent CFT has constant energy fractional loss -k; unchanged Delta2 source has GE/E=-2a1g\u00b2u\u00b3+O(g\u00b2u\u00b2). No fixed unchanged-source/clock identification on unbounded energy range."
+  },
+  "public_theorem_names": [
+    "rate_pos",
+    "hasDerivAt_velocity",
+    "hasDerivAt_acceleration",
+    "hasDerivAt_clockSch",
+    "schwarzianJet_eq_clockSch",
+    "deriv_clock",
+    "deriv_two_clock",
+    "deriv_three_clock",
+    "schwarzian_eq_clockSch",
+    "energy_eq_neg_C_schwarzian",
+    "hasDerivAt_energy",
+    "outgoingFlux_eq_rate_mul_energy",
+    "strictMonoOn_clock",
+    "exponential_of_hasDerivAt",
+    "energy_trajectory",
+    "energy_pos",
+    "outgoingFlux_pos",
+    "integral_outgoingFlux",
+    "tendsto_energy_atTop",
+    "tendsto_outgoingFlux_atTop",
+    "tendsto_integral_outgoingFlux_atTop"
+  ],
+  "recorded_utc": "2026-11-10T15:31:56.201893+00:00",
+  "review": {
+    "accepted_C2_or_parent_reviews_repeated": false,
+    "path": "review/P7_JT_BULK_CLOCK_SPECIFIC_REVIEW_20261110_v01.md",
+    "sha256": "79cc591df8c40fdd7bdaa1a33c1d82cc4f313f4d07e86b8dbd09cc18e50ddf70",
+    "type": "one_specific_new_proof_review_after_checks",
+    "verdict": "PASS_no_required_repair"
+  },
+  "schema": "bh-JT-source-dictionary-and-transparent-CFT-nonstationary-return-v1",
+  "scope": {
+    "continuation": "Global mathematical horizon and limits belong to specified all-future semiclassical continuation; finite physically controlled prefix cannot determine horizon after unspecified quantum completion.",
+    "new_branch": "Specified post-shock transparent JT+CFT semiclassical model. N free complex Dirac fields construct actual c=N instances; arbitrary positive c equations retain existence-of-CFT premise. Full total-dilaton domain admits negative excitation where allowed.",
+    "older_source": "Same original g,Phi,J_Omega, clocks and finite/native/UV source. Only zero-source disk spectral/energy-time/operator dictionary and order-g\u00b2 on-shell coefficient; no full coupled quantum/backreaction identification.",
+    "units": "AdS radius=hbar=1; C=phi_r/(8piG), k=c/(24piC). Not a derived four-dimensional C4 coefficient."
+  },
+  "six_birds_certificate": {
+    "construction": "Derive energyODE before solving; construct w/f, anomaly source and integral dilaton; prove W=V, positive source, signal frontier and decreasing horizon excitation.",
+    "endpoint": "Specific original nonstationary geometric clock/source return, and exact receiving dictionary for older source at earned interface.",
+    "independent_laws": "Actual primary JT boundary/bulk equations and CFT anomaly/state/clock; canonical primary scaling and exact disk spectral law; linear ODE/positive Volterra comparison; integrating-factor MVT; CAR covariance positivity.",
+    "return": "Same specific transparent gravity/bath source yields physical clock/charge/flux/bulk/causal readouts. Exact older-source coefficient match stops at disk/on-shell scope; stronger original atoms remain unpaid.",
+    "unpaid_hypothesis": "Clock/charge/operator applicability absent; kinematic Schwarzian reconstruction alone would not supply sourced bulk and boundary condition."
+  },
+  "source": {
+    "path": "lean/SixBirdsBH/Evaporation/JTTransparentBath.lean",
+    "sha256": "90a7e13848219b2868d531ad6863054cb01addcca14dacd8f6c315f3017e9c97"
+  },
+  "source_and_axioms": {
+    "path": "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/SOURCE_AND_AXIOM_CHECK_a3.json",
+    "sha256": "ea2ca198ee6a00afab50c9cccf0d24ed479dfb2842a0268c89229ee8edde1a63"
+  },
+  "source_pins": {
+    "path": "review/execution/P7_JT_TRANSPARENT_BATH_20261110_v01/SOURCE_PINS.json",
+    "sha256": "89ae01e830da54d2a391fdb7f0a31c6b538a41cfc2f1a23d239b833518998d19"
+  },
+  "status": "checked_scoped_model_return_specific_mathematical_review_PASS",
+  "still_unpaid": [
+    "Microscopic regulated product-state join, shock/UV/error/observer preparation.",
+    "Full coupled Delta2 bath, source/ADM interaction-charge renormalization and quantum equivalence.",
+    "Uniform late quantum validity and physical global horizon after unspecified completion.",
+    "Original finite-host/island rows, physical observer/resources and source independence.",
+    "Normalized mixed F22/full topology/continuum/Einstein and C4/real-black-hole identification."
+  ]
+}

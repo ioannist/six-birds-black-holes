@@ -1,0 +1,105 @@
+{
+  "accepted_inputs_carried_sha256": {
+    "bridges/replica/gravitational_return/QUENCHED_MIXED_THERMAL_UV_AND_CUT_COMPARISON_RETURN_v01.json": "72da40e6328ae1863ecedd0c99c5070e50129e4b22d4c2a5e2b7ff7383a582ae",
+    "bridges/replica/gravitational_return/QUENCHED_ORBITAL_JOINT_FLUCTUATION_RETURN_v01.json": "ef5b66452262c7962f014655128067f58b0a6ce5d678a9bd30a61d5a5f6588bf",
+    "review/P6_REPLICA_QUENCHED_MIXED_THERMAL_UV_REVIEW_v01.md": "96e94c2c68dea7ea9a639cab8f4f0455e86226c83b26a8a1cdbe683ba74d0a6d",
+    "review/work/P6_REPLICA/source_selection_quenched_density_cut_comparison_v01.md": "1cb4b1ef684419ffd198792480b77f976a817e96cb94f79da35894348c0d280a",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_ward_covariance_v01.md": "97e935795a9982666064f17c216521146d65eed3fed50f16469bcb155c8530c1"
+  },
+  "accepted_results": {
+    "actual_coupled_Ward": "Native delta_vB=L_v#B with L_v=.5(v partial_x+v partial_y)log K, raw units retained. Analytic Schur convergence pays gradient and clip applicability. Generic scalar Ward applies with this NEW derivation, not frozen-B theorem unmodified.",
+    "actual_source_operator_return": "Zero-free analytic G=sqrt k and H=1/G have absolutely summable separated Chebyshev coefficients. Genuine Schur opnorm bounds and ||Bcov-C||<=delta/a J_G,deriv J_H||C|| prove ALL native mixed disk/heat/HH/Schatten returns.",
+    "actual_two_B_kernel": "For every beta0,epsilon,gamma>0, the full-sequence mixed/pure covariance is alpha_cov(v_gamma). Both sqrt vertices give ONE FULL (v partial_x+v partial_y)K term. The cap remains beta0 and both cyclic gaps remain positive.",
+    "exact_declared_cut_match": "The actual UV kernel equals the independently DEFINED density-cut Kcut EXACTLY by ordinary product differentiation. It strictly exceeds the frozen response at UV via the carried Delta>0 theorem; no finite-q global monotonicity is inferred.",
+    "full_energy_physical_UV": "Hlambda=g_lambda/(c lambda sin(lambda u)) is defined by its sine series, bounded1/(2pi), so endpoint divisions and all energy tails are paid. Original Bcal-scaled covariance has actual iterated UV limit (R-J)/Z-NZprime/Z\u00b2 with canonical Cepsilon^-2.",
+    "new_Gamma_derivative_law": "L_lambda=log|Gamma_q(2+ix)|\u00b2 obeys ||L_lambda_second||infinity<=Cstar=pi\u00b2/3-2 for ALL real x. Hence |partial_uGamma_lambda|<=2Cstar*u*Gamma_lambda on the full energy square; actual local derivative convergence is proved termwise.",
+    "new_uniform_prices": "All-draw ||Bcov||<=Bstar=2b J_G J_H. Each raw coordinate derivative is row+adjoint column of rank<=2, nuclear norm<=d_B=(4b/a)sup|partial1G|sup|H|. Updated cyclic/heat/actualHH bounds include moving matter and give exact association O(1) unnormalized fluctuations."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T06:00:17.804139+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_COVARIANT_ORBITAL_CUT_RETURN_REVIEW_v01.md": "d0812d6f7fd818f0a21b206b3f04f01c5ceb57a021a255eb22832bd0b3014167",
+    "review/execution/P6_COVARIANT_ORBITAL_CUT_RETURN_ACCEPTANCE_INPUT_20261107_v01.json": "c5a2294f3c2cdf4039645f47dee2aba50a46ddad44794c136da2cfa2d964899b",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_controls_v01.json": "ec92a78ed9ac90b396a37cd9c65705aab57915590606bc0e41711ee05d72c23c",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_controls_v01.py": "8793e6d59f61a89be601103a906c6e5b7da4f7c1e6b666f53ba940a4cf18d2f9",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_joint_return_v01.md": "e0ac1e0eaa1b90f27b0a6adbf41a5219e68429b6532c7bac69dbab56da959153",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_mixed_thermal_return_v01.md": "666c8852842044d2ddb6e29f458f14357596367bc35be9bdc37eff151d734a14"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "coordinate_row_column_cases": 5,
+    "covariant_vs_frozen_HH_derivative_cases": 6,
+    "execution": "b6c4d0",
+    "exit_code": 0,
+    "large_jobs": 0,
+    "method": "65-digit finite Mehler/qGamma product numerical controls; analytic norm/derivative/UV proofs separate",
+    "negative_control": "Only half a vertex does not supply full correction",
+    "old_producers_replayed": 0,
+    "qGamma_derivative_cases": 12,
+    "session": 95153,
+    "status": "PASS"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Actual constructive repair of the proved missing-vertex discrepancy at original source/clock/normalization; target gain for this declared cut return, not an original physical atom completion.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_delta_reviews": 1,
+    "path": "review/P6_REPLICA_COVARIANT_ORBITAL_CUT_RETURN_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "d0812d6f7fd818f0a21b206b3f04f01c5ceb57a021a255eb22832bd0b3014167",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Determine the ACTUAL one-primary-on-EACH-boundary covariance of the accepted covariant orbital law and compare the correctly typed JKMS2.33-2.35 channel. Current paired lanes must prove/refute diagonal reference HS decay from native two-B time averaging, a uniform ordered eigen-covariance row bound via scalar Ward, and the resulting one-B covariance, rather than assume boundedness gives the primary channel. Separately test a declared before-input independent diagonal Gaussian matter field with variance native K(h_i,h_i)/D, on a reference with diagonal removed using a paid normalized-HS (NOT opnorm) bridge. It must preserve ALL native mixed leading words and the accepted two-B/pure cut kernel, derive actual one-B kernel and match only the explicitly identified primary IDENTITY closed-geodesic contribution with original Cepsilon/a_lambda/Bcal/clock. These are UNPROVED active constructions. Keep full primary/winding/loop determinant and regulator matching distinct; primary notes a small-b matter divergence, so do not call the identity term the full JT amplitude. Original mixed/mixed/highergenus/bias/UV saddle, physical formation/evaporation/radiation/observer, finite/island rows, source independence and external C2/C4 remain. No stopped MS heads, scalar polish, norm-only assets or duplicate reviews. No paper writing.",
+  "not_proved": [
+    "Full same-placement JT identification of density-cut rule",
+    "Other annular matter channels, including one-O on each boundary",
+    "Full winding/loop determinant/regulator, replica saddle and continuation",
+    "Mixed/mixed CLT, higher-genus and native deterministic mean-bias rates",
+    "Simultaneous D/lambda limit",
+    "Original compact mixed-MS selection or literal annealed source annulus",
+    "Physical formation/evaporation/clock/radiation/observer/operational recognition",
+    "Matched finite/island rows",
+    "Source independence/exposure",
+    "External C2/C4",
+    "Full original goal"
+  ],
+  "novelty": "Unverified against literature; analytic Schur calculus, Ward identities and qGamma products are tools, not claimed discoveries.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; covariant mixed/pure UV and conditional cut-law return only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "physical_prescription_status": "K_cut is a separately defined density-cut rule, physically conditional on the proposed face assignment; full same-placement JT, winding/loops and other sectors remain unproved.",
+  "schema": "accepted-covariant-orbital-density-cut-return-v1",
+  "scope": "NEW before-input energy-covariant positive joint source preserving ALL native mixed leading readouts; paid Schur opnorm/row-column coordinate/HH/coupled Ward return; actual two-B/pure thermal kernel and full physical UV equals DECLARED CONDITIONAL density-cut kernel. No full JT/allannular or genus claim.",
+  "source": {
+    "dimension": "SAME physical D_N=2^(N/2)",
+    "finite_ensemble": "Explicit NEW positive matrix-pair completion; not literal annealed fermion disorder or compact mixed-MS equilibrium.",
+    "law": "Before-input independent scalar q-loggas spectrum; fixed original good Clifford reference S,C; A=diagclip(t), Bcov_ij=sqrt[K(h_i,h_j)/K(s_i,s_j)]Cij; optional common Haar gauge.",
+    "parameters": "SAME q,q\u00b2,q\u2074,clock E=c(1-A/a),a_lambda,Bcal,canonical fixed Cepsilon. No readout-dependent source, discarded draws, B postclip or fitted size."
+  },
+  "status": "accepted_component"
+}

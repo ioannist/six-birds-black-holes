@@ -1,0 +1,227 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/ANNULAR_CYCLIC_AND_WIDTH_SUM_RETURN_v01.json": "d19ac8ae154077f33fdbe1106ef2f42e3090630e1372ce2bd6038aa9f6225a03",
+    "bridges/replica/gravitational_return/MICRO_SOURCE_AND_EIGHT_POINT_RETURN_v01.json": "081a9b80509f74ab491446da1f437f2d05816ccc86b1bfd1ed0c993b07be8672",
+    "bridges/replica/gravitational_return/NATIVE_FREDHOLM_ANALYTIC_TRACE_RETURN_v01.json": "93e4f046ba0ebb3dc17a9b7560bdb34fa933a2c841deab1097c82c9644a86f70",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+    "bridges/replica/gravitational_return/SECOND_NATIVE_RESPONSE_AND_DIAGONAL_CLOSURE_RETURN_v01.json": "1c438008f430d1a078bab8837ab34c92865343a948bf4dcfa3fb8c898b7f84fe",
+    "bridges/replica/gravitational_return/TWO_LOOP_AND_ANALYTIC_POTENTIAL_RETURN_v01.json": "3aa634473357d176050e2e6c8d29d38cf444eca0b93816417920bb8fda09feec"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T11:37:56.871072+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_BGRaded_SOURCE_AND_CLOSING_REVIEW_v01.md": "00ba0aec2ad146ac625cbf004d1d719f12f64415aa6c8fde8ffa2412087ee135",
+    "review/P6_REPLICA_GRADE3_AND_FOLDED_INVERSE_REVIEW_v01.md": "33d2613b959323738af5dc845e73226830bfb310a1b70378301f05b1de494950",
+    "review/work/P6_REPLICA/BGradedSourceIncidenceControls.json": "b5c4b230546612a694956f0a25102c81b2d419dd896b8269dfd0cf2ca75cef77",
+    "review/work/P6_REPLICA/CanonicalJTBGradedShearResummation.md": "f52f2a5825aa5225fe388d99aea5172e120172b3e2770f10e81ad3826dfae737",
+    "review/work/P6_REPLICA/CanonicalJTCentralFoldInverseBound.md": "418520970a67e2f793ed30adb3a4ba93bd41d4440d4526f8a45b3bcd6ecb014d",
+    "review/work/P6_REPLICA/CanonicalJTThreeBConjugateResummation.md": "541c013ff51a4e47f1893985dacf92ec886616b90610725c16c6f22f464d8155",
+    "review/work/P6_REPLICA/NativeGrade3ShearControls.json": "670abcc79b3066106f94861997fcd36ba49435767c8ba0b7dee4c47615436531",
+    "review/work/P6_REPLICA/check_bgraded_source_incidence.py": "2bbf68abf1d53b373b767a08b3aae1de89dfea5b385ddce281bda6a94b997334",
+    "review/work/P6_REPLICA/check_native_grade3_shear.py": "89f10bf520282b82519608b9e0db4190ca166a9185878596c64c70eecb4f7c13"
+  },
+  "conditional_pressure_alternative": {
+    "result": "Positive finite-D conditional integration plus potential analyticity gives only O(D^-2) zero-free disk and O(D\u00b2) normalized curvature upper bill. It does not pay uniform conditional fluctuations; no extra note or acceptance credit.",
+    "status": "bounded_attempt_no_sign_gain"
+  },
+  "construction_repairs": {
+    "accepted_parent_artifacts_changed": 0,
+    "count": 2,
+    "frozen_helper_failures": 0,
+    "items": [
+      "Specified/corrected actual output-prefix permutation-strip order; wrong input prefix has same generic norm but fails source tests.",
+      "Replaced insufficient pointwise closing prices with typed cap/grade maps and genuine Fourier-Schur multiplier norms; resolved full-transpose trace convention."
+    ],
+    "review_reuse": "Unchanged fusion/realignment/tail arguments carried during the same bounded pass; only source-order and closing-map deltas inspected.",
+    "source_accepted_sha256": "f52f2a5825aa5225fe388d99aea5172e120172b3e2770f10e81ad3826dfae737",
+    "source_before_repair_sha256": "25f06839404d067ecd86060d7b6f0aacfd8a5ec06885d82a85473b84773d7262"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "exploratory_overlap": "New unaccepted pilot cases were consolidated into frozen helpers once for acceptance, with additional resolutions/parameter and cap controls. No accepted scientific entrypoint was replayed.",
+  "exploratory_provenance": [
+    {
+      "initial_chunk": "108b32",
+      "scope": "Four new all-epsilon native grade3 grids before frozen helper.",
+      "terminal_chunk": "7fb448",
+      "terminal_exit_code": 0
+    },
+    {
+      "initial_chunk": "f294d2",
+      "scope": "Independent physical MS B3 probe q.3.",
+      "terminal_chunk": "6b7fe2",
+      "terminal_exit_code": 0
+    },
+    {
+      "initial_chunk": "654ad8",
+      "scope": "Independent physical MS B3 probe q.6.",
+      "terminal_chunk": "b7a297",
+      "terminal_exit_code": 0
+    },
+    {
+      "initial_chunk": "eacf32",
+      "scope": "22 exact symbolic scalar-dual incidence probes.",
+      "terminal_exit_code": 0
+    },
+    {
+      "initial_chunk": "9e26ef",
+      "scope": "New q.3 native eta5 permutation alternatives against exact references; identifies the wrong prefix.",
+      "terminal_chunk": "4c6a80",
+      "terminal_exit_code": 0
+    }
+  ],
+  "external_observation": {
+    "fresh_observations": 0,
+    "mode": "carry_accepted_evidence_unchanged",
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5440_NATIVE_RESPONSE.json",
+    "sha256": "5aa3af0c9edd4cea18bbbfc459f2fc0c5a49aa043c427e013e82b909b3dcad37",
+    "sibling_mutations": 0
+  },
+  "final_binding_check": {
+    "accepted_parent_review_replays": 0,
+    "accepted_parent_scientific_replays": 0,
+    "actual_fixed_q_source_closing_tail": "proved",
+    "all_grade_numerical_sign_certificate": "not_supplied",
+    "checked_utc": "2026-11-06T11:38:57.351238+00:00",
+    "full_goal_complete": false,
+    "full_physical_curvature_and_Gibbs_selection": "unproved",
+    "immutable_pins_checked": 17,
+    "localized_substantive_source_repairs": 2,
+    "new_distinct_bounded_acceptances": 2,
+    "new_focused_helper_invocations": 2,
+    "new_focused_helper_terminal_exit_codes": [
+      0,
+      0
+    ],
+    "new_lean_theorem_credit": 0,
+    "new_original_row_credit": 0,
+    "original_continuum_atom": "unproved",
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "report_source_pins_checked": 4,
+    "status": "PASS",
+    "unchanged_reviews_carried": true
+  },
+  "focused_checks": {
+    "grade3": {
+      "counts": {
+        "cross_cap_and_negative_partial_controls": 2,
+        "direct_MS_physical_Gram_blocks": 11,
+        "independent_grade3_comparisons": 8,
+        "native_all_order_grade3_grids": 6,
+        "resolution_diagnostics": 2,
+        "uniform_diagonal_tail_selectors": 4
+      },
+      "initial_chunk": "b965a5",
+      "invocations": 1,
+      "limits": "Floating finite MS packets/native grids; conservative grade3 diagonal selectors not executed to their full selected length. No all-grade sign or quadrature certificate.",
+      "maximum_independent_discrepancy": 2.1454691911948487e-09,
+      "report": "review/work/P6_REPLICA/NativeGrade3ShearControls.json",
+      "script": "review/work/P6_REPLICA/check_native_grade3_shear.py",
+      "status": "PASS",
+      "terminal_chunk": "c34861",
+      "terminal_exit_code": 0
+    },
+    "source_incidence": {
+      "correct_bank_maximum_discrepancy": 4.714117984860877e-12,
+      "counts": {
+        "correct_bank_native_comparisons": 88,
+        "exact_central_cap_cancellation": 1,
+        "exact_symbolic_grade5_scalar_duals": 22,
+        "native_source_parameter_grids": 2,
+        "wrong_bank_native_controls": 2
+      },
+      "initial_chunk": "ba3a51",
+      "invocations": 1,
+      "limits": "Exact raw-word symbolic references; floating native six-variable tests support correct incidence. They are not a full B5 response or all-grade numerical certificate.",
+      "report": "review/work/P6_REPLICA/BGradedSourceIncidenceControls.json",
+      "script": "review/work/P6_REPLICA/check_bgraded_source_incidence.py",
+      "status": "PASS",
+      "terminal_chunk": "da8b3e",
+      "terminal_exit_code": 0,
+      "wrong_bank_discrepancies": [
+        5.904900000005859e-06,
+        0.006046617601907344
+      ]
+    }
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "previous_goal_turn": "Complete second crossing coefficient accepted; full-source L2 closing refuted, leaving actual A-resummed diagonal/source tail unpaid.",
+    "previous_goal_turn_classification": "progress",
+    "remaining_target": "No full numerical S sign or native positive Gibbs equilibrium. No original row/continuum atom or UV/genus completion follows.",
+    "this_goal_turn": "Constructed actual odd-B-grade source kernels and proved their complete fixed-q cyclic-closing tail at epsilon=q4 using realigned source nuclearity and the actual folded inverse. This pays the prior closing/regularity subobligation rather than adding another fixed Taylor order.",
+    "this_goal_turn_classification": "target_gain_on_actual_source_closing_subobligation"
+  },
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_BGRaded_SOURCE_AND_CLOSING_REVIEW_v01.md": "Approx independently accepts capture actual all-grade source/realignment/closing/tail and root new incidence controls. Own inverse/S2 excluded; inverse consumed only through distinct accepted review. Only two substantive repair deltas rechecked.",
+    "review/P6_REPLICA_GRADE3_AND_FOLDED_INVERSE_REVIEW_v01.md": "Candidate independently accepts root grade3 proof/helper/report and approx inversefold proof. General source/core/closing excluded; accepted parents carried."
+  },
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Use the now-proved ACTUAL all-grade source and central-closing tail to evaluate complete S(q,q4), with instantiated norm constants and rigorous enough finite-grade/energy errors to decide its sign, or obtain a materially sharper same-source coercivity/variational estimate. A grade1+3 value or positive local/cap term is not the full physical answer. Do not reprove source grading, folded inverse, kernel realignment, closing regularity, fixed crossing coefficients or generic tail selectors. If numerical bills are too large, improve that specific bill/source argument rather than substitute an uncharged truncation. Positive Gibbs selection, original D/S0/genus and normalized UV/gravity return, physical source/evaporation/clock/radiation/observer and finite/island-row matching, independence/exposure, and external C2/C4 remain explicit.",
+  "not_proved": [
+    "Complete physical S(q,q4) value/sign, stability/instability, or a same-source exclusion/selection conclusion.",
+    "Numerically instantiated economical all-grade A,D bills, enough evaluated actual grades with certified continuum errors, or a full numerical sign certificate. The theorem defines constructible finite constants; current controls do not instantiate all of them.",
+    "A UV-uniform estimate as q->1; energy quadrature grids are not certified continuum enclosures.",
+    "Positive large-D Gibbs-source selection, dimension-uniform optimized conditional pressure/score-variance control, or full coupled-flow/product-trace applicability.",
+    "Original D/S0/genus, normalized continuum mixed gravitational boundaries and UV/saddle return; actual physical source/clock/radiation/observer/island/independence recognition.",
+    "External C2/C4 delivery and matching black-hole applicability."
+  ],
+  "novelty": {
+    "derived_here": "Actual B-graded native source application, source incidence binding, folded inverse/closing return and physical-coupling tail are proved in the pinned notes.",
+    "known_inputs": "MS mixed conjugates/entire convergence, q-CG fusion and native AW regularity are established imported inputs.",
+    "literature_originality": "unverified; no literature-first claim",
+    "primary_usage": "Cached MS Remark5.4 and Proposition5.1; cached JKMS A62/A63,G41,G55; accepted normalized all-degree source/fusion construction. No new fetch."
+  },
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": [
+    "Exact three-B sector xi_B^[3]=W3[-epsilon P3^-1 g] and its FULL crossing-resummed source response -epsilon L(P3^-1 g)+epsilon2 M(P3^-1 g), retaining the crossed lower-grade cap.",
+    "Actual grade3 uniform-diagonal Neumann remainder from one complete R2^2 R1 smoothing word, followed by Hilbert contractions. This does not extend arbitrary source L2 closing.",
+    "Actual all-grade scalar dual uses OUTPUT-PREFIX P_m Delta_(m+1), equivalently INPUT-SUFFIX by Garside, with original cyclic leg and scalar-vacuum normalization; source conjugate uses actual P_(2m+1)^-1.",
+    "Actual all-endpoint source-core nuclearity from uniform degree/growing-dimension AW L2-neighbor bounds, endpoint-independent fusion matrices, HS times HS, and S1-valued Fourier expansion in both former outer coordinates. Fixed-fiber trace is not substituted.",
+    "Actual central-fold inverse map has cb-S1 bound B(q,rho) C(rho)^N: only TWO crossing generators, interval factorization, long trace-ideal Neumann series, and short resolvent first/last full-support smoothing.",
+    "Central derivative/cap maps are explicitly typed via slot lists, probability insertions/integrations, highest-B-grade bank maps, MS-height wire order and actual Fourier-Schur multipliers. The full transpose is only an operator-norm isometry; no partial-transpose CB claim.",
+    "For N=2m+1 actual shear contribution is bounded by A(q,rho,F)(m+1)^8 m! D(q,rho)^m rho^[m(m+1)/2]. The stated ratio selector yields full remaining-grade tail <=2 A a_(M+1), including physical rho=q4.",
+    "Equality is with the actual MS ordinary directional derivative, using absolute coefficient convergence BEFORE regrouping. The previous unbounded-L2 theorem remains valid."
+  ],
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "c909bb"
+  },
+  "schema": "bh-b-graded-source-and-physical-closing-return-v1",
+  "scope": "Actual all-B-grade native conjugate kernels after summing A packets, genuine central-fold nuclear/inverse/closing bounds and summable fixed-q physical-epsilon tail. Complete physical curvature value/sign and Gibbs selection remain unproved.",
+  "status": "component_accepted"
+}

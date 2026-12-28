@@ -1,0 +1,31 @@
+{
+  "schema": "bh-greybody-construction-contract-v1",
+  "milestone": "P8.GREYBODY",
+  "status": "frozen_construction_target_not_acceptance",
+  "original_acceptance": "Declared physical matrices and action compatibility or exact unresolved return; no spectrum claim from monoid classification.",
+  "physical_domain": "Stationary four-dimensional Schwarzschild exterior, M>0, fixed positive scalar frequency nu>0, minimally coupled massless scalar. Use F=1-2M/r and the actual separated potential V_l=F*(l*(l+1)/r^2+2M/r^3). No evaporation, rotating or backreacting source is inferred.",
+  "source_target": "Construct or cite with proved applicability the flux-normalized radial Jost scattering amplitudes for this actual potential. Positive-frequency existence, real-potential Wronskian, 0<|t_l|^2<=1 and actual geometry/potential matching precede physical matrix recognition. Merely declaring amplitudes with flux properties does not establish this input.",
+  "physical_matrix_target": "Actual finite partial-wave preparations/detectors with their corresponding moving supertranslated output basis. The angle kernel is the finite physical Gram sum of actual scalar transmission weights and actual spherical modes. This is not an invariant fixed harmonic truncation under a nonconstant supertranslation. Any fixed-detector or infinite-partial-wave extension must pay its genuine L2 tail/integration estimate.",
+  "action_convention": "Match primary2011.04688v1: wave exp(i*nu*u), passive pullback by the inverse of the accepted BMS nullShift(f) gives phase exp(-i*nu*f(angle)). Outgoing correlation transforms by U_f*Gamma*U_f^*. Scattering between independently changed incoming/outgoing frames transforms two-sidedly. Fixed-background commutation is not assumed.",
+  "finite_memory_return_target": "Use the SAME BMS edge samples/window. Actual U(1) characters of ZMod(q), with integer wavenumber nearest below nu*q/(2*pi*N), have physical frequencies nu_j=2*pi*k_j*N/q tending to nu. Their exact group action and centered-decoder phase identity return the physical continuum phase; no global nontrivial additive map from the finite group to real translations is asserted.",
+  "controls": [
+    "Current particle-count diagonals can agree while off-diagonal correlations differ.",
+    "The full partial-wave transmission operator generally does not commute with a nonconstant phase. Its commutator with multiplication by cos(theta) sends Y00 to (t1-t0)*Y10/sqrt(3), when these actual amplitudes differ.",
+    "A fixed finite harmonic subspace need not be invariant; moving preparations or explicit tails are required.",
+    "Changing the radial potential can change greybody transmission while leaving the BMS action unchanged.",
+    "Finite illustrative amplitudes or exact post-scattering phase fixtures are not numerical determinations of Schwarzschild amplitudes."
+  ],
+  "primary_source": "docs/sources/P8_GREYBODY/2011.04688v1.pdf",
+  "primary_equations": "2.30,2.34,3.18,4.3-4.8,4.10,4.14,4.16,A.24-A.31",
+  "retained_original_obligations": [
+    "P9.TRANSLATION/P9.RESIDUE actual physical observer/resources/J_D and global/evaporating recognition.",
+    "P9.SMOOTHNESS actual infalling correlations and compatible instruments.",
+    "External C2 causal matching and C4 absolute normalization remain their own waiting milestones."
+  ],
+  "forbidden_shortcuts": [
+    "No spectrum or radial-scattering coefficient from abstract memory-monoid classification.",
+    "No arbitrary matrix renamed a physical greybody operator.",
+    "No claim of invariant finite spherical harmonics or continuum quadrature from the BMS finite net alone.",
+    "No use of an unresolved physical amplitude as if it had been constructed or kernel formalized."
+  ]
+}

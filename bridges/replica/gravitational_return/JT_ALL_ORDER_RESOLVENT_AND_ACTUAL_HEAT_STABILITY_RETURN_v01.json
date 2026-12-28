@@ -1,0 +1,96 @@
+{
+  "accepted_reviews_repeated": 0,
+  "actual_diagonal_proof": {
+    "path": "review/work/P7_EVAPORATION/JTRenormalizedHeatSelfEnergy_20261110_v01.md",
+    "sha256": "663d8e96c100822f76975d05041b3af0750cb703c8b480a439d7dacbe5f34a2c"
+  },
+  "after": "The actual source-number-lowering operator is full-resolvent bounded, with exact G_a=F_a G F_a and fractional smoothing; an exact factorization resums all source interaction orders. Actual diagonal renormalization gives positive logarithmic energy plus bounded strong remainder. A frequency-block Carleman bound proves uniform exchange norms and strong convergence on every Ns sector, hence the COMPLETE selfenergy strong-resolvent limit. A positive-midpoint/Brownian comparison gives an integrable nonpositive heat-exchange defect; for N=1 this proves uniform semiboundedness of the COMPLETE scalar-renormalized coupled Hamiltonians at all couplings and source occupations. Resummed-domain convergence and actual protocol/joint/gravitational returns remain open.",
+  "before": "Only the original second receiving coefficient heat limit was paid; full coupled heat control lacked an earned all-order source-specific route.",
+  "control_source": {
+    "path": "review/work/P7_EVAPORATION/jt_fermionic_resolvent_stability_controls_v01.py",
+    "sha256": "19d76c2cf00093b1d5e087e6fb6b06f4155592d937a7e23dd9cc12f84f5fdd70"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_fermionic_resolvent_stability_controls_v01.json",
+    "sha256": "23c73c0a5969e50a80078f14c218c671f8740f01777edb07447f3f3b3bf404a8"
+  },
+  "covariant_dressing_proof": {
+    "path": "review/work/P7_EVAPORATION/JTCovariantContactDomain_20261110_v01.md",
+    "sha256": "c01f12184fa4023fa28d996de0dcd2aaf23ebcd9d5baf4c58e01c022a1d38394"
+  },
+  "critical_scope_limits": {
+    "evidence": "Root14exact5discriminators6bound-sanity; diagonal10checks/35scalarrows; domain11checks; determinant4modecases. No full quantum-JT F22 number or new Lean proof.",
+    "main_gap": "Actual selfenergy form return through changing resummed domains and complete C2 source propagator convergence remain unproved.",
+    "one_flavor": "Uniform complete-Hamiltonian stability proved N=1 only; full-N flavor exchange lower bound retained.",
+    "physical": "Joint source/heat/semiclassical, original nested receiver/work/phase/both-port, gravitational saddle/topology and other physical bridges remain unpaid.",
+    "source_number": "Ns grading is not controlled by physical energy at the soft edge; sectorwise operator convergence cannot silently replace the resummed-form return."
+  },
+  "determinant_heat_obstruction": {
+    "path": "review/work/P7_EVAPORATION/JTConnectedContourFullReturn_20261110_v01.md",
+    "sha256": "94a3dd0e67a88a68cce639fe09894490052deb49d8c1404b0a3ca193dd8fae5f"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "direct_full_source_gain_exact_all_order_factorization",
+    "direct_actual_complete_selfenergy_operator_limit",
+    "direct_one_flavor_whole_Hamiltonian_uniform_stability",
+    "strategy_changing_failure_of_fixed_covariance_heat_Wickization",
+    "enabling_full_Fock_dressing_kinetic_and_actual_heat_compatibility"
+  ],
+  "independent_reviews_started": 0,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Prove the ACTUAL renormalized selfenergy FORM return through the source-number-mixing resummed coordinates M_a=I\u2212lambda G_a, B_a=M_a^-1. The complete T_a^ren now converges strong resolvent sectorwise/direct-sum, actual exchange has ||X_a||_(Ns=n)<=n N rdelta\u00b2 uniformly a, and the whole N=1 Hamiltonians have a uniform lower bound. These do not imply convergence of B_a* T_a^ren B_a on the K=H0+mu form carrier. Construct a Mosco/common-domain recovery or another exact resolvent argument using the proved fractional smoothing of G, source-number grading and positive-log-plus-exchange structure; do not add more fixed coefficients/determinant examples. Close the ready N=1 finite-protocol limit without first imposing full-N universality, while retaining that required extension. After static coupled convergence, prove actual C2 protocol convergence with its changing domains and nonunitary B_a*B_a metric. Then return original E subset L nested F22/source/both ports/work/phase in a justified joint heat/source/semiclassical regime, and the original gravitational saddle/continuation/uniform remainder. Preserve original topology/finite-island/source-independence/observer/Einstein/C4 duties; no new emitter, source cutoff, scalar-fit prescription, phase-fixed all-state gate or paper writing.",
+  "novelty": "No priority claim for CAR, Schur, Carleman, closed-form or determinant laws; source-specific constructions derived in the owned proofs.",
+  "old_scientific_producers_replayed": 0,
+  "parents": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_FLAT_CONTACT_AND_NESTED_UV_RETURN_v01.json",
+      "sha256": "3d02337d7497fecf35108c8dbdbaaba136cb51b8582bacc1d84fea5035db2326"
+    },
+    {
+      "path": "review/execution/P6_JT_FLAT_CONTACT_NESTED_UV_20261110_v01/INTEGRATION_CHECK.json",
+      "sha256": "17adb0703dfe82b401b65b2b6858661c0716abe8354fd1be93e2e7c96b9c9141"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/JTFlatContactAndNestedUVReturn_20261110_v01.md",
+      "sha256": "26bfaa83ea2342416c2f41ee814a5ce2630c217eebe02ba137c54985332fa40e"
+    }
+  ],
+  "proved_returns": {
+    "N1_whole_stability": "Positive midpoint P_s compares actual normal exchange N_s with error<=28exp(36s/C)/(pi sqrt(Cs)); anomalous bath terms are O(t) by b*\u00b2=0 and bounded bath commutator. Together with actual diagonal positivity this proves H0+lambda V_a+lambda\u00b2c_a>=\u2212mu\u2212lambda\u00b2B_* uniformly0<a<=a0, all real lambda and all source/bath occupations.",
+    "actual_diagonal": "c_a=Nrdelta\u00b2 f_(2a)(mu)/(2pi); c_a\u2212D_a strong-resolvent tends Nrdelta\u00b2 log(1+H0/mu)/(2pi) plus bounded strong-limit remainder; full logarithmic-energy form bound.",
+    "actual_exchange": "||X_a||_(Ns=n)<=n N rdelta\u00b2 uniformly a. Each fixed-frequency heat block is positive and bounded by1/(k+l), but full heat Hankel need not be positive. Weighted Carleman domination yields strong exchange convergence on each n-sector.",
+    "actual_graph": "||(L+mu)(H0+mu)^-1||<=sqrt(1+1/(8Cmu)); bounded positive potential truncations establish the actual operator domain.",
+    "all_order_factorization": "H_a+lambda\u00b2c_a+mu=M_a*(H0+mu)M_a+lambda\u00b2(c_a\u2212A_a R_mu A_a*). Exact complete resolvent retains B_a*B_a metric; no Dyson truncation.",
+    "complete_selfenergy_limit": "Actual c_a\u2212A_a R_mu A_a* strong-resolvent converges on every source-number sector, then on full Fock by direct sum. Does not infer conjugated form convergence through B_a.",
+    "determinant_route_stopped": "Actual heat words are Gaussian-times-linear with event-dependent delay; a single fixed covariance cannot reproduce all minors, already in the constant-clock calibration. This does not disprove the original receiver limit.",
+    "dressing_asset": "Nuclear UV pair primitive gives bounded full-Fock dressing, bounded first two dilation commutators, transported kinetic connection and actual full-H heat commutator O(sqrt(a)). Borderline vertex return not assumed.",
+    "full_Fock_G": "||G_mu||<=N rdelta sqrt(1+1/(8Cmu))/sqrt(mu); G_a=F_a G_mu F_a strongly-star converges, with uniform inverse coordinates at physical lambda for large mu. (H0+mu)^s G bounded for s<1/2."
+  },
+  "recorded_utc": "2026-11-10T20:57:44.851219+00:00",
+  "review": "Distinct root/owned-lane adversarial self-passes; one specific source-author equation check of new midpoint constants, no repeated milestone review. Accepted reviews/builds/models carried.",
+  "root_proof": {
+    "path": "review/work/P7_EVAPORATION/JTFermionicResolventAndUniformHeatStability_20261110_v01.md",
+    "sha256": "8b697e9e068ff2b0f1e361cc3fa57aa497cd176bffe6f582ffba0283a5a3e781"
+  },
+  "schema": "jt-all-order-resolvent-actual-heat-stability-return-v1",
+  "scope": "Same canonical JT/free-Dirac/filled-bath source with BOTH actual Hsource heat factors. Graph/G/factorization and complete selfenergy limit for finite N; whole uniform lower bound proved for N=1. Fixed C,delta>0,0<a<=a0,mu>36/C. No original scope/status narrowing.",
+  "six_birds_certificate": {
+    "applicability": "Pure source number (not electric charge) is preserved by Hsource. F_a commutes H0, so actual G_a heat identity is exact. All particle/hole and bath operators retained; no unheated positive-Hankel assertion substituted for actual heat.",
+    "independent_laws": "Positive Schrodinger graph inequality, free-CAR annihilator Laplace bound, exact completed-square/resolvent algebra, actual FK/Brownian Schur, weighted Carleman Schur and direct-sum strong resolvent convergence.",
+    "moves_before_construction": "P1 source-number-lowering resolvent coordinates and actual sharp/flat graph; P3 source heat versus bath time and correct nonunitary metric; P4 positive midpoint comparator and sectorwise Carleman domination; P5 full selfenergy before receiving descent; P6 uniform whole-source lower bound.",
+    "original_endpoint": "Complete same-source normalized mixed quantum receiver with required joint source/UV/semiclassical and gravitational saddle return.",
+    "remaining_return": "Prove the ACTUAL renormalized selfenergy FORM return through the source-number-mixing resummed coordinates M_a=I\u2212lambda G_a, B_a=M_a^-1. The complete T_a^ren now converges strong resolvent sectorwise/direct-sum, actual exchange has ||X_a||_(Ns=n)<=n N rdelta\u00b2 uniformly a, and the whole N=1 Hamiltonians have a uniform lower bound. These do not imply convergence of B_a* T_a^ren B_a on the K=H0+mu form carrier. Construct a Mosco/common-domain recovery or another exact resolvent argument using the proved fractional smoothing of G, source-number grading and positive-log-plus-exchange structure; do not add more fixed coefficients/determinant examples. Close the ready N=1 finite-protocol limit without first imposing full-N universality, while retaining that required extension. After static coupled convergence, prove actual C2 protocol convergence with its changing domains and nonunitary B_a*B_a metric. Then return original E subset L nested F22/source/both ports/work/phase in a justified joint heat/source/semiclassical regime, and the original gravitational saddle/continuation/uniform remainder. Preserve original topology/finite-island/source-independence/observer/Einstein/C4 duties; no new emitter, source cutoff, scalar-fit prescription, phase-fixed all-state gate or paper writing.",
+    "return": "Full source factorization, complete selfenergy operator limit, uniform whole N=1 Hamiltonian stability. These close named all-order inputs while leaving their resummed-domain/propagator return explicit.",
+    "unpaid_input_before": "All-order actual-source construction, instead of a fixed receiving coefficient or a Gaussian replacement."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_RESOLVENT_HEAT_STABILITY_20261110_v01/SOURCE_PINS.json",
+    "sha256": "27c0a7260d38cd1fd433479b044664d5a95b7dee93595fda14bee9466fbf1bb4"
+  },
+  "status": "proved_full_factorization_complete_selfenergy_limit_and_one_flavor_uniform_Hamiltonian_stability;coupled_limit_unproved"
+}

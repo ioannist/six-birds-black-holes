@@ -1,0 +1,125 @@
+{
+  "accepted_parent": {
+    "path": "bridges/replica/gravitational_return/ACTUAL_FERMION_THERMAL_JOINING_RETURN_v01.json",
+    "sha256": "83b0fbec18d94420a4d740a112e79f74a027f65f6314384d9dae69d0f5b77934",
+    "status": "Carried unchanged, including actual source and smooth marked/CLT interfaces"
+  },
+  "accepted_results": {
+    "clip_bypass_law": "One interior Gevrey3/2 probe has a proved positive marked response and is EXACTLY preserved by the original clip. Exponential reconstruction charges O(M_A) signed TV and exp(O(KlogK)) coefficients; Baire supplies fixed-beta quantifiers.",
+    "full_native_disk_realization": "Literal product source of original Gaussian fermion pair, independent scalar q-loggas spectrum at size D_N and common Haar gauge; sorted spectral proximity proves operator-norm return, preserving ALL native mixed words and fixed positive HH/clock readouts. Pure A marginal is EXACT clipped loggas.",
+    "hybrid_mixed_obstruction": "For the SAME aligned hybrid, the actual HH-normalized two-B readout with beta1,beta2>0 satisfies liminf M_B VarF_N>=2exp[-4(beta1+beta2)c]>0, hence D_N^2 VarF_N diverges. Its pure-H success does not complete conventional mixed joining.",
+    "limited_interface_non_descent": "The shared leading mixed source/positive-HH/fixed-clock interface admits different pure thermal cylinder laws. This is independence from that leading interface only, not the full original closure-source independence theorem.",
+    "original_FIXED_beta_content": "There is a dense residual set of FIXED beta>0 with limsup_N N^-1 log Var_S Z_N(beta)=log2. No prescribed-beta, every-beta or almost-every-beta assertion.",
+    "original_sphere_clipped_family": "For every fixed compact positive beta interval I with nonempty interior, sup_I Var_S Z_N>=c_I D_N^2/M_A^2*exp[-C_I(log(M_A+e))^(3/2)loglog(M_A+e^2)]=2^N exp[-o(N)]. Original source, clip, clock and dimension retained.",
+    "scalar_JT_cylinder": "At fixed q and matrix limit first, C_c(beta,gamma)=exp[-c(beta+gamma)]sum n I_n(cbeta)I_n(cgamma), with exact closed Bessel sum. Subsequent lambda->0 gives SAME SSS double trumpet sqrt(beta*gamma)/[2pi(beta+gamma)]. Relative error<=16Phi*lambda^2/beta_min+64Phi^2*lambda^4/beta_min^2, with stated x,y>=1 condition.",
+    "scalar_actual_CLT_and_positive_clip": "Primary BG one-cut beta_Dyson2 hypotheses populated on the actual model, covariance sum k*hatf_k*hatg_k with zero order-one mean. Explicit C-infinity confining extension meets BEY rigidity hypotheses, earning L2 unnormalized trace clip-error O(n^-1/2).",
+    "scalar_global_selection": "Explicit scalar JKMS8.33 entire V_q on hard slack before the first exterior density zero; strict Euler-Lagrange inequality and strict log-energy quadratic form yield UNIQUE GLOBAL q-Hermite equilibrium and actual compact-loggas empirical selection. No convexity premise."
+  },
+  "artifact_sha256": {
+    "review/P6_REPLICA_SOURCE_COMPLETION_SCALAR_JT_REVIEW_v01.md": "f2b5c4eb34c3e254caf7ecbd194c480a11695ea50ca13a4cc77e6acc02c08fa2",
+    "review/execution/P6_SOURCE_COMPLETION_SCALAR_JT_ACCEPTANCE_INPUT_20261107_v01.json": "1e8f06411b42fd2bc68c0d564521632043e2f8b8c250593be6f01d55b17ef73c",
+    "review/work/P6_REPLICA/source_selection_dssyk_marked_edge_thermal_family_obstruction_v01.md": "d8a020e791f1e20421658e48aefcf382432a6cf9d309ee2f1778e7dc68631293",
+    "review/work/P6_REPLICA/source_selection_q_loggas_JT_cylinder_return_v01.md": "35ff4b960ce4d82df3591e1a20cc8419a7d686e2d2e4b96c6e4d98d665679ae7",
+    "review/work/P6_REPLICA/source_selection_q_loggas_alignment_controls_v01.json": "ddf5b43c1368249e63ed3dccbe7060c2f970e47bc3326d7e1e4fc8b0fa5bfca1",
+    "review/work/P6_REPLICA/source_selection_q_loggas_alignment_controls_v01.py": "3dbbde68ef9d4b7b1118926f61545cadc18d18500dda09803c8650cab6bb2879",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bey13065728_primary.txt": "ad086023f32c93580ec6ec2c8c0083dd8b0785dc00c9be4567c5b9aa45002741",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bg11071167_primary.txt": "02d76e99a4a2e6726a18c1b92992f4a49557b2dfbd54c53a3509a88d9be19397",
+    "review/work/P6_REPLICA/source_selection_q_loggas_mixed_alignment_v02.md": "1d8056e804390509be3402986f080f11e82ecaca138fa3fa48546c982ff02d88",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "alignment_execution": "9f20b7:exit0/PASS,actual N6 p2/p4 Clifford-subalgebra orientation and sorted matching/telescope controls; negative A-only rotation retained.",
+    "control_scope": "Exact normalization/orientation checks, not sampled source selection, large matrices or a numerical gravitational proof.",
+    "pin_syntax_execution": "d68d9f:PASS eight new inputs,one script AST,one JSON,primary hashes and accepted parent unchanged."
+  },
+  "foundation": "Reviewed mathematical constructions and verified PRIMARY BG/BEY theorem applications plus exact Clifford alignment controls. Not new Lean mechanization.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Target gain on original source-family exclusion and positive pure-H gravitational thermal return; strategy-changing evidence that the current hybrid cannot land the full mixed target. Original full scope remains incomplete.",
+  "independent_review": {
+    "accepted_parent_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_SOURCE_COMPLETION_SCALAR_JT_REVIEW_v01.md",
+    "producers_or_controls_replayed": 0,
+    "reasoning": "high",
+    "reviewer_authored_new_proofs": false,
+    "sha256": "f2b5c4eb34c3e254caf7ecbd194c480a11695ea50ca13a4cc77e6acc02c08fa2",
+    "substantive_repairs_required": 0,
+    "verdict": "ACCEPT"
+  },
+  "model_boundary": {
+    "dimension": "Scalar matrix size is freely defined in its theorem; the alignment construction explicitly CHOOSES size D_N=2^(N/2) on the actual fermion carrier. This is a model construction, not a claim that the literal fermion law becomes loggas.",
+    "disk": "The edge disk coefficient remains D_N*Bcal_lambda; no covariance-fitting entropy rescale.",
+    "limit_order": "Matrix size to infinity at each fixed q, THEN lambda to zero. No uniform simultaneous finite-size/UV remainder.",
+    "new_completion": "The scalar loggas and aligned hybrid are explicitly NEW finite ensembles, not the original Gaussian/sphere source or compact mixed-MS Gibbs law. New independent spectral/Haar variables are retained source data, not postselection.",
+    "remaining_matter": "Gaussian B/relative-basis fluctuations are not repaired by spectral alignment; the positive-gap counterexample is retained."
+  },
+  "new_Lean_builds": 0,
+  "new_Lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "next_construction": "Construct or select a genuinely JOINT positive matrix/gravitational source completion for the SAME full native mixed-q law, with actual normalized positive-gap mixed connected readouts and earned D/S0/clock/UV return. The new scalar q-loggas provides a proved pure-H building block, but the aligned Gaussian-B hybrid is EXCLUDED as a full conventional mixed completion by its B-radius lower bound; do not polish its pure marginal as a replacement for the joint target. The literal Gaussian and fixed-radius fermion thermal-family shortcuts are now excluded in their stated scopes. The stronger prescribed-beta signed marked-edge limit remains unproved but is NOT required for the accepted original fixed-radius family exclusion; stop expanding that optional child. Original compact mixed-MS native/Gibbs selection remains open and may be attacked only with a different full mixed resummation/global argument, not stopped raw-word heads. Preserve original all-genus mixed JT/Einstein and uniform saddle, evaporation/clock/radiation/observer recognition, matched finite/island rows, source independence/exposure and external C2/C4 duties. No paper writing.",
+  "not_proved": [
+    "The original clipped marked-edge coefficient at a prescribed beta",
+    "Full conventional mixed joining for the new hybrid; a stated matter readout instead obstructs it",
+    "A different complete positive joint matter/gravity source",
+    "Original compact mixed-MS native/Gibbs selection",
+    "Uniform simultaneous matrix-size/UV or all-genus mixed saddle return",
+    "Physical formation/evaporation/observer/operation/resource recognition",
+    "Actual matched supported finite and island transition rows",
+    "Full closure-source independence/exposure",
+    "External C2/C4 delivery/applicability",
+    "Full original goal completion"
+  ],
+  "novelty": "Unverified against literature; standard primary loggas/rigidity/CLT and JT formulas are imports, not claimed discoveries.",
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved;pure-H thermal child now paid only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "paid_subobligations": [
+    "Original fixed-radius positive-clipped conventional thermal-family obstruction, without an unpaid edge transfer",
+    "A populated global positive pure-gravity scalar matrix source, not merely a stationary candidate",
+    "Actual scalar covariance/CLT through the original positive-energy clip",
+    "Exact same-clock/normalization JT double-trumpet return with an explicit UV error",
+    "A full-native mixed-disk realization of the scalar source and an explicit residual mixed-source obstruction"
+  ],
+  "primary_provenance": {
+    "BEY": "arXiv1306.5728,Theorem2.4 and C4/confinement/regularity assumptions; full returned text pinned.",
+    "BG": "arXiv1107.1167,Proposition5.2/1.1 and full-hard-interval Section4 hypotheses; full returned text pinned.",
+    "JKMS": "Cached2209.02131v3 eq8.28-8.33 scalar potential/source normalization interface.",
+    "Paperclip_first": true,
+    "SSS": "Cached1903.11115v1 eq134-135, exact trumpet integral and coefficient; source hashes in cylinder note.",
+    "new_primary_returned_texts": 2,
+    "web_fallback": false
+  },
+  "recorded_utc": "2026-11-07T04:40:32.277374+00:00",
+  "route_decisions": {
+    "fixed_radius_fermion_conventional_CLIPPED_thermal_family": "EXCLUDED by the new interval/residual fixed-beta theorem.",
+    "full_mixed_gravitational_completion": "Unproved; remains the active original target.",
+    "literal_Gaussian_fermion_conventional_thermal": "Excluded in accepted parent scope; unchanged.",
+    "new_aligned_Gaussian_B_hybrid_as_FULL_mixed_completion": "EXCLUDED for conventional D-size joining by the new positive-gap B-radius bound.",
+    "new_scalar_q_loggas_pure_H_completion": "Positive and globally selected; actual original positive-clip cylinder/JT iterated return proved.",
+    "original_compact_mixed_MS_selection": "Unproved; not replaced or claimed solved.",
+    "stronger_prescribed_beta_marked_edge_limit": "Unproved; no longer required to exclude this source family. No further polishing of this optional route is required."
+  },
+  "schema": "accepted-source-completion-scalar-JT-and-family-return-v1",
+  "scope": "Original fixed-radius positive-clipped thermal FAMILY exclusion; explicit new positive scalar q-loggas global selection/positive clip/cylinder; quantitative iterated same-clock JT return; populated full-native mixed-disk alignment with an exact residual positive-gap matter obstruction.",
+  "status": "accepted_component"
+}

@@ -1,0 +1,42 @@
+{
+  "actual_return": {
+    "finite_history": "full body/history<=(2k+4)p tau/128; recordonly<=(2k+3)p tau/128; cap1",
+    "future_body": "halfdiamond<=p tau/32, ALL later equal physical clocks",
+    "success_map": "||S_actual-p Id||diamond<=p u,u<tau/8",
+    "support": "Bare CURRENT ALGEBRA of a bounded positive-coordinate interval; disjoint compact currents commute, one-particle orthogonality not assumed.",
+    "supported_rows": "Common readout jointTV<=delta; baseline row>=w>delta -> received row and rowTV<=min(1,2delta/w).",
+    "unknown_qubit_Ref": "p_actual in p(1\u00b1u), conditional halftrace<=u/(1-u)<tau"
+  },
+  "consumers": [
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "independent_review": "review/P6_REPLICA_CANONICAL_COMPACT_CURRENT_RECEIVER_REVIEW_v01.md",
+  "new_original_row_credit": 0,
+  "next_construction": "Actual positive-energy autonomous mass-loss/emission source and full original finite-clock/ensemble return; preserve continuum gravity and external duties.",
+  "not_proved": [
+    "Spacetime/material/pointlike/worldline detector or a propagation cone for full H.",
+    "Gravitational horizon/exterior recognition, actual original source/catalogue/prior/bin/evaporation clock match.",
+    "Autonomous control or battery, entropy-reset cost, useful uniform yield, native numerical programme."
+  ],
+  "original_atom": "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_source_sha256": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "proof": "review/work/P6_REPLICA/CanonicalJTNativeCompactCurrentReceiver.md",
+  "proof_sha256": "cfd2d51372a8f89e858e42a90ffe337a851df861e98fa00a6512a60f719c153d",
+  "proved_component": "Actual original-source quantum receiver has finite compact current-algebra field support in a strictly positive bath-coordinate interval, with paid source approximation, finite new time/work, and future-body/history return.",
+  "recorded_utc": "2026-11-06T02:46:20.327339+00:00",
+  "return_evidence": "review/execution/P6_REPLICA_CANONICAL_COMPACT_CURRENT_RECEIVER_RETURN_v01.json",
+  "schema": "bh-native-compact-current-clock-return-v1",
+  "selection_order": [
+    "Fix accepted original hard outgoing rows and p; compile hard query circuit.",
+    "Use original T-independent source half-graphs and hard Fourier derivatives to select R=max(1,(C_loc/epsilon_loc)^(2/5)).",
+    "Choose T=max(T_Cook,4R+1) using ORIGINAL hard C_N only.",
+    "Localized controls have real smearing j_R(x\u2212T), support[T\u22122R,T+2R] strictly positive.",
+    "Verify localized soft weighted norms and recompute all pulse durations/actual work."
+  ],
+  "source_tail": "Actual source g corresponds to j_g(x)=4/[sqrt(2pi)(1+x\u00b2)]; source itself is NOT compact at0."
+}

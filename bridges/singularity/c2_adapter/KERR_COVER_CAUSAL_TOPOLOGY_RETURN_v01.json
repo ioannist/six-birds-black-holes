@@ -1,0 +1,53 @@
+{
+  "after": "Actual three context and overlap frontiers are native-volume null; same original selected cells converge locally in L1, preserve exact stage/overlap identities and provide in-patch sites. Original sampled local causal indicators converge to actual Lorentzian causal incidence on cofinal causal windows. Composes unchanged full capacity profile on same native spacetime.",
+  "artifacts_sha256": {
+    "bridges/singularity/c2_adapter/FULL_NATIVE_KERR_CAPACITY_PROFILE_RETURN_v01.json": "787579eb5cf5c2e0ec1ae0b508f60e6983804db5d3d639655a22ea4e06e59e9b",
+    "bridges/singularity/c2_adapter/KERR_GLOBAL_HORIZON_RETURN_v01.json": "803eb00c49c93aa881396f174d25b5b7eacd0efb62afbb7052c648fd8b481994",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeCausalBoundary.lean": "bb79d5835f6decbbe4585beefa9b83208a9a794d44e35c81cd1d52a1c0ffcc5d",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeGlobalMeasure.lean": "78df117cf7ef28aeb4cfdb151b29dc1e0760e5119000f3991a7b0dc7c9d39be0",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeLocalOrders.lean": "e954b71e1753637db015844d86dfe41572d59795e3a2f1a4d46dc186e36565ba",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeMeasurementLimit.lean": "cdbc3714c6ef3dd604227ddb4aae540526e1eaed94155860ddf7d98ec4172bad",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativePathCapacity.lean": "ac870a723c5782327224aa64c76938845646613c836a71366b7a74d1857e6aab",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeSampling.lean": "55b8c281ef8bd568e70c89fa89147fc9ceb3b8ec0f7d07890471817bb22ad482",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeVolumeReturn.lean": "6cb8fa3baafb5fe97695304ad732c2eba5c7cc7339dace2fe81c2a41935e0e61",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeWindowedKernel.lean": "ff7195a67d09fc265dffd0587a0e3eea9e5f1943b111f63000254c0e0493f016",
+    "review/work/P7_C2/KerrCoverCausalTopologyReturn_20261110_v01.md": "6e625a7b6e26692551995338cf208375bbec3bd0fe2dde695014fc9148e02a58",
+    "review/work/P7_C2/SchwarzschildCapacityConstruction_20261110_v01.md": "027bfc7dfe83806e388e7d40ccbe5a6166228f9d13e2c7749f431c9685455ec7",
+    "review/work/P7_C2/schwarzschild_capacity_sources_20261110/SOURCE_RECEIPTS.json": "b33af5800b12f528b8e62359c6c2c2d87e1102cbd48975f2e278e911953a2f95",
+    "review/work/P7_C2/schwarzschild_capacity_sources_20261110/causal_hierarchy_local_laws.txt": "3558b77cd8d4a64450a797f66bbb8984236e2983708aa71b03de82834a939430",
+    "review/work/P7_C2/schwarzschild_capacity_sources_20261110/causal_hierarchy_strong_causality.txt": "348a4807c71cc54ba29fe0ca1d912bdc7e44474e9e03861ddbe8799e38e3582a"
+  },
+  "before": "Exact original all-stage Kerr label cover, all-point/cofinal windows and product capacity limit were proved, but actual context-selector and local Lorentzian causal-topology composition had not been supplied.",
+  "controls": [
+    "Root radius level UV=0 includes full bifurcation spheres and has native measure zero despite critical radius derivative there.",
+    "Receiver cutoff stays in its chosen exterior at any finite limit; no hidden end boundary.",
+    "Same underlying cells make all intersections exact without reselecting or discarding null labels.",
+    "Strong causality is used only inside each earned temporal base patch, never for full maximal Kerr."
+  ],
+  "full_goal_complete": false,
+  "impact_classification": "direct_target_gain_closing_original_stationary_Kerr_cover_causal_topology_return",
+  "literature_novelty": "No claim; direct original-target bridge composition.",
+  "mechanization_scope": "Written applicability and topology composition over existing locally compiled Lean laws. No new Lean root or scientific numerical claim.",
+  "new_external_lookups": 0,
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 0,
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumer": "P7.C2_ADAPTER; Dictionary3.3(1)",
+  "original_requirements_waived": false,
+  "proof": {
+    "path": "review/work/P7_C2/KerrCoverCausalTopologyReturn_20261110_v01.md",
+    "sha256": "6e625a7b6e26692551995338cf208375bbec3bd0fe2dde695014fc9148e02a58"
+  },
+  "recorded_utc": "2026-11-10T14:21:42.095342+00:00",
+  "schema": "bh-actual-kerr-cover-causal-topology-return-v1",
+  "scope": "Every declared rotating subextremal Source, same full signed-radius Attached carrier; all compact native tests, original sampler and labels, actual ext/full-infall/specified receiver contexts, all earned local causal charts. Local measured causal plus product-capacity convergence, no global partial order or uniform unbounded-volume claim.",
+  "six_birds_return": {
+    "actual_return": "Same-cell indicator identities + compact DCT give patch/overlap L1; q_n->id gives in-patch sites. On B-relative causal windows I+ subset nativeJoint subset J+ identifies interior(nativeJoint) with actual local chronological relation, and sampledJoint_L1_compact returns original causal edges. Then unchanged original full capacity product limit composes.",
+    "constructed_applicability": "r=rplus is EF hyperplane or UV=0; r=Rin nonroot level; receiver finite closure stays exact exterior and has only radial/time hyperplanes. The local clock is temporal on its own base B.",
+    "forbidden_inputs_not_used": "No global Kerr strong causality, no global 1/r, no new sampler/site weights, no all-Borel-query convergence, no entire-curve-class equivalence, no quantum/area identity.",
+    "independent_laws": "Actual native mesh/exhaustion; selectedCells_eventually(_ae); sampledJoint_L1_compact; actual smooth chart volume; normal/causally convex neighborhood laws already accepted from general primary sources.",
+    "target": "Original actual Kerr patch-cover/Lorentzian causal convergence topology composition.",
+    "unpaid_applicability": "Null frontier of the actual contexts and their same-label sampler return; physical causal interpretation of local native incidence."
+  },
+  "status": "written_proved_using_checked_actual_native_laws"
+}

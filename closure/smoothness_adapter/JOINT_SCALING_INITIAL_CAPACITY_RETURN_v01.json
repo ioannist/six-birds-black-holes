@@ -1,0 +1,48 @@
+{
+  "schema": "six-birds-bh-accepted-static-initial-capacity-input-v1",
+  "id": "JOINT_SCALING_INITIAL_CAPACITY",
+  "status": "INDEPENDENTLY_ACCEPTED_NEW_CONSTRUCTOR_STATIC_INITIAL_FREE_OFF_MEAN_SOURCE",
+  "accepted_utc": "2026-11-17T00:44:25.487574+00:00",
+  "statement": "At fixed physical G and hbar, a NEW family M=lp exp(t^2), K_s=exp(t) has actual static N4 prepared source/body/ground members converging weakly to flat preparation. Fixing finite L16 source/programme data at the free-probe limit gives positive full warm clocks and ONE sufficiently large member with pointwise initial FREE/OFF inventory <=rho_ref/4 and unchanged static mean source. Clock error is conditional on the supplied regular worldtubes and full calendar.",
+  "independent_law": "Actual material contraction, polynomial/tame static-source graph formulas and Schauder return; finite-label/ground-form continuity; original positive quantum-clock graph/dispersion theorem; positive OFF rest substitution.",
+  "applicability": "log(M mu_*)=t^2 is retained. Source coefficients are <=A(1+t^2)^p(1+exp(t))^p; weak radius exp(-t^2/4) and epsilon exp(-2t^2) pay all static inequalities. Free probe has a common stiffness-independent flat limit; finitely many fixed tests, offset derivatives and phases have common eventual bounds. All constants are fixed before selecting the member.",
+  "return": "Finite new proper energies scale hbar/M and smooth attachment weights M^-3. The independently growing reserve pays C_cap<=256exp(t). Positive classical rest remainder >=3rho_ref/4 preserves actual STATIC source and original reference insertions. New actual stopped density returns the original generic-rho Layer/named-pair interface at the declared test-field/detector grade.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/joint_scaling_member_20261117/DERIVATION.md",
+    "sha256": "3bfa51ff4ceaefb2668d0eb563cd57903724f8e35ab7db23735bb6bf16624fd0"
+  },
+  "result": {
+    "path": "review/work/P9_SMOOTHNESS/joint_scaling_member_20261117/RESULT.md",
+    "sha256": "802de56318cbf2484212608638ee53c5c62fa0e26360cb3578f1589ff44a8fb1"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/joint_scaling_member_20261117/SELF_PASS.md",
+    "sha256": "a1b9cd38e05abef4108a6e40dcbca86d6a363a0b9f033932ec23adaed73627b0"
+  },
+  "source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/joint_scaling_member_20261117/SOURCE_PINS.json",
+    "sha256": "24ef436878458f3d4fa1d4f072e393fa0a067066d375deb1219891bbc710ada8"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_JOINT_SCALING_INITIAL_CAPACITY_REVIEW_20261117_v01.md",
+    "sha256": "338a08d9925f5705b901ecf868290c33e0e669112df88bb17e7438b40257fefa"
+  },
+  "root_acceptance": "Complete new derivation/result/distinct self-pass and focused independent report read. Decisive original force/Hessian, P0/P1, C_rel, inverse, alpha^2 cancellation, field continuity and source variation passages checked. All30 construction input/output/auxiliary pins matched before integration. No canonical envelope extrapolation, source suite, parent review, build or Fable invocation.",
+  "not_paid": [
+    "Complete initial autonomous interaction-source contacts; full-support warm clocks do not make f(Q)A exactly quiet. Free/OFF capacity alone is not an interacting static preparation.",
+    "Actual activation, clock/controller work, binding/release, nominal-to-loaded probe motion, moving I/E host/state/source, late physical paths and complete original instrument.",
+    "Historical fixed physical H0/density, entropy/Page/selected-Gamma/JT/source-specific duties. Fixed old E>0 costs exp(t^2), exceeding this particular exp(t) reserve path.",
+    "Actual constrained Einstein formation/evaporation/endpoint, whole radiation and complete4D recognition, external C4."
+  ],
+  "counts": {
+    "new_original85_rows": 0,
+    "new_accepted_core_physical_children": 0,
+    "new_accepted_model_families": 0,
+    "new_full_physical_duties": 0,
+    "new_Lean_exports": 0,
+    "new_accepted_mathematical_inputs": 1,
+    "new_independent_delta_reviews": 1,
+    "unchanged_reviews_repeated": 0
+  },
+  "full_goal_complete": false
+}

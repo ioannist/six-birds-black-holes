@@ -1,0 +1,72 @@
+{
+  "acceptance": "review/execution/P6_HIDDENNESS_ACCEPTANCE_v01.json",
+  "accepted_evidence_reused": [
+    "P1.PAULI primary spectral closure CD=0 at all clocks",
+    "P6.REFINEMENT original-readout and same-time/source returns",
+    "P6.PROFILES native source, physical preps, two-moment/nearest-grid proofs"
+  ],
+  "date": "2026-11-01",
+  "independent_review": "review/P6_HIDDENNESS_ACCEPTANCE_REVIEW_v01.md",
+  "mathematical_derivation": "review/work/P6_HIDDENNESS/NativeCatalogueConcentrationRoute.md",
+  "mechanization": {
+    "entry_point": "SixBirdsBH.Limits.Hiddenness.All",
+    "explicit_boundary": "BHH/Low, higher balanced tensor action application and Haar swap-moment transfer are mathematically supplied by the pinned derivation, not newly kernel-formalized. Lean strict window endpoint keeps explicit center/gap/actual-moment inputs; it does not take desired probability/GoodEvent/limit fields.",
+    "focused_check_counts": {
+      "actual_wait_exit_codes_zero": true,
+      "all_children_reaped": true,
+      "current_source_and_object_hashes_checked": true,
+      "ordered_axiom_roots": 154,
+      "owned_import_passed": true,
+      "proof_leaves": 11,
+      "standard_three_axioms_only": true,
+      "supporting_public_theorems": 109
+    },
+    "kernel_proved": "Actual original native laws/lenses/absorbing rows, exact purity/bin return, two-moment bin/mass estimates, finite magnitude inequality, generic native high-moment energy comparison, actual finite centered-moment-to-strict-CD union, failure/window scalar limits. Original all-clock finite-alphabet magnitude ceiling also proved. The actual original finite row-window cardinality/sublinear return is also included, not only a comparison scalar width.",
+    "source_check": "review/execution/P6_HIDDENNESS_v01/FINITE_SOURCE_CHECK.json"
+  },
+  "milestone": "P6.HIDDENNESS",
+  "new_exact_control": {
+    "certificate": "certificates/native_hiddenness_v1.json",
+    "old_fixtures_rerun": false,
+    "receipt": "review/execution/P6_HIDDENNESS_v01/NATIVE_HIDDENNESS_TOY_a1.json",
+    "result": "CD0=1bit in positive history; all CDs0 in matchedidentity; exact arithmetic and supported split witness.",
+    "scope": "One new n3 classical uniform4-atom catalogue at j1..4, literal controlled-H then CX history vs matched24-letteridentity, complete same-history matrices/rows/absorption."
+  },
+  "nonclaims": [
+    "No uniform-in-time zero assertion at near-Page rows inside the logarithmic window.",
+    "No classification of critical-window deficit limiting distribution or magnitude.",
+    "No effective numerical kappa_G, executable sufficient-depth number, or minimal mixing depth.",
+    "No design-implies-hardness, decoder lower bound, gravitational row, smoothness or continuum-infall result.",
+    "No full kernel formalization of the literature source theorem or all higher tensor/Haar steps.",
+    "No new independent review of unchanged accepted primary/profile/refinement components."
+  ],
+  "original_criterion": "Each changed grid/catalog/functional/ensemble has quantitative original-readout return; persistence and upper tolerance separated.",
+  "quantitative_readout_return": {
+    "changed_data": "none of grid, catalogue, entropy functional, alphabet or iid probabilities is changed; only sufficient value of already free initial length is declared",
+    "critical_window_upper_bound": "For every actual circuit and clock, including inside W_N: CD_t<=log((N+1)*(N*j+1)) nats, by the original finite alphabet. This conservative finite upper bound is independent of concentration and is not asserted to vanish as an absolute near-Page magnitude.",
+    "ladder": "The nonclosing-window antecedent is resolved directly on original readout; no rung success is substituted for it.",
+    "magnitude": "Original conditional entropy<=matchCost(M,eta)+badMass*(mismatchCost(M,eta)-matchCost(M,eta)); nonzero baseline retained. Actual two-moment source earns catalogue bad MASS without an exponential catalogue union.",
+    "persistence": "No positive limiting hiddenness lower bound and no gravitational tolerance inferred. The finite control certifies one bit, not a limiting lower bound.",
+    "shorter_depths": "the same moment estimate keeps eta=exp(-gamma_N,4N*L/(4*s_N^2)); no zero claim until the full catalogue union is paid"
+  },
+  "review_sha256": "76df8d1b01089f36e338f45935fe2fd8dc7b156d3b85728db4b0345f4253fd70",
+  "scope": {
+    "catalogue": "full original classical diary/formation basis catalogue, and original formation-conditioned quantum catalogue; entropies before formation averaging",
+    "diary": "fixed finite m, including empty diary",
+    "formation": "arbitrary k_N<=N-m, including small and extensive regimes",
+    "initial_length": "every L>=max(accepted jointDepth,designDepth(N,m,j)); no claim at a shorter fixed length",
+    "precision": "fixed integer j>=1; original floor(j*S+1/2)/j, midpointup",
+    "source": "literal iid uniform H/S/T/CX syntax on each shrinking hole; same history retained across all catalogue inputs/clocks"
+  },
+  "source_pins": "docs/sources/NATIVE_HIDDENNESS_SOURCES.json",
+  "status": "accepted_proved_mathematical_with_explicit_formal_boundary",
+  "strict_mathematical_theorem": {
+    "foundation": "BHH fixed-local algebraic universal gap plus Haar Levy concentration from Low; new native nonsymmetric energy comparison and higher-moment original-readout return",
+    "outside_margin": "actual raw entropy distance from nearest original-grid boundary >=1/(4*j), on same good history",
+    "outside_readout": "all original catalogue members have EXACT integer tropical bin; supported conditional row is Dirac",
+    "simultaneous_failure": "P[exists branch, original t outside W_N: CD_t>0]<=8*(N+1)*(2/N)^N+2*(N+1)*2^(-3*N) ->0",
+    "w_N": "ceil(log_2 N)+c_m,j; explicit positive constant in derivation",
+    "window": "W_N={t<N: abs(t-N/2)<w_N+m/2+1}; terminal absorbing CD_N=0",
+    "window_cardinality": "<=2*w_N+m+3; divided by N tends0"
+  }
+}

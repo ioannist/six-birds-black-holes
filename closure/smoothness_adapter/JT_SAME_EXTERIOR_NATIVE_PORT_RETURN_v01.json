@@ -1,0 +1,84 @@
+{
+  "id": "JT_SAME_RIGHT_EXTERIOR_NATIVE_CELL_PORT_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_SAME_RIGHT_EXTERIOR_FINITE_CAUSAL_RENORMALIZED_EXPECTATION_LOADED_MODEL_AND_FULL_ORIGINAL_BOUNDED_CELL_PORT_RETURN_GRADE",
+  "date": "2026-11-16",
+  "extends_accepted_family": {
+    "path": "closure/smoothness_adapter/JT_FINITE_CAUSAL_NATIVE_PORT_RETURN_v01.json",
+    "sha256": "db29dc1788439904370c349a932aa4fd87750ded8dc26f85fb0e6db709c7ce25"
+  },
+  "accepted_parent_review": {
+    "path": "review/P9_JT_FINITE_CAUSAL_RETURN_REVIEW_20261115_v01.md",
+    "sha256": "2975b3114a83056706b3bfd593a83d8271e930a638da1ac5ba7d9ff46f8e08e4"
+  },
+  "theorem_scope": "At the accepted renormalized expectation-loaded 1+1 JT/native-source model grade, finite input/setting-independent parameters and sufficiently large finite auxiliary N realize the FULL original n6/cap1/length16 CELL/PORT consumer on the SAME outgoing RIGHT exterior as early B. The actual early trapped A/flagA, early B, genuine infaller deadline and initial-wire cover for every actual fixed finite preparation D carry from the accepted parent. New actual moving collector, outgoing finite-width one-pass F/D current acquisition, material owner paths, warm-pointer decoding, native-cell exchange and entire late calendar through clock6 are constructed. All unknown DF/Ref/ORIGINAL_E_F blocks, Context words, failure/visible records and quantum continuations retain their original complete-process errors. Actual apparatus stress, initial constraints, state preparation, phases, quiet tails and extracted energy are charged before N; waste is retained through the full comparison.",
+  "source_grade": "Regulated expectation-loaded per-state semiclassical matter; renormalized JT plus counted positive correlated CFT Cauchy resource.",
+  "geometry": {
+    "derivation": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_geometry_return/DERIVATION.md",
+      "sha256": "d8f2e890c7832e564422da4cc61f424be979f1030695305f04eadda536b3c69f"
+    },
+    "self_pass": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_geometry_return/SELF_PASS.md",
+      "sha256": "d750a426a105f6b6606141fa76e481aded2d937164fd3ac3c303aca7e8a09d4d"
+    },
+    "result": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_geometry_return/RESULT.md",
+      "sha256": "a71a8f7cdf43749c44cbd82cf84a8c166a24502a5c0d95f60df277f8bffc750e"
+    },
+    "controls": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_geometry_return/EXACT_GEOMETRY_CONTROLS.json",
+      "sha256": "d5de61678ad9d4902735b312d948d6de74af24caa424f465edd904090b5b9878"
+    }
+  },
+  "receiver": {
+    "derivation": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_receiver_return/DERIVATION.md",
+      "sha256": "9faaae03af7194e34409aa25f3a214e8af970281c0045cb46f028415385a6096"
+    },
+    "self_pass": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_receiver_return/SELF_PASS.md",
+      "sha256": "fd3febd36c16fd3b17eba03351f4963749356eb6a787bf4cd4078eba878b0d85"
+    },
+    "result": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_receiver_return/RESULT.md",
+      "sha256": "9ff6742f0d0f659691aac4dc6f15f6e64caad5f660f51c10c53bfa5f97900b3c"
+    },
+    "controls": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_receiver_return/CONTROLS.json",
+      "sha256": "53f7241378c410b478f5691791a27fcad90a1fa6925b236a632d03673ca5109e"
+    },
+    "sources": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/same_exterior_receiver_return/SOURCES.json",
+      "sha256": "16944196c0425df5d122e5ad7a82c9a8a720a6255ba2fd694c76a6125e879b7a"
+    }
+  },
+  "root_checks": "Read complete new geometry/receiver proofs, distinct self-passes and original code/coarea/source anchors; reconstructed collector/proper rate/owner paths and whole-process field/waste return.10 new geometry exact controls pass;12 receiver exact controls reported passing;all17 new source bindings verified. Accepted parent proofs/reviews carried, no repeat construction.",
+  "not_proved": [
+    "Full global evaporation/endpoint or permanent event-horizon history",
+    "Whole-field radiation purity/island/entropy-prefix equality",
+    "Four-dimensional/transverse physical recognition or external C4",
+    "Microscopic autonomous preparation of the supplied counted CFT NS/phase resource",
+    "Exactly autonomous linear quantized-apparatus/gravity channel"
+  ],
+  "novelty": "UNVERIFIED; no literature novelty claim",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_physical_children": 0,
+  "new_accepted_model_families": 0,
+  "new_Lean_proofs": 0,
+  "new_Fable_calls": 0,
+  "independent_delta_review": {
+    "status": "ACCEPT_READ_AND_INTEGRATED",
+    "report": {
+      "path": "review/P9_JT_SAME_EXTERIOR_RETURN_DELTA_REVIEW_20261116_v01.md",
+      "sha256": "5b9751d526df5f403e408c702763edfec03e3764037d9bb1f8461dcce84237c8"
+    },
+    "reviewer": "/root/jt_same_exterior_delta_acceptance_20261116",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "root_read_full_report": true,
+    "unchanged_parent_reviews_repeated": false
+  },
+  "accepted_utc": "2026-11-16T00:38:36.861164+00:00"
+}

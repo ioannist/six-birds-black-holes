@@ -1,0 +1,73 @@
+{
+  "schema": "six-birds-bh-local-mathematical-input-return-v01",
+  "id": "LOGICAL_WHOLE_RADIATION_SOURCE_MODEL_RETURN",
+  "status": "INDEPENDENTLY_SCOPED_ACCEPTED_UNINSERTED_SOURCE_MODEL_WHOLE_ALGEBRA_LOGICAL_EXPERIMENT",
+  "accepted_utc": "2026-11-17T06:03:40.884137+00:00",
+  "statement": "For the existing uninserted onto-characteristic compact-code source MODEL and every complete-slot cut, the full outgoing current algebra, with admissible old input-independent waste, has exactly the same attainable finite-output unrestricted decoding experiments as the emitted original logical slots. Original DF/Ref/ORIGINAL_E_F correlations are retained. In the original single-diary Choi constructors the optimal squared Bell fidelity is1/4 before complete D and1 after; classical uniform success is1/2 and1.",
+  "scope": "Existing declared uninserted source/detector model, original corrected delayed slot profiles and onto routing. This is not an actual coupled late/global or4D physical application. Complete-slot cuts only; no partial-packet, postintervention joint-history, cheap decoder or raw-entropy claim.",
+  "independent_law": "Normal CP preparation/restriction retraction; regional matrix-unit factorization from actual inclusion and commutation. No spatial vacuum split is assumed.",
+  "actual_applicability": "The exact full unknown-input code/background product with real resets is already constructed. Both complete compact quadratures of emitted slots lie in the whole outgoing prefix; un-emitted slot algebras commute with it. Actual current residual generators construct its background commutant. The same original logical input and references are used throughout.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/logical_radiation_return_20261117/DERIVATION.md",
+    "sha256": "88257441764a95bd4221b968efa01dfda4bddfd3bf9577afebcfd935508a7dee"
+  },
+  "result": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/logical_radiation_return_20261117/RESULT.md",
+    "sha256": "307e5b5284628adf03553b0ed7e9539172b55a4ffb790f5015fe36354e997344"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/logical_radiation_return_20261117/SELF_PASS.md",
+    "sha256": "e710da187d46ed00c5666104741292cf3216a9720fc1cae790d289a870e1075a"
+  },
+  "source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/logical_radiation_return_20261117/SOURCE_PINS.json",
+    "sha256": "cf6dccf1c7cc96b77e80353a13f8b84bb3a466b8d46102da5ed03cbee3c07d00"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_LOGICAL_WHOLE_RADIATION_REVIEW_20261117_v01.md",
+    "sha256": "2079c19c81d0dfa64ad3e017c50264769f0d845a4a5a3a853c900c7c578afee4"
+  },
+  "review_lifecycle": {
+    "owner": "/root/current_flux_static_acceptance_20261117",
+    "status": "COMPLETE_SCOPED_ACCEPT_ROOT_READ_FULL",
+    "scope": "ONE new source/algebra/semantic applicability question. Incoming Hadamard and all accepted parents carried; no re-review.",
+    "process_review": false
+  },
+  "checks": {
+    "script": {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/logical_radiation_return_20261117/check_logical_radiation.py",
+      "sha256": "87df1113d0c2068985bc842a770f9cf8589719d3928d9c36f488594bf82e4d8c"
+    },
+    "receipt": {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/logical_radiation_return_20261117/EXACT_CONTROLS.json",
+      "sha256": "7198e28007a49ddcc6cb284549231af6b2422156457f67c58e2756fc8a616f51"
+    },
+    "new_exact_groups": 5,
+    "status": "PASS",
+    "source_input_pins_checked": 8,
+    "source_output_pins_checked": 5,
+    "reviewed_artifact_hashes_checked": 9,
+    "accepted_parent_controls_rerun": 0,
+    "builds_or_suites_rerun": 0,
+    "scope": "Finite exact algebra only; analytic regional/source applicability is the written proof and focused review."
+  },
+  "strong_physical_application": {
+    "status": "UNPAID",
+    "first_unpaid": "Actual coupled late/global geometry and emitted-port availability, plus a common full field/reference source-and-algebra comparison to this raw encoder programme.",
+    "not_supplied_by": "A finite-port marginal norm; the accepted smooth inserted source of a different literal programme; or an actual early R2 cut that does not cover the late exterior.",
+    "sufficient_robust_return": "Only after such a comparison with half-trace error delta_q, bounded target contraction gives pre-D optimum<=1/4+delta_q and post-D attainable fidelity>=1-delta_q. No entropy-continuity conclusion follows."
+  },
+  "unchanged": "Raw whole-radiation entropy/Page and preparation-waste obstructions, inserted histories, bounded costs, actual coupled/source-specific/4D/global and C4 duties remain.",
+  "classification": "ENABLING_SOURCE_MODEL_WHOLE_ALGEBRA_SEMANTIC_APPLICATION; FULL_PHYSICAL_RETURN_OPEN",
+  "new_accepted_mathematical_inputs": 1,
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_core_physical_children": 0,
+  "new_model_families": 0,
+  "new_Lean_exports": 0,
+  "new_independent_reviews": 1,
+  "accepted_parent_reviews_repeated": 0,
+  "new_Fable_calls": 0,
+  "full_goal_complete": false,
+  "next_action": "Stop the background/relative-entropy/slot helper branch. Use this law only after its actual source/algebra applicability; resume the genuine constrained coupled formation/endpoint and late-port return. Do not substitute logical distinguishability for the original raw-entropy or inserted physical criteria."
+}

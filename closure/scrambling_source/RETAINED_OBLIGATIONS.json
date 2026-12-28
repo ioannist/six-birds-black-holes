@@ -1,0 +1,130 @@
+{
+  "atoms": [
+    {
+      "consumers": [
+        "P9.TRANSLATION",
+        "P9.INDEPENDENCE",
+        "P9.RESIDUE"
+      ],
+      "id": "SCR_PHYSICAL_DYNAMICS_RECOGNITION",
+      "retained_scope": "Actualfinitequantumcode/dynamics/clock is constructed; Lorentzian/localUV/gravitational/material identification remains unproved. Gamma is on originalNdimsource, notallhardware.",
+      "selected_finite_geometric_driven_dynamics_return": {
+        "component": "bridges/replica/gravitational_return/MM_GEOMETRIC_REPLICA_AND_ACTUAL_EMISSION_CLOCK_RETURN_v01.json",
+        "component_sha256": "67df66a97edaa1f722286f78205b18737016ffd86ba5bd25c0a11d66cfadeedd",
+        "full_original_A_source_independence": "unproved",
+        "independent_review": "review/P6_REPLICA_GEOMETRIC_SOURCE_AND_EMISSION_CLOCK_REVIEW_v01.md",
+        "independent_review_sha256": "8b41276fabcc5748fb6d56baef8c0de096153792b28a5370b0034e38dba7df42",
+        "scope": "TARGET GAIN: selected finitegeometricgravitational-code/source/replica/row return ANDactualdriven fresh-mode dynamical extraction/clock/energy child. No broadphysicalatom promotion."
+      },
+      "selected_microscopic_Pauli_Fierz_full_output_return": {
+        "component": "bridges/replica/gravitational_return/MM_MICROSCOPIC_PAULI_FIERZ_FULL_OUTPUT_RETURN_v01.json",
+        "component_sha256": "43d66cf47b08a25cdf3d70a7ba127897c2adac48fd7a9d7990e6c2dc4bdf008d",
+        "independent_review": "review/P6_REPLICA_PAULI_FIERZ_RETURN_REVIEW_v01.md",
+        "independent_review_sha256": "9654e91c58e4024b7599bbf41cb95b82787eb16e872660806459c35e5dbbc42d",
+        "scope": "Actual counterrotating current-coupled emitter and finite-stage MM logical/energy/positive-slack entropy-row return; source/receiver material implementation, uniformfamily and gravitational recognition unpaid.",
+        "status": "proved_microscopic_fixed_n_T_then_small_lambda_full_output_source_return"
+      },
+      "selected_normalizable_spatial_continuum_return": {
+        "component": "bridges/replica/gravitational_return/MM_SHARP_SHELL_OBSTRUCTION_AND_SPATIAL_CONTINUUM_RETURN_v01.json",
+        "component_sha256": "404fcc9f1c9acc93256e994ff4741af43357778978b383c8862170e07eaddf16",
+        "independent_review": "review/P6_REPLICA_SPATIAL_CONTINUUM_RETURN_REVIEW_v01.md",
+        "independent_review_sha256": "643d8c79cd454fc0fa9774071c7dba981c4b07d85a2516053f31fa6a5cce2c8d",
+        "scope": "Same logical MM source exact referenced endpoint/row return; changed body spectral premise explicit, local/material/gravitational recognition unpaid.",
+        "status": "proved_normalizable_spatial_carrier_given_independent_continuous_body_and_protected_coupler"
+      },
+      "selected_shell_bosonic_dynamics_return": {
+        "component": "bridges/replica/gravitational_return/MM_MICROCANONICAL_SHELL_AND_BOSONIC_MODE_RETURN_v01.json",
+        "component_sha256": "9932f010db9a63e0cfcbfe14bcbe8007f6cb016764fc5706cefcbb4b65900a75",
+        "independent_review": "review/P6_REPLICA_SHELL_BOSONIC_RETURN_REVIEW_v01.md",
+        "independent_review_sha256": "c0809d800d32b2d135657f1e01705165deeea8a6979c2966c7f9824fa869d90a",
+        "proofs": {
+          "review/work/P6_REPLICA/source_selection_MM_microcanonical_shell_emission_return_v01.md": "60fa71532a6507226726bc38055139e20451c653f562a7762c63b28bb6a7ff94",
+          "review/work/P6_REPLICA/source_selection_MM_shell_bosonic_mode_return_v01.md": "eb2517b3a6db1611be57842c2db2559bfc92553e446749424301087b6046b365"
+        },
+        "scope": "Exact logical/source energy-clock-field child; gravitational mass/area, spatial/local/material and actual observer applicability retained.",
+        "status": "proved_selected_independent_energy_shell_and_full_bosonic_code_return"
+      },
+      "status": "unproved",
+      "target": "Match the new controlled coherent frame-change experiment to fine-grained dynamics of the intended formed physical layer, including any Lorentzian/localUV interpretation claimed."
+    },
+    {
+      "consumers": [
+        "P9.TRANSLATION",
+        "P9.APPROX",
+        "P9.RESIDUE"
+      ],
+      "id": "SCR_PRIOR_UNIFORMITY_MATCHING",
+      "retained_scope": "Selected m=k1 MM/native clock law/recovery/uniformity now paid. Otheroriginalregimes, matching physical/metric/observer certificates andfullA remain; fullatomstatusunchanged.",
+      "selected_mk1_finite_return": {
+        "component": "bridges/replica/gravitational_return/MM_NONTRIVIAL_FORMATION_AND_COUNTERFAMILY_RETURN_v01.json",
+        "component_sha256": "92bf1a5853815f2353c2c6e9116af499ea5cb624d31ae3bf7c784a7ff9fa6cb2",
+        "full_original_A_source_independence": "unproved",
+        "independent_review": "review/P6_REPLICA_NONTRIVIAL_FORMATION_SOURCE_REVIEW_v01.md",
+        "independent_review_sha256": "bdf618594484752c160796f931221dfdb53c6b6ba609c8d2bf9058a24515f2bc",
+        "scope": "TARGET GAIN: previously missing nontrivial-formation Ref/E_F quantitative MM/source return, matched allh counterfamily/common-carrier applicability and explicit nonempty joint finite source instance."
+      },
+      "selected_mk1_profile_return": {
+        "component": "bridges/replica/gravitational_return/MM_NONTRIVIAL_FORMATION_ALL_SUBSET_AND_EXACT_PROFILE_RETURN_v01.json",
+        "component_sha256": "003c65c385792713a91c749e00d44d9f1a6c6f9a258b38b5c302e10437293902",
+        "full_original_A_source_independence": "unproved",
+        "independent_review": "review/P6_REPLICA_NONTRIVIAL_FORMATION_PROFILE_REVIEW_v01.md",
+        "independent_review_sha256": "f688196cc21b92d99dc28c9958a2d169cb59c9943e426f4e589e86445abf2028",
+        "scope": "TARGET GAIN: closes the selected m=k1 positiveMM allsubset/exact/descriptive profile and uniformity applicability leaf left open by the preceding formation acceptance."
+      },
+      "status": "unproved",
+      "target": "Match all auxiliary uniformity and metric certificates to the selected gravitational/net-pushforward prior; do not transfer primary iid native probabilities without an actual source adapter."
+    },
+    {
+      "consumers": [
+        "P9.TRANSLATION",
+        "P9.APPROX",
+        "P9.RESIDUE"
+      ],
+      "id": "SCR_HARDNESS_INPUT",
+      "status": "independent_input_unproved_for_new_source",
+      "target": "Supply matching independent non-Clifford/resource and same-language coherent hardness witnesses if those corollaries are claimed; design and CPTP existence alone do not supply finite-gate or depth certificates."
+    },
+    {
+      "consumers": [
+        "P9.SMOOTHNESS",
+        "P9.TRANSLATION",
+        "P9.RESIDUE"
+      ],
+      "id": "SCR_SMOOTHNESS_INPUT",
+      "retained_scope": "Finitequantum source/prior/RefEF estimates and commoncarrier paid; positiveallsubset/exactprofile and original physical/observer/completeA duties remain. Full atom status is unchanged.",
+      "selected_mk1_finite_return": {
+        "component": "bridges/replica/gravitational_return/MM_NONTRIVIAL_FORMATION_AND_COUNTERFAMILY_RETURN_v01.json",
+        "component_sha256": "92bf1a5853815f2353c2c6e9116af499ea5cb624d31ae3bf7c784a7ff9fa6cb2",
+        "full_original_A_source_independence": "unproved",
+        "independent_review": "review/P6_REPLICA_NONTRIVIAL_FORMATION_SOURCE_REVIEW_v01.md",
+        "independent_review_sha256": "bdf618594484752c160796f931221dfdb53c6b6ba609c8d2bf9058a24515f2bc",
+        "scope": "TARGET GAIN: previously missing nontrivial-formation Ref/E_F quantitative MM/source return, matched allh counterfamily/common-carrier applicability and explicit nonempty joint finite source instance."
+      },
+      "status": "unproved",
+      "target": "Actual outgoing/interior correlation adapter with its margin and compatible instruments; no inference from design."
+    },
+    {
+      "consumers": [
+        "P9.INDEPENDENCE",
+        "P9.EXACT",
+        "P9.APPROX",
+        "P9.RESIDUE"
+      ],
+      "id": "SCR_LOGICAL_SOURCE_INDEPENDENCE",
+      "retained_scope": "Finitequantum source/prior/RefEF estimates and commoncarrier paid; positiveallsubset/exactprofile and original physical/observer/completeA duties remain. Full atom status is unchanged.",
+      "selected_mk1_finite_return": {
+        "component": "bridges/replica/gravitational_return/MM_NONTRIVIAL_FORMATION_AND_COUNTERFAMILY_RETURN_v01.json",
+        "component_sha256": "92bf1a5853815f2353c2c6e9116af499ea5cb624d31ae3bf7c784a7ff9fa6cb2",
+        "full_original_A_source_independence": "unproved",
+        "independent_review": "review/P6_REPLICA_NONTRIVIAL_FORMATION_SOURCE_REVIEW_v01.md",
+        "independent_review_sha256": "bdf618594484752c160796f931221dfdb53c6b6ba609c8d2bf9058a24515f2bc",
+        "scope": "TARGET GAIN: previously missing nontrivial-formation Ref/E_F quantitative MM/source return, matched allh counterfamily/common-carrier applicability and explicit nonempty joint finite source instance."
+      },
+      "status": "unproved",
+      "target": "A and X_BH and notGamma for the full matched auxiliary hypotheses, plus final source selection; statistical independence from diagonal Grams or diary flags is not this witness."
+    }
+  ],
+  "full_goal_complete": false,
+  "milestone_accepted_scope": "P6.SCR_SOURCE declared-model exposure/recovery/fluctuation criterion only",
+  "schema": "scrambling-retained-original-obligations-v1"
+}

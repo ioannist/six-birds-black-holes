@@ -1,0 +1,28 @@
+{
+  "consumers": [
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "date": "2026-11-06T00:50:52.586378+00:00",
+  "mathematical_endpoint": "Actual-H analytic source gives fixed original body witness f(0)=2 with locally finite zeros; exact normal radiation recovery forces f(T)=0.",
+  "new_original_row_credit": 0,
+  "next_construction": "Supply a controlled approximate endpoint or actual outgoing regime, or an explicit changed endpoint dynamics, retaining original source/clock/radiation/Ref maps and errors. No exact permanent continuous-time terminal identification with this unchanged H.",
+  "not_excluded": [
+    "isolated/discrete time matching",
+    "controlled approximate endpoint",
+    "fixed-mu outgoing/asymptotic recovery",
+    "explicitly changed/released/time-dependent endpoint dynamics"
+  ],
+  "original_atom": "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_source_sha256": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "remaining_payload": "Lawful matching source, clock and radiation maps, with actual emission/receiving or retained-bath dynamics when claimed",
+  "return_evidence": "review/execution/P6_REPLICA_CANONICAL_FULL_H_ANALYTIC_RECOVERY_BOUNDARY_RETURN_v01.json",
+  "schema": "bh-native-static-terminal-clock-return-v1",
+  "status_not_a_new_completion_requirement": "The exact-persistence condition scopes this tested route; it is not imposed on all allowable original physical adapters.",
+  "tested_route": "SAME original HH/Cuntz/full-Ohmic/static kept-on H with a continuous physical-time terminal adapter returning exact complete radiation-only qubit recovery at EVERY time in an open interval",
+  "tested_route_status": "proved_incompatible_at_each_fixed_mu"
+}

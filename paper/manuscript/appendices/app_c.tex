@@ -1,0 +1,147 @@
+% Sources: the joint proof of the four-dimensional history (V2 return: JREC.3 rank table and
+% selection certificate, JREC.5 coverage ledger) and its acceptance record (the identities
+% recomputed exactly); Section 4 of the paper.
+\section{The four-dimensional history: structure of the construction}\label{app:c}
+
+Section~\ref{sec:s04} states Theorem~\ref{thm:history}. Some steps of its proof are checked in Lean or by
+exact code, among them finite and algebraic calculations, estimates on ordinary differential equations and
+limits of integrals. The remaining steps, among them a long chain of estimates on partial differential
+equations, are written analysis in the proof supplement. One joint Lean theorem draws conclusions about each
+of the eight items from one set of shared inputs; Appendix~\ref{app:l-5} lists those inputs and conclusions. This
+appendix does not reproduce the proof but explains how it is organized: what is built, in what order the
+free parameters are chosen, and why that order matters. The appendix also lists the identities checked by
+exact code, shows how one preparation is carried through every part, and treats imperfect instruments in the
+early Bell comparison of Section~\ref{sec:s04-bell}.
+
+\subsection{Three results on one history}\label{app:c-1}
+
+The proof establishes three results and then shows that they hold together: on each sufficiently
+small member of the selected family, with the core scale fixed, one and the same member carries all
+three.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Constrained formation and endpoint.} Initial data satisfying the constraints, driven by a
+matched incoming pulse, form a transient trapped band. The geometry is extended region by region; the
+outgoing rays reach future null infinity; the Bondi mass tends to zero under the prescribed late loss.
+The same result contains the high-curvature event. It also contains a separate statement about a different geodesic. A timelike geodesic started with the specified outward displacement and zero radial Fermi velocity
+reaches the outer edge of the thin high-curvature strip in finite proper time, provided the padded
+plateau lasts long enough. This is not a statement that the reference infaller exits.
+\item \emph{Outgoing radiation and entropy.} The emitted field degrees of freedom are represented in a
+normal algebra larger than the bounded algebra of readouts. A symplectic isomorphism carries the outgoing data at future null infinity onto the field data on a cut taken after the couplings are switched off; the outgoing field still propagates past that cut. The normal identification it induces carries the comparison of represented states to future null infinity. The guarded cuts carry the bare and inserted prefix records. The entropy bounds of Theorem~\ref{thm:entropy} are separate: they concern the compact reader and the designated late exterior and outgoing algebras, not the guarded early cuts.
+\item \emph{Propagated state and receiver.} The forming state, with every angular mode present, is
+propagated as a Hadamard state through the switched dynamics, and the receiver's finite estimates are
+proved on that state.
+\end{enumerate}
+Each result was first proved on its own construction. The joint proof shows that the constructions
+agree: the same metric, the same forming preparation and material complement, the same clocks and the
+same total source serve all three. Two exterior overlap regions, where the separate constructions
+meet, carry most of this check. There the proof identifies both covariance slots of the field state,
+its stress and its Ward force as those of the one common preparation, with matched coefficients. Two further comparisons complete it. One is a calendar of the compact events, which fixes their causal order. The other compares two dressings of one common base: the shell-free train metric carries either the earlier high-curvature shell or the optimal shell that replaces it, and the base itself is the same in both.
+
+\subsection{The order of choices}\label{app:c-2}
+
+The construction has many free parameters. An estimate proved early must not depend on a parameter fixed later. The proof therefore fixes the parameters in nine stages, each using only
+choices already made:
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item the receiver's error budget, split into fixed shares, and a uniform allowance for resetting the
+warm part of the field;
+\item the scale of the compact core;
+\item the lapse, the incoming pulse and the exterior splice, each within a fixed range;
+\item the root of the background matching equations;
+\item the apparatus, the quiet region around it and the reserved positions of the high-curvature train
+(the narrow time-dependent metric bursts near the centre);
+\item the compact join between the repaired core (inner smoothed metric) and the wide comparison core
+(settled outer baseline), together with the full radiation-reading region;
+\item three sub-stages:
+\begin{enumerate}[label=(\alph*),itemsep=1pt]
+\item the radius of the shield that protects the early region from late mass loss, with the matching
+tube (where early and late charts overlap), comparison cut, and release switch. Also a radius enclosing the compact changes, and the tolerances on the release amplitude and rate. The causal estimate of the next sub-stage bounds when any signal from the compact changes could first enter the retarded chart, and so keeps such signals out of the early observing region. The early loss law, \(1-\xi(u)=\epsilon_{\rm loss}/(-u)\), is fixed already. Here the mass at retarded time \(u\)
+is \(\xi(u)\) times its initial value, and \(\epsilon_{\rm loss}\) (written \(\epsilon\) in the proof supplement) is the fixed early loss amplitude; the early cutoff and the matched release profile are not yet chosen;
+\item an early cutoff \(U_0\), chosen so that the region of the early comparison lies before any signal from the compact changes can arrive. Then the release and the matched schedule for the prescribed late mass loss. The loss rate \(-\xi'\) is positive through the release and falls to zero after the handoff to the late schedule; from there a second term in the luminosity carries it, so the luminosity stays positive on the whole padded strip. The cutoff is not the onset of the loss;
+\item the large radii at which the two exterior overlaps are placed, and the compact gluing domain;
+\end{enumerate}
+\item the padded comparison time and the common thresholds beyond which the late comparisons hold,
+including the receiver's and the reader's error allowances;
+\item the size of the train and the mass scale, after which the train and the Planck-curvature shell
+are installed.
+\end{enumerate}
+Each stage reads only earlier stages. Counting the three sub-stages, there are eleven choices, and every dependence between them points forward; reversing any of the dependencies tested in the proof
+would create a cycle. The order matters because the late stages are where the family shrinks: the
+quantities fixed in stages 1--7 do not move as the train size \(a_{\rm tr}\) tends to zero, so their
+estimates hold uniformly along the family. That is the sense of ``sufficiently small members of the
+selected family''.
+
+The train's two exponents are fixed as \((\beta_{\rm tr},\gamma_{\rm tr})=(1/100,\,9/4000)\). They
+satisfy \(0<\beta_{\rm tr}<8/141\) and \(2\beta_{\rm tr}/9<\gamma_{\rm tr}<\beta_{\rm tr}/4\), and
+\begin{equation}\label{eq:d2-exponents}
+\tfrac83-47\beta_{\rm tr}=\tfrac{659}{300}>0,\qquad 4\gamma_{\rm tr}-\beta_{\rm tr}=-\tfrac1{1000}<0 .
+\end{equation}
+The first inequality makes the train's source cost, in Einstein-scaled units, vanish along the family;
+the second makes the entropy lower bounds of Theorem~\ref{thm:history} grow along the same family.
+The mass scale is tied to the train size by
+\begin{equation}\label{eq:d2-mass-scale}
+\varepsilon_{\rm q}=8\pi M_{\rm P}^{-2}=c_\varepsilon a_{\rm tr}^{8/3}.
+\end{equation}
+Here \(M_{\rm P}=M/\ell_{\rm P}\) is the mass in Planck units (written \(\mathsf M\) in the proof supplement), and \(c_\varepsilon>0\) is the fixed constant of Section~\ref{sec:s04}. The quantum coupling \(\varepsilon_{\rm q}\) is written \(\varepsilon\) in the proof supplement and is distinct from the early loss amplitude \(\epsilon_{\rm loss}\) above. So
+\(M_{\rm P}\) grows like \(a_{\rm tr}^{-4/3}\) as the train shrinks, with \(M=\ell_{\rm P}M_{\rm P}\).
+
+\subsection{Identities checked by exact code}\label{app:c-3}
+
+The following identities and numbers, used by the proof, are checked in Lean and rechecked by exact
+rational or symbolic code.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Readout bounds.} The rational bounds of the early Bell event and of the two prefix purities,
+\(147559/207360>7/10\), \(17341187/25920000>2/3\) and \(12073037/25920000<15/32\), at the worst
+allowances.
+\item \emph{Scales.} The tied scaling of mass to train size and the exponent conditions of
+Appendix~\ref{app:c-2}, and the clearance inequality \(13.04<13.78215\) for the raw \(F\) and \(D\)
+records. The proof supplement bounds their first-exit outgoing null coordinate \(T-X\) below \(13.04\), using the settled exterior collar's flat comparison coordinates \((T,X)\), and bounds the edited axis region above \(13.78215\). The computation checks only the margin between these supplied bounds.
+\item \emph{Field identities.} The four coefficient cancellations in the conformal wave identity, which compares the high-curvature shell with the shell-free geometry. The canonical symplectic pairing, its composition and the canonical endpoint maps. The contraction of the conformal connection-change terms in the divergence of the private Ward term (the private stress and Ward force themselves are estimated in the proof supplement). Separately, the reduction of the \(\ell=1\) wave equation on the stock comparison collar to the stock radial operator (the static one-dimensional comparison operator on the collar).
+\item \emph{Curvature.} The identity \(\mathrm{Ric}_{rr}=2N_r/(rN)\), with \(N\) the lapse factor of the collar metric of Section~\ref{sec:s04}, and that a positive leading
+coefficient with a faster-decaying remainder dominates at large radius. That the identity applies at
+the chosen collar is part of the proof supplement.
+\item \emph{The mass-loss schedule.} The exact integral \(\epsilon_{\rm loss}/(-u)\) of the early rate. The envelope coefficients: \(64\) bounds the rate, and \(1024+504C_\phi\) bounds its derivative after
+scaling, where \(C_\phi\) bounds the derivative of the smooth cutoff function in the mass-loss schedule. The two sharp positive rates at the left ends of the intervals through the release, \(\epsilon_{\rm loss}/(4U^2)\) and \(\epsilon_{\rm loss}/(2U+\delta_u)^2\), with \(U=U_0\) the early cutoff and \(\delta_u\) the fixed
+width of the pad. The derivative factors of the taper, the bound on the variation, and the margins in the two overlaps.
+\item \emph{The order of choices.} A topological sort of the eleven choices with their 31 dependencies,
+and the check that adding any one of four specified backward dependencies creates a cycle.
+\end{itemize}
+These checks confirm specific calculations. They do not establish that the estimates apply to the
+source, or the analytic conclusions; the written argument does that.
+
+\subsection{One preparation through the whole construction}\label{app:c-4}
+
+Two different things are called ``material'' in the construction, and they must be kept apart. The
+\emph{coframe matter} is part of the total source: it completes the Einstein equations. The
+\emph{material complement} is part of the quantum state: the actual complementary field, together with
+the replayed and spent apparatus material, that the state comparisons carry along.
+
+The forming preparation is fixed on the data before the train and is carried by the one metric through
+four successive surfaces. They are the padded exit surface (after the train exits), the synchronized private ready cut
+(strictly after the post-guard acoustic return to the stationary massive ready operators), the
+compact join, and the bent launch cut (launching the final outgoing comparison). The
+reference factors, the diary reference and the formation purifier, travel with the state throughout,
+outside the radiation, and so do both orientations of the mixed field covariance. The normalization
+of the physical clocks is the same in every part.
+
+The receiver's comparison of actual and ideal operation is made inside the train history itself,
+with that history's actual complement carried on both sides of every step. This matters: equal
+readouts on the guarded cuts do not imply that the full state of the train history is close to that of
+a history without the train, because the scattered field and its correlations remain in the
+complement. The comparison therefore never replaces one history by the other.
+
+\subsection{The serial Bell comparison with imperfect instruments}\label{app:c-5}
+
+Section~\ref{sec:s04-bell} compares the completed Bell test with a control in which the outer capture
+qubit is first read in the \(Z\) basis and registered. For ideal instruments the control's YES rate is at most \(1/2\). In each registered branch the outer qubit is in a \(Z\) eigenstate, uncorrelated with the inner qubit. Such a product overlaps the Bell effect by at most \(1/2\), with filter flags and branch weights included.
+
+For real instruments, let \(\varepsilon_Z\) be the half-trace distance between the complete output
+families of the physical and the ideal \(Z\) read, on the actual input, with every reference and
+outcome record retained. Let \(\varepsilon_{\rm B}\) be the same distance between the physical and the
+ideal Bell test, on the input they actually receive, namely the output of the physical \(Z\) read.
+Then the control's YES rate is at most \(1/2+\varepsilon_Z+\varepsilon_{\rm B}\).
+
+\emph{Proof.} A complete output family is a set of subnormalized branch states \(X_j\) with total trace one. For two such families \(\{X_j\}\) and \(\{Y_j\}\), the probability of any outcome event differs by at most \(\tfrac12\sum_j\|X_j-Y_j\|_1\), which is the half-trace distance used to define \(\varepsilon_Z\) and \(\varepsilon_{\rm B}\). Compare three runs: physical read then physical test; physical read then ideal
+test; ideal read then ideal test. The first two differ only in the test, applied to the same input, so
+their YES rates differ by at most \(\varepsilon_{\rm B}\). The last two differ only in the read; the
+ideal test that follows is a fixed operation, which cannot increase trace distance, so their YES rates
+differ by at most \(\varepsilon_Z\). The last run has YES rate at most \(1/2\).

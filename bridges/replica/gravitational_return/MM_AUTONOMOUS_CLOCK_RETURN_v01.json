@@ -1,0 +1,51 @@
+{
+  "actual_return": {
+    "bins": "D=2(G+m+k),gamma=2^[-4r max(D,n)]/(2r); epsilon=gamma/16 preserves all original canonical-source Renyi-two bins, full joint law and supported rows exactly.",
+    "energy": "Full-Fock selfadjoint H>=0; initial mean n; no emission drivework. Actual <M>+<HB>+<V>=n. Earned source support bounds HB<=nb; cut mass error<=n epsilon^2, radiation mean error<=2nb epsilon.",
+    "full_prior": "Retain original syntax multiplicities and original W0/clock0 source. One static H_ensemble is the finite diagonal history-register direct sum; scalar progress/clocks uniform in history.",
+    "hierarchy": "lambda_i<=epsilon2^-i/[3(1+T_i)],i>=1; each scalar emission error and weighted old inverse L1tail<=epsilon/(3n). Premature sum lambda_i T_i<=epsilon/3.",
+    "raw_purity": "Exact P_raw(t)=sum_j p_j(t)^2 P_original(j), all branches retained. At selected cuts, error<=2epsilon^2.",
+    "source": "All original logical/Ref/E_F inputs; operator-source error<=epsilon at every T_j and all terminal t>=T_n. All actual couplings on from0.",
+    "terminal_quantum": "Input-independent occupation success>=1-epsilon^2; success polarization channel EXACT original final chart; known-program inverse with flagged/dummy failure has halfdiamond<=epsilon^2."
+  },
+  "consumers": [
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "independent_reviews_sha256": {
+    "review/P6_REPLICA_MM_AUTONOMOUS_CASCADE_RETURN_REVIEW_v01.md": "9500076a8dea52c8f8efbe5afc0e53662428d9c81feb41cd39afc84543830d03",
+    "review/P6_REPLICA_MM_AUTONOMOUS_SCALAR_GRID_REVIEW_v01.md": "7c35a56a061f3c26f2cc14e324cdbb17f35ffbcdc355703b94df552b7cf600e2"
+  },
+  "model_identity": "SAME accepted normal MM Z=d boundary carrier and Omega_d; NEW fixed positive sector-energy Hamiltonian deformation plus n polarized band leads. Undeformed MM and canonical JT unchanged.",
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "next_construction": "Construct a matching gravitational source/energy/clock/observable return for the retained continuum JT/Einstein consumer, including its actual normalized mixed-time observables and controlled remainder. Do not substitute another generic comb/receiver or declare the programmed MM deformation to be that physical return.",
+  "not_proved": [
+    "Declared sector-energy/lead/coupling deformation on the accepted normal MM carrier; NOT undeformed MM H=0/ADM, unchanged native canonical JT or real Einstein evaporation.",
+    "H_epsilon family: all couplings are fixed before each run; greater requested accuracy may change H. No fixed-H arbitrary-accuracy or exact finite-time disappearance claim.",
+    "Full original finite H/S/T/CX syntax with canonical basis/Bell/dyadic formation sources for the Renyi-two bin return; arbitrary unknown input/Ref allowed for the quantum-channel bound. No Haar/ordinary-entropy/arbitrary-mixture bin extension.",
+    "Known-program inverse is a per-instance qubit-word upper, at most7G plus the separately declared photon-pattern readout. No unknown-hidden-program decoder, efficient native synthesis, detector runtime or optimal physical budget.",
+    "Programmed U histories, static native polar-frame couplings and immutable programme memory are supplied model resources, not independently derived scrambling or Gamma_wedge evidence.",
+    "Preparation energy n and original normal Z=d admission probability p_d remain charged. No free or typical preparation, material local apparatus or physical clock construction.",
+    "Spacetime/collapse, mass/area/temperature/proper-time, continuum JT/Einstein mixed saddle/limit remainder, selected source independence/exposure and external C2/C4 identifications remain unfinished.",
+    "New numerical controls are quadratures/finite-frequency analogues; finite grids recur. They are not certified continuum enclosures or a simulation of the native MM cascade at the enormous proved clocks.",
+    "No original requirement waived; no new Lean declaration or original85-row completion credit."
+  ],
+  "original_atom": "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_source_sha256": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "proofs_sha256": {
+    "review/work/P6_REPLICA/CanonicalFriedrichsAutonomousEmission.md": "9e9ea1b084cc4e9f551883f5121587baf0c984ebb73c1dfbbafb9271d28d5f08",
+    "review/work/P6_REPLICA/CanonicalMMAutonomousEvaporation.md": "1afa8e7d8cec15bccdff32573881acd0022eb4f9f69497d94d8f0c93d289ed4e",
+    "review/work/P6_REPLICA/CanonicalNativePurityGridMargin.md": "de33b6ce35b853161a5fe91f682a74bba320bed1188bcbb1c39f58786c4baf08",
+    "review/work/P6_REPLICA/MMAutonomousClockFullPriorReturn.md": "8fc811e244132d1ca2daec1c91283c5ad9aeecbdc30422d1bcf325de5bf181fc"
+  },
+  "proved_component": "Autonomous source-energy transfer and full logical/Ref finite-clock realization with a uniform pre-run hierarchy, persistent approximate terminality, and exact original native Renyi-two joint-bin/supported-row return.",
+  "recorded_utc": "2026-11-06T03:49:31.080235+00:00",
+  "return_evidence": "review/execution/P6_REPLICA_MM_AUTONOMOUS_EVAPORATION_RETURN_v01.json",
+  "schema": "bh-MM-autonomous-clock-return-v1",
+  "status": "component_accepted"
+}

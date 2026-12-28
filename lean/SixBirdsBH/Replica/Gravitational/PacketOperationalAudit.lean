@@ -1,0 +1,83 @@
+import SixBirdsBH.Replica.Gravitational.PacketOperationalFrame
+import SixBirdsBH.Replica.Gravitational.PacketOperationalMoments
+import SixBirdsBH.Replica.Gravitational.PacketOperationalReturn
+
+/-!
+# Rejecting Axiom Audit — Operational Packet Family & Master Return (`prop:replica` (iv)–(v))
+-/
+
+-- PacketOperationalFrame.lean (39)
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.gram_determines_exposure_on
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opAmplitude
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opAmplitude_disjoint
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opBump
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opBump_abs_lt_radius
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opBump_smooth
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opBump_supp_interior
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opBump_window
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opCenter
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opMatrixBorel
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opMatrixMeas
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opNormalizer
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opNormalizer_pos
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opPhysicalFrame
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opPhysicalFrameOn
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opPhysicalFrameOn_exposure_eq_squareFrameOn
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opPhysicalFrameOn_gram
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opPhysicalFrame_exposure_eq_squareFrame
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opPhysicalFrame_gram
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opRadius
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opScaled
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opScaled_eq_div
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrameOn
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrameOn_continuous
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrameOn_gram
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrameOn_measurable
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrame_continuous
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrame_gram
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrame_measurable
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeight
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeight_contDiff24
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeight_disk_integral
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeight_integral_univ
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeight_nonneg
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeight_supp
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeight_supp_interior
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeights
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeights_measurable
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opWeights_nonneg
+
+-- PacketOperationalMoments.lean (6)
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.canonical_eight_packet_eighth_moment
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.normalized_family_eighth_moment
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.normalized_weight_eighth_moment
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.operational_family_eighth_moment
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.threshold_master_box
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.threshold_operational_box
+
+-- PacketOperationalReturn.lean (25)
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.canonical_eight_packet_prior_fubini
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.momentChannelAverage_eq_haar_of_map_eq_frameHaar
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opBasis_isUnit_of_formation
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opExposureOn_eq_labelU
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opExposureOn_map_eq_frameHaar
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opExposure_measurable
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opFormedBasis
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opFormedBasis_eq_on_formation
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opFormedBasis_isUnit
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opFormedBasis_measurable
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opReturnMatrixBorel
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opReturnMatrixMeas
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSafeBasis
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSafeBasis_eq_on_formation
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSafeBasis_isUnit
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSafeBasis_measurable
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrameOn_eq_reindex
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrameOn_posDef
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.opSquareFrame_posDef
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.operational_and_canonical_master_return
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.operational_packet_box_Haar
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.operational_packet_joint_formed_Haar
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.reindex_canonicalFullGramUnitary
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.reindex_cfc_sqrt
+#print axioms SixBirdsBH.Replica.Gravitational.PacketOperational.reindex_posSemidef

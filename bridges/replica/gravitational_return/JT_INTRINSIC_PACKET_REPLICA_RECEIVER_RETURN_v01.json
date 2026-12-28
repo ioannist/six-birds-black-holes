@@ -1,0 +1,133 @@
+{
+  "acceptance_input": {
+    "path": "review/execution/P6_JT_INTRINSIC_PACKET_REPLICA_RECEIVER_ACCEPTANCE_INPUT_20261111_v01.json",
+    "sha256": "601a8cc249e9b2eb01767736253b39a5d3334d32d8add4004ed5c42225062cb5"
+  },
+  "accepted_parent": {
+    "path": "bridges/replica/gravitational_return/JT_CANONICAL_PACKET_GRAVITATIONAL_RETURN_v01.json",
+    "sha256": "d738cb8e3a211cb433601e553d42e13e40efae61e65e7c99690016789fc5b8ba"
+  },
+  "after": "Actual packet trumpet/WP gluing defines intrinsic amplitudes and complete marking operator; leading mixed connection is an annulus between existing purity pairs. Full quantum/source normalization returns to F22, with actual finite-word nonzero conditional component and quantitative source window.",
+  "before": "Canonical gravity row/clock recognition and original finite-island comparison were proved; actual intrinsic connected JT contribution to the packet receiver and its OWN/control return were unpaid.",
+  "exact_remaining_gate": "Geometry Section9(23): actual positive/unital completion with observed O(lambda\u00b2) remainder and formed denominator bound; OR(23a): actual positive shared packet-sector law with SAME geometric episode/receiver sewing and positive formed mass, permitting uniform root control bound. Formal moments/coefficient convergence do not supply this premise.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "historical_criterion_snapshot": {
+    "original_mutable_path": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+    "required_payloads_and_statuses_unchanged": true,
+    "snapshot": {
+      "path": "review/execution/P6_JT_INTRINSIC_PACKET_REPLICA_RECEIVER_20261111_v01/RETAINED_INPUT_SNAPSHOT.json",
+      "sha256": "87aa1e62030a34d50b5cfeba8e10ec52e87cf58a8cc9225494291f079b7810c0"
+    }
+  },
+  "immutable_parent_review": {
+    "path": "review/P6_JT_CANONICAL_PACKET_GRAVITATIONAL_RETURN_DELTA_REVIEW_20261111_v01.md",
+    "sha256": "a64317b331155b7247df065ab4ee19c1d3c688f3b4ab591b24759986a948cf77"
+  },
+  "impact_classification": "Direct target gain at the original intrinsic-topology/actual-receiver child; central gap narrowed to actual positive completion/observed remainder. No original full atom/backlog closure.",
+  "independent_review": {
+    "path": "review/P6_JT_INTRINSIC_PACKET_REPLICA_RECEIVER_REVIEW_20261111_v01.md",
+    "sha256": "89c09d061c175779394622e53c64c9ad7fd58d53af20db79a1283ecceb470a19"
+  },
+  "key_results": {
+    "OWN_operator": "Complete L1=sumAj*dj+.5sumCjk*dj*dk includes handles and same-copy attachments. Quantum closed contour1 perpositive r and source. Classical formed-source normalizer is separate T[N_E]/T[D_E].",
+    "actual_finite_witness": "Specified short native word at BstarI, Cstar GHZ pair: actual both purity gradients v=21/256(e0+e1-e6-e7), full reference retained, nonzero leakage traced only after both releases.",
+    "complete_average": "Square B right invariance -> ideal relative Haar for any positive metric; complete common-metric Euler coefficients cancel. Actual finite compiled coefficient abs<=(epsilon+sqrtq)*Bgeom, formed first<=2epsilon*Bgeom/(1-q). Individual tagged sectors need not vanish.",
+    "conditional_component": "Actual leading tagged mixed annulus is lambda*v^T Cgeom v>0, no extra4. On explicit unchanged-Gaussian source neighbourhood coefficient>=cstar/2; mass>=exp(-12)d^160/(64!16!), d<=min(1/1024,1/4860,cstar/(14000gamma)).",
+    "geometry": "T_j=(1/pi)integral cos(bs)|f_j(s^2/2)|^2 ds; actual WP/trumpet/twist integrals. Cgeom positive definite, handle Aj<0, full W04>=(2pi\u00b2-6)product|Mj0|>0.",
+    "leading_mixed": "Purity seams already connect copies1-2 and3-4; leading intrinsic inter-group connection is ONE actual annulus at orderlambda, not the stronger29-hypertree orderlambda\u00b3 sector.",
+    "scope_guard": "Conditional source-instance positivity is not an unconditioned mean-sign or full positive-completion statement. Shortword is an explicit controller specialization, not every previous compiled word.",
+    "weights": "lambda=exp(-2S0); replacing b disks by(g,b) core costs lambda^(g+b-1), S0 independentD8."
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_controls": "49 exact Gamma score cells and wrong-Jacobian rejection; one full-reference/prefix/gradient-window control; one raw-Hamiltonian Frechet16-derivative control. No old replay.",
+  "new_exact_controls": [
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_metric_return_20261111/EXACT_SCORE_CONTROL.json",
+      "sha256": "ba73aa2c9b58c4f4c6fa6f881bd042e29cf9bdb2750fb0582285b9d4a53c5562"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_metric_return_20261111/conditional_witness_control.py",
+      "sha256": "a68f78a0db064182ddd2ab5c3a7713e3d7f380a6e2ef92a54aaef1cd6b5913b7"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_metric_return_20261111/CONDITIONAL_WITNESS_CONTROL.json",
+      "sha256": "476728699d48b608602c17cce42e471ef0ea75e3b68d81255f14936b33b2149c"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_metric_return_20261111/short_pulse_frechet_control.py",
+      "sha256": "0af789e4c947411f2efb3fbd82e85e82b323757b7d6fb0d5bd6b7ddd84941cc3"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_metric_return_20261111/SHORT_PULSE_FRECHET_CONTROL.json",
+      "sha256": "bcfd885afa3e5d5f6a849772e4916f5e8a659bd6f66fea155454d737fdefa232"
+    }
+  ],
+  "new_independent_reviews": 1,
+  "new_interfaces": [
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_intrinsic_replica_return_20261111/INTRINSIC_REPLICA_INTERFACE_v01.json",
+      "sha256": "825f8499aa0f24d73d241f94e64676f6aac815879edaf5ca21d5bc4f0611132c"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_metric_return_20261111/METRIC_RETURN_INTERFACE_v01.json",
+      "sha256": "811381ca379ca8aad5acfa2766139dbbff58241a27eaf8be1168d68085ca20b5"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_metric_return_20261111/CONDITIONAL_ANNULUS_INTERFACE_v01.json",
+      "sha256": "4bbbd9fe4c01c84c17634861349924084017ed8db7f06e71c6f026a0f9948e9f"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_short_pulse_intrinsic_witness_20261111/SHORT_PULSE_INTRINSIC_INTERFACE_v01.json",
+      "sha256": "c8bc53944cad75c8c8c3299ef10735f0dae70371928d66293a28634591c2e63b"
+    }
+  ],
+  "new_original_atom_credit": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_proofs": [
+    {
+      "path": "review/work/P6_REPLICA/JTCanonicalPacketIntrinsicReplicaReturn_20261111_v01.md",
+      "sha256": "b01ce34799e33cd36322a8aabc09172ca553306efa6d254c65d03442b546d73d"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCanonicalPacketMetricSensitivityReturn_20261111_v01.md",
+      "sha256": "d18070c5e1777b93065e50f2ac1186879167d14582ff0fe136a6b84c4e52918e"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCanonicalPacketConditionalAnnulusWitness_20261111_v01.md",
+      "sha256": "3e43744fefd532bbb925975d69795bd208e9363e66c3b84d578596821f0de86e"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCanonicalPacketShortPulseIntrinsicWitness_20261111_v01.md",
+      "sha256": "34d26f5b25812abfdf8692fe5c11c3cbe98c283cb28da70644a74c7470f5f27d"
+    }
+  ],
+  "next_direct_construction": "Construct ONE actual positive shared-sector packet realization from an independently specified intrinsic JT completion, with SAME fixed disk-normalized cap/activation vertices, source and quantum OWN normalization, and positive formed mass; earn Section9(23a) same-source geometric applicability or Section9(23) actual observed omitted-topology bound. Current concrete candidate: positive q-loggas TWO-sided HS/TFD packets, canonical scale independently checked from disk (2 M Bcal), plus actual matrix-to-JT/filtered-packet return; no law fitted to a few WP moments, no more coefficient/control helpers.",
+  "novelty": "No checked literature-priority claim; known JT/group/Gamma laws used for actual source and receiving construction.",
+  "old_producers_replayed": 0,
+  "original_coverage": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "Still unproved/partial: intrinsic fixed-order amplitudes and actual normalized receiver now paid; full positive same-source packet completion or actual controlled observed omission remains.",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "proved carried at accepted canonical model; no unproved completed finite-S0 source is transplanted into that row theorem.",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved carried at its declared controlled-process scope.",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved/partial: retained-source tagged response and common-metric laws are not full selected A-and-X-and-not-Gamma/all auxiliary adapters."
+  },
+  "original_endpoint": "Original intrinsic connected mixed F22 at same two release times with actual packet/activation/bath/copy seams, genuine JT topology weights, per-source quantum OWN norm and any classical source normalization. Full nonperturbative positive completion/remainder remains explicitly unproved.",
+  "recorded_utc": "2026-11-11T12:39:29.512393+00:00",
+  "repeated_accepted_reviews": 0,
+  "schema": "six-birds-intrinsic-JT-packet-replica-normalized-receiver-return-v1",
+  "scope": "Specified orientable intrinsic JT coefficient extension of accepted canonical packet/activation contour, fixed disk-normalized vertices; convergent fixed Euler-order amplitudes, exact normalized receiver return and actual short-word conditional annulus witness. No full finite-S0 positive topology completion or uniform omitted-order remainder.",
+  "scout_status": "Paperclip-first bounded primary study; no full-completion theorem imported/applied, no separate review.",
+  "separate_source_scout": {
+    "path": "review/work/P6_REPLICA/jt_intrinsic_replica_remainder_scout_20261111/SCOUT_FINDINGS.json",
+    "sha256": "882cd4a04f4512b20aacd3749659ca6b851a978af26cbec45eb080f30ae91610"
+  },
+  "six_birds_certificate": {
+    "applicability": "Fixed heated/filtered packet vertices, actual tracked cap episodes, same before-input B,C and reference seams, fixed disk boundary normalization; explicit short pulse specialization and complete common-metric versus tagged-copy distinction.",
+    "diagnosis": "External Gaussian pairings are not intrinsic JT cores; complete metric averages can hide source-instance tagged contributions; C0 control closeness cannot transfer metric derivatives.",
+    "endpoint": "Original intrinsic two-time four-copy gravitational replica functional, not an empty topology number.",
+    "independent_laws": "Actual JT action/Euler/trumpet/WP/cap sewing; square-frame right-unitary invariance and exact complex Gaussian score law; finite native exponential first variations with full carrier trace.",
+    "return": "Actual intrinsic coefficients contract with derivatives of the full normalized receiver. Source record yields positive actual finite-word mixed-annulus component; complete apparatus-averaged coefficients have separately proved cancellation/finite accuracy budgets."
+  },
+  "status": "ACCEPTED_INTRINSIC_FIXED_ORDER_GEOMETRY_AND_ACTUAL_FINITE_RECEIVER_RETURN"
+}

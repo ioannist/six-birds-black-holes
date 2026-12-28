@@ -1,0 +1,169 @@
+% \defterm occurrences in Sections 4-10 by paper/prep/tools/glossary_index.py.
+\section{Glossary}\label{app:m}
+
+This appendix collects the paper's defined terms. \ref{app:m-1} glosses the core vocabulary, most of it from
+Sections~\ref{sec:s01}--\ref{sec:s03}; an entry defined elsewhere gives its section. \ref{app:m-2} lists every defined term without an \ref{app:m-1} entry, with the section or sections where it is defined; the definition there is the one that governs.
+
+\subsection{Core vocabulary}\label{app:m-1}
+
+\begin{description}[leftmargin=0pt,itemsep=2pt,font=\normalfont\itshape]
+\item[127-qubit instance.] The selected Marolf--Maxfield relative-frame native experiment: a
+probability law over circuits on 127 qubits, with one diary qubit and no formation qubits.
+\item[Admitted context.] An ancilla count within the cap together with a legal word that starts at
+clock~0 and stays within the declared limits; a separate rule, the handler, may read its visible record (Appendix~\ref{app:b-2}).
+\item[Admitted terminal test.] Any test in the declared test language: at most two quantum gate layers on
+the current radiation register only, one round of \(Z\) measurements on all current radiation wires,
+and a free Boolean function of the whole bit string.
+\item[Ancilla cap.] The largest number of fresh ancillas a coherent decoder may use.
+\item[Balanced moments.] Unitary moments pairing equal numbers of \(U\) and \(U^\dagger\) copies, as
+in design accuracy and exact Haar moments (Appendices~\ref{sec:s05-iidlast} and~\ref{sec:s05-replica}).
+\item[Bell overlap.] The expectation of the \(\Phi^+\) projector on a pair.
+\item[Bondi mass.] The mass at a cut of future null infinity, at fixed retarded time
+(Section~\ref{sec:s04}).
+\item[Carrier.] The system on which a result is proved: a circuit, a finite source, or a spacetime with
+its fields. Results on different carriers are joined only where a stated map joins them.
+\item[Catalan entropy law.] On the uniform Dyck code, the log-Catalan entropy fails every exact affine
+area law by at least a quarter of its positive second difference, while inverse temperature still
+becomes asymptotically proportional to square-root mass (Appendix~\ref{sec:s08-catalan}).
+% gloss: Catalan entropy law
+\item[Clamped Hawking-style law.] The law that predicts one more bit of radiation entropy at each emission,
+up to the wire count, with its terminal row absorbing.
+\item[Classical operational recovery.] Recovery of the classical diary value across preparations by
+one fixed measurement on the accessible subsystem (Sections~\ref{sec:s02} and~\ref{sec:s03}).
+\item[Class-specific wire minima.] The fewest wires allowed in each of two stated classes of circuit.
+\item[Clock, cut.] The clock \(t\) counts the wires emitted so far; cut \(t\) separates those wires, the
+radiation, from the wires still in the hole.
+\item[Closure residual.] The six-coordinate shortfall vector of the closure theorem: the intrinsic
+prediction deficit, the island-law error, three shortfalls of interior wires and the shortfall below
+the Bell threshold.
+\item[Code sector.] A direct-sum block of a shared-centre code with a fixed central label; the declared
+area observable acts on it as the logarithm of its interior dimension (Sections~\ref{sec:s01} and~\ref{sec:s08}).
+\item[Coherent recovery, coherent recovery onset.] Recovery of a reference-entangled diary by one
+channel that preserves entanglement with the outside reference; the onset is the first clock at which
+exact coherent recovery needs no hole wire (Sections~\ref{sec:s02} and~\ref{sec:s03}).
+\item[Completion.] A joint state with separate YES and NO branches, each positive, whose \(AB\) part on
+each branch is that outcome's fixed full subnormalized block, its weight included.
+\item[Conditional closure theorem.] The exact Lean-core theorem of Section~\ref{sec:s03}, which derives
+the finite closure targets from its premises.
+\item[Conditioned.] Of a family of preparations: with the formation label fixed.
+\item[Constructed finite layer.] The finite layer on which the closure theorem is stated: a finite host
+of state spaces and descriptions, with admitted time-ordered operations, probability laws,
+instruments over whole prefixes, and a bounded translation to tests on the radiation.
+\item[Constructed host.] A finite set of preparation labels, admitted contexts and visible
+histories, each with its state and probability (Appendix~\ref{app:b-2}).
+\item[Constructed Matched-Smooth Realization.] The status of the four-dimensional history: regional
+constructions agree on open overlaps, with the same metric and the source data the joins use. Some
+installed source coefficients have only finite regularity at replay fronts, and the status does not
+make them smooth (Section~\ref{sec:s04}).
+\item[Decoded partner.] The \(C\) output of the five-qubit circuit after a CX from \(C\) onto \(L\) and
+then \(H\) on \(C\).
+\item[Depth budget.] An allowed number of gate layers.
+\item[Diary.] The input the recovery questions ask about: its basis value or, when it is Bell-paired
+with a reference, the quantum information it carries.
+\item[Early plateau, later plateau.] The formation-stage interval of the four-dimensional history, and
+its settled stage with the high-curvature profile fully on (Section~\ref{sec:s04}).
+\item[Exact code.] A stated finite quantity or identity recomputed exactly by a family of the
+verification script from the public code and certificates.
+\item[Finite closure targets.] The six conclusions of the closure theorem.
+\item[Finite island law.] The deterministic transition law, at a given entropy shift, on the whole
+declared grid of clock and rounded entropy, with an absorbing terminal row: from each reading it moves
+with probability one to a single successor. Agreement of the actual rows with it, where they occur, is
+a premise of the closure theorem, not part of the definition.
+\item[Finite readout.] A proved law, bound or attained construction for a quantity or operation tied
+to a puzzle, on the circuit's specified preparation and dynamics or linked to them by a stated
+identification.
+\item[Flag.] The YES or NO outcome of the bare \(\Phi^+\) Bell instrument on \(AB\).
+\item[Formation register, formation label.] The register whose basis values, the labels, index a
+specified finite set of formation inputs. The labels are inputs of the model, not a physical
+formation history.
+\item[Fully purified preparation.] The preparation whose formation register is maximally paired with an
+outside purifier and whose diary is Bell-paired with its reference.
+\item[Hadamard state.] A field state whose two-point function has the universal local short-distance
+singularity used to renormalize the stress tensor. In the four-dimensional history it is the propagated state, whose renormalized stress enters the source
+(Section~\ref{sec:s04}).
+\item[Handler.] Two uses. In the typed layer, a rule that may read the visible record of an admitted
+context (Appendix~\ref{app:b-2}). In the four-dimensional history, the site to which only classical
+records travel, along guarded routes (Section~\ref{sec:s04}).
+\item[High-curvature strip.] The thin radial band of the four-dimensional history where the curvature
+is high.
+\item[Interior-access budget.] The number of hole wires a recovery accesses.
+\item[Intrinsic prediction deficit.] The extra predictive Kullback--Leibler loss incurred by keeping
+only the chosen description of the microscopic history.
+\item[Lean-core, Lean-theory, Lean-focused, Standalone Lean.] Kernel-checked in the main core audit; in
+the wider theory audit; in a focused audit of named declarations, outside the two main audits; a
+separate Lean build with its own audit of axioms.
+\item[Legal chronological instrument.] A word of ticks, native instructions and infaller primitives,
+each with its declared support, in which every action occurs at the clock reached by the ticks
+before it (Appendix~\ref{app:b-2}).
+\item[Legal.] Of a schedule: every gate touches only wires still in the hole, no wire returns once
+emitted, and the declared rules on clocks, support, chronology and resources hold.
+\item[Linked comparisons.] Separately specified comparison objects whose connection to the circuit,
+or comparison-only role, is stated.
+\item[Mathlib.] Lean's standard mathematical library (Sections~\ref{sec:s01} and~\ref{sec:s13}).
+\item[Native.] Built from the declared gate language on the wires and ancillas available at each
+clock.
+\item[Page path.] An entropy trajectory with \(S_2(t)=\min\{t,n-t+\meff\}\) at every cut.
+\item[Partner-first outcome.] A record of the partner bit, then the bare Bell flag and the
+old-radiation \(Z\) bits.
+\item[Partner-projector insertion.] A measurement of the \(X\)-parity of the old radiation wires \(C\) and
+\(L\), which is the partner bit, made first.
+\item[Pauli-related.] Of a catalogue: its preparations come from one baseline by specified Pauli frame
+changes.
+\item[Physical Schur residual.] The measure of the diary directions that an access probe cannot see.
+\item[Published input.] A cited theorem from the literature that a Lean proof takes as a hypothesis.
+\item[Pure closed inputs.] Pure states of the whole physical carrier, with no outside reference or
+environment.
+\item[Rainbow circuit.] A five-wire legal schedule with one diary qubit and no formation register that
+prepares two Bell pairs and applies one Hadamard to the diary (Section~\ref{sec:s03}).
+\item[Receiver.] Two distinct objects. In Section~\ref{sec:s03-approx}, a prescribed
+\(1+1\)-dimensional model acting on the wires still inside, whose cost is accounted separately. In
+Section~\ref{sec:s04}, the local apparatus that captures chosen field degrees of freedom into material
+registers, where they are stored and read.
+\item[Reference infaller.] A designated freely falling observer of the four-dimensional history
+(Section~\ref{sec:s04}).
+\item[Rényi-2.] The radiation entropy \(S_2(\rho)=-\log_2\operatorname{tr}(\rho^2)\) in bits on
+circuits; in Section~\ref{sec:s04-entropy}, the compact-reader Rényi-2 entropy \(S_{2,\mathrm{rd}}\)
+uses natural logarithms (nats).
+\item[Resource conclusion.] The conclusion of the closure theorem that needs only legality and the
+ancilla cap. Before the coherent recovery onset no radiation-only channel or native code recovers
+exactly; from it on, an explicit native code attains the least gate depth at that cap.
+\item[Restricted readouts.] Readouts that hold only within their stated restrictions.
+\item[Rows.] The conditional laws of the next step given the current clock and entropy value.
+\item[Saturates.] A pure input saturates at cut \(t\) when its conditioned classical radiation entropy
+reaches \(\min\{t,n-t\}\).
+\item[Sector label.] A name for a code sector.
+\item[Shells.] Catalogue entries at a fixed exterior mass and charge \((M,Q)\) in the stationary
+Reissner--Nordström model, admitted when they lie on the outer branch \(r>|Q|\) with the allowed index and
+charge slot (Section~\ref{sec:s08}).
+\item[Single-wire bins.] The individual single-qubit \(Z\)-measurement outcome distributions on the
+emitted radiation (Section~\ref{sec:s03}).
+\item[Source-linked.] Of a readout: proved on the circuit's own preparation and dynamics, or reaching
+them through an identification stated with it.
+\item[Strictness witness.] A pair of admitted inputs or histories that a coarser view cannot tell
+apart while a declared finer view or test can.
+\item[Supported Petz map.] The recovery map built from the formation-averaged access channel, with the
+maximally mixed diary as reference.
+\item[Synthesis decision, find-or-none.] Oracle tasks under the two-code membership promise: deciding
+whether a correct code exists, or returning one if present (Section~\ref{sec:s07}).
+\item[Typed description.] A description that declares which states it applies to and which values it
+can return (Appendix~\ref{app:b-2}).
+\item[Uninserted.] Of a readout: the partner bit is not measured.
+\item[Valid cut.] A clock at which the named pair exists, one wire in the radiation and one in the hole.
+\item[Whole-prefix instrument.] An instrument that runs the lawful operations up to a chosen clock,
+keeps the visible record, and sums over the unrecorded Kraus histories, keeping live ancillas
+(Appendix~\ref{app:b-2}).
+\item[Wire.] One physical qubit of a circuit; the wire count \(n\) counts the original scheduled qubits.
+\item[Within-class entropy.] On a uniform catalogue, the logarithm of the size of a class of inputs
+sharing one exterior description (\(\log_2\) in bits in Section~\ref{sec:s02}; \(\ln\) in nats in
+Section~\ref{sec:s08}).
+\item[Witness.] For non-joint access: a pair of positive-probability histories with the same admitted
+record and different partner bits.
+\item[Written analysis.] A written proof in the proof supplement, used only for continuum steps that a Lean proof takes as hypotheses.
+\end{description}
+
+\needspace{8\baselineskip}
+\subsection{Other defined terms}\label{app:m-2}
+
+Each term is followed by the section that defines it.
+
+\input{appendices/app_m_index}

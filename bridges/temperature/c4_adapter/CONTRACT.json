@@ -1,0 +1,26 @@
+{
+  "absolute_coefficient_premise_retained": true,
+  "availability": "bridges/temperature/c4_adapter/AVAILABILITY_v01.json",
+  "availability_sha256": "ca4c82fb99ef72d049334398c59eeffe6aa76bd8385e3039c3757d7e55bc3d56",
+  "criterion": "Hash-pin delivered C4 theorem and prove area/entropy/units adapter; otherwise retain external coefficient premise.",
+  "existing_checked_conditional_return": {
+    "acceptance": "review/execution/P7_TEMP_NORM_ACCEPTANCE_v01.json",
+    "acceptance_sha256": "a187c59e49f27f95670bca6cfe418fa891361b1529ec574a5e1120cca30a7066",
+    "accepted_milestone": "P7.TEMP_NORM",
+    "new_lean_roots": 0,
+    "roots": [
+      "SixBirdsBH.Thermodynamics.Norm.recognized_normalization_return",
+      "SixBirdsBH.Thermodynamics.Norm.PhysicalCurve.actual_source_curve_return"
+    ]
+  },
+  "matching_duties": {
+    "finite_coefficient": "An external carrier Y, area/entropy readouts and actual shell embedding iota; positive a,alpha,mu,sigma,G,hbar; alpha=G^2*mu^2; actual area/entropy recognition on two adjacent source shells; external affine S=A/(4G*hbar)+C law at those points. The accepted adapter derives coefficient, spacing, reference offset and source beta.",
+    "physical_curve_derivative": "If claiming derivative of the actual external entropy function, separately supply global M>0 area=16*pi*G^2*M^2 and entropy=A/(4G*hbar)+C laws plus actual source recognition.",
+    "source_scope": "Whole original neutral physical joint fibers use C=0. D3 area-operator entropy units, conditional pointwise Einstein algebra and the thermodynamic charge-work law are distinct from delivered absolute-area identification."
+  },
+  "milestone": "P7.C4_ADAPTER",
+  "milestone_complete": false,
+  "next_local_active_milestone": "P7.FIRST_LAW",
+  "schema": "bh-c4-adapter-contract-v1",
+  "status": "waiting_external"
+}

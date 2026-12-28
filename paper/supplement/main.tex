@@ -1,0 +1,77 @@
+% Proof supplement: written proofs of the continuum steps that the Lean theorems take as hypotheses.
+% Build (after the paper, whose labels it reads): latexmk -pdf -outdir=build main.tex   (from paper/supplement)
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{mathtools}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathrsfs}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\usepackage{enumitem}
+\usepackage[numbers]{natbib}
+\usepackage{xr-hyper}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{orcidlink}
+\externaldocument[P-]{../manuscript/build/main}
+\input{../manuscript/macros}
+\input{../manuscript/includes/release_metadata.tex}
+\numberwithin{equation}{section}
+\setlist[enumerate]{leftmargin=*, itemsep=2pt, topsep=4pt}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\raggedbottom
+\preto{\section}{\Needspace{12\baselineskip}}
+\preto{\subsection}{\Needspace{11\baselineskip}}
+\setlength{\LTcapwidth}{\linewidth}
+\DeclareRobustCommand{\lean}[1]{\ifmmode\text{\ttfamily\small #1}\else{\ttfamily\small\renewcommand{\_}{\textunderscore\allowbreak}#1}\fi}
+\newcommand{\doi}[1]{%
+  \begingroup
+  \def\UrlBreaks{\do\/\do-\do.}%
+  \def\UrlBigBreaks{\do\/}%
+  \def\UrlNoBreaks{\do0\do1\do2\do3\do4\do5\do6\do7\do8\do9}%
+  \urlstyle{rm}\textsc{doi}:\,\href{https://doi.org/#1}{\nolinkurl{#1}}%
+  \endgroup
+}
+\title{Proof supplement to\\ ``Six black-hole puzzles on one five-qubit evaporation circuit''}
+\author{Ioannis Tsiokos\,\orcidlink{0009-0009-7659-5964}}
+\date{\manuscriptversion\quad\manuscriptdate}
+\begin{document}
+\maketitle
+\input{sections/s00_scope}
+\input{sections/s_typea}
+\input{sections/s_action}
+\input{sections/s_subcritical}
+\input{sections/s_shear_news}
+\input{sections/s_geometry}
+\input{sections/s_formation}
+\input{sections/s_source}
+\input{sections/s_stress}
+\input{sections/s_penrose}
+\input{sections/s_collapse}
+\input{sections/s_stationary}
+\input{sections/s_early}
+\input{sections/s_entropy}
+\input{sections/s_terminal}
+\input{sections/s_normalflux}
+\input{sections/s_retimed}
+\input{sections/s_emission}
+\input{sections/s_replica}
+\input{sections/s_thermal}
+\input{sections/s_moduli}
+\input{sections/s_realizations}
+\input{sections/s_jt}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

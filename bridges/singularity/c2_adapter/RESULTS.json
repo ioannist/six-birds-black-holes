@@ -1,0 +1,90 @@
+{
+  "acceptance_record": "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/ORIGINAL_C2_ACCEPTANCE.json",
+  "accepted_new_bridge": {
+    "path": "bridges/singularity/c2_adapter/KERR_COVER_CAUSAL_TOPOLOGY_RETURN_v01.json",
+    "sha256": "8683bf1bf39e660fda53636b5095eb46cef114b4fa669fd8b7b5a52bdc47787a"
+  },
+  "accepted_scope": "Optional imported positive stationary geometric/causal/capacity marginal: actual Schwarzschild/Kruskal AND every nonzero subextremal Kerr family, full native carriers, actual patch/profile convergence topology, maximal analytic targets and required event/bifurcation/future-Cauchy readouts. Exact stationary/nonstationary regime distinction; no imported quantum/area coefficient.",
+  "checks": "Pinned parent local import/source/axiom receipts carry; new Kerr boundary54public/130owned/50038deps/std3 and current umbrellaPASS. Written continuum/maximality/global causal returns are explicitly distinguished from Lean mechanization.",
+  "components": [
+    {
+      "path": "bridges/singularity/c2_adapter/SCHWARZSCHILD_SOURCE_RETURN_v01.json",
+      "sha256": "e52b13585107fb78e374f44b26a5957433963b7a7a836c3e922368fb501cd6f6"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/CAUSAL_CURVE_CLASS_RETURN_v01.json",
+      "sha256": "a00becee5ec0ae4642d6c38fa3f5825416b5f229ea8d511ccf9a29c2ba2dc5ce"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/SCHWARZSCHILD_PHYSICAL_HORIZON_RETURN_v01.json",
+      "sha256": "89ec63521124045123546eeb93344fdd3634e9cf9e11b627bfca6586811077f2"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/KERR_NATIVE_CAPACITY_PROFILE_RETURN_v01.json",
+      "sha256": "6d3b30b834eef843ffa6db869036e14ad9432354af2ca55b10190c815c8236ce"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/SCHWARZSCHILD_MAXIMAL_ANALYTIC_RECOGNITION_v01.json",
+      "sha256": "527d392612383b84a13b18f91d4ec28c6104dd3cf7b36ebfe8de553a3615fee4"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/SCHWARZSCHILD_FINITE_NATIVE_CAPACITY_RETURN_v01.json",
+      "sha256": "90ce520c81ee6a2bb39fa0112c574ff93853eff8eb3c34f1354f19a33b382ab8"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/SCHWARZSCHILD_NATIVE_CAPACITY_PROFILE_RETURN_v01.json",
+      "sha256": "27b0b7ebea2ed777810dbf12c2e96f5ff4c77321871c2f16c6fea9b1a9dc505e"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/FULL_NATIVE_KERR_CAPACITY_PROFILE_RETURN_v01.json",
+      "sha256": "787579eb5cf5c2e0ec1ae0b508f60e6983804db5d3d639655a22ea4e06e59e9b"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/KERR_NATIVE_ANALYTIC_MAXIMALITY_RETURN_v01.json",
+      "sha256": "edd5d20993e0eb28bb0c55ecdf525fb18cf72a618e38f3505150039234ac0381"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/KERR_GLOBAL_HORIZON_RETURN_v01.json",
+      "sha256": "803eb00c49c93aa881396f174d25b5b7eacd0efb62afbb7052c648fd8b481994"
+    },
+    {
+      "path": "bridges/singularity/c2_adapter/KERR_COVER_CAUSAL_TOPOLOGY_RETURN_v01.json",
+      "sha256": "8683bf1bf39e660fda53636b5095eb46cef114b4fa669fd8b7b5a52bdc47787a"
+    }
+  ],
+  "focused_repair_input": {
+    "path": "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/ORIGINAL_C2_ACCEPTANCE_INPUT_WITH_REPAIR.json",
+    "sha256": "5fb810cda639f690b39c1bb1c31a4e7adfa10014662765a6adee1fdfe39ce514"
+  },
+  "full_goal_complete": false,
+  "generic_sibling_C2_complete_claimed": false,
+  "goal_status": "active",
+  "independent_review": {
+    "path": "review/P7_C2_ORIGINAL_ACCEPTANCE_REVIEW_20261110_v01.md",
+    "sha256": "038a6386190539133cd8277895edc8dcf8d03bbfd208d54c97ae1e57aabd437a"
+  },
+  "literature_novelty": "Classical stationary geometry is established literature; this milestone proves the actual consuming family/topology/cover/capacity return, not new physical Kerr laws.",
+  "milestone": "P7.C2_ADAPTER",
+  "new_original_acceptance_reviews": 1,
+  "new_original_task_credit": 1,
+  "new_public_Lean_theorems_this_turn": 54,
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_acceptance": "Match causal-patch cover, capacities, topology and evaporating/stationary regime; joint foreclosure needs marginal implication proof.",
+  "original_requirements_waived": false,
+  "physical_duties_still_open": {
+    "A:F36_CURVATURE_COMPLETION": "Matching physical quantum observer/probe/curvature/capacity/resource return; no Planck-scale singularity repair from classical analytic maximality.",
+    "A:TEMPERATURE_ABSOLUTE_C4_MATCH": "External C4 absolute area/entropy coefficient, actual source/unit/reference/global-curve matching.",
+    "A:THERMAL_HAWKING_RECOGNITION": "Actual emitted gravitational/Hawking mode state, fixed Hamiltonian, instrument/package and physical clock/error return.",
+    "A:TRANSLATION_PHYSICAL_OBSERVER_GLOBAL_RECOGNITION": "Actual genuinely evaporating nonstationary T4/T5/P9 source/observer/clock/state/readout matching; stationary certificate does not pay it.",
+    "four_broad_physical_replica_atoms": "Continuum JT/Einstein, physical evaporation clock, broad finite-and-island comparison and selected-source independence/exposure remain unfinished."
+  },
+  "recorded_utc": "2026-11-10T14:26:06.933057+00:00",
+  "reviewed_initial_input": {
+    "path": "review/execution/P7_C2_KERR_GLOBAL_HORIZONS_20261110_v01/ORIGINAL_C2_ACCEPTANCE_INPUT.json",
+    "sha256": "91526221acddd3152c8a5ee9cb782c248fa4adb8e1ce645ed72903590ccb0257"
+  },
+  "schema": "bh-original-c2-stationary-geometric-marginal-accepted-v1",
+  "source_direction": "Positive local geometric laws actually copied, compiled and applied here. No joint-negative foreclosure or generic sibling all-C2 completion is used.",
+  "status": "accepted_verified_import_and_actual_stationary_BH_adapter",
+  "unchanged_original_scope": true
+}

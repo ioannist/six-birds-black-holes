@@ -1,0 +1,97 @@
+{
+  "after": "On unchanged original sites/cells/whole-volume weights, actual native paths precede contexts/queries; whole-path retention returns to endpoint incidence on native order-convex windows, and the full finite minimum equals the actual all-measurable-cut step-kernel infimum at every stage.",
+  "artifacts_sha256": {
+    "lean/SixBirdsBH/Singularity/C2/SchwarzschildCapacity.lean": "cbcacda682973e0dacd69a854e4896d76e4ea10c8cc1a8b6a825c8a210392e7d",
+    "lean/SixBirdsBH/Theory.lean": "31d2dad099a9119161074683983de4d40703593d3990ca9296cac213a7a304be",
+    "lean/vendor/c2_kerr_capacity_manifest.json": "1f1dbd1b49c053374fb130a5a04434b3883b125c693a3a0bf2846d25e3fd27d0",
+    "lean/vendor/c2_schwarzschild_manifest.json": "0313efd8c72a941ac6ae24451fce0e8b0c4b23d530e6067cb24da88a2121857b",
+    "review/execution/P7_C2_SCHWARZSCHILD_CAPACITY_20261110_v01/AXIOM_CHECK_a2.log": "f39586361044571da8f6028b162ab6a2bd980b220cdb13f58fd9443200e5c5dd",
+    "review/execution/P7_C2_SCHWARZSCHILD_CAPACITY_20261110_v01/CapacityAxioms.lean": "04508c28721a7f6d1a85e919d77435eb30e1b9e4d3a42d4361afd8fe359c1a57",
+    "review/execution/P7_C2_SCHWARZSCHILD_CAPACITY_20261110_v01/SOURCE_AND_AXIOM_CHECK_a2.json": "85a296742b82f4ee355ba8e8d7911aa6b7fa4b8bd98fa58a5810bc21718e6c43",
+    "review/execution/P7_C2_SCHWARZSCHILD_CAPACITY_20261110_v01/UMBRELLA_JOIN.json": "ac62b505f5bf3cadb0d20520a144fa1573b885756b72b09db7c00091e9e570c2",
+    "review/work/P7_C2/SchwarzschildFiniteProtocol_20261110_v01.md": "ab86eb74acdcc3110b809175cd43ff3794d45050a1ba1b7f8830715e7a55b4ef"
+  },
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 39416,
+    "roots": 91
+  },
+  "before": "Actual Schwarzschild sampling and native context geometry were available, but no BH whole-path channel/cut protocol with an exact all-measurable-cut finite descent had been checked.",
+  "controls": [
+    "Zero-length subarcs and both endpoints use actual chain rule and nonnegative cone scaling.",
+    "Zero-weight labels retained with zero capacity, no division by mass.",
+    "Diagonal channel incidence is zero; collision error is explicitly left to the analytic return.",
+    "Outside-window labels remain in full alphabet with zero incidence.",
+    "Continuum cuts are all lawful measurable cuts; no minimizing cut is supplied or assumed cell-constant."
+  ],
+  "current_umbrella_join": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_CAPACITY_20261110_v01/UMBRELLA_JOIN.json",
+    "sha256": "ac62b505f5bf3cadb0d20520a144fa1573b885756b72b09db7c00091e9e570c2"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "target_gain_on_actual_Schwarzschild_finite_capacity_and_whole_path_matching_child",
+  "independent_acceptance_review": false,
+  "literature_novelty": "Not claimed; actual finite law application and BH source matching.",
+  "new_import_modules_compiled": 0,
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 20,
+  "not_proved": [
+    "Native kernel/selector/diagonal L1 limit, cofinal window applicability and full continuum profile return by this finite identity alone.",
+    "All-measurable literal-site selector convergence; that broader claim can fail.",
+    "Complete original C2, Kerr global event/Cauchy/maximality, genuine evaporation, quantum/Hawking/observer/resource matching or C4."
+  ],
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "proof": {
+    "path": "review/work/P7_C2/SchwarzschildFiniteProtocol_20261110_v01.md",
+    "sha256": "ab86eb74acdcc3110b809175cd43ff3794d45050a1ba1b7f8830715e7a55b4ef"
+  },
+  "public_theorem_roots": [
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.productFuture_smul",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.arc_between",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.NativePath.causal",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.NativePath.endpoints",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.NativePath.between",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.NativePath.trace_subset_iff",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.path_nonempty",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.retained_iff",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.named_retained_iff",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.density_diagonal",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.density_endpoint_formula",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.cell_measurable",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.cell_weight",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.cell_finite",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.cell_disjoint",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.capacity_nonneg",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.zero_weight_capacity",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.step_integrable",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.finiteMinimum_eq_finiteCellValue",
+    "SixBirdsBH.Singularity.C2.SchwarzschildCapacity.finiteMinimum_eq_all_measurable_step_infimum"
+  ],
+  "recorded_utc": "2026-11-10T12:55:34.707411+00:00",
+  "review": "Author and root focused mathematical self-review of actual construction and generic-law applicability. Three routine elaboration/typeclass repairs; accepted parent evidence carries. No new independent whole-milestone review.",
+  "schema": "bh-schwarzschild-finite-native-capacity-return-v1",
+  "scope": "Every positive mass and every original finite stage. Same full native Kruskal target, sphere, causal order, sampler, alphabet, whole cells and native volume. Exact finite equality for arbitrary disjoint fixed native boundary sets; no selector convergence inferred. Endpoint formula needs proved native order convexity, satisfied by the original named contexts.",
+  "six_birds_return": {
+    "actual_return": "finiteMinimum_eq_all_measurable_step_infimum and density_endpoint_formula.",
+    "constructed_applicability": "Actual finite native path syntax from original NativeCausal; genuine subarc derivatives and cone preservation; complete chosen traces; original subtype-image cells, exact measure transport, disjointness/finite mass; zero diagonal and actual fixed-query finite boundary.",
+    "currency": "Products of actual original whole-cell spacetime volumes; no probability, area/entropy or quantum-record normalization.",
+    "independent_law": "Already-proved C2NativeContinuumMinimum.stepKernel_continuumMinimum_eq: Boolean cell cuts and arbitrary measurable cuts have equal minimum for a finite disjoint measurable finite-mass zero-diagonal step kernel.",
+    "target": "Separate original Schwarzschild native finite capacity-profile matching, preserving full native sample labels and paths."
+  },
+  "source": {
+    "path": "lean/SixBirdsBH/Singularity/C2/SchwarzschildCapacity.lean",
+    "sha256": "cbcacda682973e0dacd69a854e4896d76e4ea10c8cc1a8b6a825c8a210392e7d"
+  },
+  "source_and_axioms": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_CAPACITY_20261110_v01/SOURCE_AND_AXIOM_CHECK_a2.json",
+    "sha256": "85a296742b82f4ee355ba8e8d7911aa6b7fa4b8bd98fa58a5810bc21718e6c43"
+  },
+  "status": "kernel_checked_original_Schwarzschild_whole_path_finite_minimum_to_all_measurable_step_infimum"
+}

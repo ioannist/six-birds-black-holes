@@ -1,0 +1,59 @@
+{
+  "schema": "original_radial_post_threshold_continuation_return_v1",
+  "id": "ORIGINAL_RADIAL_POST_THRESHOLD_H0_CONTINUATION",
+  "status": "PROVED_AT_ORIGINAL_REGULATED_RADIAL_POST_THRESHOLD_H0_GRADE",
+  "accepted_utc": "2026-11-13T10:51:27.729260+00:00",
+  "parent_obligation": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_full_obligation_complete": false,
+  "statement": "For fixed original source/resources/gamma>0 and all sufficiently small original eta satisfying explicit known-data scalar tests, the SAME actual regulated semiclassical radial solution continues through H0=1/8, beyond its accepted Planck-curvature event, with finite sector mass/curvature at each fixed eta. A mass-independent signed-current completion earns Q/B/Z/r and positive exterior radius; canonical positive-radius fields and exact shell/inner monotonicity derive the finite mass needed for regular-axis continuation. No stopping cap, unknown future mass/TV/clock norm or extended late footprint is assumed.",
+  "quantifiers": "Fixed original actual source/resources/gamma>0 first; all sufficiently small original eta satisfying known-data tests. The same DF/Ref/ORIGINAL_E_F source state and original incoming affine clock remain.",
+  "regularity": "Original bounded-sector thin positive-shell model; finite mass and sector curvature for each fixed eta through H0=1/8. No bound uniform as eta tends to zero and no commonC2 shell value asserted.",
+  "new_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/post_threshold_core_return/MassIndependentCurrentCompletionAndH0Continuation_v01.md",
+      "sha256": "bebbaa5f1024dc5177b941ac40255a89c325e47b2bda4453070635bf04eb0c41"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/post_threshold_core_return/MassIndependentCurrentCompletion_exact_checks_v01.json",
+      "sha256": "ef187f523c1478a25ad404600b35780d9096d76cb95ad5ecb2be8f549d5754d2"
+    }
+  ],
+  "candidate": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/post_threshold_core_return/ORIGINAL_RADIAL_POST_THRESHOLD_CANDIDATE_v01.json",
+    "sha256": "1c9fefb06f21e935e18a466fbe4173a595f5c7d69fd07ea74009e531ce4a548d"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_ORIGINAL_RADIAL_POST_THRESHOLD_ACCEPTANCE_20261113_v01.md",
+    "sha256": "167279c59810a091ad747f949499b0b4011c0da3e450c5a003732d00406d17ed"
+  },
+  "accepted_evidence_reused": [
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_RADIAL_CURVATURE_EVENT_RETURN_v01.json",
+      "sha256": "22454560fded16644ce609b4347a17267d429ab8e1bd1690db04dcbc7749a851"
+    },
+    {
+      "path": "review/P9_ORIGINAL_RADIAL_CURVATURE_EVENT_ACCEPTANCE_20261113_v01.md",
+      "sha256": "93132b977b4b25195893f2cbd3df8c29ea766dd15f3ce03b121a9af2663a6162"
+    }
+  ],
+  "proof_chain": [
+    "Known-profile Taylor remainder and exact cubic anomaly completion control physicalQ independently of mass and total variation.",
+    "Accepted Riccati/velocity/radius barriers now close without a stopping cap.",
+    "Native negative optical slope earns a positive exterior radius without mass assumptions.",
+    "Canonical X,Y bounds on the positive-radius exterior, division-free shell jump and inner monotonicity DERIVE finite mass for regular-axis continuation."
+  ],
+  "no_unpaid_future_mass_TV_clock_premise": true,
+  "mechanization": "Written analytic proof and focused independent acceptance;10 new exact identity/arithmetic checks, no new Lean export or numerical evolution.",
+  "not_claimed": [
+    "Uniform curvature bound as eta tends to zero",
+    "Evaporation or global endpoint",
+    "Late interacting full-footprint/worldtube applicability",
+    "Whole-radiation,4D or C4 completion",
+    "New original85 row or Lean export"
+  ],
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_models": 0,
+  "new_Fable_calls": 0,
+  "accepted_reviews_repeated": 0
+}

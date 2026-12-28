@@ -1,0 +1,680 @@
+\section{The four-dimensional history: exterior, endpoint and curvature event}\label{sup:geo}
+
+This section proves the continuum steps behind items~3, 4, and~8 of Theorem~\ref{P-thm:history}.
+Section~\ref{sup:geo-metric} constructs the global metric of the history across its six spacetime regions,
+installs the curved dynamic train inside the quiet regular-axis hull, and records the acyclic eleven-stage
+parameter order (Table~\ref{tab:sup-11stage}).
+Section~\ref{sup:geo-mass} derives the Bondi mass and its zero late limit; Section~\ref{sup:geo-curv}
+computes the retarded null-frame Ricci identities and exterior collar positivity; Section~\ref{sup:geo-complete}
+proves future completeness of every causal geodesic; Section~\ref{sup:geo-rays} establishes the global
+outgoing ray bijection and absence of an event horizon; Section~\ref{sup:geo-shell} tracks the reference
+infaller into the quiet hull, establishes raw capture clearance, constructs the conformal Planck curvature
+shell, and proves finite-time exit of displaced geodesics; and Section~\ref{sup:geo-lean} records the
+correspondence with Lean. The source and its field equations are treated in Sections~\ref{sup:source}
+and~\ref{sup:stress}.
+
+To help the reader navigate the coupled four-dimensional block (Sections~\ref{sup:geo}--\ref{sup:term}),
+Table~\ref{tab:sup-scales} summarizes the principal radii, dates, and scaling exponents together with their
+ordering inequalities and defining sections.
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.49\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}@{}}
+\caption{Master scale and parameter ordering for the four-dimensional history (Sections~\ref{sup:geo}--\ref{sup:term}).}\label{tab:sup-scales}\\
+\toprule
+Symbols & Role and ordering inequalities & Defining section\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\ref{tab:sup-scales}, continued.}}\\
+\toprule
+Symbols & Role and ordering inequalities & Defining section\\
+\midrule
+\endhead
+\multicolumn{3}{@{}l}{\emph{Radial scales (macroscopic units of \(M\), except Planck shell where \(\mathsf M=M/\ell_{\rm P}\)):}}\\
+\(r_0, c_c, \rho_{\rm ax}\) & Dynamic train radius \(r_0=a_{\rm tr}^{\gamma_{\rm tr}}\ll\tfrac12 c_c\), shell radius \(c_c<\min(\tfrac14\rho_{\rm ax},0.02T_{\rm ax}^-)\), quiet hull \(\rho_{\rm ax}<\tfrac14\) & Sections~\ref{sup:geo-metric}, \ref{sup:geo-shell}\\
+\(R_{\rm sp}, \Lambda R_{\rm sp}\) & Exterior splice annulus \([R_{\rm sp},\Lambda R_{\rm sp}]\) (\(\Lambda>1\), \(\log\Lambda\ge c_0/k\)) & Sections~\ref{sup:geo-metric}, \ref{sup:form-splice}\\
+\(R_{\rm sh}, b\) & Early loss shield \(R_{\rm sh}\ge 4\Lambda R_{\rm sp}\); retiring tube \(b\ge 4R_{\rm sh}\), \(b\ge 4096M_T\) & Section~\ref{sup:geo-metric}\\
+\(R_{\rm gap}, R_I, R_K\) & Early-retarded gap / strip overlap radii; compact gluing ball \(R_K>\max(2b,R_I,R_{\rm gap})\) & Sections~\ref{sup:src-assembly}, \ref{sup:st-ref}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Dates and clocks (advanced \(v\), global time \(t\), retarded \(u\), collector clock \(s\)):}}\\
+\(v_0, S, v_H, v_{\rm c}\) & Glue onset \(v_0<S-4\); pulse \([S,S+\Delta]\) (\(\Delta<8\)); marginal mark \(v_H=S+8\); static join date \(v_{\rm c}=v_*+2(\Lambda R_{\rm sp})^\alpha\) & Sections~\ref{sup:geo-metric}, \ref{sup:form-metric}\\
+\(T_{\rm ax}^\pm, t_{\rm train}^\pm, t_{\rm exit}, t_{\rm Pl}^\pm\) & Small quiet-hull margins \(T_{\rm ax}^\pm>0\) (distinct from collector dates \(T_\pm\) below); reserved hull dates \(t_{\rm ax}-T_{\rm ax}^-<t_{\rm train}^-<t_{\rm train}^+<t_{\rm exit}<t_{\rm Pl}^-<t_{\rm Pl}^+<t_{\rm ax}\) & Sections~\ref{sup:geo-metric}, \ref{sup:geo-shell}\\
+\(t_{\rm guard}, T_{\rm off}, T_a, t_{\rm int}\) & Field guard \(t_{\rm guard}\); final field-off slice \(T_{\rm off}\); synchronized acoustic ready cut \(T_a>t_{\rm guard}\); late compact transition \(t_{\rm int}>t_{\rm guard}\) & Sections~\ref{sup:geo-metric}, \ref{sup:src-assembly}, \ref{sup:st-state}, \ref{sup:ent-wave}\\
+\(U_0, u_{\rm h}, u_{\rm rel}, u_d\) & Large early cutoff \(U_0>16b\) (fixing \(1-\xi=\epsilon/(-u)\) on \(u\le-U_0/4\)); release \(1\le u_{\rm h}<u_{\rm rel}\); late threshold \(u_d>u_2=u_{\rm rel}+3\) & Section~\ref{sup:geo-metric}\\
+\(T_-, T_+, s_{\rm col}\) & Exterior collector calendar (distinct from \(T_{\rm ax}^\pm\)): raw \(F/D\) plate \(T_-=65.84\); delayed replay \(T_+=T_-+800\); late collector \(s_{\rm col}\ge 830\) & Sections~\ref{sup:geo-shell}, \ref{sup:early-times}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Exponents and tied quantum scale:}}\\
+\(k, \alpha, \beta, a, \sigma\) & Stock tail \(0<\sigma<a<k<\tfrac1{16}\); Weyl exponents \(\beta=2k\), \(\alpha=1-2k\) & Section~\ref{sup:geo-metric}\\
+\(\beta_{\rm tr}, \gamma_{\rm tr}\) & Train pitch/radius exponents \(0<\beta_{\rm tr}<\tfrac4{93}\), \(\tfrac{2\beta_{\rm tr}}9<\gamma_{\rm tr}<\tfrac{\beta_{\rm tr}}4\) (benchmark \((\tfrac1{100},\tfrac9{4000})\)); \(\delta_{\rm tr}=a_{\rm tr}^{\beta_{\rm tr}}\), \(r_0=a_{\rm tr}^{\gamma_{\rm tr}}\), \(\varepsilon=8\pi\mathsf M^{-2}=c_\varepsilon a_{\rm tr}^{8/3}\) & Sections~\ref{sup:geo-metric}, \ref{sup:st-state} (Table~\ref{tab:sup-bench})\\
+\(\zeta_{\rm tr}, \gamma_{\rm grow}\) & Late growing-core pressure-step exponents \(0<\zeta_{\rm tr}<\gamma_{\rm grow}<1\) & Sections~\ref{sup:src-assembly}, \ref{sup:st-ref}\\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\subsection{The metric}\label{sup:geo-metric}
+
+To combine an initially static, subcritical regular-centre past with a transient trapped band, a complete outgoing null infinity with vanishing Bondi mass, and a quiet regular-axis interior able to host both the curved dynamic train and the Planck curvature shell, the spacetime joins six regions into one smooth spherical background (Figure~\ref{fig:sup-4d-patches}, later carrying compact core devices inside \(r\le\frac12R_{\rm sh}\)).
+Two distinct mass-loss schedules and an intermediate compact join are required because an early loss profile \(\xi(u)\) with exact power law \(1-\xi(u)=\epsilon/(-u)\) on \(u\le -U_0/4\) (continued smoothly with \(\xi'\le 0\) across \(-U_0/4<u\le u_{\rm h}\)) keeps the exterior Ricci floor strictly positive across arbitrarily early retarded dates without disturbing the settled core, the slow Stage~6 compact join bridges the narrow formation core to a wide settled comparison core after all early guards close, and the late power-law retirement \(q(u)\asymp u^{-\sigma}\) drives the Bondi mass smoothly to zero while keeping all metric rates integrable along geodesics:
+\begin{enumerate}[label=(\arabic*),itemsep=1pt]
+\item \emph{Early static seed} (\(v\le v_0\)): a smooth static background with diffuse \(r^{-k}\) stock supplying exterior Ricci positivity.
+\item \emph{Incoming formation pulse and Weyl-transformed advanced exterior} (\(v_0<v\), \(y\le 1\)): carries the incoming mass-\(M\) pulse and transforms the exterior to areal radius \(r\) with nondecreasing mass.
+\item \emph{Held exterior and \(y=2\) join to the retarded Bondi chart} (\(1\le y\le 2\) and \(y\ge 2\)): freezes the advanced profiles at \(y=2\) so the metric switches smoothly to a normalized retarded Bondi chart \eqref{sup:geo-ret}.
+\item \emph{Early mass-loss collar} (\(y\ge 2\), \(r\ge R_{\rm sh}\), \(u\le u_{\rm h}\)): switches on the fixed-lapse early loss \(\xi(u)\) outside the shield radius \(R_{\rm sh}\), obeying the exact power law \(1-\xi(u)=\epsilon/(-u)\) on \(u\le -U_0/4\) and continuing smoothly with \(\xi\in(\frac34,1)\) across \(-U_0/4<u\le u_{\rm h}\), leaving the inner core static for the apparatus and quiet hull.
+\item \emph{Slow Stage~6 compact join} (\(r\le\Lambda R_{\rm sp}\), after \(t_{\rm guard}\)): interpolates the repaired formation core \((m_{\rm n},f_{\rm n})\) to the settled wide comparison core \((m_{\rm o},f_{\rm o})\) before retirement begins.
+\item \emph{Late retiring region} (\(u\ge u_{\rm h}\) inside \(r\le b\), and \(u>u_1\) outside): releases the shield and drives both the core mass and Bondi mass to zero at rate \(q(u)\asymp u^{-\sigma}\).
+\end{enumerate}
+
+\paragraph{The static seed and incoming pulse.} Fix \(0<k<\frac1{16}\) and put \(\beta=2k\), \(\alpha=1-2k\). The
+static seed has radius \(s\) and, for \(s\ge4\),
+\[
+ \bar m(s)=M_s-d\,s^{-k},\qquad (\log\bar B)'=a_s s^{-2-k},\qquad \bar B(\infty)=1,\qquad \bar C=1-2\bar m/s,
+\]
+with \(M_s,d,a_s>0\). Let \(H\ge0\) be the smooth rate of the incoming pulse, with support in \([S,S+\Delta]\), \(\Delta<8\), and total \(M\), and
+\(M_0(v)=\int_{-\infty}^vH\). Let \(\theta_{\rm s}\) be the standard smooth step,
+\begin{equation}\label{sup:geo-step}
+ \theta_{\rm s}(x)=\frac{\mathsf e(x)}{\mathsf e(x)+\mathsf e(1-x)},\qquad \mathsf e(x)=e^{-1/x}\ (x>0),\quad \mathsf e(x)=0\ (x\le0) .
+\end{equation}
+It is zero for \(x\le0\), one for \(x\ge1\) and strictly between for \(0<x<1\).
+
+\paragraph{Glue speed and Weyl integrals.} Fix \(v_0<S-4\), numbers \(\ell_{\rm g},D_{\rm g}>0\) and \(0<\varepsilon_{\rm g}\le\frac1{16}\) with \(v_0+2\ell_{\rm g}\varepsilon_{\rm g}<S\), and put \(\mathsf t=(v-v_0)/\ell_{\rm g}\) and
+\begin{equation}\label{sup:geo-nu}
+ \nu(v)=(1-\mathsf g_{\rm m})\,D_{\rm g}\,\frac{d^2}{dv^2}\mathsf e(\mathsf t)+\mathsf g_{\rm m},\qquad \mathsf g_{\rm m}=\theta_{\rm s}(\mathsf t/\varepsilon_{\rm g}-1) .
+\end{equation}
+Since \(\mathsf e''>0\) on \((0,\frac18]\), \(\nu\) is smooth, zero for \(v\le v_0\), positive for \(v>v_0\), and one for \(v\ge v_0+2\ell_{\rm g}\varepsilon_{\rm g}\), hence for \(v\ge S\). We keep the letter \(\nu\) for this last value, in formulas after the pulse.
+Define \(c\) and \(d_W\) by
+\begin{equation}\label{sup:geo-cd}
+ c''=-H,\qquad d_W''=-2M_0-\nu(v),\qquad c=d_W=0\ \text{ for }v\le v_0 .
+\end{equation}
+So \(c'=-M_0\), and \(c,c',d_W,d_W'\le0\). Let \(v_*=M^{-1}\int vH\,dv\) be the mean date of the pulse, which lies inside it. For \(v\ge S+\Delta\)
+\[
+ c=-M\tau,\qquad d_W=-\bigl[(M+\tfrac12\nu)\tau^2-d_1\tau-d_0\bigr],\qquad \tau=v-v_*,
+\]
+with constants \(d_0,d_1\). The date \(v_*\) is only the zero of the linear function that \(c\) becomes after the pulse; \(c(v_*)\) itself is negative.
+
+\paragraph{The Weyl-transformed advanced metric.} Here \(M>0\) is the mass of the pulse. Put \(\Omega=1+c/s^2+d_W/s^3\) and \(r=s\,\Omega\). The metric
+\(\Omega^2(-\bar B^2\bar C\,dv^2+2\bar B\,dv\,ds+s^2d\omega^2)\) then has areal radius \(r\). With
+\(J=\partial_sr=1-c/s^2-2d_W/s^3\) it is the advanced metric
+\begin{equation}\label{sup:geo-adv}
+ -B^2C\,dv^2+2B\,dv\,dr+r^2d\omega^2,\qquad B=\frac{\Omega^2\bar B}J,\qquad
+ C=\frac{J}{\Omega^2}\Bigl(\bar CJ+\frac{2\,\partial_vr|_s}{\bar B}\Bigr).
+\end{equation}
+Its mass function is \(m=\frac r2(1-C)\), and with \(x=-c/s^2\ge0\), \(z=-d_W/s^3\ge0\) its slope is
+\begin{equation}\label{sup:geo-slope}
+ f=\partial_r\log B=\frac1J\Bigl[a_ss^{-2-k}+\frac{4x+6z}{s\,\Omega}+\frac{2x+6z}{sJ}\Bigr]\ge0 .
+\end{equation}
+So \(B\le1\). On a bounded interval of \(v\), \(m=M_s+M_0-d\,r^{-k}+O(r^{-1})\) and \(f=a_sr^{-2-k}+O(r^{-3})\), and the bounds may be differentiated.
+Write \(m^W(\tau,r)\) and \(f^W(\tau,r)\) for \(m\) and \(f\) computed with the two functions \(c,d_W\) of \(\tau\) valid after the pulse.
+
+\paragraph{Holding the advance.} Let \(\mathsf Q\) be smooth and nondecreasing, with \(\mathsf Q(x)=x\) for \(x\le1\) and
+\(\mathsf Q(x)=q_\infty>0\) for \(x\ge2\). Let \(R_{\rm sp}\) be a large fixed radius with \(R_{\rm sp}^\alpha\ge S+9-v_*\), and \(\Lambda>1\) a fixed number. We define an exterior metric for \(r\ge R_{\rm sp}\). It is the metric of the history only for \(r\ge\Lambda R_{\rm sp}\). In the annulus \(R_{\rm sp}\le r\le\Lambda R_{\rm sp}\) its functions \(m\) and \(f\) are one of the two entries of the
+splice \eqref{sup:form-spl}, and there the history has the blended functions. The exterior metric is \eqref{sup:geo-adv} for \(v\le S+9\).
+For \(v\ge S+\Delta\) it is
+\begin{equation}\label{sup:geo-hold}
+\begin{gathered}
+ m(v,r)=m^W(\tau_{\rm h},r),\qquad f(v,r)=f^W(\tau_{\rm h},r),\qquad B(v,r)=\exp\Bigl(-\int_r^\infty f(v,s)\,ds\Bigr),\\
+ \tau_{\rm h}=r^\alpha\,\mathsf Q(y),\qquad y=(v-v_*)/r^\alpha .
+\end{gathered}
+\end{equation}
+For \(y\le1\) this is the Weyl transform. In particular the two prescriptions agree on \(S+\Delta\le v\le S+9\), \(r\ge R_{\rm sp}\). For \(y\ge2\) the profiles no longer depend on \(v\): \(m=m_+(r)\) and \(f=f_+(r)\), where
+\(m_+(r)=m^W(q_\infty r^\alpha,r)\) and \(f_+(r)=f^W(q_\infty r^\alpha,r)\). On \(0\le\tau_{\rm h}\le q_\infty r^\alpha\) one has \(c/s^2=O(r^{-1-2k})\) and
+\(d_W/s^3=O(r^{-1-4k})\), and each \(r\)-derivative gains a factor \(r^{-1}\). So
+\begin{equation}\label{sup:geo-tail}
+p:=m_+'=dk\,r^{-1-k}+O(r^{-1-\beta})>0,\qquad
+f_+=a_s r^{-2-k}+O(r^{-2-\beta})>0,
+\end{equation}
+\(m_+\to M_T:=M_s+M>0\), and the bounds may be differentiated. In the same way \(m=M_s+M_0+O(r^{-k})\) uniformly on the whole advanced exterior. So for
+\(R_{\rm sp}\) large \(0<m\le2M_T\) and \(0<1-4M_T/r\le C\le1\) there, and \(B\le1\) with \(B\to1\) as \(r\to\infty\), uniformly in \(v\). Put \(B_+=\exp(-\int_r^\infty f_+)\), \(C_+=1-2m_+/r\) and
+\(x_+'=(B_+C_+)^{-1}\), so \(x_+(r)=r+2M_T\log r+O(1)\).
+
+\paragraph{The join.} Let \(r_*(v)=(\tau/2)^{1/\alpha}\) be the radius with \(y=2\). For \(r\le r_*\), the integral in \eqref{sup:geo-hold} gives
+\begin{equation}\label{sup:geo-Gamma}
+ B(v,r)=\Gamma(v)B_+(r),\qquad \log\Gamma(v)=-\int_{r_*(v)}^\infty\bigl(f(v,s)-f_+(s)\bigr)ds .
+\end{equation}
+Since \(f-f_+=O(s^{-2-\beta})\), and each \(v\)-derivative of \(f\) costs \(s^{-\alpha}\) and is supported in \(s\ge r_*\),
+\begin{equation}\label{sup:geo-rates}
+ \log\Gamma=O\bigl(\tau^{-(1+\beta)/\alpha}\bigr),\qquad \Gamma'=O\bigl(\tau^{-1-(1+\beta)/\alpha}\bigr).
+\end{equation}
+This holds for \(v\ge v_{\rm c}\), where \(v_{\rm c}=v_*+2(\Lambda R_{\rm sp})^\alpha\) is the date from which \(r_*(v)\ge\Lambda R_{\rm sp}\). By \eqref{sup:geo-rates}, \(|\Gamma-1|\le cR_{\rm sp}^{-1-\beta}\) for such \(v\). Let
+\(V(v)=v-\int_v^\infty(\Gamma-1)\) for \(v\ge v_{\rm c}\). Continue \(V\) smoothly to all \(v\) with \(|V'-1|\le\frac1{100}\) and \(V'=1\) for \(v\le v_0\). For \(y\ge2\) put
+\begin{equation}\label{sup:geo-join}
+u=V(v)-2x_+(r),\qquad V'=\Gamma,\qquad V(v)-v\to0 .
+\end{equation}
+Substituting \(du=\Gamma dv-2x_+'dr\) in the retarded metric
+\begin{equation}\label{sup:geo-ret}
+g=-B^2C\,du^2-2B\,du\,dr+r^2d\omega^2,\qquad C=1-2m/r,
+\end{equation}
+with \(B=B_+\) and \(C=C_+\) cancels the \(dr^2\) terms and returns \(-\Gamma^2B_+^2C_+dv^2+2\Gamma B_+dv\,dr\). So \eqref{sup:geo-hold} on
+\(y\ge2\) \emph{is} the retarded metric with the profiles \(m_+,B_+\). The functions \(V\) and \(x_+\) are smooth, so the change of
+chart extends smoothly to a neighbourhood of \(y=2\). In the retarded chart \(v\) and \(y\)
+denote the functions of \((u,r)\) defined by \eqref{sup:geo-join}. They place the switch below. Where the mass is changed, \(v\) is no longer a null coordinate,
+and it is not used as one.
+
+Let \(R_{\rm sh}\ge4\Lambda R_{\rm sp}\) be the loss shield radius, chosen strictly beyond the radial pads of the
+reader stock rectangle and the compact hull so that \(v_{\max}+1<v_*+2R_{\rm sh}^\alpha\) on all determining early
+and compact supports. For \(y\ge2\) and \(r\ge R_{\rm sh}\) the exterior metric with early mass loss is
+\begin{equation}\label{sup:geo-loss}
+m=\bigl[1-\zeta_{\rm out}(r)\chi(y)(1-\xi(u))\bigr]m_+(r),\qquad B=B_+(r) .
+\end{equation}
+Here \(\chi(y)=\theta_{\rm s}(y-2)\) is the smooth nondecreasing switch that is zero for \(y\le2\) and one for \(y\ge3\), so \eqref{sup:geo-loss} joins the metric above with all jets.
+The radial switch \(\zeta_{\rm out}(r)=\theta_{\rm s}(r/R_{\rm sh}-1)\) has values in \([0,1]\); it vanishes for \(r\le R_{\rm sh}\) and equals one for \(r\ge2R_{\rm sh}\). The early loss amplitude \(\epsilon>0\) is fixed in the normalized past together with the seed, before the core, apparatus, shield, and early cutoff are chosen. The function \(\xi\) is smooth and nonincreasing with values in \((\frac34,1)\) and exact early power law \(1-\xi(u)=\epsilon/(-u)\) for \(u\le-U_0/4\), where the large early cutoff \(U_0\) is selected after the shield and release window; keeping \(\xi>\frac34\) throughout preserves the fixed lapse \(B=B_+\) on the entire early retarded chart. At dates \(u\le u_1\), \(\xi\) coincides with the multiplier \(\lambda\) defined next.
+
+\paragraph{Late loss.} Put
+\[
+ \mathfrak s(x)=x+(1-x)\theta_{\rm s}(2x-1),\qquad
+ A(r)=\exp\Bigl(a\int_b^r\frac{\theta_{\rm s}(s/b-2)}s\,ds\Bigr),\qquad 0<a<k .
+\]
+So \(\mathfrak s(x)=x\) for \(x\le\frac12\), \(\mathfrak s=1\) for \(x\ge1\), and \(\mathfrak s'>0\) on \((0,1)\), because
+\(\mathfrak s'=1-\theta_{\rm s}+2(1-x)\theta_{\rm s}'\). Also \(A=1\) for \(r\le2b\), \(0\le rA'/A\le a\) and \(A\asymp r^a\). The tube radius
+\(b\ge4R_{\rm sh}\) is taken so large that for \(r\ge b/4\) all the following hold: \(b\ge4096M_T\), \(m_+(b)>\frac12M_T\), \(m_+\) and \(f_+\) satisfy \eqref{sup:geo-tail} with
+\(rp\le M_T/1000\) and \(f_+\ge\frac12a_sr^{-2-k}\), \(f_+\le cr^{-1-k}\) with a fixed \(c\), \(B_+\) and \(C_+\) lie in \([0.99,1]\), and
+\begin{equation}\label{sup:geo-cover}
+ 2x_+(r)-3r^\alpha\ge|v_*|+1 \qquad(r\ge b).
+\end{equation}
+With the fixed early loss amplitude \(\epsilon>0\) and a large early cutoff \(U_0>0\), set \(\phi=1-\theta_{\rm s}\) (with \(C_\phi=\|\phi'\|_\infty\)) and define the clock and the multiplier by
+\begin{equation}\label{sup:geo-clock}
+\begin{gathered}
+ q(u)=\Bigl(1+\int_0^{(u-u_1)/L}\theta_{\rm s}\Bigr)^{-\sigma},\qquad 0<\sigma<a,\quad L>0,\\
+ \lambda(u)=1-\frac{4\epsilon}{U_0}-\int_{-U_0/4}^u\mathsf g(w)\,\phi(w-u_1)\,dw,\\
+ \mathsf g(u)=\phi_0\,\frac{\epsilon}{\min(u,-U_0/8)^2}+(1-\phi_0)\frac{\epsilon}{U_0^2},\qquad \phi_0=\phi\bigl(8(u+\tfrac14U_0)/U_0\bigr).
+\end{gathered}
+\end{equation}
+Then \(1-\lambda(u)=\epsilon/(-u)\) for all \(u\le-U_0/4\) (matching to all orders across \(u=-U_0/4\) and \(u=-U_0/8\)), \(\mathsf g>0\), \(\lambda'<0\) strictly through \(u_1\) and on \((u_1,u_2)\) where \(u_2:=u_1+1\), and \(\lambda=\lambda_*\) is constant for \(u\ge u_2\).
+
+With \(u_h\ge1\) and the finite release end \(u_{\rm rel}>u_h\) fixed before \(U_0\) (and \(u_0=u_{\rm rel}+1\), \(u_1=u_0+1\), \(u_2=u_1+1\)), the large cutoff \(U_0\) is chosen at fixed \(\epsilon>0\) so that \(U_0\) exceeds the causal-aperture threshold \(U_{0,{\rm eff}}(R_e)\) excluding compact-change signals from the early observing pad \(u<-U_0/2\), satisfies \(U_0/2>8b\), and obeys
+\begin{equation}\label{sup:geo-fits}
+ u_1-2\ge-\tfrac18U_0,\qquad \frac{4\epsilon}{U_0}+\frac{64\epsilon}{U_0^2}\Bigl(u_2+\frac{U_0}4\Bigr)<\frac14 .
+\end{equation}
+At fixed \(\epsilon>0\), both the explicit upper bound \(A(U_0,u_2):=\frac{8\epsilon}{U_0}+\frac{\epsilon}{U_0^2}(u_2+\frac{U_0}8)\) on \(1-\lambda(u_2)\) and the rate envelope
+\[
+ \|\xi'\|_{C^1([-U_0/2,\,u_{\rm rel}])}\le\frac{64\epsilon}{U_0^2}+\frac{(1024+504C_\phi)\epsilon}{U_0^3}
+\]
+tend to zero as \(U_0\to\infty\). Taking \(U_0\) sufficiently large at fixed \(\epsilon\) therefore forces simultaneously \eqref{sup:geo-fits}, \(1-\lambda_*\le A(U_0,u_2)<\min(\frac14,\varepsilon_{\rm rel}(b))\), and \(\|\xi'\|_{C^1}<\varepsilon_{\rm rate}(b)\) for the compact release tolerances fixed before \(U_0\), so that \(\frac34<\lambda_*<\lambda(u)<1\) at all dates.
+
+Moreover, on \([-2U_0,u_{\rm rel}]\) the loss rate satisfies the sharp positive lower bound \(\inf_{[-2U_0,u_{\rm rel}]}(-\xi')=\epsilon/(4U_0^2)\) (and \(\epsilon/(2U_0+\delta_u)^2\) on the padded interval \([-2U_0-\delta_u,u_{\rm rel}]\)), while the total variation to any \(u_d>u_2\) satisfies
+\[
+ \int_{-\infty}^{u_d}(|\xi'|+|\lambda'|+|q'|)\,du=2(1-\lambda_*)+1-q(u_d)\le2A(U_0,u_2)+1<\infty .
+\]
+The scale \(L\) is chosen large so that \(q(u_2)\ge(1+1/L)^{-\sigma}\ge\frac12\) and the derivatives \(|q'|\le\sigma q/L\), \(|q''|\le(\sigma(\sigma+1)+\sigma C_\phi)q/L^2\) are small against the late-core curvature reserve of Section~\ref{sup:source}. For \(u>u_1\), \(q'<0\), \(q\asymp u^{-\sigma}\) and \(q'\to0\).
+
+For \(r\ge b\) and \(y\ge3\),
+\begin{equation}\label{sup:geo-late}
+\begin{gathered}
+m=\lambda(u)\Bigl[\mathfrak s(q)m_+(b)+\int_b^rS(q,s)p(s)\,ds\Bigr],\qquad
+S(q,r)=\mathfrak s(qA(r)),\\
+B=\exp\Bigl(-\int_r^\infty S(q,s)f_+(s)\,ds\Bigr).
+\end{gathered}
+\end{equation}
+While \(q=1\), \(S=1\) and \eqref{sup:geo-late} is \eqref{sup:geo-loss}, because \(\zeta_{\rm out}=\chi=1\) there. This includes the whole early schedule. Since \(u_1>2\), whenever \(u\ge1\) and \(r\ge b\), \eqref{sup:geo-join}, \eqref{sup:geo-cover} and \(|V(v)-v|\le\frac12\) at late dates give \(y>3\). So \eqref{sup:geo-loss} is used only while \(q=1\),
+and \eqref{sup:geo-late} holds on all of \(\{u\ge1,\ r\ge b\}\).
+
+\paragraph{The settled core, the compact join, and late loss.} Section~\ref{sup:form-splice} gives the metric for \(r\le\Lambda R_{\rm sp}\) before the compact join and loss reach it. From the date \(v_{\rm c}\) on, the repaired formation core is static on \(r\le\Lambda R_{\rm sp}\), with smooth profiles \((m_{\rm n},f_{\rm n})\) matching \((m_+,f_+)\) for \(r\ge\Lambda R_{\rm sp}\) and odd/even behaviour \(m_{\rm n}=O(r^3)\), \(f_{\rm n}=f_{1,{\rm n}}r+O(r^3)\) (\(f_{1,{\rm n}}>0\)) at the regular centre after the centre repair of Lemma~\ref{sup:form-centrelem}. Let \((m_{\rm o},f_{\rm o})\) be the settled wide comparison core, which shares the exact same exterior profiles \((m_+,f_+)\) for \(r\ge\Lambda R_{\rm sp}\), shares the exact same outer lapse slope \(f_{\rm n}=f_{\rm o}=f_s\) outside a small common regular-centre patch \(B_{r_{\rm cen}}\), and satisfies \(m_{\rm o}=O(r^3)\), \(f_{\rm o}=f_{1,{\rm o}}r+O(r^3)\) (\(f_{1,{\rm o}}>0\)) and \(C_{\rm o}=1-2m_{\rm o}/r\ge c_*>0\).
+
+Strictly to the future of the last padded field-facing guard \(t_{\rm guard}\) and the quiet hull \(H_{\rm ax}\) described below, let \(\theta_{\rm join}(t)\in[0,1]\) be a slow smooth plateau step equal to \(0\) near and before \(t_{\rm guard}\) and equal to \(1\) after a finite transition interval. On \(r\le\Lambda R_{\rm sp}\), define the compact join profiles
+\begin{equation}\label{sup:geo-mtheta}
+ m_\theta(t,r)=\bigl(1-\theta_{\rm join}(t)\bigr)m_{\rm n}(r)+\theta_{\rm join}(t)m_{\rm o}(r),\qquad
+ f_\theta(t,r)=\bigl(1-\theta_{\rm join}(t)\bigr)f_{\rm n}(r)+\theta_{\rm join}(t)f_{\rm o}(r),
+\end{equation}
+with \(B_\theta(t,r)=B_+(\Lambda R_{\rm sp})\exp\bigl(-\int_r^{\Lambda R_{\rm sp}}f_\theta(t,s)\,ds\bigr)\) and metric \(-B_\theta^2C_\theta\,dt^2+C_\theta^{-1}dr^2+r^2d\omega^2\), where \(C_\theta=1-2m_\theta/r\ge c_*>0\). Outside \(B_{r_{\rm cen}}\), \(f_\theta\equiv f_{\rm n}\equiv f_{\rm o}\) is independent of \(\theta_{\rm join}\); inside \(B_{r_{\rm cen}}\), \(f_\theta(t,r)=f_{1,\theta}(t)r+O(r^3)\) with \(f_{1,\theta}=(1-\theta_{\rm join})f_{1,{\rm n}}+\theta_{\rm join}f_{1,{\rm o}}\ge\min(f_{1,{\rm n}},f_{1,{\rm o}})>0\). Outside \(r\le\Lambda R_{\rm sp}\) the join profiles equal \((m_+,f_+)\) identically for all \(\theta_{\rm join}\in[0,1]\). Once \(\theta_{\rm join}(t)=1\), the core is the settled wide static core
+\begin{equation}\label{sup:geo-static}
+ m=m_0(r):=m_{\rm o}(r),\qquad B=\Gamma(v)B_0(r),\qquad (\log B_0)'=f_0:=f_{\rm o},\qquad C_0=1-2m_0/r,
+\end{equation}
+with \(m_0=m_+\), \(B_0=B_+\) for \(r\ge\Lambda R_{\rm sp}\), \(m_0=O(r^3)\), \(f_0=O(r)\) and \(C_0\ge c_*>0\). Let
+\(x_0'=(B_0C_0)^{-1}\) with \(x_0=x_+\) for \(r\ge\Lambda R_{\rm sp}\).
+
+Let \(\zeta(r)\in[0,1]\) be smooth, zero for \(r\le\frac12R_{\rm sh}\) and one for \(r\ge R_{\rm sh}\), and \(X'=\zeta/(B_0C_0)\) with \(X=x_+\) for \(r\ge R_{\rm sh}\). The regular chart is
+\begin{equation}\label{sup:geo-reg}
+g=-N^2(dt+D\,dr)^2+C^{-1}dr^2+r^2d\omega^2,\qquad N=B\sqrt C,\quad D=\zeta\Bigl(\frac1{BC}-\frac1{B_0C_0}\Bigr),\quad u=t-X(r).
+\end{equation}
+Where \(\zeta=1\), \(dt+D\,dr=du+(BC)^{-1}dr\), and \eqref{sup:geo-reg} is the retarded metric \eqref{sup:geo-ret}. For the static core \(D=0\), and \(t=V(v)-x_0(r)\) turns \eqref{sup:geo-static} into
+\eqref{sup:geo-reg}. In \(r\le b\), from the date \(u_{\rm h}\) on, the metric is \eqref{sup:geo-reg} with
+\begin{equation}\label{sup:geo-core}
+\begin{gathered}
+ m=\bigl[1-z(u,r)(1-\lambda(u))\bigr]\,\mathfrak s(q)\,m_0(r),\qquad B=B(u,b)\exp\Bigl(-\mathfrak s(q)\int_r^bf_0\Bigr),\\
+ z=\zeta_{\rm out}(r)+(1-\zeta_{\rm out}(r))\,\vartheta(u),
+\end{gathered}
+\end{equation}
+where \(B(u,b)\) is the value of \eqref{sup:geo-late} and \(\vartheta\) is a smooth nondecreasing release switch equal to zero on a neighbourhood of \((-\infty,u_{\rm h}]\) and to one on a neighbourhood of \([u_{\rm rel},\infty)\) (for instance \(\vartheta(u)=\theta_{\rm s}((u-u_{\rm h})/(u_{\rm rel}-u_{\rm h}))\)). The date \(u_{\rm h}\ge1\) is chosen strictly after all formation-switch labels on \(r\le b\), the reader stock rectangle, the compact join \eqref{sup:geo-mtheta}, and the devices below, so that on \(\{u\ge u_{\rm h},\ r\le b\}\) one has \(v\ge v_{\rm c}\), \(y\ge3\), \(\theta_{\rm join}(t)=1\), and \(t\ge t_{\rm c}\) with the \(t_{\rm c}\) of Lemma~\ref{sup:geo-time}. We take \(u_1=u_{\rm rel}+2>u_{\rm h}+1\). These pieces form one smooth metric:
+\begin{itemize}[itemsep=1pt]
+\item Near \(u=u_{\rm h}\), \(q=1\) and \(z=\zeta_{\rm out}\) with all derivatives. So \eqref{sup:geo-core} is \eqref{sup:geo-loss} for \(r\ge R_{\rm sh}\), and the settled static core \eqref{sup:geo-static} for \(r\le R_{\rm sh}\).
+\item On \([2R_{\rm sh},b]\), \(z=1\), \(m_0=m_+\) and \(f_0=f_+\). Since \(A=1\) for \(r\le2b\), \eqref{sup:geo-core} and \eqref{sup:geo-late} are there the same functions, and the metric is smooth across \(r=b\).
+\end{itemize}
+For \(u\ge u_{\rm rel}\), \(m=\lambda\,\mathfrak s(q)m_0\). Always \(C\ge C_0\ge c_*\). Let \(P\ge1\) bound \(|2m_0/r|\) and \(|\int_r^bf_0|\) on \([0,b]\), and fix \(u_d>u_2\) with \(q<\frac12\) and
+\(qP<\frac12\) from \(u_d\) on. Then \(\mathfrak s(q)=q\), \(m=\lambda_*q\,m_0\) and \(C\ge\frac12\) for \(u\ge u_d\), \(r\le b\).
+
+\paragraph{Devices, the curved dynamic train, and the eleven-stage order of choices.} The remaining compact changes of the metric lie inside \(\{r\le\frac12R_{\rm sh}\}\) strictly before the compact join \eqref{sup:geo-mtheta} and before \(u_{\rm h}\). They are: (i) the regular-centre smoothing of Lemma~\ref{sup:form-centrelem}, which keeps the diagonal spherical form \(-N^2dt^2+C^{-1}dr^2+r^2d\omega^2\) with \(C>0\); (ii) the early mean-field conformal factor \(\Omega^{-1}\) of Section~\ref{sup:form-band}; (iii) the curved non-static dynamic train installed inside the axis-containing quiet hull \(H_{\rm ax}\); and (iv) the disjoint optimal-width conformal Planck shell \(F^{-2}\) of Section~\ref{sup:geo-shell}.
+
+Inside the settled static-core quiet hull (with small coordinate-time margins \(T_{\rm ax}^-,T_{\rm ax}^+>0\), distinct from the exterior collector dates \(T_-=65.84\), \(T_+=T_-+800\) of Section~\ref{sup:early-times})
+\[
+ H_{\rm ax}=\{t_{\rm ax}-T_{\rm ax}^-\le t\le t_{\rm ax}+T_{\rm ax}^+,\ |x|\le\rho_{\rm ax}\},
+\]
+where the normalized background metric \(\bar g_{\rm norm}\) has the regular spherical form
+\[
+ \bar g_{\rm norm}=-N_0(t,r)^2dt^2+B_0(t,r)^2dr^2+R_0(t,r)^2d\omega^2
+\]
+with smooth even/odd regular-axis expansions \(N_0=N_{00}(t)+O(r^2)\), \(B_0=A_0(t)+O(r^2)\), \(R_0=A_0(t)r+O(r^3)\) (matching the static core \(-B_s^2C\,dt^2+C^{-1}dr^2+r^2d\omega^2\) on \(H_{\rm ax}\)), fix a closed subinterval \([t_{\rm train}^-,t_{\rm train}^+]\subset(t_{\rm ax}-T_{\rm ax}^-,\,t_{\rm ax}-\frac12T_{\rm ax}^-)\) and a post-train exit slice \(t_{\rm exit}\in(t_{\rm train}^+,\,t_{\rm ax}-\frac14T_{\rm ax}^-)\) obeying \(t_{\rm exit}-t_{\rm train}^-<\frac14\rho_{\rm ax}c_{\rm light,max}^{-1}\).
+
+Fix the train exponents at the common-history benchmark
+\[
+ (\beta_{\rm tr},\gamma_{\rm tr})=\Bigl(\frac1{100},\,\frac9{4000}\Bigr),\qquad
+ 0<\beta_{\rm tr}<\frac4{93}<\frac8{141},\qquad \frac{\beta_{\rm tr}}{5}<\frac{2\beta_{\rm tr}}{9}<\gamma_{\rm tr}<\frac{\beta_{\rm tr}}{4}
+\]
+(inside the common admissible intersection \(\frac{2\beta_{\rm tr}}{9}<\gamma_{\rm tr}<\frac{\beta_{\rm tr}}{4}\) required jointly by Sections~\ref{sup:src-train}, \ref{sup:stress}, and~\ref{sup:ent-train}), and tie the physical mass scale \(\mathsf M=M/\ell_{\rm P}\) to the small train parameter \(a_{\rm tr}>0\) by
+\begin{equation}\label{sup:geo-tied}
+ \varepsilon=\frac{\kappa\hbar}{M^2}=\frac{8\pi}{\mathsf M^2}=c_\varepsilon\,a_{\rm tr}^{8/3},\qquad
+ \delta_{\rm tr}=a_{\rm tr}^{\beta_{\rm tr}},\qquad r_0=a_{\rm tr}^{\gamma_{\rm tr}},
+\end{equation}
+with a fixed constant \(c_\varepsilon>0\) (the benchmark exponents are summarized in Table~\ref{tab:sup-bench} of Section~\ref{sup:st-state}, giving in particular \(\frac83-47\beta_{\rm tr}=\frac{659}{300}>0\), \(\frac83-62\beta_{\rm tr}=\frac{307}{150}>0\), and \(4\gamma_{\rm tr}-\beta_{\rm tr}=-\frac1{1000}<0\)).
+
+Along \([t_{\rm train}^-,t_{\rm train}^+]\) install \(N_{\rm b}(a_{\rm tr})=\Theta(a_{\rm tr}^{-\gamma_{\rm tr}})\) disjoint wide-plateau two-bump Bessel-exponential bursts \((f_k,\tau_k)\) supported in \([t_{\rm train}^-,t_{\rm train}^+]\times B_{r_0}(0)\) (given explicitly by \eqref{sup:ent-csep}--\eqref{sup:ent-ftau} in Section~\ref{sup:ent-train}), with spatial profile
+\begin{equation}\label{sup:geo-trainprof}
+ u_\delta(r)=-\int_r^{r_0}\frac{g_\delta(s)}{s}\,ds,\qquad
+ g_\delta(r)=c_\phi\,\frac{r^2}{r^2+\delta_{\rm tr}^2}\,\psi\Bigl(\frac{r^2}{\kappa_{\rm tr} r_0^2}\Bigr),
+\end{equation}
+where \(c_\phi=\Theta(r_0^2)\), \(u_\delta'\ge0\), \(g_\delta'/r\ge-1\) on \([0,r_0]\), \(\kappa_{\rm tr}\in(0,1)\) is a fixed cutoff constant, and \(\psi\in C_c^\infty([0,1))\) is nonincreasing with \(\psi=1\) near \(0\) and \(\psi(\frac14)=e^{-1/3}\). Put \(f=\sum_{k=1}^{N_{\rm b}(a_{\rm tr})}f_k\), \(\tau=\sum_{k=1}^{N_{\rm b}(a_{\rm tr})}\tau_k\), and \(\theta(t,r)=t+\tau(t,r)\). The curved dynamic train metric is
+\begin{equation}\label{sup:geo-train}
+ \bar g_{\rm train,ax}^{(a_{\rm tr})}=-\Bigl[e^{f(t,r)}N_0\bigl(\theta(t,r),r\bigr)\bigl(1+\tau_t(t,r)\bigr)\Bigr]^2dt^2
+ +B_0\bigl(\theta(t,r),r\bigr)^2dr^2+R_0\bigl(\theta(t,r),r\bigr)^2d\omega^2,
+\end{equation}
+and the physical metric is \(g^{(a_{\rm tr},\mathsf M)}=F_{\rm opt}^{-2}M^2\bar g_{\rm train,ax}^{(a_{\rm tr})}\). All three background coefficients \(N_0,B_0,R_0\) in \eqref{sup:geo-train} are evaluated at \((\theta(t,r),r)\): the spatial metric depends on \(t\) through \(\theta(t,r)\), the slices of constant \(t\) have nonzero extrinsic curvature, and the orthonormal mixed Ricci flux \(Y=R_{\hat0\hat1}\) is generally nonzero (computed explicitly in Section~\ref{sup:src-train}). Because \(|\tau_t|=O(c_\phi|\log a_{\rm tr}|)\ll1\), the lapse coefficient \(N=e^fN_0(\theta,r)(1+\tau_t)\) is strictly positive, the metric is smooth in regular Cartesian coordinates through \(r=0\), and \(g^{(a_{\rm tr},\mathsf M)}\) coincides identically with \(M^2\bar g_{\rm norm}\) outside \(([t_{\rm train}^-,t_{\rm train}^+]\times B_{r_0})\cup\operatorname{supp}(F_{\rm opt}-1)\Subset H_{\rm ax}\).
+
+The free parameters are fixed in the acyclic eleven-stage order of Appendix~\ref{P-app:c-2} of the paper, summarized in Table~\ref{tab:sup-11stage} (with the normalized seed, exterior exponents, and early loss amplitude \(\epsilon>0\) fixed at the outset). Every dependency points strictly forward; reversing any of the four tested backward edges \(9\to5\), \(7\mathrm{b}\to7\mathrm{a}\), \(7\mathrm{c}\to7\mathrm{b}\), or \(8\to7\mathrm{c}\) creates a cycle.
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.46\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}@{}}
+\caption{Acyclic eleven-stage parameter order for the four-dimensional history (Appendix~\ref{P-app:c-2} of the paper).}\label{tab:sup-11stage}\\
+\toprule
+Stage & Parameters fixed & Governing constraints and section\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\ref{tab:sup-11stage}, continued.}}\\
+\toprule
+Stage & Parameters fixed & Governing constraints and section\\
+\midrule
+\endhead
+1 & Receiver error shares; uniform warm-reset allowance \(b_{\rm core}\) & Pre-core receiver tolerances (Section~\ref{sup:early-exchange})\\
+2 & Compact core scale \(a_{\rm core}\) & Formation bracket and uniform warm-reset allowance (Section~\ref{sup:form-metric})\\
+3 & Lapse coupling \(\zeta\), forming pulse, distant splice \(R_{\rm sp},\Lambda\) & Prespecified compact ranges (Sections~\ref{sup:form-metric}--\ref{sup:form-splice})\\
+4 & Attained formation-ray root \(\delta_*\) & Fixed metric ray hit \(\rho(v_H)=2B\) (Section~\ref{sup:form-ray})\\
+5 & Early apparatus, quiet hull \(H_{\rm ax}\), reserved intervals \([t_{\rm train}^-,t_{\rm train}^+], t_{\rm exit}\) & Clearance from early cuts and remote switches (Sections~\ref{sup:geo-shell}, \ref{sup:early})\\
+6 & Compact join \eqref{sup:geo-mtheta} \((m_{\rm n},f_{\rm n})\to(m_{\rm o},f_{\rm o})\); full stock reader diamond & Post-guard slow join positivity (Section~\ref{sup:src-geo}, Lemma~\ref{sup:src-corelem})\\
+7a & Loss shield \(R_{\rm sh}\), tube \(b\), launch cut \(\Sigma_{\rm j}\), dates \(u_{\rm h},u_{\rm rel}\), switch \(\vartheta\), radius \(R_e\ge b\), tolerances \(\varepsilon_{\rm rel}(b),\varepsilon_{\rm rate}(b)\) & Shield clearance and universal cone bounds (Sections~\ref{sup:geo-metric}, \ref{sup:st-train})\\
+7b & Early cutoff \(U_0>U_{0,{\rm eff}}(R_e)\), early loss \(\xi\), retirement schedule \(\lambda,q,L\), late date \(u_d>u_2\) & Fixed \(\epsilon>0\) release bounds \eqref{sup:geo-fits} (Section~\ref{sup:geo-metric})\\
+7c & Exterior overlap radii \(R_{\rm gap},R_I\) and compact gluing radius \(R_K>\max(2b,R_I,R_{\rm gap})\) & Ten-patch exterior overlaps (Section~\ref{sup:src-assembly})\\
+8 & Late compact transition date \(t_{\rm int}\) and common cofinal thresholds & Joint patch discharge threshold \(a_{\rm unified}\) (Section~\ref{sup:src-assembly})\\
+9 & Train scale \(a_{\rm tr}\) and tied physical mass \(\mathsf M=\sqrt{8\pi/c_\varepsilon}\,a_{\rm tr}^{-4/3}\) & Installation of curved train \eqref{sup:geo-train} and shell \eqref{sup:geo-F} (Sections~\ref{sup:geo-metric}, \ref{sup:geo-shell})\\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{lemma}[A common time]\label{sup:geo-time}
+There are a smooth function \(t\) on the history, with \(dt>0\) on future causal vectors, and a number \(t_{\rm c}\), such that
+\begin{enumerate}[label=(\roman*)]
+\item for \(r\ge R_{\rm sh}\), \(t=V(v)-x_+(r)\) where \(y\le2\) and \(t=u+x_+(r)\) where \(y\ge2\);
+\item for \(r\le R_{\rm sh}\) and \(t\ge t_{\rm c}\) after the compact join \eqref{sup:geo-mtheta}, the metric before the loss is the settled static core \eqref{sup:geo-static}, and \(t=V(v)-x_0(r)\) is its time in \eqref{sup:geo-reg}. From \(u_{\rm h}\) on, \(t\) is the time of \eqref{sup:geo-reg}. In \(r\le R_{\rm sp}\) at the earlier dates \(v\ge v_H+4\eta\) prior to the join, \(t\) is an increasing function of the static time \(\int\beta\,dv-\int(B_sC)^{-1}dr\) of Section~\ref{sup:form};
+\item \(t\) and the regular Cartesian position \(x\), \(|x|=r\), are global coordinates, the metric is smooth in them, and \(\partial_t|_x\) is timelike everywhere, including through the compact join \eqref{sup:geo-mtheta} and the curved dynamic train \eqref{sup:geo-train};
+\item \(u=t-X(r)\) extends the retarded time to the region \(\{r\le b\}\).
+\end{enumerate}
+So for all \(t_1\le t_2\) and \(R\) the set \(\{t_1\le t\le t_2,\ r\le R\}\) is compact.
+\end{lemma}
+\begin{proof}
+\emph{Before the compact join and the loss.} In the advanced chart a slice \(v=v(t,r)\) is spacelike when \(h=\partial_rv|_t\) satisfies \(0<h<2/(BC)\), since the induced \(rr\) coefficient is \(h(2B-B^2Ch)\). This condition is convex in \(h\). Take
+\[
+ h=(1-\mathsf j)\,\frac1{BC}+\mathsf j\,\frac{x_0'}{V'},
+\]
+with \(\mathsf j(r)\) smooth, zero for \(r\le\frac12R_{\rm sh}\) and one for \(r\ge\frac34R_{\rm sh}\). For \(r\ge\frac12R_{\rm sh}\) the factors \(B,C,B_0,C_0,V'\) are within \(\frac1{10}\) of one, so \(x_0'/V'<2/(BC)\). Define \(t\) by
+\(v(t,R_{\rm sh})\) from (i) and integration of \(\partial_rv=h\) inward. Then \(\partial_tv>0\). On a slice \(v\) decreases inward, by at most the fixed number \(\int_0^{R_{\rm sh}}2(BC)^{-1}dr\). Let \(t_{\rm c}\) be such that for \(t\ge t_{\rm c}\) one has
+\(v\ge v_*+2R_{\rm sh}^\alpha\) at all points of the slice with \(r\le R_{\rm sh}\). At such points \(y\ge2\) if \(r\ge R_{\rm sp}\), and \(v\ge v_{\rm c}\). Before \(t_{\rm c}\), \(h=(BC)^{-1}\) still holds for \(r\le\frac12R_{\rm sh}\), so where the metric is static up to \(\beta(v)\) the slices are those of the static time; near the centre \(h=(BC)^{-1}\) at all dates, so up to relabelling \(t\) is the time of Lemma~\ref{sup:form-centrelem}, in which the metric is smooth at \(r=0\). The field \(\partial_t|_x\) is \((\partial_tv)\partial_v\), with norm \(-B^2C(\partial_tv)^2<0\).
+
+\emph{Across the compact join and where \(y\ge2\), \(r\ge R_{\rm sh}\).} Inside \(r\le\Lambda R_{\rm sp}\), the compact join \eqref{sup:geo-mtheta} has the diagonal form \(-B_\theta^2C_\theta\,dt^2+C_\theta^{-1}dr^2+r^2d\omega^2\) with \(B_\theta>0\) and \(C_\theta\ge c_*>0\), and smooth even/odd expansions at \(r=0\); hence \(dt\) and \(\partial_t|_x\) are timelike throughout the join, and once \(\theta_{\rm join}(t)=1\) the metric is \eqref{sup:geo-static} with \(t=V(v)-x_0(r)\) on \(r\le R_{\rm sh}\). By \eqref{sup:geo-join} the two formulas of (i) agree near \(y=2\). In \eqref{sup:geo-reg} the norm of \(dt\) is \(-N^{-2}+D^2C\), which is negative when \(\zeta\,\bigl|1-BC/(B_0C_0)\bigr|<1\); this holds because \(\zeta=0\) for \(r\le\frac12R_{\rm sh}\) and all four factors are within \(\frac1{10}\) of one for \(r\ge\frac12R_{\rm sh}\). The same argument applies to \eqref{sup:geo-core} and \eqref{sup:geo-late}, where \(\partial_t|_x\) has norm \(-N^2<0\).
+
+\emph{Devices.} Conformal factors do not change causal character. On the support \([t_{\rm train}^-,t_{\rm train}^+]\times B_{r_0}\Subset H_{\rm ax}\) of the curved dynamic train \eqref{sup:geo-train}, the metric is diagonal in the regular coordinates \((t,r,\omega)\) with strictly negative \(g_{tt}=-[e^fN_0(\theta,r)(1+\tau_t)]^2<0\) (since \(|\tau_t|=O(c_\phi|\log a_{\rm tr}|)\ll1\)) and strictly positive radial and angular coefficients \(B_0(\theta,r)^2>0\), \(R_0(\theta,r)^2>0\) with smooth even/odd behaviour in \(r\) at \(r=0\); although the spatial metric depends on \(t\) through \(\theta(t,r)\) and has nonzero extrinsic curvature, \(g(dt,dt)=-N^{-2}<0\) and \(g(\partial_t|_x,\partial_t|_x)=-N^2<0\) everywhere on \(H_{\rm ax}\). The last statement follows from (iii).
+\end{proof}
+
+\subsection{Bondi mass}\label{sup:geo-mass}
+
+\begin{proposition}\label{sup:geo-massprop}
+In the retarded exterior \(u\) is a normalized Bondi time, and for late \(u\)
+\[
+M_B(u)=\lambda_*\Bigl[\mathfrak s(q)m_+(b)+\int_b^\infty S(q,s)p(s)\,ds\Bigr],\qquad
+\frac{M_B}{q}\to\lambda_*M_*,\qquad \frac{-M_B'}{-q'}\to\lambda_*M_*,
+\]
+with \(M_*=m_+(b)+\int_b^\infty A\,p\,ds\), \(0<M_*<\infty\). So \(M_B\to0\), and \(-M_B'>0\) for all late \(u\).
+\end{proposition}
+\begin{proof}
+At fixed \(u\), \(B\to1\) as \(r\to\infty\), and \(m\) has the finite limit \(M_B(u)\) shown. So \(u\) is
+normalized and \(M_B\) is the Bondi mass (Section~\ref{sup:shear} proves the chart statement). Since
+\(a<k\), \(Ap=O(r^{a-1-k})\) is integrable and \(M_*<\infty\). There is a constant with
+\(\mathfrak s(x)\le cx\) and \(|\mathfrak s'(x)|\le c\) for \(x\ge0\), so \(S(q,s)/q\) and \(\partial_qS(q,s)\) are at
+most \(cA(s)\). For each \(s\) both tend to \(A(s)\) as \(q\to0\). Dominated convergence gives the two limits,
+the second after differentiation under the integral, with \(\lambda'=0\) late. For \(u\le u_1\), \(-M_B'>0\) because \(\lambda'<0\).
+For \(u>u_1\) it holds because \(\lambda'\le0\), \(q'<0\), \(\mathfrak s'(q)>0\) for \(0<q<1\), \(m_+(b)>0\) and \(\partial_qS\ge0\).
+\end{proof}
+
+\subsection{Curvature of the exterior}\label{sup:geo-curv}
+
+\begin{lemma}\label{sup:geo-ricci}
+For \eqref{sup:geo-ret} with any smooth \(m(u,r)\) and \(B(u,r)>0\), put \(f=(\log B)_r\),
+\(K=\partial_r|_u\) and \(N_-=B^{-1}\partial_u-\frac C2\partial_r\), so \(g(K,N_-)=-1\). Then
+\begin{gather*}
+\operatorname{Ric}(K,K)=\frac{2f}{r},\qquad
+\operatorname{Ric}(N_-,N_-)=\frac{C^2f}{2r}-\frac{2m_u}{Br^2},\\
+\operatorname{Ric}(K,N_-)+\operatorname{Ric}_{\omega\omega}
+=\frac{2m_r-rm_{rr}}{r^2}+\frac32fC_r+C(f_r+f^2)-\frac{f_u}{B},
+\end{gather*}
+where \(\operatorname{Ric}_{\omega\omega}\) is the value on a unit vector tangent to the sphere.
+\end{lemma}
+\begin{proof}
+This is a direct computation from the Christoffel symbols of \eqref{sup:geo-ret}. For the first entry there
+is a shorter argument. The Ricci tensor of the \((u,r)\) surface is a multiple of its metric, whose \(rr\)
+entry vanishes, so \(\operatorname{Ric}(K,K)=-\frac2r\nabla_r\nabla_rr=\frac2r\Gamma^r_{rr}=\frac{2f}r\).
+\end{proof}
+
+On the shielded settled collar, \(B=B_+\). There \eqref{sup:geo-tail} gives
+\(\operatorname{Ric}(K,K)=2a_sr^{-3-k}+O(r^{-3-\beta})\). This is positive for all large \(r\), which is the
+geometric input of item~8.
+
+\subsection{Completeness}\label{sup:geo-complete}
+
+\begin{proposition}\label{sup:geo-completeprop}
+Every future-directed causal geodesic of the history, radial or not, and through any number of passages
+through the centre, is complete to the future.
+\end{proposition}
+
+The proof bounds one energy along the geodesic using a single smooth global timelike multiplier on the
+pre-retirement region and the regular-chart energy on the late region. Dots are derivatives in the affine
+parameter \(\ell\).
+
+\begin{lemma}\label{sup:geo-energy}
+Let \(\gamma\) be a future causal geodesic.
+\begin{enumerate}[label=(\alph*)]
+\item In a region with metric \(-\mathsf b^2C\,dV^2+2\mathsf b\,dV\,dr+r^2d\omega^2\), with \(C,\mathsf b>0\), let
+\(E=-g(\partial_V,\dot\gamma)\). Then \(\dot V\ge0\), \(\mathsf b^2C\dot V\le2E\), \(|\mathsf b\dot r|\le E\), and
+\[|d\log E|\le\bigl(|\partial_V\log\mathsf b|+|\partial_V\log C|\bigr)\,dV .\]
+\item In a region with metric \eqref{sup:geo-ret} and \(C>0\), let \(E=-g(\partial_u,\dot\gamma)\). Then
+\(\dot u\ge0\), \(B^2C\dot u\le2E\), \(|B\dot r|\le E\), and
+\(|d\log E|\le(|\partial_u\log B|+|\partial_u\log C|)\,du\).
+\item In the chart \eqref{sup:geo-reg} let \(e=N(\dot t+D\dot r)\) and \(z=\dot r/(\sqrt C\,e)\). Then \(e>0\),
+\(|z|\le1\), \(\dot u=e(1-\zeta z)/N\ge0\), and
+\[|d\log(Ne)|\le\bigl(|\partial_t\log N|+\tfrac12|\partial_t\log C|\bigr)\,du .\]
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For a geodesic and a coordinate vector \(\partial_\tau\),
+\(\frac{d}{d\ell}\bigl(-g(\partial_\tau,\dot\gamma)\bigr)=-\frac12(\partial_\tau g)(\dot\gamma,\dot\gamma)\).
+
+(a) The form \(dV\) is null and \(\dot V\ge0\) on future vectors. Here \(E=\mathsf b^2C\dot V-\mathsf b\dot r\). If
+\(\dot V>0\), causality gives \(2\mathsf b\dot r\le\mathsf b^2C\dot V\), so \(E\ge\frac12\mathsf b^2C\dot V\). Then
+\(\mathsf b\dot r=\mathsf b^2C\dot V-E\) lies in \([-E,E]\). If \(\dot V=0\) then \(E=-\mathsf b\dot r\). The derivative is
+\[
+\dot E=\tfrac12(\mathsf b^2C)_V\dot V^2-\mathsf b_V\dot V\dot r
+=\dot V\Bigl[\tfrac12\mathsf b^2C_V\dot V+\tfrac{\mathsf b_V}{\mathsf b}\bigl(\mathsf b^2C\dot V-\mathsf b\dot r\bigr)\Bigr]
+=\dot V\Bigl[\tfrac12\mathsf b^2C_V\dot V+\tfrac{\mathsf b_V}{\mathsf b}E\Bigr],
+\]
+and \(\frac12\mathsf b^2|C_V|\dot V\le|C_V|E/C\).
+
+(b) This is (a) with the orientation of \(r\) reversed: \(E=B^2C\dot u+B\dot r\), causality gives
+\(B\dot r\ge-\frac12B^2C\dot u\), and \(\dot E=\dot u[\frac12B^2C_u\dot u+(B_u/B)E]\).
+
+(c) The angular part has no \(t\)-derivative. Direct differentiation gives
+\[
+\frac{d}{d\ell}(Ne)=e^2\Bigl[(1-\zeta z)\,\partial_t\log N+\tfrac12z(z-\zeta)\,\partial_t\log C\Bigr],
+\]
+where \(\partial_tD\) has been expressed through \(BC=N\sqrt C\). From
+\((1-\zeta z)^2-(z-\zeta)^2=(1-z^2)(1-\zeta^2)\ge0\) we get \(|z(z-\zeta)|\le1-\zeta z\). Divide by \(Ne\) and use
+\(du=e(1-\zeta z)\,d\ell/N\). At the centre \(\zeta=0\), and the last term is
+\(\frac12(\partial_tC/r^2)(x\cdot\dot x)^2/C^2\) in Cartesian coordinates, which is smooth because
+\(\partial_tC=O(r^2)\).
+\end{proof}
+
+\begin{lemma}[One-way faces]\label{sup:geo-oneway}
+For \(r\ge b\), a future causal curve crosses \(y=2\) only toward \(y>2\). The set \(\{u\ge u_d\}\)
+is preserved to the future.
+\end{lemma}
+\begin{proof}
+At \(y=2\) use the advanced chart, which is valid there because the switch \(\chi\) is flat. If \(dv>0\) then \(dr\le\frac12BC\,dv\), so
+\(d(v-v_*-2r^\alpha)\ge(1-\alpha r^{\alpha-1}BC)\,dv>0\) for \(b\) large, because \(\alpha<1\), and \(B,C\le1\) on the advanced exterior. If \(dv=0\) then \(dr<0\) and the same quantity
+increases. The second claim is \(\dot u\ge0\) in Lemma~\ref{sup:geo-energy}(c).
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{sup:geo-completeprop}]
+Let \(\gamma\) be defined on \([0,\ell_1)\) with \(\ell_1<\infty\). We show that it extends.
+
+\emph{Before \(u_d\): one smooth global multiplier \(T_{\rm pre}\).} Define a single smooth future-timelike vector field \(T_{\rm pre}\) on \(\{u\le u_d\}\) as follows: set \(T_{\rm pre}=\partial_t|_x\) on \(\{r\le b\}\) (using the global chart of Lemma~\ref{sup:geo-time}), set \(T_{\rm ext}=V'(v)^{-1}\partial_v|_r\) on \(\{r\ge2b,\ y\le2\}\) and \(T_{\rm ext}=\partial_u|_r\) on \(\{r\ge2b,\ y\ge2\}\), and interpolate smoothly across the radial annulus \(b\le r\le2b\) via \(T_{\rm pre}=\eta_{\rm tr}(r)\,\partial_t|_x+(1-\eta_{\rm tr}(r))\,T_{\rm ext}\). Across \(y=2\), \eqref{sup:geo-join} gives \(\partial_u|_r\equiv V'(v)^{-1}\partial_v|_r\) to all orders, so \(T_{\rm ext}\) is smooth there; on the stationary past \(v\le S\) both fields equal the Killing vector \(\partial_t\); and by convexity of the future light cone \(T_{\rm pre}\) is everywhere future-timelike. Hence \(E_{\rm pre}(\ell)=-g(T_{\rm pre},\dot\gamma(\ell))>0\) is single-valued and smooth on \(\{u\le u_d\}\), with no constant jumps across chart boundaries. We bound the total variation of \(\log E_{\rm pre}\) over four disjoint regions:
+\begin{itemize}
+\item \emph{Stationary past \(\{v\le S\}\).} Here \(T_{\rm pre}\) is an exact Killing field of the static seed, so \(\dot E_{\rm pre}\equiv0\).
+\item \emph{Compact pre-retirement slab \(\{r\le2b,\ t_{\rm init}\le t\le t_d\}\).} Here \(t_{\rm init}=t(\gamma(0))\), and \(u\le u_d\) forces \(t=u+X(r)\le t_d\) on \(r\le2b\). This compact slab encloses the transition annulus \([b,2b]\), the forming pulse, the early mean pad, the quiet hull \(H_{\rm ax}\) carrying the non-static curved train \eqref{sup:geo-train} and optimal shell \eqref{sup:geo-F}, the compact join \eqref{sup:geo-mtheta}, and the shield release. At fixed \((a_{\rm tr},\mathsf M)\), smoothness of the physical metric and \(\mathcal L_{T_{\rm pre}}g\) on the compact bundle of future causal vectors with \(-g(T_{\rm pre},\cdot)=1\), where \(dt>0\), yields constants \(c_1,c_2>0\) with \(|\dot E_{\rm pre}|\le c_1E_{\rm pre}^2\) and \(\dot t\ge c_2E_{\rm pre}\). Hence \(|d\log E_{\rm pre}|\le(c_1/c_2)\,dt\). Because \(dt>0\) increases strictly along \(\gamma\), the sum over arbitrarily many visits is bounded by \((c_1/c_2)(t_d-t_{\rm init})\).
+\item \emph{Advanced exterior \(\{r\ge2b,\ y\le2,\ v\ge S\}\).} Apply Lemma~\ref{sup:geo-energy}(a) with \(V=V(v)\) and \(\mathsf b=B/V'\), giving \(|d\log E_{\rm pre}|\le c(|\partial_vm|/r+|\partial_v\log B|+|V''|/V')\,dv\). On the finite forming interval \([S,S+\Delta]\) the rates are bounded and integrable. For large \(v\), \(y\le2\) enforces \(r\ge(\frac12(v-v_*))^{1/\alpha}\), while \(\partial_vm=O(r^{-1})\) and \(\partial_v\log B=O(r^{-2})\), so the first two terms are \(O(v^{-2/\alpha})\) and the last is \(O(v^{-1-(1+\beta)/\alpha})\) by \eqref{sup:geo-rates}; all are integrable on \([S,\infty)\). Since \(v\) never decreases during a visit and increases between any two visits across the timelike tube \(r=2b\), the total over all visits is bounded by one integral over \(v\).
+\item \emph{Pre-\(u_d\) retarded exterior \(\{r\ge2b,\ y\ge2,\ u\le u_d\}\).} Apply Lemma~\ref{sup:geo-energy}(b). By Lemma~\ref{sup:geo-oneway} this region can be left only through \(r=2b\), so \(u\) is monotone across all visits together. On the splice \(2\le y\le3\) at large negative \(u\), \(1-\xi=\epsilon/(-u)\) and \(r\asymp|u|\), so \(|\partial_u[\zeta_{\rm out}\chi(y)(1-\xi)]|\lesssim|u|^{-2}+r^{-\alpha}|u|^{-1}\asymp|u|^{-1-\alpha}\), which is integrable on \((-\infty,-U_0/2]\); on \(y\ge3\) the rates are bounded by \(c(|\xi'|+|\lambda'|+|q'|)\), whose integral over \((-\infty,u_d]\) is finite by \eqref{sup:geo-fits}.
+\end{itemize}
+Adding these finite monotone integrals bounds \(E_{\rm pre}\) uniformly above and below on \(\{u\le u_d\}\).
+
+\emph{After \(u_d\).} The curve stays in \(\{u\ge u_d\}\). There
+\(|\partial_t\log N|+|\partial_t\log C|\le c(|q'|+|\lambda'|)\) uniformly in \(r\): the \(q\)-derivatives of
+\(m/r\) and \(\log B\) are bounded because \(\int Ap\) and \(\int Af_+\) converge, and \(C\) is bounded below.
+Since \(q\) and \(\lambda\) are monotone and bounded, Lemma~\ref{sup:geo-energy}(c) bounds \(\log(Ne)\).
+
+\emph{Conclusion.} The curve enters \(\{u\ge u_d\}\) at most once. On either part the bounds on \(E_{\rm pre}\) or \(Ne\)
+bound \(\dot t\), \(\dot r\) and the angular velocity in the regular charts. In case (a), for example,
+causality gives
+\(r^2|\dot\omega|^2\le\dot V(\mathsf b^2C\dot V-2\mathsf b\dot r)=\dot V(E_{\rm pre}-\mathsf b\dot r)\le2E_{\rm pre}\dot V\). So as \(\ell\to\ell_1\) the position converges to a point of the manifold and the
+tangent stays in a compact set. The geodesic equation, whose coefficients are smooth there, continues
+\(\gamma\) past \(\ell_1\).
+\end{proof}
+
+\subsection{Rays, null infinity and the absence of a permanent horizon}\label{sup:geo-rays}
+
+\begin{proposition}\label{sup:geo-raysprop}
+\begin{enumerate}[label=(\roman*)]
+\item From every event there is a future causal curve to future null infinity. So the history has no
+event horizon.
+\item Let \(\mathsf p\) be proper time along the regular symmetry axis \(r=0\). The outgoing radial null ray that leaves the centre at
+\(\mathsf p\) reaches null infinity at a Bondi time \(u(\mathsf p)\). This map is a smooth bijection of \(\mathbb R\) with
+\(u'>0\), and \(u'(\mathsf p)\to1\) as \(\mathsf p\to\infty\).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) Follow the timelike field \(\partial_t|_x\) of Lemma~\ref{sup:geo-time} from the event. The spatial coordinate is fixed, and \(t\) increases until \(y>3\) and \(u=t-X(r)>u_d\).
+From the point reached follow the outgoing radial null ray. If \(r<b\), then in \eqref{sup:geo-reg}
+\begin{equation}\label{sup:geo-outray}
+ \frac{dt}{dr}=\frac1{BC}-D=\frac{1-\zeta}{BC}+\frac{\zeta}{B_0C_0},
+\end{equation}
+which is bounded, so the ray reaches \(r=b\). If the point has \(r\ge b\) this step is not needed. In \(r\ge b\) the ray has constant \(u\) and \(r\) is unbounded. By Lemma~\ref{sup:geo-energy}(b)
+with \(\dot u=0\), \(E=B\dot r\) is constant, so \(r\to\infty\) at infinite affine parameter.
+
+(ii) Conformal factors (\(F_{\rm early}:=\Omega\) of Section~\ref{sup:form-band} and \(F_{\rm opt}\) of Section~\ref{sup:geo-shell}) leave unparametrized null curves unchanged. Along the regular symmetry axis \(r=0\), proper time \(\mathsf p\) satisfies \(dt_0/d\mathsf p=(-g_{tt}(t_0(\mathsf p),0))^{-1/2}>0\) everywhere (equalling \(B(t_0,0)^{-1}\) off the train and \([e^fN_0(\theta,0)(1+\tau_t)]^{-1}\) inside \([t_{\rm train}^-,t_{\rm train}^+]\)). In the global regular coordinates \((t,r)\) of Lemma~\ref{sup:geo-time}, every outgoing radial null curve in \(r\le b\) solves the smooth ODE \(dt/dr=1/v_+(t,r)\) with strictly positive radial speed \(v_+(t,r)>0\): specifically, \(v_+=N/B_0(\theta,r)=e^fN_0(\theta,r)(1+\tau_t)/B_0(\theta,r)\) inside the curved dynamic train \eqref{sup:geo-train}, \(v_+=B_\theta C_\theta\) across the compact join \eqref{sup:geo-mtheta}, and \(v_+=BC/(1-\zeta+\zeta BC)\) on the late core \eqref{sup:geo-reg} (agreeing with \eqref{sup:geo-outray}). There are bounds \(0<c\le1/v_+\le c'\) valid for all \(t\in\mathbb R\): the metric is static for \(t\) early on \(r\le b\), any bounded range of \(t\) (containing formation, the train, the shell, and the join) is compact, and after \(u_{\rm h}\) the bounds follow from \eqref{sup:geo-outray}. Thus the ray ODE integrates globally across \([0,b]\) forward and backward, giving a smooth bijection \(t_0\mapsto t(b;t_0)\) with strictly positive variational derivative
+\[
+ \frac{\partial t(b;\mathsf p)}{\partial\mathsf p}=\frac{dt_0}{d\mathsf p}\exp\int_0^b\partial_t\Bigl(\frac1{v_+}\Bigr)dr>0 .
+\]
+If the ray arrives at \(r=b\) before the join \(y=2\), it continues in the advanced chart with \(dv/dr=2/(BC)\ge2\), so \(y\to\infty\) along it and it crosses \(y=2\) transversely at a unique point \((v_e(\mathsf p),r_e(\mathsf p))\) by Lemma~\ref{sup:geo-oneway}. Thereafter it has constant \(u(\mathsf p)=V(v_e(\mathsf p))-2x_+(r_e(\mathsf p))\). On the frozen side of \(y=2\), the outgoing null slope satisfies \(V'(v_e)\,dv/dr=2x_+'(r_e)\) identically, so differentiating \(u(\mathsf p)\) cancels the moving-radius term \(r_e'(\mathsf p)\) and yields \(u'(\mathsf p)=V'(v_e)\,\partial_{\mathsf p}v(r_e;\mathsf p)>0\).
+
+As \(\mathsf p\to-\infty\) the ray stays in the stationary past to arbitrarily large radius, so \(r_e(\mathsf p)\to\infty\) and \(u(\mathsf p)=V(v_*+2r_e^\alpha)-2x_+(r_e)=-2r_e+O(r_e^\alpha+\log r_e)\to-\infty\). As \(\mathsf p\to\infty\), \(u(\mathsf p)\ge t_0(\mathsf p)-c\to\infty\). After \(u_d\) the coefficients on \([0,b]\) depend on time only through \(q\) and \(B(u,b)\), so \(|\partial_t(1/v_+)|\le c|q'|=O(u^{-1-\sigma})\to0\) and \(dt_0/d\mathsf p=B(u,0)^{-1}\to1\), giving \(u'(\mathsf p)\to1\).
+\end{proof}
+
+\subsection{The curvature shell, the raw record clearance, and the tidal estimate}\label{sup:geo-shell}
+
+\emph{Imported notation.} This subsection tracks the reference infaller across the marginal sphere built in Section~\ref{sup:form} (using its formation-band data \(v_H=S+8\), \(\rho(v_H)\), \(F_0\), \(\Omega\), \(\xi\), \(\tau\), \(\varpi\), \(\eta\), \(\mu\), \(\zeta\), and cap \(Q\), whose construction does not depend on Section~\ref{sup:geo-shell}) and compares the resulting quiet-hull retarded band against the settled exterior plate calendar of Section~\ref{sup:early-times} (\(U_{\rm n}\), \(T_-=65.84\), \(X_D\), and late collector clock \(s_{\rm col}\ge 830\)).
+
+\paragraph{The infaller.} The reference infaller \(\gamma_{\rm inf}\) is the ingoing radial timelike geodesic of the physical metric through the marginal sphere \((v_H,\rho(v_H))\) of Proposition~\ref{sup:form-trap}, with
+\(\dot v=\frac12\) and physical areal velocity \(-1\) there. Since \(F_0(v_H)=B_H^2\) and \(\rho_H=2B_H\) (with \(B_H:=B(v_H,\rho_H)=\beta_H B_s(\rho_H)\), \(\beta_H:=\beta(v_H)\)), \(F_\rho=0\), and \((\log F_0)_v=B_HC_H/\rho_H\), differentiating \(r=\sqrt{F}\,R_J\) and dividing by \(\sqrt{F_0(v_H)}=B_H\) gives the exact auxiliary unit tangent \((\dot v_{\rm aux},\dot r_{\rm aux})=\bigl(\frac1{2B_H},\frac{C_H}4-1\bigr)\) in \((v,r)\) coordinates at \((v_H,\rho_H)\).
+
+Inside \(R_{\rm sp}\) use the rescaled advanced time \(\hat v\) with \(d\hat v=\beta(v)dv\). Then
+\[
+ g_E=-B_s^2C\,d\hat v^2+2B_s\,d\hat v\,dr+r^2d\omega^2 ,
+\]
+where only \(C\) depends on \(\hat v\), and by \eqref{sup:form-m} not from \(v=v_H+4\eta\) on. In \((\hat v,r)\) coordinates the auxiliary unit tangent at \((v_H,\rho_H)\) is \((\dot{\hat v}_{\rm aux},\dot r_{\rm aux})=\bigl(\frac1{2B_s(\rho_H)},\frac{C_H}4-1\bigr)\). For the unit tangent \(w\) of the curve in \(g_E\) let \(E=-g_E(\partial_{\hat v},w)\) be the \(\hat v\)-energy (related to the \(v\)-energy \(E_v=-g_E(\partial_v,w)\) by \(E_v=\beta(v)E\)). Evaluating at \((v_H,\rho_H)\) yields
+\[
+ E_{\hat v,H}=B_s(\rho_H)\Bigl(1+\frac{C_H}4\Bigr),\qquad
+ E_{v,H}=\beta_H E_{\hat v,H}=B_H\Bigl(1+\frac{C_H}4\Bigr) .
+\]
+By Section~\ref{sup:form-metric}, Lemma~\ref{sup:form-splicelem}(a), and Proposition~\ref{sup:form-select}, at the marginal sphere one has \(B_s(\rho_H)=\exp(-\int_{\rho_H}^\infty f_s)=1-O(\zeta\mu)\ge0.999\) (for small \(\zeta\mu\)), \(\beta_H=1+O(R_{\rm sp}^{-2})\) (with \(B_H\ge0.999\)), and the sharper evaluation \(C_H>0.165\) (from the two-ball cap \(Q\) on \([1.98,2.02]\), formalized as \lean{Mean.marginal\_infaller\_energy} in \lean{FormationFilled.lean} and \lean{FrontData.funded\_infaller} in \lean{FormationFunded.lean}), so both initial energies exceed
+\[
+ 0.999\Bigl(1+\frac{0.165}4\Bigr)=1.04020875>1.04,
+\]
+and in particular the \(\hat v\)-energy starts at \(E_{\hat v,H}>1.0402>1.04\).
+The radial unit vectors with \(\dot r<0\) and \(E^2>B_s^2C\) satisfy
+\begin{equation}\label{sup:geo-infall}
+ -\dot r=\sqrt{(E/B_s)^2-C},\qquad \dot{\hat v}=\bigl(E+\sqrt{E^2-B_s^2C}\bigr)^{-1} .
+\end{equation}
+
+\emph{From \(v_H\) to \(v_H+4\eta\).} The curve is a geodesic of \(g_J=\Omega^{-1}g_E\). Let a prime be the derivative in its physical proper time. Then \(\gamma'=\Omega^{1/2}w\), and \(\widehat E=-g_J(\partial_{\hat v},\gamma')=\Omega^{-1/2}E\). Since \(g_E(\gamma',\gamma')=-\Omega\),
+\[
+ \widehat E'=-\tfrac12(\partial_{\hat v}g_J)(\gamma',\gamma')=-\tfrac12\,\partial_{\hat v}\log\Omega-\Omega^{-1}B_s^2\,\frac{\partial_{\hat v}m}r\,(\hat v')^2 .
+\]
+As long as \(E\in[1.03,1.1]\) and \(r\ge1.9\), \eqref{sup:geo-infall} holds, and \(\hat v'\) and \(|dr/d\hat v|\) lie between positive constants. So
+\[
+ \bigl|\Delta\widehat E\bigr|\le c\int_{v_H}^{v_H+4\eta}\sup_r\bigl(|\partial_v\log\Omega|+|\partial_vm|\bigr)dv,\qquad |\Delta r|\le c\,\eta ,
+\]
+with suprema over \(r\in[1.9,2.02]\). In \(\Omega=1-\xi^2\tau^2(1-F_0)\) the derivative of \(\tau\) contributes \(O(\zeta\mu)\) to the integral by Lemma~\ref{sup:form-pad}, and \(0\le F_0'\le1\) contributes \(O(\eta)\). The pulse \(H\) is over, so \(\partial_vm=(-\varpi')\,O(\mu)\), which contributes \(O(\mu)\). Also \(\log\Omega=O(\zeta\mu)\). With \(\beta(v)=1+O(R_{\rm sp}^{-1-2k})>0.999\), the \(\hat v\)-energy \(E\) changes by \(O(\eta+\mu)\) and enters the post-mean static core with \(E>1.03\).
+
+\emph{After \(v_H+4\eta\) and clearance of the raw \(F/D\) capture records.} Here \(\Omega=1\) and \(g_E\) is static in the time belonging to \(\hat v\), so \(\partial_{\hat v}\) is a Killing field (with any residual stock-rate variation bounded by \(\int|\dot E|\,ds<0.01\)), maintaining \(E>1.02\) down to the regular centre. By \eqref{sup:geo-infall},
+\[
+ -\dot r>\sqrt{1.02^2-1}>0.2009>0.2,\qquad \dot{\hat v}<\frac1E<\frac1{1.02} .
+\]
+Across radial distance \(\Delta r<2.1\) down to the axis-containing quiet hull \(H_{\rm ax}\), using \(dv=d\hat v/\beta(v)\) with \(\beta(v)>0.999\), the advanced delay satisfies \(\Delta v<2.1/(0.2009\cdot1.02\cdot0.999)<10.26<10.6\), giving \(v<S+19\). Writing \(v_8>v_H=S+8\) for the post-early-switch advanced cutoff separating all early field contacts (which finish by \(v\le v_7<v_8\), Section~\ref{sup:early-times}) from the quiet hull, on the small settled near-axis pad \(H_{\rm ax}\) one has \(v|_{H_{\rm ax}}>v_8>v_H=S+8\) and \(|v-\mathsf p|<1\), so the outgoing label \(\mathsf p\) (with \(\mathsf p_H=S-4\)) obeys
+\begin{equation}\label{sup:geo-haxp}
+ \mathsf p_H+11<\mathsf p\big|_{H_{\rm ax}}<\mathsf p_H+23 .
+\end{equation}
+On the settled exterior collar used for the raw \(F/D\) plate (Section~\ref{sup:early-times}), the normalized optical map \(U_{\rm n}(\mathsf p)=T-X\) satisfies \(0.997<U_{\rm n}'(\mathsf p)<1.004\) across this interval; at the \(D\)-strip centre \(\mathsf p_D=\mathsf p_H+5.05\), the plate date \(T_{\rm col}=T_-=65.84\) and strip location \(57.19<X_D<57.99\) give \(U_{\rm n}(\mathsf p_D)=T_--X_D\in(7.85,8.65)\). Integrating the derivative bounds over \eqref{sup:geo-haxp} yields
+\begin{equation}\label{sup:geo-clearance}
+\begin{gathered}
+ 13.78215=7.85+0.997(11-5.05)<U_{\rm n}(\mathsf p)\big|_{H_{\rm ax}}<8.65+1.004(23-5.05)=26.6718,\\
+ 12.94215<s_{\rm ray}(65):=U_{\rm n}(\mathsf p)+65-T_-<25.8318<26\ll800 .
+\end{gathered}
+\end{equation}
+
+By contrast, every point of the padded raw \(F/D\) capture strip has \(X>56.8\) (since \(X_D>57.19\) and the half-core, side strip, separation, and clone buffer total less than \(0.27\)) and \(s=T-T_-\le4\) (\(T\le69.84\)), so \(T-X<69.84-56.8=13.04<13.78215\). Because causal curves cannot decrease the outgoing label \(\mathsf p\) on the settled exterior, the entire padded raw \(F/D\) capture lies strictly outside \(J^+(H_{\rm ax})\). At the same time, the second line of \eqref{sup:geo-clearance} shows that outgoing rays from \(H_{\rm ax}\) reach the collector radius \(X=65\) before collector clock \(s_{\rm ray}(65)<26\ll800\), long before the \(+800\) replay and \(s_{\rm col}\ge830\) collector; late protected availability therefore relies on the holder, slow acoustic shell, and no-spent-stock-reuse guards of Section~\ref{sup:early-protected} rather than causal disjointness from \(H_{\rm ax}\).
+
+Fix a small normalized crossing radius \(0<c_c<\min(\frac14\rho_{\rm ax},0.02T_{\rm ax}^-)\). The train support \([t_{\rm train}^-,t_{\rm train}^+]\times B_{r_0}\) satisfies \(r_0(a_{\rm tr})\ll\frac12c_c\) for small \(a_{\rm tr}\), and the centre smoothing lies inside \(2\varepsilon_0\ll\frac12c_c\). So the infaller passes each radius in \([\frac12c_c,1.9]\) once in finite proper time inside the static core, strictly disjoint from the dynamic train, and traverses \([\frac34c_c,\frac54c_c]\) during a closed time interval \([t_{\rm Pl}^-,t_{\rm Pl}^+]\subset(t_{\rm exit},t_{\rm ax})\) strictly to the future of \(t_{\rm exit}\).
+
+\paragraph{The shell.} Work in Planck units, with \(\mathsf M\) the large mass parameter by which the metric above is dilated. On \((t_{\rm exit},t_{\rm ax})\times[\frac12c_c\mathsf M,\frac32c_c\mathsf M]\Subset H_{\rm ax}\setminus\{0\}\), the metric before the shell is \(\widetilde g=\mathsf M^2\widehat g\), where \(\widehat g\) is the fixed smooth post-pulse static core (at its constant post-pulse retained-stock ratio \(b_{\rm end}/b_-:=\varpi(v_H+4\eta)\in(0,1)\) of Section~\ref{sup:form-metric}, with \(H\equiv0\) and \(\nu\equiv0\) throughout the shell pad). Its curvature is \(O(\mathsf M^{-2})\), and each further derivative costs \(\mathsf M^{-1}\). Let \(\rho=\rho_c(t)\) be the infaller's radial coordinate and \(\varrho=\rho-\rho_c(t)\); along \(\gamma_{\rm inf}\) we have the exact identity \(|d\varrho|_{\widetilde g}^2=C-{\rho_c'}^2/N^2=C/(N^2\dot t^2)>0\). The optimal-width conformal shell is
+\begin{equation}\label{sup:geo-F}
+g=F_{\rm opt}^{-2}\widetilde g,\qquad F_{\rm opt}=1+A(t)f_{\delta_{\rm Pl}}(\varrho),\qquad \delta_{\rm Pl}=\epsilon_1/\mathsf M
+\end{equation}
+(writing \(F=F_{\rm opt}\) and \(\delta=\delta_{\rm Pl}\) inside the local proof below). Here \(\varphi\in C_c^\infty((-1,1);[0,1])\) is smooth and even with \(\varphi(0)=1\),
+\[
+ f_{\delta_{\rm Pl}}(\varrho)=\chi_{\rm sh}(\varrho/L_{\rm sh})\int_0^\varrho\!\int_0^{y}\varphi(z/\delta_{\rm Pl})\,dz\,dy,\qquad L_{\rm sh}=\tfrac14c_c\mathsf M ,
+\]
+with \(\chi_{\rm sh}\in C_c^\infty((-1,1);[0,1])\) equal to \(1\) on \([-\frac12,\frac12]\), and the temporal profile is defined on the entire interval \([t_{\rm Pl}^-,t_{\rm Pl}^+]\) (of length \(\Theta(c_c\mathsf M)\)) by
+\begin{equation}\label{sup:geo-A}
+A(t)=u_*(t)\,\lambda(t),\qquad \lambda(t)=\frac{1-R[\widetilde g]}{6\,|d\varrho|^2_{\widetilde g}}\Big|_{\varrho=0},
+\end{equation}
+where \(u_*\in C_c^\infty((t_{\rm Pl}^-,t_{\rm Pl}^+);[0,1])\) is a fixed smooth normalized temporal cutoff equal to \(1\) on a closed subinterval of proper length \(\Theta(c_c\mathsf M)\) (the \emph{plateau}). Because \(u_*\), \(\lambda\) and \(\rho_c/\mathsf M\) are fixed smooth functions of the normalized static time \(t/\mathsf M\), across the \emph{entire} support of \(F-1\) (both plateau and temporal ramps) one has uniformly \(A=O(1)\), \(A'=O_{c_c}(\mathsf M^{-1})\) and \(A''=O_{c_c}(\mathsf M^{-2})\). Moreover, \(F\) exhibits two radial scaling zones: on the inner strip \(|\varrho|\le\delta\) we have \(|F-1|=O(\epsilon_1^2\mathsf M^{-2})\), while on the outer shoulder \(\delta<|\varrho|\le L_{\rm sh}\) we have \(|F-1|=O(\epsilon_1c_c)\) and \(|\partial F|=O(\epsilon_1\mathsf M^{-1})\), with \(F=1\) and \(dF=0\) identically outside \((t_{\rm Pl}^-,t_{\rm Pl}^+)\times[\frac12c_c\mathsf M,\frac32c_c\mathsf M]\Subset H_{\rm ax}\setminus\{0\}\). For \(|\varrho|\le\delta\), \(f_\delta(0)=f_\delta'(0)=0\) and \(f_\delta''=\varphi(\varrho/\delta)\).
+
+\begin{proposition}[Curvature on the infaller]\label{sup:geo-curvprop}
+On the plateau the infaller is a geodesic of \(g\) with the same proper time. In its parallel frame, with
+\(e_{\hat1}\) radial, \(R=1\),
+\[
+R_{\hat0\hat1\hat0\hat1}=-\tfrac16+O(\mathsf M^{-2}),\qquad
+R_{\alpha\beta\gamma\delta}R^{\alpha\beta\gamma\delta}=\tfrac13+O(\mathsf M^{-2}),
+\]
+and a radial Jacobi field obeys \(\ddot J=\bigl(\frac16+O(\mathsf M^{-2})\bigr)J\).
+\end{proposition}
+\begin{proof}
+On \(\varrho=0\), \(F=1\) and \(dF=0\), so metric and connection agree there. For \(g=F^{-2}\widetilde g\) in four
+dimensions,
+\[
+\operatorname{Ric}[g]=\operatorname{Ric}[\widetilde g]
++\frac{2\widetilde\nabla^2F+\widetilde g\,\widetilde\Box F}{F}-\frac{3|dF|^2}{F^2}\,\widetilde g .
+\]
+On \(\varrho=0\) all terms of \(\widetilde\nabla^2F\) except \(Af_\delta''\,d\varrho\otimes d\varrho\) vanish. Since
+\(\varrho\) is constant along the infaller, \(d\varrho\) is normal to it, and
+\(\widetilde\nabla^2F=h\,n\otimes n\) with \(n\) the unit normal and \(h=A|d\varrho|^2=\frac16(1-R[\widetilde g])\). Taking
+the trace gives \(R[g]=R[\widetilde g]+6h=1\). The Riemann tensor changes by the Kulkarni--Nomizu product of
+\(\widetilde g\) with \(h\,n\otimes n\). This gives \(-h\) in the \(\hat0\hat1\hat0\hat1\) component and \(h\) in the
+\(\hat1\hat2\hat1\hat2\) and \(\hat1\hat3\hat1\hat3\) components, and changes no other independent component. So
+the square of the tensor is \(4\cdot3h^2+O(\mathsf M^{-2})=\frac13+O(\mathsf M^{-2})\). By spherical symmetry the frame of radial and angular directions is
+parallel and the radial Jacobi equation decouples: \(\ddot J=-R_{\hat0\hat1\hat0\hat1}J\).
+\end{proof}
+
+\begin{proposition}[Exit of a displaced geodesic]\label{sup:geo-exit}
+Let \((\tau,x)\) be radial Fermi coordinates of \(\widetilde g\) along the infaller, with \(x>0\) toward
+\(\varrho>0\), and let \(T\) be the length of a closed interval strictly inside the plateau. There are constants
+\(m_\varrho,k_{\rm e}>0\), independent of \(\mathsf M\), such that the following holds for \(\mathsf M\) large. A radial
+timelike geodesic of \(g\) that starts at \(0<x(0)<\delta/m_\varrho\), inside the strip, with \(dx/d\tau=0\), and with
+\[
+x(0)\cosh\bigl(\sqrt{k_{\rm e}}\,T\bigr)\ge\delta/m_\varrho,
+\]
+reaches the edge \(\varrho=\delta\) within the interval, at finite proper time.
+\end{proposition}
+\begin{proof}
+Write \(\widetilde g=\mathsf M^2\widehat g\) with \(\widehat g\) fixed. The Fermi chart of \(\widehat g\) along the infaller exists on a fixed neighbourhood
+\(|\hat x|\le\hat x_0\) over an interval of \(\hat\tau\) slightly longer than the plateau, with coefficients bounded in every \(C^j\). Here \(\hat x=x/\mathsf M\) and
+\(\hat\tau=\tau/\mathsf M\). In the strip \(\hat x=O(\mathsf M^{-2})\), so the static time of a point \((\tau,x)\) differs from that of
+\((\tau,0)\) by \(O(\mathsf M^{-2})\) in the fixed units. So the points used below have static times on the plateau or within \(O(\mathsf M^{-2})\) of it, however close to the ends of the plateau the interval lies. There the cutoff \(u_*\) in \eqref{sup:geo-A} is still at least
+\(\frac12\) for \(\mathsf M\) large, because it is a fixed smooth function of the static time in the fixed units. So \(A\) keeps positive upper and lower bounds and \(A_t=O(\mathsf M^{-1})\). In these coordinates \(\widetilde g=-n^2d\tau^2+dx^2\) on the radial surface. The infaller is a geodesic, so
+\(n=1\) and \(n_x=0\) at \(x=0\). By scaling, \(n-1=O(\mathsf M^{-2}x^2)\), \(n_x=O(\mathsf M^{-2}x)\) and
+\(n_\tau=O(\mathsf M^{-3}x^2)\). Also \(m_\varrho\le\varrho_x\le M_\varrho\), so \(m_\varrho x\le\varrho\le M_\varrho x\), and
+\(\varrho_\tau=O(x/\mathsf M)\) because \(\varrho(\tau,0)=0\). Put \(L=\log F\).
+
+By continuity \(\varphi\ge\frac12\) on \([0,\eta_0]\) for some \(\eta_0\in(0,1)\). So for \(0\le\varrho\le\delta\),
+\(\frac12\eta_0\varrho\le f_\delta'(\varrho)\le\varrho\) and \(0\le f_\delta\le\frac12\varrho^2\). With the bounds on
+\(A\) this gives constants with
+\begin{equation}\label{sup:geo-L}
+c_0x\le L_x\le C_0x,\qquad |L_\tau|\le C_1x^2/\mathsf M .
+\end{equation}
+The geodesic equation of \(e^{-2L}(-n^2d\tau^2+dx^2)\), with \(\tau\) as parameter and \(w=dx/d\tau\), is
+\[
+x''=-nn_x+\frac{n_\tau}{n}w+\frac{2n_x}{n}w^2+(n^2-w^2)\Bigl(L_x+\frac{L_\tau}{n^2}w\Bigr).
+\]
+Suppose \(0\le w\le n/2\) and \(n\ge\frac12\). The term with \(L_x\) is at least \(\frac34n^2c_0x\ge\frac3{16}c_0x\). The other
+terms are at most \(c\,(\mathsf M^{-2}x+\mathsf M^{-1}x^2)\), which is below \(\frac3{32}c_0x\) for \(\mathsf M\) large, because
+\(x\le\delta/m_\varrho=O(\mathsf M^{-1})\). So
+\[
+k_{\rm e}x\le x''\le K_{\rm e}x,\qquad k_{\rm e}=\tfrac3{32}c_0 .
+\]
+The velocity bound persists. Choose \(\mathsf b^2>K_{\rm e}\). The cone \(0\le w\le\mathsf bx\) is preserved: at
+\(w=0\), \(w'>0\), and at \(w=\mathsf bx\), \((w-\mathsf bx)'\le(K_{\rm e}-\mathsf b^2)x<0\). In the strip \(\mathsf bx=O(\mathsf M^{-1})\)
+is below \(n/2\). So the geodesic stays in the chart until it reaches \(\varrho=\delta\) or \(\tau\) reaches \(T\). In the
+second case comparison of \(x''\ge k_{\rm e}x\) with \(\cosh\) gives
+\(x(T)\ge x(0)\cosh(\sqrt{k_{\rm e}}T)\ge\delta/m_\varrho\), so \(\varrho\ge\delta\) by then. Proper time is
+\(\int F^{-1}\sqrt{n^2-w^2}\,d\tau\), which is finite.
+\end{proof}
+
+The initial displacement, the zero initial Fermi velocity and the lower bound on the length of the plateau
+are conditions of item~3 of the theorem. They are not derived.
+
+\subsection{Correspondence with Lean}\label{sup:geo-lean}
+
+The modules are in \lean{Singularity/} unless another directory is shown.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.58\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:geo}.}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{MatchedSourceGerm}, \lean{MatchedSourceGluedRate}, \lean{MatchedSourceGluedProfile}: \lean{Calendar}, \lean{a}, \lean{c}, \lean{b}, \lean{d} & \(c',c,d_W',d_W\) of \eqref{sup:geo-cd}, with the pulse \(H\) and \(\nu(v)\) of \eqref{sup:geo-nu}. There \lean{v$_0$}, \lean{$\ell$}, \lean{D}, \lean{$\varepsilon$}, \lean{t}, \lean{mix} are \(v_0,\ell_{\rm g},D_{\rm g},\varepsilon_{\rm g},\mathsf t,\mathsf g_{\rm m}\), \lean{expNegInvGlue} is \(\mathsf e\), and \lean{smoothTransition} is \(\theta_{\rm s}\). \\
+\lean{RetirementFrozen}: \lean{Frozen}, \lean{mass}; \lean{RetirementAdvance}: \lean{f} & The Weyl exterior \eqref{sup:geo-adv}, \eqref{sup:geo-slope} after the pulse, with \(\tau\) counted from \(v_*\). There \lean{Ms}, \lean{M}, \lean{d}, \lean{a}, \lean{q} are \(M_s,M,d,a_s,q_\infty\), its speed is \(\nu\), and \lean{X}, \lean{J}, \lean{E} are \(\Omega^{-1},J,\bar B^{-1}\). \\
+\lean{RetirementClamp}: \lean{Clamps}, \lean{held}, \lean{oldB} & \(\mathsf Q\), \(\tau_{\rm h}\) and \(B\) in \eqref{sup:geo-hold}. \\
+\lean{RetirementAtlas}: \lean{Qshape}, \lean{joined}, \lean{primitive}, \lean{continuous} & \(V'=\Gamma=B/B_+\) by \eqref{sup:geo-Gamma}, and \(x_+'=(B_+C_+)^{-1}\). \\
+\lean{RetirementAtlas}: \lean{radius}, \lean{forward}, \lean{core}, \lean{far}, \lean{settled} & The common time \(t\) of Lemma~\ref{sup:geo-time} (including the compact join \eqref{sup:geo-mtheta} and curved train \eqref{sup:geo-train}), the one-way faces of Lemma~\ref{sup:geo-oneway}, and \eqref{sup:geo-late} on \(y>3\), \(r\ge b\) while \(u\le u_d\). \\
+\lean{RetirementExteriorRay}: fields of \lean{Leg} & Lemma~\ref{sup:geo-energy}(b) and its proof. \\
+\lean{RetirementUnit}, \lean{RetirementEndpoint}: \lean{UnitPatch}, \lean{Installed} & For every bounded slab \(\{t_1\le t\le t_2,\,r\le R\}\), compact by Lemma~\ref{sup:geo-time}: the compact bundle of future causal vectors over it with unit norm, on which \(-g(T_{\rm pre},\cdot)\) and \(dt\) are continuous and positive (Proposition~\ref{sup:geo-completeprop}). \\
+\lean{RetirementClock}, \lean{RetirementBlend}, \lean{RetirementSaturation} & \(q\), \(\lambda\) and \(\mathfrak s\) in \eqref{sup:geo-clock}. There \lean{rel} is \(u_1-2\), \lean{U} is \(U_0\), and \(u_0=\lean{rel}+1\). \\
+\lean{RetirementMultiplier}: \lean{Fits} & \eqref{sup:geo-fits}, satisfied by taking \(U_0\) large at fixed \(\epsilon>0\). \\
+\lean{RetirementFar}: \lean{Wide}; \lean{RetirementPrice}: \lean{Priced} & The choice of \(b\) before \eqref{sup:geo-cover}, with \lean{$\mu$} for \(M_T\). \\
+\lean{RetirementInside}: \lean{switch} at scale \(d\in(0,b]\) & \(\zeta\) in \eqref{sup:geo-reg} with \(d=2R_{\rm sh}\): \(\zeta(r)=\theta_{\rm s}(4r/d-1)\). \\
+\lean{RetirementHeld}: \lean{Core}, \lean{Bound}, \lean{Ready} & The post-join settled wide static core \eqref{sup:geo-static}, \(P\) and the choice of \(u_d\) before \eqref{sup:geo-core}. \\
+\lean{RetirementHeldSeam}: \lean{shared}, \lean{hc} & \(m_0=m_+\), \(f_0=f_+\) on \([\frac34b,b]\), and \(m_0=O(r^3)\) at the centre. \\
+\lean{RetirementHeldCone}: fields of \lean{Travel} & Lemma~\ref{sup:geo-energy}(c), with the centre. The time there is \(t\) plus the fixed function \(-\int_0^r\zeta((B_0C_0)^{-1}-1)\), which changes neither \(\partial_t|_x\) nor \(u\). \\
+\lean{RetirementTube}, \lean{RetirementBondi}: overlap and mass & \eqref{sup:geo-late} and Proposition~\ref{sup:geo-massprop}. \\
+\lean{BondiRetirementFlux}: \lean{fractional\_} \lean{bondi\_balance} & The mass and the flux of Proposition~\ref{sup:geo-massprop}. \lean{b} and \lean{a} are \(b\) and \(a\), with \(a<k\); \lean{cutoff} is the function \(x\mapsto\theta_{\rm s}(x-2)\) (Lean's \lean{cut}), which Lean evaluates at \(x=s/b\) in \(A\); \lean{sat}, \lean{q}, \lean{lam} are \(\mathfrak s\), \(q\), \(\lambda\); \lean{density} is \(p\), \lean{tubeMass} is \(m_+(b)\), \lean{lamStar} is \(\lambda_*\). \lean{hNonPos} and \lean{hActive} are the signs of \(q'\) and \(\lambda'\) after \eqref{sup:geo-clock}: \(\lambda'<0\) for \(u\le u_1\), and \(q'<0\), \(q<1\) for \(u>u_1\). \\
+\lean{LateRadialEscape}, \lean{RetirementPassage}: \lean{passage}, \lean{waiting} & The timelike ascent and outgoing null escape to \(\mathscr I^+\) in Proposition~\ref{sup:geo-raysprop}(i). \\
+\lean{RetirementRicci}, \lean{RetirementShield}: the collar & Lemma~\ref{sup:geo-ricci} and the paragraph after it. \\
+\lean{FormationFilled}: \lean{window\_sharp}, \lean{axis\_sharp}, \lean{marginal\_infaller\_energy}; \lean{FormationFunded}: \lean{funded\_infaller} & The marginal-sphere identities \(\rho_H=2B_H\), \(B_H=\beta_H B_s(\rho_H)\), \(C_H>\frac{165}{1000}\), and both initial infaller energy inequalities \(E_{\hat v,H},E_{v,H}>1.04020875>1.04\) in Section~\ref{sup:geo-shell}. \\
+\lean{Closure/Smoothness/}\allowbreak\lean{UnifiedFourDMatchedHistory}: \lean{tiedPhysicalMass}, \lean{stageEdge}, \lean{stageEdgeWith} & The tied scaling \eqref{sup:geo-tied}, \(a_{\rm tr}^{659/300}\to0\), and the eleven-stage directed acyclic parameter graph (\(31\) forward edges, acyclicity, and the four backward-edge cycle witnesses). \\
+\lean{Closure/Smoothness/}\allowbreak\lean{UnifiedFourDMatchedHistory}: item~3 clearance & The exact rational margin \(785/100+(997/1000)(11-505/100)=1378215/100000>1304/100\) of \eqref{sup:geo-clearance} separating the raw \(F/D\) strip from \(H_{\rm ax}\). \\
+\lean{Closure/Smoothness/}\allowbreak\lean{FermiJet}: \lean{axis}, \lean{grad}, \lean{radial}, \lean{drift}, \lean{level}, \lean{space}, \lean{time}, \lean{seed}, \lean{step}, \lean{clock} & The bounds on \(\varrho\), \(A\) and \(n\) before \eqref{sup:geo-L}. \\
+\lean{Closure/Smoothness/}\allowbreak\lean{FermiTrajectory}: \lean{jets}, \lean{xd}, \lean{vd}, \lean{nc}, \lean{fc}, \lean{yc}, \lean{local\_chart}, \lean{radius} & The padded Fermi chart, geodesic equation, and continuation in the proof of Proposition~\ref{sup:geo-exit}. \\
+\lean{Closure/Smoothness/}\allowbreak\lean{FermiTrajectory}: \lean{start}, \lean{inside}, \lean{rest}; \lean{Closure/Smoothness/}\allowbreak\lean{FermiEdge}: \lean{hd} & \emph{Conditions}: the initial displacement, zero initial velocity, and plateau duration. \\
+\lean{Closure/Smoothness/}\allowbreak\lean{FermiEdge}: the seed curvature and the squared gradient & Proposition~\ref{sup:geo-curvprop}. \\
+\bottomrule
+\end{longtable}
+\end{center}

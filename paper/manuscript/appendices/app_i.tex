@@ -1,0 +1,291 @@
+% Sources: the Lean statements cited in Section 10 and their records; the lifetime and localization
+% records; the exit and curvature records; the stationary C2 record; the Type-A return.
+\section{Singularity proofs}\label{app:i}
+
+This appendix proves the results of Section~\ref{sec:s10} and of Appendix~\ref{sec:s10-typea}. Propositions~\ref{prop:lifetime},
+\ref{prop:localization} and~\ref{prop:sampling} get hand proofs, including the fixed-size example in
+Proposition~\ref{prop:localization}(iii). Proposition~\ref{prop:stationary} is Lean-theory and
+Lean-focused, with Sbierski's theorem as a published input in part (i). Proposition~\ref{prop:typea}
+is Lean-focused. Both have continuum steps in the proof supplement; we give the structure of each
+argument and its key steps.
+
+\subsection{Finite lifetime and localization}\label{app:i-1}
+
+This subsection proves Propositions~\ref{prop:lifetime} and~\ref{prop:localization}.
+
+\emph{Proposition~\ref{prop:lifetime}} (under an empty external contract with no area producer and the
+area token of seed lifetime \(s\) required by every target producer, targets of lifetime \(\ell\) are
+permanently absent from round \(s+\ell\) on). Lifetimes count down by one each round, and only a firing can reset one. The proof has
+three steps.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item No rule outputs the area token and the external contract supplies nothing. So the token is
+present only while its seed lasts: from round \(s\) on it is absent, with \(s=0\) if it was never
+seeded.
+\item At round \(s\), every target copy then present, whether seeded at the start or produced earlier,
+has remaining lifetime at most \(\ell\), since a remaining lifetime never exceeds the full lifetime of its
+capability. This covers \(s=0\), when only seeded targets can be present.
+\item Every target producer needs the token among its realized premises, so no target producer fires
+at round \(s\) or later. No target copy is renewed, and each is gone by round \(s+\ell\).
+\end{enumerate}
+The argument uses only these hypotheses, so it holds for every admissible policy and every firing
+capacity. In the three-capability control, the lifetimes are \((1,2,2)\) for the area token, its realizer
+(the paired prerequisite token), and the target. The producer fires only while both area token and
+realizer are live, resetting the target's lifetime to \(2\) while unrenewed lifetimes decrease by one
+each round. The maximal run therefore passes through \((1,2,0)\to(0,2,2)\to(0,1,1)\to(0,0,0)\), so the
+target is last present at round \(2\) and absent from round \(3=s+\ell\), attaining the bound.
+
+\emph{Proposition~\ref{prop:localization}(i)} (symmetric capacity below one rules out needles, and the
+rank-two \(K\)-cell family has index \(1/K\) and capacities \(2/K\)). Take \(N\) sites in \(K\) cells of \(N/K\) sites each, and a subspace \(U\) of dimension
+\(d\) with projector \(P_U\). The symmetric capacity is
+\begin{equation}\label{eq:j1-cap}
+\mathrm{Cap}(U)=\frac dK+\sqrt{\frac NK}\,\Bigl\|\operatorname{diag}(P_U)-\frac dN\Bigr\|_2 .
+\end{equation}
+For a unit vector \(v\in U\) and a cell \(C\), the cell energy satisfies
+\(\|P_Cv\|^2=\|P_CP_Uv\|^2\le\|P_CP_U\|^2\le\operatorname{tr}(P_UP_CP_U)=\sum_{i\in C}(P_U)_{ii}\), since an
+operator norm is at most the Hilbert--Schmidt norm. Write \((P_U)_{ii}=d/N+\varepsilon_i\). Cauchy--Schwarz
+over the \(N/K\) sites of \(C\) gives
+\[
+\sum_{i\in C}(P_U)_{ii}=\frac dK+\sum_{i\in C}\varepsilon_i\le\frac dK+\sqrt{\frac NK}\Bigl(\sum_{i\in C}\varepsilon_i^2\Bigr)^{1/2}\le\mathrm{Cap}(U).
+\] So the localization index is at most \(\mathrm{Cap}(U)\). A needle has cell energy
+one, so \(\mathrm{Cap}(U)<1\) rules it out. In the rank-two family, \(U\) is spanned by the two vectors
+that are constant across cells, one for each site position within a cell. Every unit vector of \(U\)
+puts energy exactly \(1/K\) in each cell, so the index is \(1/K\). Every diagonal entry of \(P_U\) is
+\(1/K=d/N\), so the deviation term vanishes and \(\mathrm{Cap}=2/K\). The cell-trace is
+\(\operatorname{tr}(P_CP_U)=2/K\) too.
+
+\emph{Proposition~\ref{prop:localization}(ii).} Let \(a\) be the all-ones vector on the sites, \(w=(1,-1,0,\ldots,0)\), supported in the
+first cell, and \(\delta=1/K\). The two routes are
+\(z_\pm=(a\pm\delta w)/\sqrt{2(K+\delta^2)}\). Each puts energy \((1+\delta^2)/(K+\delta^2)\) in the
+first cell and \(1/(K+\delta^2)\) in each other cell. So each localization index tends to zero. For the capacity, take the \(2K\) sites in \(K\) cells of two
+and the rank-one projector \(|z_\pm\rangle\langle z_\pm|\), so \(d=1\) and \(N=2K\). Write \(\nu\) for the
+needle, \(+1\) and \(-1\) on the two sites of the first cell. A direct computation gives the diagonal
+deviations
+\[
+|z_\pm(p)|^2-\frac1{2K}=\pm\frac{\delta}{K+\delta^2}\,\nu_p+\frac{\delta^2}{2(K+\delta^2)}\Bigl(\nu_p^2-\frac1K\Bigr),
+\]
+and summing the squares, with \(\sum\nu_p^2=2\) and \(\sum\nu_p=0\), gives
+\(\bigl(2\delta^2+\tfrac12\delta^4(1-1/K)\bigr)/(K+\delta^2)^2\). With \(\delta=1/K\) this is at most
+\(9/(2K^4)\), so the deviation term \(\sqrt{N/K}\,\|\cdot\|_2=\sqrt2\,\|\cdot\|_2\) is at most \(3/K^2\) and
+\(\mathrm{Cap}\le1/K+3/K^2\le4/K\) for \(K\ge4\). Their difference is proportional to \(w\), with squared norm \(4\delta^2/(K+\delta^2)\to0\). Yet \(a\) and \(w\) are linear combinations of \(z_+\) and \(z_-\),
+so the coherent span contains \(w\), a needle in the first cell, at every level.
+
+\emph{Proposition~\ref{prop:localization}(iii).} Pad \(z_\pm\) with zeros. Every coordinate is of order \(K^{-1/2}\), so both tend to zero
+in every fixed coordinate. The diagonal observable with weights \(c,-c\) on the two sites of \(w\) and
+zero elsewhere, where \(c=(K+\delta^2)/(2\delta)\), reads
+\[
+\langle z_\pm,Dz_\pm\rangle=c\,\frac{(1\pm\delta)^2-(1\mp\delta)^2}{2(K+\delta^2)}=\pm1,
+\]
+and a smooth control reads zero. So the two sequences have the same limit and different signed
+readings. A target that factored through the limit would give them the same reading. Recording the
+pair (limit, reading) determines the reading exactly. The fixed-size example, checked in Lean, lives on eight sites, four cells of two. Let \(\nu\) be \(+1\) and
+\(-1\) on the two sites of the first cell and zero elsewhere, and \(\delta_n=1/(n+1)\). The two perturbed
+fields are \(1\pm\delta_n\nu\), and both converge to the all-ones field. The smooth control is the
+constant field \(2\), whose limit is different. The scale-corrected contrast
+\(\tfrac{n+1}2\,(x_{(0,{\rm a})}-x_{(0,{\rm b})})\), at the two sites of the first cell, equals \(+1\) and \(-1\)
+on the two perturbed fields at every \(n\) and \(0\) on the control.
+
+\subsection{Calibrated Schwarzschild sampling}\label{app:i-2}
+
+This subsection proves Proposition~\ref{prop:sampling}. Recall from Section~\ref{sec:s10-sampling}
+that \(E_{\rm K}>0\) is the Killing energy of the ingoing null ray, \(A_{\rm s}=2M/r_{\rm init}^3\) is
+the reference sectional curvature scale at the interior starting radius \(r_{\rm init}\)
+(\(0<r_{\rm init}<2M\)), and
+\(q_{\rm s}=(1+\mu_{\rm s})^{-1}\) is the bounded curvature code.
+
+\emph{Part (i).} The samples sit at the radii \(r_{\rm init}-i\delta_{\rm s}\), \(i=0,1,\ldots\), and the policy keeps
+those with positive radius. The last kept index is the largest \(i\) with \(i\delta_{\rm s}<r_{\rm init}\), so the
+last radius \(r_{\rm last}\) satisfies \(0<r_{\rm last}\le\delta_{\rm s}\). On the ray,
+\(\lambda=(r_{\rm init}-r)/E_{\rm K}\), so \(r_{\rm init}/E_{\rm K}-\lambda_{\rm last}=r_{\rm last}/E_{\rm K}\), which lies in
+\((0,\delta_{\rm s}/E_{\rm K}]\). This bound tends to zero with \(\delta_{\rm s}\). The sample at that index is the full acquisition of point, metric, tangent and frame, and no full
+sample exists at a later index. This last index equals the last round at which the original run holds
+the whole target, for the same count and the same target. The identification matters because a later
+screen receipt can exist without the whole target.
+
+\emph{Part (ii).} With \(\delta_{\rm s}=r_{\rm init}/K_{\rm s}\), the kept indices are \(0,\ldots,K_{\rm s}-1\), so
+exactly \(K_{\rm s}\) samples are kept, and the last has radius \(r_{\rm init}/K_{\rm s}\). The curvature is computed in the regular Eddington--Finkelstein frame,
+\(g=-f\,dv^2+2\,dv\,dr+r^2d\Omega^2\) with \(f=1-2M/r\), so the horizon is not excluded. The angular
+connection coefficients are \(\Gamma^r_{\theta\theta}=-rf\), \(\Gamma^\theta_{r\theta}=1/r\) and
+\(\Gamma^\phi_{\theta\phi}=\cot\theta\), with \(\Gamma^r_{\phi\phi}=\sin^2\theta\,\Gamma^r_{\theta\theta}\). They give
+\(R_{\theta\phi\theta\phi}=r^2\sin^2\theta\,(1-f)\). Dividing by the Gram determinant
+\(r^4\sin^2\theta\) of the angular plane gives the sectional curvature \((1-f)/r^2=2M/r^3\). At the last
+sample it is \(2MK_{\rm s}^3/r_{\rm init}^3=A_{\rm s}K_{\rm s}^3\). The routes are the vectors \(z_\pm\) of \ref{app:i-1} with
+\(K=K_{\rm s}\), and the last cell is not the first, so its Born probability is
+\(1/(K_{\rm s}+K_{\rm s}^{-2})\). All curvature weights are positive, so the Born-weighted mean is at least the
+last cell's contribution,
+\begin{equation}\label{eq:j2-mean}
+\mu_{\rm s}\ge\frac{A_{\rm s}K_{\rm s}^3}{K_{\rm s}+K_{\rm s}^{-2}}\ge\frac{A_{\rm s}}2K_{\rm s}^2 ,
+\end{equation}
+since \(K_{\rm s}^{-2}\le K_{\rm s}\). The capacity bound \(1/K_{\rm s}+3/K_{\rm s}^2\le4/K_{\rm s}\) is that of \ref{app:i-1}.
+
+\emph{Part (iii).} Hence the capacity tends to zero and \(\mu_{\rm s}\to+\infty\). The map
+\(x\mapsto(1+x)^{-1}\) from \([0,+\infty]\) to \([0,1]\) is continuous and injective, with continuous
+inverse \(q\mapsto q^{-1}-1\) taking \(0\) to \(+\infty\). So \(q_{\rm s}\to0\), and it decodes to \(+\infty\). The
+smooth comparison density sits at the second sample, of radius \(r_{\rm init}-\delta_{\rm s}\to r_{\rm init}\), so its
+mean tends to \(2M/r_{\rm init}^3=A_{\rm s}\).
+
+\subsection{Stationary Schwarzschild and Kerr}\label{app:i-3}
+
+This subsection outlines the proof of Proposition~\ref{prop:stationary}. Part~(i) embeds the sampled Eddington--Finkelstein window into Kruskal spacetime and invokes Sbierski's \(C^0\)-inextendibility theorem. Part~(ii) rules out any proper \(C^2\) extension of full signed-radius Kerr by confining first-exit geodesics via Carter's constants, avoiding the ring, and locating the event horizon and Cauchy branches. Part~(iii) computes the conformal null generator of future null infinity in the \(R=1/r\) collar, and part~(iv) proves convergence of sampled cut capacities via \(L^1\) convergence of the quantized causal kernel and null-frontier boundary control.
+
+\emph{Part (i).} The adapter pulls back the full Kruskal metric through the sampled
+Eddington--Finkelstein window and checks that it equals the window's metric, with the same areal
+radius, Killing normalization and last event. The target is the whole region \(UV<1\) times the
+sphere, which contains the bifurcation sphere and both horizon branches. An analytic diffeomorphism,
+defined at every point, carries it onto the domain of Sbierski's theorem and matches the radius and
+every metric coefficient. Theorem~4.9 of~\cite{sbierski2018inextendibility} then applies to the whole
+matched manifold and gives \(C^0\)-inextendibility.
+
+\emph{Part (ii).} The carrier keeps every regular point of signed radius, the regular points at radius
+zero away from the ring, both families of root corners, every integer copy and both poles. Suppose it
+had a proper \(C^2\) extension. A first-exit argument then gives a geodesic that leaves the carrier at
+finite affine parameter while the curvature stays bounded. The contradiction proceeds in four steps.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Ring avoidance, radial confinement, and copy count.} An identity between two curvature
+contractions, rather than the Kretschmann scalar alone, keeps \(\Sigma\) bounded below away from zero
+and excludes approach to the ring along the half-open first-exit interval. Combined with Carter's
+constants of motion, written in expressions regular on the whole sphere, this yields a uniform
+radial-speed bound \(|r'|\le C\) along the geodesic. Let \(d=r_+-r_->0\) be the separation between the
+outer and inner Kerr horizon roots. A height function \(H\), defined on the quotient by copy
+identifications, stays constant inside each exterior or inner region and changes only between the two
+horizon roots. On every compact parameter subinterval, the clipped radius \((r_+-r)/d\) is Lipschitz
+with constant \(C/d\), and \(H\) shares that local bound across every chart and corner quadrant switch.
+A finite cover yields \(|H(\gamma(\tau_1))-H(\gamma(\tau_0))|\le(C/d)(\tau_1-\tau_0)\), so only
+finitely many copies are visited.
+\item \emph{Axis equations and endpoint.} On the axis the full linear equations (not divided by
+\(\sin\theta\)) cover null and spacelike geodesics at constant roots. In every remaining case the
+coordinates and velocity have limits, so the geodesic has an endpoint inside the carrier, contradicting
+first exit.
+\item \emph{Event horizon.} The event horizon of the chosen end follows from a Grönwall barrier along
+the null normals, with explicit routes for the reverse inclusion.
+\item \emph{Two-ended slice and Cauchy branches.} A spacelike, acausal, edgeless two-ended slice joins
+the two exterior slices. Every past-inextendible causal curve through the identified future
+development must meet this slice (proved via optical, radial, exponential-coordinate bounded-variation,
+and angular-speed estimates), while routes bypassing it leave the future domain of dependence. The
+closure of that domain minus the chronological past gives the two Cauchy branches and their
+bifurcation sphere.
+\end{itemize}
+
+\emph{Part (iii).} Near the chosen end the conformal factor is a cutoff multiple of \(1/r\). It
+vanishes at future null infinity with nonzero differential, so it is a boundary defining function. In the collar, with \(R=1/r\), the rescaled metric at \(R=0\) is
+\(\hat g=h-dw\,dR-dR\,dw+a(\sigma\,dR+dR\,\sigma)\), where \(h\) is the round metric and \(\sigma\) a one-form
+on the sphere. So \(\hat g(-\partial_w,u)=dR(u)\) for every tangent \(u\), checked in Lean: the metric
+dual of \(dR\) is \(-\partial_w\). It is nonzero; tangent to the boundary, since \(dR(\partial_w)=0\); null,
+since \(\hat g(\partial_w,\partial_w)=-dR(\partial_w)=0\); and orthogonal to every sphere tangent, since
+\(dR\) vanishes on them. An explicit unit timelike field fixes the time orientation and makes it
+future-directed. So it is the null generator of future null infinity.
+
+\emph{Part (iv).} On a finite window the least retained capacity of the sampled protocol equals the
+infimum of the step-kernel cost over all measurable cuts that separate the source from the sink. The finite law keeps whole paths, so its minimum is the infimum of the step-kernel cost over all
+measurable lawful cuts, weighted by products of cell volumes. This finite-to-measurable comparison
+rounds a finite cut cost that is multiaffine with zero diagonal, so the infimum over measurable cuts
+equals the minimum over cell unions; the two problems use the same lawful source and sink query. The
+step kernel counts pairs of distinct cells; the same-cell terms are bounded on a compact collar by
+the indicator of distance below the mesh, and their integral tends to zero by dominated convergence.
+
+The windows are cofinal in the local sense: every neighbourhood of every point of the carrier contains
+one around that point. The limit is taken on one fixed window, with a fixed source and sink, as the
+mesh tends to zero. No statement is made about a sequence of growing windows. Two errors have to
+vanish.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{The kernel.} The quantized causal kernel \(k_n\) converges in \(L^1\) to the continuum
+kernel \(k\). The cost of a cut \(S\) is \(\int_{S\times S^{\rm c}}k\), so with the same source and sink
+the infimum over cuts changes by at most \(\|k_n-k\|_{L^1}\).
+\item \emph{The boundary data.} The sampled problem uses the sampled source and sink, so its lawful
+cuts are not those of the continuum problem. Let \(D_n\) be the set of points at which the two
+problems disagree about source or sink. Changing a cut only on \(D_n\) makes it lawful for the other
+problem, and changes its cost by at most the integral of \(|k|\) over the pairs with a point in
+\(D_n\). The frontiers of the source and sink are null, so almost every point leaves \(D_n\) after
+finitely many steps. By dominated convergence this integral tends to zero.
+\end{enumerate}
+Together these give the continuum infimum. The units are those of a product of two spacetime volumes.
+
+\subsection{The Type-A anomaly obstruction}\label{app:i-4}
+
+This subsection outlines the proof of Proposition~\ref{prop:typea}. The strategy is to reduce the
+positivity test, along a centre line that ends at the endpoint, to a one-dimensional differential
+inequality in which the Type-A forcing is unopposed, and to integrate it.
+
+\emph{Notation (local to this subsection).} Here \(M,L,S,a,k\) take meanings local to the high-arm
+analysis:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{Metric and rescaled null coordinates.} The metric is \(-h\,dp\,dV+r^2d\omega^2\), with
+null coordinates \(p,V\), lapse \(h\) and areal radius \(r\); \(x\) and \(y\) are the null coordinates
+rescaled by \(a=\ell_{\rm A}^{3/2}\), and \(L=1+|\ln\ell_{\rm A}|\).
+\item \emph{High-arm domain and scales.} The constructed branch carries a mass function \(k\). We work
+on the certified high-arm domain below the attained endpoint, where \(k\ge k_s\); at the endpoint
+\(k=k_{\rm cap}\asymp\ell_{\rm A}^{-1}\) and \(r\asymp\ell_{\rm A}^{3/2}\). \(M\) denotes the scalar
+remainder scale (a fixed power of \(L\) on the high arm), and \(S=\ell_{\rm A}^4/(a^4h)\asymp k/\ell_{\rm A}^7\)
+is the curvature scale. On the domain the pointwise coframe and remainder bounds hold, and the absolute
+values of the two null components and mixed angular-null combination of \(S_{\rm rem}\) sum to at most
+a constant times \(MS\).
+\item \emph{Centre line and reduced field.} The centre line runs across the domain to the endpoint with
+parameter \(\tau\) ending at \(\tau_*\); we write \(g(\tau)\) for the value along this line of
+\(\tilde f=F_{\rm tot}-G\) defined in Step~1.
+\end{itemize}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Remove the Weyl response.} Subtract from \(F_{\rm tot}\) the response \(G\) to the Weyl
+term, which is small on the domain. The remainder \(\tilde f=F_{\rm tot}-G\) is still uniformly
+bounded.
+\item \emph{Size the sources.} The two null components of \(T^A\) are small. Its mixed angular-null
+combination equals a large positive quantity \(\mathcal A\), proportional to the Type-A coefficient,
+up to a factor \(1+o(1)\). The Weyl difference, the remainder \(S_{\rm rem}\) and the terms of \(\tilde f\)
+times curvature are all small compared with \(\mathcal A\).
+\item \emph{Control the transverse derivative.} The two null positivity conditions bound the weighted
+second null derivatives \(h\,\partial_x(h^{-1}\tilde f_x)\) and \(h\,\partial_y(h^{-1}\tilde f_y)\) from above.
+Integrating along unit null segments inside the domain, from the bound on \(\tilde f\), bounds both first
+null derivatives from above. This bounds the transverse
+derivative of \(\tilde f\) on the centre line by a constant minus its derivative along the line.
+\item \emph{Isolate the forcing.} On the centre line, the arithmetic--geometric mean inequality and an
+exact identity for the Hessian cancel the transverse second derivatives in the mixed condition. What
+remains is a one-dimensional differential inequality for \(\tilde f\) along the line, in which the
+term \(-\mathcal A\) is unopposed.
+\item \emph{Integrate.} Along the centre line, the differential inequality reads
+\begin{equation}\label{eq:j4-ode}
+g''+(1+\beta)g'\ \le\ -c_1 e^{2(\tau-\tau_*)}+\Lambda,
+\end{equation}
+where \(c_1>0\) is the endpoint Type-A forcing (order one at the cap, up to
+\(1-O(L\ell_{\rm A}^{1/2})\)), \(|\beta|\le C\ell_{\rm A}^{1/2}\), and
+\(\Lambda\le C(M\ell_{\rm A}+\ell_{\rm A}^{1/2})\). With integrating factor
+\(\mu=\exp\int(1+\beta)\), integrate \((\mu g')'\) backward from \(\tau_*\) (assuming no sign on
+\(g'(\tau_*)\)) and integrate once more over the logarithmic interval of length about
+\(\tfrac12\ln(1/\ell_{\rm A})\); the uniform bound on \(\tilde f\) then yields
+\(\tilde f_\tau\le-\Theta(1)\) at the endpoint.
+
+The native affine derivative along a null ray is \(D_i=h^{-1}\partial_i\), and at the endpoint
+\(h_*\asymp\ell_{\rm A}^6\) with scaled coordinate rate \(a^{-1}=\ell_{\rm A}^{-3/2}\), so
+\(D_i\asymp\ell_{\rm A}^{-15/2}\) times a unit coordinate derivative. Since the Weyl response obeys
+\(|G|\le CL\ell_{\rm A}^{3/2}\) together with its scaled derivatives, \(D_iG\) is subleading, giving
+\begin{equation}\label{eq:j4-bounds}
+D_i F_{\rm tot}\ =\ D_i\tilde f + D_i G\ \le\ -c\,\ell_{\rm A}^{-15/2},
+\qquad
+r^{-4}D_i(r^2 F_{\rm tot})\ \le\ -c'\,\ell_{\rm A}^{-21/2}
+\end{equation}
+on at least one ray, using \(r\asymp\ell_{\rm A}^{3/2}\) and
+\(r^{-4}D_i(r^2 F)=r^{-2}D_i F+2r^{-3}(D_i r)F\). Nothing in Steps 1--5 uses the trace profile, so
+both bounds~\eqref{eq:j4-bounds} persist under any change or removal of the trace switch.
+\end{enumerate}
+
+\paragraph*{Extension to the entering wedge.}
+The extension to the entering wedge of Section~\ref{sec:s10} is a separate argument on a declared
+certified wedge through \(k\le k_*\) (endpoint \(e_*\)), allowing any uniform remainder scale \(M\)
+(including \(M=O(1)\)).
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Wedge geometry and transverse drift.} On the wedge the lapse satisfies \(h\le 2H_\ell\)
+with \(H_\ell=\ell_{\rm A}^3\). The centre line starts at \(h_1=2e^{-2}H_\ell\) strictly inside the
+wedge, with past null segments ending on \(\{h=h_1\}\) of length \(2(\tau-\tau_1)\) up to small error.
+Retaining both first-order coefficients \(1+\epsilon_x\) and \(1+\epsilon_y\) of the normalized
+combined Hessian produces a transverse drift \(\mathcal D_{\perp}=\tfrac12(\epsilon_x-\epsilon_y)\)
+obeying \(\|\mathcal D_{\perp}\|_\infty\le C_{\mathcal D}\ell_{\rm A}^\delta\) (\(\delta>0\)).
+\item \emph{Absorption and endpoint bound.} A decaying positive-slope bound along the past segments
+absorbs the drift at order \(\|\mathcal D_{\perp}\|_\infty/I_\mu\), where
+\(I_\mu\asymp\ell_{\rm A}^{-1}\sqrt{k_*}\) is the normalized integral of the inverse integrating
+factor. Integrating along the centre line then yields, at \(e_*\),
+\begin{equation}\label{eq:j4-wedge}
+\tilde f_\tau(e_*)\le-\tfrac13c_1(e_*)\bigl(1-O(L\ell_{\rm A}^\delta)\bigr)+O\bigl(\ell_{\rm A}/\sqrt{k_*}+M\ell_{\rm A}\bigr),
+\qquad c_1(e_*)=\Theta(\ell_{\rm A}k_*).
+\end{equation}
+\item \emph{Dominance regime.} Certification of the wedge alone does not fix the sign, but when
+\(k_*\gg M\) the forcing dominates: at least one ray at \(e_*\) has slope at most
+\(-\Theta(k_*^2\ell_{\rm A}^{-11/2})\) and current at most \(-\Theta(k_*^2\ell_{\rm A}^{-17/2})\).
+At \(k_*\asymp\ell_{\rm A}^{-1}\) these recover the cap exponents \(-15/2\) and \(-21/2\).
+\end{enumerate}

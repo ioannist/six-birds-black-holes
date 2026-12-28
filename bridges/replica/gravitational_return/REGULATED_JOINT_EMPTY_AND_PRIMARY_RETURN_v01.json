@@ -1,0 +1,133 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/REGULATED_MATTER_CYLINDER_TARGET_AND_UV_OBSTRUCTION_RETURN_v01.json": "89f901752cce6f9b13ee5fdcc063b9b9922365668a303214ddc8d31febe5b7ba",
+    "bridges/replica/gravitational_return/REGULATED_ONE_PRIMARY_JOINT_SOURCE_RETURN_v01.json": "2984a57ca6b5ea5d8b57ca90e1836bc481b5d79af3af6eb3d81c8cbe9f4b43af",
+    "review/P6_REPLICA_REGULATED_MATTER_CYLINDER_TARGET_REVIEW_v01.md": "c1c5fcb148c4069e885480ed2d0b940943c854e743f0bdf313b6064ba575ed53",
+    "review/P6_REPLICA_REGULATED_ONE_PRIMARY_JOINT_SOURCE_REVIEW_v01.md": "7887afcdc3025f01b0e8af61930ef928919ccc4e16b7a940f2769897b32fc996",
+    "review/work/P6_REPLICA/source_selection_annular_matter_field_controls_v01.py": "b4d7724569fe9eb1ab6df5e7ddb830eed3f07908e9cdac81e06f11a1afe7d7b1",
+    "review/work/P6_REPLICA/source_selection_complete_one_primary_target_v01.md": "1ab947730c596a560b09d664f33836f6eed7ab2389e7329c959629931403bf9c",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_mixed_thermal_return_v01.md": "666c8852842044d2ddb6e29f458f14357596367bc35be9bdc37eff151d734a14",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_association_v01.md": "3aee46facb987a17c4c167a24f9e6bdfa73888fd44139b13f0953457697c91df",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_ward_covariance_v01.md": "97e935795a9982666064f17c216521146d65eed3fed50f16469bcb155c8530c1"
+  },
+  "accepted_results": {
+    "ONE_positive_joint_source": "Use these SAME new energies, the accepted frozen native covariant offdiagonal baseline and same before-input quantile-compressed correlated Gaussian vector. Indexed quantile alignment persists even though output eigenvalues need not stay sorted; do not resort relative to the reference basis. Both complete regulated EMPTY and one-primary targets hold in ONE positive Hermitian-pair source.",
+    "actual_Jacobian_and_HH": "The actual new-energy Jacobian column sum is bounded by 1+J0+S1D^-7/8. Coordinate Lipschitz/Gaussian moment prices compose through the OLD associated raw spectrum; no new loggas/association assumption is made. Every covered fixed native mixed/heat/actual-HH leading return and O1 variance follows with the correct caps and original factors.",
+    "actual_changed_mixed_covariance": "A true C D||delta||infty\u00b2 trace-kernel Hessian bound, absolute l1 edge defect, fixed-mode native gradients and L2 tails prove Fnew-Fold=sum (sqrt(W_m)-1)(4/m) A_m X_m+oL2. Combining FOUR covariance terms gives Cov(Qnew,Hnew_f)->2sum W_m A_m hatf_m, A_m=alpha_F(v_Tm). Full matter vertex and HH cap derivatives remain. The old mixed kernel is not silently carried.",
+    "actual_positive_scalar_source": "The old ordered q-loggas is pushed by the actual infinite native-Ward field D^-1 sum (sqrt(W_m)-1) Xhat_m phi_m, with exact OLD-ensemble centered X_m, phi_m=4U_(m-1)/(ma h_q), deterministic D^(1/8)m\u00b2L_m coefficient clips and final positive-energy clip. All data are fixed before inputs. It is a positive finite-matrix law, not a proposed modified covariance.",
+    "actual_scalar_fluctuation_return": "For every fixed analytic f,g, actual covariance tends to sum m W_m hatf_m hatg_m, with W_m=1_(lambda*m>=b0)Zsc(lambda*m). Exact finite-D means or the earned beta2 leading mean are allowed; finite families have the stated scalar Gaussian limit. The original leading mu_q and physical dimensions/clocks remain unchanged.",
+    "centered_noise_square_only": "The correlated Gaussian diagonal square still has conditional variance O1/D, and its conditional mean has underlying-coordinate Lipschitz O1/D by the actual column-sum bound. Only its centered part vanishes in L2. Its possible O1 mean is retained.",
+    "earned_complete_EMPTY_geometry": "The actual heat coefficients e^(-beta c)I_m(beta c), c=1/(2Phi lambda\u00b2), have uniform L1-Fourier local limit p_m/lambda ->T_beta(lambda*m). An explicit all-mode contour tail and Riemann limit earn the literal FULL determinant cylinder int_b0^infty b db T_beta(b)T_gamma(b)Zsc(b) for all positive temperatures. Geometric length is derived, not declared by identifying unrelated q parameters.",
+    "full_energy_changed_mixed_UV": "The actual weighted response H_gamma,lambda^W=pi^-1 sum W_m p_gamma,m sin(m lambda u) has absolute bound Zsc(b0)/(2pi) and geometric sine-transform limit. Its original-clock g and paid real Gamma-derivative envelopes give full-energy dominated convergence to K_cut^W=(R^W-J^W)/Z-N Zprime^W/Z\u00b2 with original Cepsilon. Recognition of this defined density-cut rule as the entire physical gravity amplitude remains conditional.",
+    "native_wall_infinite_and_edge_bills": "The earned wall has eta=arcoshL<lambda/2, pricing every required derivative/tail against exp(-2lambda*m). Spatial displacement O(D^-7/8), Taylor trace error O(D^-3/4), carried BEY edge rigidity and absolute indexed l1 clipping defects prove the actual L2 unnormalized trace return. Fixed-head L4 plus uniform L2 tails avoid an unproved growing-mode CLT.",
+    "sign_and_source_scope": "The cutoff sine profile can be negative; old Dawson positivity/strict-positive-Delta and old probe/pure-JT covariance are not simultaneously asserted for this changed scalar source. W_m and geometric Q_lambda are explicit NEW annular source data, not derived native/MS/fermion/physical selection."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T07:28:55.267472+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_REGULATED_JOINT_EMPTY_AND_PRIMARY_REVIEW_v01.md": "bcf404945924666b3e8a3cbaabac6d4274c08d25d8e4c0f19c8d5dc8482cac8d",
+    "review/execution/P6_REGULATED_JOINT_EMPTY_AND_PRIMARY_ACCEPTANCE_INPUT_20261107_v01.json": "4d2ed6768f0190eecd5024e331e0119655bd3fecfabbba9c6323f386659154d2",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_regulated_mixed_sine_controls_v01.json": "5811d3a940b72de365f33868ceda7bc5c31bf799f12d59212e86243bf80aa501",
+    "review/work/P6_REPLICA/source_selection_regulated_mixed_sine_controls_v01.py": "ddb25ca63f8b9b9006cbf36c8ba768b7898f4cf2820244f4e95d3570f3eb971d",
+    "review/work/P6_REPLICA/source_selection_regulated_mode_transport_controls_v01.json": "9b52eba03d2b5d22dc27402fe12f6737a9d1509d8bcca4e5d0cf3190133e1d02",
+    "review/work/P6_REPLICA/source_selection_regulated_mode_transport_controls_v01.py": "2476635abf4e71c917383b2cd86dfddcbdd09f6e182b57dc2dfc25ce7c97c3ce"
+  },
+  "before_after": {
+    "after": "Actual scalar transport supplies the full EMPTY family, a single joint source retains the complete one-primary family, and the changed mixed covariance/full-energy return are derived. Full mixed/mixed and physical recognition remain unfinished.",
+    "before": "The one-primary cutoff target had a positive source, but its unchanged H marginal only reproduced pure/probe JT and failed the full matter EMPTY family."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "6 independent native-Ward normalization integrals, 2 exact correlated mode/HH covariance cases, 8 full-determinant Bessel/geometric comparisons with explicit omitted-mode tails",
+      "execution": "db4121",
+      "exit_code": 0,
+      "negative_controls": [
+        "missing4/m",
+        "omitted HH cap derivative",
+        "unchanged old mixed covariance",
+        "extra factor2"
+      ],
+      "session": 19077,
+      "status": "PASS",
+      "terminal_execution": "cbccd3"
+    },
+    {
+      "cases": "12 weighted native sine/Bessel vs independent geometric sine comparisons, native g clock and explicit tails",
+      "execution": "a7b3a5",
+      "exit_code": 0,
+      "negative_controls": [
+        "extra factor2",
+        "carrying old nonnegative g fails at u4"
+      ],
+      "session": 43388,
+      "status": "PASS",
+      "terminal_execution": "a29d60"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Actual simultaneous full regulated EMPTY/one-primary positive-source realization plus derived changed mixed/HH covariance and physical UV, beyond the earlier probe-H child. Original physical atoms remain unproved.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_REGULATED_JOINT_EMPTY_AND_PRIMARY_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "bcf404945924666b3e8a3cbaabac6d4274c08d25d8e4c0f19c8d5dc8482cac8d",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches_in_this_source_packet": 0,
+  "next_construction": "Decide the ACTUAL two-B/HH versus two-B/HH covariance of this SAME positive joint source, with original separated positive gaps, all native4B pinching/quantile/variance costs and full-energy physical UV paid. Independently derive exact normalized TWO_MARK_SEW from the boundary-particle semigroup/endpoint measure/FP factor and proper-clock limit, using the frozen four-mark Wick/Fourier receiving kernel. Do not infer the full four-insertion amplitude from a coincident Delta4 surrogate, a native braid Gram, or a guessed sewing factor. Compare actual source and geometric kernels before any new field. All W/Q data remain explicit chosen annular inputs, not independently selected microscopic/physical laws. Physical UV regulator justification/removal, all mixed/genus/Einstein/formation/evaporation/observer/island/independence and external C2/C4 remain unfinished. No paper writing.",
+  "not_proved": [
+    "independent native/MS/fermion/physical source selection",
+    "full determinant cutoff removal or physical regulator justification",
+    "full mixed/mixed kernels or mixed CLT",
+    "all-genus/Einstein/island identification",
+    "physical formation/evaporation/clock/radiation/observer return",
+    "finite/island-row/source-independence/external C2/C4 completion",
+    "any original physical atom or new original-row/Lean credit",
+    "Full four-insertion gravitational sewing/target identification",
+    "Actual mixed/mixed covariance (next live proof, not yet accepted)",
+    "General mixed CLT or full genus/mean-bias expansion",
+    "Simultaneous D/lambda limit"
+  ],
+  "novelty": "No literature novelty claim; actual source/applicability proofs and scopes are recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; simultaneous complete positive-cutoff EMPTY and one-primary chosen-source children plus conditional density-cut mixed return only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-regulated-joint-EMPTY-and-primary-return-v1",
+  "scope": "ACTUAL before-input scalar mode-transport source with literal complete EMPTY matter cylinder, ONE positive joint Hermitian-pair law with simultaneous complete one-primary cutoff covariance, actual mixed/HH/Jacobian prices, CHANGED two-B/pure weighted-Ward covariance and full-energy regulated density-cut UV. Both annular data are explicit chosen source inputs, not independently selected physics.",
+  "source": {
+    "dimension": "Original physical D_N=2^(N/2)",
+    "law": "Positive measurable native-Ward mode pushforward of OLD scalar q-loggas, followed by positive-energy clip, with frozen native covariant Boff and one preconfigured independent correlated Gaussian eta; all inputs share the same sample.",
+    "parameters": "Original q/q\u00b2/q4, mu_prob/Bcal/a_lambda/Cepsilon, Phi clock and actual caps; fixed literal b0>0; no per-temperature or per-readout fit.",
+    "probe_reference": "W=1 is a separate accepted reference source, not an unchanged covariance of this full regulated source."
+  },
+  "status": "accepted_component"
+}

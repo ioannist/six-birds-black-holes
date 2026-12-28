@@ -1,0 +1,143 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/ACTUAL_CLIP_SOFT_QUANTUM_RETURN_v01.json": "13c3b3d3f6801c0a080496197e5eb1a151052982606b503d798cfab4ea57a779",
+    "lean/SixBirdsBH/Decoding/CoherentCircuit.lean": "5869ccdf6eae651233771d921caf684cb5801b3f63c33d612779e3aed20f8e9a",
+    "lean/SixBirdsBH/Decoding/Language.lean": "55140be157e91d423cdb2a3e573e0c6648f22dcd65ebf504197e040b341716ae",
+    "lean/SixBirdsBH/Decoding/LocalLayers.lean": "78b7783a78610c95d880b30893b90b3de32b3e142c5bd23e4c3804c80deab9f5",
+    "lean/SixBirdsBH/Decoding/MultiwirePrograms.lean": "2f62434f535d8d38247c9c834f3734082fc1a43191f1d7d26618c499f09f6333",
+    "lean/SixBirdsBH/Decoding/PlacedGates.lean": "3fc32e4d594ab80c52584108c59c5ff2c287dfd92c0972e112514635bab15ab8",
+    "lean/SixBirdsBH/Decoding/QuantumCode.lean": "54299c223982e9aa8e65e4676aae59827f1dbf9158045f6048890d7fab4c377b",
+    "review/P6_REPLICA_ACTUAL_CLIP_SOFT_COMPLETION_REVIEW_v01.md": "200951fba338db2c36cf679d3db398965fc4e78ea9d885731c1199b188046729",
+    "review/work/P6_REPLICA/source_selection_energy_conserving_radiation_instrument_v01.md": "423010b47a9d377f11a9779e81cb06afe15810b69890fc560c485a5a882699a4",
+    "review/work/P6_REPLICA/source_selection_native_emission_kinetic_return_v01.md": "e01fe96b9143b9013c64354e85922fc3897881807161e475bad4f6f8557c23fd",
+    "review/work/P6_REPLICA/source_selection_outgoing_quantum_dark_recovery_dichotomy_v01.md": "8f56a5eb059f2110548dc252278840956f4f27ff713b9db41cbebf07c0477aaf",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_soft_connected_quantum_completion_v02.md": "c51da880433b8657fb4b5db369432c4c8e9623f316cde4b770877a056d9f06f7",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5",
+    "src/six_birds_bh/radiation_instrument.py": "9446a0b62205b4024894e8b0546c1235c30fc58d195154799b5a77711d7f6e9a"
+  },
+  "accepted_results": {
+    "carrier": "Original accepted soft source for each fixed q and each original D_N >= D_star. QuD-dimensional channel for arbitrary Ref; full original quantum-Bell corollary restricted to D=2^d or a separately declared qubit-diary isometry. Physical input packet encoding explicitly supplied.",
+    "clock": "For total diamond tolerance 0<chi<1 choose ORIGINAL fixed-delta n_D(chi/2;delta) of clockEq24. With probability >=1-2/D-(D-1)/D^2, direct-ground criterion gives eta_n<=chi/6 for ALL inputs/Ref simultaneously.",
+    "compiled_error": "Use compiler epsilon_c=chi/2. Eq14 yields diamond error <=3eta_n+epsilon_c<=chi for the SAME n-tick source and source-known fixed native gate-only circuit; no new source choice or empirical identification.",
+    "original_goal_gain": "Actual selected-model finite emission now has a growing-D recovery clock and a quantum-resource-charged radiation-only receiver. Full original finite/island/Clifford-evaporation/source/observer recognition remains unproved.",
+    "preprocessing": "The effective compiler is RELATIVE to declared source-entry/rank/pivot/precision advice. Its arithmetic, inverse-root tail and word-search costs are explicit source-conditioned bills, not a source-uniform efficient classical bit bound. C_SK not numerically instantiated; no numerical finite-budget certificate.",
+    "quantum_resources": "Compiler Eqs8-13: static radiation input width n*p retained; fresh-zero ancillas q_o+q_e+w, peak active q_max+w, and full native gate/T/depth upper functions with fixed imported C_SK. For D=2^d>=2, ancilla cap<=7d-2, active<=8d-2, original full-Bell fidelity>=1-chi/2. At fixed parameters/tolerance, worst-case M<=D^2 gives gate upper exp(O_q(D^2 logD)); this is an upper bound, not an efficient or optimal recovery claim."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T12:08:28.709777+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/ACTUAL_CLIP_SOFT_QUANTUM_RETURN_v01.json": "13c3b3d3f6801c0a080496197e5eb1a151052982606b503d798cfab4ea57a779",
+    "lean/SixBirdsBH/Decoding/CoherentCircuit.lean": "5869ccdf6eae651233771d921caf684cb5801b3f63c33d612779e3aed20f8e9a",
+    "lean/SixBirdsBH/Decoding/Language.lean": "55140be157e91d423cdb2a3e573e0c6648f22dcd65ebf504197e040b341716ae",
+    "lean/SixBirdsBH/Decoding/LocalLayers.lean": "78b7783a78610c95d880b30893b90b3de32b3e142c5bd23e4c3804c80deab9f5",
+    "lean/SixBirdsBH/Decoding/MultiwirePrograms.lean": "2f62434f535d8d38247c9c834f3734082fc1a43191f1d7d26618c499f09f6333",
+    "lean/SixBirdsBH/Decoding/PlacedGates.lean": "3fc32e4d594ab80c52584108c59c5ff2c287dfd92c0972e112514635bab15ab8",
+    "lean/SixBirdsBH/Decoding/QuantumCode.lean": "54299c223982e9aa8e65e4676aae59827f1dbf9158045f6048890d7fab4c377b",
+    "review/P6_REPLICA_ACTUAL_CLIP_SOFT_COMPLETION_REVIEW_v01.md": "200951fba338db2c36cf679d3db398965fc4e78ea9d885731c1199b188046729",
+    "review/P6_REPLICA_UNIFORM_CLOCK_RECEIVER_RESOURCE_REVIEW_v01.md": "bd6e6b9b4c1c9513ee026d72204a838d7d64aadc8dd4dd09e3837b3f7c3d6e5d",
+    "review/execution/P6_QUANTUM_COMPILATION_PRIMARY_PROVENANCE_20261107_v01.json": "a9f4ec6b2d066a66697dbd0a037d6544658362392da874dbc269ea869edb6689",
+    "review/execution/P6_UNIFORM_CLOCK_NATIVE_RECEIVER_ACCEPTANCE_INPUT_20261107_v01.json": "8c91c72a27505e8c8384ef55b040ae3cf89aa767f6c3e5e5b553587c542e31cc",
+    "review/work/P6_REPLICA/source_selection_energy_conserving_radiation_instrument_v01.md": "423010b47a9d377f11a9779e81cb06afe15810b69890fc560c485a5a882699a4",
+    "review/work/P6_REPLICA/source_selection_native_emission_kinetic_return_v01.md": "e01fe96b9143b9013c64354e85922fc3897881807161e475bad4f6f8557c23fd",
+    "review/work/P6_REPLICA/source_selection_outgoing_quantum_dark_recovery_dichotomy_v01.md": "8f56a5eb059f2110548dc252278840956f4f27ff713b9db41cbebf07c0477aaf",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_quantum_compilation_barenco_primary_v01.pdf": "e329e6e56e234a4c572f8eb2d493b07864e308027fe142985fb76e62229e154d",
+    "review/work/P6_REPLICA/source_selection_quantum_compilation_barenco_primary_v01.txt": "73394dd8202f9ef60231f7a7bea6fac70b3c02f8bafb96d7c1e5eff909ab9c29",
+    "review/work/P6_REPLICA/source_selection_quantum_compilation_dawson_nielsen_primary_v01.pdf": "4cd7033be2dd4265b228ff0a834d07715558b398b8fa16d8365392638fd4ea7e",
+    "review/work/P6_REPLICA/source_selection_quantum_compilation_dawson_nielsen_primary_v01.txt": "7f3eb90347ec8435aeac4e2be66ab8e26a4c33a1643c2e186d3d110c569d06b6",
+    "review/work/P6_REPLICA/source_selection_receiver_compiler_gate_controls_v01.json": "34c03e957e9ae0d2733f1b2b68cfc6d2026782cd14ef727be3148a01c946b90c",
+    "review/work/P6_REPLICA/source_selection_receiver_compiler_gate_controls_v01.py": "0883b3ea2a6c5a72279d5f147ee76376009b3a29ca8b2b00a1919e0403d4982d",
+    "review/work/P6_REPLICA/source_selection_soft_connected_quantum_completion_v02.md": "c51da880433b8657fb4b5db369432c4c8e9623f316cde4b770877a056d9f06f7",
+    "review/work/P6_REPLICA/source_selection_soft_uniform_clock_controls_v01.json": "c053f9edc82f8ee58728c6be2f7c1e5453d4c6a1a76c9180dfa2ff1285a4676d",
+    "review/work/P6_REPLICA/source_selection_soft_uniform_clock_controls_v01.py": "9f6c12fd9675edbd23749bf1db17ea66ddc99015acf6af085446dfdad818c2a0",
+    "review/work/P6_REPLICA/source_selection_soft_uniform_recovery_clock_v01.md": "0b4abc45f0923a07da690072f2e6def24aced801e3b500c3e95d6b3e84b219b5",
+    "review/work/P6_REPLICA/source_selection_streaming_quantum_decoder_cost_v01.md": "00a1aa4412eb1fab972b4a8d77844b9cc2d2d129eba691677364a6955eb05f61",
+    "review/work/P6_REPLICA/source_selection_streaming_radiation_receiver_controls_v01.json": "e226f7f8bdfc0991a1e782887b973c8640575e40c6345568f5646bd4b54e6053",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5",
+    "scripts/check_streaming_radiation_receiver.py": "a7ec7092446a589190e97f21ee0bae5cf4274bbd104ba4ca7cbe8aee7eafd161",
+    "src/six_birds_bh/radiation_instrument.py": "9446a0b62205b4024894e8b0546c1235c30fc58d195154799b5a77711d7f6e9a",
+    "src/six_birds_bh/radiation_receiver.py": "1fbda36f78431ef093ec7dbba8452b2dce2b533ff62f2e119e7a406a599568b2"
+  },
+  "consumer_scope": "Selected-model deterministic original-tick recovery and source-known quantum-resource upper on explicitly encoded input. No newly mechanized compiler, numeric original-budget certificate, efficient source-independent observer or original Clifford evaporation/island/physical recognition credit.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "Exact D3 actual instrument,1&4 ticks,81 retained basis histories,full local unitaries,all9 matrix units/Ref,polar decoder",
+      "execution": "452af6",
+      "exit_code": 0,
+      "session": 4704,
+      "status": "PASS",
+      "terminal_poll": "6a4e4a"
+    },
+    {
+      "cases": "Exact D2/D3 ordered gap integrals;6 shared-eta unions including coincident roots;3 90-digit compact derivative/physical rate/clock cases",
+      "execution": "08faa0",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "cases": "Exact19 native Toffoli,8 phase identities,2 controlled-U2 relative-phase fixtures and clean-work return",
+      "execution": "ebd9ca",
+      "exit_code": 0,
+      "session": 57983,
+      "status": "PASS",
+      "terminal_poll": "0ad2df"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "The SAME accepted soft emission model now has deterministic large-D recovery clocks and an actual streaming quantum architecture with native-gate, ancilla, active/static memory and error upper bounds. This replaces qualitative ideal late recovery by a quantified selected-model clock and quantum-resource endpoint; source learning, exact physical input encoding and numeric budget certification remain explicit.",
+  "impact_classification": "target_gain_at_selected_model_recovery_time_and_quantum_resource_endpoint; full original physical/finite-island/source recognition remains unproved",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_UNIFORM_CLOCK_RECEIVER_RESOURCE_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "bd6e6b9b4c1c9513ee026d72204a838d7d64aadc8dd4dd09e3837b3f7c3d6e5d",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 2,
+  "next_construction": "Derive the ACTUAL accepted physical emission kernel's high-energy Hawking spectral and semiclassical evaporation return. One lane proves the exact Gamma/hyperbolic/Planck identity, original J_Omega frequency and temperature normalization, weighted moments/tails and quantitative approach; a distinct lane proves the actual scaled jump-process trajectory and positive-energy fraction hitting-time return. Use the SAME earned source/kernel/g/Phi and explicit iterated native/UV then high-energy limits. Do not fit a new bath, extend fixed-time fingerprints to giant recovery clocks, infer full coherent dynamics from populations, claim complete terminal evaporation/infall/4D black-hole recognition, or polish generic compiler constants. Preserve original finite/island/source/physical/Einstein/C2C4 duties. No paper writing.",
+  "not_proved": [
+    "Efficient/source-unknown physical receiver or source learning",
+    "A numerical instantiated original budget certificate or new Lean theorem",
+    "Original Clifford evaporation source/island/finite conditional-row match",
+    "Full original A-and-X_BH/WCE independence, physical source/bath/observer/infall/Einstein recognition and C2/C4",
+    "Uniform joint q,D/UV or fixed-horizon fingerprints extended to the huge recovery clock"
+  ],
+  "novelty": "No literature novelty claim; established synthesis inputs and new selected-source applicability/return are distinguished.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model quantum clock/radiation and kinetic subreturn carried, physical applicability remains open",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved; covered asymptotic regular means/covariances/coarse kinetics do not imply full original A-and-X_BH/WCE independence"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-soft-uniform-clock-and-native-receiver-return-v1",
+  "scope": "EXACT SAME accepted soft-connected source: deterministic high-probability original-clock late recovery, plus source-known streaming and native H/T/CX circuit quantum-resource upper theorem. Physical encoding/entry/rank advice are explicit; no new source law.",
+  "status": "accepted_component"
+}

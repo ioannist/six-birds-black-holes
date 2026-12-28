@@ -1,0 +1,22 @@
+{
+  "artifacts": {
+    "certificates/horizon_protocol_v1/models.json": "5ca36a850d6a259464c7b992cf62c3fd734f9a4d8962c2616facf8c7c032c65a"
+  },
+  "sources": {
+    "review/exploration/P38_PROTOCOL_STANDALONE/Main.lean": "be535f7903692baef2ea2fd65742797e343254e2ddf42f1abe2e20106ff34542",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SOURCE_SELECTION.json": "6810d03ecb3d69d6dd6e914275b0b9df51809c4f46b80e7adfd618fce1e33290",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SixBirds/Entropy.lean": "a5889f710cdab4b61fb9fd89d03d1b4102fae6937e6eb01d2c432eca8c2c61ed",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SixBirds/EntropyPositivity.lean": "760380ecd2efbd74e1dda3951a908d13d112443227d9c663da25d11582591b7e",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SixBirds/ExtendedEntropy.lean": "fdd9adcfcd882b35de60f6f8c746ffa7ba3e5acdf431e2679351594cd94c7415",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SixBirds/Markov.lean": "a39936f2bc890b730d7a11f2c4d7054235ebad7c783a5d7f9fbbca7f552f6ba6",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SixBirds/PathEntropy.lean": "aaec919afe5622c5ae3b3fc923a66e29d4f95d922f6f554bdd012b85066dc411",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SixBirds/PathLaw.lean": "8dd5912a333d69ddd2ca6d2ea41fbaf4f0bfc4679b8960f82de1d9074ea56ee5",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SixBirds/PathObservation.lean": "ca8188e93ea3d8268cc0489183521521912a0625f02202ab013274754841c99b",
+    "review/exploration/P38_PROTOCOL_STANDALONE/SixBirds/ProtocolTrap.lean": "1f1be0f87aee2af21718ae0e2fb849202f3a2af89304de4922a1414dbff9dad4",
+    "scripts/check_horizon_protocol_models.py": "e5404dc955aa3889d73999c22ed687d6a4049f14fed155e31459826baeba50e7",
+    "scripts/run_horizon_protocol_models.py": "f65ddf50eae9c513d55aa47dea9cedc87adfcc3e9caf96041cedec961851aad2",
+    "src/six_birds_bh/__init__.py": "15b10be2e6920d1f086221fc93d3842b374e5df6743406720ed2eaa35afebf5a",
+    "src/six_birds_bh/horizon_protocol.py": "3089b7afd765a793910226e8405f03f4ea7af1483422cd1a2ff1d8060327046f",
+    "tests/test_horizon_protocol.py": "dc42d986efe417b37753404935fc3368341d28fc1a371fa3a91ab2ac9a6093ed"
+  }
+}

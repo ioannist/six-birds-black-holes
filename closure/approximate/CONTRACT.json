@@ -1,0 +1,88 @@
+{
+  "schema": "bh-approximate-closure-contract-v1",
+  "milestone": "P9.APPROX",
+  "status": "accepted_proved_original_selected_MM_finite_approximate_criterion",
+  "milestone_accepted": true,
+  "original_milestones_complete": 80,
+  "original_criterion": "TV/regularized error, finite-size/design fluctuations and failure probabilities; semantic vs budget boundary and separate access certificate retained.",
+  "original_scope": "FINAL_PROPOSAL3.2(2),3.3,3.4 approximate branch; P9.EXACT and the final residue/audit/external adapter duties remain separate.",
+  "quantifiers": "Complete positive theorem is for the FIXED exposed MM/frame/native-net experiment. Gamma2 alone gives law/receiver/zero-code moments and canonical late upper recovery; exact n-t and all-subset near-half lower profiles additionally use its independently proved MM/Haar coupling. No universal arbitrary-design/Haar-profile implication is claimed. Original closure uses actual tolerance boundary/status and regime certificates; common A/rainbow independence retains different certified profiles.",
+  "root": "lean/SixBirdsBH/Closure/Approximate.lean",
+  "main_return": "review/work/P9_APPROX/ApproximateClosureReturn.md",
+  "positive_source": {
+    "family": "Original m1,k0; n=2h+1>=5; N=2^n; original Ref retained; one known initial native program, zero late suffixes; same program across clocks and all inputs",
+    "prior": "SAME nonuniform MM relative-Haar-frame finite eta-net pushforward, eta=1/(16N)",
+    "gamma": "Selected FULL two-copy diamond design predicate, e2<=1/(4N)",
+    "source_independence": "CommonAuxiliaryReturn pads positive pool and accepted rainbow into ONE source carrier/full context/header class before either prior; A contains neither Haar coupling, Gamma nor a target law",
+    "uniformity": "Regime-specific certificates; MM exact profile is not imposed on rainbow or all other ensembles",
+    "not_substituted": [
+      "iid nativeHistoryLaw",
+      "Dirac independence witness",
+      "nu-averaged channel input",
+      "new draw at each clock",
+      "success-conditioned source law"
+    ]
+  },
+  "law": {
+    "readout": "Literal existing NativeRows nearest-up j1, computed from actual original source spectrum; not a postprocess of the old floor quotient",
+    "actual_joint": "law(Y_t,Y_next) with SAME retained history and actual current marginal p; candidate p(y)*literal K_island(z|y)",
+    "kernel_return": "Raw actual purity mean -> nonstrict quarter deficit -> actual source/catalog/clock law -> joint TV = weighted conditional TV = mismatch probability",
+    "uncapped_deficit_sum": "B_h(w)=[(13/12)4^-w+(7/8)2^(-h-w)]/(2^(1/4)-1)",
+    "uniform_full_clock": "w_e=ceil(log2(h+1)); tau<=min(1,(w_e+1)/(h+1)+11/[2(h+1)^3]); clocks0..n including absorbing terminal",
+    "point_clock": "Outside shifted V use actual per-cut/input tail; inside V bound1. Full-clock tau is not a uniform per-clock bound at Page cuts.",
+    "rare_supported_rows": "Only min(1,Delta/p(y)), no unweighted row supremum",
+    "hiddenness": "Per-word original catalog CD0 outside shifted window except source failure<=min(1,11/(h+1)^2); hidden-program pooled magnitude uses Fano h_bin(Delta)+Delta log n",
+    "old_floor_return": "Actual-source classical full-clock island TV lower bound [(n-1)/(n+1)]*[1-1/(4sqrt(2N))] tends1; nearest-up result is not renamed floor agreement",
+    "hawking": "SAME original roundedTime persists and strict clamped Hawking mismatch after it; equally regularized pooled excess>=[(h-3w_e-4)/(2h+2)-22/(h+1)^2]*log(((1-alpha)(n+1)+alpha)/alpha)",
+    "unregularized_KL": "No finite tolerance assigned; positive off-island successor mass may give infinity"
+  },
+  "recovery_and_cost": {
+    "exact": "On actual nonzero logical-Z/X wire event, positive-clock descriptive budget0 and exact classical/coherent budgets n-t; all initial budgets1",
+    "exact_failure": "min(1,2n[1/sqrt(N)+4/(N+1)])",
+    "fixed_approximate_tolerance": "theta=pi/10 in(3/10,1/3)",
+    "approximate": "w_r=5+ceil(log2(h+1)); max(0,h-w_r+1-t)<=b_theta(t)<=min(n-t,max(0,h+1+w_r-t)); ALL subset lower bound and canonical nested upper bound",
+    "approximate_failures": [
+      "min(1,N exp(-N/12288))",
+      "min(1,256*4^-w_r+192*2^-min(n,h+1+w_r))"
+    ],
+    "channel_to_native": "Actual algebraic-source Choi optimum is attained/algebraic; fixed transcendental threshold excludes equality; positive-gap native Stinespring code with four actual fresh zeros and finite computable word pool",
+    "minimum": "SAME-language actual gate-depth minimum attained; all smaller bounds excluded; semantic absence before boundary differs from over-budget after boundary",
+    "zero_code": "Every cap, fresh count and output selector; physical output Bell<1/2 except min(1,28n/N), fresh output1/4; real paid witness gives Dstar>=1",
+    "not_claimed": [
+      "efficient compilation/calibration",
+      "exponential hardness from design",
+      "exact native completeness from approximate synthesis",
+      "native completeness at arbitrary zero-margin tolerance",
+      "one decoder uniform over an unavailable unknown encoding"
+    ]
+  },
+  "smoothness": {
+    "actual_pair": "Clock1 first release B0 and original still-inside A0; polar receiver also uses original still-inside D",
+    "raw_input": "E||rho_RefB-I4/4||HS^2<=3(2N-1)/(4(N^2-1))+e2<=7/(4N)",
+    "law": "On actual trace defect x<=1/64, calibrated Hole-only receiver halfdiamond<=2sqrt(x); literal native synthesis error1/1024",
+    "actual_output": "Completed Instrument/QuantumOutput end selector and fine Bell primitive, with full Ref/Hole/private histories; Bell>=383/512>7/10 when total physical error<=1/1024",
+    "failure": "min(1,7*2^(12-n))",
+    "resources": "Full inside support/workspace/header/native word/fine banks/drive/lapse/time bills enlarged before source draw; actual all-port releases retained",
+    "Page": "At n127 good entropy event yields later raw S2>55 while first-port vN<=1; actual bare Page maximum follows clock1; receiver record precedes release2/proper0.21M under declared timing",
+    "scope": "Constructed prescribed1+1 ideal occupied-cell/guide model; material/error robustness conditional; no canonical Hawking, whole-field,4D, coupled stress/backreaction or actual Lorentzian-MM evaporation recognition"
+  },
+  "joint_nonvacuity": {
+    "event": "Intersection of actual entropy/exact leakage/all-subset lower/late native upper/zero-code/receiver tests on ONE word",
+    "bound": "Probability failure<=min(1,sum of six displayed actual-source errors); no independence or prior reweighting",
+    "finite_complete_instance": "n127,h63,w_e6,w_r11; rational conservative union<1/100, full-clock law tau=57355/524288<1/8; positive good support in exposed ensemble",
+    "warning": "A selected good word is not itself a design. Gamma remains a property of the unchanged ensemble law."
+  },
+  "optional_gates": "C5/nonjoint access, temperature sign/coefficient/first-law, singularity and soft hair need their actual matched certificates. Missing certificates unvalued, not zero. Universal monogamy is separate.",
+  "new_exact_model": "certificates/approximate_closure_v1.json",
+  "model_scope": "Five-wire concrete native control, approximate boundary3 vs exact5, full Ref outputs, all-wire leakage/zero controls; not MM net sampling/enumeration. Rational large-n cells evaluate proven estimates, not concentration by experiment.",
+  "mechanization_boundary": "Kernel earns actual native means/events/rows/product-law/saturation/channel soundness/minimum/status/source-chart returns. Haar/trace norm/Uhlmann/concentration, algebraic native compiler and prescribed polar-field apparatus have explicit written derivations/imports at the accepted parent boundary; no new full kernel measure/PDE/hardware theorem.",
+  "pending": [],
+  "accepted_reviews_repeated": false,
+  "old_model_runs": 0,
+  "original_milestone_complete": true,
+  "independent_review": "review/P9_APPROX_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_review_sha256": "b99b191822d3660ad56f6048378287403e0696186b6f000593aaea2e7e90988d",
+  "root_acceptance": "review/execution/P9_APPROX_ACCEPTANCE_v01.json",
+  "acceptance_scope": "Fixed exposed MM/frame/native-net original m1k0 selected-source approximate branch; explicit law/recovery/native/receiver errors and nonempty joint instance. Strong exact/all-subset profiles use independently proved MM coupling, not arbitrary Gamma2. Optional physical/certificate gates and partial mechanization remain explicit.",
+  "historical_candidate_metadata": "Frozen prereview receipts/model count79 and false acceptance flags record their actual preacceptance status; root acceptance is authoritative. No scientific rerun for metadata."
+}

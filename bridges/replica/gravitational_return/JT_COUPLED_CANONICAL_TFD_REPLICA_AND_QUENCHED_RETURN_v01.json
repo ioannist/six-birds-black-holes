@@ -1,0 +1,98 @@
+{
+  "after": "Actual regulated coupled preparation, physical split/own Z, full canonical disk-sector replica tower and nuclear-norm entropy continuation are proved and first independently accepted. Trace-rescaling blind direction changes the next global-source route. No full topology/transparent-geometric-seam identification is inferred.",
+  "before": "Accepted single-JT/independent-bath ramp and finite-packet source did not supply the selected original interacting two-JT TFD preparation, whole-system readout or own coupled denominator. Actual disk-sector tower and quantitative entropy continuation for that preparation were unpaid.",
+  "controls": {
+    "continuation_controls": {
+      "path": "review/work/P6_REPLICA/jt_coupled_TFD_continuation_controls_20261110_v01.json",
+      "sha256": "be43f8a23bf8ee96d3ea6f3cd8ece1738ced6f7306d5477b81d8ba7198f0e1c5"
+    },
+    "discriminators": 7,
+    "exact_identities": 19,
+    "numerical_scope": "Exact finite fermionic mechanism controls and high-precision scalar sanity; sanity is not an interval certificate or a JT physical prediction. Existing outputs hash-checked, not rerun during integration.",
+    "scalar_sanity_rows": 8,
+    "scope_controls": {
+      "path": "review/work/P6_REPLICA/jt_coupled_TFD_scope_controls_20261110_v01.json",
+      "sha256": "d8a39a03a0fc35e043aafb731bcc633dbd759e47796d44e92db1a71e6ca9071e"
+    }
+  },
+  "critical_scope_limits": [
+    "Actual boundary heat regulator has not been matched to the original transparent geometric seam or removed in the coupled two-JT family.",
+    "Canonical disk sewing does not construct a connected-topology/shared-source ensemble or full gravitational equation31.",
+    "Global mixed geometric saddle, bulk short-neck completion and controlled remainder remain open; old force/support qualifications carry unchanged.",
+    "No original finite/island row comparison or source-independence completion follows from entropy-law determinacy.",
+    "Physical Einstein/observer/external C4 and other original residuals retained. Analytic theorem, not new Lean or full quantum-JT numerical prediction."
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "target_gain_on_original_preparation_own_normalizer_whole_subsystem_and_fixed_regulator_disk_return",
+    "target_gain_on_source_specific_entropy_continuation_with_explicit_precision",
+    "strategy_changing_normalized_interface_split_pair_for_global_topology_return"
+  ],
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_independent_acceptance_reviews": 1,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Construct the actual transparent geometric seam match for THIS coupled two-JT interacting TFD and an independently specified connected-topology/shared-source completion with the SAME preparation, whole 1L union1R readout and OWN Z12. The normalized fixed-source integer tower is now paid; more of its moments or trace rescaling cannot determine the nonzero connected-cylinder coefficient. Retain the accepted NS short-neck force and conditional support/UV constraints. A successful new topology law must earn its real/complex integration prescription, positive or otherwise justified source interpretation, controlled saddle/continuation remainder and the return to original finite/island rows. No boundary regulator renamed a bulk UV completion, numerator-only cylinder, unproved ensemble replacement, stronger unheated-Hilbert prerequisite, or original-atom credit by relabeling.",
+  "novelty": "No literature novelty claim; standard independent laws applied to the specified actual regulated coupled source.",
+  "old_scientific_producers_replayed": 0,
+  "previous_accepted_distinct_source": {
+    "path": "bridges/replica/gravitational_return/JT_ACTUAL_SEMICLASSICAL_SOURCE_AND_JOINT_BATH_RETURN_v01.json",
+    "sha256": "6f187394b3cff16561252310a6f3ab335d1a0dc90f7594ccf951630a79792f34"
+  },
+  "proofs": {
+    "canonical_replica_and_integer_tower": {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDReplicaGravityReturn_20261110_v01.md",
+      "sha256": "0ba8e1c75cdd65c6f51b1bbe5da54c52cefb43adc6f6dfbbfc53857e5665fae5"
+    },
+    "coupled_canonical_source": {
+      "path": "review/work/P6_REPLICA/JTCoupledCanonicalTFDSource_20261110_v01.md",
+      "sha256": "853dc2d42772135b5d3636a6f9116380ee993a8afcc592f31d6c05585bb12dc2"
+    },
+    "normalized_interface_trace_blindness": {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDTopologicalTraceBlindness_20261110_v01.md",
+      "sha256": "dc2444b892a5c5fd76dc929a8a599a6ff82d1f6f39351d303631508b9a3d2dba"
+    },
+    "original_source_scope_and_controls": {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDSourceScopeAndControls_20261110_v01.md",
+      "sha256": "33a87a0639fc5a84f70a7a8b68a7e992ce5a70befe87a5409f3bb45c5bd75b89"
+    },
+    "source_specific_quenched_continuation": {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDQuenchedContinuation_20261110_v01.md",
+      "sha256": "145d1a1cbeb59c0bcc8246bb0014bb1d62265273008a2d2873fdea16713d34d8"
+    }
+  },
+  "proved_returns": {
+    "canonical_replica_and_tower": "Exact absolutely convergent eight-overlap canonical JT disk/half-disk return for F22/Z12^4. Every finite list of repeated integer cycles has the same-source positive-arc disk return and own Z12 to its copy count; physical Klein/NS/CFH signs retained. This is the disk sector, not an all-topology equation.",
+    "entropy_and_continuation": "P(n)=Tr rho^n is holomorphic for Re n>1/2; S=-Pprime(1)<=2logL. Positive weighted spectral measure fixes continuation from the complete integer tower. Integer entropy polynomial H_K has 0<=S-H_K<=L sqrt(pi/K). Full source precision loss C_K[(1+epsilon_M)^(2(K+1))-1] is retained, C_K=sum(k=1..K)(2^k-1)/k.",
+    "nuclear_realignment": "The actual finite local PRODUCT-NORM bill w gives ||R_X||_1<=sqrt(Z0)e^(w|z|), hence Tr sqrt(rho_A)<=L=e^((|z|+beta/2)w). A generic operator-norm bound alone would not supply this applicability.",
+    "own_partition_and_full_sum": "e^(-beta w)Z1Z2<=Z12<=e^(beta w)Z1Z2. Complex-cap L2 remainder epsilon_K<=e^(beta w/2)(w|beta/2+it|)^(K+1)/(K+1)!; F22 raw approximation error<=(1+epsilon)^8-1. No product partition substitution or real-time exponential tail multiplier.",
+    "preparation_and_readout": "Actual two canonical JT right algebras with ordinary positive graded product trace; physical conjugate-left twist earns the whole-system standard Hilbert split. Coupling is present in exp[-(beta/2+it)h12]. Whole A=1L union1R, own Z12 and same source at both times; odd-odd Schmidt blocks retained.",
+    "supplied_source_law": "Only for an actually supplied measurable law with common L: annealed and quenched normalized n=1 derivatives equal E S; Jensen/Hoeffding gap<= (n-1)^2(2logL)^2/8. This does not construct a gravitational ensemble.",
+    "trace_blindness": "Root distinct self-review: local trace rescaling leaves every normalized coupled TFD readout invariant, but a fixed admitted connected-cylinder geometric coefficient changes by its relative exp(-2S01). Non-descent only on the declared normalized interface and fixed coefficient; raw trace constants remain available. No full-observable/all-source no-go.",
+    "two_time_entropy_law": "Retained repeated integer products determine compactly supported joint entropy moments and pair law. Quantitative bin/conditional-row return still requires actual boundary-strip mass and positive row mass; no original row agreement follows solely from determinacy."
+  },
+  "recorded_utc": "2026-11-10T23:59:29.420022+00:00",
+  "repeated_accepted_reviews": 0,
+  "review_scope": "First independent mathematical acceptance of three new source/contour/continuation proofs. One integer-moment wording clarification checked; substantive acceptance carries. Scope/finite controls and trace-blindness checked separately by root; no second review or old review replay.",
+  "schema": "jt-coupled-canonical-TFD-replica-and-quenched-return-v1",
+  "scope": "Fixed beta>0, positive boundary heat widths a_i and C_i, finite flavor/coupling/observation parameters. Actual canonical two-JT interacting TFD and whole-subsystem ordinary Hilbert density. Supplied-law claims conditional on an actual law and common nuclear bound.",
+  "six_birds_certificate": {
+    "applicability": "Actual bounded heated fields, independently fixed finite product-norm bill, even coupled source, finite own partition, physical conjugate-left twist, actual L2 Dyson vector and positive local heat arcs. Common L required for supplied-law claims.",
+    "chosen_moves": "P1/P3 earn the physical graded standard split and reconcile actual caps/readout; P4 preserve positive local heat words and product-norm nuclear summability before entropy continuation; P5 retain the actual spectral measure and repeated same-source tower; P6 keep entropy-tail and coefficient amplification; explicit split pair forbids trace-rescaling-only topology repair.",
+    "diagnosis": "Prior source differed in actual preparation/readout. After actual source construction, HS control did not yet supply entropy continuation; global connected topology information is absent from normalized trace-rescaling data.",
+    "independent_laws": "Graded tracial standard representation, bounded selfadjoint perturbation, local noncommutative Holder, ordinary Hilbert partial trace and realignment, canonical positive-arc JT sewing, projective tensor/nuclear norm, positive spectral calculus, Hausdorff compact moment uniqueness, Jensen/Hoeffding.",
+    "original_endpoint": "Original continuum replica bridge, SAME-source normalized F22 with own Z12^4 and original gravitational/finite/island/source return.",
+    "return": "Same preparation and own Z12 return every finite replica tower to canonical disk amplitudes; nuclear bound returns tower to ordinary entropy and a finite precision ladder. Original geometric seam/global topology matching remains explicit and unpaid."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_COUPLED_TFD_QUENCHED_20261110_v01/SOURCE_PINS.json",
+    "sha256": "4797d0e40431a6567b5d79116f707ab39b9c9c2b5de25ac0b3a8bbb4037d1155"
+  },
+  "specific_independent_acceptance": {
+    "path": "review/P6_JT_COUPLED_TFD_CONTINUATION_SPECIFIC_REVIEW_20261110_v01.md",
+    "sha256": "66729a71284b6c0786d314ceee7f3472ec8e756085fe097f5f57fb16f74d0b53"
+  },
+  "status": "accepted_fixed_regulator_coupled_TFD_disk_replica_and_source_specific_quenched_return;original_global_geometry_atom_open"
+}

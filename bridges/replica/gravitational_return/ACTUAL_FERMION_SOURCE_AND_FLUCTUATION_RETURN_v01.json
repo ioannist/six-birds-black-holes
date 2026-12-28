@@ -1,0 +1,113 @@
+{
+  "accepted_generic_clip_interface": "CanonicalJTFiniteSpinSource.md sections5-6, carried only at its stated deterministic high-moment/continuous-word interface; its spin term count is not identified with physical fermion N.",
+  "accepted_results": {
+    "actual_Gaussian_thermal_lower": "For the literal Gaussian retained disorder and SAME clipped positive-energy thermal readout Z, VarZ>=D_N^2*L(q,beta,Phi)^2/(2M_A), L>0 explicit. At q4/5,beta*c=1, VarZ>(289/2880000)*D_N^2/M_A.",
+    "actual_all_word_mean": "A fixed2k mixed word has bias <=(2k-1)!!*[48 k^3 p^3/N^2+2k(k-1)|lambda_N-lambda|], hence O(N^-1/2) for nearest-even p. No repeated Gaussian subset assignment omitted.",
+    "actual_fixed_size_graph": "For any crossing graph on independent prescribed-size subsets, parity expectation differs from exp[-2 sum_edges p_i*p_j/N] by <=6(sum_i p_i)^3/N^2; internal-collision repair and the consumed Poisson law are proved.",
+    "actual_positive_consumer": "The accepted deterministic high-moment clipping theorem is instantiated on this actual fermion carrier, with Xhat=clip(A_N/R_A), Bhat=clip to twice native B support, SAME a_lambda/Bcal/beta/Cepsilon/clock, positive Ehat and HH denominators; fixed continuous readouts return in every finite disorder Lp.",
+    "actual_trace_concentration": "Var(tr_N w)<=(2ell-3)!!*[ell_A^2/M_A+ell_B^2/M_B], with explicit finite-family probabilities and almost-sure fixed-word convergence on a retained source.",
+    "actual_uncut_heat": "Uniform L2 Taylor tail sum C^n sqrt((2(n+r)-1)!!)/n! pays the original affine-clock finite-N heat/HH limit; uncut finite-N energy need not be positive.",
+    "earned_disk_coefficient": "In the ORIGINAL edge-trace convention, E Tr_N exp(-beta Ehat_N)=D_N*Bcal_lambda*[native_edge_partition+o(1)]. This earns the disk coefficient, not a genus/topological identification.",
+    "fixed_radius_raw_fourth_lower": "For uniform sphere-normalized couplings, Var(tr Hhat^4)>=8(1-u^2)/[(M_A+4)(M_A+6)], u=(4-M_A*q_exact)/(M_A+2). liminf M_A^2 Var>=8(1-q^2), equal lower72/25 atq4/5. Unnormalized RAW-fourth variance diverges; no transfer to clipped thermal sphere observables.",
+    "radius_fix_scope": "Exact radial moment factors preserve disk words but change the ensemble and do not preserve the annular law.",
+    "specified_conventional_cylinder_obstruction": "Since logM_A=o(N), D_N^2/M_A diverges. Thus conventional bounded order-one D_N-size thermal cylinders cannot be the literal Gaussian-source variance with this normalization."
+  },
+  "accepted_source_import": {
+    "path": "bridges/replica/gravitational_return/MICRO_SOURCE_AND_EIGHT_POINT_RETURN_v01.json",
+    "sha256": "081a9b80509f74ab491446da1f437f2d05816ccc86b1bfd1ed0c993b07be8672",
+    "status": "Original all-word unitary and verified-import dependence carried unchanged"
+  },
+  "artifact_sha256": {
+    "review/P6_REPLICA_ACTUAL_FERMION_SOURCE_FLUCTUATION_REVIEW_v01.md": "5b9f6989639f31ba4afa2a9da9fd22dea135ccdc01dcd7fe88f730d2601a97e3",
+    "review/execution/P6_ACTUAL_FERMION_SOURCE_FLUCTUATION_ACCEPTANCE_INPUT_20261107_v01.json": "d95167d1b4eed542a0d92a9fed02051607d5e9ef206c9f0f8d24ef66e074214f",
+    "review/work/P6_REPLICA/source_selection_dssyk_fluctuation_controls_v01.json": "cb358b6ec5eef11ec136fb2a11f184117072a647caec8461b1ca918b84167f98",
+    "review/work/P6_REPLICA/source_selection_dssyk_fluctuation_controls_v01.py": "5831f1cd65796cc2bf68efcdce10c93dd5883a051700087774072c1f08125f50",
+    "review/work/P6_REPLICA/source_selection_dssyk_fluctuation_return_v03.md": "f85885bc07125fc5a8d1685c91f068e787bd16f3e54bab182d818a1136fd864f",
+    "review/work/P6_REPLICA/source_selection_dssyk_mixedword_controls_v01.json": "ca4a97f8d47cf5047d88c729b1252dc82389527c7812d742e4eb5e07a252b478",
+    "review/work/P6_REPLICA/source_selection_dssyk_mixedword_controls_v01.py": "3cc3c916ac40bb4b14b4fe20a56ee7c0d34a6d6b8f6008d76704cc851d1eb345",
+    "review/work/P6_REPLICA/source_selection_dssyk_mixedword_return_v01.md": "3805032c9e9e0d5e92bebf283927e21e48ef5c2a3070dbcb3c13753f338fb7b8"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "binding_execution": "b371f9: six new inputs pinned, two script AST and two JSON checks; accepted source hash unchanged",
+    "control_scope": "Finite normalization/mechanism evidence; all-N and large-N endpoints use the reviewed written proofs, not sampling.",
+    "fluctuation_execution": "f8e0b4: exit0/PASS, actual Clifford XOR fourth products for N4,6,8 including four-distinct terms, harmonic/lower checks and one direct exact sphere-square integral",
+    "source_execution": "d17414: exit0/PASS, nine exact overlap enclosures plus exact-outward heat-tail and rounding guards"
+  },
+  "foundation": "Written mathematical constructions and exact finite Clifford/overlap/arithmetic controls, not new Lean formalization.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Target gain on actual microscopic-source applicability; strategy-changing evidence excluding specified direct finite-fermion annular shortcuts. Does not select compact MS equilibrium or complete a gravitational bridge.",
+  "independent_review": {
+    "accepted_parent_reviews_repeated": 0,
+    "agent": "/root/full_s_variational",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "old_producers_or_controls_replayed": 0,
+    "path": "review/P6_REPLICA_ACTUAL_FERMION_SOURCE_FLUCTUATION_REVIEW_v01.md",
+    "reasoning": "high",
+    "reviewer_authored_new_proofs": false,
+    "sha256": "5b9f6989639f31ba4afa2a9da9fd22dea135ccdc01dcd7fe88f730d2601a97e3",
+    "substantive_repairs_required": 0,
+    "verdict": "ACCEPT"
+  },
+  "new_Lean_builds": 0,
+  "new_Lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Resolve the original physically normalized connected two-boundary/gravity return, now respecting the actual Gaussian thermal D^2/M lower and fixed-radius RAW-fourth D^2/M^2 obstruction. A direct finite-fermion disk shortcut to conventional D-size genus scaling is excluded in those stated scopes. Construct an original-target-compatible joining/completion with its disorder modes and disk coefficient explicit, or a further decisive same-source obstruction; do not silently condition away modes, refit e^S0, transfer raw-word fluctuations through clips, or replace the source. For the separate SAME compact MS candidate, global selection remains open: stopped raw-word positive-packet/affine methods require a substantially different full mixed resummation or global inequality, not more heads. Carry all accepted source/Fisher/full-S/model/Lean evidence and reviews. Original evaporation/clock/radiation/observer recognition, matched finite/island rows, independence/exposure and external C2/C4 remain open. No paper writing.",
+  "not_proved": [
+    "Native/Gibbs selection of the separate compact MS law",
+    "Physical gravitational joining or conventional genus completion",
+    "A universal impossibility for all completions or all disorder prescriptions",
+    "Fixed-radius CLIPPED THERMAL variance obstruction",
+    "Uniform lambda->0 or exponentially late-time return",
+    "Physical evaporation/observer/operation/resource recognition",
+    "Actual matched supported finite and island rows",
+    "WCE exposure/source independence",
+    "External C2/C4 delivery or applicability",
+    "Full original goal completion"
+  ],
+  "novelty": "Unverified against literature; Gaussian IBP, Clifford algebra, Wick, Poincare, Stein and harmonic-projection laws are not claimed as new general discoveries.",
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "paid_subobligations": [
+    "Actual physical finite-fermion N,p,2p,D source return, beyond the earlier Pauli-sign approximant",
+    "Explicit joint-overlap rate, actual coupling-count concentration and original-clock heat/HH tail",
+    "Actual positive-energy fixed-readout consumer with original source normalization",
+    "Earned disk normalization and a direct Gaussian thermal obstruction to the specified conventional D-genus shortcut",
+    "Exact remaining angular RAW-fourth obstruction after the specified norm-fixing repair"
+  ],
+  "parameters": {
+    "D_N": "2^(N/2), full fermion Hilbert dimension; fixed parity changes by constant factor",
+    "GNS_dimension": "D_N^2, separately",
+    "M_A": "binom(N,p)",
+    "M_B": "binom(N,2p)",
+    "N": "Physical even fermion count",
+    "lambda_N": "2p^2/N ->lambda>0",
+    "native_Q": "(q,q^2,q^4) at fixed q=exp(-lambda)",
+    "p": "Even interaction length; matter length2p;0<2p<N",
+    "q_DS,N": "exp(-lambda_N), distinct from exact finite-N Krawtchouk sign"
+  },
+  "recorded_utc": "2026-11-07T03:44:24.569739+00:00",
+  "schema": "accepted-actual-fermion-source-and-fluctuation-return-v1",
+  "scope": "Literal original Gaussian finite-fermion DSSYK source at physical p and2p; quantitative fixed-q word/heat/HH return and explicit positive-energy consumer; exact Gaussian thermal and fixed-radius RAW-fourth conventional-D-cylinder obstructions.",
+  "status": "accepted_component"
+}

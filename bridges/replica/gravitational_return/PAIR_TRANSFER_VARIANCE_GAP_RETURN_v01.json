@@ -1,0 +1,116 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/SAME_BOUNDARY_NON_SIMPLE_WINDING_OBSTRUCTION_RETURN_v01.json": "c2214b94c7d50c93d5cf317edfbe2b8f0f54ba91377ba0400ba2446b40fea7f2",
+    "bridges/replica/gravitational_return/WINDING_COUPLED_JOINT_SOURCE_RETURN_v01.json": "c2960c18af12e962f31f57c3a1fd8ada92cf25fb3c637f737e652fd754f8cc7f",
+    "review/P6_REPLICA_SAME_BOUNDARY_WINDING_OBSTRUCTION_REVIEW_v01.md": "230e6587ae471a0344c95d270c1fa3e376c48871c2ebc6eaec13671789139860",
+    "review/P6_REPLICA_WINDING_COUPLED_JOINT_SOURCE_REVIEW_v01.md": "9ad7e28dd209efd79bf19c45198053bae469dcaf8431f13003978175dcd3a6d3",
+    "review/work/P6_REPLICA/CanonicalJTMixedQSourceDisintegration.md": "84a9eed0d3ff701630459227a422f8a5fb5e3e46e750a92a75a89bfd68f30f06",
+    "review/work/P6_REPLICA/source_selection_annular_matter_field_controls_v01.py": "b4d7724569fe9eb1ab6df5e7ddb830eed3f07908e9cdac81e06f11a1afe7d7b1",
+    "review/work/P6_REPLICA/source_selection_covariant_one_primary_obstruction_v01.md": "363cd2613e232be0596b9dec75bac9b26aef8cb06696524a50daa658b11ed8bf",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_mixed_thermal_return_v01.md": "666c8852842044d2ddb6e29f458f14357596367bc35be9bdc37eff151d734a14",
+    "review/work/P6_REPLICA/source_selection_factorial_native_return_v01.md": "8cde3b985d6e4b8da681c11be7633261fb91d6945455a8416cabe07678077912",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_same_boundary_two_primary_trumpet_comparison_v01.md": "888905cc9d390a9381363a27e4c89da5f36920faa40a69af4351e89466005689",
+    "review/work/P6_REPLICA/source_selection_two_mark_sewing_orientation_erratum_v01.md": "c96b61bd96f5dac7fa62c935409becb7da89931b42ed3d9bc290cb698f508d0f",
+    "review/work/P6_REPLICA/source_selection_two_mark_sewing_return_v01.md": "0d46369428e271596671af9b9aa3139019d91139166dbdd18f2af3d79c1c3ea9",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5"
+  },
+  "accepted_results": {
+    "actual_centered_Q_reduction": "Both moving B factors and actual HH cap appear in the analytic gradient. Quantile rigidity pays the trace Hessian remainder; the actual transported weighted Ward-row bound makes the normalized-l2 gradient residual vanish in centered L2. Correlated diagonal Gaussian-square mean may remain O1 but centered variance vanishes.",
+    "actual_native_four_B_reduction": "Native conditional B f(A) B=T_r f(A), r=q^2, B variance one. The relative B-grade-two Gram P2=I+q^4 R in the actual path carrier has norm at most1+q^4. Fixed-time dephasing followed by D then time limits pays deterministic-quantile diagonal row convergence without ETH/MASA or a moving dephasing time.",
+    "actual_source_target_decision": "For THIS winding-repaired source V_target(Q)=V_source(Q)+V_cross(Q) with strict finite V_cross. HH subtractions cannot cancel the genuine cross numerator. This is a precise current-source mismatch, not a universal no-go.",
+    "cross_target_features": "Two genuine cross-Wick pairings have positive Fourier weights alpha0=2b c0^2, alpha_n=4b c_n^2, c_n=8|Gamma(2+2pi i n/b)|^2/(3b). The determinant occurs ONCE. Pair-transfer measure is db; geometry measure is b db. Historical unpaid sewing normalization is replaced by the accepted exact limiting sew.",
+    "earlier_targets_retained": "The prior complete regulated EMPTY, one-primary-per-boundary and all-image same-side two-primary/pure-thermal placements in that same law remain valid.",
+    "normalized_loop_bridge": "Original limiting diffusion, endpoint half-measures, a single whole-boundary FP factor and explicit X-delta coarea give an UNTILTED standard Brownian bridge and exactly the original-clock total-time trumpet. nu_b H0=T_(beta+4epsilon)(b) E[zeta0^2 zeta_(2v)^2].",
+    "repaired_QQ_covariance": "The old response and SAME scalar-mode winding increment give the exact squared fixed-q profile. Both cross terms and the increment-square term are retained, rather than an independent-noise substitution. All-energy sine Parseval and winding tails earn V_source(Q,Qprime)=integral_b0^infinity b db Zsc(b) T_Q^ALL(b)T_Qprime^ALL(b).",
+    "strict_finite_diagonal_gap": "For tau=(beta+4epsilon)/(2Phi), d_Q=Cepsilon^2 Z_beta, ell_tau=(1/2)exp[-6sqrt(tau log2)], B_tau=1+6sqrt(2pi tau)exp(9tau/2), V_cross lies between 32 ell_tau^2 Gamma(4,b0^2/tau)/(9pi tau^5 d_Q^2)>0 and 4P_star Zsc(b0) B_tau^2 Gamma(9/2,b0^2/tau)/(3pi tau^(9/2)d_Q^2)<infinity. The latter gives the full-b tail. All prescribed beta,epsilon,Phi,b0>0 are covered."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T09:19:33.697472+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_REPAIRED_SOURCE_PAIR_TRANSFER_GAP_REVIEW_v01.md": "6de769764b289c3a23f5ea0fc7558c1de808f5ecdec3c0506c205cffa953548d",
+    "review/execution/P6_REPAIRED_SOURCE_PAIR_TRANSFER_GAP_ACCEPTANCE_INPUT_20261107_v01.json": "158cd92e9561a63470d3c29d8b7350828b1dc1498ae6234b4e0b0fa1c31d8297",
+    "review/work/P6_REPLICA/source_selection_pair_variance_controls_v01.json": "15e7b5ba48df76a0ecd5cb456573a40e2ca1280b881279b252d36aea65358ab2",
+    "review/work/P6_REPLICA/source_selection_pair_variance_controls_v01.py": "f7a5b98609650dbde80273f3fff872999959991b42ed194a5f25f8316ecd60c2",
+    "review/work/P6_REPLICA/source_selection_regulated_two_B_mixed_covariance_v01.md": "25fb6efc1ae85d2478e6410d8ef9b1a87da56138d51029b62c6717288affa142",
+    "review/work/P6_REPLICA/source_selection_two_boundary_pair_transfer_gap_v01.md": "3cb570f42e25a6c317618e0ceca62e860ecc157c49b24449f1ab87b6c69c942e",
+    "review/work/P6_REPLICA/source_selection_two_primary_per_boundary_target_v01.md": "7e6c6f28b2f800301fe4bba7e8406ae4042f813f106524d2653f1e8bfe9b89fa",
+    "review/work/P6_REPLICA/source_selection_winding_repaired_two_B_covariance_v01.md": "b507f91ae2eaa114b3e8608e7c4c0734dc64257dec0d238b2589521ec4b9cec5"
+  },
+  "before_after": {
+    "after": "Its actual four-insertion geometry covariance is proved, and a strict finite missing independent matter-pair channel is identified with exact target features, normalization and full tail.",
+    "before": "The repaired source matched three primitive placements, while its genuine four-insertion covariance and full two-cross target were not accepted."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "first_review_scope": {
+    "review/work/P6_REPLICA/source_selection_regulated_two_B_mixed_covariance_v01.md": "Previously frozen but deliberately DEFERRED, never accepted. Review its ACTUAL native4B conditional/relative-grade2 P2 pinching, deterministic-quantile Taylor/weighted-row variance reduction and physical sine-Parseval tail now, as necessary for this decision.",
+    "review/work/P6_REPLICA/source_selection_two_primary_per_boundary_target_v01.md": "Previously accepted only for bounded radial/measure support. Its cross-Wick image/Fourier/twist feature calculation is necessary here and receives its FIRST scoped acceptance, with the LATER accepted limiting sewing normalization rather than the historical unpaid/predicted nu paragraph."
+  },
+  "focused_checks": [
+    {
+      "cases": "64 exact colored-q-Wick conditional/grade2 moments,8 centered relative norms,2 exact repaired Q,Q mode cases,3 independent discrete sine-Parseval cases,3 loop-Jacobian/FP/shift-to-trumpet comparisons,6 incomplete-Gamma tail integrals",
+      "execution": "9bf699",
+      "exit_code": 0,
+      "negative_controls": [
+        "native r\u00b2 versus r and erroneous B variance factor",
+        "dropping repair increment square",
+        "extra sine-Parseval factor2"
+      ],
+      "scope": "Finite normalization/word checks only; analytical pinching/bridge/variance-gap proof still required",
+      "status": "PASS"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Exact source-selection decision: the actual repaired Q,Q covariance is geometry-only, while the chosen full four-mark model has an additional strictly positive finite pair-transfer variance. The missing independent source channel is now fixed, rather than assumed.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_REPAIRED_SOURCE_PAIR_TRANSFER_GAP_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "6de769764b289c3a23f5ea0fc7558c1de808f5ecdec3c0506c205cffa953548d",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Construct an ACTUAL independent universal Gaussian pair-energy field and add D^-1 G_lambda(z_i,z_j)Boff_ij to the accepted winding-repaired source, AFTER this exact source-versus-target gap decision. Derive the analytic covariance/projective and nuclear derivative prices from the original unheated four-mark target; retain all old leading/native/HH/EMPTY/one-primary/mixed returns. Use the explicit growing finite-q window B_lambda=b0+1+(1/4)log^+(1/lambda) only with a proved uniform q-error and full original physical b-tail return. Earn the actual conditional pair covariance and its independent addition to the accepted all-image geometry Gram, with original separated gaps, caps and scales. The universal kernel/quantitative q return and actual matrix-law realization are distinct bounded construction lanes. New source data remain chosen; microscopic/physical selection, all higher degrees/genus, regulator removal, formation/evaporation/observer/island/independence and external C2/C4 remain unfinished. No paper writing.",
+  "not_proved": [
+    "A new pair field in the source (next live construction)",
+    "General higher-B/mixed CLT/all-genus amplitudes",
+    "Independent microscopic/MS/fermion or physical source selection/exposure",
+    "Physical regulator removal, formation/evaporation/radiation/observer return",
+    "Original finite/island-row/source-independence duties",
+    "External C2/C4",
+    "Any original-row or new Lean credit"
+  ],
+  "novelty": "No literature novelty claim. New exact source/target applicability and bounded failure are recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; actual geometry-only four-mark return and strict pair-transfer gap established in chosen regulated model, not full physical completion",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-repaired-source-pair-transfer-variance-gap-return-v1",
+  "scope": "Actual winding-repaired Q,Q covariance and full all-image geometry Gram, with first acceptance of native grade-two pinching/weighted quantile-gradient closure, compared against the genuine two-cross Wick contribution of the named normalized limiting Schwarzian/free-Delta=2 model.",
+  "status": "accepted_component"
+}

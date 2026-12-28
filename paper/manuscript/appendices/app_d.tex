@@ -1,0 +1,611 @@
+% Sources: the Lean statements cited in Section 5 and their records; the written proofs of the
+% uniform-source rows, the iid hiddenness argument, the perfect-tensor and replica returns, and the
+% emission returns, as pinned in the evidence bundle.
+\section{Information-sector proofs}\label{app:d}
+
+This appendix proves the results of Section~\ref{sec:s05} and those of
+Appendices~\ref{sec:s05-iidlast}, \ref{sec:s05-twotime}, \ref{sec:s05-codes}, \ref{sec:s05-replica}
+and~\ref{sec:s05-emission}; Appendix~\ref{app:j-4} proves Proposition~\ref{prop:collapse}
+(Appendix~\ref{sec:s05-collapse}). The subsections follow the order of the loss-and-repair arc before turning to the island criterion and companion models. Specifically, \ref{app:d-1} proves main-text Theorem~\ref{thm:repair}, and \ref{app:d-2}--\ref{app:d-3} prove Propositions~\ref{prop:iid} and~\ref{prop:lastemission} (Appendix~\ref{sec:s05-iidlast}). Then \ref{app:d-4} returns to main-text Theorem~\ref{thm:island}, and \ref{app:d-5}--\ref{app:d-8} prove Propositions~\ref{prop:twotime}, \ref{prop:codes}, \ref{prop:replica} (with Remark~\ref{rem:dirac-jt} and Proposition~\ref{prop:gram}), and~\ref{prop:emission}. Where a result is Lean-core or
+Lean-theory, the argument below is a hand proof that follows the checked one. Where a result is
+Lean-focused with continuum steps, we give the structure of the argument and its key steps; the
+continuum steps are proved in the proof supplement. Throughout, \(n\) is the number of physical wires. A
+\emph{reading} is a clock together with the radiation Rényi-2 entropy, in bits, on the stated grid.
+Predictive losses and KL divergences are in nats. Von Neumann entropy appears only where it is named.
+
+\subsection{The predictive loss split and the fixed-schedule repair}\label{app:d-1}
+
+This subsection proves Theorem~\ref{thm:repair}: the loss split, the zero deficit on a known schedule,
+the guaranteed mismatch tail and the repair.
+
+\emph{Part 1: the split.} Let a finite source give each microscopic history \(h\) a probability
+\(\mu(h)\), a current reading \(y(h)\) and a law \(f_h\) for the next reading. The next law may be
+random; a deterministic successor is the special case of a point law. Write \(p(\cdot\mid y)\) for the
+actual row, the \(\mu\)-average of \(f_h\) over the histories with reading \(y\) and positive mass.
+The predictive loss of a candidate law \(K\), the intrinsic prediction deficit and the candidate-law
+error are
+\begin{align}
+\mathcal L(K)&=\sum_h\mu(h)\,\mathrm{KL}\bigl(f_h\,\|\,K(\cdot\mid y(h))\bigr),\nonumber\\
+\mathcal D&=\sum_h\mu(h)\,\mathrm{KL}\bigl(f_h\,\|\,p(\cdot\mid y(h))\bigr),\label{eq:e1-split}\\
+\mathcal E(K)&=\sum_y\Pr(y)\,\mathrm{KL}\bigl(p(\cdot\mid y)\,\|\,K(\cdot\mid y)\bigr).\nonumber
+\end{align}
+The claim is \(\mathcal L(K)=\mathcal D+\mathcal E(K)\), with values in \([0,\infty]\).
+
+First suppose \(K(\cdot\mid y(h))\) gives positive mass wherever \(f_h\) does, for every history of
+positive mass. For each successor \(z\) with \(f_h(z)>0\), split
+\(\ln\frac{f_h(z)}{K(z)}=\ln\frac{f_h(z)}{p(z)}+\ln\frac{p(z)}{K(z)}\); here \(p(z)>0\) because \(p\)
+averages \(f_h\). Multiply by \(\mu(h)f_h(z)\) and sum. The first terms give \(\mathcal D\). In the
+second, the weights \(\mu(h)f_h(z)\) summed over the histories with reading \(y\) give
+\(\Pr(y)\,p(z\mid y)\), so the second terms give \(\mathcal E(K)\).
+
+Otherwise some history of positive mass has a successor that \(K\) excludes. Then \(\mathcal L(K)=\infty\).
+That successor also has positive probability under the row, so \(\mathcal E(K)=\infty\) as well, and
+the identity holds. The deficit is always finite, since each \(f_h\) is supported where the row is.
+
+Since \(\mathcal D\) does not involve \(K\), and a divergence vanishes exactly for equal laws, \(K\) has
+least loss exactly when it agrees with \(p(\cdot\mid y)\) on every row of positive probability. The
+deficit vanishes exactly when \(f_h=p(\cdot\mid y(h))\) for every history of positive mass. Equivalently,
+any two histories of positive mass with the same reading have the same next law. Histories of zero
+mass play no part.
+
+\emph{Part 2: zero deficit on a known schedule.} Here each history has a deterministic successor, so
+the deficit vanishes when any two histories of positive mass with the same reading have the same next
+reading. Take two preparations of a Pauli-related catalogue, \(\rho\) and \(P\rho P^\dagger\), with
+\(P\) a product of single-qubit Paulis on the physical wires. A Clifford word \(U\) maps \(P\) to
+another product of single-qubit Paulis, \(UPU^\dagger\), up to a phase. So after the word the two states
+differ by conjugation with a product of one-qubit unitaries. Across any cut that is a local unitary on
+the radiation, which leaves the radiation spectrum unchanged. Every preparation of the catalogue
+therefore has the same entropy at every clock. With the schedule known and the clock retained, the
+next reading is a function of the current clock alone, whatever the prior.
+
+\emph{Part 3: the mismatch tail.} Fix a pure-start conditioned preparation, so that the physical
+wires together with the retained reference of width \(\meff\) are in a pure state. Two bounds hold at
+every cut. The radiation entropy is at most \(t\), its number of wires. By purity, it equals the
+entropy of the hole wires together with the reference, so it is at most \(n-t+\meff\). One emission
+moves one wire, so the entropy changes by at most one bit in either direction.
+
+Now let \(t_0\) be the first saturation clock, \(S_2(t_0)\ge n-t_0+\meff-1\). The step bound gives
+\(S_2(t+1)\ge S_2(t)-1\), so saturation persists:
+\begin{equation}\label{eq:e1-sat}
+S_2(t)\ge n-t+\meff-1 \quad\Longrightarrow\quad S_2(t+1)\ge n-(t+1)+\meff-1.
+\end{equation}
+At every active emission \(t\ge t_0\) with \(t<n\), the clamped
+Hawking-style law predicts \(\min\{S_2(t)+1,n\}\). Since \(S_2(t)\le t\le n-1\), the clamp does not
+bind, and the prediction is \(S_2(t)+1\ge n-t+\meff\). The actual next value is at most
+\(n-(t+1)+\meff\), one bit less. So the prediction is wrong at every such clock.
+
+\emph{Part 4: the repair.} By Part 1, the actual next-step law minimizes the loss; by Part 2 it reads
+only the current clock and entropy, which the description already keeps, so no memory is added. The
+classical and coherent interior-recovery criteria, and their attainable access-budget intervals,
+concern the states at each cut and the admitted decoders. They do not involve the prediction law, so
+changing the law leaves them as they were.
+
+\subsection{Long iid native words}\label{app:d-2}
+
+This subsection outlines the proof of Proposition~\ref{prop:iid}: outside a logarithmic window, every
+conditioned preparation's reading is pinned to its Page value with high probability, so the next
+reading is a function of the clock.
+
+The argument has six steps.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{An imported gap.} The comparison set \(G\) consists of the identity; \(H\) on either wire;
+\(e^{-i\pi/8}T\) on either wire, with inverses; and \(e^{i\pi/4}\mathrm{CX}\) in both directions, with
+inverses. Its entries are algebraic, its determinants are one, and it generates a dense subgroup of
+\(SU(4)\). Let \(B\) be the average of its moment operators over a random adjacent pair of wires. For such a set,
+the results used by Brandão, Harrow and Horodecki give a spectral gap for
+\(B\)~\cite{brandao2016local}. The fixed two-wire set has a positive constant \(\kappa_G\), and on \(n\)
+wires, for moments of order \(h\),
+\[
+\langle v,(I-B)v\rangle\ge\gamma_{n,h}\|v\|^2,\qquad
+\gamma_{n,h}=\frac{\kappa_G}{170000\,n\,\lceil\log_2(4h)\rceil^2\,h^{\alpha}},
+\]
+for every \(v\) orthogonal to the Haar-invariant vectors, with \(\alpha\) the fixed exponent of their
+Theorem~5. The comparison also uses their Eqs.~(127) and~(128). This lower bound on the gap of \(B\) shrinks polynomially in \(n\) and \(h\). It concerns \(G\), not the native
+alphabet.
+\item \emph{From the comparison set to the native alphabet.} The native alphabet H, S, T, CX on
+\(n\) wires is not inverse-closed, so the gap does not apply to it directly. Let \(M\) be the average of
+the moment operators \(A_g\) of its \(s_n=n(n+2)\) letters. For the ordered pairs of letters,
+\[
+\tfrac{1}{s_n^2}\textstyle\sum_{g,g'}\|A_gv-A_{g'}v\|^2=2\bigl(\|v\|^2-\|Mv\|^2\bigr),
+\]
+which needs no symmetry of \(M\). The native relation \(S=T^2\) bounds the displacement
+\(\|A_Tv-v\|\) by a difference of two native letters, and inserting that anchor bounds the displacement
+of every comparison letter and its inverse in the same way. Each squared comparison displacement \(\|A_gv-v\|^2\) is then at most \(2s_n^2\) times the left side, and averaging over \(B\) gives
+\(\|Mv\|^2\le(1-\gamma_{n,h}/(2s_n^2))\|v\|^2\) for \(v\) orthogonal to the invariant vectors. The average of the moment operators over the iid law of native words of length \(L\) is \(M^L\), so
+\begin{equation}\label{eq:e2-mix}
+\|M^L-P_{\rm Haar}\|\ \le\ e^{-\gamma_{n,h}L/(4s_n^2)}.
+\end{equation}
+A length polynomial in \(n\), of order
+\((4s_n^2/\gamma_{n,h})\ln(1/\eta)\), therefore brings the moments within any required \(\eta\).
+\item \emph{Haar means and concentration.} Under Haar measure the mean purity at a cut lies within a
+factor \(1+O(4^{-w})\) of its least possible value, at distance \(w\) from the centre
+\((n+\log_2r)/2\). Here \(r\) is \(1\) for the classical branch and \(2^m\) for the quantum one. Purity
+is a Lipschitz function of the state, so under Haar measure its centred moments are small, by the
+concentration theorem of Meckes and Meckes~\cite[Cor.~17]{meckes2013spectral}.
+\item \emph{Moments for the native word.} Purity to a power is a swap observable on several copies. An
+error \(\eta\) in the moments of order \(4s\) changes the centred moments of order \(2s\) by at most
+\(\eta(2D)^{2s}\), where \(D\) is the dimension. The declared word length makes \(\eta\) small enough
+to pay this factor at \(s=n\). The later suffix of the schedule is fixed by conditioning; that leaves
+the initial word's law unchanged.
+\item \emph{All preparations at once.} Markov's inequality on the centred moments bounds the failure
+at each preparation and cut. A union bound over the cuts and the conditioned preparations of both
+catalogues gives the failure probability
+\begin{equation}\label{eq:e2-fail}
+F_n\ =\ 8(n+1)\Bigl(\frac{2}{n}\Bigr)^n+2(n+1)\,2^{-3n},
+\end{equation}
+which tends to zero.
+\item \emph{Bins and rows.} On the good event, at every clock outside the window, the entropy lies
+within a quarter bin below its integer Page value. The rounded reading is then that value, with a
+margin to the bin boundary. All preparations share the same reading at \(t\) and \(t+1\), so the rows
+of positive probability are deterministic and the deficit is zero.
+\end{enumerate}
+The window is \(\{t:|t-n/2|<w_n+m/2+1\}\), with \(w_n=\lceil\log_2n\rceil+c\) and \(c\) a constant
+depending only on the diary size and the bin precision. Clock zero and the terminal clock are handled
+directly. A separate argument bounds the deficit at the clocks inside the window. It uses a
+fourth-moment variance bound for the purity and a half-bin gap at the bin centres, and shows that the
+largest deficit over all clocks and both branches tends to zero in probability.
+
+\subsection{The regularized last emission}\label{app:d-3}
+
+This subsection proves Proposition~\ref{prop:lastemission}.
+
+At \(t=n-1\) the next clock is terminal. On the conditioned classical source the whole register is
+then in a pure state, so the actual next entropy is zero, for every legal schedule and every
+preparation. The clamped Hawking-style law predicts \(\min\{S_2+1,n\}\ge1\), a different bin. The regularized
+law \((1-\eta)\delta_{\rm pred}+\eta\,u\), with \(u\) uniform on the \(qn+1\) bins, therefore gives
+the actual next bin probability \(\eta/(qn+1)\). The predictive loss is
+\(\ln((qn+1)/\eta)\) on every history, hence also in expectation under any prior. The next reading
+is the same for all histories, so the deficit is zero and the candidate-law error equals the loss.
+The matching baseline smooths the actual point row instead. It gives the actual bin probability
+\(1-\eta+\eta/(qn+1)\), and its loss \(-\ln(1-\eta+\eta/(qn+1))\) stays below \(-\ln(1-\eta)\).
+At the terminal row both laws keep the reading where it is, so both losses vanish.
+
+\subsection{The finite island criterion and the critical step}\label{app:d-4}
+
+This subsection proves the three parts of Theorem~\ref{thm:island}. Part~(i) verifies the exact equivalence directly on readings, and part~(ii) converts the mean radiation purity of uniform Clifford channels into a \(5/(3n)\) average TV bound via Markov's inequality. Part~(iii) uses symplectic transitivity on stabilizer fibres to show that the entropy is a Markov chain whose critical-cut mismatch tends uniformly to \(1-\Cstab\). Write
+\(P(t)=\min\{t,n-t+\meff\}\) for the Page value at cut \(t\). The finite island law with shift \(\meff\)
+predicts the reading \(P(t+1)\) at the next cut, whatever the current reading.
+
+\emph{Part (i).} The criterion concerns readings on the entropy grid. If every path of positive
+probability has reading \(P(t)\) at every cut, the next reading is always \(P(t+1)\), which is the
+island prediction. Conversely, suppose the law has zero error at every active emission. Then the
+reading at \(t+1\) is \(P(t+1)\) on every path of positive probability, for every \(t<n\). With initial
+reading \(0=P(0)\), every cut is covered. On stabilizer sources, such as those of (ii) and (iii), the
+entropies are integers and the unit grid represents them exactly, so there readings and entropies
+coincide.
+
+\emph{Part (ii).} For a deterministic prediction, the total-variation error of a row is one minus the
+row's probability of the predicted value. Weighting by the current rows gives the probability that
+the next entropy differs from \(P(t+1)\). The states are stabilizer states, so the entropy is an
+integer, and it never exceeds \(P(t+1)\), by the two bounds of \ref{app:d-1}. A mismatch is therefore a
+shortfall of at least one bit, which means a purity at least \(2\cdot2^{-P}\) with \(P=P(t+1)\). Put
+\(X=2^{P}\,\mathrm{purity}-1\). Then \(X\ge0\) always, and \(X\ge1\) on a mismatch, so by Markov's
+inequality the mismatch probability is at most \(\mathbb E X\).
+
+To compute \(\mathbb E X\), note first that the channels of the schedule are drawn uniformly and
+independently. The composite channel that carries the source to a given cut is therefore itself
+uniform over the physical Clifford channels. Expand the physical input as
+\(\rho=2^{-n}\sum_\sigma c_\sigma\sigma\) over Pauli operators \(\sigma\), with \(c_I=1\); then
+\(\sum_{\sigma\ne I}c_\sigma^2=2^n\operatorname{tr}\rho^2-1\). The radiation purity at a cut of \(s\) wires is
+\(2^{-s}\sum c_\sigma^2\) over the Paulis supported on the radiation. A uniform Clifford channel sends each
+nonidentity Pauli to a uniformly random nonidentity Pauli, up to sign, which is supported on the
+radiation with probability \((4^s-1)/(4^n-1)\). The mean radiation purity is therefore
+\begin{equation}\label{eq:e4-purity}
+\mathbb E\,\mathrm{purity}=2^{-s}\Bigl(1+(4^s-1)\frac{2^{n-\meff}-1}{4^n-1}\Bigr).
+\end{equation}
+
+Here \(2^{-\meff}\) is the purity of the physical input: \(1\) for the classical source, which is
+pure, and \(2^{-m}\) for the quantum source, whose diary reference is traced out. Elementary algebra,
+using \(s\le n\), gives \((4^s-1)(2^{n-\meff}-1)/(4^n-1)\le2^{2s-n-\meff}\). With \(P=\min\{s,n-s+\meff\}\),
+both cases then give
+\begin{equation}\label{eq:e4-ex}
+\mathbb E X\ \le\ 2^{-|2s-(n+\meff)|}.
+\end{equation}
+Average over the current clock, uniform on \(0,\ldots,n-1\), with \(s=t+1\). The sum of
+\(2^{-|2s-c|}\) over integers \(s\) is at most \(1+2\sum_{k\ge1}4^{-k}=5/3\) for any integer \(c\). So
+the averaged error is at most \(5/(3n)\).
+
+For the losses, take \(n\ge2\) and smooth the island prediction with \(\eta=1/n\) over the \(n+1\)
+entropy values. The predicted value gets probability \(A=n/(n+1)\) and each other value
+\(B=1/(n(n+1))\). With mismatch probability \(p\le5/(3n)\), the loss is \(-\ln A+p\ln(A/B)\). Here
+\(A/B=n^2\) and \(-\ln A=\ln(1+1/n)\le1/n\), so the loss is at most \(1/n+10\ln n/(3n)\). The
+candidate-law error is the loss minus the deficit, which is nonnegative, so the same bound holds for it.
+
+\emph{Part (iii).} Here each step applies a fresh uniform Clifford channel to the remaining hole, and
+the whole schedule is retained. The proof first shows that, after averaging over this full source,
+the entropy is a Markov chain that changes with time. The fresh channels compose to one uniform channel on the full register. Its law on stabilizer
+groups, taken without signs, is uniform, because the channels act transitively; so every complete fibre
+below has equal weight. At a cut, every earlier entropy depends only on the part \(K\) of that group
+supported on the radiation, and the current entropy fixes the dimension of \(K\).
+
+Condition on the current entropy, and take two parts \(K\) and \(K'\) of the corresponding dimension.
+A symplectic map acting on the radiation alone carries one to the other. Applied to whole stabilizer groups, it is a bijection between the
+complete fibres over \(K\) and over \(K'\). It leaves the projection onto the hole unchanged, and every
+future radiation subspace in place, so it preserves every future entropy event. Given the current entropy, a past entropy event is therefore a union of whole fibres of that rank,
+with one common future law. The future depends on the past only through the current entropy.
+
+Counting the stabilizer groups compatible with each entropy value then gives exact transition
+probabilities. At \(n=2h+\meff\) and the cut \(t=h+\meff\), where \(h\) wires remain, both terms of the
+Page value equal \(h+\meff\). The probability that the entropy reaches that value is
+\begin{equation}\label{eq:e4-crit}
+p_{h,\meff}=\frac{\prod_{j=1}^{2h}(1-2^{-j})}{\prod_{\ell=h+\meff+1}^{2h+\meff}(1-4^{-\ell})} .
+\end{equation}
+The island law predicts \(h+\meff\) there, so the row-weighted error on the step into that cut is
+\(1-p_{h,\meff}\). As \(h\to\infty\) the numerator tends to \(\Cstab\). The denominator lies between
+\(\prod_{\ell>h}(1-4^{-\ell})\) and \(1\), whatever \(\meff\) is, so it tends to one uniformly in
+\(\meff\). The error tends to \(1-\Cstab>0\). For the formation-conditioned source the shift is
+\(\meff=m\). Averaging over formation labels before taking the entropy, or purifying and tracing both
+references, gives a different preparation with shift \(m+k\), which this argument does not cover.
+
+\subsection{The two-time pair}\label{app:d-5}
+
+This subsection proves Proposition~\ref{prop:twotime}. Both carriers emit four wires in the order
+\(0,1,2,3\). Every state below is a product of Bell pairs and \(|0\rangle\) states. The radiation
+entropy is then the number of Bell pairs that the cut splits, with the reference counted as outside.
+
+\emph{The quantum pair.} Wire \(0\) holds the diary, in a Bell pair with the reference, and wires
+\(1\), \(2\) and \(3\) start in \(|0\rangle\). The four words, and the entropy paths they give, are:
+\begin{center}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Word & Root on \(0,2\) & Left on \(0,1\) & Right on \(2,3\) & Entropy at clocks \(0,\ldots,4\)\\
+\midrule
+qA & SWAP & none & none & \(0,0,0,1,1\)\\
+\rowrule
+qB & none & none & none & \(0,1,1,1,1\)\\
+\rowrule
+qC & none & SWAP & none & \(0,0,1,1,1\)\\
+\rowrule
+qD & SWAP & H on 0, then CX\((0,1)\) & none & \(0,1,0,1,1\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+In qA, qB and qC only the diary--reference pair exists, and it counts from the clock at which the
+diary's wire leaves: wire \(2\) in qA, wire \(0\) in qB and wire \(1\) in qC. In qD the diary is on wire
+\(2\), and the left word makes a second Bell pair on wires \(0\) and \(1\). At clock one that second pair
+is split, while the diary is still inside: entropy one. At clock two both halves are out and the diary
+is still inside: entropy zero. From clock three the diary is out and the second pair is whole:
+entropy one.
+
+\emph{The classical pair.} All four wires start in \(|0\rangle\), and a Bell word, H then CX, makes a
+Bell pair. There are four classical words. The first applies no gate, and the second the Bell word on wires \(0\)
+and \(2\). The third follows that with a SWAP of wires \(0\) and \(1\), which moves the pair to wires
+\(1\) and \(2\). The fourth applies the Bell word on wires \(0\) and \(1\). The paths are \(0,0,0,0,0\), then \(0,1,1,0,0\),
+then \(0,0,1,0,0\), then \(0,1,0,0,0\). The first two words form one fair ensemble and the last two the
+other. Both give a fair choice of \(0\) or \(1\) at clocks one and two, and zero at the other clocks.
+At clocks one and two the first ensemble gives \((0,0)\) or \((1,1)\), the second \((0,1)\) or
+\((1,0)\).
+
+\emph{Equal one-time laws.} Under a fair choice of qA or qB, and of qC or qD, the entropy is \(0\) at
+clock zero, fair \(0\) or \(1\) at clocks one and two, and \(1\) at clocks three and four, in both
+ensembles.
+
+\emph{Different two-time laws.} At clocks one and two the first quantum ensemble gives \((0,0)\) or
+\((1,1)\), and the second \((0,1)\) or \((1,0)\), each with probability one half. In both carriers the
+two joint laws have disjoint supports, so their TV distance is one. Within each ensemble the next value
+is fixed by the current one: it stays in the first and flips in the second. Both rows therefore
+differ at TV distance one.
+
+\emph{Resampling.} If the word is drawn afresh at each clock, the clock-one and clock-two values are
+independent fair bits. Each of the four cells then has probability \(1/4\), at TV distance \(1/2\)
+from either retained joint law.
+
+\emph{Removing the SWAP.} Without the SWAP in its root, qA becomes qB. The first ensemble then gives
+entropy one with certainty at clock one, so its one-time law no longer matches the second ensemble's.
+
+\subsection{The perfect-tensor circuits}\label{app:d-6}
+
+This subsection proves Proposition~\ref{prop:codes}. Parts of it are hand computations; the rest
+outline results checked in Lean and by exact code. We first verify the stabilizer entropy paths, absolute maximal entanglement, and 19-gate decoder of the four-wire encoder. We then use the explicit Bell-plus-isometry factorization of the 56-gate code to read off its cut entropies, interior-access budgets, depth-one decoding threshold, and failure of the two-copy design tolerance.
+
+\emph{The four-wire encoder.} The encoder is a stabilizer isometry from the diary and formation qubits
+\(D,F\) to four wires. Its code is fixed by the two stabilizers \(XZZX\) and \(YXXY\), and its logical
+operators are, up to sign, \(\bar Z_D=YZYI\), \(\bar Z_F=XIXZ\), \(\bar X_D=XIYY\) and \(\bar X_F=IXZZ\).
+A classical input \(|d\,f\rangle\) gives a pure state with stabilizer generators \(XZZX\), \(YXXY\),
+\(\pm\bar Z_D\) and \(\pm\bar Z_F\). The quantum input, with \(D\) entangled with the reference, gives a
+mixed physical state with generators \(XZZX\), \(YXXY\) and \(\pm\bar Z_F\). For a stabilizer state the
+radiation entropy is the number of radiation wires minus the rank of the subgroup supported on them.
+
+Emit in the order \(0,1,2,3\). On \(\{0\}\) and \(\{0,1\}\) no nontrivial element is supported: on wires
+\(2\) and \(3\) the four generators read \((Z,X)\), \((X,Y)\), \((Y,I)\) and \((X,Z)\), and no nonempty
+product gives \((I,I)\). On \(\{0,1,2\}\) the elements trivial on wire \(3\) are generated by \(\bar Z_D\)
+and the product of the other three, rank two classically and rank one for the quantum source. On all four wires the ranks are
+four and three. So the classical path is \(0,1,2,1,0\) and the quantum path \(0,1,2,2,1\). These are the paths of the finite
+island law with shift \(\meff=S_{\rm bulk}\), zero or one. The rows of positive probability are therefore
+island rows, for any prior. The graph has two cuts for a prefix of \(t\) wires, of costs \(t\) and
+\(4-t+S_{\rm bulk}\), and these paths are their minimum.
+
+In the order \(0,3,1,2\) the middle cut is \(\{0,3\}\). The product
+\(XZZX\cdot\bar Z_D\cdot\bar Z_F\) is trivial on wires \(1\) and \(2\), so the classical entropy there
+is one, while the graph still gives two. The native spectra are the flat spectra of these stabilizer states, and the replica continuation is
+computed from them.
+
+The six-leg state is the encoder's Choi state: Bell pairs from \(D\) and \(F\) to two reference legs,
+then the encoder. Its stabilizer group is generated by \(\bar X_D\otimes X_D\), \(\bar Z_D\otimes Z_D\),
+\(\bar X_F\otimes X_F\), \(\bar Z_F\otimes Z_F\), \(XZZX\) and \(YXXY\), with the bars acting on the four
+wires and the plain operators on the reference legs. An enumeration of its \(64\) elements shows that
+every nontrivial one acts on at least four of the six legs. No nontrivial stabilizer is supported on
+three legs, so every three-leg marginal is maximally mixed: the state is absolutely maximally
+entangled.
+
+\emph{The \(19\)-gate decoder.} The decoder is a Clifford word on wires \(0\), \(1\) and \(2\). By
+conjugation it sends access-only representatives of the four logical operators to \(X\) and \(Z\) on
+wires \(0\) and \(1\), and a further anticommuting pair to wire \(2\). Let \(V\) be the decoder after the
+encoder. Then \(V\) intertwines every Pauli operator on \(DF\) with the same Pauli on wires \(0\) and
+\(1\). Products of these Paulis give every matrix unit on \(DF\), so
+\(V=I_{DF}\otimes|\chi\rangle\) for one fixed vector \(|\chi\rangle\) on wires \(2\) and \(3\).
+Discarding wire \(2\) therefore returns the full input on every density, including any entanglement
+with outside references. No measurement is used.
+
+\emph{The 56-gate code.} A second vertex, a three-to-three flattening of the same perfect tensor, gives
+a circuit whose unitary acts on all sixteen dimensions before the first emission. Its encoding
+factorizes as \(V|df00\rangle=\Phi^+_{03}\otimes B|df\rangle_{12}\), with \(B\) an isometry carrying
+the logical input on wires \(1\) and \(2\). Wire \(0\), emitted at clock one, is in a Bell pair with
+wire \(3\), still inside, whatever the input. The graph's four cut costs have prefix minimum
+\(\min\{t,4-t+S_{\rm bulk}\}\), and the spectra computed from the factorization equal it on the
+selected prefixes. In the order \(0,3,1,2\) the middle cut holds both halves of the Bell pair, so its
+entropy is zero, against a graph value of two.
+
+The least interior-access budgets follow cut by cut from this factorization. Clock zero is the
+unencoded source: the diary sits on one hole wire and the full input on two. At clock one, wire \(0\)
+has left but carries only half of the input-independent Bell pair. The logical input is on wires \(1\)
+and \(2\), so every task needs both: budgets \(2\) for the diary and \(2\) for the full input. At clock two
+wire \(1\) has left, and wire \(2\) is the one hole wire needed. From clock three the radiation holds
+wires \(1\) and \(2\), so no hole wire is needed. This gives \((1,2,1,0,0)\) for each diary task and \((2,2,1,0,0)\) for the full input. The attaining
+access sets are these explicit ones: after encoding, \(\mathrm{CX}(2,1)B=I_D\otimes H_F\), so wires \(1\)
+and \(2\) return the diary on wire \(1\), and a further \(H\) returns the full input. Classically, the
+parity \(Z_1Z_2\) has eigenvalue \((-1)^d\) whatever \(f\).
+
+The lower bounds after encoding come from the same factorization. Consider an access that lacks wire \(1\) or wire \(2\). On the classical catalogue it sees either no
+logical output or a one-qubit logical reduction equal to \(I/2\). It also sees the Bell factor on wires
+\(0\) and \(3\), which does not depend on the input. So the two diary values give identical accessible densities, and neither descriptive nor
+operational recovery is possible. For coherent recovery, pair the reference with \(D\) and the purifier \(E_F\) with \(F\). After \(B\),
+these two initial Bell pairs have the stabilizers
+\[
+X_{\rm Ref}X_1,\qquad Z_{\rm Ref}Z_1Z_2,\qquad X_{E_F}Z_2,\qquad Z_{E_F}X_1X_2 .
+\]
+If wire \(1\) is missing, \(X_{\rm Ref}X_1\) is a correlation of expectation one between the reference
+and the inaccessible part, with vanishing one-factor means. If wire \(1\) is accessible but wire \(2\)
+is not, the product of the first and fourth, \(X_{\rm Ref}Z_{E_F}X_2\), is such a correlation, the
+purifier included. Either way the reference is not decoupled from the complement, so exact recovery
+fails. For the full input, a missing logical output makes the channel noninjective on the input
+\(DF\). At clock zero the full input needs both raw wires by dimension, and the diary needs its own.
+
+\emph{Decoding at cuts three and four.} One CX on the emitted wires returns the diary exactly, and one
+more Hadamard returns the full input with its references. A native code of depth zero with a one-qubit
+output either hands over one emitted wire or outputs a fresh \(|0\rangle\). A fresh output is
+uncorrelated with the reference and has Bell overlap \(1/4\). For the emitted wires the proof computes
+each one's joint state with the diary reference on the purified-formation source; each has overlap at
+most \(1/2\), with equality for wire \(1\). So exact diary decoding needs depth one.
+
+\emph{The design negative.} Concentrating all mass on the one full unitary of the 56-gate code gives a
+two-copy moment channel far from the Haar one. There is a two-copy population test that the Haar twirl
+sends to zero, while conjugation by the fixed unitary preserves its Hilbert--Schmidt norm. The
+Hilbert--Schmidt error of the moment channel is therefore at least one. On a two-copy space of dimension
+\(256\), the diamond norm is at least \(1/16\) of that Hilbert--Schmidt operator norm. So the diamond
+error is at least \(1/16\), above the tolerance \(1/64\).
+
+\subsection{The named gravitational models}\label{app:d-7}
+
+This subsection outlines the proofs of Proposition~\ref{prop:replica}, Remark~\ref{rem:dirac-jt}, and
+Proposition~\ref{prop:gram}. Parts~(i)--(iii) establish the positive-probability island discrepancy via a Haar identity ball, genus-cutoff cancellation in the conditioned Wishart law, and the finite wedge/replica-inversion comparisons. Parts~(iv)--(vi) handle the four replica requirements, the \(\kappa_{\rm reg}^{-2}\) Euler quotient expansion, and the coupled TFD replica continuation.
+Remark~\ref{rem:dirac-jt} then contradicts agreement on any open time window via analytic continuation
+to short arcs, and Proposition~\ref{prop:gram} extracts a Haar unitary from independent Gaussian frames
+and approximates its moments by a finite net of native words.
+
+\emph{Part (i): the selected Marolf--Maxfield law.} This law is defined through a coupling. Draw \(U\) from Haar measure on dimension \(N=2^n\ge32\). A measurable selector then chooses a native
+word whose unitary lies within \(1/(16N)\) of \(U\) up to a phase, and the law of the word is the pushforward of Haar measure. The Haar ball \(\|U-I\|<1/256\) has measure at
+least an explicit \(q_N>0\), so the words selected from it have total probability at least \(q_N\), and each
+such word's unitary \(W\) satisfies (up to a phase)
+\begin{equation}\label{eq:e7-ball}
+\|W-e^{i\phi}I\|\ \le\ \frac{1}{256}+\frac{1}{16N}\ \le\ \frac{3}{512}.
+\end{equation}
+
+The first emitted wire is a blank that starts in \(|0\rangle\), for both
+classical inputs and for the quantum input. By Eq.~\eqref{eq:e7-ball}, after the word its population of \(|0\rangle\) is at least
+\(509/512\), so its purity exceeds \(3/4\) and its Rényi-2 entropy is below \(1/2\). With the original
+rounding, the reading at clock one is zero, while the island law predicts one. Clock zero has positive
+mass, and conditioning on it keeps the prior, so the row TV distance is at least \(q_N\). A deterministic
+island law gives this successor probability zero, and its unregularized KL divergence is infinite.
+
+\emph{Part (ii): nested joint laws.} Fix the number of closed universes at a positive integer
+\(Z=d\). The topology sum then gives a Wishart law for the full Gram matrix of the brane states, which
+a Gaussian representation realizes. The retained sector \(\alpha_{\rm MM}\) consists of \(d\) and that
+Gram matrix. The preparation blocks are disjoint sets of brane states, each normalized by its own
+norm. A hidden uniform label selects one block, and both readings are computed from that block and the
+same \(\alpha_{\rm MM}\). Cutting off the genus at \(G\) on each connected component multiplies the
+surface weight by a factor depending on \(G\). After conditioning on \(Z=d\) that factor cancels exactly,
+so the entire conditional Gram law, and every normalized readout, is the same for every \(G\). The
+replica continuation is controlled on the finite spectrum.
+
+\emph{Part (iii): the wedge comparisons.} The matched wedge comparison has two sides. The finite side
+uses four native histories on a three-wire classical source, read at the cuts \(A\) and \(AB\). Its
+current rows each have mass \(1/2\), and each future row is a fair choice of \(0\) and \(1\). The
+gravitational side is a neighbourhood of radius \(1/1024\) in the Marolf--Maxfield Gram data at \(Z=2\),
+of positive conditional probability. At its centre, the reduced states of the finite source match the four raw Marolf--Maxfield blocks
+exactly, with the same label and clocks. Throughout the neighbourhood the normalized von Neumann bins of
+the two cuts stay on the same four paths. So every fixed \(\alpha_{\rm MM}\) in the neighbourhood has the
+same binned joint law and rows as the centre. The island law puts all its mass on \(1\), so each row is at TV distance
+\(1/2\).
+
+On the exposed tensor circuit, every preparation is flat: a density of rank \(2^s\) has
+\(\operatorname{tr}\rho^p=x_s^{p-1}\) with \(x_s=2^{-s}\). The replica observables are unnormalized mixed moments, tagged by the clock. For a clock \(c\) they are
+\(\mathbb E[\mathbf 1_{\{c\}}\,x_{s(c)}^{p-1}x_{s(c^+)}^{q-1}]\), with \(c^+=\min(c+1,4)\) because the
+terminal clock is absorbing, taken on copies of the same preparation,
+for orders \(p,q\) from one to five; \(p=q=1\) gives the mass of the clock itself. Interpolation at the
+five points \(x_0,\ldots,x_4\) inverts these \(125\) moments, over the five clocks, and returns the full
+joint law of clock and successive readings, under any prior. That supplies the exposure premise. The circuit's exact island
+rows supply the rest.
+
+\emph{Part (iv): the four replica requirements.} Each is met by a separate construction, at that
+construction's grade. The continuum requirement is met by the JT/EOW source of part (v). The emission
+clock is met by the clock of the JT model with its finite junction, and by the driven clocks of \ref{app:d-8}. The
+row requirement is met by an exact discrepancy: on the canonical JT/EOW packet source a middle row
+has positive mass where the finite island law puts none. Source selection with independence is met by
+the canonical JT source with a full unitary exposure, a native realizer and the negative witness of the
+scrambling-independence test.
+
+\emph{Part (v): the JT/EOW source.} Throughout this part we write \(\kappa\) for the regulator
+\(\kappa_{\rm reg}\) of Proposition~\ref{prop:replica}(v). The receiving dimensions and the eight compact packets are fixed
+before \(\kappa\) is taken large. The normalized observable is a quotient \(N/D\) of a
+numerator and the event probability. Both are expanded about the fixed unit source \(r=1\), with derivatives taken on a fixed Gaussian
+density. The actual source's mean shift away from \(r=1\) is kept, and it contributes to the first Euler
+term together with the covariance. A third-order Taylor expansion with an eighth-moment tail gives
+\begin{equation}\label{eq:e7-euler}
+\bigl|\mathbb E\psi-\psi(1)-\kappa^{-2}L\psi(1)\bigr|\ \le\ B\kappa^{-4}
+\qquad (\psi=N,D).
+\end{equation}
+The first Euler term
+supplies \(L\), through the mean and covariance; the raw covariance is the JT covariance up to
+\(O(\kappa^{-2})\), and the signed third cumulant is \(O(\kappa^{-1})\). A target-ball bound gives
+\(\mathbb ED\ge d_0/2\), with \(d_0>0\) independent of \(\kappa\). Subtracting the quotient exactly via Eq.~\eqref{eq:e7-euler} then
+gives the \(\kappa^{-2}\) correction with its own denominator and the uniform \(O(\kappa^{-4})\) remainder.
+
+\emph{Part (vi): the interacting thermofield double.} At fixed regulator, the integer replica moments
+are contractions in the declared disk calculation, summed over disk and cycle contributions. They are
+the moments of a positive spectral measure. Nuclear-norm control of that measure gives the
+continuation in the replica index and the ordinary entropy.
+
+\emph{Remark~\ref{rem:dirac-jt} (two Dirac/JT comparisons).} The independent Dirac/JT calculation computes the coefficient of
+\(\lambda_{\rm int}^2\) of the observable normalized by its own denominator. It does so over the whole
+regulated moduli domain, for a reflecting Dirac completion with the declared handle spin. The centred co-moving source is compared with it through the mean coefficient of
+\(\kappa^{-2}\lambda_{\rm int}^2\), at identical two-factor data, for each fixed temperature \(\beta>0\),
+collar \(a>0\) and finite positive relative regulator scale. The two coefficients cannot agree on any open set of times.
+
+The proof works with two arcs of lengths \(s\) and \(B-s\), where \(B=\beta+4a>\beta\). Let
+\(\Delta J(s)\) be the difference, on these arcs, between the normalized receiving functionals of the
+two calculations. Each calculation multiplies its functional by the same factor \(F(s)\), which is positive for
+\(0<s<B\) and unchanged when the two arcs are exchanged. Put \(H(s)=F(s)\,\Delta J(s)\); it is
+holomorphic in \(s\) on the strip \(0<\operatorname{Re}s<B\).
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{From the coefficients to \(H\).} Up to a nonzero constant, the coefficients at the times
+\(t_1,t_2\) differ by \(L(t_1)+L(t_2)\). Here \(L\) is a double integral of \(H\), and
+\(L''(t)=H(s)+H(B-s)\) at \(s=B/2+it\).
+\item \emph{What agreement would imply.} Suppose the coefficients agreed for all \((t_1,t_2)\) in a
+product of two open intervals. Then \(L\) would be constant on an open interval, and \(H(s)+H(B-s)\)
+would vanish at the corresponding points \(s=B/2+it\). By analytic continuation it would vanish for all real
+\(s\) between \(0\) and \(B\). Dividing by \(F\) gives \(\Delta J(s)+\Delta J(B-s)=0\) there.
+\item \emph{What happens at short arcs.} In \(\Delta J\) the variance terms cancel identically, and so do
+the leading short-arc terms of the marked covariances. As \(s\to0\), both \(s\,\Delta J(s)\) and
+\(s\,\Delta J(B-s)\) tend to the same positive multiple of \(f(B)-f(\beta)\), where \(f\) is a positive
+integral strictly increasing in its argument. This limit is positive, because \(B>\beta\).
+\end{enumerate}
+The second step makes the sum of these two quantities zero, and the third gives it a positive limit.
+This contradiction proves the claim, which concerns the coefficients, not the complete observables at finite
+coupling.
+
+\emph{Proposition~\ref{prop:gram} (the full-Gram exposure).} The square frames \(G_1\) and \(G_2\) are independent Gaussian matrices,
+invertible almost surely. Write them in polar form, \(G_1=V_1A_{\rm G}^{1/2}\) and
+\(G_2=V_2B_{\rm G}^{1/2}\), with \(V_1\) and \(V_2\) unitary. Then
+\(K_{\rm G}=A_{\rm G}^{1/2}V_1^\dagger V_2B_{\rm G}^{1/2}\), so \(U=V_1^\dagger V_2\), which is unitary and
+does not change under a common gauge on the left. The polar parts of independent Gaussian matrices are
+independent and Haar distributed, so \(U\) is Haar, and all its balanced moments are exactly Haar.
+
+For the native circuits, the native gates generate a dense subgroup. The projective unitary group is compact, so for \(n\ge4\) finitely many balls of radius
+\(\eta_{\rm net}\), centred at native words up to phase, cover it. List them in a fixed order. The
+selector removes the phase of \(U\) and picks the first ball that contains it; each ball is a Borel set,
+so this first-index rule is measurable. It returns a net word \(W\) with
+\(\|W-e^{i\phi}U\|\le\eta_{\rm net}\), and a native circuit executes it. Conjugation by \(W^{\otimes\nu}\) and by \(U^{\otimes\nu}\) then differ in diamond
+norm by at most
+\begin{equation}\label{eq:e7-gram}
+2\bigl\|W^{\otimes\nu}-(e^{i\phi}U)^{\otimes\nu}\bigr\|\ \le\ 2\nu\eta_{\rm net},
+\end{equation}
+by a telescoping sum; the phase cancels in conjugation. Averaging preserves the bound, and no diamond distance between
+channels exceeds two.
+
+\subsection{Logical information in emission}\label{app:d-8}
+
+This subsection outlines the proofs of Proposition~\ref{prop:emission}.
+
+\emph{Part (i).} On the driven native source, every hole mode and every fresh radiation mode carries
+the same free energy per quantum. Calibrated native pulses implement the schedule's full unitary.
+Bounded exchange pulses then swap each emitted hole mode into a fresh radiation mode exactly, with any
+reference untouched. At the scheduled physical times this returns the original source state. The
+energy gained by the radiation equals the energy the hole loses. The drive's work during preparation and
+the controller's cycling are charged explicitly. On the microcanonical shell/Fock source, the body has
+energy shells \(0\le M_0<\cdots<M_n\), with the logical bits degenerate in each shell. At each step both
+logical values become a new one-photon polarization at the shell gap, so the free energy is conserved
+exactly, with any reference. The body's mass falls by the emitted energy, and the construction returns
+the original split between hole and radiation step by step.
+
+\emph{Part (ii).} The controlled Marolf--Maxfield construction maps the logical source onto photon
+leads. The autonomous deformation replaces the control by couplings fixed before launch. Two facts make
+it work. First, a Cauchy--Schwarz bound on the interaction shows that, for small enough couplings, the
+Hamiltonian is nonnegative on the whole Fock space, not just on the states reached. Second, at each
+stage of the body's progress only one edge can create a photon, on the next vacant lead, and only the previous edge
+can remove one. The reached states therefore form one chain, and its scalar dynamics do not involve the
+polarization, the input or the references. The couplings are chosen in a hierarchy so that three error sums are each at most a third of the
+target. The bound then holds at each designated mark, and from the terminal mark on it holds at every
+later time.
+
+\emph{Part (iii): intermediate-mark purity stability.} Trace out the whole body. The body's progress stages are orthogonal, so the terms
+that cross two stages vanish. The radiation blocks that remain for different stages are orthogonal too,
+because they have different numbers of outgoing photons. Within stage \(j\) the multifrequency photon
+state is pure and independent of the input, and the polarization density is exactly the original
+cut. The radiation purity therefore decomposes across stage probabilities \(p_j\) as
+\begin{equation}\label{eq:e8-purity}
+\mathrm{purity}\ =\ \sum_j p_j^2\,\mathrm{purity}_j,
+\qquad
+1-p_j\ \le\ \epsilon_{\rm acc}^2.
+\end{equation}
+Because the target state at mark \(j\) lies in stage \(j\), Eq.~\eqref{eq:e8-purity} implies that the
+purity falls by at most \(1-p_j^2\le2\epsilon_{\rm acc}^2\) and rises by at most \((1-p_j)^2\).
+Choosing \(\epsilon_{\rm acc}\) so that this shift lies below the certified bin margin keeps every rounded reading in its bin across all words allowed by the finite prior. The joint binned laws and their rows therefore match those of the original source exactly.
+
+\emph{Terminal channel and drive-work accounting.} At the terminal mark the occupation pattern succeeds with probability at least
+\(1-\epsilon_{\rm acc}^2\), independently of the input, and on success the polarization channel is
+exactly the original one. A receiver who knows the programme inverts it and flags failures, yielding a
+channel within half-diamond distance \(\epsilon_{\rm acc}^2\) of the ideal one. Once launched, one
+static Hamiltonian generates the emission, so the drive does no work during it; preparing the source,
+setting its programme and reading out remain charged.
+
+\emph{Part (iv).} The proof is direct, at fixed finite code size and fixed rescaled time, with the field
+initially in its vacuum. An uncoupled spectator half-line of negative energies extends the photon energies
+to the whole line. The spectator vacuum is invariant, so the physical dynamics are unchanged.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Vacuum amplitudes.} Commuting the field annihilator through the exact evolution gives, for each
+amplitude that ends in the field vacuum, an integral equation with memory, which contains every interaction
+term. The memory kernel is the correlation function of the coupling, which is absolutely integrable, so in
+rescaled time the memory shrinks to a point. Dominated convergence then shows that in the limit the
+amplitude is its initial value times an exponential in the rescaled time. The exponent contains the full
+complex rate of the final atomic level, including the energy shift. A survival amplitude, in which the atom
+ends in the level where it started, has initial value one, so its limit is the exponential itself. For the
+excited level the complex rate has positive real part, so the survival amplitude decays. For the ground
+level the real part is zero, so the survival amplitude keeps modulus one and only its phase changes.
+\item \emph{One-photon amplitudes.} Let \(T\) be the rescaled time, and let \(S_{\rm e}(s)\) and \(S_{\rm
+g}(s)\) be the limiting vacuum amplitudes of the excited and ground levels. The same commutator writes each
+one-photon amplitude as an integral over the emission time \(s\in(0,T)\). The integrand is a
+vacuum-to-vacuum amplitude with the atomic coupling operator inserted at \(s\). The coupling operator both
+raises and lowers the level, and its lowering phase is removed at \(s\). The vacuum-to-vacuum amplitude with
+this insertion tends to \(S_{\rm g}(T-s)S_{\rm e}(s)\): the excited level survives until \(s\), and the
+ground level evolves afterwards.
+\item \emph{The photon packet.} Cut off the profile \(S_{\rm g}(T-s)S_{\rm e}(s)\) to \(s\in(0,T)\), and
+take its inverse Fourier transform in the rescaled detuning from resonance. The limiting packet is this
+transform multiplied by \(-i\sqrt{2\pi}\) times the coupling at resonance, phase included. The overlap of
+the exact state with every square-integrable test packet converges to the overlap of the limiting packet
+with the same test packet. This convergence is proved first for Schwartz packets. It extends by density,
+since the exact state has norm one and the map that places packets in the photon space does not increase
+norms.
+\item \emph{Nothing is left over.} The limiting vacuum and one-photon probabilities add to one. Take the
+limiting state itself as the test state. Since the complex amplitudes converge, phases included, the overlap
+of the limiting state with the exact state tends to one. Both states have norm at most one, so the norm of
+their difference tends to zero, over every photon number and every frequency.
+\end{itemize}
+
+Physical frequencies cover only part of the rescaled line, so the limiting packets are placed in the
+physical photon space by a partial isometry. The initial projections of this partial isometry converge
+strongly to the identity. On a finite code the convergence of the states holds in operator norm. A channel
+inequality then gives the whole outgoing state, with arbitrary retained references.
+
+\emph{Part (v).} On the free Fock space, a fixed-energy level set in any sector with at least one particle
+has measure zero. So the energy has no eigenvalue there, and a null-set argument shows its spectrum there is
+absolutely continuous. With a sharp body spectrum, the eigenspaces of the free energy are therefore the body
+levels tensored with the field vacuum. A unitary that strongly commutes with every spectral projection of
+that energy maps each eigenspace into itself, though it may rotate vectors within a degenerate one. A
+general body state is a norm-convergent sum of its components in the body levels, and the unitary is linear
+and bounded. So the radiation stays in its vacuum for every body state.
+
+On the finite-width carrier, the body's energy is instead multiplication by continuous frequency
+coordinates. The construction reassigns one body frequency coordinate to the frequency of an outgoing
+photon. This reassignment preserves the total multiplication energy, which gives the spectral intertwining,
+and it preserves the references.

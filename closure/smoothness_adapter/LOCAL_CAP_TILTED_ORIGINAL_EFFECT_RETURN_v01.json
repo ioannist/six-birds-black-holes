@@ -1,0 +1,39 @@
+{
+  "schema": "six-birds-bh-physical-child-return-v1",
+  "id": "LOCAL_ANGULAR_CAP_POSITIVE_TILT_SAME_ORIGINAL_FINITE_EFFECT",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_COFINAL_LOCAL_TEST_MODE_AND_COMPLETED_EFFECT_GRADE",
+  "accepted_utc": "2026-11-15T00:06:09.263286+00:00",
+  "parent_obligation": "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION",
+  "parent_full_obligation_complete": false,
+  "statement": "SAME actual finite-cone state family has compact-angular positive-spacelike-tilt canonical pairs with unchanged original corrected Mellin profiles, exact CCR and SAME completed n<2/Bell YES>2957/4050.",
+  "quantifiers": "Fixed original profiles, correction, smooth pulse and cone; choose one finite cap below any prescribed positive causal radius, then one positive tilt, then sufficiently weak eta. No checked numeric canonical member.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/local_angular_return/LocalCapTiltedSheetOriginalBellReturn_v01.md",
+    "sha256": "0ded186a1c7fd4f5880494689fe0306fd1d6171376ea155b336e1b80b0925d81"
+  },
+  "self_review": {
+    "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/local_angular_return/SELF_REVIEW.md",
+    "sha256": "98b6e9da9297378aab55a60b444610370862a8d06f5035e090c629904942dac1"
+  },
+  "exact_controls": {
+    "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/local_angular_return/EXACT_ALGEBRA_MARGIN_CHECKS.json",
+    "sha256": "86a16fb48d9f91ac0d9c2873f1da24ba218c033faabf16b56196c4d990bf58c0"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_LOCAL_CAP_MODE_REVIEW_20261114_v01.md",
+    "sha256": "826a13fb4235f8f36acde27cf39b085c895bc611f557837247cf1b5833bbc62d"
+  },
+  "accepted_parent": {
+    "path": "closure/smoothness_adapter/ACTUAL_STATIC_GROUND_FINITE_CONE_STATE_RETURN_v01.json",
+    "sha256": "f17de699495888a3029068170111e59dbdc2749f79b2cdebe27ad112c16e43d5"
+  },
+  "independent_laws": "Smooth-limit characteristic Hadamard law; radial-null Jacobi/principal and integrable angular-log bound; strong bounded-flux tilt; accepted actual-ground quantum norm and fixed-data eta continuity; original number/effect return.",
+  "clarity_patch": "Review optional flux and normal-tube edits integrated. One-sided transverse derivative jumps explicitly permitted; accepted mathematics carries without repeat review.",
+  "scope": "Unencoded centered-probe cofinal finite TEST-MODE/effect. No actual finite memory, nonlinear/flag device, physical source/control/native resource, unknown DF/history, stress/Einstein or global return. No Hadamard claim for actual finite-C5.5 metric.",
+  "mechanization": "Analytic proof and focused acceptance;11 algebra controls, no Lean/PDE numeric claim.",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_physical_children": 1,
+  "accepted_reviews_repeated": 0,
+  "new_Fable_calls": 0
+}

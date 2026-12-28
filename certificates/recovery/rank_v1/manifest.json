@@ -1,0 +1,15 @@
+{
+  "artifacts": {
+    "certificates/recovery/rank_v1/models.json": "67ebdf107e3645844196e425744bb63d18a638e8e5782f180f66a9ce9c361282"
+  },
+  "sources": {
+    "certificates/ensemble_v1/manifest.json": "e5321f3401882b338f0fa48a7005d6d6c30c67fb6e7cfe63333cad06644ea00f",
+    "certificates/ensemble_v1/models.json": "e5aba2fcb5452ac66fddf71e5e615b0601f763fbb169f705dace94bf364b47a5",
+    "certificates/recovery/optimized_v1/manifest.json": "aae509ae5cfb41f19828c48ade5dec6066cb9100fe6458c2de8c7cb49847586b",
+    "certificates/recovery/optimized_v1/models.json": "ab39c5cc1d734284fc905d13a8d0b64f352f37becd86739bdddac97738c65bef",
+    "scripts/run_rank_laws.py": "ff6ddc27ab12d577d1d96fc5565b33a28bce1b53e50dc9d7e64e71dc74c84dfb",
+    "src/six_birds_bh/budget_profiles.py": "f7a6481a1be94207eff1a150a1bd06705ecbbb3542b4e8a1e383058a8d518133",
+    "src/six_birds_bh/rank_laws.py": "78da0a62e91e6556cec9e0de991183f7cda1493558bcab7f13fcacc83c7837ad",
+    "src/six_birds_bh/stabilizer.py": "80bb65b73df3e09e8fc051bbf5f5dcaed5fd87fc549bddc8d971991fe8cbb8bd"
+  }
+}

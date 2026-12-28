@@ -1,0 +1,84 @@
+{
+  "schema": "bh-actual4d-field-memory-recovery-return-v1",
+  "id": "NORMAL_FLUX_ACTUAL_4D_POSTCAPTURE_FIELD_MEMORY_RECOVERY_SEPARATION",
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_4D_FINITE_CUT_FIELD_VERSUS_HELD_MEMORY_RECOVERY_COMPONENT",
+  "accepted_utc": "2026-11-18T07:49:34.738959+00:00",
+  "full_goal_complete": false,
+  "statement": "A fixed member of the accepted normal-flux complete finite ORIGINAL4D source family, on an actual complete postcapture/pre-first-DF-handoff Cauchy cut and original Bell(D,Ref) input, has squared Bell recovery fidelity >=1-e from its actual completed local held D memory. Every normal qubit-output decoder of the simultaneous physical field, even with any enlargement commuting with the full D material and untouched Ref, has fidelity<=1/2+e. The memory-minus-optimal-field gap is>=1/2-2e, with e=1/64000 available.",
+  "accepted_parent": {
+    "path": "closure/smoothness_adapter/NORMAL_FLUX_COMPLETE_FINITE_PROGRAMME_COUPLED_RETURN_v01.json",
+    "sha256": "f261bb4fb299ba21b6ab78bd26d4e1716e357707dd5e93b0f4a0eb574c5eb6b5"
+  },
+  "domain": "Engineered common classical-geometry/material finite internal-quantum-current and unconditioned semiclassical-mean4D model. Complete finite programme/collar only. Same action/state/body/source, no additional source mechanism or assumed global quantum continuation.",
+  "quantifiers": {
+    "source_inputs": "The parent still supports every original DF/Ref/ORIGINAL_E_F density and Context. The concrete recovery witness selects the ORIGINAL Bell diary, fixed formation (or separately retained original formation purification) and admitted empty observer Context.",
+    "decoder_class": "ALL normal finite-qubit-output CPTP/Heisenberg-UCP readouts on the simultaneous field algebra; no finite gate, depth or affordability restriction. Excludes held D material and original Ref.",
+    "member_order": "Allocate prescribed e to the actual DF block, completed output-cell/storage/handoff comparison with ACTUAL stopped AB output before finite hardware and final M. No claim that a previously fixed coarse-error member has this refined e.",
+    "physical_cut": "Choose complete static post-pulse t=t_* in the existing strict idle guard after all DF field captures/output maps and before first DF native release. Same untrapped exterior and actual native D owner; all fields retain actual both-leg and angular/waste correlations."
+  },
+  "applicability": {
+    "memory": "The existing completed normal CPTP material-cell readout, including vacancy/occupation/failure complement. No unital M2 embedding into an odd-dimensional cell or postselection is assumed.",
+    "commutation": "Actual equal-Cauchy field algebra commutes with the separate full material D subsystem and untouched Ref at the admitted classical-geometry grade. Type-I material factor permits joint CP output with arbitrary normal radiation decoder.",
+    "finite_return": "Joint material readout, field decoder and identity on Ref yield a positive normalized three-qubit density, even for typeIII radiation. Its memory/Ref marginal is unchanged by the decoder.",
+    "law": "SixBirdsBH.Access.all_density_monogamy, its actual positive matrix gap and marginal_monogamy; T6 proof reused, no new general monogamy proof or build.",
+    "no_AB_error_double_count": "DF channel comparison is identity_DF tensor ACTUAL stopped AB/flags. Intrinsic AB-to-TMS error1/20 belongs to a different consumer and does not enter e.",
+    "return": "F_mem+F_field<=3/2 and F_mem>=1-e give the asserted all-decoder bound/gap. No radiation density or entropy trace is required."
+  },
+  "bounds": {
+    "e": "1/64000",
+    "actual_held_memory_fidelity": ">=63999/64000",
+    "every_normal_field_decoder_fidelity": "<=32001/64000",
+    "memory_minus_optimal_field": ">=15999/32000",
+    "native_prefix_fidelity": "<=1/4+e; separate upper bound only, no claimed strict field-versus-native inequality"
+  },
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/normal_flux_4d_field_memory_return_20261118/DERIVATION.md",
+      "sha256": "576cbde055408105dda4d45c2094e60dcf32257569bbbc58a121856bcdfb9773"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/normal_flux_4d_field_memory_return_20261118/SELF_PASS.md",
+      "sha256": "40cb5ba295c0a1d1ddc65f6502b4cdef51fde89e4a127ef68784b4586a4ca541"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/normal_flux_4d_field_memory_return_20261118/SOURCE_PINS.json",
+      "sha256": "2f7208a4d2ee4dee829d3b7cca125fabb0a96de579967d4580ad4b5c40e141f2"
+    }
+  ],
+  "independent_review": {
+    "path": "review/P9_NORMAL_FLUX_4D_FIELD_MEMORY_REVIEW_20261118_v01.md",
+    "sha256": "b6a3c97c6016b86998b16c2d14f2dd9437c31dd1c791259c0014772ecc991f03"
+  },
+  "review_pins": {
+    "path": "review/P9_NORMAL_FLUX_4D_FIELD_MEMORY_REVIEW_20261118_v01_SOURCE_PINS.json",
+    "sha256": "a994498fd2d799991ff39fef4922f1110e724262bbedf363753bd249ae6b39ca"
+  },
+  "reviewer": {
+    "owner": "/root/normal_flux_finite_programme_acceptance_20261118",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "context": "Reuse completed independent parent reviewer for NEW changed applicability only; parent/JT reviews carried, not repeated."
+  },
+  "root_acceptance": "Complete509word report read; all9actual read+1report hashes match. Root checked exact rational bounds and frozen parent pins before review. No substantive repair during review, parent review repetition, suite/build/paid lookup/Fable.",
+  "counts": {
+    "new_accepted_mathematical_inputs": 1,
+    "new_actual_whole_field_readout_children": 1,
+    "new_partial4D_children": 1,
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_full_model_families": 0,
+    "new_core_children": 0,
+    "new_Lean_exports": 0,
+    "new_independent_acceptances": 1,
+    "interpretation": "ONE result tracked under physical4D and radiation-readout categories, not two results. Partial4D8->9, whole-field readout children5->6; original85/core12/full families2/full physical duties3 unchanged."
+  },
+  "not_established": [
+    "Whole physical radiation raw entropy/Page/island equality or any entropy trace",
+    "All-future coupled source/evaporation/endpoint",
+    "Physical/historical or quantum-gravity recognition and C4",
+    "Strict actual field-versus-native lower-bound witness",
+    "Early native observer permission to read held source D or a cheap decoder",
+    "New general monogamy law, Lean mechanization or claimed literature novelty"
+  ],
+  "next_return": "Carry this ONE physical4D algebra/readout acceptance. No sharper-monogamy/current/tomography/extra-cut/receiver helper sequel. Remaining actual global source/endpoint, whole-field entropy/readout identification and physical recognition duties retain their original scope."
+}

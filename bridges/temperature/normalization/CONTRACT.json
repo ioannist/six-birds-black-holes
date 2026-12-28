@@ -1,0 +1,165 @@
+{
+  "schema": "bh-temperature-normalization-contract-v1",
+  "milestone": "P7.TEMP_NORM",
+  "status": "frozen_protocol",
+  "original_criterion": "Coefficient conditional on M(A), units, reference entropy and C4 match; no independent absolute-area claim.",
+  "accepted_parent": "review/execution/P7_TEMP_SIGN_ACCEPTANCE_v01.json",
+  "source": "Unchanged actual P7.SHELLS neutral C=0 full joint-fiber catalog, entropy in nats, independent A=16*pi*M^2, free positive area spacing a. P7.TEMP_SIGN supplies the actual finite quotient and its continuum return.",
+  "targets": [
+    "Derive slope lambda=log(2)/a from actual counts and neighboring source differences; prove finite beta equals the source continuum beta at the arithmetic mass midpoint.",
+    "For arbitrary entropy functions on connected M>0, prove beta=32*pi*lambda*M iff S=lambda*A+C; one positive reference fixes C. No endpoint value at M=0 is inferred.",
+    "Expose positive area/mass/entropy unit scales, require alpha=G^2*mu^2, derive external coefficient matching from actual two-shell readout recognition and an external affine law, and return reference offset and beta.",
+    "Earn the derivative of the actual arbitrary external entropy curve from its GLOBAL positive-mass area relation and area law; finite sample recognition alone does not earn a derivative. Return to actual physical source masses."
+  ],
+  "frozen_exact_model_protocol": {
+    "arithmetic": "Exact Fraction arithmetic, symbolic monomial identities in log(2) and pi, rigorous rational log bounds, positive square-root enclosures. Unequal symbolic forms alone never prove numerical inequality.",
+    "entropy": "Enumerate the actual Fin(D) times n-bit interior catalog, verify its normalized uniform diagonal density, and derive natural-log entropy from its eigenvalues. D=1 is the unchanged source; D=3 explicitly changes the source.",
+    "n": [
+      1,
+      2,
+      3
+    ],
+    "families": [
+      {
+        "name": "original_a4pi",
+        "a": [
+          "4",
+          0,
+          1
+        ],
+        "D": 1,
+        "role": "unchanged_source",
+        "unit_hawking_match": false
+      },
+      {
+        "name": "original_a9pi",
+        "a": [
+          "9",
+          0,
+          1
+        ],
+        "D": 1,
+        "role": "accepted_changed_area_control",
+        "unit_hawking_match": false
+      },
+      {
+        "name": "changed_degeneracy_a4pi",
+        "a": [
+          "4",
+          0,
+          1
+        ],
+        "D": 3,
+        "role": "changed_source_control",
+        "unit_hawking_match": false
+      },
+      {
+        "name": "conditional_a4log2",
+        "a": [
+          "4",
+          1,
+          0
+        ],
+        "D": 1,
+        "role": "conditional_match_fixture_not_physical_calibration",
+        "unit_hawking_match": true
+      },
+      {
+        "name": "conditional_a4log2_D3",
+        "a": [
+          "4",
+          1,
+          0
+        ],
+        "D": 3,
+        "role": "changed_source_conditional_match_fixture",
+        "unit_hawking_match": true
+      },
+      {
+        "name": "wrong_slope_a8log2",
+        "a": [
+          "8",
+          1,
+          0
+        ],
+        "D": 1,
+        "role": "wrong_coefficient_control",
+        "unit_hawking_match": false
+      }
+    ],
+    "unit_fixtures": [
+      {
+        "name": "unit_scales",
+        "c": "4",
+        "alpha": "1",
+        "mu": "1",
+        "sigma": "1",
+        "G": "1",
+        "hbar": "1",
+        "offset": "5/7"
+      },
+      {
+        "name": "mass_unit_two",
+        "c": "1",
+        "alpha": "4",
+        "mu": "2",
+        "sigma": "1",
+        "G": "1",
+        "hbar": "1",
+        "offset": "-3/5"
+      },
+      {
+        "name": "nontrivial_G_hbar",
+        "c": "6",
+        "alpha": "4",
+        "mu": "1",
+        "sigma": "1",
+        "G": "2",
+        "hbar": "3",
+        "offset": "2/9"
+      }
+    ],
+    "unit_fixture_scope": "a=c*log(2). These are explicit conditional hypothesis/nonvacuity fixtures, not C4 delivery or fitted physical measurements. Entropy is in nats on both sides (sigma=1); the bit-display conversion is a separate control.",
+    "log_enclosure": "N=14 terms of log(x)=2*sum(z^(2j+1)/(2j+1)), z=(x-1)/(x+1), x=2,3. Bound the positive integral/geometric remainder by 2*z^(2N+1)/((2N+1)*(1-z^2)).",
+    "pi_enclosure": "3<pi<4, established Mathlib Analysis/Real/Pi/Bounds.lean Real.pi_gt_three and Real.pi_lt_four. Coarse bounds suffice.",
+    "sqrt_enclosure": "Quantize the lower and upper input-bound square roots on a 2^-80 grid. Verify square and adjacent-grid inequalities independently. This does not claim a 2^-80 width for intervals whose input includes coarse pi bounds.",
+    "controls": [
+      "Original 4*pi and 9*pi source spacings do not have the quarter coefficient at unit scales.",
+      "D=3 changes the entropy reference by log(3), leaving the temperature increment unchanged.",
+      "One reference can mask a wrong coefficient at one shell but fails at the next.",
+      "A quarter coefficient without the area/mass unit relation gives the wrong physical beta.",
+      "Both conversions in beta_phys=(sigma/mu)*beta_code(Mphys/mu) are necessary.",
+      "Bit display requires multiplication by log(2) to recover nats.",
+      "Zero mass cannot identify the beta coefficient; D=0 is not a normalized catalog.",
+      "The finite lower-end beta retains its positive correction even at matched normalization.",
+      "A polynomial perturbation vanishing at three actual source masses changes a source-point derivative: finite recognition does not determine the external curve.",
+      "Distinct targeted certificate corruptions must be rejected."
+    ],
+    "reuse": "Hash-bind accepted parent source/model/claim/review evidence; do not rerun accepted quantum matrices, models or reviews. The new toy covers only normalization/reference/units and changed-source controls."
+  },
+  "retained_original_obligations": [
+    "P7.C4_ADAPTER: delivered absolute coefficient theorem, actual area/entropy/units recognition and availability audit.",
+    "P7.FIRST_LAW: conjugate charge work potentials and consistent finite/continuum convention.",
+    "P9.TRANSLATION/P9.RESIDUE: physical global entropy/geometry curve recognition and stationary-to-evaporating return; connected fixed-charge constants need not agree across charge branches."
+  ],
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false,
+  "parent_evidence": [
+    {
+      "path": "review/execution/P7_TEMP_SIGN_ACCEPTANCE_v01.json",
+      "sha256": "fd78402ba986fd56aee82239cdffe73a722bcfc6b4a26b3b384550df89f170dd"
+    },
+    {
+      "path": "review/execution/P7_SHELLS_ACCEPTANCE_v01.json",
+      "sha256": "94b336601be97628dc4ac53582c58d1a4c29443c7816d2a1fbbb54d319c0db0d"
+    },
+    {
+      "path": "certificates/independent_shells_v1.json",
+      "sha256": "058f174a4723b3c9eea374d928a446f05e3c9d873f9129f01a055b0fafbc90d0"
+    },
+    {
+      "path": "certificates/shell_joint_fibers_v2.json",
+      "sha256": "12259d0d94fb387b169299f17d370d137aa88f7e5dea89a4b6043b7dc575bc57"
+    }
+  ]
+}

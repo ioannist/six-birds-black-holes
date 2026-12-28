@@ -1,0 +1,89 @@
+\section{Related work}\label{sec:s12}
+
+Each section places its own comparisons with earlier work next to the results they concern. This
+section states how comparisons were selected (Appendix~\ref{app:n}), records the programme lineage of
+the diagnostic question, and surveys multi-puzzle accounts, finite-model lineages, and formal
+verification in physics.
+
+\subsection{How comparisons were chosen}\label{sec:s12-rules}
+
+An earlier work is used as a comparison only if a passage in its text, saved during the search,
+supports the stated relation, and each comparison is stated no more broadly than its passage allows.
+Where we could not retrieve an original text, we attribute it through a restatement that we did
+retrieve, and Appendix~\ref{app:n} names those cases. The sentence ``we found no matching result in
+our logged literature search'' reports a miss for the exact object stated, within the searches and
+limits of Appendix~\ref{app:n}; it is not a claim of priority. Appendix~\ref{app:n} also lists,
+section by section, the results for which the logged search found no match, together with the three
+logged passes of the search.
+
+% lint: program begin
+\subsection{Origin in the Six Birds programme}\label{sec:s12-sixbirds}
+
+This work grew out of the Six Birds programme, which offered a way to diagnose why a reduced
+description fails: it may discard a distinction that prediction needs, or its proposed evolution law
+may simply be wrong~\cite{tsiokos2026glass,tsiokos2026foundations}. Our original black-hole research
+proposal (Section~\ref{sec:s11}) added a second test, building on Ref.~\cite{tsiokos2026three}: find
+the premise carrying the weight of a closure theorem and test whether a named source supports it
+independently (proposal \S\S0.1--0.2,~3.3). Here the closure theorem is Theorem~\ref{thm:closure}, and
+the five-qubit circuit establishes its premises on both conditioned families.
+
+Three earlier papers supplied the tools. \emph{Glass Is an Unclosed Layer} gave the diagnostic
+template testing whether a macroscopic observable suffices for prediction
+(DOI 10.5281/zenodo.23118261, its Section~4)~\cite{tsiokos2026glass}. \emph{Six Birds Foundations III}
+gave the two-term finite prediction calculus (DOI 10.5281/zenodo.23096391, its
+Theorem~8)~\cite{tsiokos2026foundations}, separating the intrinsic prediction deficit from the
+candidate-law error (Section~\ref{sec:s05}). \emph{Three Conditional Clay-Problem Closures} treated the load-bearing premise as accepted for
+closures on trace states (DOI 10.5281/zenodo.23086999, its Closure-Content Thesis in
+Section~4)~\cite{tsiokos2026three}. The black-hole proposal instead requires explicit model support
+and direct proof of the conditional implication (proposal \S\S0.1, 3.1--3.3).
+% lint: program end
+
+\subsection{Accounts that join several puzzles}\label{sec:s12-multi}
+
+Broda's four-qubit unitary circuit has an explicit causality condition and gives what he calls a
+``crude'' approximation to Page's evolution of von Neumann entropy~\cite{broda2021causal}. Lu, Hsieh
+and Lee study firewall formation and the information carried by radiation in a qubit circuit that
+depends on scrambling~\cite{lu2026entanglement}. The multi-qubit model of Hotta, Nambu and Yamaguchi
+combines thermal properties, evaporation of soft hair, departures from Page's prediction and a
+suggested way to avoid firewalls~\cite{hotta2018softhairenhanced}. The dynamical non-isometric-code
+models of Akers et al.\ join state-counting entropy, unitary evaporation, an effective interior for
+states and observables of subexponential complexity, Page's entropy evolution and Hayden--Preskill
+recovery, with a separate analysis of complexity~\cite{akers2024black}. Akers et al.\ are a concrete precedent for treating several puzzles in one model, each at its own
+scope. Hotta et al.\ do not reach the conjunction on one fixed circuit or the conditional assembly at
+the scope of this paper.
+
+The difference here lies in what is shown to hold together. We separate the all-six framework, the
+conditional finite assembly, the fixed five-qubit circuit and the separate four-dimensional history
+(Figure~\ref{fig:senses}). On the circuit, one legal schedule is held fixed, and each readout comes
+with its preparation, cut, intervention and linked comparison (Table~\ref{tab:readouts}); the same-cut
+obstruction of Section~\ref{sec:s02} explains why preparation and cut choice matter. In our logged
+literature search we found no matching result for the six readouts on one fixed nine-gate circuit, or
+for the four senses taken together.
+
+\subsection{Lineages of finite models and formal verification}\label{sec:s12-lineages}
+
+The finite carriers draw on several lineages, each credited where its ingredient is used. Qubit
+models of evaporation~\cite{page1993information,mathur2009information,avery2013qubit} support the
+qualitative comparison for the clamped Hawking-style law (Section~\ref{sec:s05}). Qubit transport
+models~\cite{osuga2018qubit} are precedents for ingredients of Theorem~\ref{thm:closure}
+(Section~\ref{sec:s03}). Holographic codes and random tensor
+networks~\cite{pastawski2015holographic,hayden2016holographic} supply conditional min-cut precedents
+for the perfect-tensor circuits (Appendix~\ref{sec:s05-codes}), and non-isometric
+codes~\cite{akers2024black,dewolfe2023nonisometric,antonini2025nonisometry} frame the non-isometric
+interior map (Appendix~\ref{sec:s06-interior}).
+
+Replica-wormhole, island and end-of-the-world-brane
+calculations~\cite{penington2020entanglement,almheiri2019entropy,almheiri2020replica,penington2022replica,marolf2020transcending,marolf2021observations,gao2022effective}
+are precedents for the named gravitational models (Appendix~\ref{sec:s05-replica}). Analyses of
+recovery and decoding cost~\cite{hayden2007black,harlow2013quantum,yoshida2017efficient} frame
+Section~\ref{sec:s07}. Regular formation and evaporation
+geometries~\cite{hayward2006formation,frolov2014information,bardeen2014black} are geometric precedents
+for Section~\ref{sec:s04} (which adds the quantum readouts and residual four-scalar completion of
+Ref.~\cite{nashed2024general}).
+
+Lean formalizations of quantum hypothesis testing and stabilizer-code theory already
+exist~\cite{meiburg2025formalization,ehatamm2026endtoend}. Our literature search did not extend to the
+source trees of proof libraries, so it supports only a narrow statement about the particular Lean
+assembly reported here, with no priority claim for formalization in quantum information or black-hole
+physics. Section~\ref{sec:s13} explains what a Lean kernel check certifies and what it leaves to the
+proof supplement.

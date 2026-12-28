@@ -1,0 +1,122 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/REGULATED_JOINT_EMPTY_AND_PRIMARY_RETURN_v01.json": "451a6cd54430e5343e1f1eb9339deba74ebbd850bc45327dafabb50bc6082ea1",
+    "bridges/replica/gravitational_return/SAME_BOUNDARY_NON_SIMPLE_WINDING_OBSTRUCTION_RETURN_v01.json": "c2214b94c7d50c93d5cf317edfbe2b8f0f54ba91377ba0400ba2446b40fea7f2",
+    "review/P6_REPLICA_REGULATED_JOINT_EMPTY_AND_PRIMARY_REVIEW_v01.md": "bcf404945924666b3e8a3cbaabac6d4274c08d25d8e4c0f19c8d5dc8482cac8d",
+    "review/P6_REPLICA_SAME_BOUNDARY_WINDING_OBSTRUCTION_REVIEW_v01.md": "230e6587ae471a0344c95d270c1fa3e376c48871c2ebc6eaec13671789139860",
+    "review/work/P6_REPLICA/source_selection_annular_matter_field_controls_v01.py": "b4d7724569fe9eb1ab6df5e7ddb830eed3f07908e9cdac81e06f11a1afe7d7b1",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_association_v01.md": "3aee46facb987a17c4c167a24f9e6bdfa73888fd44139b13f0953457697c91df",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_same_boundary_two_primary_trumpet_comparison_v01.md": "888905cc9d390a9381363a27e4c89da5f36920faa40a69af4351e89466005689",
+    "review/work/P6_REPLICA/source_selection_two_B_source_trumpet_profile_v01.md": "6aa35f66ad28d69ae2a313fb3f98437bb5add4d2154a9ef92b670bfb9d7755fb"
+  },
+  "accepted_results": {
+    "actual_L2_insertion": "Direct matrix expansion includes BOTH B slots. Fixed-head native-L4 and uniform-L2 tails give Qrepaired-Qold=sum [2lambda sqrt(W_m)/Bcal]delta_Q,lambda(lambda*m)X_m+oL2. Quadratic drift costs O(D^-3/4) deterministically, not an assumed Gaussian odd moment.",
+    "actual_before_input_positive_source": "The SAME old exact-centered/clipped modes Xhat_m drive DeltaBwind=D^-1 sum Xhat_m [R_m(z_i,z_j)Boff_ij], R_m=lambda sqrt(W_m)/Bcal *M_(lambda*m)(u_eff(x),u_eff(y))/Gamma_lambda(x,y). It is a real symmetric offdiagonal field in one positive Hermitian-pair pushforward law, before ALL inputs. No per-readout source or fitted amplitude is used.",
+    "actual_native_analytic_adapter": "u_eff(x)^2/(4Phi)=E_lambda(x) exactly; separate evenness removes its apparent square-root branch. An explicit admitted wall/complex ellipse keeps u_eff in a smaller strip and the native reciprocal-Gamma product in its lawful domain. Populated separated Chebyshev bounds price Schur opnorm, trace-class action and indexed nuclear derivatives with explicit b-tail.",
+    "actual_source_and_channel_retention": "Priced infinite mode series gives ||DeltaBwind||<=constant D^-7/8 uniformly over scalar draws. Native leading mixed/heat/HH words survive. Pure-H observables and EVERY one-primary trace are EXACTLY unchanged relative to the parent on the same admitted wall, since the repair has zero diagonal. Parent correlated-eta law and its possible order1 square mean remain.",
+    "derived_extra_covariance": "The actual old-scalar covariance m sqrt(W_m)p_gamma,m/2 yields lim_D Cov(Bcal[Qrepaired-Qold],Hnew_gamma)=sum lambda*m W_m delta_Q,lambda(lambda*m)p_gamma,m. Original Gamma/Bcal/a_lambda/Cepsilon and SAME-draw beta cap cancel exactly as derived; none is fitted.",
+    "full_rank_derivative_and_variance_bill": "The coefficient derivative multiplies a full-rank matrix: its nuclear factor D cancels the displayed1/D and leaves the actual bounded sum Boff* sum L_m P_m. Energy derivatives use row/column Schur prices and the actual z-map column bound. Random Gaussian maxima and proper cap derivatives give all covered mixed/actual-HH O1 variance bounds through the OLD associated variables.",
+    "full_same_side_mixed_endpoint": "Adding that actual correction to the accepted simple-image source return gives the COMPLETE all-image same-side two-primary/pure-thermal covariance of the CHOSEN normalized limiting JT/Schwarzian model for all positive prescribed beta/epsilon/gamma. EMPTY and one-primary complete cutoff targets hold simultaneously in this ONE source.",
+    "populated_universal_target_kernel": "The actual non-simple same-side radial/image integral gives M_b(k,l), real symmetric and even in each energy, with the correct rho/rho heat return and no temperature dependence. K1 bounds give |M_b|<=C0 b exp(-3b/2) on the closed energy strip |Im k|,|Im l|<=1/2. No pointwise spectral positivity is assumed.",
+    "same_wall_exact_means": "The stricter raw wall remains in the earned one-cut domain. Fixed-q exponentially rare conditioning transfers original analytic moments/CLT/rigidity; MTP2 association holds directly. Exact old-scalar mode means and prices are recomputed for THIS wall, not copied from another finite-D law.",
+    "scope_of_physics": "The universal kernel and W/Q data are explicit NEW annular source choices. Their mathematical positive realization is not independent native/MS/fermion selection or full physical recognition. Four-cross/Q,Q/general mixed CLT/genus/cutoff removal are not claimed.",
+    "whole_energy_length_physical_return": "Exact heat match, rho_lambda<=e\u00b2rho, positive-gap Gaussian bounds and |M_b|<=C0b exp(-3b/2) pay both full energy contours. Uniform compact-b convergence and an explicit complete b\u00b2exp(-5b/2) mode-tail selector give the physical iterated UV equal to int_b0^infty b db Zsc(b)delta_Q(b)T_gamma(b), EXACTLY the accepted positive missing-winding gap."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T08:29:07.745648+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_WINDING_COUPLED_JOINT_SOURCE_REVIEW_v01.md": "9ad7e28dd209efd79bf19c45198053bae469dcaf8431f13003978175dcd3a6d3",
+    "review/execution/P6_WINDING_COUPLED_JOINT_SOURCE_ACCEPTANCE_INPUT_20261107_v01.json": "ab95ad661a864ff27746c996ae4df63567b169e081393f5489298bcf736463e7",
+    "review/work/P6_REPLICA/source_selection_non_simple_winding_spectral_kernel_v01.md": "61efa7e1c8c17157a45e39f4506618eca96c24b008b1eb2b75e8f9303a4c6982",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_field_controls_v01.json": "bfe3808e860f6fe958a0ff3a29205395d731e6d89a696eb165399d8f1c19faa8",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_field_controls_v01.py": "de29c5bfb676f505ee46fe35623770a175d39a8900322de97e61abf3dc7b5c61",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5"
+  },
+  "before_after": {
+    "after": "An actual coupled offdiagonal field supplies exactly that full-energy/full-length gap for all prescribed temperatures and retains the earlier target families. No full four-insertion or microscopic selection claim follows.",
+    "before": "The preceding positive source matched EMPTY/one-primary targets but had an accepted strict missing-winding mixed gap."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "4 exact finite-matrix/HH/Gaussian-mode insertion/covariance cases,4 full-rank coefficient nuclear-price cases",
+      "execution": "635c00",
+      "exit_code": 0,
+      "negative_controls": [
+        "missing lambda",
+        "missing Bcal inverse",
+        "missing sqrt(W)",
+        "using opnorm for full-rank nuclear derivative"
+      ],
+      "scope": "Synthetic finite discrete coefficient algebra and channel-preservation tests. The empirical K=D|Boff|\u00b2 in these controls is NOT asserted to be the actual finite-q Mehler kernel; native/infinite/physical returns are analytic proof duties.",
+      "status": "PASS"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Actual repair of the accepted strict current-source physical mixed mismatch; ONE positive source now returns all three specified regulated primitive correlation placements. All original physical atoms remain unfinished.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_WINDING_COUPLED_JOINT_SOURCE_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "9ad7e28dd209efd79bf19c45198053bae469dcaf8431f13003978175dcd3a6d3",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "matched_target_families": [
+    "Complete regulated EMPTY thermal cylinder",
+    "Complete regulated one-primary-per-boundary covariance",
+    "Complete regulated all-image same-side two-primary/pure-thermal covariance with actual HH subtraction"
+  ],
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Decide ACTUAL Q,Q/four-insertion covariance of this repaired source against the chosen limiting model, with original separated positive gaps/HH caps. The previously frozen unreviewed source Q,Q reduction is now necessary and must receive its first focused acceptance, not be treated as already accepted. Derive repaired geometry-only profile/covariance using the SAME scalar modes, physical sine Parseval and winding tails. Independently derive the genuine two-cross Wick variance, exact measures and strict positive/full-b finite bill (normalized loop Brownian-bridge route), before any new pair field. Reuse accepted winding/EMPTY/one-primary/mixed repair proofs. New annular data remain chosen, not microscopic selection. Full gravity/genus/Einstein/formation/evaporation/observer/island/independence and external C2/C4 remain unfinished. No paper writing.",
+  "not_proved": [
+    "all correlation families or full mixed CLT",
+    "full physical selection or source exposure/independence",
+    "full determinant cutoff removal or regulator justification",
+    "all genus/Einstein/evaporation/observer/island/external C2C4 completion",
+    "any original physical atom or new original-row/Lean credit",
+    "Actual repaired Q,Q covariance and physical four-cross contribution (next live decision)",
+    "Any finite-D joint D/lambda uniform limit",
+    "General genus/mean-bias expansion"
+  ],
+  "novelty": "No literature novelty claim; new actual source/target applicability and exact scope recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; three complete regulated primitive placements now realized by chosen-source adapter, full four-cross/genus/physical recognition still open",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-winding-coupled-joint-source-return-v1",
+  "scope": "ACTUAL before-input winding-coupled offdiagonal B repair, populated universal two-energy/analytic native kernel, derived exact extra mixed covariance and full energy/length physical return to all same-side windings, retaining EMPTY/one-primary/native-leading/HH/mixed bounds. Explicitly chosen annular source data, not physical selection.",
+  "source": {
+    "dimension": "Original physical D_N=2^(N/2)",
+    "fixed_factors": "Original q/q\u00b2/q4, a_lambda/Bcal/Cepsilon/Phi, actual beta caps and positive gaps; literal fixed b0>0; no temperature-dependent preparation.",
+    "law": "Accepted scalar mode-transport law and SAME correlated diagonal eta, with a new convergent Hermitian offdiagonal Schur field driven by the SAME clipped old modes.",
+    "new_data": "Actual universal non-simple-winding pair-energy kernel from the earned chosen-model target; source choice explicit, not physically selected."
+  },
+  "status": "accepted_component"
+}

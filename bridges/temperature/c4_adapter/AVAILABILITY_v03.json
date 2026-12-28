@@ -1,0 +1,61 @@
+{
+  "schema": "bh-c4-matching-consumer-availability-v3",
+  "observed_utc": "2026-11-18T08:57:31.582394+00:00",
+  "status": "LOCAL_NATIVE_DICTIONARY_DELIVERED_CHECKED; EXACT_BLACK_HOLE_SHELL_ENTROPY_AREA_RECOGNITION_NOT_DELIVERED",
+  "milestone": "P7.C4_ADAPTER",
+  "milestone_complete": false,
+  "original_acceptance_unchanged": "Hash-pin delivered C4 theorem and prove area/entropy/units adapter; otherwise retain external coefficient premise.",
+  "actual_delivery": {
+    "source": {
+      "path": "../six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/ActualNativePhysicalDictionaryReturn.lean",
+      "sha256": "c9a9f46c5b8052d733ad81d8dd5f844c780641b8051463fb0c221bbbae08adf0"
+    },
+    "qualification_receipt": {
+      "path": "../six-birds-qg-gr/review_2026/execution/p6730_actual_native_physical_return_owner/ROOT_ACTUAL_NATIVE_PHYSICAL_DICTIONARY_RETURN_PROOF_RECEIPT.json",
+      "sha256": "84fe946bf18929fefc2a3c07af701a2d6151295a053cb86dba5f12e94949e4e4"
+    },
+    "independent_original_acceptance": {
+      "path": "../six-birds-qg-gr/review_2026/execution/p6731_c4_original_acceptance/REPORT.md",
+      "sha256": "23e17a2d31cdac71eabb873aac6aba2e24ae0d7a695a981d58841c44ff9cc160"
+    },
+    "actual_roots": [
+      "SixBirdsQGGR.Continuum.P6727.physical_area_ordinary_jet",
+      "SixBirdsQGGR.Continuum.P6727.selected_actual_physical_area_return"
+    ],
+    "source_read": "Actual declarations/proofs at source344--383, original_coefficients and selected_native/physical limits; source SHA matches accepted receipt. Reuse accepted kernel/statement qualification and local milestone review; no rebuild or repeated review.",
+    "delivered_scope": "Constructed fixed-volume physical area and actual native selected-Harlow value and ordinary first source jet, at fixed GN/hbar, taking native n-limit before physical d-limit. Reference value is the declared geometric eta*A0. Generic conditional local Einstein and named flat analytic applicability accepted upstream. This is a genuine delivered local/native result, not an assertion that no coefficient/units theorem exists.",
+    "not_asserted_by_endpoint": "No exact readout equality S_Y(iota(s))=A_Y(iota(s))/(4G hbar)+C on two actual adjacent black-hole source shells, no actual shell embedding or microcanonical entropy recognition, and no global physical M>0 entropy-area curve."
+  },
+  "local_consumer": {
+    "contract": {
+      "path": "bridges/temperature/c4_adapter/CONTRACT.json",
+      "sha256": "7fd05269a903fae03205d077c2f217dd9b4c5997168674a78e91fe84feb70359"
+    },
+    "two_shell_proof": {
+      "path": "lean/SixBirdsBH/Thermodynamics/Norm/Units.lean",
+      "sha256": "ff58b4b0a611ca663df17858fe37c6cc668066a0ee66438b9a4eddaf386b5b1f"
+    },
+    "curve_proof": {
+      "path": "lean/SixBirdsBH/Thermodynamics/Norm/PhysicalCurve.lean",
+      "sha256": "cd83a0ac95f939f62d1ed1a70c76c23f074ff3e7be8ab1eeaf277e93dd082ba9"
+    },
+    "finite_requirements": "external_two_shell_difference consumes area/entropy recognition and exact affine laws at TWO specified adjacent source shells, with units and reference offsets. The new native first-jet theorem has different quantifiers and does not itself fill those fields.",
+    "global_requirements": "actual_source_curve_return additionally consumes all-M area and entropy laws and actual source entropy recognition. Equal reference values and first derivatives at one point do not determine that curve. No stronger global law is being added to the finite importer: these are distinct accepted consumers."
+  },
+  "decision": "Keep waiting_external for the unchanged matching-consumer criterion; retain the existing accepted conditional coefficient adapter. Record the actual NEW local delivery and exact shell/units/reference matching gap. Do not reject/import by canonical filename or label, fit missing entropy recognition by definition, or promote a local jet to a finite/global curve.",
+  "source_bindings": [
+    {
+      "path": "docs/plans/THEORY_EXECUTION_PLAN.md",
+      "sha256": "232472665fea2db579a2409773edecb539db49b8dc0f1fdb189caf33f53ac898"
+    },
+    {
+      "path": "../six-birds-qg-gr/docs/STATE.md",
+      "sha256": "a26d01a4b60e576435614ea1a9ff32103b6206d0364e99778b59d8b21e6fb118"
+    }
+  ],
+  "new_imports": 0,
+  "new_Lean_roots": 0,
+  "new_original85_rows": 0,
+  "new_physical_model_claims": 0,
+  "external_source_or_model_runtime_performed": false
+}

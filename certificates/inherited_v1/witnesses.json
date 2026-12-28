@@ -1,0 +1,93 @@
+{
+  "T1_T2_horizon_entropy_and_ledger": {
+    "H_pred_equals_H_cur_plus_fiber": true,
+    "dC_dlam_equals_minus_Var": "-3*exp(lam)/(exp(lam) + 3)**2",
+    "midpoint_balance_residual": 0
+  },
+  "T3_soft_hair_memory_monoid": {
+    "L_ring_height_period": [
+      1,
+      1
+    ],
+    "L_soft_height_period": [
+      0,
+      2
+    ],
+    "fiber_ranks_r_q": {
+      "0": 1,
+      "1": 1
+    },
+    "joint_monoid_size": 4,
+    "r_min_equals_Q_cur_fiber_synchronizing": true,
+    "type_of_joint_monoid": "transiently group-bearing",
+    "type_of_monoid_generated_by_L_ring": "aperiodic-active",
+    "type_of_monoid_generated_by_L_soft": "kernel-coherent"
+  },
+  "T4_page_curve_crossover": {
+    "deficit_at_page_time": "eps*log(2)",
+    "slope_at_page_time": 0
+  },
+  "T5_island_adequacy_and_cech_obstruction": {
+    "Xi_post_Page": 0,
+    "Xi_pre_Page": 1,
+    "augmented_rank_with_abstract_edge_datum": 3,
+    "delta0_rank": 2
+  },
+  "T6_amps_monogamy_gap": {
+    "amps_monogamy_deficit": "1/2",
+    "max_joint_bell_eigenvalue": "3/2",
+    "spectrum": {
+      "0": 4,
+      "1/2": 2,
+      "3/2": 2
+    },
+    "t_infall_when_t_ext_equals_1": "1/4"
+  },
+  "T7_non_isometric_code": {
+    "D_BH": 2,
+    "D_eff": 4,
+    "low_complexity_subspace_isometric": true,
+    "nullspace_dim": 2
+  },
+  "T8_pythons_lunch_completions": {
+    "d_max_bottleneck": 3,
+    "d_raw_direct": 8,
+    "d_sum_additive": 6
+  },
+  "T9_singularity_siphon_and_anti_localization": {
+    "Cap_sym_uniform_subspace": "1/2",
+    "a_trans_is_siphon": true,
+    "anti_localization_strictly_below_1": true,
+    "cell_trace_capacity_T_j": "1/2",
+    "eta_j_of_U_j": "1/4",
+    "h_plus": 1,
+    "last_round_with_target_present": 2,
+    "maximal_run_presence": [
+      [
+        "a_trans",
+        "g_int"
+      ],
+      [
+        "g_int",
+        "k_curv"
+      ],
+      [
+        "g_int",
+        "k_curv"
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "reach_plus_of_seed": [
+      "a_trans",
+      "g_int",
+      "k_curv"
+    ],
+    "sustainable_core": [],
+    "target_absent_from_round": 3,
+    "target_in_sustainable_core": false
+  }
+}

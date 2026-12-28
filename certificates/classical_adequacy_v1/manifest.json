@@ -1,0 +1,15 @@
+{
+  "artifacts": {
+    "certificates/classical_adequacy_v1/models.json": "4a9efd70fa5e51ca617cef7c458037750ee1a3cff7226645a5c35f82cfdd8815"
+  },
+  "sources": {
+    "certificates/adequacy_v1/models.json": "ea8bb669ea603d3c618f7396f302a37558e4240ce5fe84614d0b7c7c058664d2",
+    "scripts/run_classical_adequacy_models.py": "8b237de27c40f9e178165b6396a72b415761cb775cab8e82586cb26056d68e56",
+    "src/six_birds_bh/adequacy.py": "9f57ebc433f2defee8d630c36b9d982f36384c0ff3d75cbaf1b0581ff6cacfea",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/classical_adequacy.py": "81b85053992477c682b97fb7832548762a0522b62a5aee56c02136354b678df3",
+    "src/six_birds_bh/coherent.py": "fd73e2fa65aa72b4e85992aa0f9a8dcfaab1d625598401ab0d8e3c3b01ce6d81",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9",
+    "src/six_birds_bh/stabilizer.py": "80bb65b73df3e09e8fc051bbf5f5dcaed5fd87fc549bddc8d971991fe8cbb8bd"
+  }
+}

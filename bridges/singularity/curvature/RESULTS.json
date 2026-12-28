@@ -1,0 +1,151 @@
+{
+  "schema": "bh-curvature-return-results-v1",
+  "milestone": "P7.CURVATURE",
+  "criterion": "All three payloads constructed; route-union estimates and witness-escape controls retained; compactness alone insufficient.",
+  "scientific_status": "Actual same stationary EF/P43 source construction with independently earned capacity limit, actual cell-density curvature readout, valid typed full-payload witness and F36 extended-curvature boundary completion. Raw expected curvature diverges; no finite-curvature repair is asserted.",
+  "domain": "Fix accepted Sampling.Experiment except spatial mesh. At native resolution j+2, K=2^(j+2), set h=R/K before evaluating capacities/curvature. P43 cell c is SAME accepted sampler acquisition c, unchanged order; all j>=0 and both original normalized route branches.",
+  "claims": [
+    {
+      "id": "same_source_mesh_and_actual_last",
+      "roots": [
+        "SixBirdsBH.Singularity.Curvature.stageExperiment_count",
+        "SixBirdsBH.Singularity.Curvature.cell_source_event",
+        "SixBirdsBH.Singularity.Curvature.cell_affine_payload",
+        "SixBirdsBH.Singularity.Curvature.stage_last_radius",
+        "SixBirdsBH.Singularity.Curvature.stage_lastTime",
+        "SixBirdsBH.Singularity.Curvature.actual_last_curvature_sample"
+      ],
+      "return": "Count=K is derived. Every original quantum cell corresponds to the full metric/tangent/frame acquisition on the fixed normalized ray. Terminal cell is the actual source/H9 last sample, at radius h and time R/kappa-h/kappa; no absent endpoint or receipt is treated as a current geometric event."
+    },
+    {
+      "id": "actual_geometric_curvature",
+      "roots": [
+        "SixBirdsBH.Singularity.Calibration.connection_angular_theta_hasDerivAt",
+        "SixBirdsBH.Singularity.Calibration.connection_angular_phi_hasDerivAt",
+        "SixBirdsBH.Singularity.Calibration.riemann_angular",
+        "SixBirdsBH.Singularity.Calibration.angular_gram_pos",
+        "SixBirdsBH.Singularity.Calibration.angularSectional_eq"
+      ],
+      "return": "Actual metric-coordinate derivatives earn the Levi-Civita coefficients and both actual connection derivatives used by Riemann. The positive angular Gram determinant yields angular-plane sectional curvature2M/r^3 on regular points, including the horizon. No curvature formula is supplied as a target premise."
+    },
+    {
+      "id": "actual_density_and_terminal_quantum_state",
+      "roots": [
+        "SixBirdsBH.Singularity.Curvature.cellProbability_exact",
+        "SixBirdsBH.Singularity.Curvature.terminal_probability_pos",
+        "SixBirdsBH.Singularity.Curvature.terminal_conditional_plus",
+        "SixBirdsBH.Singularity.Curvature.terminalDensity_eq_plus",
+        "SixBirdsBH.Singularity.Curvature.routeMean_sum",
+        "SixBirdsBH.Singularity.Curvature.terminal_conditional_curvature"
+      ],
+      "return": "Probabilities and full conditional2x2 entries are derived from original P43 routeDensity. The final cell has mass1/(K+K^-2)>0 and its normalized full conditional matrix is genuine plus density. The actual Hermitian curvature pullback has the source-density trace returned by the proved finite sum; its conditional terminal trace equals actual final-event curvature."
+    },
+    {
+      "id": "separate_actual_capacity_and_curvature_limits",
+      "roots": [
+        "SixBirdsBH.Singularity.Curvature.meanCurvature_lower_bound",
+        "SixBirdsBH.Singularity.Curvature.meanCurvature_limit",
+        "SixBirdsBH.Singularity.Curvature.terminal_probability_limit",
+        "SixBirdsBH.Singularity.Curvature.finite_curvature_inference_obstruction"
+      ],
+      "return": "Original same-source capacity is independently <=4/K and tends0. Actual final-event curvature=A*K^3; its positive Born contribution proves actual mean mu>=(A/2)*K^2 ->+infinity, A=2M/R^3>0. Terminal probability tends0. No finite mean-curvature limit exists. Compactness supplies neither estimate."
+    },
+    {
+      "id": "valid_typed_fixed_pool_return",
+      "roots": [
+        "SixBirdsBH.Singularity.Curvature.curvature_validity_closed",
+        "SixBirdsBH.Singularity.Curvature.curvature_finite_coverage",
+        "SixBirdsBH.Singularity.Curvature.curvature_full_payload_return",
+        "SixBirdsBH.Singularity.Curvature.curvature_quantum_scope"
+      ],
+      "return": "One SAME witness w=b in unchanged fixed Bool pool serves ALL fixed complex cell-algebra tests, capacity, original analytic sign and actual bounded curvature. Closed validity and simultaneous finite coverage use proved vanishing epsilon_old+q_true+q_false. The returned positive unital algebraic quantum state retains the genuine internal plus density; no normal spatial density is delivered and no uniform growing-test limit is inferred."
+    },
+    {
+      "id": "raw_target_preserved_through_bounded_payload",
+      "roots": [
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.decode_encodeCurvature",
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.encodeCurvature_injective",
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.encoded_limit_iff_raw_limit",
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.encoded_zero_iff_raw_divergence",
+        "SixBirdsBH.Singularity.Curvature.actual_bounded_encoding",
+        "SixBirdsBH.Singularity.Curvature.actual_bounded_decoding"
+      ],
+      "return": "The actual real q=1/(1+mu) is identified with continuous injective ENNReal encoding of the actual raw curvature. Exact continuous decoding returns each finite raw mean and code0 returns positive infinity. Both directions of limit equivalence are proved; the curvature target is not silently replaced by a lossy bounded surrogate."
+    },
+    {
+      "id": "actual_original_process_curvature_F36",
+      "roots": [
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.processMean_limit",
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.curvature_factorization",
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.curvature_relative_removable",
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.actual_curvature_F36_return",
+        "SixBirdsBH.Singularity.Curvature.BoundaryCompletion.actual_curvature_boundary_return"
+      ],
+      "return": "The unchanged original smooth/plus/minus processes have actual mean-curvature limits finiteA/infinity/infinity. The explicit factor through original surjective ell earns target-relative F36 boundary completion. The selected boundary target is infinity. RemovableByCompletion here is only the imported predicate for that extended target; raw curvature remains divergent."
+    },
+    {
+      "id": "original_consuming_assembly_and_controls",
+      "roots": [
+        "SixBirdsBH.Singularity.Curvature.actual_curvature_return",
+        "SixBirdsBH.Singularity.Curvature.retained_curvature_controls"
+      ],
+      "return": "Final root joins actual same source/full last-event, independent capacity estimate/limit, actual curvature trace/blowup, full shared witness and original F36 curvature return. Carried coherent union has localization1 and capacity>1 tending1; original product normalized-vector validity is nonclosed and amplified-sign target still does not descend. Existing controls/reviews are reused unchanged."
+    }
+  ],
+  "mechanization": {
+    "new_modules": 7,
+    "new_public_theorems": 112,
+    "new_explicit_roots": 148,
+    "main_endpoint": "SixBirdsBH.Singularity.Curvature.actual_curvature_return",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "boundary": "New same-source matching, metric curvature derivation, actual density conditioning/trace, rate and true all-resolution limits, new fixed-pool consuming return and new F36 application are kernel checked. Accepted parents and original controls remain checked imports. General JSON/Python/field interpreters and the quantum/gravitational physical source recognition are not newly kernel formalized."
+  },
+  "finite_evidence": {
+    "certificate": "certificates/curvature_return_v1.json",
+    "receipt": "review/execution/P7_CURVATURE_v01/CURVATURE_RETURN_a1.json",
+    "checker": "scripts/check_curvature_return.py",
+    "producer": "src/six_birds_bh/curvature_return.py",
+    "counts": {
+      "geometry_cases": 9,
+      "new_curvature_points": 84,
+      "cached_quantum_curvature_returns": 18,
+      "terminal_density_returns": 18,
+      "capacity_bills": 18,
+      "coherent_union_controls": 9,
+      "extended_F36_controls": 9,
+      "corruptions_rejected": 18,
+      "old_source_model_runs": 0
+    },
+    "scope": "New exact Fraction curvature consumption of immutable accepted quantum density/raw/capacity rows at K4/8/16 in3fixed geometries. Finite controls do not prove asymptotic limits; separate new Lean theorems do. No old producer, model/control suite or canonical build rerun."
+  },
+  "proof_note": "review/work/P7_CURVATURE/Return.md",
+  "retained_original_obligations": [
+    {
+      "consumer": "P9.TRANSLATION/P9.RESIDUE",
+      "status": "unproved",
+      "obligation": "Actual physical observer/operation/resource/J_D and full gravitational source, global and stationary-to-evaporating recognition. No Einstein/backreaction law or measurement-cost bound follows from this declared finite-volume coupling."
+    },
+    {
+      "consumer": "P9.SMOOTHNESS",
+      "status": "unproved",
+      "obligation": "Actual infalling correlations/fidelity and smoothness adapter. The accepted clock is null affine, not a person proper time."
+    },
+    {
+      "consumer": "P7.C2_ADAPTER",
+      "status": "planned",
+      "obligation": "Matching external Lorentzian patch/capacity/topology/family/regime return."
+    },
+    {
+      "consumer": "scope_boundary",
+      "status": "not_claimed",
+      "obligation": "Finite-curvature singularity resolution, regular metric extension, all-plane/Kretschmann bounds, normal spatial density and all growing probes are not claimed. Retaining infinity is a precise extended target completion, not removal of physical singular behavior."
+    }
+  ],
+  "novelty": "unverified; classical angular sectional identity is an established input derived here, no new spacetime solution claimed",
+  "accepted_reviews_repeated": false,
+  "old_source_model_or_canonical_build_repeated": false
+}

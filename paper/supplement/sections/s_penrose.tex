@@ -1,0 +1,51 @@
+\section{The hypotheses of Penrose's theorem}\label{sup:penrose}
+
+Section~\ref{P-sec:s04} of the paper compares the history with Penrose's singularity theorem. This section identifies the hypotheses of the theorem on the physical metric of the history and records the resulting disjunction.
+
+\paragraph{The theorem.} Let a spacetime with a smooth metric contain a noncompact Cauchy hypersurface and a closed future-trapped surface, and let \(\operatorname{Ric}(K,K)\ge0\) for all null vectors \(K\). Then it has a future-directed null geodesic that is not complete~\cite{penrose1965gravitational}. This theorem is an input. We do not prove it.
+
+\paragraph{The metric.} All three hypotheses are for one metric. Here it is the physical metric \(g\) of the history. It is smooth. It includes the conformal factor of the mean field, the train and the conformal factor of the shell.
+
+\begin{proposition}\label{sup:penroseprop}
+For the physical metric \(g\):
+\begin{enumerate}[label=(\alph*)]
+\item there is a closed future-trapped surface;
+\item every future-directed causal geodesic is complete to the future.
+\end{enumerate}
+Suppose that the Einstein equation \(G=\kappa T\) holds with \(\kappa>0\). Then either \(g\) has no noncompact Cauchy hypersurface, or \(T(K,K)<0\) for the total source \(T\) and some null vector \(K\), or both.
+\end{proposition}
+\begin{proof}
+(a) Take a sphere \((v,r)\) with \(v\in I\) and \(r_1\le r<\rho(v)\) in Proposition~\ref{sup:form-trap}. It is compact without boundary, and both of its future null expansions are negative. The sign of an expansion does not depend on the scaling of the null vector.
+
+(b) This is Proposition~\ref{sup:geo-completeprop}.
+
+By (b) the conclusion of Penrose's theorem is false for \(g\), while (a) supplies its trapped-surface hypothesis. Hence either \(g\) admits no noncompact Cauchy hypersurface, or there is a null vector \(K\) with \(\operatorname{Ric}(K,K)<0\). The Einstein equation gives \(\operatorname{Ric}(K,K)=\kappa T(K,K)\), because \(g(K,K)=0\), so null convergence for \(g\) is equivalent to the null energy condition \(T(K,K)\ge0\) for the total source.
+\end{proof}
+
+The trapped surface lies in the support of the mean field and need not persist. The theorem does not require that it does. The proposition does not determine which hypothesis fails: it neither certifies a global noncompact Cauchy hypersurface for the physical history nor settles the global null energy condition for the total source. On the collar of item 8 of Theorem~\ref{P-thm:history} the radial null directions have \(\operatorname{Ric}(K,K)>0\).
+
+\subsection{Correspondence with Lean}
+
+The theorem is \lean{matched\_penrose\_null\_energy\_disjunction} in \lean{Singularity/MatchedNullEnergy.lean}. It concludes directly that the noncompact-Cauchy-hypersurface hypothesis fails, or the null energy condition for the total source fails, or both.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.61\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:penrose}.}\label{tab:pen-lean}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{metric}, \lean{ricci}, \lean{scalarCurvature} & The physical metric \(g\), its Ricci tensor and its scalar curvature. \lean{P} is the set of events and \lean{V} the tangent spaces. \\
+\lean{stress}, \lean{h$\kappa$}, \lean{einstein} & The total source, \(\kappa>0\) and the Einstein equation at every event (Section~\ref{sup:source}). \\
+\lean{hPenrose} & Published input: the theorem above, for the metric \(g\). \\
+\lean{NoncompactCauchy} & The existence of a noncompact Cauchy hypersurface for \(g\). Neither Lean nor this section certifies it; its negation is the first disjunct of the conclusion. \\
+\lean{hTrapped} & (a). \\
+\lean{hComplete} & (b), for null geodesics. \\
+\bottomrule
+\end{longtable}
+\end{center}

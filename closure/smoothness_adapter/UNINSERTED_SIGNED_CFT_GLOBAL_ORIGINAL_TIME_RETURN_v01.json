@@ -1,0 +1,54 @@
+{
+  "schema": "six-birds-bh-model-extension-return-v1",
+  "id": "UNINSERTED_SIGNED_CFT_GLOBAL_ORIGINAL_TIME_CONTINUATION",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_UNINSERTED_SIGNED_CFT_GLOBAL_ORIGINAL_TIME_H4_H3_MODEL_EXTENSION_GRADE",
+  "observed_utc": "2026-11-15T18:43:02.944384+00:00",
+  "parent_obligation": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_full_obligation_complete": false,
+  "extends_accepted_model": {
+    "path": "closure/smoothness_adapter/UNINSERTED_SMOOTH_RADIAL_GLOBAL_ORIGINAL_TIME_RETURN_v01.json",
+    "sha256": "05d5add2a344a9dd7fbc26c44a1c8d657d6224f6643307dd447a875aac5903b2"
+  },
+  "statement": "At one fixed admitted eta and actual total anomaly alpha, the original uninserted regulated radial model with positive smooth real forming flux H and finite independent counted CFT vacuum-diffeomorphism states V_i in Diff_c(R), t_p=theta(p),t_v=theta(v),theta=H+sum_i a_i f_i_second/f_i, has its actual constrained regular reflecting-axis H4/H3 solution through every finite original T, with constructed original-affine incoming end and one outer cutoff/B bound for all terminal times.",
+  "source_class": "Actual counted positive-energy conformal species, a_i>=0, sum_i a_i<=alpha; f_i=(V_i_prime)^(-1/2)>0. Same incoming/reflected source, one total anomaly, no extra mixed/dilaton source. All states/profiles/eta fixed before terminal time.",
+  "source_law": {
+    "path": "review/work/P9_SMOOTHNESS/actual_global_source_energy_20261115/CFTVariancePositiveGauge_v01.md",
+    "sha256": "01ca3cbfe0db72a34b03e31de7abd7669d910edd1e3fe7c414ca0d83bd6f8946"
+  },
+  "global_return": {
+    "path": "review/work/P9_SMOOTHNESS/physical_realizer_sol_xhigh_20261115/cft_positive_gauge_global_return/DERIVATION.md",
+    "sha256": "ff8527c14ad16ee5f1ffa0b75171455f4c3f3ba0d119b309b40eddbc76e6e58f"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/physical_realizer_sol_xhigh_20261115/cft_positive_gauge_global_return/SELF_PASS.md",
+    "sha256": "13fc8c8ed153dbfe0338100085a980eb127ffd32594378ece8222b1afcd8e7b1"
+  },
+  "result": {
+    "path": "review/work/P9_SMOOTHNESS/physical_realizer_sol_xhigh_20261115/cft_positive_gauge_global_return/RESULT.md",
+    "sha256": "891f716aefd6e3f1bb198a7d870f7eb387f3dba00e8645ca84100c23e510a03e"
+  },
+  "new_algebra_checks": {
+    "path": "review/work/P9_SMOOTHNESS/actual_global_source_energy_20261115/CFT_POSITIVE_GAUGE_ALGEBRA_CHECKS_v01.json",
+    "sha256": "9d791dcc47db32c54dbb31d1ab23235d5ed8c57ac0e7c4a77f6a48b45b8f9ee9"
+  },
+  "primary_excerpt": {
+    "path": "review/work/P9_SMOOTHNESS/physical_realizer_sol_xhigh_20261115/CFT_PRIMARY_EXCERPTS.txt",
+    "sha256": "0db3efe7e4daa8392e83041b14ae4676b8d0e122b1713a71fd3e5d9cf44cb78a"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_SIGNED_CFT_GLOBAL_MODEL_DELTA_REVIEW_20261115_v01.md",
+    "sha256": "498c18895cb9638780f879824d84ee54a2f65dfbb213cd18831b47519331bcb7"
+  },
+  "mechanization": "Analytic construction and four new exact algebra controls; no Lean or PDE numerics claimed.",
+  "limits": "No apparatus/moving-body/source completion, actual A escape, evaporation endpoint, proper/geodesic completeness, whole-radiation or4D return. Signed physical incoming mass is allowed and all positive compensation/anomaly retained.",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_model_results": 0,
+  "accepted_reviews_repeated": 0,
+  "new_Fable_calls": 0,
+  "novelty": "Not externally established; no novelty claim.",
+  "reviewed_candidate_snapshot_sha256": "3e2d390ace17dd3918a207993ba4a82d7de1692e66f63672f33e98bc509626bf",
+  "accepted_utc": "2026-11-15T18:51:26.887875+00:00",
+  "full_goal_complete": false,
+  "acceptance_scope": "Extension of the SAME accepted bare-model family. The positive special case is not counted a second time; no original85/full physical duty/accepted physical child promotion."
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "bh-inserted-total-stress-return-v1",
+  "accepted_utc": "2026-11-13T04:34:06.175140+00:00",
+  "status": "ACCEPTED_AT_REGULATED_SEMICLASSICAL_FULL_SOURCE_FUNCTIONAL_GRADE",
+  "atom": "SMOOTH_INSERTED_TOTAL_STRESS",
+  "unchanged_required_payload": "Conserved full source including auxiliary species, walls, guides, receivers, control pumps, measurement branches and actual extraction energy, with matching mass/clock law.",
+  "scope": "Selected regulated finite-material semiclassical SOURCE-FUNCTIONAL/RELATION on a fixed admissible regular geometry/path hull with complete full-footprint global-time prefix. Fixed physical IDs, programme, states and uniform gains precede arbitrary original DF/Ref/ORIGINAL_E_F inputs. Complete metric/dilaton Ward source and matching mass/null/clock/shell laws; no solved global geometry, late-worldtube coverage, autonomous quantum-feedback or4D/quantized-support identification.",
+  "candidate": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/INSERTED_TOTAL_STRESS_MILESTONE_CANDIDATE_20261113_v01.json",
+    "sha256": "e316e65208e73a45189504b0960734397e068c0188d68146eadfa71aaa477f29"
+  },
+  "defining_proof": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/DriftFreeFullSourceCurrentReturn_20261113_v01.md",
+    "sha256": "dc6f5cb98470e1f9991fa292c8910a0a7265c40dcd5237028bd0759ec10ca466"
+  },
+  "focused_check": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/DRIFT_FREE_FULL_SOURCE_EXACT_CHECK_v01.json",
+    "sha256": "67bf23d14e2da0ffd5f2823923ea591235338e7c65dcbd8b927a821a37679a61"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_INSERTED_TOTAL_STRESS_ACCEPTANCE_20261113_v01.md",
+    "sha256": "8b107862a5b288a9b3aadfbe825a210e680c6bf14a6fc4353c889f76ec1a6bc6"
+  },
+  "actual_return": {
+    "source": "Same actual continuous radial measure and finite pump/material/cavity/record action, full finite-density metric/dilaton variation, loaded support/medium/reference Euler equations and original initial/input/state data. No source assigned from a metric residual.",
+    "retained": "All auxiliary species, wall/guide/cap/receiver/pump, quiet/later-use hardware, actual moving contacts, record coherence/weighted branches, extraction/reset/waste energies and true Legendre velocity terms.",
+    "laws": "nabla^a T_ab=f_r r_b; exact combined mixed source Lambda, physical k/P/Q transport, original constraint and geometric mass converse, same-state proper-clock covariance, actual outer clock and loaded shell laws.",
+    "species": "Each fixed physical conformal field counted once; accepted cofinal M-last family provides actual total-c_tot principal margin. No old fixed-M certification."
+  },
+  "proof_grade": "Written constructive mathematics and exact generic algebra controls. No new Lean export, global PDE certificate or model trajectory.",
+  "remaining_required_consumers": [
+    "Actual constrained coupled formation/evaporation/endpoint and late worldtubes with the same source",
+    "Whole-field radiation identification beyond the accepted raw-aperture child",
+    "Stronger physical observer/cost identification",
+    "4D/radial-transverse and any asserted quantized-support recognition",
+    "Positive external QG-GR C4"
+  ],
+  "counts": {
+    "original85_rows_closed": 0,
+    "retained_source_functional_duties_closed": 1,
+    "other_full_physical_duties_open": 4
+  },
+  "accepted_evidence_reused": "Accepted Stage1, H4, hardware and raw precision components/reviews carry unchanged. This is the first proposed acceptance of the NEW source-law return, not a repeat of their reviews.",
+  "full_goal_complete": false
+}

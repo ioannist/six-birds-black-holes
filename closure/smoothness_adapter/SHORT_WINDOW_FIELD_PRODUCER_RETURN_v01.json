@@ -1,0 +1,80 @@
+{
+  "schema": "six-birds-bh-accepted-field-producer-input-v1",
+  "id": "SHORT_WINDOW_FIELD_PRODUCER",
+  "status": "INDEPENDENTLY_ACCEPTED_NEW_PROFILE_TEST_FIELD_AND_DECLARED_COMPLETED_DETECTOR_SOURCE_FAMILY",
+  "accepted_utc": "2026-11-16T23:35:55.727251+00:00",
+  "statement": "In the SAME accepted static-ground cone-state family, NEW fixed compact C2 profiles L16,omega3/10,R=M/1000 with fixed B phase admit finite cap/positive tilt/weak choices giving the original unconditioned completed Bell YES>0.7335543>7/10, at the declared detector-Hamiltonian grade and its charged selector/delivery errors.",
+  "actual_gain": "Constructs a new actual stopped producer input for the original arbitrary-rho Layer/named-pair return. Its radial support ratio is exp32 rather than exp256. Direct evaluation of the actual bounded effect avoids requiring near-perfect TMS fidelity.",
+  "parameters": {
+    "L": 16,
+    "omega": "3/10",
+    "R_over_M": "1/1000",
+    "support_ratio": "exp32",
+    "local_phase": "Fixed physical B parity before the filters",
+    "source_moment": "Tr V<5"
+  },
+  "exact_certificate": {
+    "covariance_and_effect": {
+      "path": "review/work/P9_SMOOTHNESS/short_window_original_source_20261116_2320/RESULTS.json",
+      "sha256": "38a73e09568ac59f8d5b544a83c7ea220d39700afd227bd5ee9a226acd5aa08e"
+    },
+    "checker": {
+      "path": "review/work/P9_SMOOTHNESS/short_window_original_source_20261116_2320/check.py",
+      "sha256": "c3c25818b6714a4de76c5a57beaa67fd105a4c658fe72f996e52953af27e5c26"
+    },
+    "method": "Outward integer/Fraction2^160 intervals, rational Machin/Taylor elementary enclosures, analytic Cauchy4th-derivative bound, compositeSimpson and full positive frequency tails; all16-entry robustness.",
+    "controls": [
+      "Vacuum Bell1/2",
+      "Pure q1/3 TMS Bell64/81",
+      "Cross-covariance deletion fails the threshold"
+    ]
+  },
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/short_window_original_source_20261116_2320/DERIVATION.md",
+    "sha256": "f810a798769609d299c6d74b26a999bd563cde4204445a39cbb89ded37e5986d"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/short_window_original_source_20261116_2320/SELF_PASS.md",
+    "sha256": "d785f9bbef304e9d3e2eff8cb43af9d59a8f2771a57539efd9a9bdcdbabdda1b"
+  },
+  "source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/short_window_original_source_20261116_2320/SOURCE_PINS.json",
+    "sha256": "1315eb068b71524ef6a54d667338fc417f06371dd34bfb86d30deae5d7b6c601"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_SHORT_WINDOW_SOURCE_REVIEW_20261116_v01.md",
+    "sha256": "036daf7caa51ffa298f85e7130125044bbeea55c5f705f84ed3897611f583f93"
+  },
+  "review_inputs": {
+    "path": "review/P9_SHORT_WINDOW_SOURCE_REVIEW_20261116_v01.inputs.json",
+    "sha256": "61037fe2b6da444fd227d9745b9b47b24d2c0c3eed9b035276d7ce6b6944003c"
+  },
+  "review_outputs": {
+    "path": "review/P9_SHORT_WINDOW_SOURCE_REVIEW_20261116_v01.outputs.json",
+    "sha256": "1087fdb7197f805ce74b7c70ea12a1aeb6559ce3deeef6d9e002ce5741ea3678"
+  },
+  "review_check": {
+    "path": "review/P9_SHORT_WINDOW_SOURCE_REVIEW_20261116_v01.check.json",
+    "sha256": "0b0cd9baa08313199ab50bc00d56eb4ea5576a945b9a718df1abbf8e8eb03d4b"
+  },
+  "root_acceptance": "Root read complete809word review;23review inputs and3review output hashes matched before current notes/checkpoint edits. One fresh checker run passed and reproduced exact RESULTS bytes. No substantive repair, parent review/build or further source run.",
+  "independent_law": "Exact Gaussian coherent-state/Fock expansion evaluates the unconditioned low-level Bell effect, retaining all quartic pairings and cross covariance.",
+  "applicability": "New fixed C2/H1 profiles qualify for the accepted cap/tilt/weak-state proof; exact signed-patch CCR and contained supports. The same earned q-affine kernel price and three explicit entry tolerances enter a full16-entry interval box.",
+  "return": "Selectors, one-pass memory and completed parity instrument return the probability without success normalization. Actual finite partial trace defines rho_new with retained original reference blocks; generic Layer/selector takes that rho.",
+  "not_paid": [
+    "Numerical cap/tilt/weak thresholds or the historical canonical member; actual affordable initial/active controller/clock/work/preparation/transport/body realization.",
+    "Equality with the oldL128 stopped density or its entropy/spectrum/Page/selected-Gamma/JT/source-specific claims.",
+    "Actual4D DF encoding/whole-radiation matching, constrained coupled formation/evaporation/endpoint, externalC4."
+  ],
+  "counts": {
+    "new_original85_rows": 0,
+    "new_accepted_core_physical_children": 0,
+    "new_accepted_model_families": 0,
+    "new_full_physical_duties": 0,
+    "new_Lean_exports": 0,
+    "new_accepted_field_producer_inputs": 1,
+    "new_independent_acceptances": 1,
+    "unchanged_reviews_repeated": 0
+  },
+  "full_goal_complete": false
+}

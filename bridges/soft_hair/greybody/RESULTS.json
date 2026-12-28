@@ -1,0 +1,160 @@
+{
+  "accepted_parent_reviews_repeated": false,
+  "claims": [
+    {
+      "id": "actual_metric_radial_source",
+      "mathematical_source": "review/work/P8_GREYBODY/PhysicalSource.md",
+      "return": "Actual accepted EF metric separation gives positive scalar potential F*(l(l+1)/r^2+2M/r^3). Tortoise coordinate covers R; actual L1 norm is l(l+1)/(2M)+1/(4M). The potential/primitive/flux algebra are kernel checked; the scalar divergence/separation and integrals are explicit mathematics.",
+      "roots": [
+        "Radial.potential_metric",
+        "Radial.potential_pos",
+        "Radial.potential_tortoise_density",
+        "Radial.tail_hasDerivAt",
+        "Radial.tail_at_horizon",
+        "Radial.tail_limit"
+      ]
+    },
+    {
+      "id": "constructed_physical_amplitudes",
+      "mathematical_source": "review/work/P8_GREYBODY/PhysicalSource.md",
+      "return": "Uniformly convergent outgoing Volterra series constructs actual f_plus for the SAME potential, bounded by exp(Q/nu); integrals define a_l,b_l. Real-potential Wronskians earn |a_l|^2-|b_l|^2=1 and actual t_l=1/a_l. This supplies physical identification in mathematics, not arbitrary assigned coefficients. Lean flux application is conditional on these earned equalities. ForM1,nu=pi/2 actual gamma0 in[100/121,1],gamma1 in[4/49,1]; no point estimates or numerical ODE solution.",
+      "roots": [
+        "Radial.incident_nonzero",
+        "Radial.gamma_pos",
+        "Radial.gamma_le_one",
+        "Radial.flux_conservation"
+      ]
+    },
+    {
+      "id": "actual_finite_physical_matrices",
+      "return": "Actual l<=1 physical preparation propagates to finite kernel (gamma0+3*gamma1*x.dot.y)/(4*pi), including ALL dipole modes. Four actual harmonic Gram features and positive semidefinite angular sampled matrices are constructed. Standard spherical-harmonic recognition/normalization is primary-sourced mathematics, not newly kernel-integrated harmonics.",
+      "roots": [
+        "Kernel.bandKernel",
+        "Kernel.modeFeature_gram",
+        "Kernel.sampledKernel_gram",
+        "Kernel.sampledKernel_posSemidef",
+        "Kernel.bandKernel_diagonal",
+        "Kernel.bandKernel_halfTurn"
+      ]
+    },
+    {
+      "id": "actual_action_and_correlation",
+      "return": "Accepted real BMS nullShift inverse pullback gives exp(-i*nu*f) on actual positive-convention waves. Actual physical correlation kernel transforms by outgoing phase conjugation, preserving angular diagonals while the genuine positive s-wave source has an east/west offdiagonal split. Fixed frequency is periodic in f, not faithful. Scattering frame law is two-sided; fixed background commutation is not inferred.",
+      "roots": [
+        "wave_inverse_nullShift",
+        "waveSignal_inverse_nullShift",
+        "phaseKernel_add",
+        "phaseKernel_inverse",
+        "phaseKernel_diagonal",
+        "phaseKernel_hermitian",
+        "phaseKernel_rotation",
+        "Kernel.actual_swave_kernel_split",
+        "source_swave_split"
+      ]
+    },
+    {
+      "id": "same_memory_global_character_and_return",
+      "return": "Actual finite U(1) characters on SAME ZMod edge memories have exact global group laws and centered decoding. Integer wavenumbers fix frequency parameters nu_j->nu. Actual sample matrices match exactly, and bounded physical prepared kernels return uniformly over both spherical angles. Physical radial coefficients are those at FIXED target nu; nu_j are symmetry-approximation parameters, with no statement about coefficients at different physical frequencies.",
+      "roots": [
+        "Character.finiteCharacter_add",
+        "Character.finiteCharacter_neg",
+        "Character.finiteCharacter_decode",
+        "Character.frequency_error",
+        "Character.frequency_tendsto",
+        "finiteMatrixAction_add",
+        "finiteMatrixAction_inverse",
+        "finiteMatrixAction_physical_sample",
+        "finite_character_kernel_return",
+        "declared_greybody_return"
+      ]
+    }
+  ],
+  "criterion": "Declared physical matrices and action compatibility or exact unresolved return; no spectrum claim from monoid classification.",
+  "domain": "Stationary four-dimensional Schwarzschild scalar M>0,nu>0. Actual continuum transmission operator on spherical harmonics; declared l<=1 preparations and actual angular finite readouts. SAME accepted spherical BMS memory and smooth parameters; global finite U(1) characters and uniform phase/correlation return.",
+  "finite_evidence": {
+    "certificate": "certificates/greybody_return_v1.json",
+    "checker": "scripts/check_greybody_return.py",
+    "counts": {
+      "actual_radial_ODE_numerical_runs": 0,
+      "corruptions_rejected": 18,
+      "exact_boundary_character_compositions": 144,
+      "fixed_frequency_wrap_controls": 4,
+      "old_model_runs": 0,
+      "physical_angular_Gram_entries": 16,
+      "physical_source_enclosures": 2,
+      "same_current_swave_splits": 4,
+      "stages": 4,
+      "status": "PASS"
+    },
+    "producer": "src/six_birds_bh/greybody_return.py",
+    "receipt": "review/execution/P8_GREYBODY_v01/GREYBODY_RETURN_a1.json",
+    "scope": "Four actual east/west anchor instances of SAME BMS group, physical l<=1 Gram coefficients symbolic in actual gamma0/gamma1. Independent checker expands four mode features and integer winding, retaining real physical enclosures. No arbitrary selected amplitudes, no canonical full-net execution, no angular quadrature and no numerical radial ODE run."
+  },
+  "mechanization": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "boundary": "Actual radial potential/primitive/flux algebra, complex phase/wave/kernel law/limits, finite U(1) characters/frequency return, actual spherical four-feature matrices/PSD and consuming conditional kernel assembly are newly kernel checked. Actual scalar separation, Volterra/Jost integration and spherical-harmonic recognition/operator interpretation are explicit mathematical constructions/applications, not newly kernel formalized. No extra axiom is inserted to conceal those boundaries.",
+    "main_endpoint": "SixBirdsBH.SoftHair.Greybody.declared_greybody_return",
+    "modules": [
+      {
+        "public_theorems": 8,
+        "roots": 11,
+        "source": "lean/SixBirdsBH/SoftHair/Greybody/Character.lean"
+      },
+      {
+        "public_theorems": 31,
+        "roots": 36,
+        "source": "lean/SixBirdsBH/SoftHair/Greybody/Phase.lean"
+      },
+      {
+        "public_theorems": 17,
+        "roots": 24,
+        "source": "lean/SixBirdsBH/SoftHair/Greybody/Radial.lean"
+      },
+      {
+        "public_theorems": 15,
+        "roots": 20,
+        "source": "lean/SixBirdsBH/SoftHair/Greybody/Kernel.lean"
+      },
+      {
+        "public_theorems": 9,
+        "roots": 10,
+        "source": "lean/SixBirdsBH/SoftHair/Greybody.lean"
+      }
+    ],
+    "new_explicit_roots": 101,
+    "new_public_theorems": 80
+  },
+  "milestone": "P8.GREYBODY",
+  "novelty": "unverified; standard scalar Schwarzschild scattering, spherical harmonics and primary phase formulas are not new physics. The local gain is the constructed SAME-memory physical matrix/action return with explicit source/mechanization boundaries.",
+  "old_model_or_canonical_build_repeated": false,
+  "primary_sources": "docs/sources/P8_GREYBODY_SOURCES.json",
+  "proof_note": "review/work/P8_GREYBODY/PhysicalSource.md",
+  "retained_original_obligations": [
+    {
+      "consumer": "P9.TRANSLATION/P9.RESIDUE",
+      "obligation": "Physical observer/operations/resources/J_D and full gravitational/global/evaporating recognition remain original consumers. This payload constructs stationary test-field scattering, not evaporation or backreaction."
+    },
+    {
+      "consumer": "P9.SMOOTHNESS",
+      "obligation": "Actual infalling correlations/fidelity and compatible instruments remain unproved."
+    },
+    {
+      "consumer": "P7.C2_ADAPTER/P7.C4_ADAPTER",
+      "obligation": "External causal matching and absolute entropy/temperature coefficient remain evidenced external waits."
+    },
+    {
+      "consumer": "scope_boundary",
+      "obligation": "No numerical all-frequency radial solution, all-mode pointwise/unfiltered kernel or integrated emission spectrum; physical preparation filters are explicit. Fixed finite detector strong tails have a mathematical source return, but quantitative growing-detector/all-frequency bounds are not inferred."
+    },
+    {
+      "consumer": "scope_boundary",
+      "obligation": "No L2 use of the finite arbitrary nearest reconstruction without a measurable adapter. Finite actual sampled readouts need none; the physical continuum smooth phase is measurable/unitary."
+    }
+  ],
+  "schema": "bh-greybody-results-v1",
+  "scientific_status": "Candidate physical stationary scalar scattering/preparation/action return; original acceptance pending. Actual radial coefficients are constructed mathematically by Volterra integrals; the new Lean return retains the explicit analytic/kernel boundary."
+}

@@ -1,0 +1,35 @@
+% (owner decisions 42-44). A diagram: no computed values.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{cblue}{gray}{0.15}
+\definecolor{cverm}{gray}{0.28}
+\definecolor{cgrey}{gray}{0.55}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[box/.style={draw,thick,rounded corners=2pt,text width=5.3cm,align=left,inner sep=5pt,anchor=north west},
+  topbox/.style={box,minimum height=2.65cm},
+  botbox/.style={box,minimum height=3.15cm},
+  hd/.style={font=\footnotesize\bfseries},gr/.style={font=\scriptsize\itshape,text=black!75}]
+\node[topbox] (F) at (0,0) {{\bf 1. Common framework}\\[2pt]
+  Finite unitary model with one-way emission and a declared area observable.\\
+  Model or mechanism results for all six puzzles.};
+\node[topbox] (L) at (6.65,0) {{\bf 2. Constructed finite layer}\\[2pt]
+  Conditional closure theorem: three premises give six closure targets.\\
+  The rainbow circuit also meets the premises (separate from the five-qubit circuit).\\[1pt]
+  {\scriptsize\itshape Lean-core}};
+\node[botbox] (C) at (6.65,-3.45) {{\bf 3. The five-qubit circuit}\\[2pt]
+  Six scoped finite readouts (Theorem~1). Its Page paths supply the row premise; the theorem then gives exact island transitions. Recovery budgets and decoding depth are separate results.\\[1pt]
+  {\scriptsize\itshape Standalone Lean}};
+\node[botbox] (H) at (0,-3.45) {{\bf 4. The four-dimensional history}\\[2pt]
+  Constructed Matched-Smooth Realization: formation and endpoint, radiation and entropy, field and receiver on one history. Engineered total source; prescribed late mass loss.\\[1pt]
+  {\scriptsize\itshape Lean-focused, with exact code;\\ continuum steps in the proof supplement}};
+\draw[-{Stealth[length=6pt]},thick,cblue] ([xshift=1.2cm]L.south west)--([xshift=1.2cm]C.north west)
+  node[midway,right,font=\scriptsize,text=cblue,align=left] {premises met;\\theorem applied};
+\draw[cverm,thick,dashed] (0,-3.08)--(6.15,-3.08)--(6.15,-6.65);
+\end{tikzpicture}
+\end{document}

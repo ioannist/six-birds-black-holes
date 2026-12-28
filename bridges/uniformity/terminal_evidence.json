@@ -1,0 +1,575 @@
+{
+  "accepted_critical_magnitude_extension": "review/execution/P9_AUDIT_CRITICAL_HIDDENNESS_ACCEPTANCE_v01.json",
+  "accepted_review": {
+    "bounded_mapping_review_only": true,
+    "parent_proofs_reviewed_again": false,
+    "path": "review/P6_TERMINALS_STATE_REVIEW_v01.md",
+    "reviewed_manifest_sha256": "4d868856b21b36d846917169caf7f883339652d2cce885fe5e291fba08fefbb4",
+    "sha256": "06a2f3a8718a43cbd7b8e7924dde02f4fef8951a4845e76cb4328d14a3d63868"
+  },
+  "accepted_reviews_carried_forward": true,
+  "all_positive_uniformity_targets_proved": false,
+  "common_native_length_rule": "For simultaneous returns use the maximum of the accepted profile, hiddenness and decoder-exclusion sufficient initial lengths; no claim at an unqualified shorter fixed length.",
+  "date": "2026-11-03T03:53:19.847244+00:00",
+  "downstream_consumers": [
+    "P6.WEDGE_SOURCE",
+    "P6.SCR_SOURCE",
+    "P9.EXACT",
+    "P9.APPROX",
+    "P9.RESIDUE"
+  ],
+  "downstream_contract": {
+    "all_source_kernel_applications_newly_formalized": false,
+    "carry_open_and_untolerated_states": true,
+    "historical_flags": "Old acceptance-time flags in unchanged evidence are historical; current task state is the85-row backlog.",
+    "open_critical_hiddenness_grants_numerical_tolerance": false,
+    "original_critical_magnitude_extension": "Accepted actual original-source uniform-in-clock vanishing-in-probability result; no transfer to another prior, literal finite zero, rare-row supremum or physical source.",
+    "persistence_lower_bounds_are_error_allowances": false,
+    "source_imports": "accepted BB/BHH/Low mathematical applications retain their stated explicit Lean source inputs",
+    "stage3_entry": "terminal evidence gate only; replica, source exposure, smoothness and other original bridges are separate milestones"
+  },
+  "evidence_bindings": [
+    {
+      "path": "review/execution/P6_REFINEMENT_ACCEPTANCE_v01.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "P6.REFINEMENT",
+      "sha256": "39d194caad44f314e7375f6dd467c13bad06e7d02acf7b37d92ae3480a32fc58"
+    },
+    {
+      "path": "review/execution/P6_PROFILES_ACCEPTANCE_v01.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "P6.PROFILES",
+      "sha256": "1fd797d8d31b71d274e3296ad4f27af4e090acc1877198c74a27388d8cb3fa2d"
+    },
+    {
+      "path": "review/execution/P6_HIDDENNESS_ACCEPTANCE_v01.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "P6.HIDDENNESS",
+      "sha256": "455b51eace45382d9286afdb8580f91db466d84c6089da28cf32ed1e38c1d3a7"
+    },
+    {
+      "path": "review/P6_MARGINS_ROOT_ACCEPTANCE_v01.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "P6.MARGINS",
+      "sha256": "934f8ef650488bf3bf1b62465c666e580720ca114ab42dd1843e95981e4575ca"
+    },
+    {
+      "path": "review/execution/P6_DEPTH_ACCEPTANCE_v01.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "P6.DEPTH",
+      "sha256": "a9871051825cf8ecb353b791a813e3ed75bbe9e7ff31b4b1b1259835a327b335"
+    },
+    {
+      "path": "bridges/uniformity/profiles/RESULTS.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "profiles",
+      "sha256": "54ef24af0a863253d018d5733cd484148cdd204deb51a604f3582b1f625f4dd0"
+    },
+    {
+      "path": "bridges/uniformity/hiddenness/RESULTS.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "hiddenness",
+      "sha256": "a67a882a51802b51070ddc2459c202fd16fe7152a47ebca73bbfe030e568b87f"
+    },
+    {
+      "path": "bridges/uniformity/margins/RESULT_v01.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "margins",
+      "sha256": "d78c1fc87b8a360a008106151a636ad4332ae3f693bd962f5b3ec44b6817ce95"
+    },
+    {
+      "path": "bridges/uniformity/depth/RESULTS.json",
+      "reuse": "accepted evidence; no new proof/model execution",
+      "role": "depth",
+      "sha256": "da500128423bf8b7e83b2a450ee3119542449c0ef9a4b85eed3fd9a41bf7a80a"
+    },
+    {
+      "path": "certificates/scoreboard/frozen_scoreboard_v1.json",
+      "reuse": "actual frozen finite forecasts, not asymptotic evidence",
+      "role": "finite_only_heldout_evidence",
+      "sha256": "6914c7d989623444769ef629a98515965b2bbeee907c2b7f3cb0aec72485c129"
+    },
+    {
+      "path": "review/execution/P9_AUDIT_CRITICAL_HIDDENNESS_ACCEPTANCE_v01.json",
+      "reuse": "One new mathematical acceptance; unchanged accepted source/window/other-parent proofs and reviews carry without repetition.",
+      "role": "original_critical_magnitude",
+      "sha256": "cd90b7ae400aecc4d1212d6d8429e350003b103a97c6efff8e904ac454843419"
+    }
+  ],
+  "finite_only_source_extensions": [
+    {
+      "evidence": [
+        "certificates/scoreboard/frozen_scoreboard_v1.json",
+        "review/execution/P5_SCORE_ACCEPTANCE_v01.json"
+      ],
+      "family": "gate",
+      "next_attempt": "Construct an independently specified growing family probability law and its physical register/clock/readout coupling; then prove the target estimates or a scoped counterexample. Finite heuristic forecasts do not establish a limiting law.",
+      "outcome_for_each_asymptotic_target": "evidenced_unresolved",
+      "scope": "the actual frozen finite held-out family, distinct from an imported growing source-law theorem",
+      "target_ids": [
+        "saturation_time",
+        "hiddenness_window",
+        "hiddenness_magnitude",
+        "budget_profiles",
+        "joint_collapse_times_and_ordering",
+        "regularized_margins",
+        "coherent_depth"
+      ]
+    },
+    {
+      "evidence": [
+        "certificates/scoreboard/frozen_scoreboard_v1.json",
+        "review/execution/P5_SCORE_ACCEPTANCE_v01.json"
+      ],
+      "family": "brick",
+      "next_attempt": "Construct an independently specified growing family probability law and its physical register/clock/readout coupling; then prove the target estimates or a scoped counterexample. Finite heuristic forecasts do not establish a limiting law.",
+      "outcome_for_each_asymptotic_target": "evidenced_unresolved",
+      "scope": "the actual frozen finite held-out family, distinct from an imported growing source-law theorem",
+      "target_ids": [
+        "saturation_time",
+        "hiddenness_window",
+        "hiddenness_magnitude",
+        "budget_profiles",
+        "joint_collapse_times_and_ordering",
+        "regularized_margins",
+        "coherent_depth"
+      ]
+    },
+    {
+      "evidence": [
+        "certificates/scoreboard/frozen_scoreboard_v1.json",
+        "review/execution/P5_SCORE_ACCEPTANCE_v01.json"
+      ],
+      "family": "geometric",
+      "next_attempt": "Construct an independently specified growing family probability law and its physical register/clock/readout coupling; then prove the target estimates or a scoped counterexample. Finite heuristic forecasts do not establish a limiting law.",
+      "outcome_for_each_asymptotic_target": "evidenced_unresolved",
+      "scope": "the actual frozen finite held-out family, distinct from an imported growing source-law theorem",
+      "target_ids": [
+        "saturation_time",
+        "hiddenness_window",
+        "hiddenness_magnitude",
+        "budget_profiles",
+        "joint_collapse_times_and_ordering",
+        "regularized_margins",
+        "coherent_depth"
+      ]
+    }
+  ],
+  "four_terminal_outcomes": [
+    "converges",
+    "proved_non_convergence",
+    "evidenced_unresolved",
+    "regime_split"
+  ],
+  "full_goal_complete": false,
+  "hiddenness_ladder_disposition": {
+    "rung1": "Direct original fixed-grid return, with explicit outside-window raw boundary margin; no scaled-grid success is substituted.",
+    "rung2": "Native outside-window result is uniform over all original allowed formation sizes; no changed-catalogue inference.",
+    "rung3": "Original Renyi-2 functional is retained. No von-Neumann window transfer is claimed.",
+    "rung4": "The native source is actual H/S/T/CX; no inference equating T-count, window width and decoder depth.",
+    "rung5": "Original iid-native whole critical-window absolute magnitude now vanishes in probability at fixedm,j and paid thresholds. Both error allowance A_N and source failure F_N vanish; no numerical gravitational tolerance or positive persistence lower bound is inferred.",
+    "rung6": "Not forced by a divergent window on the accepted family; untested alternative embeddings and gravitational returns remain open."
+  },
+  "hiddenness_seven_state_record": {
+    "accepted_critical_magnitude": "review/execution/P9_AUDIT_CRITICAL_HIDDENNESS_ACCEPTANCE_v01.json",
+    "accepted_critical_magnitude_sha256": "cd90b7ae400aecc4d1212d6d8429e350003b103a97c6efff8e904ac454843419",
+    "critical_probabilistic_upper_bound": {
+      "A_N": "tau_N*(2+ln(M/tau_N))",
+      "F_N": "2*(N+1)*B_j/(2^N*tau_N)",
+      "limits": "A_N->0 and F_N->0 on ALL integersN; actual uniform-in-clock CD vanishes in probability",
+      "smoothing": "tau_N=(1/2)^(N div4), separate from design eta",
+      "theorem": "P_original_history[exists branch,t: CD_t>A_N]<=F_N",
+      "threshold": "D=2^N>=max(4,D_*(j,1),D_*(j,2^m)),N>=4, inherited source length"
+    },
+    "finite_upper_bound": "For every actual circuit and clock, including inside W_N: CD_t<=log((N+1)*(N*j+1)) nats, by the original finite alphabet. This conservative finite upper bound is independent of concentration and is not asserted to vanish as an absolute near-Page magnitude.",
+    "next_executable_attempt": "Carry the proved original native critical magnitude unchanged. For a physical or different-prior consumer construct its actual source/readout/clock/error adapter; any growingm/j or rare-row extension must pay its own quantitative conditions.",
+    "no_tolerance_flag_meaning": "No deterministic/all-history or gravitational numerical tolerance is granted. Actual original-source probabilistic bounds A_N,F_N now vanish.",
+    "numerical_hiddenness_tolerance_granted_for_critical_window": false,
+    "outside_window": "certified zero on the accepted original native subregime, with its explicit failure probability; this does not make the whole critical-window atom zero",
+    "positive_limiting_lower_bound_proved": false,
+    "probabilistic_uniform_in_clock_vanishing_upper_proved": true,
+    "states": [
+      {
+        "disposition": "Whole original iid-native fixedm,j absolute CD vanishes in probability by the new accepted source/mean-gap/centered-square/catalogue return; finite exact-zero and physical matching remain distinct.",
+        "selected_for_whole_atom": true,
+        "state": "zero"
+      },
+      {
+        "disposition": "Requires a proved positive limiting lower bound AND a separate uniform upper tolerance; neither is supplied at critical clocks by the finite control.",
+        "selected_for_whole_atom": false,
+        "state": "budgeted"
+      },
+      {
+        "disposition": "No positive limiting lower bound with failure control has been proved at critical clocks.",
+        "selected_for_whole_atom": false,
+        "state": "certified_persistent_untolerated"
+      },
+      {
+        "disposition": "No bounded-oscillation/zero-liminf theorem has been proved for the original critical-window deficit.",
+        "selected_for_whole_atom": false,
+        "state": "open_oscillating"
+      },
+      {
+        "disposition": "The original critical magnitude is resolved at its declared iid-native fixedm,j grade. Other source laws/readouts/parameter regimes and physical consumers keep separate obligations.",
+        "selected_for_whole_atom": false,
+        "state": "open_unresolved"
+      },
+      {
+        "disposition": "The main accepted result changes none of the original grid/catalogue/functional/source probabilities and proves its quantitative original return.",
+        "selected_for_whole_atom": false,
+        "state": "open_without_return_bound"
+      },
+      {
+        "disposition": "No exhaustion of tested failed refinements is asserted; the original native window closes and alternative embeddings are not declared impossible.",
+        "selected_for_whole_atom": false,
+        "state": "blocked_tested_refinements"
+      }
+    ],
+    "uniform_n_independent_critical_upper_tolerance_proved": false,
+    "whole_atom_grade": "Absolute CD vanishes in probability uniformly in clock, for original iid-native fixedm,j and arbitraryk_N at paidN0/L; not finite-N exact0.",
+    "whole_original_critical_window_atom": "zero"
+  },
+  "milestone": "P6.TERMINALS",
+  "new_Lean_theorem_credit": 0,
+  "old_proofs_models_or_canonical_rerun": false,
+  "original_source": "PROPOSAL_BLACK_HOLES_SIX_BIRDS.md sections2.2, especially terminal-evidence paragraph at line230",
+  "schema": "original-uniformity-terminal-evidence-v1",
+  "status": "accepted_terminal_evidence_gate_with_explicit_open_states",
+  "target_count_definition": "Seven records expand the original hiddenness target into window size and magnitude; no new milestone is introduced.",
+  "targets": [
+    {
+      "accepted_regimes": [
+        "original retained uniform-Clifford law, fixed diary, formation regimes in accepted profile theorem",
+        "original retained native iid H/S/T/CX law, arbitrary admitted formation sizes, declared sufficient initial lengths"
+      ],
+      "evidence": [
+        "bridges/uniformity/profiles/RESULTS.json",
+        "review/execution/P6_PROFILES_ACCEPTANCE_v01.json"
+      ],
+      "id": "saturation_time",
+      "limit_object": "point mass at1/2, in probability",
+      "normalization": "both original rounded conditioned saturation times divided by N",
+      "radius": "exp(-N)+2*C_j*(4^-w+2^-3N), radius=(m+3+2w)/(2N); radius=(m+3+2w)/(2N)",
+      "rate_or_certificate": "exp(-N)+2*C_j*(4^-w+2^-3N), radius=(m+3+2w)/(2N)",
+      "stronger_residuals": [
+        "growing diary or worst-case catalogue saturation",
+        "extensions to the separate finite-only source families below"
+      ],
+      "terminal_outcome": "converges"
+    },
+    {
+      "accepted_regimes": [
+        {
+          "catalogue": "full original classical diary/formation basis catalogue, and original formation-conditioned quantum catalogue; entropies before formation averaging",
+          "diary": "fixed finite m, including empty diary",
+          "formation": "arbitrary k_N<=N-m, including small and extensive regimes",
+          "initial_length": "every L>=max(accepted jointDepth,designDepth(N,m,j)); no claim at a shorter fixed length",
+          "precision": "fixed integer j>=1; original floor(j*S+1/2)/j, midpointup",
+          "source": "literal iid uniform H/S/T/CX syntax on each shrinking hole; same history retained across all catalogue inputs/clocks"
+        }
+      ],
+      "evidence": [
+        "bridges/uniformity/hiddenness/RESULTS.json",
+        "review/execution/P6_HIDDENNESS_ACCEPTANCE_v01.json"
+      ],
+      "failure": "P[exists branch, original t outside W_N: CD_t>0]<=8*(N+1)*(2/N)^N+2*(N+1)*2^(-3*N) ->0",
+      "id": "hiddenness_window",
+      "limit_object": "0; original conditional closure deficit exactly0 at all outside-window clocks on one good retained history",
+      "normalization": "actual original exceptional window cardinality divided by N",
+      "original_readout_return": "none of grid, catalogue, entropy functional, alphabet or iid probabilities is changed; only sufficient value of already free initial length is declared",
+      "stronger_residuals": [
+        "The absolute deficit at critical-window clocks is a separate target below.",
+        "No unproved transfer to other source laws or changed entropy functionals."
+      ],
+      "terminal_outcome": "converges",
+      "window": "W_N={t<N: abs(t-N/2)<w_N+m/2+1}; terminal absorbing CD_N=0",
+      "window_cardinality": "<=2*w_N+m+3; divided by N tends0"
+    },
+    {
+      "critical_probabilistic_upper_bound": {
+        "A_N": "tau_N*(2+ln(M/tau_N))",
+        "F_N": "2*(N+1)*B_j/(2^N*tau_N)",
+        "limits": "A_N->0 and F_N->0 on ALL integersN; actual uniform-in-clock CD vanishes in probability",
+        "smoothing": "tau_N=(1/2)^(N div4), separate from design eta",
+        "theorem": "P_original_history[exists branch,t: CD_t>A_N]<=F_N",
+        "threshold": "D=2^N>=max(4,D_*(j,1),D_*(j,2^m)),N>=4, inherited source length"
+      },
+      "evidence": [
+        "bridges/uniformity/hiddenness/RESULTS.json",
+        "review/execution/P6_HIDDENNESS_ACCEPTANCE_v01.json",
+        "review/execution/P9_AUDIT_CRITICAL_HIDDENNESS_ACCEPTANCE_v01.json"
+      ],
+      "finite_upper_bound": "For every actual circuit and clock, including inside W_N: CD_t<=log((N+1)*(N*j+1)) nats, by the original finite alphabet. This conservative finite upper bound is independent of concentration and is not asserted to vanish as an absolute near-Page magnitude.",
+      "id": "hiddenness_magnitude",
+      "proved_boundary": "ALL original iid-native clocks, including the critical window, at the explicit fixedm,j and already-sufficient initial-length thresholds; same full catalogue and nearest-up readout.",
+      "regimes": [
+        {
+          "domain": "native original clocks outside W_N",
+          "outcome": "converges",
+          "result": "absolute original CD vanishes in probability, with the simultaneous outside-window failure bound and exact0 on the good event"
+        },
+        {
+          "domain": "original critical-window clocks inside W_N",
+          "evidence": [
+            "review/execution/P9_AUDIT_CRITICAL_HIDDENNESS_ACCEPTANCE_v01.json",
+            "review/execution/P9_AUDIT_v01/CRITICAL_SCOPED_CHECK_a1.json",
+            "review/P9_AUDIT_CRITICAL_HIDDENNESS_RETURN_v01.md"
+          ],
+          "outcome": "converges",
+          "result": "Actual original absolute CD vanishes in probability uniformly over all clocks, including the critical window, forfixedm,j and arbitrary original formation size under the inherited sufficient length. No finite-history strict-zero or rare-row supremum claim."
+        },
+        {
+          "domain": "other source laws or changed functionals not covered by the accepted original-return theorem",
+          "evidence": [
+            "certificates/scoreboard/frozen_scoreboard_v1.json"
+          ],
+          "next_attempt": "Construct the declared family law and prove a quantitative two-time/original-readout return before transferring the magnitude.",
+          "outcome": "evidenced_unresolved"
+        }
+      ],
+      "regularized_upper_bound": "Original conditional entropy<=matchCost(M,eta)+badMass*(mismatchCost(M,eta)-matchCost(M,eta)); nonzero baseline retained. Actual two-moment source earns catalogue bad MASS without an exponential catalogue union.",
+      "terminal_outcome": "regime_split"
+    },
+    {
+      "evidence": [
+        "bridges/uniformity/profiles/RESULTS.json",
+        "review/execution/P6_PROFILES_ACCEPTANCE_v01.json"
+      ],
+      "id": "budget_profiles",
+      "proved_boundary": "actual clock0 separate; positive clocks with2*tau=1+kappa; extensive kappa=1 and terminal tau=1 branches",
+      "regimes": [
+        {
+          "domain": "primary retained Clifford, fixed nonempty diary,0<=kappa<1,positive clocks,tau<1",
+          "outcome": "converges",
+          "q": "q=4^ell entropy-root profile; ell=m for descriptive/operational-classical and ell=2m coherent; kappa=1 and tau=1 branches retained",
+          "result": "ell*(2tau-1-kappa)*log2+(1-tau)*h_(4^ell)(beta/(1-tau))=0 below critical line; beta=0 when2tau>=1+kappa"
+        },
+        {
+          "domain": "primary Clifford,kappa=1",
+          "outcome": "converges",
+          "result": "(1-4^-m)(1-tau) descriptive/classical; (1-16^-m)(1-tau)coherent"
+        },
+        {
+          "domain": "primary low formation,original m1,k0 sampled-once family N=40(r+1),t=N/4",
+          "outcome": "proved_non_convergence",
+          "result": "the proposed linear1/4 value is refuted: a fixed1/25 deviation has probability tending1; the corrected entropy-root profile is retained"
+        },
+        {
+          "domain": "any legal schedule,t/N->1",
+          "outcome": "converges",
+          "result": "all three normalized access budgets tend0 by the actual remaining-interior bound"
+        },
+        {
+          "domain": "original native iid source at the accepted sufficient initial lengths,positive clocks",
+          "outcome": "converges",
+          "result": "both rounded saturation ->1/2; collapse ->(0,1,1); positive-clock budgets ->(0,1-tau,1-tau)"
+        },
+        {
+          "domain": "actual clock0 or empty diary",
+          "outcome": "converges",
+          "result": {
+            "actual_clock_zero": "all3budgets=m",
+            "empty_diary": "all3budgets/collapse times0",
+            "positive_actual_clock_normalized_zero": "included, distinct from actualclock0"
+          }
+        }
+      ],
+      "stronger_residuals": [
+        "growing diary regimes beyond the accepted universal terminal bound",
+        "other source distributions below",
+        "efficient decoder finding/depth does not follow from an optimized access budget"
+      ],
+      "terminal_outcome": "regime_split"
+    },
+    {
+      "evidence": [
+        "bridges/uniformity/profiles/RESULTS.json",
+        "review/execution/P6_PROFILES_ACCEPTANCE_v01.json"
+      ],
+      "id": "joint_collapse_times_and_ordering",
+      "proved_boundary": "declared source law and formation fraction; primary exact centered lattice law also depends on parity",
+      "regimes": [
+        {
+          "domain": "primary retained uniform-Clifford,fixed diary,formation fraction kappa",
+          "outcome": "converges",
+          "result": "all3collapse ->(1+kappa)/2; both conditioned saturation ->1/2, same actual schedule"
+        },
+        {
+          "domain": "primary m1,k0 exact centered ordering",
+          "outcome": "regime_split",
+          "per_regime_outcomes": {
+            "all integers without parity separation": "proved non-convergence of the displayed scalar early-order probability",
+            "even": "converges to its accepted parity PMF",
+            "odd": "converges to its accepted parity PMF"
+          },
+          "result": "parity-resolved normalized centered PMF onZxZ; P(HP<star)->(13-(-1)^delta15C/B)/64; even.1747365137493952, odd.2315134862506048; no common all-size scalar limit"
+        },
+        {
+          "domain": "original native iid at accepted lengths",
+          "ordering": "P(descriptive before both saturations)->1; P(classical/coherent before either)->0",
+          "outcome": "converges",
+          "result": "both rounded saturation ->1/2; collapse ->(0,1,1); positive-clock budgets ->(0,1-tau,1-tau)"
+        }
+      ],
+      "stronger_residuals": [
+        "all-regime O(1)-centered ordering distributions outside the accepted parity family",
+        "no universal ordering conjecture is restored"
+      ],
+      "terminal_outcome": "regime_split"
+    },
+    {
+      "conditional_loss": "b+p*(a-b)-H",
+      "evidence": [
+        "bridges/uniformity/margins/RESULT_v01.json",
+        "review/P6_MARGINS_ROOT_ACCEPTANCE_v01.json"
+      ],
+      "id": "regularized_margins",
+      "parameters": {
+        "M": "r*n+1 full smoothed entropy alphabet",
+        "epsilon": "1/r",
+        "eta": "0<eta<1 fixed in divergence statements",
+        "n": "physical wire count",
+        "r": "positive integer reciprocal entropy-grid spacing"
+      },
+      "predictive_loss": "b+p*(a-b)",
+      "proved_boundary": "matching baseline, informative mismatch excess and actual total conditional loss are distinct quantities",
+      "regimes": [
+        {
+          "domain": "matching-point baseline at0<eta<1,M>=2",
+          "outcome": "converges",
+          "result": "eta/2<=b<=-log(1-eta); the stated n-uniform bounds hold",
+          "terminal_meaning": "A uniform bound, as specified for the margin target in proposal2.2; not a scalar convergence claim for every varying parameter family."
+        },
+        {
+          "domain": "informative mismatch coefficient",
+          "outcome": "converges",
+          "result": "a-b>=log(1/eta)>0; exact n/epsilon/eta dependence is retained",
+          "terminal_meaning": "A uniform bound, as specified for the margin target in proposal2.2; not a scalar convergence claim for every varying parameter family."
+        },
+        {
+          "domain": "actual original uniform classical last emission, fixed r and eta",
+          "exact_loss": "log((r*n+1)/eta)",
+          "outcome": "proved_non_convergence",
+          "result": "Original uniform normalizer/suffix classical source at fixed r=1,eta: actual loss tends to +infinity as n tends to infinity."
+        },
+        {
+          "domain": "sharper law/regime conditional-KL upper control at arbitrary rows",
+          "evidence": [
+            "bridges/uniformity/margins/RESULT_v01.json",
+            "review/P6_MARGINS_ROOT_ACCEPTANCE_v01.json"
+          ],
+          "next_attempt": "Specify a declared law/regime and bound both mismatch mass and conditional Shannon entropy for the required upper tolerance, retaining explicit N/epsilon/eta dependence. The original last-emission counterfamily already rules out an unqualified N-independent bound.",
+          "outcome": "evidenced_unresolved",
+          "result": "The exact Shannon-subtracted identity and the no-universal-baseline-floor countercontrol are accepted. A sharper law/regime upper tolerance is not constructed here. The already refuted global N-independent upper bound is not reopened."
+        }
+      ],
+      "stronger_residuals": [
+        "No numerical gravitational allowance is inferred from a mismatch lower bound."
+      ],
+      "terminal_outcome": "regime_split"
+    },
+    {
+      "evidence": [
+        "bridges/uniformity/depth/RESULTS.json",
+        "review/execution/P6_DEPTH_ACCEPTANCE_v01.json"
+      ],
+      "id": "coherent_depth",
+      "proved_boundary": "exact full-radiation native-ensemble theorem at the declared source mixing-step coordinate; cheap classical branch remains separate",
+      "regimes": [
+        {
+          "coordinate": {
+            "T_scr": "nativeMixingDepth W, the independently constructed sufficient two-copy mixing-step threshold of the native source kernel",
+            "budget": "b_N=max(N,T_scr(W)); independent of random word and its realized recovery cost; b_N>=N and retains the actual mixing criterion",
+            "literal_count": "C_N=Fintype.card(CoherentCircuit.Code W D cap_N b_N)",
+            "prior_requirements": "Every larger L is allowed; max with prior accepted profile/hiddenness requirements preserves all bills on the same length.",
+            "sufficient_initial_length": "L>=ceil[(N(N+2)/decay_N)*(log B_N+log(max(1,C_N))+N)]"
+          },
+          "domain": "original T-containing native iid source,fixed nonempty diary,full radiation,zero tolerance,finite predeclared caps",
+          "limit": {
+            "budget_limit": "b_N diverges because b_N>=N",
+            "failure_limit": "actual probability of D*_coh<=b_N tends to0 as physical cardinality tends to infinity",
+            "formation": "fixed nonempty diary; arbitrary varying finite formation/blank families satisfying the original physical carrier",
+            "over_budget_limit": "actual probability of b_N<D*_coh tends to1"
+          },
+          "outcome": "converges",
+          "result": {
+            "existence": "actual full-radiation native inverse; zero ancillas fits every finite cap; minimum<=7*actual prefix-word length",
+            "failure": "P[D*_coh<=b_N]<=exp(-N)",
+            "minimum": "attained actual gate-layer minimum over successful native coherent codes at the declared finite cap",
+            "over_budget": "P[b_N<D*_coh]>=1-exp(-N)",
+            "scope": "all original formation sizes and retained suffix depth schedules in the stated carrier"
+          }
+        },
+        {
+          "domain": "original native exact branch,fixed nonempty diary,positive pre-terminal clocks,on the accepted profile good event and at joint sufficient lengths",
+          "evidence": [
+            "bridges/uniformity/profiles/RESULTS.json",
+            "review/execution/P6_PROFILES_ACCEPTANCE_v01.json"
+          ],
+          "outcome": "converges",
+          "result": "The accepted coherent access budget is N-t>0, so radiation alone is semantically insufficient and coherent recovery is impossible at any depth on that good event. Its probability tends1. This is carried semantic impossibility, not an over-budget claim or a partial-radiation inverse."
+        },
+        {
+          "domain": "single-bit classical stabilizer recovery with free parity postprocessing",
+          "outcome": "proved_non_convergence",
+          "result": "the proposed depth-growth comparison is false on this branch; accepted O(1) parallel quantum measurement depth is retained"
+        },
+        {
+          "domain": "new exact two-wire pair",
+          "outcome": "regime_split",
+          "result": {
+            "certificate": "certificates/native_depth_v1.json",
+            "cheap_classical_control": "original basis diary read out correctly with quantum depth0 on this pair",
+            "corruption_and_invalid_input_rejections": 18,
+            "coverage": "all65legal disjoint layers plus empty word, both output wires:132literal codes at depth<=1",
+            "exact_minima": "2for positive source,1for matched control; explicit legal witnesses",
+            "model": "one new two-wire full-radiation pair: T_D then CX(D,Z), matched source CX(D,Z)",
+            "older_fixtures_replayed": false,
+            "positive_tolerance": "error3/20 reduces positive minimum to1; exact lower bound is not exported at positive tolerance",
+            "properness_checks": 132,
+            "receipt": "review/execution/P6_DEPTH_v01/NATIVE_DEPTH_TOY_a1.json"
+          }
+        },
+        {
+          "domain": "stronger depth regimes in the original proposal not established by this packet",
+          "evidence": [
+            "bridges/uniformity/depth/RESULTS.json",
+            "certificates/native_depth_v1.json"
+          ],
+          "next_attempt": "Construct the relevant robust-response/small-tube estimate or a same-cut non-Clifford decoder, and fix the requested source-cost coordinate before asserting its comparison.",
+          "outcome": "evidenced_unresolved",
+          "result": [
+            {
+              "next_obligation": "Fix that cost coordinate and prove its relation to actual recovery complexity on the original ensemble.",
+              "state": "unresolved_by_this_packet",
+              "target": "comparison to sampled source length, parallel source layers, or realized minimum whole-operator depth"
+            },
+            {
+              "next_obligation": "Earn robust same-channel responses and a uniform small-tube escape estimate paying the actual finite-code union.",
+              "state": "unresolved_by_this_packet",
+              "target": "fixed positive-tolerance typical coherent hardness"
+            },
+            {
+              "next_obligation": "Quantify dimension dependence of the source gap/escape constants and the selected source-length regime.",
+              "state": "unresolved_by_this_packet",
+              "target": "an exponential or other specified lower growth rate"
+            },
+            {
+              "next_obligation": "Construct a successful non-Clifford radiation-only decoder at the applicable exact or approximate boundary; a full inverse is unavailable at partial radiation.",
+              "state": "unresolved_by_this_packet",
+              "target": "coherent depth at other emission cuts"
+            }
+          ]
+        }
+      ],
+      "stronger_residual_qualification": "The accepted native profile already supplies typical exact pre-terminal semantic impossibility. The unresolved other-cut item concerns other source/regime or tolerance-indexed boundaries where a successful decoder is actually required.",
+      "terminal_outcome": "regime_split"
+    }
+  ],
+  "units": {
+    "KL_and_loss": "natural-log units in the accepted finite-law theorems",
+    "decoder_depth": "actual gate-only disjoint-layer count; the comparison coordinate is explicitly a source mixing-step threshold",
+    "entropies": "bits in the original circuit grids",
+    "physical_clock": "integer emitted-qubit count; normalized by N"
+  }
+}

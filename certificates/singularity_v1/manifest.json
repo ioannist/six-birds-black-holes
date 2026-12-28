@@ -1,0 +1,41 @@
+{
+  "artifacts": {
+    "certificates/singularity_v1/models.json": "ade1a0e526f291c88d67022269143b8813268f2c396d668c89dc3c2640e9aad7"
+  },
+  "sources": {
+    "docs/sources/P43_T9_CHECKER_CONSTRUCTION.json": "ec37eca1149ce4986e032d64d306a2f426e870efa28d1c1ff626e7c59b1f2e5a",
+    "docs/sources/P43_T9_PROMOTION.json": "43fe2e930f162e321199dcfe0be77a888e2a70e1ecd82bf642d91aa40617f455",
+    "docs/sources/P43_T9_SOURCE_SELECTION.json": "97091f015de824e3478004d6f70fb7773c3206438c992871cc88a5f9e6b1c775",
+    "docs/sources/P43_T9_TOY_CONSTRUCTION.json": "7d33e3e34aa23a131ef33eb4069e20ed84ab29956b2cc9a5d11e0fb7a1991e0a",
+    "lean/SixBirdsBH/Singularity/Completion/Core.lean": "16db9241fe240c25fd8bb6cb8dbfc0958eb32e4051b037ad308b41627395bccb",
+    "lean/SixBirdsBH/Singularity/Completion/Density.lean": "9ccaf4f3c93c82eefd94b770d55a3c8defe3d84b91b58a273905e46b0a176e2c",
+    "lean/SixBirdsBH/Singularity/Completion/History.lean": "997c47c5cf88afcc4bf11393a7a99a57807e77a08e4e5dab0f7f75ecae34c8a5",
+    "lean/SixBirdsBH/Singularity/Completion/Validity.lean": "5cbe1cb19bb75c4463e967c613d831bc1db61eb3de7cae84847f1bb0fee47bda",
+    "lean/SixBirdsBH/Singularity/Crowding.lean": "9889c0aad6164a375ca4371572e96134657b2f24f6691e2b01041f412d8f0c97",
+    "lean/SixBirdsBH/Singularity/Localization/Balanced.lean": "b8e7cace67855dbf5f1df58d6017663cc2fc298e3fd4daf02eceb671eb674c1c",
+    "lean/SixBirdsBH/Singularity/Localization/BalancedFrame.lean": "5070907703aa095db6bb5531d1310f5a4dacb53bffe76c6193735ee88b21ba7f",
+    "lean/SixBirdsBH/Singularity/Localization/Closeness.lean": "9e8adfbc5ab689c349085053071059950533527ce969a3f2ac06e98533ac7a80",
+    "lean/SixBirdsBH/Singularity/Localization/Frame.lean": "b712c8a065dd3ec751b57420953fc6dcd87099aa8efec74e8748d53d3cf5609e",
+    "lean/SixBirdsBH/Singularity/Localization/Geometry.lean": "3f350bdbce959d177042def6e36c2c35793f4c37c156218f8e131d76c8bd45ac",
+    "lean/SixBirdsBH/Singularity/Localization/Ladder.lean": "dfac9b9373503e63cd6b8db9af0a826139193b08d2110e12d8d39dd5f4d418b7",
+    "lean/SixBirdsBH/Singularity/Localization/Limits.lean": "6475cc05c154943c8ee95193226bae3b92df72ef272b7afd2b01b7b35afe79b2",
+    "lean/SixBirdsBH/Singularity/Localization/Mixture.lean": "892bc708a52c1aa73e36d15c74d487e831ae4958900e7fc085a69b7727e23981",
+    "lean/SixBirdsBH/Singularity/Localization/Projector.lean": "20139a6419ec302098857d9a0fac85a5f9cb3e5c6295458cc499394b4bba0935",
+    "lean/SixBirdsBH/Singularity/Localization/RouteCapacity.lean": "57d8e2b14269b471f7117800c0c2c420cb21ae62195bbaf7868025ca3553b207",
+    "lean/SixBirdsBH/Singularity/Localization/Routes.lean": "479822a00d5c9d1fec37bf4e795bbaff160dda6e21ff2f5d0e5cc854cebd69e7",
+    "lean/SixBirdsBH/Singularity/Localization/Scalar.lean": "3f210ec9bd7392ff7728a05cd0f897ccf1f4f3c67c1d5f911db9898c6cc016fa",
+    "lean/SixBirdsBH/Singularity/Localization/Subspace.lean": "c331d3f1a04c9ac4cc698406b898f06f8a5ec263990aa1bbbc93f3a4d8efd604",
+    "lean/SixBirdsBH/Singularity/Localization/Union.lean": "a04695473b710caad6936af7694ed904a39bde6df4f79be326ffc358875bf117",
+    "lean/SixBirdsBH/Singularity/Localization/UnionFrame.lean": "3161480d1e4ef27c77b043c8fc7003a7924cabd21486f996c7c0f656eaed5b6a",
+    "lean/SixBirdsBH/Singularity/Localization/UnionLedger.lean": "fdb94a576895626fede5d3f68b9d0c5535ced9babff4f133443de56b14da0f72",
+    "lean/SixBirdsBH/Singularity/TheoryReturn.lean": "83dbcaa9ab6894104b879a555c3d0f619616e46b2778880c92681bc0757923f5",
+    "lean/vendor/antilocalization/MetaSBTLean/Capacity.lean": "2fac7819350f56d882c06de88feed3c5ffd40c70591661e84206530f6bfb36ac",
+    "lean/vendor/antilocalization/MetaSBTLean/TraceBound.lean": "642a0a68a0cc4f6e479079e653109db4bc06c9efed48aee48f4a39b471e78ba4",
+    "scripts/check_singularity_models.py": "9eeeea05cd3d1111e187a0b42692ec12bdecb08e043f4ccbf33c5b7d875a4656",
+    "scripts/check_t9_sources.py": "a620037390d12f256fcfca8801313a00fe7b0412e6ebed9465f9a4c6eb5a3810",
+    "scripts/run_singularity_models.py": "26b8b04a811b2ed3b3f3eb7a512a30b3cd722f1edd1ba03b2a1cc40674d510b8",
+    "src/six_birds_bh/crowding.py": "cb74d8017f867030eaaeb596e1fdb5d9ec99581d86b5d7175b4d2b659f864b07",
+    "src/six_birds_bh/singularity.py": "b494fe13165f8b312fa0c76b8897ba40e2aea60e2542ce0f202545503976afda",
+    "tests/test_singularity.py": "f090a8ec9c9db191584e7d93d70d6c0cec6794160405a608266c1cfc2aced77b"
+  }
+}

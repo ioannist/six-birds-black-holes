@@ -1,0 +1,117 @@
+{
+  "acceptance_input": {
+    "path": "review/execution/P6_JT_CANONICAL_PACKET_GRAVITATIONAL_RETURN_ACCEPTANCE_INPUT_20261111_v01.json",
+    "sha256": "a0c50974356a1bfe1f6f5c223f92af23e0db6699f2ca4e472cf153b77f5f1d24"
+  },
+  "after": "A different source built from actual heated/filtered canonical EOW packets has independently specified gravitational contour sewing. Exact full-reference receiver equality plus controlled regulators transport the original finite-pulse supported row discrepancy, closing the original comparison criterion.",
+  "atom_coverage": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "PARTIAL: canonical continuum model, normalized mixed observables, fixed-topology exact sewing and controlled sourcecut/word return paid; original intrinsic connected replica-wormhole/topology/saddle and its relevant remainder remain.",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "COMPLETE at unchanged original criterion: actual recognized gravitational/original finite/island comparison by exact discrepancy; no island-identity claim.",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "PROVED carried, with new matching canonical full-H controlled bath witness; no autonomous Hawking/area claim.",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "PARTIAL: actual canonical external-apparatus exposure paid; full selected A-and-X-and-not-Gamma and consuming physical/hardness/smoothness/external adapters unpaid."
+  },
+  "baseline_original_backlog_counts": {
+    "implemented": 7,
+    "proved": 75,
+    "verified_import": 2,
+    "waiting_external": 1
+  },
+  "before": "The accepted EOW source had a complete operational finite row discrepancy, but gravitational recognition of its microscopic rank selector was unpaid. The canonical cut cannot contain that finite-rank commuting selector.",
+  "explicit_source_change": "EXPLICIT new canonical continuous JT cut with eight fixed E[1,2] packets and external one-draw Gaussian B8x8/C8x2 boundary apparatus. Old microscopic PSSY rank8 H-only source remains at previous accepted scope; it has no canonical finite-rank commuting projector. No native-H/C or all-topology status transfer.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "historical_criterion_snapshot": {
+    "original_mutable_path": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+    "original_required_payloads_unchanged": true,
+    "snapshot": {
+      "path": "review/execution/P6_JT_CANONICAL_PACKET_GRAVITATIONAL_RETURN_20261111_v01/RETAINED_INPUT_SNAPSHOT.json",
+      "sha256": "f5f9c90451fcfe0916edfa6ce089d870156f28415040bdaace397c7a91eb62c3"
+    }
+  },
+  "impact_classification": "Direct original target gain: ONE retained original physical comparison obligation closed, not an extra helper count; canonical gravitational continuum/receiver children also paid.",
+  "independent_delta_review": {
+    "path": "review/P6_JT_CANONICAL_PACKET_GRAVITATIONAL_RETURN_DELTA_REVIEW_20261111_v01.md",
+    "sha256": "a64317b331155b7247df065ab4ee19c1d3c688f3b4ab591b24759986a948cf77"
+  },
+  "key_results": {
+    "canonical_cap": "rho_P=s*sinh(2pi*s)/(2pi^2), E=s^2/2; KLsqrt8; heated mu1/tau0=1 cap finite norm, fixed packet filters actual gravitational states.",
+    "clock": "P_packet does not commute H; physical support moves by full H and final free unitary cancels under full body trace, preserving complete reference-bearing receiver.",
+    "continuum_error": "Finite Dyson/F22 remainder with complete higher Gaussian growth; unitary length/heat source-regulator error bounded by actual graph and Bessel tails.",
+    "original_row": "Same n3,m1,k0 quantum diary/R_D and j2 native S2 bins: actual gravitational middle row mass>=pstar/2 versus every original Clifford word and original tropical island row0. Source regulators preserve purity interval93/128..107/128.",
+    "pstar": "exp(-3)*(1/512)^32/16!",
+    "recognition": "Independent actual cap/adjoint/label/bath contour sews every word; exact full bath/reference density equality per external Gaussian draw, no averaged normalization."
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_exact_control_cases": 4,
+  "new_exact_controls": [
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_boundary_source_20261111/root_noncommuting_control/exact_control.py",
+      "sha256": "52158a5f9e763309ec9473911a83a33b4661caac276d4404b42e0ad8576fd1e5"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_boundary_source_20261111/root_noncommuting_control/RESULT.json",
+      "sha256": "6099fb67ca47bff322ab6c9f60390adb6463a924872e2c64e2c8d74c1d4fb83c"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_boundary_source_20261111/root_noncommuting_control/ADDED_REGULATOR_MARGIN.json",
+      "sha256": "d79615e85391aeab5e292d0e9d9c21c3295c5e1874e3da5e66dd1cb1986b566e"
+    }
+  ],
+  "new_interfaces": [
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_packet_boundary_source_20261111/CANONICAL_PACKET_SOURCE_INTERFACE_v01.json",
+      "sha256": "39567e0fb0e7b2a52b995fc4ed5045e81a62e273a61150bddb604074a131fba7"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_eow_processed_gravitational_sewing_20261111/CANONICAL_SEWING_INTERFACE_v01.json",
+      "sha256": "6acca60408b836d71aa032649297a6728bcb2bf6655fe0fad7becd1f2594d52c"
+    }
+  ],
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 1,
+  "new_proofs": [
+    {
+      "path": "review/work/P6_REPLICA/JTCanonicalPacketBoundarySource_20261111_v01.md",
+      "sha256": "2f0c09f1ae9982ae201cf61c2955d90b6e91ccb1082edbac531ccfc44b8614e7"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTEOWProcessedGravitationalSewing_20261111_v01.md",
+      "sha256": "3e46db7f8d619b15b9dfcca460ade8e0a9976e1fc3b0e3fbc3bb4aab4cfa6da6"
+    }
+  ],
+  "new_regulator_margin_calculations": 1,
+  "new_substantive_delta_acceptances": 1,
+  "next_direct_construction": "Derive the actual intrinsic connected four-copy JT replica contribution for the SAME canonical packet/activation/bath process at release times u1,u2, with nested F22 seams and SAME external B,C/full references. Specify topology and Euler/S0 weight independently of apparatus Gaussian pairings, compute disconnected and leading connected OWN-normalized amplitudes, and control the omitted contribution in an explicit regime. Any topology completion/model change needs its actual source/normalization return. No more packet/Haar/control helpers, old review replays or renaming Wick contractions as wormholes.",
+  "next_owner": "/root/jt_connected_contour",
+  "not_claimed": [
+    "No original island law: this source gives an exact counterexample, allowed by comparison criterion.",
+    "No intrinsic replica-wormhole/genus/geometric-island saddle from canonical fixed-topology or apparatus Gaussian contractions.",
+    "No old microscopic native PSSY source or q-loggas/Dirac recognition transfer, no old q/M limit imposed on new canonical cut.",
+    "No local autonomous Hawking/area, infaller smoothness, decoder hardness or full WCE independence from the controlled packet ensemble.",
+    "No full-goal completion or literature-novelty/Lean claim."
+  ],
+  "old_producers_replayed": 0,
+  "original_endpoint": "Original proposal2.4 gravitational two-time/continuation/concentration/finite-island row return, plus retained Dictionary3.3(2) continuum replica-topology duty. Criterion scopes unchanged.",
+  "recorded_utc": "2026-11-11T11:28:26.383781+00:00",
+  "repeated_accepted_reviews": 0,
+  "schema": "six-birds-canonical-JT-packet-gravitational-return-v1",
+  "scope": "Actual fixed-topology canonical JT/EOW with independently specified nonlocal packet-cap/adjoint, finite label/bath and external Gaussian apparatus interactions. Same-source full-reference normalized receiver and quantitative continuum source-cut/word return. Intrinsic connected replica-topology/saddle duty remains open.",
+  "six_birds_certificate": {
+    "applicability": "Positive full heat cap, bounded fixed filters, smooth actual canonical packets, independently declared cap/adjoint source vertices, all references and moving support; explicit physical primitive/cost scope.",
+    "diagnosis": "Old finite-rank H-commuting selector is outside canonical continuous-spectrum JT domain; boundary Haar laws alone do not recognize it.",
+    "independent_law": "Sourced canonical JT KL/geodesic-cut/half-disk/EOW-cap transform and gluing, plus bounded perturbation/Dyson and Bessel tails.",
+    "intervention": "P2/P3/P5: fixed compact-energy canonical packet carrier, explicit changed external source, noncommuting full-H moving frame, and actual cap/cut contour sewing.",
+    "original_requirement": "Actual gravitational row recognition and original finite/island supported comparison, while retaining separate named replica-topology duty.",
+    "return": "Pointwise OWN-normalized gravitational bath/reference state equals accepted finite pulse receiver; deterministic source regulators preserve original S2 event and strict row discrepancy."
+  },
+  "status": "ACCEPTED_GRAVITATIONAL_ROW_RECOGNITION_AND_ORIGINAL_COMPARISON_REQUIREMENT_COMPLETE",
+  "unchanged_accepted_parent": {
+    "path": "bridges/replica/gravitational_return/JT_EOW_TWO_FRAME_ORIGINAL_RETURN_v01.json",
+    "sha256": "11df7ae67a91c1c167d1c4987039074897c650edcc2ba7dd9f1662397e95d781"
+  },
+  "unchanged_accepted_parent_review": {
+    "path": "review/P6_JT_EOW_TWO_FRAME_ORIGINAL_RETURN_REVIEW_20261111_v01.md",
+    "sha256": "311b01ef95a058794475bfa1e045b3d0c296ea41ab6a598c6853823b8ec052c2"
+  }
+}

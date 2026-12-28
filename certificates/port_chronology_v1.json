@@ -1,0 +1,4121 @@
+{
+  "controls": {
+    "changed_within_site_order_rejected": true,
+    "spent_bank_reuse_rejected": true
+  },
+  "exact_coverage": {
+    "complete_probability_mass": "1",
+    "complex_reference_block_returns": 256,
+    "early_late_event_order": true,
+    "native_T_after_fine_returns": 16,
+    "operator_returns": 256,
+    "two_call_visible_histories": 256
+  },
+  "milestone": "P9.SMOOTHNESS",
+  "milestone_accepted": false,
+  "old_model_runs": 0,
+  "original_milestones_complete": 77,
+  "rows": [
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "9092ed806bdbe324bbbc5b0f66c8806ba0e24bed39f895a7d31f6ef2ca317178",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "operator_sha256": "a24c7061d6c3e30d1d749d304601cb862a8fdea3bdb143e6d1c0baef5087b2c2",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "4087b1d27d0abc69634f83c881328730f6cefb1da7219966b34e6a55ebe4e67b",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "operator_sha256": "f3ec5d2f4120ee359c03e41fc8a7e10eaf12d54a90a020eb022679770942f767",
+      "probability": "1/5184",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "831555679d25071c6d3fc61c27e062c0bfa41b1313bfa0144a74fbec52f62aba",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "546f14173982fdbee92a250e40c098ecfe52fe2dbebbdd4154757a6b98c0a4c1",
+      "probability": "1/162",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "9f5e2f7807eb6eeff0d2612dc6509c91d69b3f83e8ca01d469b36c045fbcb147",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "fd2c78512b8417893f47a78135b6a6289b2cdae774736fb3605516f2c8bbcf72",
+      "probability": "2/81",
+      "second": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "operator_sha256": "d183a6a8564668fabe65b7206a56862050df1d43d6e93d954c0afc478ed8a9eb",
+      "probability": "0",
+      "second": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "schema": "bh-port-chronology-v1",
+  "scope": "Exact finite private-bank/local-order two-call model and declared collector clock arithmetic. Not an all-word interpreter proof, field PDE, calibration, material stress or coupled evaporation solution.",
+  "source_hashes": {
+    "scripts/check_port_chronology.py": "556d97e7e3657f1b35dd9e42db0032caaba6ed1fdc9151b19b760118bd672ecb"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "accepted_utc": "2026-11-17T11:53:44.151165+00:00",
+  "background": "G_Z=\u2212C_s,Z(r)^2*(F_s,Z(r)\u22122*m_Z(v)/r)*dv^2+2*C_s,Z(r)*dv*dr+r^2*dOmega^2; M_Z=ell_p*exp(Z^2); one fixed finite scaled T>274.",
+  "composition": [
+    "actual global free/relative/core source estimates with controlled Z coefficients",
+    "global B\u221e1 base embedding and exact-solution full-inverse high-norm absorption",
+    "finite-order uniform incoming/FIO/host correction and positivity/CCR C\u00b2 diagonal",
+    "fixed physical subtraction scaling; optional exact stationary-horizon local-tensor cancellation"
+  ],
+  "endpoint": "For each one fixed finite T>274, for the SAME current-enriched static family/compatible incoming N4 host on GIVEN G_Z, there exist B0,B1,Z0 independent of Z such that all four physical radial-null stress contractions on the protected scaled tube are bounded by hbar/M^4*(B0+B1*abs(log(M/ell_p))) for Z>=Z0. No actual terminal slot is certified merely by T>274.",
+  "full_goal_complete": false,
+  "id": "CURRENT_UNIFORM_HORIZON_N4_SOURCE_RETURN",
+  "independent_review": {
+    "path": "review/P9_UNIFORM_HORIZON_SOURCE_REVIEW_20261117_v01.md",
+    "sha256": "f232846936fefa069140b8c5c88d29006da635181ef394b34db21c5485d4f7aa"
+  },
+  "new_Lean_exports": 0,
+  "new_accepted_core_physical_children": 0,
+  "new_accepted_mathematical_inputs": 1,
+  "new_full_model_families": 0,
+  "new_full_physical_duties": 0,
+  "new_independent_proof_reviews_completed": 1,
+  "new_original85_rows": 0,
+  "next_return": "Actual constrained coupled source/metric evolution and original native/reference instrument on the unchanged calendar; the estimate on GIVEN G does not supply an unknown-history causal inverse or bound the full interacted source.",
+  "null_normalization": "k_Z=partial_v+(C_s*F/2)*partial_r; exact stationary horizon k_Z=partial_v.",
+  "optional_strengthening": "On the exact stationary nondegenerate horizon, local time-even scale tensors have zero null contraction, allowing B1=0 there; not needed for neighbourhood acceptance.",
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_static_source_tame_return_20261117/DERIVATION.md",
+      "sha256": "e78f245bfbf60e15eaab84fda217ed7fd3c259cdf59369f73be9f131f6c9fe8a"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_static_source_tame_return_20261117/RESULT.md",
+      "sha256": "1183fa914027694e4ad4036f413b308fccc4c1f65c2c8efde05a1f37b4a13888"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_static_source_tame_return_20261117/SELF_PASS.md",
+      "sha256": "a2209ef8afa939a16825dbaa7709acc8f4de5e51cc4214fd77dd799fd6b69bd8"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_static_source_tame_return_20261117/SOURCE_PINS.json",
+      "sha256": "57f42959c776576c74a81dace7cbb6dcb54059b5a95fdc166c7222c14a60cddd"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/GlobalBesovEinsteinClosure_WORKING.md",
+      "sha256": "dfc8733d532e6a1c7c0c35e844c2b05c0f5e5992c7f8dda6f12a1a67ede12109"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/UniformIncomingHorizonStress_WORKING.md",
+      "sha256": "dc90c1ef54911d239d3991399048df514bd89cb5cad0f2a81db1dca4dbac4399"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_horizon_flux_scaling_return_20261117/DERIVATION.md",
+      "sha256": "42dd0cca2ae9ffc723dc957717b16216743302b467d22f053599fa2babe14b2c"
+    },
+    {
+      "path": "closure/smoothness_adapter/CURRENT_INCOMING_HADAMARD_SOURCE_RETURN_v01.json",
+      "sha256": "b8ce1e7f3f021c5053b3637046b7273e0e6993c9a782f50d72ee55559aee6b90"
+    },
+    {
+      "path": "closure/smoothness_adapter/CURRENT_ENRICHED_FLUX_STATIC_SOURCE_RETURN_v01.json",
+      "sha256": "88c348b19c8e1a6dd660644a5f27e4d320ae532f074c55643f68798dd65c02e8"
+    }
+  ],
+  "pulse_quantifier": "For each ONE fixed smooth dimensionless Hhat>=0, support[0,d],0<d<=1/4,integral1, chosen before Z: m_Z(v)=M_Z*integral_(-infinity)^((v-S)/M_Z)Hhat; delta_Z=d*M_Z. Constants may depend on Hhat,d. No uniform claim for Z-dependent pulse shapes,delta/M\u21920 or unbounded scaled pulse jets. Broader original pulse scope remains unresolved.",
+  "review_artifact_pins_verified": 21,
+  "review_pins": {
+    "path": "review/work/P9_SMOOTHNESS/uniform_horizon_source_acceptance_20261117/REVIEW_PINS.json",
+    "sha256": "810021d428ad57634b6d9a1beca8d934967955e7130b5ab825b95f3ee8df051d"
+  },
+  "reviewer_clean_context": true,
+  "reviewer_model": "gpt-6.1-sol",
+  "reviewer_reasoning_effort": "high",
+  "reviewer_task": "/root/uniform_horizon_source_acceptance_20261117",
+  "schema": "six-birds-bh-local-mathematical-input-return-v01",
+  "scope_guards": [
+    "G_Z is prescribed, not a coupled Einstein history or an evaporating completion",
+    "N4 theorem is the specified incoming host; unmatched original D/F preparations and active apparatus/field changes require their own total-source return",
+    "no Hawking rate or total apparatus NEC supplied",
+    "no actual original fixed hardware embedding, late release, whole-radiation, core completion or C4 supplied",
+    "no claims of uniformly bounded constants at every unbounded regularity order; one finite readout order is selected",
+    "optional B1=0 on exact stationary horizon is stronger than requested neighbourhood polylog bound",
+    "B0,B1,Z0 are finite existential constants, not certified numerical hardware capacity/tolerances or a literal numerical mass threshold.",
+    "Host stress does not bound original D/F encodings, active apparatus or apparatus-induced field changes; retain these in T_extra.",
+    "Finite scaled T does not cover M-dependent Hawking-lifetime windows or certify the actual terminal slot.",
+    "The broader original pulse class remains tracked; fixed scaled pulse is not a narrowed completion of it."
+  ],
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_PRESCRIBED_BACKGROUND_N4_HOST_UNIFORM_HORIZON_STRESS"
+}

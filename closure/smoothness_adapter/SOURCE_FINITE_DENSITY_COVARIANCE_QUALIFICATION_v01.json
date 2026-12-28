@@ -1,0 +1,51 @@
+{
+  "schema": "bh-source-finite-density-covariance-qualification-v1",
+  "updated_utc": "2026-11-13T18:43:38.236511+00:00",
+  "status": "NEW_SPECIFIC_SOURCE_APPLICABILITY_HINGE_UNRESOLVED; PRIOR_FULL_SOURCE_PROMOTION_NOT_CURRENTLY_JUSTIFIED",
+  "parent_obligation": "SMOOTH_INSERTED_TOTAL_STRESS",
+  "original_criterion_unchanged": true,
+  "exact_unpaid_implication": "Finite projected loaded support Euler plus displayed VALUE/trap reference Euler do not establish vanishing LOCAL embedding Euler residual and local metric/dilaton Ward identity for the selected finite-density interpolation.",
+  "evidence": {
+    "path": "review/work/P9_SMOOTHNESS/finite_density_ward_hinge_20261113/FiniteDensityWardHinge_20261113_v01.md",
+    "sha256": "b24ea219834cbf518972c9e09d56cdbe8386e302773d4e3467a9d1d1a58fa66b"
+  },
+  "actual_selection_ambiguity": "Ambient finite interpolation is not closed under arbitrary spacetime diffeomorphisms. Inverse-reference interpolation is covariant, but then the induced bare/kinetic/profile reference reactions are additional to the displayed trap reaction. The written source has not supplied their principal/loaded-solution analysis.",
+  "verified_diagnostic": "Smooth conformal finite body with actual positive trap at F=0 and actual free finite-energy references solves all retained finite projected Euler equations but has nonzero local dust stress divergence. General finite-basis annihilator proves this is not a translation-only artifact. This refutes the universal source-law implication, NOT a direct counterexample to the full original fixed BH programme.",
+  "exact_repair_identity": "Y=chi_Z^-1(q[a]) gives j_Z^ind=−push(E_Y*(Dchi)^−1*D_Zchi); its contraction with gradZ equals−push(E_Y). Full induced reference Euler then restores the local Ward identity. This law is proved; existence/error/resource applicability to the selected ORIGINAL loaded model is unpaid.",
+  "constructive_repair_diagnostic": {
+    "proof": {
+      "path": "review/work/P9_SMOOTHNESS/finite_density_ward_hinge_20261113/root_repair/ExactRelationalRodBalance_v01.md",
+      "sha256": "624a2fe7b88e8e81b92c9661c5c0f1a922e129cc4dde80f27e8623c035a94a49"
+    },
+    "script": {
+      "path": "review/work/P9_SMOOTHNESS/finite_density_ward_hinge_20261113/root_repair/check_exact_rod_balance.py",
+      "sha256": "846742703739595c2f006175e587faadf78d07824338abbe691624d389f82bb6"
+    },
+    "checks": {
+      "path": "review/work/P9_SMOOTHNESS/finite_density_ward_hinge_20261113/root_repair/ExactRodBalanceChecks_v01.json",
+      "sha256": "7c15c9390c0b145349dafb26ea5bae56fd2c7d9f61be30a7880742fb3b713713"
+    },
+    "gain": "One complete static finite body plus positive loaded rod/clock on a specified conformal geometry has exact pointwise total Ward cancellation; nine exact symbolic controls PASS.",
+    "scope": "Explicit direct-clock diagnostic reference variant and finite causal data, not the original ratio-clock full quantum programme or coupled gravity. No source closure from this toy."
+  },
+  "prior_source_receipt": {
+    "path": "closure/smoothness_adapter/INSERTED_TOTAL_STRESS_RETURN_v01.json",
+    "sha256": "24ca7b0d5b34fb9aec30496c09b52cf502bb61943ce97d32f05be42003495248"
+  },
+  "prior_review_receipt": {
+    "path": "review/P9_INSERTED_TOTAL_STRESS_ACCEPTANCE_20261113_v01.md",
+    "sha256": "8b107862a5b288a9b3aadfbe825a210e680c6bf14a6fc4353c889f76ec1a6bc6"
+  },
+  "current_scope_of_prior_acceptance": "Historical acceptance is preserved. Unchanged source-form, quantum/hardware, mass/clock identities and conditional proofs carry. Current promotion to selected locally conserved FULL finite-density source requires the specific covariance/loaded-reference hinge; do not use the old accepted status alone to skip it.",
+  "dependent_coupled_claims": "Claims identifying early/core/pause/R2 or other coupled geometry with the selected FULL apparatus source are now conditional on resolution of this source hinge. Their mathematical estimates/conditional implications and historical reviews are preserved; they are not independently re-reviewed or deleted.",
+  "not_affected": [
+    "Finite A-C/T1-T9 Lean/model theorems and accepted conditional Stage1 closure",
+    "Given-history quantum/hardware/instrument constructions at their stated scope",
+    "Exact free-core/current/potential/smearing laws conditional on their documented data/source hypotheses"
+  ],
+  "acceptance_policy": "This is a concrete NEW mathematical source failure/ambiguity at the SAME criterion, not a new physical completion gate or a broad repeat review. One construction agent plus root independent exact diagnostic/repair checks; no extra reviewer spawned.",
+  "next_action": "Repair the ORIGINAL finite-density source at its unchanged conserved-source criterion before another global continuation. Select explicit dynamical-reference-coordinate interpolation Y=chi_Z^-1(q[a]) and differentiate the SAME complete action at fixed finite coefficients; retain induced j_Z=−push(E_Y*(Dchi)^−1*D_Zchi) for bare rest/kinetic/cap/profile/programme terms, not trap values alone. Prove the actual loaded original ratio-clock reference/finite-body/quantum equations with those derivative/principal reactions, uniformly on the original admitted finite geometry/programme hull and with the original all-context error/resource return. Old value-only semilinear wave-map estimates cannot be reused without this check. Positive reference kinetic dominance and exact chain-rule covariance are available; the exact static rod toy is a diagnostic variant, not the original source solution. Preserve original quantum inventories/data, existing error criteria and accepted conditional laws. No more side variants, global clock/work criteria, repeated broad reviews or Fable. Once this original source application is paid, resume original coupled global/late A/F/D endpoint.",
+  "full_original_goal_complete": false,
+  "new_original85_credit": 0,
+  "new_full_duty_credit": 0
+}

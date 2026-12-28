@@ -1,0 +1,95 @@
+{
+  "UV_proof": {
+    "path": "review/work/P7_EVAPORATION/JTRadiationReplicaUVReturn_20261110_v01.md",
+    "sha256": "4da94ad0b9682e5e67d25ce20ab33a71b6548f73d69549d343c70d92c78e842d"
+  },
+  "accepted_clock_parent": {
+    "path": "bridges/replica/gravitational_return/JT_FINITE_JUNCTION_AND_EVAPORATION_CLOCK_RETURN_v01.json",
+    "sha256": "765b7d9757dc2e95cbd2b50634072ec0dbe0393580b310581503943b9ca1df56"
+  },
+  "after": "Same-source finite CAR densities and physical four-copy F22 are explicit, including source/background averaging distinctions and the fixed physical receiver. The actual insertion/conditional clock force is derived. Finite mode/local interval equality is refuted, and raw all-mode purity has a quantitative zero limit with explicit positive leakage/bandwidth prices. Actual coupled-gravity source, saddle and normalization/continuation return remain unpaid.",
+  "before": "The actual transparent-JT source/clock/retained-radiation atom was bridged, but no complete finite receiver density/F22 or exact physical replica insertion/continuum-receiver return was yet supplied for that source. Importing a local interval saddle would leave its observable applicability unpaid.",
+  "broad_original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved_at_declared_transparent_JT_semiclassical_scope",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "control_source": {
+    "path": "review/work/P7_EVAPORATION/jt_radiation_replica_controls_v01.py",
+    "sha256": "bdfaba60a2caa6f6e786e76f723a0d3173d5dd96424e9c1e199c532901d4bbe8"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_radiation_replica_controls_v01.json",
+    "sha256": "451467c5a0dc5aac72fb967a9f5b57a6a032879d8d2d1a0327ecf4ac434ca8ee"
+  },
+  "defect": {
+    "path": "review/work/P7_EVAPORATION/JTRadiationReplicaDefect_20261110_v01.md",
+    "sha256": "bd0d925135f87ef1fe18d930d02db2104443f8e60b108c947593b968397a206a"
+  },
+  "discriminating_controls": 4,
+  "exact_identities": 19,
+  "first_unpaid_original_return": "Actual common gravity+matter preparation/normalizer and OFF-DIAGONAL forward/backward Dirac influence with this physical finite-rank insertion, including phase/anomaly and actual admissible contours. The diagonal covariance functional does not supply it.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": {
+    "full_original_atom_gain": false,
+    "model_receiver_gain": "Actual normalized same-source quantum observable/readout child constructed, rather than inferred from stress.",
+    "novelty": "No new universal field-theory law claimed; explicit constructive source/observable applicability and quantitative obstruction for the actual declared branch.",
+    "strategy_changing": "A standard local interval saddle cannot be imported for the actual finite receiver, and strong mode completeness alone cannot return its raw purity. Next route must build actual nonlocal influence or a justified renormalized composite."
+  },
+  "independent_review": null,
+  "new_compiler_runs": 0,
+  "new_exact_new_insertion_repairs": 1,
+  "new_external_lookups": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "new_public_Lean_theorems": 0,
+  "numerical_sanity_cases": 8,
+  "numerical_scope": "Actual accepted finite-join output reused as post-source E1; numerical clock/quadrature/purity/Fock/force checks are sanity, not rigorous quadrature or UV/gravity bounds. UV conclusion has an analytic positive-operator proof.",
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumers": [
+    "REPLICA_CONTINUUM_JT_EINSTEIN",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "original_requirements_waived": false,
+  "proved_returns": {
+    "UV": "For fixed physical dyadic H1 packets, explicit nu=7/(1280pi\u00b2) outside-source leakage gives p_T,n<=exp(-7Nn/(640pi\u00b2)), F22_n<=exp(-7Nn/(320pi\u00b2)). Any complete finite-mode exhaustion has raw purity0. Source derivative window earned from accepted Emax, not fitted to a purity.",
+    "actual_defect": "Signed mode seam I+(T2-I) tensor P_E is finite rank/bilocal. Full physical partial SWAP includes correct spectator/Klein parity in original copy ordering. Source pullback retains actual ramp/clock and packet incidence.",
+    "actual_receiver": "Actual outgoing two-port covariance -> nested physical packet CAR modes -> positive trace1 Gaussian densities and normalized det(I-C+CL) boundary functional -> actual physical four-copy F22. Same early/late source coherences retained.",
+    "averaging": "Fixed-background product, retained common-background average and purity of averaged density separated. General noncommuting covariance overlap exact; a mixture need not remain Gaussian. No background law is supplied as quantum JT integration.",
+    "local_cut_failure": "Finite rank cannot equal nonempty interval multiplication or its local-welding conjugate. Whole-interval geometric twists have a UV Shale failure; this is distinct from the accepted permanent junction IR issue.",
+    "normalization": "Finite densities already trace1; raw purity still tends0. A renormalized local composite needs its own source/regulator/observable/gravity return.",
+    "resource": "Each chosen packet has ||eta_j_prime||\u00b2=12*4^j/L0\u00b2. Finite packet frequency width is priced; infinite receiver is not claimed at a fixed bandwidth. This is not an autonomous detector work lower bound.",
+    "variation": "At fixed physical packets, derive actual bilocal deltaC and delta log p=Tr[(4D-2I)(I-2D+2D\u00b2)^-1 deltaD], bound by2||deltaD||1; independent-copy half force and PSL2 controls retained. Not a connected-saddle solution."
+  },
+  "receiver": {
+    "path": "review/work/P7_EVAPORATION/JTRadiationReplicaReceiver_20261110_v01.md",
+    "sha256": "cd7e1899904300e23822a73b249eb228115168fe916a282e67712e085ee19491"
+  },
+  "recorded_utc": "2026-11-10T16:34:20.942563+00:00",
+  "review_scope": "Distinct adversarial root and construction-lane self-review; no new whole milestone accepted. One NEW physical partial-SWAP spectator-sign repair checked by exact16x16 matrices. Accepted parent reviews carried unchanged.",
+  "schema": "bh-jt-radiation-replica-receiver-defect-and-UV-return-v1",
+  "scope": "SAME accepted driven transparent-JT/free-Dirac source, N integer complex species, fixed physical retarded clock and packets. Finite normalized receiver and conditional fixed-classical-background source functional; no quantum-gravity probability measure or old BH1LR/Delta2/MM/PSSY identification.",
+  "six_birds_certificate": {
+    "applicability": "Accepted independent Dirac inputs and physical u, actual fixed-packet isometries, compact positive clock derivative window earned from Emax. No raw nonlinear purity in a linear Xi calculus.",
+    "construction": "Retain full normalized same-source packet density; pull physical insertion through actual junction/clock; exhibit finite-rank/local-cut split and positive outside-field leakage from explicit dyadic packets.",
+    "exact_unpaid_input": "The physical retained-mode insertion and continuum observation strength were absent; a local interval replacement loses the actual projector and nonlinear determinant limit.",
+    "independent_laws": "Finite CAR/SWAP/trace law, rank invariance, determinant differentiation, positive contraction compression identity, log bound, vacuum projection kernel and H1/Plancherel scaling.",
+    "original_endpoint": "Actual normalized mixed gravitational boundary observable and controlled saddle/limit return in REPLICA_CONTINUUM_JT_EINSTEIN, then matched original finite/island rows.",
+    "return": "Exact model receiver/readout and source force are usable inputs; local interval saddle fails its insertion match at fixed rank, and raw strong mode exhaustion loses nonzero purity. Full nonlocal SK or justified renormalized interval bridge remains explicit."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_RADIATION_REPLICA_20261110_v01/SOURCE_PINS.json",
+    "sha256": "7d35b4e903feb848ced9c4bc62092dfb2b81dc2e91e7c2748c07b88a9c1f1050"
+  },
+  "status": "checked_written_construction_and_strategy_changing_obstruction_self_reviewed",
+  "still_unpaid": [
+    "Coupled quantum JT source/measure and own normalizer; actual nonlocal mixed contour or renormalized geometric composite return.",
+    "Controlled saddle/topology/continuation/uniform remainder and Einstein recognition.",
+    "Matching old source/cut and original finite/gravitational/island conditional rows, concentration and source independence.",
+    "Unmatched observer/physical/validity/C4 consumers."
+  ]
+}

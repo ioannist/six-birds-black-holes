@@ -1,0 +1,251 @@
+{
+  "Lean_Python_interpreter_equivalence_newly_proved": false,
+  "accepted_layer": "review/execution/P9_LAYER_ACCEPTANCE_v01.json",
+  "accepted_parent_reviews_repeated": false,
+  "claims": [
+    {
+      "boundary": "Actual declared sequential experiment on the same normalized post-history source, including all reference blocks and null histories. Sampled outcomes are distinct from statistical entropy coordinates.",
+      "component": "a.operational_future",
+      "module": "SixBirdsBH.Closure.Translation.Law",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.Law.sequential_quantum_return",
+        "SixBirdsBH.Closure.Translation.Law.sequential_joint_return",
+        "SixBirdsBH.Closure.Translation.Law.hiddenness_zero_iff",
+        "SixBirdsBH.Closure.Translation.Law.loss_decomposition",
+        "SixBirdsBH.Closure.Translation.Law.actual_layer_return"
+      ]
+    },
+    {
+      "boundary": "Actual original Renyi-2 entropy in bits factors through the accepted spectrum and admitted original source. The exact statistical entropy coordinate is not a finite-shot probability oracle.",
+      "component": "a.original_entropy",
+      "module": "SixBirdsBH.Closure.Translation.EntropyLaw",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.EntropyLaw.purity_of_charpoly",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.description_code_return",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.bare_entropy_return",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.hiddenness_zero_iff",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.classical_source_return",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.quantum_source_return"
+      ]
+    },
+    {
+      "boundary": "Candidate rows are not installed as actual rows. Support is charged; null rows retain original-prior fallback. Supported terminal absorption does not replace that fallback. Positive deterministic mismatch has infinite unregularized KL.",
+      "component": "b.exact_law",
+      "module": "SixBirdsBH.Closure.Translation.EntropyLaw",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.EntropyLaw.law_zero_iff",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.island_zero_iff",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.island_top_iff",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.null_row",
+        "SixBirdsBH.Closure.Translation.EntropyLaw.terminal_row"
+      ]
+    },
+    {
+      "boundary": "Finite weighted TV equals genuine joint-law TV with the same current marginal. A row pays its actual support mass; no source/design/limit error estimate is invented. No regularized baseline is removed.",
+      "component": "b.finite_law",
+      "module": "SixBirdsBH.Closure.Translation.FiniteLaw",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.FiniteLaw.weightedTV_eq_jointTV",
+        "SixBirdsBH.Closure.Translation.FiniteLaw.weightedTV_bounds",
+        "SixBirdsBH.Closure.Translation.FiniteLaw.weightedTV_zero_iff",
+        "SixBirdsBH.Closure.Translation.FiniteLaw.tolerance_iff",
+        "SixBirdsBH.Closure.Translation.FiniteLaw.supported_row_return",
+        "SixBirdsBH.Closure.Translation.FiniteLaw.deterministic_mismatch_identity",
+        "SixBirdsBH.Closure.Translation.FiniteLaw.island_KL_top_iff_TV_pos"
+      ]
+    },
+    {
+      "boundary": "Three actual recovery targets, with formation purification inaccessible and full diary reference retained. Interior-wire shortages use at-most budgets; no classical/coherent budget equality or code-depth optimality is claimed.",
+      "component": "c.exact_recovery",
+      "module": "SixBirdsBH.Closure.Translation.Recovery",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.Recovery.averaged_measurement_iff",
+        "SixBirdsBH.Closure.Translation.Recovery.classical_source_iff",
+        "SixBirdsBH.Closure.Translation.Recovery.coherent_source_iff_uniform",
+        "SixBirdsBH.Closure.Translation.Recovery.residual_zero_iff_targets",
+        "SixBirdsBH.Closure.Translation.Recovery.zero_interior_boundaries",
+        "SixBirdsBH.Closure.Translation.Recovery.coherent_radiation_channel_boundary"
+      ]
+    },
+    {
+      "boundary": "Unrestricted finite-rank channel optimum includes genuine attainment on the same source. Actual noisy clock certificates are constructed; arbitrary missing certificates grant no numerical value. A NativeSchedule parameter interprets decoder arms, not an unproved identification of noisy source dynamics.",
+      "component": "c.tolerance",
+      "module": "SixBirdsBH.Closure.Translation.RecoveryTolerance",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.certificate_bounds",
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.channel_tolerance_iff",
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.zero_infidelity_iff_exact",
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.exact_certificate",
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.noisy_clock_certificate",
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.noisy_deficit_profile",
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.noisy_earliest_boundary",
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.emitted_input_return",
+        "SixBirdsBH.Closure.Translation.RecoveryTolerance.emitted_native_code_return"
+      ]
+    },
+    {
+      "boundary": "Option Nat retains no-code versus some 0. Before collapse there is no exact channel at any cap/depth; after it the actual compiler is complete only at its proved sufficient paid cap. Same-language witness and all-smaller exclusion are retained.",
+      "component": "d.resources",
+      "module": "SixBirdsBH.Closure.Translation.Status",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.Status.optionalDepth_none_iff",
+        "SixBirdsBH.Closure.Translation.Status.optionalDepth_some_witness",
+        "SixBirdsBH.Closure.Translation.Status.at_budget_iff",
+        "SixBirdsBH.Closure.Translation.Status.status_cases",
+        "SixBirdsBH.Closure.Translation.Status.status_partition",
+        "SixBirdsBH.Closure.Translation.Status.source_radiation_return",
+        "SixBirdsBH.Closure.Translation.Status.before_collapse_exclusion",
+        "SixBirdsBH.Closure.Translation.Status.sufficient_cap_boundary",
+        "SixBirdsBH.Closure.Translation.Status.after_collapse_minimum"
+      ]
+    },
+    {
+      "boundary": "Actual fresh-zero preparation, full native chronology and selected physical/fresh quantum outputs. The accepted classical-record final all-pool trace remains a different interface.",
+      "component": "d.quantum_output",
+      "module": "SixBirdsBH.Closure.Translation.QuantumOutput",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.QuantumOutput.prepared_at_cut",
+        "SixBirdsBH.Closure.Translation.QuantumOutput.at_cut_return",
+        "SixBirdsBH.Closure.Translation.QuantumOutput.code_reference_return",
+        "SixBirdsBH.Closure.Translation.QuantumOutput.code_operational_return",
+        "SixBirdsBH.Closure.Translation.QuantumOutput.code_fidelity_return",
+        "SixBirdsBH.Closure.Translation.QuantumOutput.code_bill_return",
+        "SixBirdsBH.Closure.Translation.QuantumOutput.native_code_fidelity_return"
+      ]
+    },
+    {
+      "boundary": "Same literal code, complete measurement histories, named output wires and exact bills are transported from selected access to actual radiation. No basis-state-only or arbitrary Hilbert-space unitary is a free output chart.",
+      "component": "d.actual_language_return",
+      "module": "SixBirdsBH.Closure.Translation.CodeTransport",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.CodeTransport.prepare_reference",
+        "SixBirdsBH.Closure.Translation.CodeTransport.program_reference",
+        "SixBirdsBH.Closure.Translation.CodeTransport.output_reference",
+        "SixBirdsBH.Closure.Translation.CodeTransport.transport_run",
+        "SixBirdsBH.Closure.Translation.CodeTransport.transport_bill",
+        "SixBirdsBH.Closure.Translation.CodeTransport.coherent_return",
+        "SixBirdsBH.Closure.Translation.CodeTransport.compiler_radiation_return"
+      ]
+    },
+    {
+      "boundary": "An actual native decoder is prefixed by actual source ticks, admitted by explicit independent numeric bounds, and returned with the same full reference/Hole/selected output. Source prefix is the original LegalSchedule; no unproved non-Clifford source-prefix identity is asserted.",
+      "component": "d.admitted_chronology",
+      "module": "SixBirdsBH.Closure.Translation.CodeContext",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.CodeContext.decoder_word_bill",
+        "SixBirdsBH.Closure.Translation.CodeContext.decoder_admissible",
+        "SixBirdsBH.Closure.Translation.CodeContext.context_spec",
+        "SixBirdsBH.Closure.Translation.CodeContext.bare_preparation_branch",
+        "SixBirdsBH.Closure.Translation.CodeContext.bare_preparation_source",
+        "SixBirdsBH.Closure.Translation.CodeContext.completed_output_return"
+      ]
+    },
+    {
+      "boundary": "All admitted contexts and whole handlers are evaluated in an actual inserted sharp diagnostic experiment. No universal numerical zero, G0-to-full-class promotion or original all-time C5 diagnostic/source compatibility match is supplied.",
+      "component": "d.joint_access",
+      "module": "SixBirdsBH.Closure.Translation.Access",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.Access.diagnostic_defect_zero_iff",
+        "SixBirdsBH.Closure.Translation.Access.successful_compiled_branch_return",
+        "SixBirdsBH.Closure.Translation.Access.partner_original_score_iff",
+        "SixBirdsBH.Closure.Translation.Access.partner_separate_access_iff",
+        "SixBirdsBH.Closure.Translation.Access.quantum_instrument_access_iff"
+      ]
+    },
+    {
+      "boundary": "Actual named outgoing/interior wires and trace channel, full reference return, independent fidelity threshold and exact zero convention. Initial/terminal missing-pair endpoints receive no default fidelity. The actual cut2 fixture has fidelity1/4; physical horizon/infalling recognition remains P9.SMOOTHNESS.",
+      "component": "e.correlation",
+      "module": "SixBirdsBH.Closure.Translation.Smoothness",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.Smoothness.labels_ne",
+        "SixBirdsBH.Closure.Translation.Smoothness.pair_availability",
+        "SixBirdsBH.Closure.Translation.Smoothness.pair_coordinates",
+        "SixBirdsBH.Closure.Translation.Smoothness.selector_reference",
+        "SixBirdsBH.Closure.Translation.Smoothness.retained_pair_entry",
+        "SixBirdsBH.Closure.Translation.Smoothness.pair_state_from_retained",
+        "SixBirdsBH.Closure.Translation.Smoothness.actual_bell_probability",
+        "SixBirdsBH.Closure.Translation.Smoothness.deficit_zero_iff",
+        "SixBirdsBH.Closure.Translation.Smoothness.native_fixture"
+      ]
+    },
+    {
+      "boundary": "Distinct matched stationary shell, BMS and geometric density sources retain their units and scopes. Absolute C4, global/evaporation and observer matching remain unvalued. Zero bounded curvature encoding decodes to infinity; no metric or singularity repair is inferred.",
+      "component": "f.stage2",
+      "module": "SixBirdsBH.Closure.Translation.Stage2",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.Stage2.temperature_zero_iff_area",
+        "SixBirdsBH.Closure.Translation.Stage2.firstLaw_zero_iff",
+        "SixBirdsBH.Closure.Translation.Stage2.actual_firstLaw_zero",
+        "SixBirdsBH.Closure.Translation.Stage2.action_zero_iff",
+        "SixBirdsBH.Closure.Translation.Stage2.action_tolerance_iff",
+        "SixBirdsBH.Closure.Translation.Stage2.actual_action_tolerance",
+        "SixBirdsBH.Closure.Translation.Stage2.curvature_value_return",
+        "SixBirdsBH.Closure.Translation.Stage2.curvature_value_limit",
+        "SixBirdsBH.Closure.Translation.Stage2.singular_zero_encoding_return"
+      ]
+    },
+    {
+      "boundary": "Independent component targets precede residual definitions. Extended KL nats, interior-wire counts and fidelity/TV probabilities remain typed and are not summed. Resource, joint-access and Stage2 coordinates retain their own translators. Final gravitational closure and its independence/source obligations remain unfinished.",
+      "component": "assembly",
+      "module": "SixBirdsBH.Closure.Translation",
+      "roots": [
+        "SixBirdsBH.Closure.Translation.core_translation",
+        "SixBirdsBH.Closure.Translation.outside_window_translation",
+        "SixBirdsBH.Closure.Translation.post_collapse_optimum",
+        "SixBirdsBH.Closure.Translation.approximate_translation",
+        "SixBirdsBH.Closure.Translation.overBudget_translation"
+      ]
+    }
+  ],
+  "contract": "closure/translation/CONTRACT.json",
+  "criterion": "Both directions where equivalence claimed; support, units, exceptions and component zero conventions fixed; open components absent from numerical claims.",
+  "exact_witness": {
+    "branches": 8,
+    "byte_identical": true,
+    "certificate": "certificates/translation_quantum_output_v1.json",
+    "checker": "scripts/check_translation_quantum_output.py",
+    "contexts": 6,
+    "contract": "closure/translation/TOY_MODEL.md",
+    "corruptions_rejected": 18,
+    "old_model_runs": 0,
+    "producer": "src/six_birds_bh/translation_quantum_output.py",
+    "receipts": [
+      "review/execution/P9_TRANSLATION_v01/QUANTUM_OUTPUT_a1.json",
+      "review/execution/P9_TRANSLATION_v01/QUANTUM_OUTPUT_REPRODUCE_a1.json"
+    ],
+    "reproduce": "make translation-quantum-output"
+  },
+  "full_goal_complete": false,
+  "milestone": "P9.TRANSLATION",
+  "new_modules": 14,
+  "original_milestones_complete": 76,
+  "public_theorems": 139,
+  "queried_roots": 241,
+  "retained_original_consumers": [
+    "P9.SMOOTHNESS",
+    "P9.INDEPENDENCE",
+    "P9.EXACT",
+    "P9.APPROX",
+    "P9.RESIDUE",
+    "P9.AUDIT",
+    "P7.C2_ADAPTER",
+    "P7.C4_ADAPTER"
+  ],
+  "retained_physical_atoms": [
+    "REPLICA_CONTINUUM_JT_EINSTEIN",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+    "SCR_PHYSICAL_DYNAMICS_RECOGNITION",
+    "SCR_PRIOR_UNIFORMITY_MATCHING",
+    "SCR_HARDNESS_INPUT",
+    "SCR_SMOOTHNESS_INPUT",
+    "TEMPERATURE_ABSOLUTE_C4_MATCH",
+    "actual Hawking/gravitational thermal-package identification",
+    "physical observer/operation/resource/J_D and global/evaporation recognition",
+    "original full-class/time C5 classical or quantum diagnostic/source compatibility"
+  ],
+  "review_policy": "Root owns routine proof repair and focused compiler checks. One independent original-criterion acceptance review after all relevant checks; accepted unchanged reviews/evidence carry forward.",
+  "schema": "bh-componentwise-translation-results-v1",
+  "scoped_check": "review/execution/P9_TRANSLATION_v01/SCOPED_COMPONENT_CHECK.json",
+  "status": "all_relevant_checks_passed_candidate_pending_independent_acceptance",
+  "total_original_milestones": 85
+}

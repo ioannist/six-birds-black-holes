@@ -1,0 +1,87 @@
+{
+  "after": "Exact source-unitary flattening makes the formal contact chi-independent while retaining a positive quantum kinetic connection and the actual full-source heat cutoff. The actual two-charge CAR cancellation now returns to the original nested F22 second coefficient, with explicit surviving real contact and PV terms and a heat-independent fixed-C bound. The actual sea memory and growing-order estimates reject a Markov/fixed-mark shortcut. No all-order coupled or joint semiclassical limit is proved.",
+  "before": "Fixed-cutoff whole F22 and fixed-heat freezing/mismatch were proved; the physical heat-removal cancellation and useful flattened contact carrier were absent.",
+  "control_source": {
+    "path": "review/work/P7_EVAPORATION/jt_flat_contact_nested_uv_controls_v01.py",
+    "sha256": "aae7333b7ebcda2e1584f6ca7f7942b2819ef8fd2393de13772d378f102a1ae8"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_flat_contact_nested_uv_controls_v01.json",
+    "sha256": "5d50494694eaeedd95eb967ac124776c0d155f42131ed23ebaaa22aa13449ba9"
+  },
+  "critical_scope_limits": {
+    "all_order": "Unproved: full eta=1 receiving heat limit, higher nonidentity/overlapping source clusters, actual joint-C estimate, required work/phase/both-port return.",
+    "domain": "J3 need not preserve an independently defined point-contact operator domain; no naive Hamiltonian sum accepted.",
+    "evidence": "16 exact,5 discriminators,3 scalar integral sanity controls; no full quantum-JT F22 numbers or numerical interval certificate.",
+    "original_atoms": "Clock acceptance carried. Other THREE replica atoms unproved; no original requirements waived."
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "direct_target_gain_at_second_original_receiving_coefficient_only",
+    "strategy_changing_actual_sea_memory_and_growing_order_obstructions",
+    "enabling_exact_canonical_rewrite_with_unpaid_mixed_domain"
+  ],
+  "independent_reviews_started": 0,
+  "joint_return_obstruction": {
+    "path": "review/work/P7_EVAPORATION/JTJointSemiclassicalSourceReturn_20261110_v01.md",
+    "sha256": "c35a173a2205a27332381c2411b32eba5236be06b97fbe17bc85217a97273859"
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Construct a FULL resummed return for the SAME flattened canonical JT-Dirac/bath source and ORIGINAL nested receiver. The exact carrier is Hflat=(pchi-2J3)^2/(8C)+q^2+L, Aflat=psi_p(0), with the ACTUAL full-Hflat heat factors retained. Seek a covariant contact form/dynamics with mixed kinetic domain, or prove a uniformly summable connected-contour/actual-state estimate retaining the sea PV memory and nonidentity/overlapping OPE channels. The second receiving/F22 coefficient is now UV-finite; do not extend that paid branch with more fixed coefficients or controls. Do not infer full eta=1 convergence from Taylor coefficients, fixed-mark semiclassical limits, a Markov replacement or a guessed a(C). A genuine scalar phase may be quotiented, but its all-order sufficiency and required work/source/both-port matching must be earned. Prove a faithful joint heat/source/semiclassical return, then the original mixed gravitational saddle/continuation/uniform remainder. Preserve all topology, finite/island, source independence, observer, Einstein and C4 duties. No new emitter, paper writing, repeated review or stronger all-state completion gate.",
+  "novelty": "No literature priority claim. Standard conjugation/CAR/density differentiation applied to the specified source; exact target returns derived here.",
+  "old_scientific_producers_or_reviews_replayed": 0,
+  "parents": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_FULL_MIXED_GRAVITATIONAL_FUNCTIONAL_AND_HEAT_FREEZING_RETURN_v01.json",
+      "sha256": "4306deac4f15cbdbd332bd6d1ed713c51807314967e0e7a4d053c56620ac359d"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_DIRAC_HEAT_BOUND_AND_AMPLITUDE_REMOVAL_RETURN_v01.json",
+      "sha256": "8822d19c52bf5accbbb2bdfd0618341e51a92daea682d370a71ed689ba8c2106"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_REGULATED_QUANTUM_SOURCE_AND_MEASURE_APPLICABILITY_RETURN_v01.json",
+      "sha256": "6a97422bee3ef86668c2ed4a38965bb058b05fab1ce02c7134832e614e082ca0"
+    }
+  ],
+  "proved_returns": {
+    "actual_sea_obstruction": "Each physical half-line sea contraction has1/(2pi it)+O(delta^2/|t|^3), logarithmically divergent absolute memory and nonzero PV contact kernel. Required Gough-Sobolev integrability fails.",
+    "exact_flattening": "S(chi)=exp[i(-chi+log(2C))J3]; S*HR S=(pchi-2J3)^2/(8C)+q^2+L; S*AR S=psi_p(0). Actual Ta transforms with Hflat in BOTH heat factors.",
+    "growing_order_obstruction": "Under candidate aC->0 at fixed delta, nonzero I_lambda, the available whole-Dyson certifying degree satisfies K/sqrt(C)->infinity. Fixed-mark source asymptotics cannot be interchanged using that certificate.",
+    "identity_density": "D_E=sinh(2pi sprime)/[2pi(cosh(2pi s)+cosh(2pi sprime))]; exact J0,J1 deficit moments. tau I_tau(H)->I/(2pi) strongly, norm defect remains1/(2pi).",
+    "original_nested_F22": "B_eff=2[P_L iota_E(rho_E0)+P_E rho_L0]; zero first receiving derivative gives [eta^2]F22=omega_bath(Q_a(B_eff)); no Gaussianization or disjoint-bank replacement.",
+    "phase_quotient": "A genuine state-independent scalar counterterm exactly cancels from receiving densities/F22. Ray-distance error implies F22 error<=8 d_ray. Complete counterterm/work matching not inferred.",
+    "physical_receiving_cancellation": "C_a=1/[2pi(2a+ir)]+F_a, F_a bounded uniformly in a at fixed C,beta. Actual X+Y vanishes linearly at coincident times. Full second receiving coefficient converges in bath operator norm.",
+    "surviving_contact_and_memory": "Contact term (1/2) integral lambda^2(b*Bb+bBb*-rdelta^2B); finite PV term and HH regular remainder retained. These are not the full driven source generator."
+  },
+  "recorded_utc": "2026-11-10T20:17:59.653636+00:00",
+  "review": "Distinct adversarial self-passes on new construction and consuming return; unchanged accepted reviews carried. Initial exact-control syntax and a degenerate discriminator were repaired with focused checks only; no new independent milestone review.",
+  "root_proof": {
+    "path": "review/work/P7_EVAPORATION/JTFlatContactAndNestedUVReturn_20261110_v01.md",
+    "sha256": "26bfaa83ea2342416c2f41ee814a5ce2630c217eebe02ba137c54985332fa40e"
+  },
+  "schema": "jt-flat-contact-original-nested-uv-return-v1",
+  "scope": "Same canonical HH/JT/free-Dirac/bath source; exact gauge at every positive regulator, second receiving coefficient heat limit at fixed C,beta,delta,T. Original E subset L retained.",
+  "six_birds_certificate": {
+    "applicability": "Same source and Hflat heat, actual HH charge conjugation, physical finite-width bath and original nested banks. Source state/algebra/H_L conjugated together; no white-noise or rank-one-emitter substitution.",
+    "chosen_moves_before_construction": "P1 exact canonical dilation gauge; P3 retain both charged/PV routes and contour order; P5 return full finite density rather than covariance and permit only genuine global phase quotient; P6 control the original nested coefficient.",
+    "endpoint": "Original complete normalized same-source mixed gravitational readout with physical source and controlled joint/saddle return.",
+    "independent_law": "Positive-form unitary conjugation and actual Mobius primary law; exact actual HH Gamma density plus bath CAR; finite-density purity differentiation.",
+    "remaining_return": "Construct a FULL resummed return for the SAME flattened canonical JT-Dirac/bath source and ORIGINAL nested receiver. The exact carrier is Hflat=(pchi-2J3)^2/(8C)+q^2+L, Aflat=psi_p(0), with the ACTUAL full-Hflat heat factors retained. Seek a covariant contact form/dynamics with mixed kinetic domain, or prove a uniformly summable connected-contour/actual-state estimate retaining the sea PV memory and nonidentity/overlapping OPE channels. The second receiving/F22 coefficient is now UV-finite; do not extend that paid branch with more fixed coefficients or controls. Do not infer full eta=1 convergence from Taylor coefficients, fixed-mark semiclassical limits, a Markov replacement or a guessed a(C). A genuine scalar phase may be quotiented, but its all-order sufficiency and required work/source/both-port matching must be earned. Prove a faithful joint heat/source/semiclassical return, then the original mixed gravitational saddle/continuation/uniform remainder. Preserve all topology, finite/island, source independence, observer, Einstein and C4 duties. No new emitter, paper writing, repeated review or stronger all-state completion gate.",
+    "return": "Exact source equivalence, fixed-C heat removal of Q_a(B_eff)=[eta^2]F22_a, and explicit full-limit gaps.",
+    "unpaid_hypothesis": "All-order coupled heat/semiclassical estimate, not an isolated identity channel or fixed-mark asymptotic."
+  },
+  "source_UV_proof": {
+    "path": "review/work/P7_EVAPORATION/JTQuantumContactUVReturn_20261110_v01.md",
+    "sha256": "04e4fffae2f8d6ad8d6a11e8bd93002da8a7e7ffd9cd0493f4ec2e5295238dcc"
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_FLAT_CONTACT_NESTED_UV_20261110_v01/SOURCE_PINS.json",
+    "sha256": "621b870fcf1b986cf1c37c89bdaee1adc662bc8b3ddcd3526e062e9055476d04"
+  },
+  "status": "proved_exact_rewrite_and_second_receiving_coefficient_return;full_limit_unproved"
+}

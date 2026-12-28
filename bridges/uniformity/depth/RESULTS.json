@@ -1,0 +1,120 @@
+{
+  "auxiliary_excluded": [
+    "The two checked cone/observable leaves and route sections4--5 are not used for the main accepted iid endpoint. No complete kernel fresh-zero cone-to-channel bridge is asserted.",
+    "The optional GHZ and semantic whole-operator counterfamilies are not promoted as new accepted kernel results."
+  ],
+  "budget_and_length": {
+    "T_scr": "nativeMixingDepth W, the independently constructed sufficient two-copy mixing-step threshold of the native source kernel",
+    "budget": "b_N=max(N,T_scr(W)); independent of random word and its realized recovery cost; b_N>=N and retains the actual mixing criterion",
+    "literal_count": "C_N=Fintype.card(CoherentCircuit.Code W D cap_N b_N)",
+    "prior_requirements": "Every larger L is allowed; max with prior accepted profile/hiddenness requirements preserves all bills on the same length.",
+    "sufficient_initial_length": "L>=ceil[(N(N+2)/decay_N)*(log B_N+log(max(1,C_N))+N)]"
+  },
+  "carried_evidence": [
+    "accepted P3 native resource language/count/existence boundaries",
+    "accepted Clifford cheap-classical branch",
+    "accepted P6 source, mixing and universal quartic mathematical import; no re-review"
+  ],
+  "carrier": {
+    "physical": "N>=4 actual classical diary/formation/blank wires; fixed nonempty finite diary and arbitrary admitted formation size",
+    "recovery": "radiation only at complete emission, exact Bell success at zero tolerance",
+    "resources": "actual gate-only CoherentCircuit.Code; predeclared finite ancilla cap, fresh zero ancillas, disjoint one/two-wire layers, selected diary outputs, wire-only chart, discard, no measurements or classical stage",
+    "source": "original uniform iid H/S/T/CX initial word plus once-retained original suffix history; no resampling cuts or changing catalogue law",
+    "state": "original coherent Bell diary and inaccessible formation purification E_F; actual terminal reference/full-radiation marginal"
+  },
+  "constructed_applicability": {
+    "effect": "actual code-channel pullback of the full all-zero diary projector, independent of source U",
+    "history_return": "proper left translation by actual fixed suffix, finite union over literal code Fintype, then averaging the original suffix law",
+    "necessity": "actual exact coherent success earns same-channel uniform formation and diary responses, hence p_c(U)=0",
+    "polynomial": "p_c(U)=1-r_E(U,x0)+r_E(U,x1), degree<=2, original all-zero formation and blank inputs, one diary bit flipped",
+    "properness": "p_c(I)+p_c(HSSH_diary)=2 for every code-derived effect; both actual native points are in SU at N>=4"
+  },
+  "date": "2026-11-01T10:44:58.797030+00:00",
+  "entry_point": "SixBirdsBH.Limits.Depth.All",
+  "finite_return": {
+    "existence": "actual full-radiation native inverse; zero ancillas fits every finite cap; minimum<=7*actual prefix-word length",
+    "failure": "P[D*_coh<=b_N]<=exp(-N)",
+    "minimum": "attained actual gate-layer minimum over successful native coherent codes at the declared finite cap",
+    "over_budget": "P[b_N<D*_coh]>=1-exp(-N)",
+    "scope": "all original formation sizes and retained suffix depth schedules in the stated carrier"
+  },
+  "focused_check_counts": {
+    "actual_exit0_reaped_current": true,
+    "logical_axioms": "standard three only or none",
+    "ordered_axiom_roots": 114,
+    "proof_leaves": 8,
+    "supporting_public_theorems": 86
+  },
+  "full_goal_complete": false,
+  "growing_return": {
+    "budget_limit": "b_N diverges because b_N>=N",
+    "failure_limit": "actual probability of D*_coh<=b_N tends to0 as physical cardinality tends to infinity",
+    "formation": "fixed nonempty diary; arbitrary varying finite formation/blank families satisfying the original physical carrier",
+    "over_budget_limit": "actual probability of b_N<D*_coh tends to1"
+  },
+  "independent_law": {
+    "accepted_review_reused": "review/P6_PROFILES_NATIVE_ACCEPTANCE_REVIEW_v01.md",
+    "input": "universal QuarticEscapeInput W L B decay, for every proper real-coordinate polynomial of degree<=4 on SU",
+    "kernel_boundary": "The universal source escape input stays explicit in Lean. BB and its source application are not newly kernel-formalized. No desired code-success probability is supplied.",
+    "mathematical_source": "accepted Becker--Breuillard2512.15364v1Thm1.3 + Boykin universality and original relative-SU applicability",
+    "pins": "docs/sources/NATIVE_RANDOM_WALK_SOURCES.json"
+  },
+  "mathematical_derivation": "review/work/P6_DEPTH/NativeDepthRoute.md",
+  "milestone": "P6.DEPTH",
+  "new_control": {
+    "certificate": "certificates/native_depth_v1.json",
+    "cheap_classical_control": "original basis diary read out correctly with quantum depth0 on this pair",
+    "corruption_and_invalid_input_rejections": 18,
+    "coverage": "all65legal disjoint layers plus empty word, both output wires:132literal codes at depth<=1",
+    "exact_minima": "2for positive source,1for matched control; explicit legal witnesses",
+    "model": "one new two-wire full-radiation pair: T_D then CX(D,Z), matched source CX(D,Z)",
+    "older_fixtures_replayed": false,
+    "positive_tolerance": "error3/20 reduces positive minimum to1; exact lower bound is not exported at positive tolerance",
+    "properness_checks": 132,
+    "receipt": "review/execution/P6_DEPTH_v01/NATIVE_DEPTH_TOY_a1.json"
+  },
+  "nonclaims": [
+    "positive fixed-tolerance general hardness",
+    "lower bound compared to realized serial source length or minimum whole-operator depth",
+    "a rate or exponential lower bound for the actual minimum",
+    "unbounded ancilla caps in a single code pool",
+    "non-Clifford partial-radiation decoding by a global inverse",
+    "design order implies coherent hardness",
+    "gravitational, horizon or infaller interpretation from this finite circuit theorem",
+    "new literature priority claim",
+    "pointwise certification that every sampled realized operator is non-Clifford"
+  ],
+  "original_criterion": "Independent non-Clifford lower bound with actual language; no design-implies-hardness claim; cheap classical branch retained.",
+  "proof_evidence": "review/execution/P6_DEPTH_v01/FINITE_SOURCE_CHECK.json",
+  "residual_targets": [
+    {
+      "next_obligation": "Fix that cost coordinate and prove its relation to actual recovery complexity on the original ensemble.",
+      "state": "unresolved_by_this_packet",
+      "target": "comparison to sampled source length, parallel source layers, or realized minimum whole-operator depth"
+    },
+    {
+      "next_obligation": "Earn robust same-channel responses and a uniform small-tube escape estimate paying the actual finite-code union.",
+      "state": "unresolved_by_this_packet",
+      "target": "fixed positive-tolerance typical coherent hardness"
+    },
+    {
+      "next_obligation": "Quantify dimension dependence of the source gap/escape constants and the selected source-length regime.",
+      "state": "unresolved_by_this_packet",
+      "target": "an exponential or other specified lower growth rate"
+    },
+    {
+      "next_obligation": "Construct a successful non-Clifford radiation-only decoder at the applicable exact or approximate boundary; a full inverse is unavailable at partial radiation.",
+      "state": "unresolved_by_this_packet",
+      "target": "coherent depth at other emission cuts"
+    }
+  ],
+  "review": {
+    "accepted_prior_inputs_reviewed_again": false,
+    "after_scoped_checks": true,
+    "count": 1,
+    "path": "review/P6_DEPTH_ACCEPTANCE_REVIEW_v01.md",
+    "sha256": "09ece46ff927abcb489a678918c378497817c726dfce992f2ba46e486e523def"
+  },
+  "schema": "six-birds-bh-native-depth-return-v1",
+  "status": "accepted_proved_mathematical_with_explicit_escape_import"
+}

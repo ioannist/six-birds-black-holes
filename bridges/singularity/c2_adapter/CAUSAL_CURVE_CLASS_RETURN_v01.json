@@ -1,0 +1,101 @@
+{
+  "accepted_source_closure": {
+    "path": "lean/vendor/c2_schwarzschild_manifest.json",
+    "sha256": "0313efd8c72a941ac6ae24451fce0e8b0c4b23d530e6067cb24da88a2121857b"
+  },
+  "after": "Actual source one-sided future segments on the SAME genuine full-sphere Kruskal target have exactly the same endpoint-step and finite-piece causal relation as native arcs. Native causal readout invariants now return to that source class.",
+  "artifacts_sha256": {
+    "lean/SixBirdsBH/Singularity/C2/CausalCurveReturn.lean": "090e8d63248f4c20851283c83b761fc0faba7b9a716defc4b8f0f292bb85e574",
+    "lean/SixBirdsBH/Theory.lean": "d55258a7789e0a6ac289cc63a316b8427af6b2bda3f76264b702ed55563e7381",
+    "review/execution/P7_C2_CAUSAL_CURVE_20261110_v01/AXIOM_CHECK.log": "670b4f8f68462c60b25befeb8b75c5659f5f413e4c244e7a7cad0e9f601fe82a",
+    "review/execution/P7_C2_CAUSAL_CURVE_20261110_v01/CurveAxioms.lean": "6cad47dff4b4f08b67ab5fef2131c665c2c28ab0bd9e89f63a09b5a77db5df25",
+    "review/execution/P7_C2_CAUSAL_CURVE_20261110_v01/SOURCE_AND_AXIOM_CHECK.json": "3638ecda542040cf6a81ff50b83e6b3b3734f664c715d50c55a8ffb35fa1f00f",
+    "review/execution/P7_C2_CAUSAL_CURVE_20261110_v01/SOURCE_CHECK_a2.log": "bd140632c011d6d8b1ce7c38cf1e067a13b9926770c76d95ef52db78e58d5476",
+    "review/execution/P7_C2_CAUSAL_CURVE_20261110_v01/UMBRELLA_JOIN.json": "3118a22837f51299a66bec5e115ccbf491eb251dbee85efd1408bd180f5c62aa",
+    "review/work/P7_C2/CausalCurveReturn_20261110_v01.md": "008a94fe8f2a399059f3534b2845d0734c41fb8f9109fc062ea106c00c03687b"
+  },
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 27942,
+    "roots": 80
+  },
+  "before": "Native future arcs required ambient derivatives at both endpoints; one-sided differentiable source segments lacked a proved endpoint/finite-path return to that native class.",
+  "checks": {
+    "path": "review/execution/P7_C2_CAUSAL_CURVE_20261110_v01/SOURCE_AND_AXIOM_CHECK.json",
+    "sha256": "3638ecda542040cf6a81ff50b83e6b3b3734f664c715d50c55a8ffb35fa1f00f"
+  },
+  "current_umbrella_join": {
+    "path": "review/execution/P7_C2_CAUSAL_CURVE_20261110_v01/UMBRELLA_JOIN.json",
+    "sha256": "3118a22837f51299a66bec5e115ccbf491eb251dbee85efd1408bd180f5c62aa"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "target_gain_on_original_causal_class_matching_child",
+  "mechanized_controls": [
+    "Actual kinkCurve U=max(0,t),V=0 with arbitrary genuine fixed sphere point, valid one-sided future-null segment.",
+    "Original kink lacks an ambient derivative at0; this is a genuine source-contract gap.",
+    "Constructed native witness keeps both actual spacetime endpoints and has legal zero endpoint velocity.",
+    "theta(1/4)=5/32 differs from source clock1/4."
+  ],
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 22,
+  "not_proved": [
+    "Clock equality: causal reparameterization is not the original H9 affine parameter or a person proper time.",
+    "Every locally Lipschitz causal curve, infinite concatenations, infinite-future radius escape, conformal null infinity or maximal/global event-horizon identification.",
+    "Whole C2, Kerr/evaporation, native capacity profile/quantum/area identifications or C4."
+  ],
+  "novelty": "Not claimed against literature; exact new original-target class/application return is the gain.",
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "proof": {
+    "path": "review/work/P7_C2/CausalCurveReturn_20261110_v01.md",
+    "sha256": "008a94fe8f2a399059f3534b2845d0734c41fb8f9109fc062ea106c00c03687b"
+  },
+  "public_theorem_names": [
+    "endpointTime_zero",
+    "endpointTime_one",
+    "endpointSpeed_zero",
+    "endpointSpeed_one",
+    "endpointTime_hasDerivAt",
+    "endpointTime_mem_of_mem_neighborhood",
+    "endpointTime_mem",
+    "endpointSpeed_nonneg",
+    "endpointTime_eventually_mem",
+    "endpointTime_tendsto_within",
+    "productPairing_smul_left",
+    "productPairing_smul_right",
+    "productFuture_nonneg_smul",
+    "toNative_start",
+    "toNative_finish",
+    "toNative_endpoint_velocity_zero",
+    "oneSidedArcStep_iff_native",
+    "oneSidedCausal_iff_native",
+    "oneSidedCausal_invariant",
+    "endpointTime_not_source_clock",
+    "kink_not_ambient_differentiable",
+    "kink_repaired_endpoints"
+  ],
+  "recorded_utc": "2026-11-10T11:45:09.085863+00:00",
+  "review": {
+    "accepted_parent_reviews_repeated": 0,
+    "independent_acceptance_review": false,
+    "mode": "Author and root focused self-review of new construction/application; routine round-name qualification repair only."
+  },
+  "schema": "bh-native-causal-curve-class-return-v1",
+  "scope": "Finite concatenations of actual differentiable one-sided future segments on the same ProductSpace/FullTarget, actual full-sphere tangent, metric, orientation and ProductFuture, allowing zero velocity. Includes usual nonzero C1 segments as a subset, with no derivative-continuity demand.",
+  "six_birds_construction": {
+    "constructed_applicability": "theta(t)=3t\u00b2-2t\u00b3 fixes0/1 and maps a WHOLE OPEN neighborhood(-1/2,3/2) intoIcc0 1. Its nonnegative derivative scales the entire original tangent, including the actual sphere inclusion derivative.",
+    "independent_laws": "Within-derivative/filter chain rules plus actual metric/orientation cone closure under nonnegative scaling; accepted native causal invariant reused.",
+    "original_target": "Original C2 causal-class/readout matching on the genuine Lorentzian carrier.",
+    "return": "Source->native actual curve with exact endpoints; native->source derivative restriction; equivalence of endpoint steps and finite reflexive-transitive closures. No desired order/escape readout is assumed in source fields."
+  },
+  "source": {
+    "path": "lean/SixBirdsBH/Singularity/C2/CausalCurveReturn.lean",
+    "sha256": "090e8d63248f4c20851283c83b761fc0faba7b9a716defc4b8f0f292bb85e574"
+  },
+  "status": "kernel_checked_one_sided_finite_causal_class_return"
+}

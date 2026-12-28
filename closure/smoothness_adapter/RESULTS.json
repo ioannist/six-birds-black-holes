@@ -1,0 +1,241 @@
+{
+  "accepted_raw224_page_precision": {
+    "component": {
+      "path": "closure/smoothness_adapter/RAW224_PAGE_APERTURE_PRECISION_RETURN_v01.json",
+      "sha256": "df57edb37f669154816db5715c82f08d6eefbbe612c7cf745ac85a5d66643790"
+    },
+    "new_full_physical_atom_credit": 0,
+    "new_required_child_credit": 1,
+    "review": {
+      "path": "review/P9_RAW224_PAGE_PRECISION_ACCEPTANCE_20261113_v02.md",
+      "sha256": "74fe37d18d75469978d07a6f33a7e3edeb0b4fd1ec56c8b4933eda868d44dafa"
+    },
+    "scope": "Actual normalized full-reference raw Page-aperture prefix/history return has direct error<2^-108<epsilon_Page2^-104, for originalm1/f1 and arbitraryDF/Ref/ORIGINAL_E_F, fixed occupation digits with true overflow/flags and physical release ownership. Prescribed regular onto1+1 source/collector worldtubes and regulated finite material/source model; actual collector clock r_O retained. No actual coupled Einstein/dilaton endpoint, whole continuum or4D claim."
+  },
+  "accepted_scope": "Prescribed1+1 conformal collapse with specified in-vacuum, actual original DFRefEF inputs, positive smooth auxiliary receivers, ideal causal guide/sensor laws and explicit finite detector/cell generators.",
+  "claims": [
+    {
+      "evidence": [
+        "review/work/P9_SMOOTHNESS/SourceResetPageAndSmoothJoin.md",
+        "review/work/P9_SMOOTHNESS/OriginalLayerPortReturn.md",
+        "lean/SixBirdsBH/Closure/Smoothness/FlaggedQuantumConsumer.lean",
+        "lean/SixBirdsBH/Closure/Smoothness/FilteredPortSource.lean"
+      ],
+      "id": "actual_source_correlation",
+      "statement": "Actual completed bare both-success+fineYES>1199/1620-4/250>7/10, with all failures. Same named AB fidelity>7/10 and original Threshold(theta3/10).",
+      "status": "proved_declared_model"
+    },
+    {
+      "evidence": [
+        "review/work/P9_SMOOTHNESS/OriginalLayerPortReturn.md",
+        "scripts/check_port_chronology.py",
+        "certificates/port_chronology_v1.json",
+        "lean/SixBirdsBH/Closure/Layer.lean"
+      ],
+      "id": "complete_compatible_histories",
+      "statement": "Private-bank causal fine Kraus P_parity/2, fixed local order, arbitrary original RefEF blocks and native-before/after-fine histories in full original bounded Context class.",
+      "status": "proved_declared_model"
+    },
+    {
+      "evidence": [
+        "review/work/P9_SMOOTHNESS/OriginalLayerPortReturn.md",
+        "review/work/P9_SMOOTHNESS/CausalFormationEncoderReturn.md",
+        "lean/SixBirdsBH/Closure/Smoothness/DualRailEndpoint.lean"
+      ],
+      "id": "all_source_releases",
+      "statement": "Actual DF capture and causal owner transport yield all n real releases including A/flagA last; completed full-reference source intertwiner returns one identity LegalSchedule.",
+      "status": "proved_declared_model"
+    },
+    {
+      "evidence": [
+        "review/work/P9_SMOOTHNESS/FilteredPortPageReturn.md",
+        "review/work/P9_SMOOTHNESS/JointOutgoingInfallingReceiverReturn.md",
+        "review/work/P9_SMOOTHNESS/OriginalLayerPortReturn.md",
+        "lean/SixBirdsBH/Closure/Smoothness/FilteredPortSource.lean"
+      ],
+      "id": "proper_prePage_clock",
+      "statement": "Actual early A/B records reach original central geodesic before proper.21M. Fixed original Choi diary finite-port bare early purities>2/3 and laterD<15/32; additional normalized prefix error<=1/256 preserves original floor crossing.",
+      "status": "proved_declared_model"
+    },
+    {
+      "evidence": [
+        "review/work/P9_SMOOTHNESS/OriginalLayerPortReturn.md",
+        "review/P9_SMOOTHNESS_DECLARED_MODEL_ACCEPTANCE_REVIEW_v01.md"
+      ],
+      "id": "explicit_nonempty_native_instance",
+      "statement": "f1,n6,cap1,explicit finite H/S/T/CX/pointer controls and charged private banks; actual all-tick error/resource bill with cap+n global and cap+2 early. Separate primary recovery preparation uses same S and own resources.",
+      "status": "proved_declared_model"
+    }
+  ],
+  "criterion": "Actual infalling correlations/fidelity and instrument compatibility; monogamy inequality alone not smoothness.",
+  "current_original_obligation_statuses": {
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT": "unproved",
+    "SMOOTH_INSERTED_TOTAL_STRESS": "proved_at_selected_smooth_regulated_semiclassical_full_source_family_grade",
+    "SMOOTH_MATERIAL_HARDWARE_RETURN": "proved_at_regulated_finite_observer_prescribed_worldtube_grade",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH": "unproved",
+    "SMOOTH_ORIGINAL_BINARY_QUANTUM_HISTORY": "proved_obstruction_at_stated_ownership_times",
+    "SMOOTH_PHYSICAL_OBSERVER_RESOURCE_MATCH": "proved_at_selected_complete_class_physical_resource_grade",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION": "unproved",
+    "SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH": "proved_at_selected_canonical_prescribed_material_grade"
+  },
+  "current_retained_obligations": {
+    "path": "closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+    "sha256": "514f867fd5e3fde9a7996be434817e09cbc577baa69f00b13d6aefd562760f43"
+  },
+  "frozen_construction_status_fields": "Earlier construction/candidate77/85 status/count fields remain historical; root acceptance supersedes status fields only, not their proof/model scope.",
+  "full_goal_complete": false,
+  "full_positive_gravitational_hardware_recognition_complete": false,
+  "independent_review": "review/P9_SMOOTHNESS_DECLARED_MODEL_ACCEPTANCE_REVIEW_v01.md",
+  "mechanization": {
+    "boundary": "Finite geometry/algebra/field-rotation/number-control/causal/instrument/endpoint/source comparison leaves are kernel checked. Continuum covariance/preparation/receiver and full port/intertwiner proofs are written mathematics independently reviewed; exact finite checks are not PDE or all-word interpreter proofs.",
+    "new_leaf_public_theorems": 22,
+    "new_leaf_queried_roots": 39,
+    "packet_leaves": 17,
+    "public_theorems": 164,
+    "queried_roots": 242
+  },
+  "microscopic_hardware_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/MICROSCOPIC_HARDWARE_RETURN_v01.json",
+      "sha256": "522191272e302e8d8b1bf20cc16fada31b7913733942dffbecb7ba7e5eda98a9"
+    },
+    "reviews": [
+      {
+        "path": "review/P9_MICROSCOPIC_JOINT_HARDWARE_ACCEPTANCE_20261111_v01.md",
+        "sha256": "e85565206333ccce8202410a0e3f190672d240b18782537c2bd76a6084e1b17e"
+      },
+      {
+        "path": "review/P9_MICROSCOPIC_FULL_NETWORK_SOURCE_ACCEPTANCE_20261111_v01.md",
+        "sha256": "9c1a0f5a6eaa3af6c130630868005f5d508db2440065bcc7a968e2946a848ad6"
+      }
+    ],
+    "scope": "Original full f1/n6/cap1/length16 regulated material/source/worldtube instance, all original contexts, arbitrary DF/Ref/ORIGINAL_E_F, every source tick, actual complete-record/postqubit channel and global cap+n errors. Finite-body reset has its proved weak finite-observer causal grade, not onsite non-QND locality. This does not derive coupled gravity/total stress, whole-field radiation identity, atomic/COM/localJT/4D recognition, stronger all-hardware observer ceilings or positive external C4."
+  },
+  "milestone": "P9.SMOOTHNESS",
+  "next_executable_attempt": "Use the independently accepted SMOOTH complete source to construct actual constrained physical initial/handover data and a coupled smooth formation/evaporation history with original late A/flagA and F/D availability. Retain exact original source/state/proper-clock/units and full-footprint return; the old sharp radial/core/pause applications require their actual sharp-source or matching smooth formation/event bridge. Do not treat source acceptance as an Einstein solution or resume a qualified old pause slice without matching. Close the whole actual history/endpoint requirement, not another arbitrary finite prefix, future norm, clock/work/hull criterion or device/helper variant. Accepted model/conditional mathematics carries; no repeated review, Fable or paper writing.",
+  "original_milestone_complete": true,
+  "retained_obligations": "closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+  "root_acceptance": "review/execution/P9_SMOOTHNESS_ACCEPTANCE_v01.json",
+  "schema": "bh-smoothness-original-criterion-results-v1",
+  "selected_canonical_source_match": {
+    "accepted_parent": {
+      "path": "bridges/replica/gravitational_return/JT_CANONICAL_WCE_SOURCE_INDEPENDENCE_RETURN_v01.json",
+      "sha256": "5e1c72e61ebc1c0ce0f2fae5222d5e6949f4ac220a2005a253a14b4e95a9d87b"
+    },
+    "component": {
+      "path": "closure/smoothness_adapter/SELECTED_CANONICAL_SOURCE_RETURN_v01.json",
+      "sha256": "bc46de67492179b75660ce2621e95e42afb8a5f8e931d364f41177c7ce2232c5"
+    },
+    "reused_review": {
+      "path": "review/P6_JT_CANONICAL_SOURCE_INDEPENDENCE_REVIEW_20261111_v01.md",
+      "sha256": "85736c7b6e23a08ea683c334d3a53c0cf6c2f97d80f33d9e78191f71d10d5c55"
+    },
+    "scope": "Original source/prior/dynamics/readout matching requirement for the SELECTED controlled canonical-boundary/prescribed-material design source. This does not identify material A0 with a local canonical JT or4D horizon field, supply microscopic hardware, total stress or coupled formation, or settle external C4. Those are DIFFERENT retained requirements."
+  },
+  "status": "accepted_original_declared_model_criterion",
+  "inserted_total_stress_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/SMOOTH_INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "c7c2e6e6850cfad35b85cc019326c01ee57559f886678a99daae137f30110a99"
+    },
+    "review": {
+      "path": "review/P9_SMOOTH_COMPLETE_SOURCE_ACCEPTANCE_20261113_v01.md",
+      "sha256": "0c7f99a6c775fca43d9e2fdbd0ed991873aa6d60ac79f8a803cb87288fd667e3"
+    },
+    "scope": "Selected finite smooth prescribed-geometry/source FAMILY at regulated PER-STATE semiclassical grade, with actual complete loaded original ratio-reference/body/medium solution, SAME original quantum/input/canonical active Cauchy data, full-footprint complete-output/proper-clock return within original u=1/64000 and actual named allocations, complete same-action metric/dilaton Ward source and matching mass/null/clock equations. No actual global Einstein history, old sharp-hull/source restoration, zero-reference physical handover, automatic distinct raw-Page-source identification, autonomous quantum-gravity channel or4D claim."
+  },
+  "current_unpaid_original_obligations": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION"
+  ],
+  "latest_physical_observer_resource_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/ORIGINAL_OBSERVER_RESOURCE_RETURN_v01.json",
+      "sha256": "b16fb999fe560cfd2f9c92752b87829971c71fbc037a95b1ad3e0987e1fabfe9"
+    },
+    "review": {
+      "path": "review/P9_ORIGINAL_OBSERVER_RESOURCE_ACCEPTANCE_20261113_v01.md",
+      "sha256": "bbe2a16b3777ca1e007445b02ad62b6156587756c330766b9b273ac0fd918a5e"
+    },
+    "scope": "Selected complete original Context class; accepted prescribed1+1/regulated finite-material source/port/hardware model."
+  },
+  "accepted_original_radial_curvature_event_return": {
+    "path": "closure/smoothness_adapter/ORIGINAL_RADIAL_CURVATURE_EVENT_RETURN_v01.json",
+    "sha256": "22454560fded16644ce609b4347a17267d429ab8e1bd1690db04dcbc7749a851"
+  },
+  "full_physical_goal_complete": false,
+  "accepted_original_radial_post_threshold_return": {
+    "path": "closure/smoothness_adapter/ORIGINAL_RADIAL_POST_THRESHOLD_CONTINUATION_v01.json",
+    "sha256": "4fca8c3717b98bcb4c7d005bfbbcbcc735411b9ff368136155fe40e74c7424cf"
+  },
+  "accepted_original_gibbs_reset_waste_spectrum_return": {
+    "path": "closure/smoothness_adapter/ORIGINAL_GIBBS_RESET_WASTE_SPECTRUM_RETURN_v01.json",
+    "sha256": "076cfe1c65f27fef3ac76d3da90249710eb75f36d12cc6e85d98577e070b2049"
+  },
+  "uniform_full_apparatus_hull_strategy_return": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/uniform_apparatus_hull_20261113/UNIFORM_APPARATUS_HULL_ANNULUS_RETURN_v01.json",
+    "sha256": "c63bf3e7d63d459ae1bcd798400bb4b02830fdf14ec59b1b609eaa1bf701f2e4"
+  },
+  "latest_dormant_variant_pause_slice_return": {
+    "path": "closure/smoothness_adapter/DORMANT_VARIANT_PAUSE_SLICE_RETURN_v01.json",
+    "sha256": "b0fabc9a83486c0624bfde9a3405107bea5cd907ca804b23d76e2b3024866d58"
+  },
+  "latest_actual_coupled_early_r2_waste_spectrum_return": {
+    "path": "closure/smoothness_adapter/DORMANT_VARIANT_EARLY_R2_WASTE_SPECTRUM_RETURN_v01.json",
+    "sha256": "805d8fd6907781e5a873af7d03825736fa7039ff9c8bb6aa40b9499414619ec8"
+  },
+  "latest_conformal_precap_quantum_propagation_return": {
+    "path": "closure/smoothness_adapter/CONFORMAL_PRECAP_QUANTUM_PROPAGATION_RETURN_v01.json",
+    "sha256": "bbf134d46c84b1e0f1ef2fe9e29e43e6b071ed0d01495afcfb4a0aacc142691d"
+  },
+  "current_selected_source_covariance_qualification": {
+    "path": "closure/smoothness_adapter/SOURCE_FINITE_DENSITY_COVARIANCE_QUALIFICATION_v01.json",
+    "sha256": "a69c75d100b4ae258b255d88aac3efaa61ffbbf496e630f9cce9236a3ba6b737"
+  },
+  "historical_sharp_inserted_total_stress_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "24ca7b0d5b34fb9aec30496c09b52cf502bb61943ce97d32f05be42003495248"
+    },
+    "review": {
+      "path": "review/P9_INSERTED_TOTAL_STRESS_ACCEPTANCE_20261113_v01.md",
+      "sha256": "8b107862a5b288a9b3aadfbe825a210e680c6bf14a6fc4353c889f76ec1a6bc6"
+    },
+    "scope": "Selected regulated finite-material semiclassical SOURCE-FUNCTIONAL/RELATION on a fixed admissible regular geometry/path hull with complete full-footprint global-time prefix. Fixed physical IDs, programme, states and uniform gains precede arbitrary original DF/Ref/ORIGINAL_E_F inputs. Complete metric/dilaton Ward source and matching mass/null/clock/shell laws; no solved global geometry, late-worldtube coverage, autonomous quantum-feedback or4D/quantized-support identification."
+  },
+  "current_selected_source_covariance_qualification_scope": "Legacy SHARP source/application qualification only. New accepted smooth-family source is separately pinned; no automatic rehabilitation of old coupled-geometry applications.",
+  "current_smooth_complete_source_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/SMOOTH_INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "c7c2e6e6850cfad35b85cc019326c01ee57559f886678a99daae137f30110a99"
+    },
+    "review": {
+      "path": "review/P9_SMOOTH_COMPLETE_SOURCE_ACCEPTANCE_20261113_v01.md",
+      "sha256": "0c7f99a6c775fca43d9e2fdbd0ed991873aa6d60ac79f8a803cb87288fd667e3"
+    },
+    "scope": "Selected finite smooth prescribed-geometry/source FAMILY at regulated PER-STATE semiclassical grade, with actual complete loaded original ratio-reference/body/medium solution, SAME original quantum/input/canonical active Cauchy data, full-footprint complete-output/proper-clock return within original u=1/64000 and actual named allocations, complete same-action metric/dilaton Ward source and matching mass/null/clock equations. No actual global Einstein history, old sharp-hull/source restoration, zero-reference physical handover, automatic distinct raw-Page-source identification, autonomous quantum-gravity channel or4D claim."
+  },
+  "required_sharp_source_application_bridge": {
+    "id": "ORIGINAL_SHARP_SOURCE_APPLICATION_OR_MATCHED_SMOOTH_FORMATION_RETURN",
+    "status": "unproved",
+    "required_payload": "Actual source/state/initial-clock/domain matching for old sharp-shell/core/pause/R2 physical applications, or a constructed matched smooth gravitational realization carrying their asserted physical event/readout.",
+    "not_paid_by": "Accepted new smooth given-geometry source, finite instrument closeness, null-dust weak measure convergence or a generic smooth-background existence theorem alone.",
+    "qualification": {
+      "path": "closure/smoothness_adapter/SOURCE_FINITE_DENSITY_COVARIANCE_QUALIFICATION_v01.json",
+      "sha256": "a69c75d100b4ae258b255d88aac3efaa61ffbbf496e630f9cce9236a3ba6b737"
+    },
+    "new_smooth_source": {
+      "component": {
+        "path": "closure/smoothness_adapter/SMOOTH_INSERTED_TOTAL_STRESS_RETURN_v01.json",
+        "sha256": "c7c2e6e6850cfad35b85cc019326c01ee57559f886678a99daae137f30110a99"
+      },
+      "review": {
+        "path": "review/P9_SMOOTH_COMPLETE_SOURCE_ACCEPTANCE_20261113_v01.md",
+        "sha256": "0c7f99a6c775fca43d9e2fdbd0ed991873aa6d60ac79f8a803cb87288fd667e3"
+      },
+      "scope": "Selected finite smooth prescribed-geometry/source FAMILY at regulated PER-STATE semiclassical grade, with actual complete loaded original ratio-reference/body/medium solution, SAME original quantum/input/canonical active Cauchy data, full-footprint complete-output/proper-clock return within original u=1/64000 and actual named allocations, complete same-action metric/dilaton Ward source and matching mass/null/clock equations. No actual global Einstein history, old sharp-hull/source restoration, zero-reference physical handover, automatic distinct raw-Page-source identification, autonomous quantum-gravity channel or4D claim."
+    },
+    "next_construction": "Use the independently accepted SMOOTH complete source to construct actual constrained physical initial/handover data and a coupled smooth formation/evaporation history with original late A/flagA and F/D availability. Retain exact original source/state/proper-clock/units and full-footprint return; the old sharp radial/core/pause applications require their actual sharp-source or matching smooth formation/event bridge. Do not treat source acceptance as an Einstein solution or resume a qualified old pause slice without matching. Close the whole actual history/endpoint requirement, not another arbitrary finite prefix, future norm, clock/work/hull criterion or device/helper variant. Accepted model/conditional mathematics carries; no repeated review, Fable or paper writing."
+  }
+}

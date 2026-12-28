@@ -1,0 +1,52 @@
+{
+  "accepted_parent_rebuilds": 0,
+  "accepted_parent_reviews_repeated": false,
+  "accepted_scope": "Original exact-payload obligation-graph accounting/integration criterion only. Every unpaid original mathematical/physical/external requirement remains unfinished; no new Lean theorem or physical closure proof is asserted.",
+  "artifact": "closure/residue.json",
+  "backlog": "docs/plans/THEORY_BACKLOG.json",
+  "checks": {
+    "build_graph": "python3 scripts/build_residue_graph.py --write",
+    "controls": "python3 scripts/check_residue_graph.py --corruptions",
+    "meaning": "Coverage, current hash/authority identity, DAG/alternation/reachability, owners, outgoing constructions and explicit scope guards. Scope matching is a human mathematical judgment, not proved by these Python checks.",
+    "plan": "make plan-check",
+    "read_only_target": "make residue-graph"
+  },
+  "completion_boundary": "This milestone constructs the original accounting graph. Every unpaid mathematical/physical requirement remains unfinished and remains part of the full goal.",
+  "full_goal_complete": false,
+  "graph_semantics": {
+    "external": "Bounded availability snapshots are not import/discharge/foreclosure evidence. A negative joint result needs a proved marginal implication or every-candidate lift before it can obstruct this geometric consumer.",
+    "hiddenness": "Original critical window stays open_unresolved; a persistence lower bound grants no upper tolerance. The fixed-j half-bin-gap/higher-centered-moment route is a proposed next proof, not a new result.",
+    "independence": "Gamma_scr exposure/common-A independence is separate from any future Gamma_wedge independence/exposure and physical source/clock/readout identification.",
+    "mixed_terminal": "Accepted regime splits, scoped non-convergence and exact finite controls carry unchanged; only explicitly unresolved or newly asserted stronger branches get a construction duty.",
+    "paths": "Original residual -> accepted scoped witness/partial evidence -> unpaid consuming residual -> planned construction; root/component and stronger-consumer edges retain alternation.",
+    "physical": "Declared1+1 receiver, stationary EF/null-affine geometry, finite filtered stationary scattering and relative thermodynamics keep their stronger physical/coupled4D/global/evaporation/observer/resource/absolute-coefficient duties.",
+    "positive": "Only the stated exact declared-scope payload/consumer match is discharged. A scoped counterexample settles its negative statement, never the stronger positive target.",
+    "source_identity": "Selected MM approximate closure, its positive exact-law obstruction, separate exact rainbow and original iid-native uniformity targets keep distinct priors.",
+    "unasserted": "A scope_boundary or optional unused API record preserves its exact status; it is not promoted to a mandatory positive claim or a theorem of impossibility.",
+    "unknown_encoding": "An unavailable-encoding uniform decoder is an unasserted stronger quantifier boundary. Per-known-word calibration is not that theorem."
+  },
+  "historical_candidate_metadata": "Frozen graph/scoped-check candidate flags record the actual preacceptance state; this root acceptance is authoritative. Parent science and graph receipt are not rerun for metadata.",
+  "independent_review": "review/P9_RESIDUE_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_review_question": "Do the newly reconciled positive/scoped-negative matches pay precisely their original consuming payload, and are all weaker/physical/external duties retained with useful next attempts? Carry accepted scientific reviews; do not reprove/rebuild/rerun the accepted parent campaign.",
+  "independent_review_sha256": "a0435ac97431a00dff4c06da2c2e758b22cd5977d691ea78dbeb49add480b463",
+  "inventory": [
+    "All ten original proposal3.5 table rows verbatim",
+    "All P9.RESIDUE retained fields, including bare aliases and full definitions",
+    "Standalone replica, scrambling and smoothness retained atom specifications",
+    "All retained scientific lists in bridge/closure RESULTS and CONTRACT files, including literal aliases and broad conjunctions; consumer/path metadata are preserved as links.",
+    "All original uniformity targets, individual regimes, stronger residuals, held-out family targets, seven-state hiddenness record and depth residual targets",
+    "All four external dependency owners and actual availability/import scopes"
+  ],
+  "mechanization": "No new Lean theorem or general JSON checker-soundness theorem is asserted. The accepted existing exact/approximate conditional implications and their audited Lean evidence carry unchanged.",
+  "milestone": "P9.RESIDUE",
+  "new_Lean_theorem_credit": 0,
+  "old_model_runs": 0,
+  "original_criterion": "All retained physical/open atoms and external owners present; weaker payload cannot discharge stronger atom; next executable attempt named.",
+  "original_milestone_complete": true,
+  "original_proposal": "proposal_black_holes_six_birds/FINAL_PROPOSAL.md#3.5",
+  "original_requirements_waived": false,
+  "root_acceptance": "review/execution/P9_RESIDUE_ACCEPTANCE_v01.json",
+  "schema": "bh-original-residual-graph-contract-v1",
+  "source_alias_policy": "closure/residue/SOURCE_MAP.json",
+  "status": "accepted_implemented_original_residual_accounting_criterion"
+}

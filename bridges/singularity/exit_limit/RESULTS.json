@@ -1,0 +1,54 @@
+{
+  "schema": "bh-calibrated-exit-results-v1",
+  "milestone": "P7.EXIT_LIMIT",
+  "criterion": "Actual convergence/rate or counterexample; focusing inequality not substituted for time convergence.",
+  "scientific_status": "Actual geometric last-event affine-time convergence for the accepted stationary EF sampler, obtained by a new source/H9 option and payload return into the already accepted mesh-limit theorem. No new spacetime solution or singularity-resolution claim.",
+  "domain": "Accepted Sampling.Experiment: positive r0,delta,kappa, fixed regular angular labels and initially trapped stationary geometry; fixed crossing/acquisition policy. Every refinement changes only spatial delta and its positivity proof. Any positive mesh sequence tending0 is permitted, without monotonicity or desired timestamp convergence as a premise.",
+  "claims": [
+    {
+      "id": "independent_actual_last_and_no_fallback",
+      "roots": ["SixBirdsBH.Singularity.Calibration.Exit.current_sample_iff", "SixBirdsBH.Singularity.Calibration.Exit.lastIndex_some", "SixBirdsBH.Singularity.Calibration.Exit.lastIndex_ne_none", "SixBirdsBH.Singularity.Calibration.Exit.lastIndex_eq_H9"],
+      "return": "A finite boundedLast of actual CURRENT source-lens events, with the independently spatial cutoff N, derives some(N-1) and equality with the same original H9 lastWholeTarget. Neither the desired last index nor its clock is an input field. The None branch is impossible, including N=1 whose genuine last index is0."
+    },
+    {
+      "id": "same_actual_last_full_geometric_event",
+      "roots": ["SixBirdsBH.Singularity.Calibration.Exit.lastTime_eq_H9", "SixBirdsBH.Singularity.Calibration.Exit.actual_last_event"],
+      "return": "Binding the actual last Option to the actual source lens returns a full sample, equal to the H9 current-lens sample, on the SAME normalized affine curve at the Option-derived timestamp. Position, actual metric/tangent/frame, regularity and strictly pre-endpoint time are returned. Every later source round emits no current point."
+    },
+    {
+      "id": "actual_time_rate_and_refinement_limit",
+      "roots": ["SixBirdsBH.Singularity.Calibration.Exit.lastTime_rate", "SixBirdsBH.Singularity.Calibration.Exit.lastTime_tendsto", "SixBirdsBH.Singularity.Calibration.Exit.calibrated_exit_limit"],
+      "return": "For the actual source-selected timestamp,0<r0/kappa-lastTime<=delta/kappa. On the same fixed geometry, initial point, normalized congruence and acquisition protocol, every positive delta_n->0 yields actual lastTime_n->r0/kappa. The main theorem combines actual full source/H9 last events, original H9 Option/time identity and the rate for EVERY refinement member, Tendsto and excluded endpoint. The accepted old actual-H9 limit is applied only after the new source/time identity is earned; a focusing upper inequality is never substituted."
+    },
+    {
+      "id": "constructed_nonempty_rational_instance",
+      "roots": ["SixBirdsBH.Singularity.Calibration.Exit.rationalWitness", "SixBirdsBH.Singularity.Calibration.Exit.rational_witness_last"],
+      "return": "The explicit finite-symbolic instance M1,r0=3/2,delta=3/8,kappa1,v0=phi0=0,theta0=pi/2 has actual source last index some3 and timestamp9/8. This is a constructed legal sampler, not an uninhabited interface."
+    }
+  ],
+  "mechanization": {
+    "new_target_modules": 1,
+    "new_public_theorems": 11,
+    "new_ordered_roots": 16,
+    "target_import": "SixBirdsBH.Singularity.Calibration",
+    "main_endpoint": "SixBirdsBH.Singularity.Calibration.Exit.calibrated_exit_limit",
+    "all_new_explicit_declarations_printed_in_target": true,
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "boundary": "New independent selector, actual source/H9 Option/time/payload identities, source-time rate and consuming Tendsto are kernel checked. Accepted metric/geodesic/source/lens and old mesh/limit proofs/reviews carry unchanged; no repeated import audit wrapper is needed for this one target module with all16root queries. The JSON/Python projection interpreter is not newly kernel formalized."
+  },
+  "cached_source_return": {
+    "certificate": "certificates/exit_calibration_v1.json",
+    "receipt": "review/execution/P7_EXIT_LIMIT_v01/EXIT_RETURN_a1.json",
+    "code": ["src/six_birds_bh/exit_calibration.py", "scripts/check_exit_calibration.py"],
+    "checks": {"cached_source_returns": 3, "new_time_rate_bills": 3, "receipt_role_controls": 3, "actual_source_model_runs": 0, "corruptions_rejected": 6},
+    "scope": "Hash-bound new consuming projection of immutable accepted calibration source rows: actual source/H9 last index, SAME existing full payload and affine stamp, time/radius one-step bill and receipt/no-point roles. No old producer, matrix/connection/control checker,96-case model or full-canonical build is repeated. A coarse absence-label time is explicitly not a physical event timestamp."
+  },
+  "proof_note": "review/work/P7_EXIT_LIMIT/Return.md",
+  "retained_original_obligations": [
+    {"consumer": "P7.CURVATURE", "status": "unproved", "obligation": "Capacity-limit/localization/curvature/F36 typed payloads and matching estimates. Timestamp convergence is not convergence of a regular metric or curvature completion."},
+    {"consumer": "P9.TRANSLATION/P9.RESIDUE", "status": "unproved", "obligation": "Actual physical observer/operation/resource/J_D recognition, global and evaporating source matching. This fixed-policy sampler result is not policy-uniform or a theorem about every physical observer."},
+    {"consumer": "scope_boundary", "status": "not_claimed", "obligation": "The finite limit is a Killing-normalized NULL affine parameter at an excluded zero-radius boundary/focusing-bound value, not a person's proper time, a regular caustic, spacetime extension or singularity resolution. Idle-policy failure and screen-only receipt lag remain accepted controls."}
+  ],
+  "accepted_reviews_repeated": false,
+  "old_source_model_or_canonical_build_repeated": false
+}

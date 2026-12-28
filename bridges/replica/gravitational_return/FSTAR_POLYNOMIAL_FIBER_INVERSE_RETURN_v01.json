@@ -1,0 +1,222 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/EXACT_POLYNOMIAL_THREE_B_SECTOR_RETURN_v01.json": "2943eb8d959e1111cfbaf4b065945297d54780c869fe43d24c1b1e01b6dc1481",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+    "bridges/replica/gravitational_return/SOURCE_RESTRICTED_FUSION_AND_TAIL_RETURN_v01.json": "b3cccfa6af9a7bba0a7de7b40839ea089a55a34803401007d6a002721270cff5"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T16:40:53.632652+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/EXACT_POLYNOMIAL_THREE_B_SECTOR_RETURN_v01.json": "2943eb8d959e1111cfbaf4b065945297d54780c869fe43d24c1b1e01b6dc1481",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+    "bridges/replica/gravitational_return/SOURCE_RESTRICTED_FUSION_AND_TAIL_RETURN_v01.json": "b3cccfa6af9a7bba0a7de7b40839ea089a55a34803401007d6a002721270cff5",
+    "review/P6_REPLICA_FSTAR_POLYNOMIAL_FIBER_RETURN_REVIEW_v01.md": "b56230f912982e422cd79495e0eacd789ec8bc3ff9b06d359b67c351a3a0c40c",
+    "review/work/P6_REPLICA/BGradedSelectorCostIntervals.json": "640834a3118fab8eed3480bd44d59185fb3ae3556ae5bc3d7762b5e2356fb7a2",
+    "review/work/P6_REPLICA/CanonicalJTFstarFiberNumericalBudgets.md": "0d760e8614c0f5a2036d484220808125d25b3be7a32c8464cd393426906c8aca",
+    "review/work/P6_REPLICA/CanonicalJTFstarFiniteRankReturn.md": "a1c91255497bc40925e21d99ac56b3e87e11b3bfb45c574b933f276e33cb8340",
+    "review/work/P6_REPLICA/CanonicalJTFstarPolynomialFiltration.md": "402bd726131fba458992794757dace551301df5db6eba63246b31f7bae5ae8a3",
+    "review/work/P6_REPLICA/CanonicalJTFstarSourceGramClosing.md": "aa04a846fe1ae6af4de19ae7e2573b61c56733c4bda9cf86246872a6db97a065",
+    "review/work/P6_REPLICA/CanonicalJTFstarThermalSourceInverse.md": "8efaf780cb5b1eff37ae29726fb4ebc4c15edf0238e7352121ae1d694fefdecd",
+    "review/work/P6_REPLICA/CanonicalJTReciprocalMehlerPolynomialPrice.md": "8d919c18e49a6bb1ef89f32e54ea0345024eea86c1cbecd00e7212cc0e951778",
+    "review/work/P6_REPLICA/CanonicalJTSourceRestrictedInverse.md": "377dbf374c038bb501de5350438dfac0cc2ab0413752a37d7b92df6f0fae9c74",
+    "review/work/P6_REPLICA/CanonicalJTWeightedEndpointCapNormalForm.md": "a8d9944bef269124dce644759e27a9acf76dd607281d838add91f0deb57a6129",
+    "review/work/P6_REPLICA/FstarFiberNumericalBudgets.json": "b8bd0b52963a4b8ba1318c6bbda013b134b53e60ad0a310ed6eea99cb0b50b44",
+    "review/work/P6_REPLICA/ReciprocalMehlerPolynomialPriceControls.json": "512a3176dc23cc2db15820846482cd013174035dc7df71ce14359ea8c3d3eb0e",
+    "review/work/P6_REPLICA/calculate_fstar_fiber_budgets.py": "3c0264f91ca041046dede9039af11a41acd4d778bcc5ce151ba5347dd477f2be",
+    "review/work/P6_REPLICA/calculate_reciprocal_mehler_polynomial_price.py": "92cfd8e24bba220d510c44085f978998daf48053da9103d82c2253a31c7f3bfc",
+    "review/work/P6_REPLICA/exact_paired_aw.py": "f98640b40a7cd6e005649cad34b99ccbbb0047af889bebe94e3337dda760e339"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": {
+    "fresh_read_only_observations": 0,
+    "matching_C2_C4_delivered": false,
+    "mode": "carry_P5456_accepted_observation_unchanged",
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_checkpoint": "P5456",
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5456_NUMERICAL_BILL.json",
+    "sha256": "b81fca0e3d9bad49be2e523fb28e723cd7e0449bbe0d798bec698e87807464a8",
+    "sibling_mutations": 0,
+    "verified_runtime_wait": false
+  },
+  "final_binding_check": {
+    "accepted_review_replays": 0,
+    "all_four_original_atoms_unproved": true,
+    "checked_utc": "2026-11-06T16:40:53.632652+00:00",
+    "full_goal_complete": false,
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "report_source_pins_checked": 12,
+    "review_table_pins_checked": 15,
+    "status": "PASS"
+  },
+  "focused_checks": {
+    "actual_grade_budget": {
+      "all_m_law_inferred_from_finite_samples": false,
+      "command": "python3 review/work/P6_REPLICA/calculate_fstar_fiber_budgets.py --output review/work/P6_REPLICA/FstarFiberNumericalBudgets.json",
+      "invocations": 1,
+      "literal_AW_degree1_and_N5_seven_cap_identities": true,
+      "terminal_exit_code": 0,
+      "tool_chunk": "a787f6"
+    },
+    "reciprocal_price": {
+      "exact_single_factor_controls": 9,
+      "homogeneous_groups": 4,
+      "invocations": 1,
+      "original_inline_tool_chunk": "050295",
+      "postrun_archive_and_provenance_only_chunk": "fe731f",
+      "standalone_archive_reexecuted": false,
+      "terminal_exit_code": 0
+    }
+  },
+  "fresh_external_path_presence_only": {
+    "four_named_modules_present": false,
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_process_polls": 0,
+    "owner_progress_counts_refreshed": false,
+    "sibling_mutations": 0,
+    "tool_chunk": "18f0ba"
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "kind": "target_gain_on_actual_source_inverse_closing_and_omitted_grade_bound",
+    "next_action_changed": "Evaluate retainedactual sourcegrades using16/B31 cutoff and direct polynomial/fiber law, ratherthan26/B51 or unprovedpositive-map shortcut.",
+    "previous_goal_turn": "Built originalFstar actualjoint-law evaluator and saved58of75requiredblocks, withrunningjobs.",
+    "previous_goal_turn_classification": "progress",
+    "this_goal_turn": "Closed actualparticularsource polynomial/fiber inverse and physicalall-capreturn; derivedandindependentlyaccepted bankdampedall-mbound reducingretainedgrades26to16 atfixedq. Also preservedfinishednumericalworkandrebalancedonlyuntouchedblocks.",
+    "this_goal_turn_classification": "progress"
+  },
+  "goal_status": "active",
+  "independent_review": {
+    "distinct_new_reviews": 1,
+    "mathematical_repairs_required": 0,
+    "path": "review/P6_REPLICA_FSTAR_POLYNOMIAL_FIBER_RETURN_REVIEW_v01.md",
+    "reviewer_scientific_replays": 0,
+    "scope": "Only new source/gauge/rank/limit/actualFstarclosing/bankdamping/price/selector; acceptedoldsource/fusion/CP/Gamma/evidence carry. UsedSourceGramClosing\u00a71 only; optionalcounterexample/fastRacah/G_P andongoingC3numerics excluded.",
+    "sha256": "b56230f912982e422cd79495e0eacd789ec8bc3ff9b06d359b67c351a3a0c40c",
+    "verdict": "ACCEPT"
+  },
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Finish the already-running complete ORIGINAL-Fstar three-B computation with all75requiredblock intervals and acceptedK74fusiontail; reuse all saveddata and frozenacceptedsourceproofs. Then construct actual five-B and remaining retained source-grade values, or a direct valid variational/source estimate that closes the original fullS/sign requirement. New all-m bound retains16sectors throughB31, not26/B51; these are required retainedterms, not16computedvalues. Do not polish genericconstants or repeat acceptedreviews. PositiveGibbsselection, originalnormalizedUV/gravity, physicalrecognition, matchedfinite/islandrows, sourceindependence andexternalC2/C4 remain explicit.",
+  "not_proved": [
+    "All16retainedsectorvalues; completephysicalS/sign, source stability/selection or Gibbs existence.",
+    "A new three-B continuumvalue in this component; originalFstar75block computation is separatelylive and unaccepted.",
+    "UniformqUV/continuum/genus/normalizedmixedgravitationalboundaryandsaddle return.",
+    "Physicalevaporation/source/clock/radiation/observer recognition, supportedoriginalfinite/gravity/islandrows, independence/exposure.",
+    "MatchingexternalC2/C4 adapters."
+  ],
+  "novelty": {
+    "derived_here": "Particular-source two-root polynomial/fiber nuclearreturn, exactthermalbank dampingreturn andoriginalFstar markedgrade budget.",
+    "known_inputs": "Accepted nativeMS/Gamma/A62/qRacah/conditionalASC/two-rootCP/sourceprefix/Hilbertinverse/weightedcap laws; elementaryfinite-rank andentireproductbounds.",
+    "literature_first_claim": false
+  },
+  "numerical_budgets": {
+    "Gibbs_selection_asserted": false,
+    "computed_sector_values_in_this_component": 0,
+    "conservative_without_bank_damping": {
+      "complete_omitted_grade_upper": "5.552265970957263669282568067E-7",
+      "complete_omitted_grade_upper_exact": "59632619741339303907164039682511652061891860486274895014692286504553491548984311339309305165731043690244081189522693661684971473387371050876508291605132451719702981620499394613411632441635206087170950985344457816825984360850741183549548848935070142497370089712727101663183096543695357643242543747764670320865439650731072443956275781604588763789327105069222767391196968545944701535592712492737474150530209858432434041754032042300222599452013490892305622057853048259454390324539539954979279083229569603563928312933266837175517725399294971893518348223254241818695533656042356535071638516299698889099950668242989043026851438706144848230093604706047368998921973508053167103261897627378857597604594695798784/107402311152356541127389020384921912967554937670620216148504980448539884176281385174730134256064990100375700500277517508883473425543422351286757468269545968676320679874598752995770900335525243012415261076935109607599622899879621086077557035959779658560222046683639526284040432143502873134559891516964510994491314055186071566031156818682963050369173982230263346433317740799498205016205803283231161549785645607397895613945082744293713806110611177035260195392100026952531567936189614903971607260133925781654808600440760859528727532566698199879276514494435122022403337372886203678981730769462095174199994284946489113228595545491530271532017445411663115043575273416733722488258795380033916444517672061920166015625",
+      "first_omitted_B_grade": 37,
+      "first_omitted_grade_index": 18,
+      "first_ratio_index": 5,
+      "grade_A_upper": "3.438423421609232272428645708E+29",
+      "grade_A_upper_exact": "52466177697894779547556239436697554649088/152587890625",
+      "grade_D_upper": "47.57933005626488149542682927",
+      "grade_D_upper_exact": "31212040516909762261/656000000000000000",
+      "previous_index_upper": "0.1108084489784855354146562120",
+      "retained_B_grade": 35,
+      "retained_M": 17,
+      "retained_odd_B_sectors": 18,
+      "target": "1/1000"
+    },
+    "full_S_sign_asserted": false,
+    "kernel_max_upper_exact": "12960000",
+    "metric_ratio_upper_exact": "4194304",
+    "new_retained_sector_count": 16,
+    "old_retained_sector_count": 26,
+    "physical_epsilon": "256/625",
+    "q": "4/5",
+    "reciprocal_polynomial_series_upper_exact": "1125899906842624",
+    "sharp": {
+      "complete_omitted_grade_upper": "5.936293547437690031378799440E-7",
+      "complete_omitted_grade_upper_exact": "17322501589999795214590797327616134010844280743063528778843718008927177670454633573474451474059736460048040459549412086622608600587760000969133391467109465365147812526714474331222110371910876447831751672648316125263893189295323922076565478730430741748261129727106823496239631714394370161304210329737930827108119397244247784920695724850964185624816658207548052266362705677891031898254644249617825657007178302982458985790020177779141224217992325481062470297609217969644728196868186109129342679139737331874044769512649344165713795432628919111982009257438608707348728494146130310992597302116352/29180668798760443829467545851472282629323044324562477355042661614309681171262622394629700687692223469642851940750126522762486936136507745183677383539597653848078230766881680496034200360525093027370555157527035260251811047642131238189983568465789361770220891562780924003673383084470034036903771862997080894598121115763182948271546168713817781398106411144534281530846740894895026877405520143052011228565511508803588893447139662858739151823052271224317605480015222459346364438832704613151843399003229050153020732660386872571428401835144032991675493148652051518532335450117898290045559406280517578125",
+      "first_omitted_B_grade": 33,
+      "first_omitted_grade_index": 16,
+      "first_ratio_index": 3,
+      "grade_A_upper": "3.438423421609232272428645708E+30",
+      "grade_A_upper_exact": "104932355395789559095112478873395109298176/30517578125",
+      "grade_D_upper": "9.515866011252976299085365854",
+      "grade_D_upper_exact": "31212040516909762261/3280000000000000000",
+      "previous_index_upper": "0.09938203439757682155966349421",
+      "retained_B_grade": 31,
+      "retained_M": 15,
+      "retained_odd_B_sectors": 16,
+      "target": "1/1000"
+    },
+    "sqrt5_upper": "9/4",
+    "test": "ORIGINAL_Fstar",
+    "uniform_bank_trace_upper": "10"
+  },
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "not_a_percentage_of_physical_science_complete": true,
+    "statuses": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": [
+    "Literal two-root CPGram/thermal expansion represents the original cyclic source and sourceprefix cancels before actual inversion.",
+    "True native Qpoly preserves finite ordinary polynomial spaces with the carried C(rho)^(m+1) source-Hilbert bound; metric comparison paid once.",
+    "Finite-rank source kernels supply genuine S1 bounds; sourceHS and independent nuclear limits identify the same actual inverse kernel.",
+    "Uniform continuous rectangular fields are constructed before outer-root coincidence; no arbitrary globalL2 diagonal or ordinaryrootdirectintegralS1 inference.",
+    "Actual bank CasimirJ plus Cartanell decomposition gives thermaltraceT_m(q)<10 using bank half-twist damping.",
+    "OriginalFstar marking is paid by Rogersnu probability and the exact all-capGamma; no unpriced inverse/closing/source-return predicate remains in the numerical bound."
+  ],
+  "plan_check": {
+    "command": "make plan-check",
+    "external_nodes": 4,
+    "invocations": 1,
+    "obligations": 85,
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk": "e33819"
+  },
+  "schema": "bh-original-fstar-polynomial-fiber-inverse-return-v1",
+  "scientific_replays_for_archival": 0,
+  "scope": "Actual native fixed-q rectangular/fiber source-Hilbert and nuclear inverse return, continuous two-root construction before physical closing, original-Fstar all-cap scalar bound, and sharp16sector/B31 omitted-grade certificate. Not ordinaryglobalrootS1, finite-sector values, fullS/sign/Gibbs/UV or originalphysicalatom completion.",
+  "status": "component_accepted",
+  "typed_endpoints": {
+    "arbitrary_L2_root_diagonal_asserted": false,
+    "continuous_two_root_rectangular_S1_field": true,
+    "fixed_fiber_S1": true,
+    "native_actual_source_Hilbert_limit": true,
+    "ordinary_non_atomic_global_root_S1_asserted": false,
+    "original_marked_all_cap_scalar": true,
+    "q_uniform_UV_asserted": false
+  }
+}

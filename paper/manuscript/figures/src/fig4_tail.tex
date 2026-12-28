@@ -1,0 +1,46 @@
+% Figure 4: the guaranteed mismatch tail of the clamped Hawking-style law on the five-qubit circuit.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepgfplotslibrary{groupplots}
+\input{data/fig4_values.tex}
+\definecolor{cblue}{gray}{0.10}
+\definecolor{cverm}{gray}{0.15}
+\definecolor{cgrey}{gray}{0.65}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=1 by 2,vertical sep=1.45cm,xlabels at=edge bottom},
+  width=8.6cm,height=4.1cm,xmin=-0.5,xmax=4.5,ymin=-0.4,ymax=6.3,xtick={0,...,4},ytick={0,...,5},
+  xtick pos=left,ytick pos=left,axis on top,
+  xlabel={current clock $t$},ylabel={$S_2(t+1)$ (bits)},
+  tick label style={font=\scriptsize},label style={font=\scriptsize},
+  legend style={font=\scriptsize,draw=black!30,fill=white,at={(0.5,1.06)},anchor=south,legend columns=2,/tikz/every even column/.append style={column sep=8pt}},
+  legend cell align=left,clip=false]
+\nextgroupplot
+\fill[black!10] (axis cs:\FigFourClassicalSat-0.5,-0.4) rectangle (axis cs:4.5,6.3);
+\draw[black!75,densely dashdotted,semithick] (axis cs:\FigFourClassicalSat-0.5,-0.4)--(axis cs:\FigFourClassicalSat-0.5,6.3);
+\addplot[cblue,thick,mark=*,mark size=1.9pt] coordinates {\FigFourClassicalActual};
+\addlegendentry{actual next value}
+\addplot[cblue,semithick,densely dotted,mark=o,mark size=2.3pt,mark options={solid,fill=white}] coordinates {\FigFourClassicalClamped};
+\addlegendentry{clamped Hawking-style law}
+\node[font=\scriptsize,anchor=north east,align=right] at (axis cs:4.45,6.15) {guaranteed\\mismatch tail};
+\node[font=\bfseries] at (axis cs:-1.25,6.7) {(a)};
+\node[font=\scriptsize,anchor=north west,align=left] at (axis cs:-0.42,6.15) {classical branch\\$m_{\rm eff}=0$};
+\nextgroupplot
+\fill[black!10] (axis cs:\FigFourQuantumSat-0.5,-0.4) rectangle (axis cs:4.5,6.3);
+\draw[black!75,densely dashdotted,semithick] (axis cs:\FigFourQuantumSat-0.5,-0.4)--(axis cs:\FigFourQuantumSat-0.5,6.3);
+\addplot[cverm,thick,mark=square*,mark size=1.9pt] coordinates {\FigFourQuantumActual};
+\addlegendentry{actual next value}
+\addplot[cverm,semithick,densely dotted,mark=square,mark size=2.3pt,mark options={solid,fill=white}] coordinates {\FigFourQuantumClamped};
+\addlegendentry{clamped Hawking-style law}
+\node[font=\scriptsize,anchor=north east,align=right] at (axis cs:4.45,6.15) {guaranteed\\mismatch tail};
+\node[font=\bfseries] at (axis cs:-1.25,6.7) {(b)};
+\node[font=\scriptsize,anchor=north west,align=left] at (axis cs:-0.42,6.15) {quantum branch\\$m_{\rm eff}=1$};
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

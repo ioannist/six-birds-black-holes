@@ -1,0 +1,95 @@
+{
+  "schema": "independent-bh-shell-claim-map-v1",
+  "milestone": "P7.SHELLS",
+  "original_criterion": "M(A) or Hamiltonian justified independently of desired law; entropy/log units and fixed charges explicit.",
+  "carrier": "Actual finite shared-center code: sector Fin(K+1)xFin(C+1), interior Fin(2^(radial_index+1)), exterior Fin2; fixed-exterior0 microcanonical catalog.",
+  "construction_chain": [
+    {
+      "claim": "Actual qubit basis cardinality supplies d_s=2^n and natural-log entropy S_s=n ln2; normalized microcanonical density averages only interior labels.",
+      "proof": "lean/SixBirdsBH/Thermodynamics/Shells/Code.lean",
+      "coverage": "Kernel: all finite K,C, boundary K=C=0 included; mathematical uniform-density spectral entropy uses orthogonality, not a new general kernel vN library."
+    },
+    {
+      "claim": "Independent positive area scale a gives A_s=a*n and r_s=sqrt(A_s/(4*pi)); the code/counts do not depend on a.",
+      "proof": "lean/SixBirdsBH/Thermodynamics/Shells/Code.lean",
+      "coverage": "Declared geometric area-budget recognition with free scale, not an inferred physical area coefficient."
+    },
+    {
+      "claim": "Stationary RN lapse uniquely gives positive M_s=r_s/2+Q_s^2/(2*r_s), Q_s=chargeStep*charge_index,J_s=0.",
+      "proof": "lean/SixBirdsBH/Thermodynamics/Shells/Geometry.lean",
+      "coverage": "Kernel algebra/denominators. RN metric, ADM/charge and spherical-area interpretation are explicit primary-source GR inputs, not a new Einstein-Maxwell derivation."
+    },
+    {
+      "claim": "The selected positive radius is outer iff |Q|<=r. A finite independent |chargeStep|*C<sqrt(a/(4*pi)) bound earns strict outer applicability on every shell.",
+      "proof": "lean/SixBirdsBH/Thermodynamics/Shells/Geometry.lean",
+      "coverage": "Kernel factorization, complete positive-root alternatives, maximality, wrong-inner-root control, exact r=M+sqrt(M^2-Q^2) source return."
+    },
+    {
+      "claim": "Physical Hermitian mass/charge matrices compress to the actual center and return their values on every encoded catalog, the actual microcanonical density and the original native radiation cut.",
+      "proof": "lean/SixBirdsBH/Thermodynamics/Shells/Geometry.lean",
+      "coverage": "Kernel consumption of accepted shared-center/native code. No new operator dynamics/evaporation interpretation."
+    },
+    {
+      "claim": "At fixed charge/J, actual adjacent increments have DeltaS=ln2, DeltaA=a, earned positive DeltaM in the strict outer regime, and a well-defined finite quotient beta=DeltaS/DeltaM.",
+      "proof": "lean/SixBirdsBH/Thermodynamics/Shells/Geometry.lean",
+      "coverage": "Kernel finite differences and explicit denominator hypotheses. Not a canonical Gibbs derivative, inverse-temperature slope or work-law theorem."
+    },
+    {
+      "claim": "Under (chargeStep!=0 OR C=0) plus strict outer applicability, actual joint (M,Q) readouts separate sectors. Their entire fixed-exterior catalog fiber is equivalent to Interior s, has cardinal2^n, and its uniform quantum density is exactly microcanonicalCatalog.",
+      "proof": "lean/SixBirdsBH/Thermodynamics/Shells/JointFibers.lean",
+      "coverage": "Kernel injectivity, explicit equivalence/cardinality and density return. Neutral C=0 included. Zero charge spacing with C>0 instead gives merged whole joint fibers; finer label-conditioned shells are distinguished."
+    }
+  ],
+  "units": {
+    "entropy": "natural logarithms, nats, kB=1",
+    "geometry": "stationary RN units G=c=hbar=1, geometrized electric charge; asymptotic time",
+    "area_scale": "arbitrary a>0, no a=4ln2 fit",
+    "fixed_charge_direction": "increase radial index while charge slot and J=0 are fixed"
+  },
+  "acceptance_scope": "Independently geometric microcanonical shell/Hamiltonian construction and exact code/joint-fiber return. Existing Gibbs thermodynamics is carried at its own canonical scope.",
+  "scope_controls": [
+    "Uniform full logical shell contains the external qubit and has entropy S+ln2; the actual fixed-exterior microcanonical source excludes that factor.",
+    "A lapse zero can be the inner root; |Q|>r is excluded from outer identification even though M>=|Q|.",
+    "Extremal |Q|=r is a separate boundary, not the strict source regime.",
+    "Distinct geometric area scales have equal code counts and unequal masses; entropy alone does not determine mass.",
+    "At chargeStep=0,C>0, duplicate charge labels merge in joint (M,Q) fibers; their whole degeneracy is not silently set to one label fiber."
+  ],
+  "mathematical_mechanization_boundary": "All finite code/count/normalized density, scalar center/Hermitian operator, RN root/mass algebra, fixed-charge differences, actual code/native readouts and whole joint-fiber identification are newly kernel checked. Metric/ADM/spherical geometry recognition is an established primary input; general vN spectral interpretation of the finite uniform density is mathematical. Neither a gravitational density-of-states derivation nor a C4 coefficient is imported.",
+  "novelty": "The RN metric/outer-radius relations and standard microcanonical vocabulary are known. The target gain is the faithful actual finite shared-code/entropy/mass/charge/joint-fiber adapter with exact model and kernel evidence, not a new classical black-hole solution.",
+  "retained_original_obligations": [
+    {
+      "consumer": "P7.TEMP_SIGN",
+      "obligation": "Prove the increasing inverse-temperature branch, quantitative/continuum return or scoped rejection with forced routes."
+    },
+    {
+      "consumer": "P7.TEMP_NORM",
+      "obligation": "Relative coefficient, reference entropy and units match; keep a free unless independently fixed."
+    },
+    {
+      "consumer": "P7.C4_ADAPTER",
+      "obligation": "Absolute external area coefficient plus exact code-entropy/area/units adapter; Brown-York A/4 not used as a shortcut."
+    },
+    {
+      "consumer": "P7.FIRST_LAW",
+      "obligation": "Consistent actual conjugate potentials and finite/derivative work terms on the declared charges; J=0 here."
+    },
+    {
+      "consumer": "P9.TRANSLATION/P9.RESIDUE",
+      "obligation": "Physical code-to-gravity recognition and stationary-to-evaporating dynamics/clock matching; no final closure from this static shell construction."
+    }
+  ],
+  "proof_notes": [
+    "review/work/P7_SHELLS/CodeAndEntropy.md",
+    "review/work/P7_SHELLS/IndependentMassGeometry.md",
+    "review/work/P7_SHELLS/JointFiberIdentification.md"
+  ],
+  "primary_source_record": "docs/sources/P7_SHELL_GEOMETRY_SOURCES.json",
+  "primary_source_record_sha256": "69908d770639cb1ac7b0aab9e5f5be831f15898b163e335032759d9e598934d6",
+  "exact_model": "certificates/independent_shells_v1.json",
+  "exact_model_sha256": "058f174a4723b3c9eea374d928a446f05e3c9d873f9129f01a055b0fafbc90d0",
+  "joint_fiber_control": "certificates/shell_joint_fibers_v2.json",
+  "joint_fiber_control_sha256": "12259d0d94fb387b169299f17d370d137aa88f7e5dea89a4b6043b7dc575bc57",
+  "old_model_or_canonical_build_repeated": false,
+  "accepted_parent_reviews_repeated": false,
+  "acceptance_record": "review/execution/P7_SHELLS_ACCEPTANCE_v01.json"
+}

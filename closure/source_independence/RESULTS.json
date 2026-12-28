@@ -1,0 +1,69 @@
+{
+  "acceptance": "review/execution/P9_INDEPENDENCE_ACCEPTANCE_v01.json",
+  "accepted_parent_reviews_repeated": false,
+  "claim_chain": [
+    {
+      "claim": "Full original Gamma_scr of order2/e2<=1/(4N), n=2h+1,h>=2",
+      "evidence": "review/work/P9_INDEPENDENCE/SourceSelectionAndSweep.md \u00a71",
+      "scope": "FULL diamond norm; not HS-only definition, not catalog or clock prior"
+    },
+    {
+      "claim": "Actual original A: complete source-independent formed class, unitary word, regime-specific family certificates and causal finite-cell pair adapter",
+      "evidence": "review/work/P9_INDEPENDENCE/SourceSelectionAndSweep.md \u00a7\u00a72\u20134; SourceIndependenceReturn.md",
+      "scope": "Declared prescribed1+1 model; exact original certificate gates retained, no target tests in admission"
+    },
+    {
+      "claim": "Actual same-source Original CoreTargets and residual zero",
+      "evidence": "SixBirdsBH.Closure.SourceIndependence.original_core_targets; original_core_residual_zero",
+      "scope": "Same tagged schedule, original primary recovery sources, all clock/catalog priors, clock1 named pair, bD=bC=bQ=1,theta3/10"
+    },
+    {
+      "claim": "Original all-clock budgets1 beforeD/0 after and semantic radiation boundary3",
+      "evidence": "RainbowFiveOriginal.original_budgets; SourceIndependence.original_radiation_boundary",
+      "scope": "All original diary/formation words, actual Ref/EF; k=0 is genuine regime, no nontrivial purifier discarded"
+    },
+    {
+      "claim": "Full variable-output/cap native minimum1 and same-source strictness",
+      "evidence": "RainbowFiveNative.quantum_at_budget_iff; optional_depth_one; RainbowFiveRecovery.actual_source_strictness",
+      "scope": "All cap/output zero exclusion plus actual paid one-H; strictness uses SAME full early radiation and real later X record"
+    },
+    {
+      "claim": "Actual deterministic full-input unitary fails selected full Gamma",
+      "evidence": "SourceIndependence.original_moment_obstruction; DesignFailureReturn.md \u00a7\u00a71\u20133",
+      "scope": "Kernel raw HS moment rejection + written Haar integral and FULL diamond-to-HS comparison; N>=32"
+    },
+    {
+      "claim": "Actual MM full-Gram relative-frame WCE exposure and matching native pushforward tolerance",
+      "evidence": "Carried accepted closure/scrambling_source/RESULTS.json; SourceSelectionAndSweep.md \u00a76",
+      "scope": "eta=1/(16N),actual nonuniform prior; physical evaporation/source/clock/A identification remains explicit TSO"
+    },
+    {
+      "claim": "Original sweep and gate preservation",
+      "evidence": "SourceSelectionAndSweep.md \u00a7\u00a75\u20137; SourceIndependenceReturn.md",
+      "scope": "Mandatory finite-model variant; C5/thermo/singularity/soft-hair remain conditional on actual certificates; positive closure is still unfinished"
+    }
+  ],
+  "full_goal_complete": false,
+  "independent_acceptance_review": "review/P9_INDEPENDENCE_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_acceptance_review_sha256": "62d9b0dc9ca6cd30e5c78b0f06d8c0817fdf9a4824a24b86588c52ee82e31816",
+  "mechanization_boundary": "Existing actual Original CoreTargets is populated in Lean. Full-diamond/Haar integration comparison, all-h family limits, formed-layer/finite-cell spacetime applicability and source-exposure return are explicit written mathematics. No physical hardware/coupled-gravity recognition inferred.",
+  "milestone": "P9.INDEPENDENCE",
+  "new_modules": 12,
+  "novelty": "Project-specific construction and application; no literature priority claim.",
+  "old_model_runs": 0,
+  "ordered_axiom_roots": 192,
+  "original_milestone_complete": true,
+  "original_milestones_complete": 79,
+  "positive_closure_complete": false,
+  "public_theorems": 193,
+  "retained_obligations": [
+    "closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+    "closure/scrambling_source/RETAINED_OBLIGATIONS.json"
+  ],
+  "schema": "bh-source-independence-claim-map-v1",
+  "scoped_check": "review/execution/P9_INDEPENDENCE_v01/SCOPED_CONSTRUCTION_CHECK_a2.json",
+  "scoped_check_sha256": "5d06f73331dc6652c37bd3618d0322b4de2ebe410b09b731fe735ba2e755ce3f",
+  "status": "accepted_original_declared_model_source_independence",
+  "stronger_physical_recognition_complete": false,
+  "total_original_milestones": 85
+}

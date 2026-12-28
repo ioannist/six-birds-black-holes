@@ -1,0 +1,149 @@
+{
+  "schema": "six-birds-black-holes.JT-global-current-original-programme-return.v1",
+  "id": "JT_GLOBAL_CURRENT_ORIGINAL_PROGRAMME_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_REGULATED_EXPECTATION_LOADED_GLOBAL_NATIVE_SOURCE_MODEL_EXTENSION",
+  "accepted_utc": "2026-11-16T10:33:28.872000+00:00",
+  "owner": "six-birds-black-holes",
+  "constructing_owner": "/root",
+  "independent_reviewer": {
+    "owner": "/root/current_original_programme_acceptance_20261116",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "report": {
+      "path": "review/P9_CURRENT_ORIGINAL_PROGRAMME_ACCEPTANCE_REVIEW_20261116_v01.md",
+      "sha256": "e32f84b8dcbc962c9367702bfe38a5b1500cb5eeffd8322b8eb4673c7f6e222a"
+    },
+    "manager_read_full_report": true,
+    "unchanged_parent_reviews_repeated": 0
+  },
+  "model_family": "SAME_FINITE_JT_NATIVE_PORT_FAMILY; GLOBAL_NATIVE_SOURCE_EXTENSION_NOT_A_THIRD_FAMILY",
+  "statement": "For the stipulated finite-density regulated Hamiltonian/Berry semiclassical current action on AdS2/JT with a physical transparent auxiliary loop, construct one setting/input-independent preparation and full native programme returning the entire original finite instrument within its existing errors, solve its actual coupled reference source, reach permanent interaction retirement, and continue the native/auxiliary source and positive interior dilaton at every finite physical-u time. All initial warm states at the original M8 bound and arbitrary joint DF/Ref/ORIGINAL_E_F are retained.",
+  "original_contract": {
+    "n": 6,
+    "cap": 1,
+    "length": 16,
+    "nativeInstructions": 8,
+    "nativeGateLayers": 6,
+    "nativeGates": 8,
+    "nativeMeasurements": 2,
+    "nativeTGates": 2,
+    "infallerPrimitives": 2,
+    "sourceClocks": 7
+  },
+  "contract_coverage": [
+    "all original Contexts",
+    "source clocks0,...,6",
+    "source order B,flagB,F,D,A,flagA",
+    "original unknown DF/Ref/ORIGINAL_E_F",
+    "producer and all primitive failure flags",
+    "native T gates and quantum suffixes after fine calls",
+    "same actual outgoing RIGHT exterior",
+    "real local retarded four-rail field capture",
+    "finite strictly positive proper-clock/calendar and owner margins",
+    "all warm overflow, unused species, pointers, pump/stock/record waste and quiet sources retained"
+  ],
+  "constructed_returns": {
+    "physical_local_tracking": "K=YF*+FY*-F(F*Y)F*,Y=iF_dot-hF. Include actual bounded dGamma(K) in action; partial_s c(F)+i[H_D+dGamma(K),c(F)]=0. Actual relational Y/M tables are frozen nominal tables; loaded error is charged.",
+    "matrix_and_locality": "Unital full-Fock even-CAR representation. One local reference factor per separately transportable qubit; no remote Majorana gate or unearned handoff. Gauge and complement remain actual states.",
+    "warm_resource": "Actual massive-KG position-potential loader. Finite ladder coherent load; explicit rotating-wave O(1/omega) and compact-ground-aperture errors; real original M8 tail retained. NS stock gives one correlated joint approximate initialization with true work/waste.",
+    "whole_programme": "Translate the existing complete finite PAP/current programme and ALL original local gates/records/pumps/quiet squares. Chronological all-Context induction and full-reference Duhamel return use the original error allocations.",
+    "same_action_source": "Adopt the specified canonical Hamiltonian/Berry action. Exact normal-symbol contacts and state kinetic connection define actual metric/reference sources and Ward identity. No uncorrected noncanonical full-Heisenberg clock-chain substitution.",
+    "coupled_development": "Actual high/lower source and fourth-energy graph constants fixed on a strict outer tube BEFORE stiffness. Correct physical/coordinate force density; direct positive bare reference Hessians; actual potential spatial principal and scalar inverse. Symmetric-energy/lower contraction and cutoff/delay limit solve the references.",
+    "permanent_shutdown": "Every actual interaction, tracker, positive completion, counterpotential and quiet coupling has common upper C support. Attained whole-slice guard and reflected free-gradient bounds prevent reactivation forever. Every true native species then evolves freely.",
+    "post_stock_auxiliary": "Keep finite charge exchange; actual native charge is future timelike after stockoff. Retain the altered correlated auxiliary covariance; apply the generic constrained-energy/CAR-ground/transport law only after the real stock shutdown. Finite prefix reaches a genuine common-slice overlap.",
+    "global_geometry": "Actual reflecting native end falloff and conserved zero-charge compact difference price all finite interactions. Final free quantum stress bound precedes stiffness; positive free reference stress dominates it in every frame. N-last auxiliary margin gives Phi>kappa*(beta/10-M_delta/2-B_vac)>0, with every finite price retained."
+  },
+  "force_density_correction": {
+    "coordinate_definition": "DS_int=integral ds dx (F_q delta T+F_r delta r)",
+    "physical": "E_R=F_r/(Omega^2 w); E_C=-(F_q+(r_s/w)F_r)/Omega^2",
+    "equations": "P_T T=w^3/Lambda_C^2*(F_q+(r_s/w)F_r); P_T r=(r_s/w)P_T T+w/Lambda_R^2*F_r",
+    "new_warm_principal": "F_q includes -a*T_xx, a=real(lambda*Omega*kappa*<B phi>)/(1-v^2)^(3/2)",
+    "scope": "Corrects earlier UNACCEPTED root working convention; accepted JT parent declarations unchanged."
+  },
+  "hierarchy": [
+    "original finite contract and uniform original M8 bound",
+    "finite complete nominal programme and all pre-input resources",
+    "cutoffs and literal CAR matrices",
+    "warm loader frequencies, spatial kernels and real source/preparation work",
+    "fixed strict classical tube and actual quantum graph/source constants",
+    "finite reference stiffness for tracking/principal reserve/cone/free-reference dominance",
+    "actual finite prefix/interaction and fixed vacuum-dilaton prices",
+    "auxiliary N LAST"
+  ],
+  "evidence": {
+    "derivation": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/current_original_programme_return_20261116/DERIVATION.md",
+      "sha256": "c7e6aeef3d65685e6f9feccd4c0090a7bad05cd974be96c9f2b7e59b2188dc7f"
+    },
+    "self_pass": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/current_original_programme_return_20261116/SELF_PASS.md",
+      "sha256": "d08d953269144704f48f1de529a35c9d6ad3e7397524cde26b12c9e61095dcef"
+    },
+    "result": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/current_original_programme_return_20261116/RESULT.md",
+      "sha256": "4a7233c63642fca3021fe8d1e7a9a2cb957e02054728896c8462b727049a4312"
+    },
+    "script": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/current_original_programme_return_20261116/check_controls.py",
+      "sha256": "5397a7b6b4bc00b2cf7bec3b0924ee82bcbcadffa09bd264ccba67974ef6d8eb"
+    },
+    "exact_controls": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/current_original_programme_return_20261116/CONTROL_RESULTS.json",
+      "sha256": "97d77d72a02bc84f74ac38b613ee10b142d48ba68094e1656a2615a040507a4f"
+    },
+    "source_bindings": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/current_original_programme_return_20261116/SOURCES.json",
+      "sha256": "3e7c021861e297a685b7552840b88b151eb586aa9b4a60291dd252e9fcd1fc97"
+    },
+    "independent_review": {
+      "path": "review/P9_CURRENT_ORIGINAL_PROGRAMME_ACCEPTANCE_REVIEW_20261116_v01.md",
+      "sha256": "e32f84b8dcbc962c9367702bfe38a5b1500cb5eeffd8322b8eb4673c7f6e222a"
+    }
+  },
+  "computation_scope": {
+    "exact_controls": 39,
+    "status": "PASS",
+    "covers": "Finite CAR tracking/loader algebra, source-density/force/principal/Hessian identities, original visible library resources.",
+    "does_not_verify": "Infinite-dimensional coupled PDE or global semiclassical solution; these are written mathematical arguments accepted in the independent review.",
+    "new_Lean_proofs": 0
+  },
+  "accepted_parents_reused": [
+    {
+      "path": "closure/smoothness_adapter/JT_FINITE_CAUSAL_NATIVE_PORT_RETURN_v01.json",
+      "sha256": "db29dc1788439904370c349a932aa4fd87750ded8dc26f85fb0e6db709c7ce25"
+    },
+    {
+      "path": "closure/smoothness_adapter/JT_SAME_EXTERIOR_NATIVE_PORT_RETURN_v01.json",
+      "sha256": "5bb02405e0daca4dc7a007d58491fd347796c38e587493dd71281e43dee004f7"
+    },
+    {
+      "path": "closure/smoothness_adapter/JT_TRANSPARENT_LOOP_GLOBAL_AUXILIARY_RETURN_v01.json",
+      "sha256": "d8f52f2038979be9a1932d901ff1a078ea69b6ce8081c486199bdf6e89213058"
+    }
+  ],
+  "reuse_scope": "Previous geometrical, finite original reference, state-independent source/energy and scalar-return laws carry. The old material implementation is not copied as proof of the new CAR/source applicability; that application is the newly accepted construction.",
+  "count_effect": {
+    "new_accepted_model_extensions": 1,
+    "new_model_families": 0,
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_core_physical_children": 0,
+    "new_Lean_proofs": 0,
+    "new_independent_acceptance_reviews": 1
+  },
+  "not_established": [
+    "four-dimensional/radial forming/evaporating-hole identification",
+    "whole-field radiation entropy/Page/island equality",
+    "actual four-dimensional transverse quantum stress and source/state propagation",
+    "positive external C4 coefficient adapter",
+    "one autonomous linear quantum-gravity channel across state-dependent geometries",
+    "point-local microscopic QFT or unrestricted quantum operations after the original finite clock6 contract"
+  ],
+  "retained_full_physical_duties": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION"
+  ],
+  "full_original_goal_complete": false
+}

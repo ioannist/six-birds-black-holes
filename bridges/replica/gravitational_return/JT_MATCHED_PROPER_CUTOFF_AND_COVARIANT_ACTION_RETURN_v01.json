@@ -1,0 +1,112 @@
+{
+  "after": "Exact proper outgoing-label regulator, independent late closing, unchanged physical radiation, actual JT boundary action limit with O(C epsilon) error, explicit area/identity phase O(N epsilon), and specified causal Gaussian/Hadamard Dirac quantization returning strongly to the paid field influence. Actual quantum gravity source/state/measure and its saddle remain unproved.",
+  "before": "Fixed-history radiation receiver and boundary-CAR phase were paid, but lacked an applicable covariant action/regulator return and an actual JT cutoff action. Closed canonical import and raw Euclidean/mismatched-metric imports had not been tested for this source.",
+  "broad_original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "canonical_route": {
+    "path": "review/work/P7_EVAPORATION/JTCanonicalGravityReturn_20261110_v01.md",
+    "sha256": "ea759114d2d2a9ee6c5407643d7c4463c38ef0ddecd290432e2f11aaafbdd442"
+  },
+  "control_source": {
+    "path": "review/work/P7_EVAPORATION/jt_matched_proper_cutoff_controls_v01.py",
+    "sha256": "8598e5b9cda5af8a28fb0fe02a6fe5d1e4a5f17581c7dc998570c61c04bf8820"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_matched_proper_cutoff_controls_v01.json",
+    "sha256": "faa56fe88efcce16880ec00eed8a8a8bccadff1837bb7dcd635594e43243bfaa"
+  },
+  "covariant_route": {
+    "path": "review/work/P7_EVAPORATION/JTCovariantGravityActionReturn_20261110_v01.md",
+    "sha256": "b2c6749b40ac745cab715bd90369d550af6c675d536a14ca7d6a7843e5aac9ce"
+  },
+  "discriminating_controls": 4,
+  "exact_identities": 13,
+  "failed_imports": [
+    "Unchanged closed canonical HR dynamics conserves HR and cannot produce the actual evaporation balance.",
+    "Lorentzian unitary SO2 graph is not a selfadjoint Euclidean bag for nontrivial theta.",
+    "Raw JT-cutoff/unrescaled-bath tangential metrics differ; matched-metric transmittal theorem cannot ignore the actual oblique coefficient."
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "target_gain_on_original_gravity_action_applicability_child",
+    "strategy_changing_canonical_and_covariant_import_scope_evidence"
+  ],
+  "independent_reviews_started": 0,
+  "limits": {
+    "joint_scaling": "For displayed action errors require (C+N)epsilon times family constants ->0; no unrestricted all-large-parameter assertion.",
+    "matter_then_radial": "Matter mode/time limits and fixed geometric subtraction at fixed epsilon; radial limit afterwards.",
+    "not_identified": "No equality to every zeta/Euclidean determinant or raw unequal-lapse regulator; no global nonperturbative gravitational measure.",
+    "quantum_field": "Strong convergence for stated localized source paths; no uniform-all-C4 Fock bound or gravity-integration remainder inferred."
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Construct the ACTUAL coupled quantum-JT/Dirac/bath source and its normalized state/measure on a declared contour/topology, then return its actual mixed finite-receiver observable through a controlled saddle/limit with uniform remainder. The present matched regulator pays fixed-history covariant matter action plus JT boundary action, not a gravitational integral. Use an earned constrained contact quantization or a genuinely constructed regulated gravitational measure; no clock prior, arbitrary history amplitudes, assumed Urecord, local-interval swap substitution or stronger all-representation equivalence gate. Carry accepted field/clock/action and reviews. Do not extend fixed-history boundary algebra or another cutoff example while that quantum-gravity requirement is unchanged. Preserve oldsource/finite-island rows, source independence, observer/Einstein/validity/C4 and no paperwriting.",
+  "novelty": "Standard independent JT/CFT/ODE laws; novelty of this assembled regulator/action return is unverified and no priority claim is made.",
+  "numerical_action_cases": 4,
+  "numerical_closing_cases": 2,
+  "old_scientific_producers_or_reviews_replayed": 0,
+  "original_requirements_waived": false,
+  "parents": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_FINITE_JUNCTION_AND_EVAPORATION_CLOCK_RETURN_v01.json",
+      "sha256": "765b7d9757dc2e95cbd2b50634072ec0dbe0393580b310581503943b9ca1df56"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_RADIATION_REPLICA_RECEIVER_DEFECT_AND_UV_RETURN_v01.json",
+      "sha256": "0428ea347cd2f27aa109518fb2db0785cca38b67d6d0e465aceb3fb1a8052963"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_OFF_DIAGONAL_CAR_PROPAGATION_PHASE_AND_WARD_RETURN_v01.json",
+      "sha256": "9dc9df07062274bd1883f31e628057d866ed7c5db5390b55f07a6e47ab0fba50"
+    }
+  ],
+  "primary_receipts": [
+    {
+      "path": "review/work/P7_EVAPORATION/jt_canonical_gravity_20261110/MANIFEST.json",
+      "sha256": "41836727073c5206f481d205f9af6903a32654c5b6869e03154d2231b5962c6d"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/jt_covariant_action_20261110/SOURCE_RECEIPTS.json",
+      "sha256": "90e42d23b8db46bab57e906500825667e5ba3b1ca97d5d7f27eff6d68d592433"
+    }
+  ],
+  "proved_returns": {
+    "canonical_scope": "PW/K constrained closed JT quantization is actual but has conserved HR; same-source classical contact candidate uses lambda=2tan(theta/2), lambda/sqrt(C) for CAR-normalized dressed field (lambda/sqrt(2C) with literal K field). Its full quantum contact realization remains unpaid.",
+    "exact_geometry": "Mprime=fprime Z\u00b2; 4Pprime Mprime/(P-M)\u00b2=epsilon^-2; K=1/Z-epsilon a.",
+    "exact_late_closing": "Each history referenced to a fixed f0; dM_q(H)/dq>=exp(-4)/2 integral eta>0; q=O(epsilon\u00b2 exp(-d/(4epsilon))); final curve/endcap jets equal exactly.",
+    "geometric_phase": "G=-N Area/(24pi); |Delta G|<=N epsilon L\u00b2 ell/(24pi), with exact common endcaps.",
+    "matter_quantization": "Finite generator Gaussian action/filled-sea normal ordering, inherited energy/domain bounds and strong source limit; specified flux-induced graph measure and area/Euler/current scheme verify restricted covariant Ward. U_cov,epsilon=e^(iG_epsilon)U_can,epsilon is constructed, not assumed.",
+    "unchanged_receiver": "P=f on all receiver supports, W_epsilon*= (V_f* sin(theta)eta,cos(theta)eta) on bath packets; no source-clock change.",
+    "uniform_action": "|I_JT,epsilon+C integral Sch f|<=C ell C_K epsilon on declared bounded regular family."
+  },
+  "recorded_utc": "2026-11-10T18:02:31.480658+00:00",
+  "review": "Distinct root adversarial pass on geometry/gluing/action/limits, source lane adversarial pass on actual domains/finite Ward/strong limit/subtraction. No original milestone accepted; no independent review restarted. Accepted parent reviews carry. Final root pass distinguishes the uncorrected half-density bound from its exponentially small corrected-P extension; no new test or parent review needed.",
+  "root_geometry": {
+    "path": "review/work/P7_EVAPORATION/JTMatchedProperCutoffGravityReturn_20261110_v01.md",
+    "sha256": "0241fcf0e2614184f9c0bd9d84ab2c8078de25541fd75103e1ba98e1f0498ee5"
+  },
+  "schema": "jt-matched-proper-cutoff-covariant-action-return-v1",
+  "scope": "Fixed topology/common patch, regular smooth clock histories (uniform C4 geometric bounds), fixed area/Euler/current subtraction scheme; C2 controller by carried local limit. No quantum gravitational integration or uniform saddle remainder.",
+  "six_birds_certificate": {
+    "applicability": "Exact gamma_uu=-epsilon^-2, matched leading contact symbol and weighted graph; initial data inside invariant interval; actual caps close via positive endpoint derivative and IVT; same physical-u packets.",
+    "construction": "P=f, M=f-2epsilon fprime Z with exact Riccati and asymptotic initial jet; fixed-reference exponentially small outgoing-label correction only after receivers; matched constant-Weyl bath; finite-generator coherent-state Gaussian quantization with explicit geometric Hadamard identity term.",
+    "independent_laws": "JT Dirichlet boundary action with independently fixed C; stable Riccati ODE/invariant interval; actual Dirac conformal action/paired domains, matched transmittal coefficient; accepted positive-energy stress/current implementation and finite Gaussian action Ward.",
+    "move_before_construction": "P2 exact proper-cutoff/domain feasibility; P3 preserve physical clock, both banks and sewing; P4 remove matter cutoff in a fixed scheme before radial removal.",
+    "original_endpoint": "REPLICA_CONTINUUM_JT_EINSTEIN specified completion, normalized same-source mixed observable, controlled saddle/limit and uniform remainder.",
+    "remaining_return": "Construct and normalize the actual coupled quantum gravity source/measure; prove the required saddle/limit and uniform remainder through that integration, then original source/row/independence consumers.",
+    "return": "Exact receiver equality at each epsilon; K=1/Z-epsilon a and uniform JT action error; exact area formula and vanishing relative geometric phase; existing strong field-source limit.",
+    "unpaid_input": "Radiation-only data forget the gravitational bank and action; a boundary CAR influence does not specify gravity amplitudes or an applicable metric/contact measure."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_MATCHED_GRAVITY_ACTION_20261110_v01/SOURCE_PINS.json",
+    "sha256": "afa392cbff6fe9137d51984030a51488bca9ae6a15a858bdba698c45fc38a88b"
+  },
+  "status": "proved_scoped_gravity_action_and_specified_causal_matter_quantization_return"
+}

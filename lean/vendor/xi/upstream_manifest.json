@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "module": "SixBirdsNeedles.XiCore.DataProcessing",
+      "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/DataProcessing.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/DataProcessing.lean",
+      "sha256": "5dc53c7a955c866823d23c6f25bda4b17c0a851ecfb96d43126306ff7ba27d36"
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.Extension",
+      "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/Extension.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Extension.lean",
+      "sha256": "89360a45fa365e2fbd1eb6c03e3d32ba54d82d557da7b28d31b5bacd9d158028"
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.Gram",
+      "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/Gram.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Gram.lean",
+      "sha256": "3eab52893bf3c142180e893c00d5ac31e0c1638b870880ba61e10da1ae5e4aae"
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.Pseudoinverse",
+      "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/Pseudoinverse.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Pseudoinverse.lean",
+      "sha256": "7664e87ee56df74c28219426b1da49d576542415c00bb0983ab2e47d6708c688"
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.Residual",
+      "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/Residual.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Residual.lean",
+      "sha256": "ce8b72dcdd8ba6f99571798f8becc7736c384fb1b11e93ab3a3c11e3a7edfa52"
+    },
+    {
+      "module": "LadderCompose.Basic",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/Basic.lean",
+      "target": "lean/vendor/tower/LadderCompose/Basic.lean",
+      "sha256": "dd6a7130dd15589ab293f6dfd797a820b7294a82caa7045e5191a7cb186ad898"
+    },
+    {
+      "module": "LadderCompose.BlockBalance",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/BlockBalance.lean",
+      "target": "lean/vendor/tower/LadderCompose/BlockBalance.lean",
+      "sha256": "5e7e43b67593d050c0dd807dd3ad4a9f31e9c84899d94a42a5c119d904fdcda2"
+    },
+    {
+      "module": "LadderCompose.CompositeLift",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/CompositeLift.lean",
+      "target": "lean/vendor/tower/LadderCompose/CompositeLift.lean",
+      "sha256": "c287b34ced9725e466f299c857872566a049e3bc7f7f3a784985069b120899ad"
+    },
+    {
+      "module": "LadderCompose.FiniteSum",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/FiniteSum.lean",
+      "target": "lean/vendor/tower/LadderCompose/FiniteSum.lean",
+      "sha256": "b92f9dd308cc0f863102f1a7be9167c7b324a99181b18c19f046d2f26ff5260a"
+    },
+    {
+      "module": "LadderCompose.FiniteTransport",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/FiniteTransport.lean",
+      "target": "lean/vendor/tower/LadderCompose/FiniteTransport.lean",
+      "sha256": "349ce7f9136763766505710267a3506b7435f844bc350d788ea518d6150b5a9d"
+    },
+    {
+      "module": "LadderCompose.Lens",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/Lens.lean",
+      "target": "lean/vendor/tower/LadderCompose/Lens.lean",
+      "sha256": "ccd62115c61ff6ee2da0ac60e5ac5bd4e900ec164a393b0f2700585cd713b24c"
+    },
+    {
+      "module": "LadderCompose.Lift",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/Lift.lean",
+      "target": "lean/vendor/tower/LadderCompose/Lift.lean",
+      "sha256": "6c2be79d3775ff4fdb7c9bfa42eb006bbdd29ffcea3aecf3b4c7c87765c5d0eb"
+    },
+    {
+      "module": "LadderCompose.LiftCoherence",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/LiftCoherence.lean",
+      "target": "lean/vendor/tower/LadderCompose/LiftCoherence.lean",
+      "sha256": "e889abf7ac6412731ce5f9d95de1c8186dde39024743061ba628ecf080e351cd"
+    },
+    {
+      "module": "LadderCompose.Packaging",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/Packaging.lean",
+      "target": "lean/vendor/tower/LadderCompose/Packaging.lean",
+      "sha256": "3efcf899417da212f66899b8a2eb33296ba5074bcaa6bb567e845794bea4671b"
+    },
+    {
+      "module": "LadderCompose.Probability",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/Probability.lean",
+      "target": "lean/vendor/tower/LadderCompose/Probability.lean",
+      "sha256": "b40a15ce3fbb1ba88b291a1c67128d97feb77524e50483c89c66c7b6d99a1872"
+    },
+    {
+      "module": "LadderCompose.ProductBound",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/ProductBound.lean",
+      "target": "lean/vendor/tower/LadderCompose/ProductBound.lean",
+      "sha256": "20e25b5b7bb12d3a3a1c3df815e752c128801916c36849baf9cd8d10b30f202c"
+    },
+    {
+      "module": "LadderCompose.Projection",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/Projection.lean",
+      "target": "lean/vendor/tower/LadderCompose/Projection.lean",
+      "sha256": "f4065061df05bf4e625ef1dc5c938fa47c13b4341128d58edd50795136be7c5a"
+    },
+    {
+      "module": "LadderCompose.RelativeLumpability",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/RelativeLumpability.lean",
+      "target": "lean/vendor/tower/LadderCompose/RelativeLumpability.lean",
+      "sha256": "ae3150d9bfd75545e8b678126192ea00ef548716a3df0115868082ebbdd1cd7a"
+    },
+    {
+      "module": "LadderCompose.RouteMismatch",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/RouteMismatch.lean",
+      "target": "lean/vendor/tower/LadderCompose/RouteMismatch.lean",
+      "sha256": "78f86ccf1b90c5a17875cfdbbd1dd1eb8ab7d2e8c7e453871440bb17cdff0cf3"
+    },
+    {
+      "module": "LadderCompose.SignedRow",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/SignedRow.lean",
+      "target": "lean/vendor/tower/LadderCompose/SignedRow.lean",
+      "sha256": "b86fc8e5ff644b2d6c5dac7a9e75c968e7da2f4400a6c24c174da969287dedf7"
+    },
+    {
+      "module": "LadderCompose.Stochastic",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/Stochastic.lean",
+      "target": "lean/vendor/tower/LadderCompose/Stochastic.lean",
+      "sha256": "a9fcec06beef2c37b5d20808740e0d8078c57a6547883a8293309db04c5e6bb8"
+    },
+    {
+      "module": "LadderCompose.TotalVariation",
+      "source": "/home/repos/six-birds-theory-extended/projects/4_does-ladder-compose/does-ladder-compose/formalization/lean/LadderCompose/TotalVariation.lean",
+      "target": "lean/vendor/tower/LadderCompose/TotalVariation.lean",
+      "sha256": "7bf62e6f0d8065c6e23af029e6ff6cdcb0bf54b2ed2f85170ea6c63c063faa7a"
+    },
+    {
+      "module": "Sbtq.QuantumChannel",
+      "source": "/home/repos/six-birds-quantum/lean/Sbtq/Sbtq/QuantumChannel.lean",
+      "target": "lean/vendor/quantum/Sbtq/QuantumChannel.lean",
+      "sha256": "27a81bda58b5f9738b2f77df556d8ed1435c791b086a2c4bf24e19284c5ecdc1"
+    },
+    {
+      "module": "Sbtq.QuantumDephase",
+      "source": "/home/repos/six-birds-quantum/lean/Sbtq/Sbtq/QuantumDephase.lean",
+      "target": "lean/vendor/quantum/Sbtq/QuantumDephase.lean",
+      "sha256": "622a1f4c1163a0b4f0c67b9037c8dd5d5a7d79adc1c8708520d868d89b355b7c"
+    }
+  ],
+  "license_note": "Xi sources: Ioannis Tsiokos / Automorph Inc., CC BY 4.0 (preserved LICENSE). Tower sources retain upstream attribution; see vendor README."
+}

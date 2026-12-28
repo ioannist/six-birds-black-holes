@@ -1,0 +1,86 @@
+{
+  "schema": "independent-bh-shell-construction-v1",
+  "milestone": "P7.SHELLS",
+  "status": "proved_at_original_independent_shell_construction_criterion",
+  "original_milestone_complete": true,
+  "original_criterion": "M(A) or Hamiltonian justified independently of desired law; entropy/log units and fixed charges explicit.",
+  "frozen_before_model_evaluation": true,
+  "actual_code": {
+    "sector": "Fin(K+1) x Fin(C+1)",
+    "quanta": "n=first_index+1>=1",
+    "interior": "Fin(2^n)",
+    "exterior": "Fin2, a nontrivial external logical block",
+    "encoding": "Accepted actual sharedCenterEncoding, same sector label on both physical sides",
+    "microcanonical_catalog": "Fix sector and external logical state e=0; uniform over actual interior basis words",
+    "entropy": "S=ln(card Interior), dimensionless nats with kB=1; not whole-code/radiation/sector-mixture entropy"
+  },
+  "independent_geometry": {
+    "area": "A=a*n, a>0 free area per qubit; geometric recognition is an explicit model input",
+    "radius": "r=sqrt(A/(4*pi))",
+    "lapse": "f(x)=1-2*M/x+Q^2/x^2",
+    "ADM_mass": "M=r/2+Q^2/(2*r), obtained from lapse root, independent of entropy",
+    "charge": "Q=chargeStep*second_index, geometric charge units; J=0",
+    "time": "Asymptotic stationary RN Killing time, not an evaporation clock",
+    "outer_horizon": "Require |Q|<=r; strict subextremal source uses |chargeStep|*C<sqrt(a/(4*pi)); horizon root alone is insufficient"
+  },
+  "typed_readout_return": "Real central sector-valued area/mass/charge Hamiltonian and their actual encoded-catalog expectations, using existing shared-center compression/exposure.",
+  "finite_differences": "Adjacent first indices at fixed second charge index; define DeltaS/DeltaM only with its physical nonzero-denominator condition established. Charge direction and J=0 explicit.",
+  "exact_toy_protocol": {
+    "radial_indices": [
+      1,
+      2,
+      3
+    ],
+    "charge_step": "1/2",
+    "charge_indices": [
+      0,
+      1
+    ],
+    "radius_unit_scales": [
+      "1",
+      "3/2"
+    ],
+    "area_scale": "a=4*pi*radius_unit_scale^2, not selected to match entropy",
+    "geometry_arithmetic": "Exact rational coefficient times sqrt(n); radius/charge root-order comparisons reduce to rational squares. Entropies stored as exact log2 coefficients.",
+    "code_checks": "Entire graph-isometry and all original column placements; full exterior matrix units/compression and central-operator returns; actual uniform fixed-exterior interior density counts.",
+    "controls": [
+      "Extra exterior-logical factor changes total code entropy by log2 and is not counted in interior entropy",
+      "Two area scales have identical code entropies but distinct masses",
+      "Charged lapse term omission gives nonzero actual horizon residual",
+      "A zero lapse root can be the inner root; exact overcharged-selected-radius counterexample",
+      "Extremal root is retained separately from strict source applicability",
+      "Targeted corruptions of state counts/placement/geometry/units/fixed-charge/entropy distinctions"
+    ]
+  },
+  "later_milestones_unpaid": [
+    "P7.TEMP_SIGN: sign and declared branch",
+    "P7.TEMP_NORM: relative coefficient and reference-entropy normalization",
+    "P7.C4_ADAPTER: external absolute coefficient and exact units/area/entropy match",
+    "P7.FIRST_LAW: actual consistent work potentials and difference/derivative theorem",
+    "Stationary-to-evaporating physical recognition and final closure"
+  ],
+  "source_record": "docs/sources/P7_SHELL_GEOMETRY_SOURCES.json",
+  "source_record_sha256": "69908d770639cb1ac7b0aab9e5f5be831f15898b163e335032759d9e598934d6",
+  "accepted_parent_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false,
+  "independent_acceptance_review_requested": true,
+  "joint_fiber_fidelity": {
+    "full_joint_shell_hypothesis": "chargeStep!=0 OR C=0, plus existing strict outer applicability",
+    "exact_return": "Actual fixed-exterior mass/charge fiber equiv Interior s, card2^n; actual microcanonical density equals uniform whole joint-fiber density.",
+    "collision_control": "chargeStep=0,C>0 merges charge slots; fixed sector entropy is only finer conditioning there.",
+    "model_protocol_changed": false,
+    "narrow_exact_addon": "certificates/shell_joint_fibers_v2.json",
+    "original_full_matrix_scan_repeated": false
+  },
+  "current_evidence": {
+    "code_pass": "review/execution/P7_SHELLS_v01/Code_a2.json",
+    "geometry_pass": "review/execution/P7_SHELLS_v01/Geometry_a2.json",
+    "joint_fiber_pass": "review/execution/P7_SHELLS_v01/JointFibers_a1.json",
+    "model_pass": "review/execution/P7_SHELLS_v01/SHELL_TOY_a1.json",
+    "joint_exact_pass": "review/execution/P7_SHELLS_v01/JOINT_FIBER_TOY_a2.json",
+    "claim_map": "bridges/temperature/shells/RESULTS.json",
+    "scoped_checks": "review/execution/P7_SHELLS_v01/SCOPED_COMPONENT_CHECK.json",
+    "independent_acceptance_review": "review/P7_SHELLS_ACCEPTANCE_REVIEW_v01.md",
+    "acceptance_record": "review/execution/P7_SHELLS_ACCEPTANCE_v01.json"
+  }
+}

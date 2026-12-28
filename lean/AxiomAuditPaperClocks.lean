@@ -1,0 +1,15 @@
+import SixBirdsBH.Limits.OptimizedBudget.CounterLimit
+import SixBirdsBH.Limits.OptimizedBudget.EndClock
+import SixBirdsBH.Limits.OptimizedBudget.FixedDiaryProfile
+import SixBirdsBH.Limits.OrderingStrictLimit
+import SixBirdsBH.Limits.NativeEscapeBudget
+
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_fixed_diary_classical_highformation_profile
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_fixed_diary_coherent_highformation_profile
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_end_clock_in_probability
+#print axioms SixBirdsBH.Limits.OptimizedBudget.CounterFamily.coherent_deviation_limit
+#print axioms SixBirdsBH.Limits.OrderingStrictLimit.original_strict_parity_limit
+#print axioms SixBirdsBH.Limits.OrderingStrictLimit.finite_strict_no_common_limit
+#print axioms SixBirdsBH.Limits.NativeBudgetReturn.good_positive_budget_profile
+#print axioms SixBirdsBH.Limits.NativeTimeReturn.good_collapse_times
+#print axioms SixBirdsBH.Limits.NativeEscapeBudget.native_physical_failure_bound

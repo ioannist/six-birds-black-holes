@@ -1,0 +1,199 @@
+% Six black-hole puzzles on one five-qubit evaporation circuit.
+% Build: latexmk -pdf -outdir=build main.tex   (from paper/manuscript)
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{mathtools}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage[section]{placeins}
+\usepackage{needspace}
+\usepackage{etoolbox}
+% Float placement: keep figures in the section that cites them.
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.7}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\usepackage{pdflscape}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{fancyhdr}
+\usepackage[bottom]{footmisc}
+\usepackage[numbers]{natbib}
+\PassOptionsToPackage{hyperfootnotes=false}{hyperref}
+\usepackage{doi}
+\usepackage{xurl}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\usepackage{orcidlink}
+\usepackage{titling}
+
+\input{macros}
+% Table style: light-gray rules between rows, padded rows.
+\newcommand{\rowrule}{\noalign{\vskip 3pt}\arrayrulecolor{black!25}\hline\arrayrulecolor{black}}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\extrarowheight}{3pt}
+% Breakable typewriter text for long Lean paths (Appendix L): a line may break after / and _.
+\ExplSyntaxOn
+\NewDocumentCommand{\breakabletexttt}{m}
+  {
+    \tl_set:Nn \l_tmpa_tl {#1}
+    \tl_replace_all:Nnn \l_tmpa_tl { / } { / \allowbreak }
+    \tl_replace_all:Nnn \l_tmpa_tl { \_ } { \_ \allowbreak }
+    { \ttfamily \tl_use:N \l_tmpa_tl }
+  }
+\ExplSyntaxOff
+\input{includes/release_metadata.tex}
+
+\urlstyle{same}
+\captionsetup{
+  font=small,
+  labelfont=bf,
+  labelsep=period
+}
+\captionsetup[table]{skip=6pt,position=top}
+\captionsetup[figure]{skip=6pt}
+\crefname{theorem}{theorem}{theorems}
+\Crefname{theorem}{Theorem}{Theorems}
+\crefname{lemma}{lemma}{lemmas}
+\Crefname{lemma}{Lemma}{Lemmas}
+\crefname{proposition}{proposition}{propositions}
+\Crefname{proposition}{Proposition}{Propositions}
+\crefname{definition}{definition}{definitions}
+\Crefname{definition}{Definition}{Definitions}
+\crefname{remark}{remark}{remarks}
+\Crefname{remark}{Remark}{Remarks}
+\setlist[enumerate]{leftmargin=2.2em, itemsep=2pt, topsep=4pt}
+\setlength{\droptitle}{-3.2em}
+\pretitle{\begin{center}\LARGE\bfseries}
+\posttitle{\par\end{center}\vspace{0.5em}}
+\preauthor{\begin{center}\normalsize}
+\postauthor{\par\end{center}\vspace{-0.4em}}
+\predate{\begin{center}\small}
+\postdate{\par\end{center}\vspace{0.6em}}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\interfootnotelinepenalty=10000
+\setlength{\skip\footins}{20pt plus 6pt minus 2pt}
+\setlength{\footnotesep}{10pt}
+\renewcommand{\footnoterule}{\kern-3pt \hrule width 0.35\columnwidth height 0.4pt \kern 6pt}
+\allowdisplaybreaks[2]
+\raggedbottom
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[C]{\scriptsize \texttt{ioannis@automorph.io} \quad \ifpaperhasdoi DOI: \href{https://doi.org/\paperdoi}{\paperdoi} \quad \fi\textcopyright\ \manuscriptyear \quad CC-BY 4.0}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+\title{Six black-hole puzzles on one five-qubit evaporation circuit}
+\author{Ioannis Tsiokos\,\orcidlink{0009-0009-7659-5964}}
+\date{\manuscriptversion\quad\manuscriptdate}
+\hypersetup{
+  pdftitle={Six black-hole puzzles on one five-qubit evaporation circuit},
+  pdfauthor={Ioannis Tsiokos},
+  hidelinks
+}
+
+\renewcommand{\arraystretch}{1.2}% row spacing in tables
+\begin{document}
+
+\maketitle
+\thispagestyle{firstpage}
+
+\begin{abstract}
+When a reduced account of an evaporating black hole fails, is the fault in outside variables, the
+evolution law, or observer access and decoding budget? Checking all six puzzles on one
+machine-verified finite model isolates which hypotheses drive each named test. One legal
+five-qubit, nine-gate circuit (Standalone Lean), with hole-only gates and one-way emission, gives
+source-linked readouts for all six. Readouts include exact Rényi-2 Page laws \(\min\{t,5-t\}\) and
+\(\min\{t,6-t\}\), depth-one radiation-only coherent decoding from cut~3, and four restricted readouts
+including a sharp \(5/8\) flagged Bell overlap. Named tests blame outside variables (entropy, hair),
+evolution law (next entropy), decoding budget (recovery), joint access (AMPS), and none (singularity).
+
+Three general finite theorems follow: on known legal Clifford schedules (Pauli-related conditioned
+catalogue, retained clock, finite prior), clock and radiation Rényi-2 entropy fix the actual next-step
+law (Lean-core). On pure-start conditioned paths, a clamped Hawking-style law errs at every active
+emission from first saturation, repaired without extra memory by the actual law. At any wire count,
+exact conditioned classical Rényi-2 saturation on pure closed inputs forbids reading differing labels
+perfectly from both sides. On iid \(H/S/T/\mathrm{CX}\) words (\(n\ge4\)) with initial word long
+enough for the counted code pool (nonempty diary, fixed ancilla cap, declared language), exact
+full-emission coherent decoding exists, yet exceeds wire count and two-copy mixing threshold in depth
+with probability \(\ge 1-e^{-n}\).
+
+A conditional closure theorem (Lean-core) derives six closure targets from finite-island-law row
+agreement, a Bell threshold, and an ancilla cap. The five-qubit circuit and a non-scrambling rainbow
+family satisfy them without two-copy scrambling; an approximate assembly bounds island-law
+total-variation error below \(0.11\) on a 127-qubit circuit ensemble.
+
+Separately, with no map claimed from the circuit, a Lean-checked construction (continuum proofs in the
+supplement) builds one four-dimensional spacetime with engineered total source and prescribed late mass
+loss. For sufficiently small deformation parameter on a selected family, it joins transient trapping,
+Planck-curvature passage with future causal geodesic completeness, and late radiation entropy growing
+at least as a constant times its \(-1/1000\) power. Early completed Bell YES probability exceeds
+\(147559/207360\) (about \(0.712\)) before handler proper time \(0.21M\) from the prescribed initial
+mark; kinematic BMS and stationary scalar hair hold separately. Four open problems remain
+(Section~\ref{sec:s11}): adjacent same-charge two-shell physical entropy--area matching with units, and
+nontrivial gravitational soft charge or radiative shear, news or memory on a physical carrier. The
+remaining two are one spacetime realizing all six specified physical readouts, and a proof of the
+original ten-hypothesis integration theorem or a whole-programme replacement.
+\end{abstract}
+
+\medskip
+\noindent\textbf{Keywords.} black hole information; Page curve; islands; AMPS firewall; Hayden--Preskill decoding; Lean theorem prover; evaporation circuit; Six Birds.
+
+\input{sections/s01}
+\input{sections/s02}
+\input{sections/s03}
+\input{sections/s05}
+\input{sections/s07}
+\input{sections/s08}
+\input{sections/s09}
+\input{sections/s06}
+\input{sections/s10}
+\input{sections/s04}
+\input{sections/s11}
+\input{sections/s12}
+\input{sections/s13}
+\input{sections/s14}
+
+\input{statements}
+
+\appendix
+\input{appendices/app_guide}
+\input{appendices/app_o}
+\input{appendices/app_a}
+\input{appendices/app_b}
+\input{appendices/app_c}
+\input{appendices/app_d}
+\input{appendices/app_f}
+\input{appendices/app_g}
+\input{appendices/app_h}
+\input{appendices/app_e}
+\input{appendices/app_i}
+\input{appendices/app_j}
+\input{appendices/app_k}
+\input{appendices/app_l}
+\input{appendices/app_m}
+\input{appendices/app_n}
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

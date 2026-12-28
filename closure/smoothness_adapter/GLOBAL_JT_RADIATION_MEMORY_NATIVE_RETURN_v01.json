@@ -1,0 +1,143 @@
+{
+  "schema": "six-birds-black-holes.global-jt-radiation-memory-native-return.v1",
+  "id": "GLOBAL_JT_RADIATION_MEMORY_NATIVE_RECOVERY_SEPARATION",
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_GLOBAL_JT_SOURCE_MODEL_OPERATIONAL_RETURN",
+  "accepted_utc": "2026-11-17T23:28:12.673988+00:00",
+  "owner": "six-birds-black-holes",
+  "source_family": "SAME accepted GLOBAL JT current-action/original-programme regulated finite-density expectation-loaded family; no third model family",
+  "statement": "There is a refined fixed-parameter member of the accepted GLOBAL JT family whose original Bell diary, at actual same-RIGHT-exterior Cauchy cut tau69/50 after capture/handoff and before native release, is recoverable from the genuine held exterior memory with squared Bell fidelity>=1-e_m, while EVERY normal qubit decoder of the declared simultaneous postcollector outgoing algebra has fidelity<=1/2+e_m. Here e_m<=1/64000, giving a gap>=1/2-1/32000. A smaller actual bounded-current witness also strictly separates outgoing radiation experiments from the unreleased native prefix.",
+  "actual_before_after": {
+    "before": "The global JT source realized the full original finite native port instrument. Its selected memory estimate did not identify the full outgoing field/waste with the different raw/SWAP source or determine whole-radiation recovery.",
+    "after": "Actual held memory factor, outgoing Cauchy-cut algebra, same-source full comparison and original T6 law now give an all-radiation-decoder upper bound and a physical-source recovery separation. No new source/evolution/field-state premise is supplied."
+  },
+  "physical_cut": {
+    "collector_sigma": "1/20",
+    "downstream_section_sigma": "3/50",
+    "principal_tau": "69/50",
+    "memory_handoff_complete_by": "34/25",
+    "first_native_F_release_margin": ">547/6050",
+    "complete_D_packet_sigma": "2977/28000<sigma<43/300",
+    "complete_D_max_p": "<457/300<pi/2",
+    "Poincare_margin": ">7/150",
+    "actual_exterior": "SAME outgoing RIGHT as early B; all support/loaded-reference tolerances within strict margins",
+    "radiation": "Simultaneous outgoing observables outside sigma3/50, plus any actual physical commuting enlargements. Includes genuine emitted field/stock/waste correlations where present; excludes held D memory, original Ref/E_F and precapture past-history interventions."
+  },
+  "source_and_law": {
+    "actual_memory": "Full unital M2 logical factor from two local physical CAR modes and local reference; gauge/failure/fallback retained, no successful-occupation projection.",
+    "actual_source": "Accepted real one-pass four-rail scalar capture, warm M8 pointer bank, completed native-cell handoff, local tracker and GLOBAL coupled reference/dilaton/auxiliary development.",
+    "same_state": "Original Bell(D,Ref), fixed or separately purified formation F/E_F, admitted empty observer Context. Accepted family still supports all original Contexts and arbitrary joint DF/Ref/E_F; no all-inserted-history assertion.",
+    "independent_law": "SixBirdsBH.Access.all_density_monogamy in lean/SixBirdsBH/Access/MonogamyBound.lean, using actual adjacent projectors and positive Gram gap from MonogamyMatrix; arbitrary positive normalized three-qubit density.",
+    "applicability": "Held local memory and actual radiation algebra commute. Every normal unital CP qubit-output readout gives a simultaneous positive normalized state on memory, untouched Ref, decoder output, preserving memory/Ref marginal. No regional vacuum split, finite-dimensional radiation or global autonomous gravity channel is needed.",
+    "return": "F_mem+F_rad<=3/2 and F_mem>=1-e_m imply F_rad<=1/2+e_m for ALL radiation decoders; source memory readout attains F_mem."
+  },
+  "bounds": {
+    "memory_Bell": ">=1-e_m >=63999/64000",
+    "all_radiation_decoders_Bell": "<=1/2+e_m <=32001/64000",
+    "memory_minus_optimal_radiation": ">=1/2-2e_m >=15999/32000",
+    "native_prefix_Bell": "<=1/4+epsilon; only B,flagB emitted",
+    "subsidiary_field_Bell": ">=1/4+d_star/4-epsilon; actual common bounded measure/prepare readout",
+    "subsidiary_field_vs_native_Bell_gap": ">d_star/8",
+    "subsidiary_classical_gap": ">3d_star/8"
+  },
+  "error_and_resource_order": [
+    "Fix original full source contract, original warm M8 bound and one-pass memory squeeze lambda meeting original selected-memory error.",
+    "Fix common bounded effect parameter t from actual finite warm Q2 second-moment ceiling, d_star=3t²exp(-t²/4)/16>0.",
+    "Refine ALL full pretrace source/profile/PAP/CAR/stock/controller/quiet/loaded-reference comparison errors to epsilon<d_star/16 with lambda FIXED; finite costs may increase.",
+    "Keep selected-memory d_mem(lambda) in e_m=d_mem+epsilon_mem<=u=1/64000; it is NOT a full one-pass-reference state error.",
+    "Fix all finite profiles/source costs and stiffness, then auxiliary N LAST, before unknown input/context."
+  ],
+  "subsidiary_witness": {
+    "actual_residual_pair": "x_out=x+Q2, p_out=p-Q1 from actual one-pass CCR action",
+    "input_pair": "Original diary |10>,|01>, equal prior; original formation/references retained",
+    "effect": "(I-cos(t x_out))/2, with t²=min(1,1/(2max(1,B_star))) and Re<exp(itQ2)> >=3/4",
+    "source_scope": "A refined member of SAME parameterized family, not every already-frozen coarse-error realization. Tiny gain alone is not a near-unit recovery claim."
+  },
+  "evidence": {
+    "derivation": {
+      "path": "review/work/P9_SMOOTHNESS/global_jt_whole_radiation_application_20261117/DERIVATION.md",
+      "sha256": "d28e6e752486714d32410c245c2504fd27e195b7e9d3cd22a960ea3cf5e3ea8e"
+    },
+    "author_self_pass": {
+      "path": "review/work/P9_SMOOTHNESS/global_jt_whole_radiation_application_20261117/SELF_PASS.md",
+      "sha256": "db4015d94fe008b6111c4703f553e7f024ff08ab6f69df29192985a16196c1c5"
+    },
+    "result": {
+      "path": "review/work/P9_SMOOTHNESS/global_jt_whole_radiation_application_20261117/RESULT.json",
+      "sha256": "f0fde5a5268cf07ddd327856c5371f2dca7303fc77610551e8da65e7ea7f8927"
+    },
+    "source_pins": {
+      "path": "review/work/P9_SMOOTHNESS/global_jt_whole_radiation_application_20261117/SOURCE_PINS.json",
+      "sha256": "49dd6910e9faf0ade5d7976fa57d25cd293af7e3e2c4e061291e603e5be91668"
+    },
+    "output_pins": {
+      "path": "review/work/P9_SMOOTHNESS/global_jt_whole_radiation_application_20261117/OUTPUT_PINS.json",
+      "sha256": "4c0ea922678addb93a246fcf2ff5c362b660232c15ef7adb18c4fdb8cc932c03"
+    },
+    "independent_review": {
+      "path": "review/P9_GLOBAL_JT_RADIATION_MEMORY_REVIEW_20261117_v01.md",
+      "sha256": "53feef62537a2c4c39e02f6f6d78e9384c540716269e34371a7764e9d107cc3e"
+    },
+    "review_read_artifact_pins": {
+      "path": "review/P9_GLOBAL_JT_RADIATION_MEMORY_REVIEW_PINS_20261117_v01.json",
+      "sha256": "b253a4de9e5721a183eaadff2d5cf3c593f8f86e778bb12509f21128d5db9109"
+    }
+  },
+  "independent_acceptance": {
+    "owner": "/root/global_jt_radiation_acceptance_20261117",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "judgment": "ACCEPT_WITHOUT_MATHEMATICAL_CORRECTION",
+    "root_read_complete_report": true,
+    "review_pins_current_and_matching": 22,
+    "accepted_parent_reviews_repeated": 0,
+    "scope": "ONE new actual GLOBAL JT source/region/information application; no repeated parent review or periodic process review."
+  },
+  "accepted_parents": [
+    {
+      "path": "closure/smoothness_adapter/JT_GLOBAL_CURRENT_ORIGINAL_PROGRAMME_RETURN_v01.json",
+      "sha256": "eaedd82c9e0b69e9c4d11d80995b2eb51e77bac5b3f17c28b5a409019400c10b"
+    },
+    {
+      "path": "closure/smoothness_adapter/JT_SAME_EXTERIOR_NATIVE_PORT_RETURN_v01.json",
+      "sha256": "5bb02405e0daca4dc7a007d58491fd347796c38e587493dd71281e43dee004f7"
+    },
+    {
+      "path": "closure/smoothness_adapter/JT_FINITE_CAUSAL_NATIVE_PORT_RETURN_v01.json",
+      "sha256": "db29dc1788439904370c349a932aa4fd87750ded8dc26f85fb0e6db709c7ce25"
+    }
+  ],
+  "checks": {
+    "written_proof_and_distinct_self_pass": true,
+    "root_actual_source_and_geometry_intake": true,
+    "root_T6_statement_and_proof_read": true,
+    "author_input_output_pins_matched_before_manager_edits": 28,
+    "review_artifact_pins_matched": 22,
+    "new_code_tests_or_builds": 0,
+    "old_reviews_or_controls_rerun": 0,
+    "scope": "Written mathematical source-region and all-decoder application; hashes establish traceability, not mathematical proof."
+  },
+  "count_effect": {
+    "new_accepted_model_extensions": 1,
+    "new_actual_whole_radiation_source_model_children": 1,
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_model_families": 0,
+    "new_core_physical_children": 0,
+    "new_partial_4d_children": 0,
+    "new_Lean_exports": 0,
+    "new_independent_acceptance_reviews": 1
+  },
+  "not_established": [
+    "Original radial full-source global/late owner or evaporation endpoint",
+    "Actual four-dimensional/transverse or microscopic/historical recognition",
+    "Raw entropy/Page/island equality",
+    "All inserted/selective joint-history equivalence",
+    "Bounded decoder cost or additional native API access",
+    "Autonomous quantum-gravity channel across state-dependent geometries",
+    "Positive external C4",
+    "A new general no-cloning theorem or claimed literature novelty"
+  ],
+  "full_original_goal_complete": false,
+  "next_action": "Freeze this accepted application and carry its review. No sharper-monogamy, extra-cut, current-tomography, decoder-cost or JT controller/clock helper sequel. Continue unchanged original physical global/source/radiation/4D requirements with a genuinely applicable new source argument."
+}

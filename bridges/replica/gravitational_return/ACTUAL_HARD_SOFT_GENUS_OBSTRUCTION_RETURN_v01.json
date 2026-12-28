@@ -1,0 +1,110 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/ACTUAL_CLIP_SOFT_QUANTUM_RETURN_v01.json": "13c3b3d3f6801c0a080496197e5eb1a151052982606b503d798cfab4ea57a779",
+    "review/P6_REPLICA_ACTUAL_CLIP_SOFT_COMPLETION_REVIEW_v01.md": "200951fba338db2c36cf679d3db398965fc4e78ea9d885731c1199b188046729",
+    "review/work/P6_REPLICA/source_selection_actual_clipping_dark_probability_v01.md": "b275f93287fad8f83aade8079d25a06c070ddb5fa4fed43ea0c1be10489b5a63",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bg11071167_primary.txt": "02d76e99a4a2e6726a18c1b92992f4a49557b2dfbd54c53a3509a88d9be19397",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_soft_connected_quantum_completion_v02.md": "c51da880433b8657fb4b5db369432c4c8e9623f316cde4b770877a056d9f06f7"
+  },
+  "accepted_results": {
+    "UV_bill": "eta_q Bcal^(2/3)=pi^(2/3)/(4k_edge Phi)*[(1-exp(-lambda))/lambda]^(4/3). The original D-first UV lower bill tends beta*pi^(2/3)*exp(-430)/(9*k_edge*Phi)>0. F disk tends original JT positive heat at2beta, identity term paid by elementary q-product bound.",
+    "actual_baseline": "From cached BG fixed-correlator compact theorem/parity and the actual complete mode transport, ETrF(Hraw)=D mu_q(F)+O_q(D^-1). All infinitely many modes, mode-clip bias, covariance and nonlinear remainder are paid; not assumed from a CLT.",
+    "actual_edge_lower": "For EXACT original source, liminf D_N^(2/3) E[TrF(Hraw)-TrF(Hhard)]>=K_q,beta=4beta(1-exp(-betaC))*eta_q*c0>0; carried accepted strict edge event, no new BEY or uniform-integrability premise.",
+    "exact_consequence": "Current literal hardclip factory cannot satisfy conventional first orientable one-boundary genus grading in the EXISTING disk coefficient M. It therefore cannot be promoted unchanged to a claimed full completion REQUIRING that grading. Existing leading/covariance/radiation/Hawking results carry at their accepted scopes.",
+    "limits_of_consequence": "Only signed Omega(M^-5/3) lower residual, not exact coefficient/Theta/full fractional expansion. Physical map M to e^S0/gravity remains explicit and conditional; no refutation of all gravity, inference of individual heat UV residual, joint lambda/D estimate or physical original-atom credit.",
+    "original_gravity_normalization": "Retain Bcal=lambda(q;q)_inf\u00b3(1-q)\u00b2 and M=D_N Bcal, tau=Tr/M. Then limsup_D M^(5/3)[E tauF(Hhard)-mu_q(F)/Bcal]<=-K_q,beta Bcal^(2/3)<0. In particular an O_q(M^-2) remainder about SAME disk is impossible.",
+    "soft_inheritance": "Already accepted soft source has ||Hsoft-Hhard|| <=(E_star/2)D^(-3); for SAME fixed-q F_beta, unnormalized trace difference <=beta(1-exp(-beta C))*E_star D^(-2). This is negligible at D^(-2/3), so its normalized mean inherits the signed genus obstruction. It does not make the earlier quantum-recovery repair a genus repair.",
+    "test": "F_beta(E)=(exp(-betaE)-exp(-betaC))\u00b2, beta>0, C=1/(Phi lambda\u00b2). Exact combination of two permitted positive heat readouts and the identity, with no opposite-edge cancellation."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T12:44:23.946908+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/ACTUAL_CLIP_SOFT_QUANTUM_RETURN_v01.json": "13c3b3d3f6801c0a080496197e5eb1a151052982606b503d798cfab4ea57a779",
+    "review/P6_REPLICA_ACTUAL_CLIP_SOFT_COMPLETION_REVIEW_v01.md": "200951fba338db2c36cf679d3db398965fc4e78ea9d885731c1199b188046729",
+    "review/P6_REPLICA_HARDCLIP_RAW_MEAN_GENUS_REVIEW_v01.md": "921036b1bb41745eabe76bbde2ad811304c717cf9f93416b359dc766521f7fc4",
+    "review/execution/P6_HARDCLIP_RAW_MEAN_GENUS_ACCEPTANCE_INPUT_20261107_v02.json": "9e04e1688f1b00a47ced6c63b5ef5ee1ec1e74ecf04a8552e746f3bb174d1d22",
+    "review/work/P6_REPLICA/source_selection_actual_clipping_dark_probability_v01.md": "b275f93287fad8f83aade8079d25a06c070ddb5fa4fed43ea0c1be10489b5a63",
+    "review/work/P6_REPLICA/source_selection_hardclip_fractional_edge_mean_v01.md": "c5fc3203e00076e2002d76e0e8dd47b5e2abcfba0d7d51bc118a3a81cc599e18",
+    "review/work/P6_REPLICA/source_selection_hardclip_genus_controls_v01.json": "07ad290c20ba2d0b63b5fe0c245ffc52c64af010742b37fadae0f912cd625773",
+    "review/work/P6_REPLICA/source_selection_hardclip_genus_controls_v01.py": "178cea2ad87246062268b83df954b2c11bd99c373be113881bd70c95c95da168",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bg11071167_primary.txt": "02d76e99a4a2e6726a18c1b92992f4a49557b2dfbd54c53a3509a88d9be19397",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_raw_mean_and_genus_compatibility_v02.md": "fb5c1c41c2e9cbdad85bf6c8f8d4169ee2f9e3bdf499608de4dba6efd7bd804c",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_soft_connected_quantum_completion_v02.md": "c51da880433b8657fb4b5db369432c4c8e9623f316cde4b770877a056d9f06f7"
+  },
+  "consumer_scope": "Actual source hard/soft mean and disk-parameter genus incompatibility. Physical identification of M with gravitational e^S0/topology remains conditional. No new positive gravity completion, full physical atom or original-row/Lean credit.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "Exact polynomial and positive-cube normalization identities;24 90-digit both-edge heat cases;7 q-product/physical UV/actual contour-margin cases",
+      "execution": "20c846",
+      "exit_code": 0,
+      "scope": "Heat sign/normalization/contour inequalities corroboration; no new edge probability, native sampling, BG correlator or all-mode raw-mean proof, physical S0 identification or new genus conclusion from differences alone.",
+      "status": "PASS"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "An ACTUAL source-level obstruction is now proved: both the literal hardclip and its accepted O(D^-3)-close soft law have a signed heat-mean residual too large for the conventional first orientable genus correction in the existing disk coefficient. The raw mean and original D-first UV normalization are paid, so this changes the source construction route; accepted lower-order/quantum/Hawking results remain valid.",
+  "impact_classification": "strategy_changing_evidence_for_original_gravitational_source_completion; literal hard/soft factory excluded if receiver requires standard genus in its existing disk coefficient",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "local_confirmation_only": "Auxiliary general analytic contour clarified in v02; all completed substantive checks carried without repetition.",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_HARDCLIP_RAW_MEAN_GENUS_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "921036b1bb41745eabe76bbde2ad811304c717cf9f93416b359dc766521f7fc4",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "local_repair": "Root v02 ONLY clarifies general-analytic-f contour: arbitrary thin Gamma_f around wall interval inside outer Gamma; same BG receiving theorem and maximum principle preserve original e^(eta_prime*m) bounds. Entire F_beta/genus endpoint unchanged. No numerical control rerun or accepted parent review.",
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Repair the actual source-level obstruction before promoting this factory to gravity. Construct an explicit UNCUT analytic excitation law with a declared independent positive TOTAL-mass reference, paying the source/energy-chart/radiation/HH and finiteD/UV returns; no clipping or D-dependent fitted disk baseline. If connected perturbation is needed for recovery, use a genuinely beyond-all-orders perturbation so it cannot alter genus coefficients. In a complementary lane derive the ACTUAL first one-boundary genus heat coefficient of the uncut all-mode source, including its transport corrections and original Bcal/Phi UV normalization, then compare with the independently specified SAME regulated gravitational receiving target. Do not substitute formal grading or coefficient existence for the actual target coefficient, or call a mass-reference choice physical recognition. Preserve original full mixed/island/source/observer/Einstein/C2C4 duties. No paper writing.",
+  "not_proved": [
+    "New source repair or full original positive gravity completion",
+    "Physical e^S0/source/Einstein/observer/infall identification or C2/C4",
+    "Exact fractional asymptotic/Theta or upper Airy expectation proof",
+    "Source independence/WCE/original finite-island comparison and original-row/Lean credit",
+    "Any re-review of accepted mean/covariance/Hawking/clock/quantum-fate results at their unchanged scopes"
+  ],
+  "novelty": "No literature novelty claim; exact actual-source incompatibility and original receiving normalization only.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model quantum clock/radiation and kinetic subreturn carried, physical applicability remains open",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved; covered asymptotic regular means/covariances/coarse kinetics do not imply full original A-and-X_BH/WCE independence"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-actual-hard-soft-genus-obstruction-return-v1",
+  "scope": "ACTUAL unchanged hard source: heat-combination edge expectation lower, true all-mode raw analytic mean, and original disk-normalized first-genus incompatibility with surviving D-first UV bill. No new completion.",
+  "status": "accepted_component",
+  "superseded_unaccepted_artifacts_sha256": {
+    "review/execution/P6_HARDCLIP_RAW_MEAN_GENUS_ACCEPTANCE_INPUT_20261107_v01.json": "61b2de03c002dc950c890280fb430f42fb97b839d7907c92db3adee5fb51a4b7",
+    "review/work/P6_REPLICA/source_selection_raw_mean_and_genus_compatibility_v01.md": "965cd822a9771a4856d775520240b4cb33b77a9f9170f949b7b61cbb275e2853"
+  }
+}

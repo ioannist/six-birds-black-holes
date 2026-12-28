@@ -1,0 +1,104 @@
+{
+  "schema": "bh-normal-flux-complete-finite-programme-coupled-return-v1",
+  "id": "NORMAL_FLUX_ACTUAL_4D_COMPLETE_FINITE_ORIGINAL_PROGRAMME",
+  "accepted_utc": "2026-11-18T06:57:17.684327+00:00",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_ENGINEERED_4D_COMPLETE_FINITE_ORIGINAL_PROGRAMME_SEMICLASSICAL_MEAN_GRADE",
+  "full_goal_complete": false,
+  "statement": "There exists an engineered four-dimensional common-action positive-residual semiclassical-mean family realizing the COMPLETE finite ORIGINAL Context experiment through a complete final programme cut and collar, with genuine temporary future-outer trapping, actual centered Hadamard resource and DF field emission/acquisition, every original source tick/setting/failure/reference block, original same-owner late A/flagA handoffs, actual proper clocks and finite complete resource bill. The early unconditional Bell YES remains>7/10 and the specified original conditioned-quantum finite Page-prefix comparison holds. One action/geometry/source and fixed residual K serve all original inputs/settings.",
+  "model_scope": "Engineered classical continuum, finite internal quantum current, unconditioned semiclassical mean. Positive classical five-field principal on the F>0 mean branch; no full quantum-gravity operator positivity, nonlinear semiclassical stability, historical source identity or physical-world recognition claimed.",
+  "quantifiers": {
+    "inputs": "Arbitrary original joint dual-rail DF/Ref/ORIGINAL_E_F density, all original finite Context words satisfying LegalFrom/lim.length/all budgets, empty/native-after-fine/terminal and failed records included.",
+    "source": "Existing four conformal species and four coframe scalars. Driver mean in species4; captured raw centered rails1,2; no new species/counterterm or captured-mean subtraction. Explicit V_aux=0 new member, not old potential-source identity.",
+    "order": "Classical A,D,mu and log-tail/FOTH refinements; finite actual profiles, causal stages, all Gaussian/field-off suffix hardware, error budgets, proper-clock/body/source programme P and final complete cut/collar fixed BEFORE final sufficiently large M or unknown input/setting. One actual common source fixes K.",
+    "domain": "Complete finite original programme and collar on a complete AF spacelike final cut. Classical global background regularity does not establish all-future coupled quantum source positivity.",
+    "state": "Actual all-angular positive static spectral grounds, exact two-leg conformal propagation and sourced affine species4 mean; actual instrument histories and field waste retained. No vacuum reset, chosen stress or Fock-normal shift of the old global zero-mean representation."
+  },
+  "independent_laws_and_actual_applicability": [
+    "Complete local derivative-current/coframe action: exact radial mean primitive, positive full five-field Einstein-frame kinetic matrix and all sourced coframe Eulers via full Noether.",
+    "Positive logarithmic integrable tail and Hdoubleprime(0)=-1 give full far quantum reserve and a transverse nondegenerate future outer trapping neighborhood.",
+    "Fixed smooth positive static operator: Nash/heat/infrared construction plus both-leg far-ball/Dirichlet covariant stress comparison gives full tensor, not density-only, with fixed subtraction.",
+    "Actual curved timelike bracket plus two causal local QND gates writes original dual-rail state; weighted late forcing gives actual static-ground outgoing-shell covariance norm including infrared; ONE local two-pointer acquisition works for arbitrary references.",
+    "Actual receiver S_src<=1225/256<5 earned through linear-row moments and finite Gaussian-prefix number bounds; no covariance-to-state or trace-to-moment inference.",
+    "Exact summed-rail source compression on the complete joint code, including intermediate field controls/retarded phases/metric-profile-clock variations; field-OFF suffix uses accepted exact internal-clock and real classical-copy source compensation.",
+    "Actual positive guides/clock work/body placements and one common full source followed by sufficiently large M earn one positive K on the entire finite cut/collar.",
+    "Original Context induction, all DF captures before first DF handoff, retained same inside owners and complete CQ/reference errors; actual stopped-state TMS/filter bounds pay original finite Page-prefix return."
+  ],
+  "source_estimates": {
+    "static_tail": "W(r)=(1+r²)^-2[1+log(2+r²)]",
+    "known_source": "|TR T_other,E| <= (hbar/M^4) C(P)(1+|log M|)W(r) on the complete finite programme/collar, including all field/body/clock/guide/reference/contact terms.",
+    "positive_residual": "Strict macro ordinary-Ricci/coframe reserve at order1/(G M²) dominates this fixed complete microscopic source after one sufficiently large finite M choice.",
+    "resources": "All actual amplification, squeezing, retarded phases, profiles, transport/waits, proper time, finite rest/fuel offsets, every private bank and waste charged. Macro coherent/background source is counted separately and is outside the prior quiet-small-source exclusion."
+  },
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/NormalFluxWholeProgrammeQuantumReturn_WORKING.md",
+      "sha256": "0b3f33a27a9056b08e61874a01cec1700ad812bdf13c58c6036e187aefd4c0a9"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/NormalFluxWholeProgrammeQuantumReturn_SELF_PASS.md",
+      "sha256": "8ecab24186681c9faa7e0e059200218fcd5f8ffa41f499ecd2ebac573531b0e3"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/conformal_frame_full_original_return_20261118/normal_flux_whole_family/DERIVATION.md",
+      "sha256": "479b84494cf07389ac06c7812513cde8fee5f3d2b83fb715a1f21197de05d676"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/conformal_frame_full_original_return_20261118/normal_flux_whole_family/RESULT.md",
+      "sha256": "f5e725ee9b7b7b274f9d8d6d1ac1cbe2962f4eee3bfc9ac3b80407016e00e0df"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/conformal_frame_full_original_return_20261118/normal_flux_whole_family/SELF_PASS.md",
+      "sha256": "7e5d0434d4425f87c6c9bef901061c100a5f83c284c3fa41a17a68fd56d7094d"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/conformal_frame_full_original_return_20261118/normal_flux_whole_family/SOURCE_PINS.json",
+      "sha256": "12f79fd1fdaba788874c4700e31ed0a6a1020b5ff27481a4e910715b4c2b124c"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/fresh_sol62_physical_unblock_20261118/DERIVATION.md",
+      "sha256": "0b9accebabb24ab31e4b9efa2bcb91dccbf93aba45c160a57540b87a3cefaed5"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/fresh_sol62_physical_unblock_20261118/RESULT.md",
+      "sha256": "364d8dc7dde5116b59a67fe1eac03df54aa305d59a05f23192e9fafd37c9f11b"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/fresh_sol62_physical_unblock_20261118/SELF_PASS.md",
+      "sha256": "e5bd86ad412083282eeceb812d98623ec79b50c141b4126e2179ecec91f5f7f3"
+    }
+  ],
+  "independent_review": {
+    "path": "review/P9_NORMAL_FLUX_FINITE_PROGRAMME_REVIEW_20261118_v01.md",
+    "sha256": "542e3eef8cdf26dfdc77fb525de2ee8fa9f1dfce58deb0490b8616ba0dc196e1"
+  },
+  "review_pins": {
+    "path": "review/P9_NORMAL_FLUX_FINITE_PROGRAMME_REVIEW_20261118_v01_SOURCE_PINS.json",
+    "sha256": "792d5ca184445fc7ebbf993a15df2311dffca4a86fe8297614c8263caf705adf"
+  },
+  "reviewer": {
+    "owner": "/root/normal_flux_finite_programme_acceptance_20261118",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true
+  },
+  "root_acceptance": "Complete857word report read; all31 actual input and1report hashes match before manager promotion. Exact CCR/center potential/code-moment and prior horizon/summed-rail checks carry. No parent review repeated, suite/build/paid lookup/Fable or extra mechanism/review round.",
+  "counts": {
+    "new_original85_rows": 0,
+    "new_accepted_mathematical_inputs": 1,
+    "new_partial4D_children": 1,
+    "new_accepted_core_physical_children": 0,
+    "new_full_model_families": 0,
+    "new_full_physical_duties": 0,
+    "new_Lean_exports": 0,
+    "new_independent_acceptances": 1,
+    "count_interpretation": "ONE combined complete finite-programme4D result; partial4D children7->8, core12/original85/TWO full families/THREE open full physical duties unchanged."
+  },
+  "not_paid": [
+    "All-future coupled quantum backreaction/aftercare and actual evaporation/global endpoint",
+    "Whole larger radiation algebra entropy/Page identification and bare/inserted match",
+    "Complete physical/historical/source/representation recognition",
+    "External absolute C4 and its actual black-hole adapter",
+    "New Lean formalization of this written physical proof"
+  ],
+  "next_return": "Carry this ONE acceptance and attack the actual all-future source/endpoint or whole-radiation return. No automatic receiver/clock/Page/helper expansion. Radiating-exterior geometry candidate changes the global reserve, but its actual full-state tensor application remains unpaid."
+}

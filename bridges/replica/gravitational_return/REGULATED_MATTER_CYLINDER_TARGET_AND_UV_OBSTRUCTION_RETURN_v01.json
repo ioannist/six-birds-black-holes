@@ -1,0 +1,110 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/ANNULAR_DIAGONAL_MATTER_IDENTITY_RETURN_v01.json": "1aec5705c7d03109c9fbab6013ac43518de7ab4130acb831a3203713afc218aa",
+    "bridges/replica/gravitational_return/COVARIANT_ORBITAL_DENSITY_CUT_RETURN_v01.json": "1c3f829f5093e8caa8107ac26de736237fd8dd447f522d5e28c78c252d1bc1ef",
+    "bridges/replica/gravitational_return/SOURCE_COMPLETION_SCALAR_JT_AND_FAMILY_RETURN_v01.json": "5addbe2e0622dc4ffaa8b173f8103ae7c424c70c53006ef6d1e02a898216293c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.pdf": "74f8f1819e214134c0a9463dda95a0b947a7db0edd343b38368caf33f71f541c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "review/P6_REPLICA_ANNULAR_DIAGONAL_MATTER_IDENTITY_REVIEW_v01.md": "1f508ed2d44e0bc1e79780da4bffd4b6c2d007ef004eee848a9c806d033e9f64",
+    "review/P6_REPLICA_COVARIANT_ORBITAL_CUT_RETURN_REVIEW_v01.md": "d0812d6f7fd818f0a21b206b3f04f01c5ceb57a021a255eb22832bd0b3014167"
+  },
+  "accepted_results": {
+    "classical_import_scope": "E20-E21 Jacobi orthogonality/completeness is an explicitly named classical import with constants from cached primary; Euler gauge maps (3/2,-3/2) to admissible (3/2,3/2). Fixed-b positivity/norms do not depend on completeness. Geometric integrated operator/projection statements do.",
+    "common_normalization_ratio_law": "For the EMPTY hard-cutoff cylinder, C_epsilon(beta,gamma)/C_epsilon(beta*,gamma*) -> sqrt(beta*gamma*)/sqrt(beta gamma). A common positive multiplicative cutoff normalization with any nonzero finite reference limit forces the rank-one family A/sqrt(beta gamma), which cannot equal pure CJT at all temperatures. Only that fixed-trumpet/product/common-factor class is excluded, not all UV regulators or gravity.",
+    "complete_fixed_geodesic_kernel": "For original Delta2, rho, Gamma_LL and physical E=u^2/(4Phi), the exact marked spectral kernel relative rho(u)du rho(v)dv db is Zsc(b) w(b) a_b(u)a_b(v), w=sinh^4(b/4)cosh^-2(b/4), a_b=sqrt(Gamma2(u,u))*Phi_u(b). All connecting-line windings and the full scalar Fock determinant are retained. There is NO extra b in this marked kernel.",
+    "controlled_complete_channels": "Positive Fock terms T_n(z)=z^(2n)/product_(j=1)^n(1-z^j), complete integer primary multiplicities, and Eq20 finite selectors price the entire fixed-b/b>=b0 channel sum. This is not a native B-grade/annular Gram identification.",
+    "explicit_thermal_profile": "The exact elementary positive profile in source_selection_complete_one_primary_target_v01.md Eq16 retains tau=beta+2epsilon and original Cepsilon, once per boundary; prescribed HH caps divide those same profiles.",
+    "fixed_b_positive_operator": "Actual positive rank-one trace-class operator Zsc(b)w(b)|a_b><a_b| has norm <=Zsc(b)w(b)/2. Jacobi ODE damping and the populated exact integral int rho Gamma_diag^2=3/256 prove this without needing completeness.",
+    "full_EMPTY_matter_divergence": "After the primary local area renormalizations, Zsc(b)=product_(n>=2)(1-e^(-nb))^-1. Original trumpets T_beta=sqrt(Phi/(pi beta)) exp[-Phi b^2/beta] calibrate exactly to pure CJT. For b<=1/4, Zsc>=exp[1/(2eb)], so the full unregulated EMPTY matter cylinder diverges for EVERY beta,gamma,Phi>0. Fixed-positive-cutoff and entire large-b tails are finite.",
+    "independent_field_addition_obstruction": "Complete hard-cutoff amputated covariance minus the accepted full-b vacuum identity has multiplier -1 on (0,b0); it is not PSD, including after positive source legs by dense range. Independent added fields therefore cannot retain the ENTIRE uncut identity covariance and impose the literal complete hard-cutoff covariance on all spectral tests. The channel-dependent prescription I+J*1_(b>=b0)(Zsc-1)J is distinct and is not adopted.",
+    "regulated_geometric_operator": "Under the explicit classical Jacobi completeness input, T_complete,b0=J* M_[1_(b>=b0)Zsc(b)] J is positive bounded by Zsc(b0)I; correctly legged covariance has norm <=Zsc(b0)/6. The first h2 closed-primary operator is J* M_[1_(b>=b0)e^(-2b)/(1-e^-b)]J with exact cutoff norm chi2(b0)."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T06:47:57.232793+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_REGULATED_MATTER_CYLINDER_TARGET_REVIEW_v01.md": "c1c5fcb148c4069e885480ed2d0b940943c854e743f0bdf313b6064ba575ed53",
+    "review/execution/P6_REGULATED_MATTER_CYLINDER_TARGET_ACCEPTANCE_INPUT_20261107_v01.json": "630cd6914c26e423b728af615a81765b4faa7e067a364136fdfa77cb31008f07",
+    "review/work/P6_REPLICA/source_selection_complete_one_primary_target_v01.md": "1ab947730c596a560b09d664f33836f6eed7ab2389e7329c959629931403bf9c",
+    "review/work/P6_REPLICA/source_selection_full_matter_cylinder_uv_obstruction_v01.md": "034c0c89c19605cd5a7ad01658786a57da6dbcf89fc4740321fee06db5abd75f",
+    "review/work/P6_REPLICA/source_selection_marked_cylinder_profile_controls_v01.json": "31ae13b7bb745b54135e38da4dd1388e104d97a9e61623938c527b00b6cc0936",
+    "review/work/P6_REPLICA/source_selection_marked_cylinder_profile_controls_v01.py": "b54e9905859a25fadf72c4cb48eec78e6c61c25930764af4a638fb6d9d60dc98",
+    "review/work/P6_REPLICA/source_selection_regulated_cylinder_target_controls_v01.json": "dbe98bc8bc9f6c48eaf3be0d9e38619909a6d59784e04296c9cd75488d586104",
+    "review/work/P6_REPLICA/source_selection_regulated_cylinder_target_controls_v01.py": "4cb0d1de24927f64df3a48bafd36d5fa0710fdf43af69f1ece07c2009d542d44"
+  },
+  "before_after": {
+    "after": "Complete fixed-length and positive-cutoff geometric targets are explicit and controlled, and exact restrictions on identity-preserving field additions/common vacuum normalization are established. Actual native finite-q/physical source realization remains unfinished.",
+    "before": "Only the published integrated vacuum identity was realized; the full geometric target, measure/channel sum and compatibility with a cutoff were not fixed."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "4 pure-trumpet gluing, 5 determinant bounds, 3 Jacobi/Laplace comparisons, squared-vertex norm, temperature-rank negative control",
+      "execution": "40980b",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "cases": "12 Jacobi/elementary leg comparisons, 6 direct/closed heat profiles with analytic numerical tails, 3 Fock/primary selectors, factor2 ablation",
+      "execution": "24db16",
+      "exit_code": 0,
+      "session": 27935,
+      "status": "PASS",
+      "terminal_execution": "d60b41"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Direct geometric target/return gained plus strategy-changing regulator/source-compatibility evidence; not a norm-only asset or a completed original physical atom.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_REGULATED_MATTER_CYLINDER_TARGET_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "c1c5fcb148c4069e885480ed2d0b940943c854e743f0bdf313b6064ba575ed53",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Construct/prove the ACTUAL before-input finite-q joint-source adapter to the COMPLETE one-primary target with fixed literal b>=b0, using original mu_prob/Bcal/a_lambda/Gamma/clock/Cepsilon/HH caps. The hard cutoff changes the vacuum sector, so the old uncut identity remains a separate accepted vacuum child, not an unchanged covariance of the new cutoff source. The explicit geometric source choice does NOT establish native source selection or physical recognition. Keep full EMPTY scalar cylinder matching and justified regulator/UV completion, mixed/all-genus/Einstein, physical formation/evaporation/clock/radiation/observer, finite/island rows, independence/exposure and external C2/C4 unfinished. No generic norm-only ladders, duplicate accepted reviews or paper writing.",
+  "not_proved": [
+    "E25 Jacobi/Wilson cyclic6j equality",
+    "Native finite-q/source adapter",
+    "Physical regulator justification or full determinant cutoff removal",
+    "Full scalar EMPTY cylinder source matching",
+    "All mixed/mixed kernels and higher genus",
+    "Source selection or independence/exposure",
+    "Original physical formation/evaporation/clock/radiation/observer/operation return",
+    "Matched finite/island rows",
+    "External C2/C4",
+    "Full original goal"
+  ],
+  "novelty": "No literature novelty claim; primary geometric formulas and classical transform are imported with exact scope, and new scoped proofs/control evidence are recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; fixed-b and positive-cutoff geometric target children only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-regulated-matter-cylinder-target-and-uv-obstruction-return-v1",
+  "scope": "Complete fixed-geodesic one-primary-per-boundary kernel, elementary heat profile, Fock/primary selectors, bounded positive regulated geometric operator with explicit Jacobi classical import; independent-addition obstruction; full EMPTY matter cylinder divergence and common-normalization thermal ratio law.",
+  "status": "accepted_component"
+}

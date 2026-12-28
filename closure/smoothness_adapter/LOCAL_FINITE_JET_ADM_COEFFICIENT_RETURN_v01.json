@@ -1,0 +1,86 @@
+{
+  "schema": "six-birds-bh-local-mathematical-input-return-v01",
+  "id": "LOCAL_FINITE_JET_ADM_COEFFICIENT_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_LOCAL_PRESCRIBED_FORMING_TEST_COEFFICIENT_AND_DIAGONAL_EVOLUTION_INPUT",
+  "accepted_utc": "2026-11-16T14:57:50.825149+00:00",
+  "statement": "On each protected regular finite neighborhood of the original prescribed forming ADM TEST operator, the actual density/shift/curvature/potential coefficients admit a localized complete operator construction whose normalized finite-Riccati K and exact diagonal evolution meet the stated weighted finite-grade estimates.",
+  "input_scope": {
+    "metric": "Original C^(5,1/2) finite grade with admitted logarithmic endpoint losses; uniformly regular positive-radius protected neighborhood of the specified forming test.",
+    "potential": "Actual lower curvature/potential/density terms C^(3,1/2) retained. This test freezes the specified static potentials; actual solid evolution is not supplied.",
+    "localization": "Known coefficient extension with fixed smooth spatial exterior, agreeing on a larger protected causal neighborhood. An auxiliary operator domain, not a physical center/material completion or quantum state.",
+    "physical_mass_counterterms": "Unchanged. Auxiliary kappa squared is exactly subtracted in Q."
+  },
+  "independent_law": "Carried positive-semigroup Sylvester/Gamma estimate and finite Sobolev multiplier/elliptic graph estimates, applied to the actual transformed coefficients. No invariant spatial bands or smooth-symbol order assumption.",
+  "new_applicability": {
+    "anisotropic_flow": "Principal spatial exponents min(9/2,11/2-k), k<=5; lower exponents min(5/2,7/2-k), k<=3, with strict losses. Does not claim joint transformed C5.5.",
+    "unbounded_operator_construction": "Weighted class gain and product rules bound every differentiated actual Riccati term, including form-valued fifth principal derivative and third lower-potential derivative.",
+    "normalization": "Real part c>=B/4 from explicit low-frequency reserve and known coefficient estimates after a mathematical kappa choice; finite graph equivalence earned.",
+    "diagonal": "Exact normalization connection and diagonal residual retained; self-adjoint H=c+bounded V and frozen-time/Dyson construction yield the stated propagator estimates."
+  },
+  "conclusions": {
+    "K": "C^(3/8) in X_(2,2), X_(47/16,17/16), X_(17/16,47/16), continuous in P_(111/32).",
+    "diagonal_propagator": "Uniform H^s bounds for |s|<=111/32 and H^s-to-H^(s-1) increments O(|h|).",
+    "scope_guard": "These explicit local coefficient and diagonal estimates do not instantiate the actual whole-covariance/source theorem without its remaining state, contact and applicability inputs."
+  },
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/original_four_d_actual_coefficient_return_20261116/PositiveFormCoefficientReturn_WORKING.md",
+    "sha256": "183e061c9ee605c00abd5b895b867849d44df2a1c418494105dfe2cde9a0c0e2"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/original_four_d_actual_coefficient_return_20261116/POSITIVE_FORM_SELF_PASS.md",
+    "sha256": "2bc4d04c9457570907715bfe8604c5697c11e8fa080aa4ec20731b2bbefa8077"
+  },
+  "result": {
+    "path": "review/work/P9_SMOOTHNESS/original_four_d_actual_coefficient_return_20261116/POSITIVE_FORM_RESULT.md",
+    "sha256": "8bae87ca21f0e41fb75e237b57670377ab4fbec7c82f8075ff56e3ec11c2a7b7"
+  },
+  "sources": {
+    "path": "review/work/P9_SMOOTHNESS/original_four_d_actual_coefficient_return_20261116/POSITIVE_FORM_SOURCES.json",
+    "sha256": "a661245bc360226e48e2944035428db6cb5bb098d0d470ac5c33838d27f46c9b"
+  },
+  "controls": {
+    "record": {
+      "path": "review/work/P9_SMOOTHNESS/original_four_d_actual_coefficient_return_20261116/POSITIVE_FORM_CONTROLS.json",
+      "sha256": "6b6b8b1026c246b131d738d1d84eaf7c957ca8df24dc552f84535624f543e459"
+    },
+    "implementation": {
+      "path": "review/work/P9_SMOOTHNESS/original_four_d_actual_coefficient_return_20261116/check_positive_form_return.py",
+      "sha256": "48168a35c0c5cbbf45ceebccabe4a5d14aed8c92c70e5127cf111227895ecd30"
+    },
+    "groups": 6,
+    "scope": "Exact range arithmetic, scalar factorization, noncommuting connection and omission controls. Analytic argument independently reviewed; controls are not a physical/PDE verifier."
+  },
+  "independent_acceptance": {
+    "path": "review/P9_LOCAL_FINITE_JET_COEFFICIENT_REVIEW_20261116_v01.md",
+    "sha256": "8786db0ebf041002921b2d0292c79622a7424c7729b6233d74df0a6a18eddda0"
+  },
+  "review_lifecycle": {
+    "owner": "/root/actual_nonchiral_source_bound_20261116",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "xhigh",
+    "constructor": "/root",
+    "status": "COMPLETE_ACCEPT_INTEGRATED",
+    "scope": "Only NEW local coefficient/normalization/diagonal estimates; parent proofs and reviews reused unchanged.",
+    "unchanged_reviews_repeated": 0,
+    "controls_independently_executed_without_record_mutation": true,
+    "no_further_review_for_unchanged_result": true
+  },
+  "classification": "ACTUAL_LOCAL_PRESCRIBED_TEST_COEFFICIENT_APPLICABILITY_GAIN; NO_ACTUAL_STATE_OR_FULL_PHYSICAL_SOURCE_CLOSURE",
+  "not_paid": [
+    "Actual cone/Cauchy covariance remainder",
+    "Initial population/pair moment data",
+    "Actual fixed-prescription/contact stress/source return",
+    "Undelayed material/state/gravitational joint evolution",
+    "Full formation/evaporation endpoint, whole radiation, 4D physical return or external C4"
+  ],
+  "literature_novelty": "UNVERIFIED",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_core_physical_children": 0,
+  "new_accepted_model_families": 0,
+  "new_accepted_mathematical_coefficient_inputs": 1,
+  "new_Lean_exports": 0,
+  "new_independent_acceptance_reviews": 1,
+  "new_Fable_calls": 0,
+  "full_goal_complete": false
+}

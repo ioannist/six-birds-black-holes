@@ -1,0 +1,118 @@
+{
+  "acceptance_input": "review/execution/P6_ANALYTIC_PRIMARY_LARGE_CUT_SIGN_ACCEPTANCE_INPUT_20261107_v01.json",
+  "acceptance_input_sha256": "21cf06adc95c7bfed4c4a48fa53bb8badadc4e81edf168d3b60f1c88b29796e6",
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/UNCUT_POSITIVE_REFERENCE_AND_FIRST_GENUS_RETURN_v01.json": "177374e83375585f436e4902870f3f883d02f2139450939d94f0241947638a49",
+    "review/P6_REPLICA_UNCUT_REFERENCE_FIRST_GENUS_REVIEW_v01.md": "3c2aeacb2c628e88df19663920dc93b213709862798223040b2c2c08e7dcc657",
+    "review/work/P6_REPLICA/source_selection_native_emission_kinetic_return_v01.md": "e01fe96b9143b9013c64354e85922fc3897881807161e475bad4f6f8557c23fd",
+    "review/work/P6_REPLICA/source_selection_non_simple_winding_spectral_kernel_v01.md": "61efa7e1c8c17157a45e39f4506618eca96c24b008b1eb2b75e8f9303a4c6982",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_gaussian_kernel_v01.md": "13169e02b1182683a5eac4a39de015ac6e6ed630d52dbb6019323af647832522",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bg11071167_primary.txt": "02d76e99a4a2e6726a18c1b92992f4a49557b2dfbd54c53a3509a88d9be19397",
+    "review/work/P6_REPLICA/source_selection_raw_mean_and_genus_compatibility_v02.md": "fb5c1c41c2e9cbdad85bf6c8f8d4169ee2f9e3bdf499608de4dba6efd7bd804c",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_uncut_first_genus_heat_return_v01.md": "7fe78d19e612927ebe21889eeaff28cffd11bedfb73990ec9521a58e75e27d73",
+    "review/work/P6_REPLICA/source_selection_uncut_positive_reference_completion_v01.md": "5235dbfb2f71c4763d224d4078f876b956321fb4343b7a79efaa5ccff19d72b7",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5"
+  },
+  "accepted_results": {
+    "conditional_comparison": "A separately established finite coefficient represented by a positive normalization times a nonnegative WP/cutoff/determinant integral cannot equal this source coefficient for cutoffs above the stated threshold. The representation is not inferred from cylinder data; other prescriptions or signed subtractions are outside scope.",
+    "field_law": "The same real isonormal pair field extends by its actual Hilbert features. Mehler nonvanishing gives positive real square-root/inverse branches and populated projective/integrated-square/derivative prices. No PSD claim for the entrywise square-root kernel is made.",
+    "joint_domain": "The actual existing winding and pair producers give a populated common product ellipse around the WHOLE old wall. A deterministic dimension tail places every y coordinate in its inner collar on every draw, without changing the scalar wall, law or exact mode centers.",
+    "large_cut_sign": "For fixed beta,Phi>0 the actual source coefficient obeys |Z1(B)+alpha B|<=b log B+C0 with populated positive constants and alpha=beta/(16Phi). For every fixed predeclared B>=max(1,(4b/alpha)^2,4C0/alpha), Z1(B)<=-alpha B/2<0.",
+    "matrix_and_returns": "Base, diagonal, winding and pair matrices are evaluated at uncut y. Row/column nuclear bounds include the full-rank mode-coefficient derivative bill. All fixed-Lp unnormalized O(D^-1/2) trace-norm readout/HH and declared-prior kinetic returns hold, with absolute/relative reference factors retained.",
+    "quantum_scope": "Same raw energies/gaps and new populated coupling price allow the accepted source-known clock and general receiver with their existing advice, encoding, precision and resource qualifications. This is not coherent-channel continuity under a primary change.",
+    "unchanged_scalar_corollary": "The analytic-primary completion leaves the scalar law unchanged, hence the exact same pure-heat coefficient and eventual negativity apply.",
+    "weighted_mode_clips": "For each fixed requested order and Lr, choose a fixed BG correlator order to make actual weighted scalar/winding clip errors O(D^-K). No growing-order theorem, removed finite-law clips or blanket all-genus expansion is inferred."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T13:50:04.502552+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/UNCUT_POSITIVE_REFERENCE_AND_FIRST_GENUS_RETURN_v01.json": "177374e83375585f436e4902870f3f883d02f2139450939d94f0241947638a49",
+    "review/P6_REPLICA_ANALYTIC_PRIMARY_LARGE_CUT_SIGN_REVIEW_v01.md": "64c7b6cb0ca4536c774a035974a5e982a07cb29e1992365296abb4952ab90452",
+    "review/P6_REPLICA_UNCUT_REFERENCE_FIRST_GENUS_REVIEW_v01.md": "3c2aeacb2c628e88df19663920dc93b213709862798223040b2c2c08e7dcc657",
+    "review/execution/P6_ANALYTIC_PRIMARY_LARGE_CUT_SIGN_ACCEPTANCE_INPUT_20261107_v01.json": "21cf06adc95c7bfed4c4a48fa53bb8badadc4e81edf168d3b60f1c88b29796e6",
+    "review/work/P6_REPLICA/source_selection_analytic_primary_sign_controls_v01.json": "0715e3e5e547efcd3d08103b8a23124a8a73aec92f4a864c7a5bed522cb27f6b",
+    "review/work/P6_REPLICA/source_selection_analytic_primary_sign_controls_v01.py": "100c26834379ca2ccb2794dd3e7fc3f6710dce5573446822559052db869be1f8",
+    "review/work/P6_REPLICA/source_selection_large_cut_first_genus_sign_v01.md": "e5d03792383e39d441aa41482e00540d9055daa005cd8c8d11b89fed98b024e6",
+    "review/work/P6_REPLICA/source_selection_native_emission_kinetic_return_v01.md": "e01fe96b9143b9013c64354e85922fc3897881807161e475bad4f6f8557c23fd",
+    "review/work/P6_REPLICA/source_selection_non_simple_winding_spectral_kernel_v01.md": "61efa7e1c8c17157a45e39f4506618eca96c24b008b1eb2b75e8f9303a4c6982",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_gaussian_kernel_v01.md": "13169e02b1182683a5eac4a39de015ac6e6ed630d52dbb6019323af647832522",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bg11071167_primary.txt": "02d76e99a4a2e6726a18c1b92992f4a49557b2dfbd54c53a3509a88d9be19397",
+    "review/work/P6_REPLICA/source_selection_raw_mean_and_genus_compatibility_v02.md": "fb5c1c41c2e9cbdad85bf6c8f8d4169ee2f9e3bdf499608de4dba6efd7bd804c",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_uncut_analytic_primary_completion_v01.md": "f0506506efd74a2bb43cb52748a75d8df8dfa08004ab528c27a4e0a4c09fb0ca",
+    "review/work/P6_REPLICA/source_selection_uncut_first_genus_heat_return_v01.md": "7fe78d19e612927ebe21889eeaff28cffd11bedfb73990ec9521a58e75e27d73",
+    "review/work/P6_REPLICA/source_selection_uncut_positive_reference_completion_v01.md": "5235dbfb2f71c4763d224d4078f876b956321fb4343b7a79efaa5ccff19d72b7",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5"
+  },
+  "consumer_scope": "Actual source-domain repair and a strategy-changing scalar coefficient obstruction. Independent gravity target and full original physical bridges remain unproved.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "Actual q-Mehler product vs90degree Hermite feature kernel and finite nuclear Schur checks at D4/8/16; exact Abel derivative/limit and2 finite-period integrals with analytic tail;3 explicit large-cutoff threshold/L1 constant cases",
+      "execution": "e38fcd",
+      "exit_code": 0,
+      "scope": "New actual-kernel and analytic-constant corroboration; not native sampling, full Gaussian-field extension or a physical gravity matching proof.",
+      "session": 20348,
+      "status": "PASS",
+      "terminal_poll": "574e6b"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "The remaining clipped primary arguments have an actual analytic completion on the existing whole raw wall, with joint Gaussian fields, nuclear derivative prices and paid readout/kinetic/quantum interfaces. Independently, the actual unchanged scalar first UV coefficient is rigorously negative for every sufficiently large predeclared cutoff. This supplies a precise obstruction to matching any independently established nonnegative receiving target in the stated class; it does not itself establish that target.",
+  "impact_classification": "target_gain_actual_joint_domain_repair_and_strategy_changing_actual_first_coefficient_sign",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_ANALYTIC_PRIMARY_LARGE_CUT_SIGN_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "64c7b6cb0ca4536c774a035974a5e982a07cb29e1992365296abb4952ab90452",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Construct an independently specified once-bordered-torus JT-plus-Delta2-scalar receiving amplitude for the SAME cutoff and normalization: mapping-class-invariant cutoff, real positive determinant or explicitly defined geodesic product with its exact scalar dictionary, WP/FP measure, local counterterms and disk-fixed Euler normalization. Prove full boundary-length/moduli finiteness and its cylinder return before applying the accepted large-cut sign obstruction. The cylinder alone does not select this completion. Freeze the independent prescription before coefficient comparison; do not define it to match the source, fit S0 or tune cutoff after results. Preserve all original mixed/all-genus/Einstein, finite/island/source/observer/WCE and external C2/C4 requirements. No paper writing.",
+  "not_proved": [
+    "Independently normalized torus gravitational receiving amplitude, matching or target uniqueness from the cylinder",
+    "Actual mixed/all-genus/Einstein and joint dimension/UV/late-time returns",
+    "Original physical source/reference/formation/evaporation/observer/infall recognition",
+    "Full finite/island row comparison, A-and-X_BH/WCE source independence, external C2/C4",
+    "Uniform efficient source learning or numeric original gate budget",
+    "Certified sign at B=10, refutation of all regulators or gravity models, literature novelty or new Lean claims"
+  ],
+  "novelty": "No literature novelty claim.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model quantum clock/radiation and kinetic subreturn carried, physical applicability remains open",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved; covered asymptotic regular means/covariances/coarse kinetics do not imply full original A-and-X_BH/WCE independence"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "preacceptance_control_repairs": "Initial unsegmented improper Abel quadrature had about1e-35 accuracy and did not meet the1e-40 check (78e308/d9fed9; diagnostic042b40). Final finite-period panel integration retains1e-40 and bounds its omitted positive tail explicitly. No mathematical source/proof or accepted producer changed; no acceptance before finalPASS.",
+  "schema": "accepted-analytic-primary-and-large-cut-sign-return-v1",
+  "scope": "Actual uncut analytic-primary completion and eventual negative first pure-heat UV coefficient; comparison only against an independently established finite nonnegative target.",
+  "status": "accepted_component"
+}

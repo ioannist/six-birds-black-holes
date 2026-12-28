@@ -1,0 +1,176 @@
+% Sources: CLAIMS C-13-C-19, C-15a, C-37; OUTLINE U5.0-U5.8; FIGURES sections 4.3 and 5.3.
+\paperpart{II}{General finite mechanisms and stationary controls by puzzle}{Sections~\ref{sec:s05}--\ref{sec:s10} test each puzzle beyond the five-qubit circuit on general finite carriers and stationary spacetimes, in the order of Theorem~\ref{thm:one}. Each section names its own carriers and where its conclusions stop.}
+\section{Information loss, the Page curve and islands}\label{sec:s05}
+
+% --- U5.0: the question, the circuit and history recalled, the finite island law, the plan. Rows: --.
+Page's curve and the island calculations describe how the entropy of the radiation changes as a black
+hole evaporates~\cite{page1993information,almheiri2021entropy}. This section asks a finite version of
+the underlying question: given the variables we keep, can we predict the next entropy reading? The answer has three parts. On a known legal Clifford schedule, with a declared Pauli-related
+conditioned catalogue and the clock retained, the clock and the Rényi-2 entropy predict the next
+reading exactly. So where the clamped Hawking-style law fails, as it does at every active emission
+from the first pure-start saturation clock on, the fault is the law's. Starting from zero entropy, the
+finite island law is exact precisely when every path that occurs is a Page path. And a
+clock-by-clock record of the entropy does not fix how the entropy moves from one clock to the next.
+
+
+
+The five-qubit circuit's Page paths (Theorem~\ref{thm:one}) are the running example; the entropy
+bounds on the four-dimensional history are in Section~\ref{sec:s04}. The finite island law is
+displayed in Section~\ref{sec:s01}. Its \defterm{shift} \(\meff\) is zero on the classical branch, where the
+diary is fixed, and on the quantum branch it is the number of diary-reference qubits retained.
+
+Sections~\ref{sec:s05-repair} and~\ref{sec:s05-island} prove the first two parts, and
+Appendix~\ref{sec:s05-twotime} the third. Table~\ref{tab:s05-further} in
+Appendix~\ref{app:o} lists further tests of the finite island law and of the transport of logical information. They use perfect-tensor circuits, named gravitational models whose next-step law
+can leave the finite island law, emitting sources and a collapse on a fixed background.
+
+% --- U5.1: the predictive loss split and the fixed-schedule repair; Figure 4; the long-iid and regularized results. Rows: C-13.
+\subsection{The predictive loss split and the fixed-schedule repair}\label{sec:s05-repair}
+
+Replacing the clamped Hawking-style law by the actual law on the rows of positive probability costs no
+extra memory. The tool is the finite prediction calculus of Ref.~\cite[Theorem~8]{tsiokos2026foundations}. Its
+\defterm{predictive loss split} breaks the predictive KL loss of a candidate next-step law into two
+terms. One is the intrinsic prediction deficit (Section~\ref{sec:s01}): the information about the
+next outcome that the microscopic source holds beyond the retained description. The other is the
+\defterm{candidate-law error}, the KL divergence from the actual conditional next-step law to the
+candidate, averaged over current rows with their actual probabilities. The first term blames the
+description; the second blames the law. The clamped Hawking-style law of Section~\ref{sec:s01} is one
+candidate. At every emission it predicts one more bit, up to the wire count \(n\), and it absorbs at
+the terminal clock.
+
+\begin{definition*}[Terms]
+A few terms are needed. An \defterm{active emission} moves the clock from \(t\) to \(t+1\) and
+releases one wire; the terminal clock \(t=n\) absorbs. A preparation is \defterm{pure-start} when the
+specified total preparation is pure at the outset, including the diary reference in the quantum
+branch. We write \(S_2(t)\) for the conditioned radiation Rényi-2 entropy at cut \(t\), in bits. A \defterm{Pauli-related catalogue} is a set of preparations obtained
+from one baseline by the specified Pauli frame changes. The \defterm{first saturation clock} is the
+first clock at which
+\begin{equation}
+S_2(t)\ \ge\ n-t+\meff-1 ,
+\end{equation}
+that is, at which the entropy is within one bit of the \(n-t\) hole wires plus the shift. At every active emission from this clock on, the clamped Hawking-style law predicts more entropy than the next cut can hold, since the
+hole wires and reference left at that cut allow at most \(n-t-1+\meff\). The first saturation clock
+may be terminal. The active emissions from that clock on make up the \defterm{guaranteed mismatch
+tail}.
+\end{definition*}
+
+\begin{theorem}[The predictive loss split and the fixed-schedule repair]\label{thm:repair}
+\grade{Lean-core, with exact code}
+\begin{enumerate}
+\item For a finite source and a chosen description, the predictive KL loss of any candidate next-step
+law is the intrinsic prediction deficit plus the candidate-law error. A law has least loss exactly when
+it agrees with the actual next-step law on every row of positive probability.
+\item Fix a known legal Clifford schedule, a declared Pauli-related catalogue, the retained clock and
+any finite prior. Then the description by clock and radiation Rényi-2 entropy has zero intrinsic
+prediction deficit.
+\item On the specified pure-start conditioned trajectories, the clamped Hawking-style law is wrong at
+every active emission from the first saturation clock on, with \(\meff=0\) on the classical branch
+and \(\meff\) the retained reference width on the quantum branch.
+\item Using the actual next-step law on rows of positive probability repairs the prediction with no
+added memory. The change of law leaves the stated classical and coherent interior-recovery criteria,
+and their attainable access-budget intervals, unchanged.
+\end{enumerate}
+\end{theorem}
+
+On such a schedule, then, clock and entropy carry everything the microscopic state knows about the
+next entropy value. When the clamped Hawking-style law mispredicts, the law is at fault, not the
+description. Beyond the guaranteed mismatch tail it may also err earlier, and in the quantum branch
+the tail may be empty. The repaired law reads only the clock and entropy already kept, so it needs no extra memory. The
+theorem assumes a known schedule, a Pauli-related catalogue and a retained clock, allowing any prior;
+the five-qubit circuit meets these assumptions on both conditioned families.
+
+Two structural consequences follow. First, Part~2 defeats H4's unequal-law condition in the original
+proposal, which asks for two microstates sharing a description with different next-step laws
+(Section~\ref{sec:s11}). Second, when averaging over retained words rather than conditioning on a
+known schedule, equal one-time entropy laws do not fix the next-step law
+(Appendix~\ref{sec:s05-twotime}), so that law cannot be read off an entropy curve.
+
+Figure~\ref{fig:tail} shows the theorem at work on the five-qubit circuit, where \(n=5\). The
+classical path \(0,1,2,2,1,0\) reaches the threshold at clock~2, and the clamped Hawking-style law
+errs at clocks 2, 3 and 4. With the diary reference (\(\meff=1\)), the path \(0,1,2,3,2,1\) reaches it
+at clock~3, and errors fall at clocks 3 and 4. On this circuit there is no earlier error, and on
+positive-probability rows the actual law is the finite island law at shift~0 (classical) or shift~1
+(quantum).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.62\linewidth]{figures/fig4_tail.pdf}
+\caption{\textbf{The clamped Hawking-style law errs from the first saturation clock on; the actual
+law repairs it with no added memory.} Radiation \(S_2(t+1)\) on the five-qubit circuit: (a) classical
+branch (\(\meff=0\), saturation at clock~2); (b) quantum branch (\(\meff=1\), saturation at clock~3).
+Filled markers show the actual next value (here the finite island law); hollow markers show the
+clamped Hawking-style law, which adds one bit per emission up to \(n\). Every active emission in the
+shaded tail is a guaranteed error. Lean-core (Theorem~\ref{thm:repair}); Standalone Lean (circuit).}
+\label{fig:tail}
+\end{figure}
+
+The clamped Hawking-style law is a finite rule on this schedule. The theorem locates its error on this carrier and
+does not refute Hawking's calculation as physics. Sagawa et al.\ give a related split for
+retrodiction~\cite{sagawa2026stochastic}. What is proved here is the exact optimum on rows of
+positive probability and the failure of the clamped Hawking-style law, on the stated finite carriers. Page, Mathur
+and Avery make qualitative points of a similar
+kind~\cite{page1993information,mathur2009information,avery2013qubit}.
+
+Appendix~\ref{sec:s05-iidlast} asks whether predictive information is lost on a long ensemble of
+independent native gate words, at stated sufficient lengths. With probability tending to one, the
+intrinsic prediction deficit is exactly zero in both conditioned branches outside a window about
+\(n/2\), and its worst value tends to zero in probability. The same appendix asks whether smoothing
+rescues the clamped Hawking-style law at the last emission.
+
+% --- U5.2: the finite island criterion and the critical-step discrepancy. Rows: C-14.
+\subsection{The finite island criterion and the critical-step discrepancy}\label{sec:s05-island}
+
+When is the finite island law exactly right, and how wrong can it be on a uniformly random source? Here \(n\)
+is the wire count, \(m\) and \(k\) are the numbers of diary and formation qubits, and \(\meff\) is
+the shift of the island law. The \defterm{current-row-weighted TV error} at a step is the total-variation (TV) error of each current
+row, weighted by that row's probability. Write \(n=2h+\meff\); the \defterm{critical step} is the step into cut \(h+\meff\), where \(h\)
+wires remain in the hole. Let \(\Cstab=\prod_{j=1}^{\infty}(1-2^{-j})\).
+
+\begin{theorem}[The finite island criterion and the critical-step discrepancy]\label{thm:island}
+\leavevmode
+\begin{enumerate}
+\item[(i)] \textbf{Lean-core.} Take the finite island law with shift \(\meff\) and initial entropy
+zero. It has zero error at every active emission exactly when every path of positive probability has
+entropy \(\min\{t,n-t+\meff\}\) at every cut \(t\).
+\item[(ii)] \textbf{Lean-theory.} In the original conditioned classical and Bell-reference quantum
+families, draw one uniform physical Clifford schedule, keep it for the current and the next reading, and draw
+the current clock independently and uniformly from \(0,\ldots,n-1\). The current-row-weighted TV error is at most \(5/(3n)\). For \(n\ge2\), smooth the island prediction: give it weight \(1-\eta\)
+and the uniform law on the \(n+1\) entropy values weight \(\eta=1/n\). Both regularized KL losses,
+the predictive loss and the candidate-law error, are then at most \(1/n+10\ln n/(3n)\).
+\item[(iii)] \textbf{Lean-focused.} Take the original Bell-reference quantum source with a fixed formation label and a fixed emission
+order, and apply fresh independent uniform physical Clifford channels on the remaining hole at each
+step. Together they make one complete schedule, retained across the two readings. Averaging over this full
+source gives exact conditional rows of positive probability
+and a Markov law that changes with time. For wire counts \(n=2h+\meff\), so that \(h\) wires remain at cut \(h+\meff\), the
+current-row-weighted TV error on the step into that cut tends to \(1-\Cstab>0\) as \(h\to\infty\),
+uniformly in the nonnegative integer \(\meff\). For this source \(\meff=m\).
+\end{enumerate}
+\end{theorem}
+
+Part (i) says that, starting from zero entropy, the finite island law is exact precisely when no
+path that occurs leaves the Page shape. Whether the law is right is thus a property of the entropy
+paths alone. The law itself only speaks about the next step; zero entropy at clock~0 is what turns
+step-by-step agreement into a Page path at every cut.
+
+Parts (ii) and (iii) average differently: (ii) averages the error over a uniformly drawn emitting
+clock, while (iii) looks at one step, the critical one. The limit in (iii) is proved for the
+formation-conditioned Bell-reference source, where \(\meff=m\); mixing the conditioned entropy laws
+keeps that shift. Averaging the formation density before taking the entropy, or purifying and then
+tracing out both references, gives a different preparation with shift \(m+k\), and the limit is not
+established for it. Thus the two regimes separate sharply:
+\begin{equation}
+\text{clock-averaged TV error}\ \le\ \frac{5}{3n},
+\qquad
+\text{critical-step TV error}\ \xrightarrow[h\to\infty]{}\ 1-\Cstab\approx 0.71,
+\end{equation}
+with regularized KL losses at most \(1/n+(10\ln n)/(3n)\) for \(\eta=1/n\). A small average and a
+persistent error at one step are compatible because the critical step is one clock among \(n\).
+
+This is a statement about the finite island law on this source, not about gravity. The same constant \(1-\Cstab\) is the limiting probability that a balanced pure stabilizer state falls
+short of maximal entanglement~\cite{dahlsten2006entanglement,quinn2026typical}; here too it is the
+probability of an entropy shortfall, not an expected deficit in bits.
+Appendix~\ref{app:d} gives the proofs.
+
+\paragraph*{Where this section leads.}
+Section~\ref{sec:s07} turns from what the radiation predicts to whether the information in it can be
+recovered, and to what an exact recovery costs.

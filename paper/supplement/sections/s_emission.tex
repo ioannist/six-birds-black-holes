@@ -1,0 +1,263 @@
+\section{Logical information in emission}\label{sup:emission}
+
+Proposition~\ref{P-prop:emission} uses three models with infinite-dimensional fields: a chain of photon leads with one static Hamiltonian, a sequence of driven pulses on the same source, and an atom that decays at weak coupling. The sharp body of part (v) is a fourth. The logical words, the choice of couplings and times, all error sums, the limits and the readouts are in Lean. This section constructs the operators and proves the identities and estimates on them that Lean takes as hypotheses: Section~\ref{sup:em-mm} builds the common source with boundaries, Sections~\ref{sup:em-lead}--\ref{sup:em-chain} treat the autonomous chain, Section~\ref{sup:em-driven} treats the driven pulses, Section~\ref{sup:em-atom} treats the decaying atom, and Section~\ref{sup:em-sharp} treats the sharp body.
+
+\emph{Conventions.} Inner products are linear in the second entry. \(\mathcal F(\mathsf h)\) is the symmetric Fock space over \(\mathsf h\), with vacuum \(\Omega\) and number operator \(\mathsf N\). The creation operator \(a^*(f)\) is linear in \(f\), \(a(f)\) is its adjoint, and \([a(f),a^*(h)]=\langle f,h\rangle\). \(d\Gamma(\omega)\) is the energy of the field. For \(\omega>0\), \(f\) and \(f/\sqrt\omega\) in \(\mathsf h\), and \(\psi\in\operatorname{Dom}d\Gamma(\omega)^{1/2}\),
+\begin{equation}\label{sup:em-a}
+ \|a(f)\psi\|\le\|f/\sqrt\omega\|\,\|d\Gamma(\omega)^{1/2}\psi\|,\qquad\|a^*(f)\psi\|^2=\|a(f)\psi\|^2+\|f\|^2\|\psi\|^2 .
+\end{equation}
+
+\subsection{The source with boundaries}\label{sup:em-mm}
+
+Let the emission have \(n\) steps, and let \(d=\sum_{t=0}^{n-1}2^{n-t}=2^{n+1}-2\). In the model of Marolf and Maxfield~\cite{marolf2020transcending} with \(d\) species of end-of-the-world branes, condition the Hartle--Hawking state on the event \(Z=d\), which has positive probability. We use two facts from Sections 3.5 and 3.6 there. The Hilbert space \(\mathsf B\) without open boundaries is \(L^2(\mu_d)\), where \(\mu_d\) is the law of the Gram matrix \(G=X^*X\) of a square complex Gaussian matrix \(X\) of size \(d\), and the conditioned state is \(\Omega_d=1\). The Hilbert space \(\mathsf O\) with one open boundary is spanned by vectors \(\sum_iB_if_i\), where \(B_i\) attaches a boundary of species \(i\), with
+\begin{equation}\label{sup:em-gram}
+ \Bigl\|\sum_iB_if_i\Bigr\|^2=\int f(G)^*\,G\,f(G)\,d\mu_d(G).
+\end{equation}
+
+\begin{lemma}\label{sup:em-frame}
+There are isometries \(A_i:\mathsf B\to\mathsf O\), \(i=1,\dots,d\), with \(A_i^*A_j=\delta_{ij}\) and \(\sum_iA_iA_i^*=1\). They commute with multiplication by functions of \(G\).
+\end{lemma}
+\begin{proof}
+Since \(X\) is a square \(d\times d\) complex Gaussian matrix, \(G=X^*X\) is strictly positive definite almost surely under \(\mu_d\). Write \(\Psi f=\sum_{i=1}^dB_if_i\) for the native synthesis on \(\mathbb C^d\)-valued functions of \(G\), and for \(R\ge1\) let \(P_R=1_{\{R^{-1}I\le G\le RI\}}\) be the central spectral projection in both \(\mathsf B\) and \(\mathsf O\). As \(R\to\infty\), \(P_R\to1\) strongly. On the range of \(P_R\) the synthesis \(\Psi\) has norm at most \(R^{1/2}\) by \eqref{sup:em-gram}, and every central Borel function of \(G\) commutes with the \(B_i\).
+
+For \(\epsilon>0\) and \(R\ge1\) define the bounded operator
+\[
+ T_{\epsilon,R}=\Psi(G+\epsilon I)^{-1/2}P_R:\mathsf B\otimes\mathbb C^d\to\mathsf O .
+\]
+By \eqref{sup:em-gram},
+\[
+ \|T_{\epsilon,R}f\|^2=\int_{\{R^{-1}I\le G\le RI\}}f(G)^*\,G(G+\epsilon I)^{-1}f(G)\,d\mu_d(G)\le\|P_Rf\|^2 .
+\]
+For \(R'>R\) the difference \((T_{\epsilon,R'}-T_{\epsilon,R})f\) is supported on the orthogonal central complement \(P_{R'}-P_R\), so \(T_{\epsilon,R}f\) is Cauchy as \(R\to\infty\). Its strong limit \(T_\epsilon:\mathsf B\otimes\mathbb C^d\to\mathsf O\) is a contraction satisfying \(T_\epsilon^*T_\epsilon=G(G+\epsilon I)^{-1}\). For any \(\epsilon,\eta>0\),
+\[
+ \langle T_\epsilon f,T_\eta f'\rangle=\int f(G)^*(G+\epsilon I)^{-1/2}G(G+\eta I)^{-1/2}f'(G)\,d\mu_d(G).
+\]
+Diagonalizing the finite positive matrix \(G\) pointwise inside the integral shows that each scalar factor \(\sqrt{\lambda/(\lambda+\epsilon)}\) lies in \((0,1]\) and tends to \(1\) as \(\epsilon\downarrow0\). By dominated convergence against \(\|f(G)\|^2\in L^1(\mu_d)\), \(T_\epsilon f\) is Cauchy as \(\epsilon\downarrow0\), and its strong limit \(U:\mathsf B\otimes\mathbb C^d\to\mathsf O\) satisfies \(U^*U=1\).
+
+To see that \(U\) is onto, note that on \(P_R\) the synthesis \(\Psi\) is bounded below by \(R^{-1/2}\) and therefore has closed range; since the vectors \(\sum_iB_if_i\) span \(\mathsf O\), the range of \(\Psi P_R\) is \(P_R\mathsf O\). Passing to the limit on \(P_R\) gives \(\Psi P_Rf=U(G^{1/2}P_Rf)\), so the range of \(U\) contains \(P_R\mathsf O\) for every \(R\ge1\). Because \(U\) is an isometry, its range is closed, hence equals \(\mathsf O\). Each \(T_{\epsilon,R}\) intertwines multiplication by bounded Borel functions of \(G\), and this property passes to \(U\). Put \(A_ih=U(h\otimes e_i)\); on each \(P_R\) this is \(A_i=\sum_jB_j(G^{-1/2})_{ji}\).
+\end{proof}
+
+Label the \(d\) columns by \((t,x)\) with \(0\le t<n\) and \(x\in\{0,1\}^{n-t}\), and let \(\mathsf C_t=\mathbb C^{2^{n-t}}\), \(\mathsf C_n=\mathbb C\). Then \(\mathsf O\oplus\mathsf B\cong\mathsf B\otimes\bigoplus_{t\le n}\mathsf C_t\), where the last summand is the space without open boundary. We say that the source has \emph{progress} \(t\) on the \(t\)-th summand, with the projection \(P_t\). Lean's word acts on \(\mathsf C_t\) by a unitary and splits off one bit, which gives a unitary \(R_t:\mathsf C_t\to\mathsf C_{t+1}\otimes\mathbb C^2\). Let
+\begin{equation}\label{sup:em-J}
+ J_{t,b}=\sum_{x,y}\langle y,b|R_t|x\rangle\,A_{(t+1,y)}A_{(t,x)}^*\ (t<n-1),\qquad J_{n-1,b}=\sum_x\langle b|R_{n-1}|x\rangle\,A^*_{(n-1,x)} .
+\end{equation}
+By Lemma~\ref{sup:em-frame} and the unitarity of \(R_t\)
+\begin{equation}\label{sup:em-JJ}
+ \sum_bJ_{t,b}^*J_{t,b}=P_t,\qquad J_{t,b}J_{t,c}^*=\delta_{bc}P_{t+1}.
+\end{equation}
+All these operators act as the identity on \(\mathsf B\) and on any reference. The last step removes the boundary and returns the vector \(\Omega_d\).
+
+\subsection{One lead}\label{sup:em-lead}
+
+Proposition~\ref{sup:em-friedrichs} solves a single isolated Friedrichs lead at weak coupling \(\lambda\), supplying the decay and cross-talk bounds that Section~\ref{sup:em-chain} uses to assemble \(n\) sequential emissions perturbatively.
+Let \(g>0\) on \((\frac12,\frac32)\) be the normalized restriction of \(\exp(-1/((\omega-\frac12)(\frac32-\omega)))\), and zero elsewhere. It is a smooth function on \(\mathbb R\) with \(\int g^2=1\). Put
+\[
+ \mathsf j_-=\int\frac{g^2}{\omega-\frac12},\qquad\mathsf j_+=\int\frac{g^2}{\frac32-\omega},\qquad\mathsf f=\int\frac{g^2}\omega .
+\]
+For \(\lambda>0\) with \(\lambda^2\mathsf j_\pm<\frac12\) let \(h_\lambda\) be the bounded self-adjoint operator
+\[
+ h_\lambda(\alpha,f)=\bigl(\alpha+\lambda\langle g,f\rangle,\ \lambda\alpha g+\omega f\bigr)\quad\text{on }\mathbb C\oplus L^2(\tfrac12,\tfrac32),\qquad \mathsf e=(1,0).
+\]
+
+\begin{proposition}\label{sup:em-friedrichs}
+There are \(\rho_\lambda,u_\lambda\in C_c^\infty(\mathbb R)\), supported in \([\frac12,\frac32]\), with \(\|u_\lambda\|=1\) and the following properties. Put \(\mathsf d(\lambda)=\|\rho_\lambda''\|_1\) and \(\mathsf x(\lambda)=\|(gu_\lambda)''\|_1\). For all \(t>0\)
+\begin{gather*}
+ \bigl\|e^{-ith_\lambda}\mathsf e-(0,e^{-it\omega}u_\lambda)\bigr\|\le\mathsf d(\lambda)\Bigl(\frac1{t^2}+\frac\lambda t\Bigr),\qquad
+ \bigl|\langle g,e^{-it\omega}u_\lambda\rangle\bigr|\le\frac{\mathsf x(\lambda)}{t^2} .
+\end{gather*}
+\end{proposition}
+\begin{proof}
+Let \(\psi=g^2\). For \(\operatorname{Im}z>0\), eliminating the second component gives \(\langle\mathsf e,(z-h_\lambda)^{-1}\mathsf e\rangle=1/F(z)\) with
+\[
+ F(z)=z-1-\lambda^2\int\frac{\psi(\nu)}{z-\nu}d\nu .
+\]
+As \(\psi\) is smooth with compact support, \(F\) and its derivatives extend continuously to the real axis, where
+\[
+ F(x)=D(x)+i\pi\lambda^2\psi(x),\qquad D(x)=x-1-\lambda^2\,{\rm PV}\!\!\int\frac{\psi(\nu)}{x-\nu}d\nu .
+\]
+\(F\) has no real zero: inside the band \(\psi>0\). At the ends \(D(\frac12)=-\frac12+\lambda^2\mathsf j_-<0\) and \(D(\frac32)=\frac12-\lambda^2\mathsf j_+>0\), and outside the band \(F\) is real with \(F'\ge1\). So \(1/F\) is smooth on \(\mathbb R\). The spectral measure of \(\mathsf e\) is the weak limit of \(-\frac1\pi\operatorname{Im}F(x+i\epsilon)^{-1}dx\), hence it is \(\rho_\lambda dx\) with
+\[
+ \rho_\lambda=\frac{\lambda^2\psi}{D^2+\pi^2\lambda^4\psi^2},\qquad\int\rho_\lambda=1 .
+\]
+In particular it has no atoms and no singular part. So \(a(t)=\langle\mathsf e,e^{-ith_\lambda}\mathsf e\rangle=\int\rho_\lambda e^{-it\omega}\) satisfies \(|a(t)|\le\mathsf d(\lambda)/t^2\). The second component solves its linear equation with the source \(-i\lambda ga\), which gives
+\[
+ f_t(\omega)=-i\lambda g(\omega)e^{-it\omega}\int_0^te^{is\omega}a(s)\,ds .
+\]
+Let \(u_\lambda=-i\lambda g\int_0^\infty e^{is\omega}a(s)ds=\lambda g/F\), since \(\int_0^\infty e^{isz}a(s)ds=i/F(z)\). Then \(|u_\lambda|^2=\rho_\lambda\), so \(\|u_\lambda\|=1\), and \(u_\lambda\) is smooth. The difference of \(f_t\) and \(e^{-it\omega}u_\lambda\) has the norm at most \(\lambda\int_t^\infty|a|\le\lambda\mathsf d(\lambda)/t\). The last bound is two integrations by parts, because \(gu_\lambda=\lambda\psi/F\) is smooth with compact support.
+\end{proof}
+
+\subsection{The autonomous chain}\label{sup:em-chain}
+
+Take \(n\) independent leads with the one-particle spaces \(L^2(\frac12,\frac32)\otimes\mathbb C^2\); the second factor is the polarization. Let \(H_i\) be the energy of lead \(i\), and for couplings \(\lambda_0,\dots,\lambda_{n-1}>0\)
+\begin{equation}\label{sup:em-H}
+ H=\sum_{t=0}^n(n-t)P_t+\sum_iH_i+\sum_{t<n}\mathsf V_t,\qquad \mathsf V_t=\lambda_t\sum_b\bigl(J_{t,b}\,a^*_{t,b}(g)+J_{t,b}^*\,a_{t,b}(g)\bigr).
+\end{equation}
+The numbers \(n-t\) are the declared energies of the source. By \eqref{sup:em-a} the interaction is infinitesimally bounded with respect to \(\sum_iH_i\). So \(H\) is self-adjoint on the domain of \(\sum_iH_i\), by the Kato--Rellich theorem, and its form is closed on the form domain.
+
+\begin{lemma}\label{sup:em-form}
+For every \(\psi\) in the form domain \(\ |\langle\psi,\mathsf V_t\psi\rangle|\le2\lambda_t\sqrt{\mathsf f}\;\|H_t^{1/2}\psi\|\,\|P_t\psi\|\).
+\end{lemma}
+\begin{proof}
+\(\langle\psi,\mathsf V_t\psi\rangle=2\lambda_t\operatorname{Re}\sum_b\langle a_{t,b}(g)\psi,J_{t,b}\psi\rangle\). By the Cauchy--Schwarz inequality this is at most \(2\lambda_t(\sum_b\|a_{t,b}(g)\psi\|^2)^{1/2}(\sum_b\|J_{t,b}\psi\|^2)^{1/2}\). The last factor is \(\|P_t\psi\|\) by \eqref{sup:em-JJ}. The first is at most \(\sqrt{\mathsf f}\,\|H_t^{1/2}\psi\|\), by \eqref{sup:em-a} for the two polarizations, which are orthogonal.
+\end{proof}
+
+\paragraph{Reduction to a scalar chain.} The initial state has progress zero, an arbitrary vector in \(\mathsf C_0\), the background \(\Omega_d\) and all leads empty. Consider the closed subspace in which at progress \(j\) the leads \(0,\dots,j-1\) have one photon each and the others none:
+\[
+ \bigoplus_{j=0}^n\mathsf B\otimes\mathsf C_j\otimes(\mathbb C^2)^{\otimes j}\otimes L^2\bigl((\tfrac12,\tfrac32)^j\bigr).
+\]
+\(\mathsf V_j\) leads from \(j\) to \(j+1\) and back. \(\mathsf V_t\) with \(t\ne j-1,j\) vanishes at progress \(j\). So the subspace reduces \(H\), and \(H\) is bounded there. The products of the \(R_t\), with the earlier bits untouched, give unitaries \(F_j:\mathsf C_0\to\mathsf C_j\otimes(\mathbb C^2)^{\otimes j}\), Lean's \lean{prefixMatrix}. After the change of coordinates by \(F_j\) on each summand, \(H\) is the identity on \(\mathsf B\otimes\mathsf C_0\) tensor the bounded self-adjoint operator \(\mathsf h\) on \(\bigoplus_jL^2((\frac12,\frac32)^j)\),
+\begin{equation}\label{sup:em-chain-h}
+\begin{split}
+ (\mathsf h\phi)_j(\omega_{<j})={}&\Bigl(n-j+\sum_{i<j}\omega_i\Bigr)\phi_j(\omega_{<j})+\lambda_{j-1}g(\omega_{j-1})\phi_{j-1}(\omega_{<j-1})\\
+ &{}+\lambda_j\int g(\omega_j)\phi_{j+1}(\omega_{<j+1})\,d\omega_j ,
+\end{split}
+\end{equation}
+where terms with an index outside \(0,\dots,n\) are absent: the step \(F_j\to F_{j+1}\) cancels \(R_j\), and the inverse step cancels \(R_j^*\). So the scalar evolution does not depend on the word, the input or the references. The propagator \(e^{-it\mathsf h}\) is given by its power series.
+
+\paragraph{Comparison vectors.} Let \(T_0=0\), \(L_i\) and \(\lambda_i\) be the times and couplings that Lean chooses (\lean{Design}) from the numbers and functions \(\mathsf j_-,\mathsf j_+,\mathsf f,\mathsf d,\mathsf x\), with \(T_{i+1}=T_i+L_i\). For \(i\le n\) and \(t\ge T_i\) let \(\Xi_i(t)\) be the vector of progress \(i\) with
+\[
+ \Xi_i(t)=e^{-i\theta_i(t)}\bigotimes_{k<i}e^{-i(t-T_k)\omega_k}u_{\lambda_k}(\omega_k),
+\]
+where the real phase is fixed by \(\theta_0(t)=nt\), \(\theta_i(T_i)=\theta_{i-1}(T_{i-1})+(n-i)L_{i-1}\) and \(\dot\theta_i=n-i\) for \(i\ge1\). (After \(T_n\) the same formula describes all later times.) Let \(\widehat\Xi_i(t)=e^{it\mathsf h}\Xi_i(t)\).
+
+\begin{proposition}\label{sup:em-flight}
+Let \(i<n\), and let \(u=L_i\), or \(u\ge L_i\) if \(i=n-1\). There is a differentiable path \(p\) on \([0,u]\) with \(p(0)=\widehat\Xi_i(T_i)\),
+\[
+ \dot p(t)=\lambda_{i-1}\,\mathsf k_{i-1}(L_{i-1}+t)\,p_-(t)+\lambda_{i+1}\,p_+(t),\qquad\|p_\pm(t)\|\le1,\qquad\mathsf k_k(s)=\langle g,e^{-is\omega}u_{\lambda_k}\rangle,
+\]
+where the first term is absent for \(i=0\) and the second for \(i=n-1\), and
+\[
+ \bigl\|\widehat\Xi_{i+1}(T_i+u)-p(u)\bigr\|\le\mathsf d(\lambda_i)\Bigl(\frac1{u^2}+\frac{\lambda_i}u\Bigr).
+\]
+\end{proposition}
+\begin{proof}
+Let \(\mathsf h^{(i)}\) be \(\mathsf h\) with all couplings except \(\lambda_i\) set to zero, and \(p(t)=e^{i(T_i+t)\mathsf h}e^{-it\mathsf h^{(i)}}\Xi_i(T_i)\). The vector \(e^{-it\mathsf h^{(i)}}\Xi_i(T_i)\) has components only at the progress \(i\) and \(i+1\). There \(\mathsf h^{(i)}\) is \(n-i-1\), plus the free energy of the earlier photons, plus \(h_{\lambda_i}\) of Section~\ref{sup:em-lead}. So by Proposition~\ref{sup:em-friedrichs} it differs from \(\Xi_{i+1}(T_i+t)\) by at most the last bound, for \(t=u\). Moreover
+\[
+ \dot p(t)=i\,e^{i(T_i+t)\mathsf h}\,(\mathsf h-\mathsf h^{(i)})\,e^{-it\mathsf h^{(i)}}\Xi_i(T_i).
+\]
+In \(\mathsf h-\mathsf h^{(i)}\) only two terms act. The coupling \(\lambda_{i-1}\) at progress \(i\) removes the photon of the lead \(i-1\), whose age is \(L_{i-1}+t\). It gives \(\lambda_{i-1}\mathsf k_{i-1}(L_{i-1}+t)\) times a vector whose norm is the modulus of the amplitude at progress \(i\), at most one. The coupling \(\lambda_{i+1}\) at progress \(i+1\) creates a photon with the normalized wave function \(g\), again with a factor of modulus at most one.
+\end{proof}
+
+By Proposition~\ref{sup:em-friedrichs} \(|\mathsf k_k(s)|\le\mathsf x(\lambda_k)/s^2\). From these statements Lean proves that \(\widehat\Xi_i(T_i)\), and \(\widehat\Xi_n(t)\) for \(t\ge T_n\), differ from the initial vector by at most the prescribed error, and everything that follows for the output.
+
+\subsection{The driven pulses}\label{sup:em-driven}
+
+The controlled construction uses the same source and \(n\) leads with the one-particle spaces \(L^2(1,3)\otimes\mathbb C^2\). There the source has no energy of its own. Let \(g_1=2^{-1/2}\) and \(h_1=\sqrt3(\omega-2)g_1\) on \((1,3)\). In step \(t\), let \(P\) be the projection onto the sum of the space of progress \(t\) with lead \(t\) empty and the space of progress \(t+1\) with one photon \(g_1\) in lead \(t\). The operator \(J=\sum_bJ_{t,b}\otimes|g_1,b\rangle\langle\Omega|\) maps the first space unitarily onto the second, by \eqref{sup:em-JJ}. With a rate \(\kappa_{\rm p}>0\), and with \(H_t\) for the energy of the lead \(t\), the drive is
+\[
+ \mathsf B=i\kappa_{\rm p}(J-J^*)-H_tP-PH_t+PH_tP .
+\]
+
+\begin{proposition}\label{sup:em-pulse}
+\(\mathsf B\) extends to a bounded self-adjoint operator, so \(\sum_iH_i+\mathsf B\) is self-adjoint on the domain of \(\sum_iH_i\). \(P\) reduces \(H_t+\mathsf B\), and its restriction to the range of \(P\) is \(i\kappa_{\rm p}(J-J^*)\). After the time \(\pi/2\kappa_{\rm p}\) it maps every vector of the first space to its image under \(J\), with any reference. The other leads evolve freely.
+\end{proposition}
+\begin{proof}
+The range of \(P\) contains only the vacuum and one photon with frequency in \((1,3)\), so \(H_tP\) is bounded, and \(PH_t\) extends to its adjoint. Then \((1-P)(H_t+\mathsf B)P=(1-P)H_tP-(1-P)H_tP=0\), and \(P(H_t+\mathsf B)P=i\kappa_{\rm p}(J-J^*)\). The operator \(\kappa_{\rm p}(J-J^*)\) generates on \(\eta+J\eta'\) a rotation that takes \(\eta\) to \(J\eta\) at the angle \(\frac\pi2\). The energies of the other leads commute with \(P\) and \(\mathsf B\).
+\end{proof}
+
+The energy of the lead vanishes on the vacuum, and \(\omega g_1=2g_1+h_1/\sqrt3\). The drive \(\mathsf B\) uses \(H_t\) only in these two columns, and they are the columns of Lean's matrix. So on the range of \(P\), and with the identity on \(\mathsf B\)-space, the pulse is the finite matrix evolution that Lean computes. All states of the construction lie there. Nothing is claimed for an initial vector with a component \(h_1\): the span of the vacuum, \(g_1\) and \(h_1\) is not invariant under the free evolution, because \(\omega h_1\) does not lie in it. The states are extended from vectors to density operators by linearity and continuity in the trace norm. The composition of the \(n\) pulses with free evolution gives Lean's word on the polarizations.
+
+\subsection{The decaying atom}\label{sup:em-atom}
+
+Let \(\Delta>0\) and \(\mathbb C^3=\operatorname{span}\{|{\rm g}\rangle,|{\rm e}_0\rangle,|{\rm e}_1\rangle\}\), with \(K=\Delta\sum_b|{\rm e}_b\rangle\langle{\rm e}_b|\) and \(S_b=|{\rm g}\rangle\langle{\rm e}_b|+|{\rm e}_b\rangle\langle{\rm g}|\). The field has the one-particle space \(L^2(0,\infty)\otimes\mathbb C^2\). The form factor of polarization \(b\) is \(v(\nu)=\sqrt\nu\,\widehat{\mathsf g}(\nu)\) with
+\[
+ \widehat{\mathsf g}(\nu)=\frac1{\sqrt{2\pi}}\int e^{-i\nu x}\mathsf g(x)\,dx,\qquad \mathsf g(x)=\frac{\eta(4\Delta x)}{\int\eta(4\Delta y)\,dy},\qquad \eta(s)=e^{-1/(1-s^2)}\ \text{for }|s|<1,
+\]
+and \(\eta=0\) elsewhere. So \(\mathsf g\) is smooth, has integral one and vanishes for \(|x|\ge1/4\Delta\). For the coupling \(r>0\) the physical Hamiltonian is
+\[
+ H_r^{\rm ph}=K+d\Gamma(\nu)+r\sum_bS_b\bigl(a^*(v_b)+a(v_b)\bigr).
+\]
+\(v\) and \(v/\sqrt\nu\) are square integrable, so by \eqref{sup:em-a} and the Kato--Rellich theorem \(H_r^{\rm ph}\) is self-adjoint on the domain of \(d\Gamma(\nu)\). Add an independent field over \(L^2(-\infty,0)\otimes\mathbb C^2\) with the energy \(d\Gamma(\nu)\) and no coupling. Its vacuum has energy zero and is invariant, so on it the evolution is the physical one. The one-particle space is now \(L^2(\mathbb R)\otimes\mathbb C^2\), and \(v=0\) for \(\nu\le0\). Let \(H_r=H_r^{\rm ph}\otimes1+1\otimes d\Gamma(\nu)\) be the extended operator, \(H_0\) the same without the interaction, and
+\begin{equation}\label{sup:em-V}
+ V_r(t,s)=e^{itH_0/r^2}e^{-i(t-s)H_r/r^2}e^{-isH_0/r^2}.
+\end{equation}
+In the interaction picture \(S_b(t)=e^{-i\Delta t/r^2}|{\rm g}\rangle\langle{\rm e}_b|+e^{i\Delta t/r^2}|{\rm e}_b\rangle\langle{\rm g}|\) and \(v_{b,t}(\nu)=e^{i\nu t/r^2}v_b(\nu)\), and
+\[
+ \mathsf W(t)=\sum_bS_b(t)\bigl(a^*(v_{b,t})+a(v_{b,t})\bigr),\qquad
+ \mathsf C(\tau)=\int_0^\infty|v(\nu)|^2e^{-i\tau\nu}d\nu .
+\]
+So \(\langle v_{b,t},v_{c,s}\rangle=\delta_{bc}\,\mathsf C((t-s)/r^2)\).
+
+\begin{proposition}\label{sup:em-field}
+Fix \(r>0\), and let \(i,j\in\{{\rm g},{\rm e}_0,{\rm e}_1\}\), \(s\ge0\), and \(A=1\) or \(A=e^{i\Delta s/r^2}S_c(s)\).
+\begin{enumerate}[label=(\roman*),nosep]
+\item \(\partial_zV_r(t,z)|j,\Omega\rangle=\frac irV_r(t,z)\sum_bS_b(z)|j,v_{b,z}\rangle\).
+\item For \(t>s\) let \(y(t)=V_r(t,s)AV_r(s,0)|i,\Omega\rangle\) and \(m(t)=\langle j,\Omega|y(t)\rangle\). Then \(\dot m(t)=-\frac ir\sum_b\langle S_b(t)(j,v_{b,t})|y(t)\rangle\).
+\item Let
+\[
+ y_v=\begin{cases}V_r(t,v)S_b(v)V_r(v,s)AV_r(s,0)|i,\Omega\rangle,&v\ge s,\\ V_r(t,s)AV_r(s,v)S_b(v)V_r(v,0)|i,\Omega\rangle,&v<s.\end{cases}
+\]
+Then
+\[
+ \langle S_b(t)(j,v_{b,t})|y(t)\rangle=-\frac ir\int_0^t\mathsf C\Bigl(\frac{t-v}{r^2}\Bigr)\langle j,\Omega|S_b(t)\,y_v\rangle\,dv .
+\]
+\item For \(z\in L^2(\mathbb R)\), and \(|{\rm g},z,b\rangle\) the state of one photon with polarization \(b\),
+\[
+ \langle{\rm g},z,b|V_r(T,0)|{\rm e}_b,\Omega\rangle=\int\overline{z(\nu)}\Bigl[-\frac ir\,v(\nu)\int_0^Te^{i\nu s/r^2}\langle{\rm g},\Omega|V_r(T,s)S_b(s)V_r(s,0)|{\rm e}_b,\Omega\rangle\,ds\Bigr]d\nu .
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+\emph{(i)} \(|j,\Omega\rangle\) lies in the domain of \(H_0\), which is the domain of \(H_r\) on the vacuum of the added field. Differentiate \eqref{sup:em-V}.
+
+\emph{The Dyson series.} On at most \(m\) particles \(\|\mathsf W(t)\psi\|\le4\|v\|\sqrt{m+1}\,\|\psi\|\). So the product of \(k\) factors \(\mathsf W\), at any times and with \(A\) inserted anywhere, applied to \(|i,\Omega\rangle\) has the norm at most \(2(4\|v\|)^k\sqrt{k!}\). The ordered integrals over \([0,t]\) with any number of factors before and after the time \(s\) have the total volume \(t^k/k!\). So the series
+\[
+ y_{\rm D}(t)=\sum_{k,l}\Bigl(-\frac ir\Bigr)^{k+l}\int_{s<t_1<\dots<t_k<t}\int_{0<s_1<\dots<s_l<s}\mathsf W(t_k)\cdots\mathsf W(t_1)\,A\,\mathsf W(s_l)\cdots\mathsf W(s_1)|i,\Omega\rangle
+\]
+converges in norm, and it still converges with \(\mathsf N^{1/2}\) applied to each term. Hence \(y_{\rm D}\) is differentiable, with \(\dot y_{\rm D}=-\frac ir\mathsf W(t)y_{\rm D}\).
+
+\emph{It is the evolution.} Let \(z\) be in the domain of \(H_0\) and let the added field be in its vacuum. Then \(V_r(t,s)z\) is differentiable, with the derivative \(-\frac ir\mathsf W(t)V_r(t,s)z\). The creation and annihilation operators are adjoint to each other on the vectors \(V_r(t,s)z\) and \(y_{\rm D}(t)\), which both lie in their domains. So \(\langle V_r(t,s)z,y_{\rm D}(t)\rangle\) is constant. Such \(z\) are dense, so \(y_{\rm D}(t)=V_r(t,s)y_{\rm D}(s)\). The same argument with \(A=1\) on \([0,s]\) gives \(y_{\rm D}(s)=AV_r(s,0)|i,\Omega\rangle\). Hence \(y=y_{\rm D}\).
+
+\emph{(ii)} follows from \(\dot y=-\frac ir\mathsf W(t)y\), since \(\mathsf W(t)|j,\Omega\rangle=\sum_bS_b(t)|j,v_{b,t}\rangle\).
+
+\emph{(iii)} The left side is \(\langle j,\Omega|S_b(t)a(v_{b,t})y(t)\rangle\). Commute \(a(v_{b,t})\) to the right through each term of the series, which is allowed by its convergence with \(\mathsf N^{1/2}\). It commutes with the atomic operators, annihilates \(\Omega\), and its commutator with \(\mathsf W(v)\) is \(\mathsf C((t-v)/r^2)S_b(v)\). Collect the terms in which the commutator occurs at the time \(v\). The remaining ordered integrals before and after \(v\) are again Dyson series, with \(S_b(v)\) in the place of the factor \(\mathsf W(v)\), and they sum to \(y_v\).
+
+\emph{(iv)} In the same way with \(a(z\otimes b)\), whose commutator with \(\mathsf W(s)\) is \(\langle z,v_{b,s}\rangle S_b(s)\). The two integrals may be interchanged because \(z,v\in L^2\) and the matrix elements are bounded.
+\end{proof}
+
+The operators \(V_r(t,s)\) are unitary, satisfy \(V_r(t,v)V_r(v,s)=V_r(t,s)\) and are jointly strongly continuous, by \eqref{sup:em-V}. From these facts, and from the integrability of \(\mathsf C\), which it proves, Lean derives the limit \(r\to0\) of the complete state.
+
+\subsection{The sharp body}\label{sup:em-sharp}
+
+In part (v) the state space is \(\mathsf K\otimes\mathcal F(L^2(0,\infty)\otimes\mathbb C^m)\) with a body whose energy has the eigenvalues \(M_q\), tensor any reference. In the sector with \(k\) particles a vector is a square-integrable function of the \(k\) frequencies, with values in the space of polarizations, body states and references. The free energy acts there as multiplication by \(M_q+\sum\nu_i\). So its spectral projection for a Borel set multiplies by an indicator function, and a state is determined by its components. This is the representation that Lean uses. That the evolution commutes with these projections is the assumption of strong conservation in the proposition.
+
+Lean proves that the field stays in its vacuum if the initial body state belongs to one eigenvalue \(M_{q_0}\). The proposition allows any body state, and this follows. A sharp spectrum means that \(\mathsf K\) is the closed span of the eigenspaces of the body energy. So an initial vector \(\psi\) with the field in its vacuum is a norm-convergent sum \(\sum_q\psi_q\) over the different eigenvalues, where \(\psi_q\) has the field in its vacuum and body energy \(M_q\). The evolution \(\mathsf U\) is linear and bounded, so \(\mathsf U\psi=\sum_q\mathsf U\psi_q\). Each term has the field in its vacuum, and the vectors with this property form a closed subspace. A density operator with the field in its vacuum is a norm-convergent sum of such vector states.
+
+\begin{proposition}[Assembly of Proposition~\ref{P-prop:emission}]\label{sup:em-assembly}
+The operator constructions and estimates of Sections~\ref{sup:em-mm}--\ref{sup:em-sharp} discharge every continuum hypothesis of Proposition~\ref{P-prop:emission} (indexed in Table~\ref{tab:em-lean}): Lemma~\ref{sup:em-frame} builds the Marolf--Maxfield boundary-attachment isometries; Propositions~\ref{sup:em-friedrichs}--\ref{sup:em-flight} and Lemma~\ref{sup:em-form} supply the autonomous \(n\)-lead chain; Proposition~\ref{sup:em-pulse} supplies the driven finite-pulse sequence; Proposition~\ref{sup:em-field} supplies the weak-coupling decaying atom; and Section~\ref{sup:em-sharp} extends the sharp-body vacuum persistence from single eigenspaces to arbitrary body states.
+\end{proposition}
+
+\subsection{Correspondence with Lean}\label{sup:em-lean}
+
+The files are in \lean{Replica/Gravitational/}. In Lean the number of leads is \lean{N} \(=\) \lean{n+1}.
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.54\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:emission}.}\label{tab:em-lean}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{Band}: \lean{left}, \lean{right}, \lean{form}, \lean{deriv}, \lean{cross} (\lean{LaunchHierarchy.lean}) & \(\mathsf j_-\), \(\mathsf j_+\), \(\mathsf f\), \(\mathsf d\), \(\mathsf x\) of Section~\ref{sup:em-lead}; the functions are put equal to zero unless \(\lambda>0\) and \(\lambda^2\mathsf j_\pm<\frac12\). Lean's couplings satisfy these conditions: \lean{power} gives \(\lambda>0\) and \lean{legal} the two inequalities. \\
+\lean{ha}, \lean{hf} of \lean{positive} (\lean{LaunchTerminal.lean}) & \lean{a} \(=\sqrt{\mathsf f}\), and Lemma~\ref{sup:em-form} with \lean{x} \(=\|H_i^{1/2}\psi\|\), \lean{y} \(=\|P_i\psi\|\), \lean{v} \(=\langle\mathsf V_i\rangle\). \\
+\lean{Run}: \lean{ideal}, \lean{contact}, \lean{packet} (\lean{LaunchTelescope.lean}) & \lean{ideal i t} is \(\widehat\Xi_i(t)\) for \(i\le n\) and \(t\ge T_i\), the terminal vector \(\widehat\Xi_n(t)\) included; for the other arguments, which are not used, it is zero. \lean{contact i s} is \(\mathsf k_i(s)\) for \(i<n\) and zero for \(i\ge n\). \lean{packet} is Proposition~\ref{sup:em-friedrichs}. \\
+\lean{isolated}: \lean{Flight} (\lean{LaunchEdges.lean}) & Proposition~\ref{sup:em-flight}. \lean{lower} and \lean{upper} are \(p_-\), \(p_+\). \\
+\lean{Sectors}: \lean{U}, \lean{unit}, \lean{support} (\lean{LaunchWeights.lean}) & \(e^{-it\mathsf h}\), the unit vector \(\Xi_0(0)\), and that \(\Xi_i(t)\) has progress \(i\). \\
+\lean{Spectrum}: \lean{h}, \lean{evolve} (\lean{LaunchPropagation.lean}) & The blocks of \eqref{sup:em-chain-h} and the power series of \(e^{-it\mathsf h}\). \\
+\lean{Frame}: \lean{make}, \lean{undo}, \lean{sew} (\lean{ControlledMMSewing.lean}) & \(A_i\), \(A_i^*\), tensor the identity on the emitted photons, and Lemma~\ref{sup:em-frame}. \\
+\lean{ControlledMMWavepacket.lean}, \lean{ControlledMMComplete.lean} & Proposition~\ref{sup:em-pulse} identifies the reached transfer there, that is the evolution on the range of \(P\), with the pulses. \\
+\lean{Flow} (\lean{FullLeadAtomicLegs.lean}) & \lean{leg} \(\psi\mapsto|j\rangle\otimes\psi\); \lean{$\Omega$}; \lean{V r t s} \(=V_r(t,s)\) for \(r>0\), extended by \eqref{sup:em-V} to all real times, and the identity for \(r\le0\); \lean{create b y} is one photon with the wave function \(e^{i\nu y}v_b\); \lean{gram} is the formula after \(\mathsf C\), and \(\mathsf C\) is \lean{correlation} because \(\mathsf g\) is Lean's \lean{g} and its Fourier transform \(\widehat{\mathsf g}\) is Lean's \lean{tone}. \\
+\lean{Field}: \lean{lower}, \lean{upper}, \lean{pull} (\lean{FullLeadExactField.lean}) & Proposition~\ref{sup:em-field}(i), (ii), (iii). \\
+\lean{Sector} (\lean{FullLeadOnePhoton.lean}) & The states of one photon, and Proposition~\ref{sup:em-field}(iv). \\
+\lean{Bare} (\lean{FullLeadBarePicture.lean}) & \lean{attach} adds the vacuum of the added field; \lean{group r t} is \(e^{-itH_r^{\rm ph}}\) on the physical space, for \(r>0\) (the identity otherwise), and \lean{free t} is \(e^{-itH_0}\) on the extended space; \lean{frame} is \eqref{sup:em-V}. \\
+\lean{sharp\_body\_remains\_vacuum} (\lean{SharpEnergyContinuum.lean}): \lean{projection}, \lean{hsector} & Section~\ref{sup:em-sharp}. \\
+the same: \lean{conserves}, \lean{vacuum} & \emph{Condition}: strong conservation and vacuum input are stated in the proposition. \\
+the same: \lean{shell} & Not a condition of the proposition. The theorem is applied to each component \(\psi_q\), and Section~\ref{sup:em-sharp} passes to their sum. \\
+\bottomrule
+\end{longtable}
+\end{center}

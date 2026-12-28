@@ -1,0 +1,181 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+    "bridges/replica/gravitational_return/TWO_LOOP_AND_ANALYTIC_POTENTIAL_RETURN_v01.json": "3aa634473357d176050e2e6c8d29d38cf444eca0b93816417920bb8fda09feec"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T07:58:54.712542+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_CANONICAL_CUT_AND_ALL_WIDTH_REVIEW_v01.md": "29ade5be485686efc4495d54408f3b9d3c82477ccfd07f0c1b7a9b3ddf1380c6",
+    "review/P6_REPLICA_CUT_WITNESS_AND_PHYSICAL_REPRESENTATIVE_REVIEW_v01.md": "9f7d9edc4fc5bc6812ab705fc2f32de035cd0bac4da0f43ee6c626e4cc58b662",
+    "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5418_FILTERED_CUT.json": "5eb47d8cf4d1c7a04665a320456c681e83f7c7e14d7db9177614e673e38ee26f",
+    "review/work/P6_REPLICA/CanonicalJTEightPortCutTagWitness.md": "9abb097e0507c02867a188d585deb33e5a46c31deeea400b0b9987f527908f23",
+    "review/work/P6_REPLICA/CanonicalJTFilteredCutReturn.md": "cf22716f90ac1ffc7e1802c2efff4ca3bea415dcbefc45d3ec5411fef90d5a53",
+    "review/work/P6_REPLICA/CanonicalJTShortcutProjection.md": "936e26761115ef0716349faaf28c41ecb7c945a0fc3768be7fe778e0fca01a8a",
+    "review/work/P6_REPLICA/EightPortCutTagWitnessControls.json": "028be7c28ae790ebfa98e77f3b646c38f69a89f777715c34c4156dcc47a277f0",
+    "review/work/P6_REPLICA/FilteredCutFactorizationControls.json": "b8a94d8a60e90b3063f3ec79fb161ded721525697fe245bd181ee007f55f707b",
+    "review/work/P6_REPLICA/check_cut_tag_witness.py": "0af6e1de0a6d124d541d7a2378209f3b69729acea164b6b215d24befd328ce7a",
+    "review/work/P6_REPLICA/check_filtered_cut_factorization.py": "5864bb6cb834309b833e905a573a75b8bb158087d07d8c5fdd1a10c56c8cb80f"
+  },
+  "construction_clarifications_before_acceptance": 1,
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "exploratory_probe": {
+    "command": "python3 /tmp/bh_cut_tag_probe.py",
+    "invocations": 1,
+    "result": "Deterministic search found the fixed exact eight-port witness by trial240; acceptance uses the independently saved fixed-fixture checker, not a search completeness claim.",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "025911"
+  },
+  "external_observation": {
+    "fresh_read_only_observations": 1,
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_current_header": "P5418",
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5418_FILTERED_CUT.json",
+    "sha256": "5eb47d8cf4d1c7a04665a320456c681e83f7c7e14d7db9177614e673e38ee26f",
+    "sibling_mutations": 0
+  },
+  "final_binding_check": {
+    "accepted_parent_reviews_repeated": 0,
+    "accepted_parent_scientific_replays": 0,
+    "actual_E4": "Zero at every formal order, actual shortcut subtraction",
+    "all_fixed_widths": "C_mm^[m]=P_m coefficientwise for every fixed m and q",
+    "checked_utc": "2026-11-06T07:59:36.598392+00:00",
+    "checker_terminal_exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "full_goal_complete": false,
+    "immutable_pins_checked": 13,
+    "new_distinct_bounded_acceptances": 2,
+    "new_exploratory_probe_invocations": 1,
+    "new_focused_checker_invocations": 3,
+    "new_lean_theorem_credit": 0,
+    "new_original_row_credit": 0,
+    "original_continuum_atom": "unproved",
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "physical_representative": "Finite native source Gram polynomial; ordinary graph convergence and physical cutoff selection unproved",
+    "probe_terminal_exit_code": 0,
+    "status": "PASS",
+    "unused_alternative_route": "Unaccepted construction, not consumed"
+  },
+  "focused_checks": [
+    {
+      "command": "python3 review/work/P6_REPLICA/check_cut_tag_witness.py --output review/work/P6_REPLICA/EightPortCutTagWitnessControls.json",
+      "counts": {
+        "edge_disjoint_path_certificates": 6,
+        "fixed_exact_tangles": 2,
+        "internal_colourings_checked": 512,
+        "rational_crossings_per_tangle": 8
+      },
+      "invocations": 1,
+      "scope": "Exact rational geometry, binary cuts and explicit edge-disjoint paths; not native kernel equality.",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk_id": "faf597"
+    },
+    {
+      "command": "python3 review/work/P6_REPLICA/check_filtered_cut_factorization.py --output review/work/P6_REPLICA/FilteredCutFactorizationControls.json",
+      "counts": {
+        "bank_splits": 18,
+        "canonical_gluing_graphs": 16,
+        "marked_subsets": 12763,
+        "nonempty_bank_component_cases": 2401,
+        "omitted_filter_false_extensions": 1,
+        "partition_cases": 2592
+      },
+      "invocations": 2,
+      "reason_for_recheck": "Clarified the new proof before acceptance: retain quadratic counterterm maps and the explicit Gamma/test-packet gauge. No failure or accepted-suite replay.",
+      "scope": "Finite exact bank IE, canonical cuts, external wires, overlap multiplicity and omitted-filter false extension; general Gamma/GNS return supplied by the reviewed proof.",
+      "status": "PASS",
+      "terminal_exit_codes": [
+        0,
+        0
+      ],
+      "tool_chunk_ids": [
+        "74c6ce",
+        "4b3efe"
+      ]
+    }
+  ],
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "previous_goal_turn": "Accepted actual E4 through epsilon5, local all-order bare normal form and fixed-q analytic potential, while global shortcut lifting remained unpaid.",
+    "previous_goal_turn_classification": "progress",
+    "remaining_target": "Positive physical annular completion, cutoff/genus/UV return and original physical recognition remain unresolved; the full continuum atom is not discharged.",
+    "this_goal_turn": "The actual global formal shortcut residual is closed, including all fixed widths; this replaces order increments with a general source-to-cut theorem. The exact equal-data/different-cut witness is strategy-changing evidence explaining why the finer canonical-cut argument is necessary.",
+    "this_goal_turn_classification": "target_gain"
+  },
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_CANONICAL_CUT_AND_ALL_WIDTH_REVIEW_v01.md": "Capture independently reviews candidate eight-port proof and root general proof sections1-4; own unused graphical route and root section5/witness excluded.",
+    "review/P6_REPLICA_CUT_WITNESS_AND_PHYSICAL_REPRESENTATIVE_REVIEW_v01.md": "Candidate independently reviews root section5 and root exact cut-tag witness; own eight-port proof and root general core excluded."
+  },
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Construct the actual positive annular/matrix completion and prove its physical cutoff/S0/genus selection and normalized saddle/UV return. The all-order fixed-width shortcut residual is now paid and should not be recomputed. The remaining annular cyclic identification, cutoff-to-reducing-fusion map, width sum and continuum remainder require their own proofs; any regular-annular choice must address the carried negative fixed-temperature thermal-cylinder obstruction. Native equilibrium of the compact positive Gibbs law and the original physical source/clock/radiation/island-row/independence duties remain explicit.",
+  "not_proved": [
+    "Ordinary convergence of the infinite amputated ribbon-graph series at physical epsilon.",
+    "Actual annular cyclic sewing and selection of the reducing-fusion relative trace by a physical matrix cutoff.",
+    "Width summation, S0/genus identification, uniform UV/continuum saddle remainder or full normalized mixed gravitational observables.",
+    "Native source selection as the equilibrium of the compact positive finite-matrix Gibbs integral.",
+    "Original physical source/evaporation/clock/radiation recognition, matched finite/island rows and source independence/exposure, and external C2/C4 delivery."
+  ],
+  "novelty": "Campaign-specific construction from carried source facts and elementary graph/Gram laws. No literature-wide novelty assertion; no new primary import.",
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": {
+    "actual_E4_all_orders": "E4=A4-F4+Dprop-P4=0 at EVERY formal epsilon order, with the actual minimum-cut shortcut sum and unchanged Dprop including T1T3.",
+    "actual_fixed_width_transfer": "For every fixed q in (0,1) and every fixed positive width m, C_mm^[m]=P_m coefficientwise in epsilon. Canonical least cuts, reduced bank maps, general even-interval inclusion-exclusion and actual orthogonal B-grade Schur elimination prove the return.",
+    "false_extension_witness": "Two exact rational eight-port tangles have identical endpoints and full pairwise crossing counts, but actual cut4 versus cut2. This invalidates a crossing-count-only shortcut readout; native R-kernel equality and nonzero E4 are not asserted.",
+    "overlap_and_symmetry": "A unique least minimum-cut vertex set counts each ribbon map once, including disconnected half-maps and external-edge cuts. Rooted fixed-port weights and Gamma sewing are retained.",
+    "physical_fixed_width_representative": "The full-cut transfer has finite native Gram-polynomial representative at epsilon=q4. Its operator tail is <=m!|epsilon|^(L+1), exactly zero at L>=binom(m,2). This is a specified formal-series resummation, not proof of ordinary graph convergence or physical matrix-cutoff selection.",
+    "typed_source_bridge": "Transport by V_m=product sqrt(gamma) to plain dmu; identities initially on V_m algebraic continuous packets; cap forms not asserted bounded on product L2; inverses act only on actual H_k source vectors."
+  },
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "babbe4"
+  },
+  "review_requested_mathematical_repairs": 0,
+  "schema": "bh-canonical-cut-all-width-return-v1",
+  "scope": "Actual all-order formal shortcut/source return at every fixed width, in the same regulated single-trace reconstruction; a finite native polynomial representative and exact false-extension witness. No ordinary infinite graph convergence, physical positive annular completion, genus/UV limit or native Gibbs equilibrium.",
+  "status": "component_accepted",
+  "unused_alternative_route": {
+    "completion_credit": 0,
+    "contribution": "Bounded height-pivot graphical cancellation lemma and precise missing cyclic/Gram-separation bridge. Direct canonical-cut proof bypasses this remaining alternative-route step.",
+    "path": "review/work/P6_REPLICA/CanonicalJTCutFilteredReconstruction.md",
+    "sha256": "d917ef9332379afa51b9e9c5697afcc7a4463c490367a1910e499e506986bb4b",
+    "status": "construction_only_not_independently_accepted_or_used"
+  }
+}

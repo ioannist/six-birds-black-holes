@@ -1,0 +1,63 @@
+% Proof Supplement Figure 4: Riemann-Hilbert error contour Gamma in the complex E-plane.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.markings,patterns}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[
+  midarr/.style={postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth[length=5.5pt]}}}},
+  lbl/.style={font=\scriptsize,align=center}
+]
+% Real axis (light background guide)
+\draw[-{Stealth[length=5pt]},black!40] (-2.6,0) -- (10.6,0) node[right,black] {\(\operatorname{Re} E\)};
+\draw[-{Stealth[length=5pt]},black!40] (0,-2.4) -- (0,2.5) node[above,black] {\(\operatorname{Im} E\)};
+
+% Bounding dbar-support strip [1, 2] x supp(chi) (supp(tilde w) subset [1,2] x supp(chi))
+\fill[black!12] (2.2,-0.52) rectangle (4.3,0.52);
+\draw[densely dotted,black!75] (2.2,-0.52) rectangle (4.3,0.52);
+\node[font=\scriptsize,below] at (3.25,-0.54) {\(\operatorname{supp}\widetilde w\subset[1,2]\times\operatorname{supp}\chi\)};
+\node[font=\tiny,above] at (3.25,0.52) {\(\bar\partial\mathsf S=\mathsf S\mathsf W\)};
+
+% Branch cut [0, L] (bold solid on real axis, with break)
+\draw[very thick,black] (0,0) -- (5.2,0);
+\draw[very thick,black] (5.8,0) -- (8.0,0);
+\draw[semithick] (5.12,-0.15) -- (5.32,0.15) (5.70,-0.15) -- (5.90,0.15);
+\node[font=\scriptsize,above] at (5.5,0.12) {\(L=2/\ell^2\to\infty\)};
+
+% Edge points 0 and L
+\fill (0,0) circle (1.8pt) node[below left,font=\scriptsize] {\(0\)};
+\fill (8.0,0) circle (1.8pt) node[below right,font=\scriptsize] {\(L\)};
+
+% Wall segments [-1/32, -r] and [L+r, L+1/32]
+\draw[very thick,midarr,black] (-2.0,0) -- (-0.95,0);
+\draw[very thick,midarr,black] (8.95,0) -- (10.0,0);
+\fill (-2.0,0) circle (1.6pt) node[below=2pt,font=\scriptsize] {\(-\tfrac1{32}\)};
+\fill (10.0,0) circle (1.6pt) node[below=2pt,font=\scriptsize] {\(L+\tfrac1{32}\)};
+\node[lbl,above] at (-1.48,0.14) {wall\\\(e^{-M\Phi}\)};
+\node[lbl,above] at (9.48,0.14) {wall\\\(e^{-M\Phi}\)};
+
+% Edge Airy circles |E|=r and |E-L|=r (r = 1/128)
+\draw[very thick,black] (0,0) circle (0.95);
+\draw[-{Stealth[length=5.5pt]},very thick] (0,0.95) -- (-0.08,0.95);
+\node[lbl,above left] at (-0.65,0.78) {\(|E|=r\)\\(\(r=\tfrac1{128}\))};
+
+\draw[very thick,black] (8.0,0) circle (0.95);
+\draw[-{Stealth[length=5.5pt]},very thick] (8.0,0.95) -- (7.92,0.95);
+\node[lbl,above right] at (8.55,0.78) {\(|E-L|=r\)};
+
+% Upper (Im E > 0 => u = tau*ell - i*phi) and lower (Im E < 0 => u = tau*ell + i*phi) lens arcs!
+\draw[very thick,midarr,black] (0.58,0.75) .. controls (2.2,1.65) and (5.8,1.65) .. (7.42,0.75);
+\draw[very thick,midarr,black] (0.58,-0.75) .. controls (2.2,-1.65) and (5.8,-1.65) .. (7.42,-0.75);
+\node[lbl,above] at (4.0,1.45) {upper lens arc \(u=\tau\ell-i\varphi\)\quad(\(|e^{M\Phi}|\le e^{-\kappa\tau d/4}\))};
+\node[lbl,below] at (4.0,-1.45) {lower lens arc \(u=\tau\ell+i\varphi\)};
+
+% Gauge notes at bottom
+\node[draw=black!65,rounded corners=2pt,fill=white,text=black,font=\scriptsize,align=center] at (4.0,-2.35) {
+  Left-half gauge \(\mathsf G_\ell\) around \(E=0\) \quad\textbar\quad Right-half gauge \(\mathsf G_\ell^{-1}\) around \(E=L\) \quad\textbar\quad lens height over \([\tfrac12,3]\ge\tau/2\)
+};
+\end{tikzpicture}
+\end{document}

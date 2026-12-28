@@ -1,0 +1,145 @@
+{
+  "checked_partial_upstream_results": [
+    {
+      "local_import_or_build_claimed": false,
+      "original_C2_complete": false,
+      "receipt": "/home/repos/six-birds-qg-gr/review_2026/execution/p3994_c2_lorentzian_completion/ROOT_C2_LORENTZIAN_VOLUME_PROOF_RECEIPT.json",
+      "receipt_sha256": "3057b0496bdeca2e52cf2b0377c5b24d3efa760707012f14245734ee90624811",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/LorentzianTargets.lean",
+      "source_sha256": "b25fe0a2bb9c79eed9a462614788fabc819842121281f909de3f4abfedeafc3a",
+      "upstream_scope": "Actual real four-dimensional EF Lorentzian frame/signature, smooth unit timelike orientation on r>0,sin(theta)>0, full coefficient smoothness in the entrywise sup/product topology for C-infinity mass. Actual determinant-volume return uses the genuine Borel parent. Two explicit local static/moving branches have distinct derivatives and null-versus-timelike zero-lapse tangents. Constructed C-infinity fixed-box targets have identical full volume measure but different metrics and future cones. No native/global BH/Kerr/event-horizon/Hawking/Einstein/joint or original C2 completion.",
+      "upstream_status": "PASS"
+    },
+    {
+      "local_import_or_build_claimed": false,
+      "original_C2_complete": false,
+      "receipt": "/home/repos/six-birds-qg-gr/review_2026/execution/p4053_c2_native_order_limit_completion/ROOT_C2_ACTUAL_NATIVE_ORDER_LIMIT_PROOF_RECEIPT.json",
+      "receipt_sha256": "c5db65a41ada8e8eabcc5a83c5227a8e756f158b99afc059daa27d3860abbe9a",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/NativeOrderLimit.lean",
+      "source_sha256": "a3f7a42df47f423bd50567e664c636765e674919825d09f49168e4459ae4d6e1",
+      "upstream_scope": "Actual deterministic fine-event comparison for every declared coordinate-differentiable strictly timelike path in an original cell, with continuous m, positive inset rho, velocity bound B and actual time/quadratic margin mu>0. Uniform cone stability is earned from the compact actual margin set. Constructed accepted Arcs, actual strict native order, endpoint/path position error2/N, velocity error4/N and retained strict cone margin hold uniformly over all original chart parameters, cells and paths at fixed m/rho/B/mu. Independently earned reversed-time and synchronized equal-time angular controls and a necessary outer-limit time inequality; explicit nonempty original-chart static example. Positive cell inset is an explicit path hypothesis and can exclude paths in thin cells. No continuous velocity, assumed endpoint/order stability, full reverse or null-boundary causal graph convergence, metric/global recognition, physical common-H order-query matching, fields/cuts/updates or original C2 joint/consumption closure.",
+      "upstream_status": "PASS"
+    }
+  ],
+  "expected_canonical_modules": [
+    {
+      "module": "Continuum/CausalFamily",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/CausalFamily.lean",
+      "present": false
+    },
+    {
+      "module": "Continuum/CausalConvergence",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/CausalConvergence.lean",
+      "present": false
+    },
+    {
+      "module": "Continuum/CausalConsumption",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/CausalConsumption.lean",
+      "present": false
+    },
+    {
+      "module": "Continuum/C2Obstruction",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/C2Obstruction.lean",
+      "present": false
+    }
+  ],
+  "external_node": "E.C2",
+  "full_goal_complete": false,
+  "independent_review_requested": false,
+  "local_source_or_model_runtime_performed": false,
+  "marginal_foreclosure_claim": false,
+  "milestone": "P7.C2_ADAPTER",
+  "milestone_complete": false,
+  "negative_joint_claim": false,
+  "new_lean_roots": 0,
+  "next_active_milestone": "P8.BMS",
+  "next_local_step_when_delivered": "Read exact delivered marginal consumer theorem and proof, pin/copy its complete transitive closure locally, check standalone, then construct family/cover/capacity/topology/regime applicability.",
+  "observation_scope": "Bounded authoritative upstream C2 backlog, named expected canonical modules and two inspected checked local source/receipt scopes. Not a corpus-wide absence theorem and not rejection of every possible import.",
+  "observed_utc": "2026-11-01T20:38:31.283180+00:00",
+  "owner": "six-birds-qg-gr",
+  "previous_goal_turn": {
+    "classification": "progress",
+    "gain": "P7.CURVATURE accepted72->73/85 after full new proof/model checks and one independent review."
+  },
+  "reason_partial_results_not_imported_as_completion": "Actual local EF Lorentz frames and strict-timelike finite-event comparisons are useful checked partial results. They do not yet identify the BH three-patch cover/capacity profiles or full stationary/evaporating consuming family; original C2 consumption is still planned. Importing them now would not close this criterion and would add only a comparison asset.",
+  "recheck_trigger": "Relevant C2 source/backlog delivery or notification; preserve this scoped observation rather than repeat broad searches unchanged.",
+  "remaining_external_inputs": [
+    "Exact source family/readouts and topology mapped to actual U_ext/U_infall/U_rad cover and original capacity profiles.",
+    "Stationary Schwarzschild/Kruskal/Kerr clauses matched separately from genuine evaporation; a local moving mass is not an evaporation or global event-horizon certificate.",
+    "Positive marginal implication only for geometric/causal/capacity clauses actually proved. Joint negative needs either an actual consumed-marginal obstruction or a proved lift of EVERY admissible geometric candidate.",
+    "Hash-pinned delivered source/transitive import closure copied without sibling mutation; standalone local kernel/axiom checks and actual BH applicability."
+  ],
+  "review_reuse_reason": "No new theorem or milestone completion claimed. Accepted local calibration/curvature evidence carries unchanged; no additional review is needed for a source-availability observation.",
+  "schema": "bh-c2-availability-v1",
+  "selected_upstream_rows": [
+    {
+      "depends_on": [
+        "V2.D3.CARRIER"
+      ],
+      "id": "V2.C2.FAMILY",
+      "lean_modules": [
+        "Continuum/CausalFamily"
+      ],
+      "statement": "Construct dimension/time-oriented order+measure embeddings, topology and target data including BH stationary causal patches and distinct evaporating subtargets.",
+      "status": "in_progress"
+    },
+    {
+      "depends_on": [
+        "V2.C2.FAMILY",
+        "V2.C1.INTERFACE"
+      ],
+      "id": "V2.C2.JOINT",
+      "lean_modules": [
+        "Continuum/CausalConvergence"
+      ],
+      "statement": "Prove tightness/compactness and joint q_G/q_Q convergence with protocols in same witness space; verify actual imported causal-set assumptions.",
+      "status": "planned"
+    },
+    {
+      "depends_on": [
+        "V2.C2.FAMILY"
+      ],
+      "id": "V2.C2.CONSUMPTION",
+      "lean_modules": [
+        "Continuum/CausalConsumption"
+      ],
+      "statement": "Prove matched readout/topology/parameter consumer rules; negative joint obstruction discharges marginal only by marginal obstruction or every-candidate lift.",
+      "status": "planned"
+    },
+    {
+      "depends_on": [
+        "V2.C2.FAMILY"
+      ],
+      "id": "V2.C2.NEGATIVE",
+      "lean_modules": [
+        "Continuum/C2Obstruction"
+      ],
+      "statement": "Construct the scoped negative-certificate interface over a frozen admissible embedding family, with coverage and original-payload obstruction soundness; deliver actual foreclosure only with an accepted certificate, or refute that obstruction with a matching lawful positive witness.",
+      "status": "planned"
+    }
+  ],
+  "sibling_mutated": false,
+  "source_bindings": [
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/plans/theorem_backlog.json",
+      "sha256": "5a0ed95f4bd51612628dec4efea3f0cb5ac6445f62a8f8e79861c2c0e1cafc85"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/plans/EXPERIMENT_PLAN.md",
+      "sha256": "3c7af27c009cd1c7e5acfe3a14e41e2d82bb3550ad7f151e880cb4fea5fabc33"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/STATE.md",
+      "sha256": "c9d8ab18b1cd1a6b1725c5ea4ccf9e221d974f4f474d12b72ce0115dd011538c"
+    },
+    {
+      "path": "/home/repos/six-birds-black-holes/PROPOSAL_BLACK_HOLES_SIX_BIRDS.md",
+      "sha256": "69a216f321da509716b82388f77927fc0c89b9af3e745682e9c1b5199043fff8"
+    },
+    {
+      "path": "/home/repos/six-birds-black-holes/proposal_black_holes_six_birds/DICTIONARY_AND_DEMARCATIONS.md",
+      "sha256": "d85ab779aaf35f9694e91c494dc5da8bb15c14e8d0e9a63b5ed3ee8505d61d0a"
+    }
+  ],
+  "status": "matching_BH_causal_capacity_marginal_certificate_not_delivered_at_observed_snapshot"
+}

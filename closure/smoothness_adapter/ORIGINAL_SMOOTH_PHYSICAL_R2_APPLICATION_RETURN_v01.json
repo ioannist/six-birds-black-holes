@@ -1,0 +1,110 @@
+{
+  "schema": "original-smooth-physical-r2-local-consumer-return-v1",
+  "id": "ORIGINAL_SMOOTH_PHYSICAL_R2_SOURCE_READER_AND_WASTE_APPLICATION",
+  "accepted_utc": "2026-11-14T08:45:27.704614+00:00",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_ORIGINAL_SMOOTH_PHYSICAL_REGULATED_PER_STATE_RADIAL_FINITE_CONSUMER_GRADE",
+  "parent_obligations": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH"
+  ],
+  "parent_full_obligations_complete": false,
+  "statement": "One admitted finite original smooth physically prepared family executes the original C_stop two-tick R2=(Bdata,flagB) all-Z context, with both actual record bits delivered to the real early infalling material reader and a named compact outgoing old-reset mode E_w on the attained common-time partial cut. For the original conditioned Bell(D,Ref)/fixed formation word input, every specified normal/type-I physical extension containing R2 and E_w and excluding the mathematical Gibbs purifier has average native-minus-extension inserted purity gap >29 p_star/64>0, hence unequal spectra on some supported actual record.",
+  "quantifiers": "Finite proper bare Gibbs block, original quantum profiles/read/reset refinements, smooth unit-affine forming profile, physical preparation and classical gains fixed before unknown input and final eta. Actual source/geometry/clock return is uniform over the original admitted unknown class; spectral result keeps only Bell(D,Ref), fixed formation word x. For actual fixed total species gamma>0, sufficiently small eta works. Existential finite family, not every frozen coarse inventory.",
+  "candidate": {
+    "path": "review/work/P9_SMOOTHNESS/original_r2_smooth_coupled_20261114/CANDIDATE_v02.json",
+    "sha256": "7acb20dbb11c4fcd0c3cb30b5b3b3a93fb189ef3e94979d716d1036eb71dedee"
+  },
+  "candidate_status_note": "v01 NEEDS_REPAIR and both candidates historical pre-final labels are superseded by the final ACCEPT v02 in the same independently pinned report. Proof headings retain their historical preacceptance status; this receipt governs current acceptance.",
+  "new_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_r2_smooth_coupled_20261114/gravity/ActualSmoothCoupledOriginalR2FootprintReturn_v01.md",
+      "sha256": "c400660dae2ee5512a4c30b1e35cf8a18964d060030d2e1f52198351089922fe"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_r2_smooth_coupled_20261114/gravity/SELF_REVIEW_v01.md",
+      "sha256": "6b953736366ada92e1ef2875bf9d7587bae8c10c64e1471a3a3acb3659e834d3"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_r2_smooth_coupled_20261114/gravity/ExactWedgeScalarCheck_v01.json",
+      "sha256": "53297fdcab57a3a2514f8e519c6539490991f3bca9e2c7ee76d45aee7808d921"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_r2_smooth_coupled_20261114/PhysicalHandoverGibbsWitnessAndOriginalR2Return_v01.md",
+      "sha256": "5c97169be84a32d85ec22630c09c8fd541549638ce51c011d5fc203ca0b7367e"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_r2_smooth_coupled_20261114/ROOT_APPLICATION_SELF_REVIEW_v01.md",
+      "sha256": "e4b60253b6c4024d8aea7fc2e70cc034d33f6e2b0b660fda8cecfb5d89553c82"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_r2_smooth_coupled_20261114/RootBudgetChecks_v01.json",
+      "sha256": "c7ce75d05f7ce433bab5a60349619892e7078ea7c365fc1b918e4fdf845ec265"
+    }
+  ],
+  "independent_acceptance": {
+    "path": "review/P9_ORIGINAL_SMOOTH_PHYSICAL_R2_APPLICATION_REVIEW_20261114_v01.md",
+    "sha256": "e61b45de56b8ea252602b9f6014515f0f148848ff26d002da75919ff9d9e2eb2"
+  },
+  "reviewer": "/root/physical_preparation_acceptance_20261114",
+  "review_model": "gpt-6.1-sol",
+  "review_reasoning_effort": "high",
+  "accepted_dependencies_reused": [
+    {
+      "path": "closure/smoothness_adapter/PHYSICAL_FINITE_PREPARATION_AND_EVENT_APPLICATION_RETURN_v01.json",
+      "sha256": "455d66360baa3d220caf9b03590a0ac430f816b9f0a63b37e177a3f4b5123f48"
+    },
+    {
+      "path": "closure/smoothness_adapter/SMOOTH_INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "c7c2e6e6850cfad35b85cc019326c01ee57559f886678a99daae137f30110a99"
+    },
+    {
+      "path": "closure/smoothness_adapter/COUPLED_ACTIVE_CAUCHY_PREFIX_RETURN_v01.json",
+      "sha256": "4c2e6d94cd18f429043fe8fee2d39817eeb62ec0b3465522ba034ddf56c876d6"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_GIBBS_RESET_WASTE_SPECTRUM_RETURN_v01.json",
+      "sha256": "076cfe1c65f27fef3ac76d3da90249710eb75f36d12cc6e85d98577e070b2049"
+    },
+    {
+      "path": "closure/smoothness_adapter/DORMANT_VARIANT_EARLY_R2_WASTE_SPECTRUM_RETURN_v01.json",
+      "sha256": "805d8fd6907781e5a873af7d03825736fa7039ff9c8bb6aa40b9499414619ec8"
+    }
+  ],
+  "actual_return": {
+    "geometry": "Earliest sharp mass-one radius barrier gives r0>1.5M on the finite near-horizon comparison envelope p<=S-3.9M,T<=S+2.046M; smooth positive unit forming flux is no worse. Fixed-delta known-ball full-principal own-state constrained stability earns actual r>1.4M, metric/material/clock margins and original reader guards without assuming r_v>0.",
+    "source_domain": "Actual Kdag=Ddag intersect {q0<=tau_f}, q0 the accepted global atlas time, includes every original T<=T* target and EVERY same-tau density/current/scalar/contact sample. Ddag is only the computed envelope. Terminal buffer, full sampling p gap and free characteristic collar exclude unknown postfront central data.",
+    "smooth_profile": "Actual number/material graph action modulus C(sqrt(delta)+delta) is uniform before delta fixed, retaining anchored scalar IR cancellation and the literal density variance. High H4 constants enter the separate fixed-delta coupled estimate only afterward.",
+    "physical_state": "Actual proper onsite Gibbs witness is pulled back through the actual finite bare handover and ideal isolation. The original onsite modular sum commutes with local number cutoffs; a two-sided INITIAL form bound supplies uniform C_init/p_star before later refinement. No Gibbs/vacuum reset, rare normalized-state calibration or postselected gravitational source.",
+    "record": "Same original two-tick all-orbital flavor Z instruction, completed readiness convention, real54-wire/18-slot early record transport and supported infalling reader; both full native bits retained. Future A/flagA/F/D inputs remain future.",
+    "waste": "Compact pre-shell outgoing E_w is physically attained outside all material on Kdag common-time top. Its two real canonical smears and type-I chart, complete later interaction union and whole-window quiet tails are retained. Same global input-algebra state supplies both named physical factor restrictions; no complete central Cauchy slice is presumed.",
+    "spectrum": "Six unfiltered global comparison groups give e_w<2^-19 p_star; complete native CQ error delta2< p_star/128. The unchanged subnormalized Bell/positive-residual law proves the strict normal-extension inserted-spectrum gap without dividing by actual rare record probabilities."
+  },
+  "local_review_repair": "The ONE new reviewer found an overclaim of entire horizontal-top Ddag existence. Root restricted actual development, restart and constraints to common-time Kdag and located E_w on that attained top; exact onsite Gibbs/cutoff signature made explicit. The SAME reviewer checked only this delta and carried every other finding/parent acceptance.",
+  "before": "Original smooth physical preparation/event accepted; actual original smooth R2/source/reader/old-waste application unpaid. Earlier actual coupled R2 result was for a dormant variant and complete pause slice.",
+  "after": "The specified original smooth physical two-tick consumer and its local normal-extension spectral obstruction are independently accepted on one actual coupled source history, with no dormant realizer or missing central-slice premise.",
+  "classification": "DIRECT_ORIGINAL_DOMAIN_FINITE_CONSUMER_APPLICABILITY_GAIN",
+  "evidence_grade": "Written analytic coupled/radial per-state theorem/application, one independent combined-component acceptance with one local repair. One exact exponential barrier and8 rational budget checks support algebra only; no new Lean/PDE numerical certificate.",
+  "not_claimed": [
+    "Full postfront central Cauchy half-line or global event-horizon/future-infinity identification",
+    "Late A/flagA/F/D release or complete formation/evaporation/global endpoint",
+    "Bare whole-radiation entropy histories or Page-bin/floor separation",
+    "Existence/spectrum of unconstructed whole-continuum/type-III/central/4D radiation",
+    "Actual scalar4D/transverse/source recognition or positive external C4",
+    "Full retained physical duty or original85 completion",
+    "Autonomous linear quantum-gravity channel from per-state mean-source solutions"
+  ],
+  "counts": {
+    "new_accepted_application_components": 1,
+    "new_curvature_event_theorems": 0,
+    "new_original85_rows_closed": 0,
+    "new_full_retained_physical_duties_closed": 0,
+    "new_Lean_exports": 0,
+    "new_models": 0,
+    "new_independent_component_reviews": 1,
+    "new_full_rereviews_after_local_repair": 0,
+    "new_Fable_calls": 0
+  },
+  "novelty": "Not assessed against literature; this is a project applicability gain, not a claim that Gibbs erasure entropy or its general mechanism is new.",
+  "full_original_goal_complete": false,
+  "no_paper_writing": true
+}

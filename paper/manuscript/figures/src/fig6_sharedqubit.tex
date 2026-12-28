@@ -1,0 +1,40 @@
+% Values (5/8, 1, masses 1/4 and 3/4, blocks E/4 and (I-E)/4) from Proposition~\ref{prop:sharedqubit}.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usetikzlibrary{decorations.pathreplacing,calc}
+\definecolor{cblue}{gray}{0.15}
+\definecolor{cverm}{gray}{0.22}
+\definecolor{cgrey}{gray}{0.6}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[q/.style={circle,draw,thick,minimum size=24pt,inner sep=1pt}]
+% panel (a)
+\node[font=\bfseries] at (-0.65,2.65) {(a)};
+\node[q] (A) at (0,1.2) {$A$};
+\node[q] (B) at (1.95,1.2) {$B$};
+\node[q] (C) at (3.95,1.2) {$C_{\rm dec}$};
+\draw[thick,cblue,rounded corners] (-0.55,0.65) rectangle (2.50,1.75);
+\node[cblue,font=\scriptsize,align=center] at (0.98,0.38) {bare Bell test on $AB$};
+\draw[thick,cverm,densely dashed] (B) to[bend left=42] node[above=1pt,font=\scriptsize,text=black,align=center] {target Bell pair\\(phase set by diary input)} (C);
+\node[font=\scriptsize,align=left,anchor=north west] at (-0.55,0.08) {YES: prob.\ $1/4$, block $E/4$\\NO:\ \ prob.\ $3/4$, block $(I_4-E)/4$};
+\draw[decorate,decoration={brace,amplitude=4pt,mirror}] (-0.58,-0.72)--(3.35,-0.72) node[midway,below=4pt,font=\scriptsize] {the flagged $AB$ output};
+% panel (b)
+\begin{axis}[at={(6.55cm,-1.05cm)},width=6.3cm,height=4.35cm,ybar,bar width=18pt,ymin=0,ymax=1.18,
+  xtick pos=left,ytick pos=left,
+  xtick={1,2},xticklabels={{both blocks\\fixed},{marginal and\\frequencies only}},
+  xticklabel style={align=center,font=\scriptsize,text width=2.0cm},xmin=0.3,xmax=2.7,
+  ytick={0,0.625,1},yticklabels={$0$,$5/8$,$1$},ylabel={largest Bell overlap on $B C_{\rm dec}$},ylabel style={yshift=-4pt},
+  label style={font=\scriptsize},tick label style={font=\scriptsize},
+  nodes near coords,nodes near coords style={font=\scriptsize},
+  point meta=explicit symbolic]
+\addplot[fill=cblue!50,draw=black!80] coordinates {(1,0.625)[$5/8$] (2,1)[$1$]};
+\draw[densely dashed,black!65] (axis cs:0.4,1)--(axis cs:2.6,1);
+\end{axis}
+\node[font=\bfseries] at (5.85,2.65) {(b)};
+\end{tikzpicture}
+\end{document}

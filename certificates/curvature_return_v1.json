@@ -1,0 +1,1840 @@
+{
+  "parent_evidence": [
+    {
+      "path": "review/execution/P7_EXIT_LIMIT_ACCEPTANCE_v01.json",
+      "sha256": "f0ca787d872d6861356d2701ab0d531a2e3a40617092b56c738a5826275c0a2a"
+    },
+    {
+      "path": "review/execution/P7_CALIBRATION_ACCEPTANCE_v01.json",
+      "sha256": "114306a3bad14bfac7babbd69251a660bf9d0e7eddfebc7aac0fa3f4fd5bb8f6"
+    },
+    {
+      "path": "certificates/witness_return_v2.json",
+      "sha256": "f077d563140b32c4f8d41d1069a777528a2c1c47f5cb232849299dc0dd15bf47"
+    },
+    {
+      "path": "certificates/singularity_v1/models.json",
+      "sha256": "ade1a0e526f291c88d67022269143b8813268f2c396d668c89dc3c2640e9aad7"
+    },
+    {
+      "path": "docs/sources/P7_CALIBRATION_SOURCES.json",
+      "sha256": "253ddf4d43e859b57aece5af6e37b8ea284e22b2108267e485b1f36c0343b784"
+    }
+  ],
+  "returns": [
+    {
+      "background_curvature": "16/27",
+      "branches": [
+        {
+          "bounded_curvature": "47385/568777",
+          "branch": false,
+          "capacity_envelope": "1",
+          "cell_probabilities": [
+            "17/65",
+            "16/65",
+            "16/65",
+            "16/65"
+          ],
+          "conditional_curvature": "1024/27",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "521392/47385",
+          "mean_lower_bound": "128/27",
+          "original_probe": "-1",
+          "parent_index": 0,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "16/65",
+          "terminal_weighted_trace": "16384/1755"
+        },
+        {
+          "bounded_curvature": "47385/568777",
+          "branch": true,
+          "capacity_envelope": "1",
+          "cell_probabilities": [
+            "17/65",
+            "16/65",
+            "16/65",
+            "16/65"
+          ],
+          "conditional_curvature": "1024/27",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "521392/47385",
+          "mean_lower_bound": "128/27",
+          "original_probe": "1",
+          "parent_index": 1,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "16/65",
+          "terminal_weighted_trace": "16384/1755"
+        }
+      ],
+      "cells": 4,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "16/27"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "16/27",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "16/27",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "3/2",
+      "geometry": "neutral",
+      "last_option": 3,
+      "last_radius": "3/8",
+      "last_time": "9/8",
+      "mesh": "3/8",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 4,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "81/16",
+          "curvature": "16/27",
+          "index": 0,
+          "radius": "3/2",
+          "riemann_lower": "3"
+        },
+        {
+          "affine_time": "3/8",
+          "angular_gram": "6561/4096",
+          "curvature": "1024/729",
+          "index": 1,
+          "radius": "9/8",
+          "riemann_lower": "9/4"
+        },
+        {
+          "affine_time": "3/4",
+          "angular_gram": "81/256",
+          "curvature": "128/27",
+          "index": 2,
+          "radius": "3/4",
+          "riemann_lower": "3/2"
+        },
+        {
+          "affine_time": "9/8",
+          "angular_gram": "81/4096",
+          "curvature": "1024/27",
+          "index": 3,
+          "radius": "3/8",
+          "riemann_lower": "3/4"
+        }
+      ],
+      "smooth_mean": "1024/729",
+      "zero_code_decodes": "positive_infinity"
+    },
+    {
+      "background_curvature": "16/27",
+      "branches": [
+        {
+          "bounded_curvature": "1781584875/82381119227",
+          "branch": false,
+          "capacity_envelope": "1/2",
+          "cell_probabilities": [
+            "65/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513"
+          ],
+          "conditional_curvature": "8192/27",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "80599534352/1781584875",
+          "mean_lower_bound": "512/27",
+          "original_probe": "-1",
+          "parent_index": 2,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "64/513",
+          "terminal_weighted_trace": "524288/13851"
+        },
+        {
+          "bounded_curvature": "1781584875/82381119227",
+          "branch": true,
+          "capacity_envelope": "1/2",
+          "cell_probabilities": [
+            "65/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513"
+          ],
+          "conditional_curvature": "8192/27",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "80599534352/1781584875",
+          "mean_lower_bound": "512/27",
+          "original_probe": "1",
+          "parent_index": 3,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "64/513",
+          "terminal_weighted_trace": "524288/13851"
+        }
+      ],
+      "cells": 8,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "16/27"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "16/27",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "16/27",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "3/2",
+      "geometry": "neutral",
+      "last_option": 7,
+      "last_radius": "3/16",
+      "last_time": "21/16",
+      "mesh": "3/16",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 8,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "81/16",
+          "curvature": "16/27",
+          "index": 0,
+          "radius": "3/2",
+          "riemann_lower": "3"
+        },
+        {
+          "affine_time": "3/16",
+          "angular_gram": "194481/65536",
+          "curvature": "8192/9261",
+          "index": 1,
+          "radius": "21/16",
+          "riemann_lower": "21/8"
+        },
+        {
+          "affine_time": "3/8",
+          "angular_gram": "6561/4096",
+          "curvature": "1024/729",
+          "index": 2,
+          "radius": "9/8",
+          "riemann_lower": "9/4"
+        },
+        {
+          "affine_time": "9/16",
+          "angular_gram": "50625/65536",
+          "curvature": "8192/3375",
+          "index": 3,
+          "radius": "15/16",
+          "riemann_lower": "15/8"
+        },
+        {
+          "affine_time": "3/4",
+          "angular_gram": "81/256",
+          "curvature": "128/27",
+          "index": 4,
+          "radius": "3/4",
+          "riemann_lower": "3/2"
+        },
+        {
+          "affine_time": "15/16",
+          "angular_gram": "6561/65536",
+          "curvature": "8192/729",
+          "index": 5,
+          "radius": "9/16",
+          "riemann_lower": "9/8"
+        },
+        {
+          "affine_time": "9/8",
+          "angular_gram": "81/4096",
+          "curvature": "1024/27",
+          "index": 6,
+          "radius": "3/8",
+          "riemann_lower": "3/4"
+        },
+        {
+          "affine_time": "21/16",
+          "angular_gram": "81/65536",
+          "curvature": "8192/27",
+          "index": 7,
+          "radius": "3/16",
+          "riemann_lower": "3/8"
+        }
+      ],
+      "smooth_mean": "8192/9261",
+      "zero_code_decodes": "positive_infinity"
+    },
+    {
+      "background_curvature": "16/27",
+      "branches": [
+        {
+          "bounded_curvature": "10110427094674281375/1850550207860548538479",
+          "branch": false,
+          "capacity_envelope": "1/4",
+          "cell_probabilities": [
+            "257/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097"
+          ],
+          "conditional_curvature": "65536/27",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "1840439780765874257104/10110427094674281375",
+          "mean_lower_bound": "2048/27",
+          "original_probe": "-1",
+          "parent_index": 4,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "256/4097",
+          "terminal_weighted_trace": "16777216/110619"
+        },
+        {
+          "bounded_curvature": "10110427094674281375/1850550207860548538479",
+          "branch": true,
+          "capacity_envelope": "1/4",
+          "cell_probabilities": [
+            "257/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097"
+          ],
+          "conditional_curvature": "65536/27",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "1840439780765874257104/10110427094674281375",
+          "mean_lower_bound": "2048/27",
+          "original_probe": "1",
+          "parent_index": 5,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "256/4097",
+          "terminal_weighted_trace": "16777216/110619"
+        }
+      ],
+      "cells": 16,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "16/27"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "16/27",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "16/27",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "3/2",
+      "geometry": "neutral",
+      "last_option": 15,
+      "last_radius": "3/32",
+      "last_time": "45/32",
+      "mesh": "3/32",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 16,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "81/16",
+          "curvature": "16/27",
+          "index": 0,
+          "radius": "3/2",
+          "riemann_lower": "3"
+        },
+        {
+          "affine_time": "3/32",
+          "angular_gram": "4100625/1048576",
+          "curvature": "65536/91125",
+          "index": 1,
+          "radius": "45/32",
+          "riemann_lower": "45/16"
+        },
+        {
+          "affine_time": "3/16",
+          "angular_gram": "194481/65536",
+          "curvature": "8192/9261",
+          "index": 2,
+          "radius": "21/16",
+          "riemann_lower": "21/8"
+        },
+        {
+          "affine_time": "9/32",
+          "angular_gram": "2313441/1048576",
+          "curvature": "65536/59319",
+          "index": 3,
+          "radius": "39/32",
+          "riemann_lower": "39/16"
+        },
+        {
+          "affine_time": "3/8",
+          "angular_gram": "6561/4096",
+          "curvature": "1024/729",
+          "index": 4,
+          "radius": "9/8",
+          "riemann_lower": "9/4"
+        },
+        {
+          "affine_time": "15/32",
+          "angular_gram": "1185921/1048576",
+          "curvature": "65536/35937",
+          "index": 5,
+          "radius": "33/32",
+          "riemann_lower": "33/16"
+        },
+        {
+          "affine_time": "9/16",
+          "angular_gram": "50625/65536",
+          "curvature": "8192/3375",
+          "index": 6,
+          "radius": "15/16",
+          "riemann_lower": "15/8"
+        },
+        {
+          "affine_time": "21/32",
+          "angular_gram": "531441/1048576",
+          "curvature": "65536/19683",
+          "index": 7,
+          "radius": "27/32",
+          "riemann_lower": "27/16"
+        },
+        {
+          "affine_time": "3/4",
+          "angular_gram": "81/256",
+          "curvature": "128/27",
+          "index": 8,
+          "radius": "3/4",
+          "riemann_lower": "3/2"
+        },
+        {
+          "affine_time": "27/32",
+          "angular_gram": "194481/1048576",
+          "curvature": "65536/9261",
+          "index": 9,
+          "radius": "21/32",
+          "riemann_lower": "21/16"
+        },
+        {
+          "affine_time": "15/16",
+          "angular_gram": "6561/65536",
+          "curvature": "8192/729",
+          "index": 10,
+          "radius": "9/16",
+          "riemann_lower": "9/8"
+        },
+        {
+          "affine_time": "33/32",
+          "angular_gram": "50625/1048576",
+          "curvature": "65536/3375",
+          "index": 11,
+          "radius": "15/32",
+          "riemann_lower": "15/16"
+        },
+        {
+          "affine_time": "9/8",
+          "angular_gram": "81/4096",
+          "curvature": "1024/27",
+          "index": 12,
+          "radius": "3/8",
+          "riemann_lower": "3/4"
+        },
+        {
+          "affine_time": "39/32",
+          "angular_gram": "6561/1048576",
+          "curvature": "65536/729",
+          "index": 13,
+          "radius": "9/32",
+          "riemann_lower": "9/16"
+        },
+        {
+          "affine_time": "21/16",
+          "angular_gram": "81/65536",
+          "curvature": "8192/27",
+          "index": 14,
+          "radius": "3/16",
+          "riemann_lower": "3/8"
+        },
+        {
+          "affine_time": "45/32",
+          "angular_gram": "81/1048576",
+          "curvature": "65536/27",
+          "index": 15,
+          "radius": "3/32",
+          "riemann_lower": "3/16"
+        }
+      ],
+      "smooth_mean": "65536/91125",
+      "zero_code_decodes": "positive_infinity"
+    },
+    {
+      "background_curvature": "108/125",
+      "branches": [
+        {
+          "bounded_curvature": "8125/138473",
+          "branch": false,
+          "capacity_envelope": "1",
+          "cell_probabilities": [
+            "17/65",
+            "16/65",
+            "16/65",
+            "16/65"
+          ],
+          "conditional_curvature": "6912/125",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "130348/8125",
+          "mean_lower_bound": "864/125",
+          "original_probe": "-1",
+          "parent_index": 0,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "16/65",
+          "terminal_weighted_trace": "110592/8125"
+        },
+        {
+          "bounded_curvature": "8125/138473",
+          "branch": true,
+          "capacity_envelope": "1",
+          "cell_probabilities": [
+            "17/65",
+            "16/65",
+            "16/65",
+            "16/65"
+          ],
+          "conditional_curvature": "6912/125",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "130348/8125",
+          "mean_lower_bound": "864/125",
+          "original_probe": "1",
+          "parent_index": 1,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "16/65",
+          "terminal_weighted_trace": "110592/8125"
+        }
+      ],
+      "cells": 4,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "108/125"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "108/125",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "108/125",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "10/9",
+      "geometry": "scaled_clock",
+      "last_option": 3,
+      "last_radius": "5/12",
+      "last_time": "5/6",
+      "mesh": "5/12",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 4,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "625/81",
+          "curvature": "108/125",
+          "index": 0,
+          "radius": "5/3",
+          "riemann_lower": "20/3"
+        },
+        {
+          "affine_time": "5/18",
+          "angular_gram": "625/256",
+          "curvature": "256/125",
+          "index": 1,
+          "radius": "5/4",
+          "riemann_lower": "5"
+        },
+        {
+          "affine_time": "5/9",
+          "angular_gram": "625/1296",
+          "curvature": "864/125",
+          "index": 2,
+          "radius": "5/6",
+          "riemann_lower": "10/3"
+        },
+        {
+          "affine_time": "5/6",
+          "angular_gram": "625/20736",
+          "curvature": "6912/125",
+          "index": 3,
+          "radius": "5/12",
+          "riemann_lower": "5/3"
+        }
+      ],
+      "smooth_mean": "256/125",
+      "zero_code_decodes": "positive_infinity"
+    },
+    {
+      "background_curvature": "108/125",
+      "branches": [
+        {
+          "bounded_curvature": "305484375/20455367963",
+          "branch": false,
+          "capacity_envelope": "1/2",
+          "cell_probabilities": [
+            "65/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513"
+          ],
+          "conditional_curvature": "55296/125",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "20149883588/305484375",
+          "mean_lower_bound": "3456/125",
+          "original_probe": "-1",
+          "parent_index": 2,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "64/513",
+          "terminal_weighted_trace": "131072/2375"
+        },
+        {
+          "bounded_curvature": "305484375/20455367963",
+          "branch": true,
+          "capacity_envelope": "1/2",
+          "cell_probabilities": [
+            "65/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513"
+          ],
+          "conditional_curvature": "55296/125",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "20149883588/305484375",
+          "mean_lower_bound": "3456/125",
+          "original_probe": "1",
+          "parent_index": 3,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "64/513",
+          "terminal_weighted_trace": "131072/2375"
+        }
+      ],
+      "cells": 8,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "108/125"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "108/125",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "108/125",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "10/9",
+      "geometry": "scaled_clock",
+      "last_option": 7,
+      "last_radius": "5/24",
+      "last_time": "35/36",
+      "mesh": "5/24",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 8,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "625/81",
+          "curvature": "108/125",
+          "index": 0,
+          "radius": "5/3",
+          "riemann_lower": "20/3"
+        },
+        {
+          "affine_time": "5/36",
+          "angular_gram": "1500625/331776",
+          "curvature": "55296/42875",
+          "index": 1,
+          "radius": "35/24",
+          "riemann_lower": "35/6"
+        },
+        {
+          "affine_time": "5/18",
+          "angular_gram": "625/256",
+          "curvature": "256/125",
+          "index": 2,
+          "radius": "5/4",
+          "riemann_lower": "5"
+        },
+        {
+          "affine_time": "5/12",
+          "angular_gram": "390625/331776",
+          "curvature": "55296/15625",
+          "index": 3,
+          "radius": "25/24",
+          "riemann_lower": "25/6"
+        },
+        {
+          "affine_time": "5/9",
+          "angular_gram": "625/1296",
+          "curvature": "864/125",
+          "index": 4,
+          "radius": "5/6",
+          "riemann_lower": "10/3"
+        },
+        {
+          "affine_time": "25/36",
+          "angular_gram": "625/4096",
+          "curvature": "2048/125",
+          "index": 5,
+          "radius": "5/8",
+          "riemann_lower": "5/2"
+        },
+        {
+          "affine_time": "5/6",
+          "angular_gram": "625/20736",
+          "curvature": "6912/125",
+          "index": 6,
+          "radius": "5/12",
+          "riemann_lower": "5/3"
+        },
+        {
+          "affine_time": "35/36",
+          "angular_gram": "625/331776",
+          "curvature": "55296/125",
+          "index": 7,
+          "radius": "5/24",
+          "riemann_lower": "5/6"
+        }
+      ],
+      "smooth_mean": "55296/42875",
+      "zero_code_decodes": "positive_infinity"
+    },
+    {
+      "background_curvature": "108/125",
+      "branches": [
+        {
+          "bounded_curvature": "1733612327619046875/461843557519087611151",
+          "branch": false,
+          "capacity_envelope": "1/4",
+          "cell_probabilities": [
+            "257/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097"
+          ],
+          "conditional_curvature": "442368/125",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "460109945191468564276/1733612327619046875",
+          "mean_lower_bound": "13824/125",
+          "original_probe": "-1",
+          "parent_index": 4,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "256/4097",
+          "terminal_weighted_trace": "113246208/512125"
+        },
+        {
+          "bounded_curvature": "1733612327619046875/461843557519087611151",
+          "branch": true,
+          "capacity_envelope": "1/4",
+          "cell_probabilities": [
+            "257/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097"
+          ],
+          "conditional_curvature": "442368/125",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "460109945191468564276/1733612327619046875",
+          "mean_lower_bound": "13824/125",
+          "original_probe": "1",
+          "parent_index": 5,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "256/4097",
+          "terminal_weighted_trace": "113246208/512125"
+        }
+      ],
+      "cells": 16,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "108/125"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "108/125",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "108/125",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "10/9",
+      "geometry": "scaled_clock",
+      "last_option": 15,
+      "last_radius": "5/48",
+      "last_time": "25/24",
+      "mesh": "5/48",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 16,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "625/81",
+          "curvature": "108/125",
+          "index": 0,
+          "radius": "5/3",
+          "riemann_lower": "20/3"
+        },
+        {
+          "affine_time": "5/72",
+          "angular_gram": "390625/65536",
+          "curvature": "16384/15625",
+          "index": 1,
+          "radius": "25/16",
+          "riemann_lower": "25/4"
+        },
+        {
+          "affine_time": "5/36",
+          "angular_gram": "1500625/331776",
+          "curvature": "55296/42875",
+          "index": 2,
+          "radius": "35/24",
+          "riemann_lower": "35/6"
+        },
+        {
+          "affine_time": "5/24",
+          "angular_gram": "17850625/5308416",
+          "curvature": "442368/274625",
+          "index": 3,
+          "radius": "65/48",
+          "riemann_lower": "65/12"
+        },
+        {
+          "affine_time": "5/18",
+          "angular_gram": "625/256",
+          "curvature": "256/125",
+          "index": 4,
+          "radius": "5/4",
+          "riemann_lower": "5"
+        },
+        {
+          "affine_time": "25/72",
+          "angular_gram": "9150625/5308416",
+          "curvature": "442368/166375",
+          "index": 5,
+          "radius": "55/48",
+          "riemann_lower": "55/12"
+        },
+        {
+          "affine_time": "5/12",
+          "angular_gram": "390625/331776",
+          "curvature": "55296/15625",
+          "index": 6,
+          "radius": "25/24",
+          "riemann_lower": "25/6"
+        },
+        {
+          "affine_time": "35/72",
+          "angular_gram": "50625/65536",
+          "curvature": "16384/3375",
+          "index": 7,
+          "radius": "15/16",
+          "riemann_lower": "15/4"
+        },
+        {
+          "affine_time": "5/9",
+          "angular_gram": "625/1296",
+          "curvature": "864/125",
+          "index": 8,
+          "radius": "5/6",
+          "riemann_lower": "10/3"
+        },
+        {
+          "affine_time": "5/8",
+          "angular_gram": "1500625/5308416",
+          "curvature": "442368/42875",
+          "index": 9,
+          "radius": "35/48",
+          "riemann_lower": "35/12"
+        },
+        {
+          "affine_time": "25/36",
+          "angular_gram": "625/4096",
+          "curvature": "2048/125",
+          "index": 10,
+          "radius": "5/8",
+          "riemann_lower": "5/2"
+        },
+        {
+          "affine_time": "55/72",
+          "angular_gram": "390625/5308416",
+          "curvature": "442368/15625",
+          "index": 11,
+          "radius": "25/48",
+          "riemann_lower": "25/12"
+        },
+        {
+          "affine_time": "5/6",
+          "angular_gram": "625/20736",
+          "curvature": "6912/125",
+          "index": 12,
+          "radius": "5/12",
+          "riemann_lower": "5/3"
+        },
+        {
+          "affine_time": "65/72",
+          "angular_gram": "625/65536",
+          "curvature": "16384/125",
+          "index": 13,
+          "radius": "5/16",
+          "riemann_lower": "5/4"
+        },
+        {
+          "affine_time": "35/36",
+          "angular_gram": "625/331776",
+          "curvature": "55296/125",
+          "index": 14,
+          "radius": "5/24",
+          "riemann_lower": "5/6"
+        },
+        {
+          "affine_time": "25/24",
+          "angular_gram": "625/5308416",
+          "curvature": "442368/125",
+          "index": 15,
+          "radius": "5/48",
+          "riemann_lower": "5/12"
+        }
+      ],
+      "smooth_mean": "16384/15625",
+      "zero_code_decodes": "positive_infinity"
+    },
+    {
+      "background_curvature": "16",
+      "branches": [
+        {
+          "bounded_curvature": "1755/523147",
+          "branch": false,
+          "capacity_envelope": "1",
+          "cell_probabilities": [
+            "17/65",
+            "16/65",
+            "16/65",
+            "16/65"
+          ],
+          "conditional_curvature": "1024",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "521392/1755",
+          "mean_lower_bound": "128",
+          "original_probe": "-1",
+          "parent_index": 0,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "16/65",
+          "terminal_weighted_trace": "16384/65"
+        },
+        {
+          "bounded_curvature": "1755/523147",
+          "branch": true,
+          "capacity_envelope": "1",
+          "cell_probabilities": [
+            "17/65",
+            "16/65",
+            "16/65",
+            "16/65"
+          ],
+          "conditional_curvature": "1024",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "521392/1755",
+          "mean_lower_bound": "128",
+          "original_probe": "1",
+          "parent_index": 1,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "16/65",
+          "terminal_weighted_trace": "16384/65"
+        }
+      ],
+      "cells": 4,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "16"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "16",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "16",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "1/4",
+      "geometry": "short_ray",
+      "last_option": 3,
+      "last_radius": "1/8",
+      "last_time": "3/16",
+      "mesh": "1/8",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 4,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "1/16",
+          "curvature": "16",
+          "index": 0,
+          "radius": "1/2",
+          "riemann_lower": "1"
+        },
+        {
+          "affine_time": "1/16",
+          "angular_gram": "81/4096",
+          "curvature": "1024/27",
+          "index": 1,
+          "radius": "3/8",
+          "riemann_lower": "3/4"
+        },
+        {
+          "affine_time": "1/8",
+          "angular_gram": "1/256",
+          "curvature": "128",
+          "index": 2,
+          "radius": "1/4",
+          "riemann_lower": "1/2"
+        },
+        {
+          "affine_time": "3/16",
+          "angular_gram": "1/4096",
+          "curvature": "1024",
+          "index": 3,
+          "radius": "1/8",
+          "riemann_lower": "1/4"
+        }
+      ],
+      "smooth_mean": "1024/27",
+      "zero_code_decodes": "positive_infinity"
+    },
+    {
+      "background_curvature": "16",
+      "branches": [
+        {
+          "bounded_curvature": "65984625/80665518977",
+          "branch": false,
+          "capacity_envelope": "1/2",
+          "cell_probabilities": [
+            "65/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513"
+          ],
+          "conditional_curvature": "8192",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "80599534352/65984625",
+          "mean_lower_bound": "512",
+          "original_probe": "-1",
+          "parent_index": 2,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "64/513",
+          "terminal_weighted_trace": "524288/513"
+        },
+        {
+          "bounded_curvature": "65984625/80665518977",
+          "branch": true,
+          "capacity_envelope": "1/2",
+          "cell_probabilities": [
+            "65/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513",
+            "64/513"
+          ],
+          "conditional_curvature": "8192",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "80599534352/65984625",
+          "mean_lower_bound": "512",
+          "original_probe": "1",
+          "parent_index": 3,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "64/513",
+          "terminal_weighted_trace": "524288/513"
+        }
+      ],
+      "cells": 8,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "16"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "16",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "16",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "1/4",
+      "geometry": "short_ray",
+      "last_option": 7,
+      "last_radius": "1/16",
+      "last_time": "7/32",
+      "mesh": "1/16",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 8,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "1/16",
+          "curvature": "16",
+          "index": 0,
+          "radius": "1/2",
+          "riemann_lower": "1"
+        },
+        {
+          "affine_time": "1/32",
+          "angular_gram": "2401/65536",
+          "curvature": "8192/343",
+          "index": 1,
+          "radius": "7/16",
+          "riemann_lower": "7/8"
+        },
+        {
+          "affine_time": "1/16",
+          "angular_gram": "81/4096",
+          "curvature": "1024/27",
+          "index": 2,
+          "radius": "3/8",
+          "riemann_lower": "3/4"
+        },
+        {
+          "affine_time": "3/32",
+          "angular_gram": "625/65536",
+          "curvature": "8192/125",
+          "index": 3,
+          "radius": "5/16",
+          "riemann_lower": "5/8"
+        },
+        {
+          "affine_time": "1/8",
+          "angular_gram": "1/256",
+          "curvature": "128",
+          "index": 4,
+          "radius": "1/4",
+          "riemann_lower": "1/2"
+        },
+        {
+          "affine_time": "5/32",
+          "angular_gram": "81/65536",
+          "curvature": "8192/27",
+          "index": 5,
+          "radius": "3/16",
+          "riemann_lower": "3/8"
+        },
+        {
+          "affine_time": "3/16",
+          "angular_gram": "1/4096",
+          "curvature": "1024",
+          "index": 6,
+          "radius": "1/8",
+          "riemann_lower": "1/4"
+        },
+        {
+          "affine_time": "7/32",
+          "angular_gram": "1/65536",
+          "curvature": "8192",
+          "index": 7,
+          "radius": "1/16",
+          "riemann_lower": "1/8"
+        }
+      ],
+      "smooth_mean": "8192/343",
+      "zero_code_decodes": "positive_infinity"
+    },
+    {
+      "background_curvature": "16",
+      "branches": [
+        {
+          "bounded_curvature": "374460262765714125/1840814241028639971229",
+          "branch": false,
+          "capacity_envelope": "1/4",
+          "cell_probabilities": [
+            "257/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097"
+          ],
+          "conditional_curvature": "65536",
+          "limit_payload": {
+            "analytic_sign": "-1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "1840439780765874257104/374460262765714125",
+          "mean_lower_bound": "2048",
+          "original_probe": "-1",
+          "parent_index": 4,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "256/4097",
+          "terminal_weighted_trace": "16777216/4097"
+        },
+        {
+          "bounded_curvature": "374460262765714125/1840814241028639971229",
+          "branch": true,
+          "capacity_envelope": "1/4",
+          "cell_probabilities": [
+            "257/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097",
+            "256/4097"
+          ],
+          "conditional_curvature": "65536",
+          "limit_payload": {
+            "analytic_sign": "1",
+            "bounded_curvature": "0",
+            "capacity": "0",
+            "decoded_curvature": "positive_infinity",
+            "quantum": "cellLimitEval",
+            "spatial_normal_density": false
+          },
+          "mean_curvature": "1840439780765874257104/374460262765714125",
+          "mean_lower_bound": "2048",
+          "original_probe": "1",
+          "parent_index": 5,
+          "terminal_density": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "terminal_probability": "256/4097",
+          "terminal_weighted_trace": "16777216/4097"
+        }
+      ],
+      "cells": 16,
+      "coherent_needle": {
+        "capacity_of_span_is_route_capacity": false,
+        "cell_mass": "1",
+        "energy": "2",
+        "mean_curvature": "16"
+      },
+      "completed_quotient": [
+        true,
+        false,
+        false
+      ],
+      "curvature_factor": [
+        "16",
+        "positive_infinity"
+      ],
+      "curvature_limit_signature": [
+        "16",
+        "positive_infinity",
+        "positive_infinity"
+      ],
+      "endpoint": "1/4",
+      "geometry": "short_ray",
+      "last_option": 15,
+      "last_radius": "1/32",
+      "last_time": "15/64",
+      "mesh": "1/32",
+      "next_current": null,
+      "old_sign_descends": false,
+      "old_sign_target": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "sampler_count": 16,
+      "samples": [
+        {
+          "affine_time": "0",
+          "angular_gram": "1/16",
+          "curvature": "16",
+          "index": 0,
+          "radius": "1/2",
+          "riemann_lower": "1"
+        },
+        {
+          "affine_time": "1/64",
+          "angular_gram": "50625/1048576",
+          "curvature": "65536/3375",
+          "index": 1,
+          "radius": "15/32",
+          "riemann_lower": "15/16"
+        },
+        {
+          "affine_time": "1/32",
+          "angular_gram": "2401/65536",
+          "curvature": "8192/343",
+          "index": 2,
+          "radius": "7/16",
+          "riemann_lower": "7/8"
+        },
+        {
+          "affine_time": "3/64",
+          "angular_gram": "28561/1048576",
+          "curvature": "65536/2197",
+          "index": 3,
+          "radius": "13/32",
+          "riemann_lower": "13/16"
+        },
+        {
+          "affine_time": "1/16",
+          "angular_gram": "81/4096",
+          "curvature": "1024/27",
+          "index": 4,
+          "radius": "3/8",
+          "riemann_lower": "3/4"
+        },
+        {
+          "affine_time": "5/64",
+          "angular_gram": "14641/1048576",
+          "curvature": "65536/1331",
+          "index": 5,
+          "radius": "11/32",
+          "riemann_lower": "11/16"
+        },
+        {
+          "affine_time": "3/32",
+          "angular_gram": "625/65536",
+          "curvature": "8192/125",
+          "index": 6,
+          "radius": "5/16",
+          "riemann_lower": "5/8"
+        },
+        {
+          "affine_time": "7/64",
+          "angular_gram": "6561/1048576",
+          "curvature": "65536/729",
+          "index": 7,
+          "radius": "9/32",
+          "riemann_lower": "9/16"
+        },
+        {
+          "affine_time": "1/8",
+          "angular_gram": "1/256",
+          "curvature": "128",
+          "index": 8,
+          "radius": "1/4",
+          "riemann_lower": "1/2"
+        },
+        {
+          "affine_time": "9/64",
+          "angular_gram": "2401/1048576",
+          "curvature": "65536/343",
+          "index": 9,
+          "radius": "7/32",
+          "riemann_lower": "7/16"
+        },
+        {
+          "affine_time": "5/32",
+          "angular_gram": "81/65536",
+          "curvature": "8192/27",
+          "index": 10,
+          "radius": "3/16",
+          "riemann_lower": "3/8"
+        },
+        {
+          "affine_time": "11/64",
+          "angular_gram": "625/1048576",
+          "curvature": "65536/125",
+          "index": 11,
+          "radius": "5/32",
+          "riemann_lower": "5/16"
+        },
+        {
+          "affine_time": "3/16",
+          "angular_gram": "1/4096",
+          "curvature": "1024",
+          "index": 12,
+          "radius": "1/8",
+          "riemann_lower": "1/4"
+        },
+        {
+          "affine_time": "13/64",
+          "angular_gram": "81/1048576",
+          "curvature": "65536/27",
+          "index": 13,
+          "radius": "3/32",
+          "riemann_lower": "3/16"
+        },
+        {
+          "affine_time": "7/32",
+          "angular_gram": "1/65536",
+          "curvature": "8192",
+          "index": 14,
+          "radius": "1/16",
+          "riemann_lower": "1/8"
+        },
+        {
+          "affine_time": "15/64",
+          "angular_gram": "1/1048576",
+          "curvature": "65536",
+          "index": 15,
+          "radius": "1/32",
+          "riemann_lower": "1/16"
+        }
+      ],
+      "smooth_mean": "65536/3375",
+      "zero_code_decodes": "positive_infinity"
+    }
+  ],
+  "schema": "bh-curvature-return-v1",
+  "scope": "new_curvature_consumption_of_cached_quantum_source"
+}

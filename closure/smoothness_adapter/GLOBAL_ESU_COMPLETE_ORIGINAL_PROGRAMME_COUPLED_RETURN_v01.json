@@ -1,0 +1,113 @@
+{
+  "schema": "bh-global4d-complete-original-programme-source-return-v1",
+  "id": "GLOBAL_ESU_COMPLETE_ORIGINAL_PROGRAMME_COUPLED_MODEL",
+  "accepted_utc": "2026-11-18T10:49:13.395397+00:00",
+  "status": "INDEPENDENTLY_ACCEPTED_CLOSED_GLOBAL4D_ENGINEERED_COMMON_ACTION_ORIGINAL_FINITE_EXPERIMENT",
+  "full_goal_complete": false,
+  "statement": "There is one globally regular closed four-dimensional engineered common-action semiclassical-mean model with an actual localized nondegenerate future outer trapping episode, actual conformal quantum fields, material/clock/guide equations and the complete original finite Context programme for arbitrary original DF/Ref/E_F and settings/failures. Its real causal field transfers and genuine output ownership retain the unconditional early Bell threshold and conditioned-quantum finite Page prefix. The actual full renormalized field and material source has a uniform all-time bound, so one fixed large finite M supports a positive full coframe kinetic matrix and all sourced Eulers for the whole spacetime.",
+  "grade": "Classical continuum/material with quantum internal currents and unconditioned renormalized semiclassical mean. Written source-specific analytic construction and review; not a quantum-gravity/microscopic/stability theorem or a new Lean mechanization.",
+  "new_family": "Closed ESU-derived4D family with localized transient trapping, not the old normal-flux AF source or an imported box/AdS/astrophysical family.",
+  "actual_macro_source": {
+    "action": "Existing normal-flux five-field Jordan action plus an explicit X-dependent positive potential V_J(X)=F(Psi(X))^2/(kappa M^2), with the four actual conformal species and full material/control action. Target Einstein potential1/(kappa M^2). No extra scalar or renormalization retuning.",
+    "coframe": "X=e^t n maps R×S3 diffeomorphically onto R4 minus{0}; invertible dX is global.",
+    "mean": "b=sqrt(kappa/6)Psi=(eta/K)H(Kt)B(K(chi-chi0)/b0), H compact odd with fixed jets; chi0=pi/2-c0/K. Exact temporal primitive of Omega^4 R_J Psi/6 is compact at every spatial point; w=O(K^-2)/sqrt(kappa), dlogOmega=O(K^-1).",
+    "positivity": "Ric_E/kappa-V_E g_E has ordinary eigenvalues1/kappa in reference units. Choose H second jet then K, keeping full mean losses below1/(4kappa). Full five-field kinetic matrix positive. Subtract complete actual known quantum/material source after one large finite M and retain margin>=1/(2kappa M^2).",
+    "trapping": "Strict trapped annulus and untrapped northern collar before equator. Horizon equation bounds B away from0 and l_-theta_+=2(L_tt-L_chichi+csc²chi)<0, theta_-<0. Actual nondegenerate FOTH, not an event-horizon identification.",
+    "eulers": "Scalar primitive and actual known field/body/control Eulers plus full Einstein equation and conserved Ward identity return all four X Eulers. All constitutive coefficients frozen before unknown inputs/settings.",
+    "energy": "Finite total spatial background/driver energy; stationary Einstein-frame background energy6pi² M/kappa. Every actual rest/fuel/clock/coupler/waste cost is retained."
+  },
+  "actual_quantum_and_programme": {
+    "state": "Four actual positive ESU spectral grounds with all S3 angular modes, W=1/[8pi²(cos(delta_t-i0)-cos gamma)], exact local conformal Minkowski Hadamard germ and two-leg Jordan transport. Fourth species has the solved compact mean and no apparatus coupling; no Bell/TMS state installed.",
+    "independent_operator_law": "omega_n=n+1 and antipodal parity(-1)^n give phi(t+2pi,x)=phi(t,x), phi(t+pi,-x)=-phi(t,x), all modes and states.",
+    "real_field_transfer": "A genuine canonical pair from f and signed derivative of f is addressed by chronological local3-SUM/parity source SWAP at T,T+2pi,T+4pi and signed antipodal receiver at T+5pi,T+7pi,T+9pi. Actual current Magnus phases/completions, proper waits and an intervening outgoing shell earned. Old field/receiver states and all complement/reference correlations retained in physical waste; no field reset.",
+    "original_contract": "Full original finite Context/LegalFrom class and terminal slots with padded real source clock, all original DF/Ref/E_F quantum blocks and failures. Every DF capture before its first handoff; same transported A/flagA owners handed off last. Actual early resource/instrument gives unconditioned YES>7/10 and unchanged normalized conditioned-quantum finite pre-Page prefix.",
+    "common_source": "Rail-identical co-located full Gaussian control/profile/metric variations compress to identity on the whole unknown one-excitation-per-bank code. Field-off nonGaussian clock/copy laws cover all other original settings. Loaded body/guide/clock sources solved with full Ward reactions.",
+    "uniform_future_source": "After the last actual field current the actual two-leg covariance and fixed-renormalization full tensor are EXACT2pi periodic. Smooth finite programme plus compact S3×one period and bounded idle material gives all-time C(P)hbar M^-4(1+|logM|). Actual normal/anomalous and old-ground cross legs, Casimir, pressures and fixed contacts included.",
+    "within_block_error_carrier": "Accepted assembly includes root global-field-plus-oscillator number N clarification: no finite dimension is asserted for the union of continuously indexed partial labels. Uniform compact-time finite-prefix row bounds give the full-reference Duhamel estimate."
+  },
+  "endpoint_and_scope_test": {
+    "proof": {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_coupled_source_20261118/ENDPOINT_RETURN.md",
+      "sha256": "0b629d80eb2ffe524e7bd9a787adf3c305dc532e9209794b9713c63d442006d7"
+    },
+    "ray_clock": "Actual antipodal proper delay M(pi+2pi*j)+fixed offsets, derivative1.",
+    "mass": "Future Misner-Sharp mass M sin³chi/(2G), independent of time.",
+    "flux": "After shutdown, full free-field fixed-sphere flux has zero integral per2pi period. No absorbing radiation infinity or secular total mass loss.",
+    "decision": "Accept model-grade global4D experiment only, then FREEZE ESU. No extension into thermal, absorber, mass-shell or regional-entropy helpers is implied; physical evaporation recognition fails for this supplied identification."
+  },
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_coupled_source_20261118/DERIVATION.md",
+      "sha256": "70b1e2dc2730cb93b789c86d1212032f8e548efd3fecda926aa6ca1190c73162"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_coupled_source_20261118/SELF_PASS.md",
+      "sha256": "36c7c6046cd8083d0313a208eee365777a767316053b38370316975f84ac0054"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_coupled_source_20261118/ENDPOINT_RETURN.md",
+      "sha256": "0b629d80eb2ffe524e7bd9a787adf3c305dc532e9209794b9713c63d442006d7"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_coupled_source_20261118/WHOLE_RESULT_SELF_PASS.md",
+      "sha256": "5370503c29377fbe712a277c74ed7ef66d3d3cc38ca8445a0a5e578dacfacd78"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_coupled_source_20261118/ROOT_SOURCE_PINS.json",
+      "sha256": "f0a154ce1c79d915d706f92e71b79aa6cb839da170902ddfe27dbcfd235b7428"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_quantum_return_20261118/DERIVATION.md",
+      "sha256": "53335977e0542150538e781fdddde4fbc31fa6dea3dd2e65868952a8b73ad8ea"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_quantum_return_20261118/RESULT.md",
+      "sha256": "270443bf9c8acb7ea0c186d190b6c7a568052fb8ed8a5e24392093cf7fe8ea49"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_quantum_return_20261118/SELF_PASS.md",
+      "sha256": "2606aa4939652db73ed637b3afe5215ed3fe7cc53e27c99ba77d73fce8140b32"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_ESU_quantum_return_20261118/SOURCE_PINS.json",
+      "sha256": "458811f218a805bb37b9acf9d17a301f07ba1f728897670499e51901d9a43405"
+    }
+  ],
+  "independent_review": {
+    "path": "review/P9_GLOBAL_ESU_COMPLETE_MODEL_REVIEW_20261118_v01.md",
+    "sha256": "bb1144abe458dbd0469e7d3c51bf910d2c678fa78246688ca596e83c97c541e6"
+  },
+  "review_pins": {
+    "path": "review/P9_GLOBAL_ESU_COMPLETE_MODEL_REVIEW_20261118_v01_SOURCE_PINS.json",
+    "sha256": "7e10505ff62a78aefd5019960859315071f0abe015da3fac43a78f9904d7367e"
+  },
+  "reviewer": {
+    "owner": "/root/normal_flux_finite_programme_acceptance_20261118",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "scope": "ONE new whole-model source/control/global-aftercare application; all unchanged parent reviews carried."
+  },
+  "root_acceptance": "Full980word review read; all18input+1report hashes match. Full author proof/result/distinct self-pass read,16input+3output pins match. Root macro and whole-result self-passes plus actual endpoint/ray/clock/mass/flux test and exact future-outer identity passed. No suite/build, new external lookup, Fable/Astra invocation or repeated parent review for this acceptance.",
+  "counts": {
+    "new_accepted_model_results": 1,
+    "new_full_model_families": 1,
+    "new_partial4D_children": 1,
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_core_children": 0,
+    "new_Lean_exports": 0,
+    "new_independent_acceptances": 1,
+    "accepted_parent_reviews_repeated": 0,
+    "interpretation": "ONE new accepted global4D model, tracked once as family and once as a partial original4D-recognition child. Full model families2->3; partial4D10->11. Core12/original85/three open full physical duties/C4 unchanged."
+  },
+  "not_established": [
+    "AF or isolated Hawking physical evaporation/global endpoint identification",
+    "Specified stable boxed/AdS thermodynamic branch",
+    "Independent area-mass shell Hamiltonian or actual microcanonical entropy/area recognition",
+    "Proper regional whole-radiation bare/inserted Page/island entropy matching",
+    "Microscopic/quantum-gravity/selected-Gamma recognition",
+    "External C4",
+    "Nonlinear stability or new Lean/kernel proof"
+  ],
+  "next_action": "Freeze this completed global engineered4D family and carry its ONE review. Original three full physical duties and C4 remain unproved; choose a source route with an actual original physical endpoint before further original-duty construction."
+}

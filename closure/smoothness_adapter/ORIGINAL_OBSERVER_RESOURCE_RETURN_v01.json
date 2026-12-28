@@ -1,0 +1,94 @@
+{
+  "schema": "bh-original-observer-resource-return-v1",
+  "accepted_utc": "2026-11-13T06:47:20.519470+00:00",
+  "status": "ACCEPTED_AT_ORIGINAL_SELECTED_COMPLETE_CLASS_RESOURCE_CRITERION",
+  "atom_id": "SMOOTH_PHYSICAL_OBSERVER_RESOURCE_MATCH",
+  "original_required_payload": "A claimed physical observer/cap/depth/communication class must include private macro apparatus costs, actual port access and the relevant analysis event.",
+  "original_consumers": [
+    "P3.BOUNDED_RETURN",
+    "P9.EXACT",
+    "P9.APPROX",
+    "P9.RESIDUE",
+    "P9.AUDIT"
+  ],
+  "original_reference": "Original proposal3.2(2e),3.3 and consuming Dictionary/observer/global physical readings; stronger asserted clauses only.",
+  "grade": "Selected complete original Context class; accepted prescribed1+1/regulated finite-material source/port/hardware model.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/observer_actual_return_20261113/OriginalObserverCostEventReturn_20261113_v01.md",
+    "sha256": "edd050634998403daa2d8b00ec34d91864365c8b40c698b80fcd228f63faddb8"
+  },
+  "candidate": {
+    "path": "review/work/P9_SMOOTHNESS/observer_actual_return_20261113/ORIGINAL_OBSERVER_RESOURCE_MILESTONE_CANDIDATE_20261113_v01.json",
+    "sha256": "d30dd4e8f9bf4d91c7e1d5892988bf8a6a6c824129dee30e13af303e376713c2"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_ORIGINAL_OBSERVER_RESOURCE_ACCEPTANCE_20261113_v01.md",
+    "sha256": "bbe2a16b3777ca1e007445b02ad62b6156587756c330766b9b273ac0fd918a5e"
+  },
+  "accepted_inputs": [
+    {
+      "path": "closure/smoothness_adapter/MICROSCOPIC_HARDWARE_RETURN_v01.json",
+      "sha256": "522191272e302e8d8b1bf20cc16fada31b7913733942dffbecb7ba7e5eda98a9"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/OriginalLayerPortReturn.md",
+      "sha256": "eb7d22603fd602cbf549eb3016bb50fa5540e0a3d479b7bd1c34df20d217738c"
+    }
+  ],
+  "actual_gain": "Applied the complete original class map to real private/source/controller/preparation/storage resources, cap+n reads, actual ports, and early versus late analysis events. No added universal hardware compiler required by original statements.",
+  "selected_complete_class": {
+    "n": 6,
+    "m": 1,
+    "f": 1,
+    "fresh_native_cap": 1,
+    "length": 16,
+    "nativeInstructions": 8,
+    "nativeGateLayers": 6,
+    "nativeGates": 8,
+    "nativeMeasurements": 2,
+    "nativeTGates": 2,
+    "infallerPrimitives": 2,
+    "all_contexts_and_native_after_fine": "RETAINED"
+  },
+  "charged_bill": {
+    "outside_gates": 16,
+    "outside_reads": 18,
+    "bank_qubits": 8,
+    "bank_preparation_gates": 8,
+    "inside_gates": 8,
+    "inside_reads": 4,
+    "total_port_fine_gates_including_bank_preparation": 32,
+    "total_port_fine_reads": 22,
+    "ready_material_inventory": "69+|Z_aux|; continuous/source/pump energies separately charged",
+    "port_fine_subpulse_reservation": 292,
+    "additional_costs": "All actual source/handoff/compensation/controller/routing/storage programmes, field and rest/coherent energies retained. Optional primary preparation adds4 ready zeros,12CX/36subpulses and its source error share."
+  },
+  "physical_events": {
+    "early_outside_message_bits": 11,
+    "whole_late_outside_message_bits": 19,
+    "early_central_processing": "before.21M on accepted actual prescribed routes",
+    "first_late_release": "248M",
+    "last_late_release": "278M; whole-record analysis follows last bit and actual processing"
+  },
+  "error_scope": "Original field-derived full-reference CQ/history error33/64000 uniform across class/inputs. Optional primary source keeps its actual preparation share. Exact nominal code predicates do not assert perfect hardware; approximate consumers pay actual errors inside their own margins.",
+  "no_extra_original_obligation": "All-hardware reverse unit-cost coverage is absent from actual original finite-G/J_D consumers; fractional-pulse obstruction remains a separately scoped result.",
+  "not_claimed": [
+    "all-hardware hardness",
+    "arbitrary continuous-control coverage",
+    "exact hardware fidelity",
+    "solved global geometry/worldtubes",
+    "whole-field radiation identity",
+    "4D state/transverse recognition",
+    "external C4"
+  ],
+  "new_retained_original_atoms_closed": 1,
+  "new_original85_rows": 0,
+  "new_Lean_credit": 0,
+  "remaining_full_physical_duties": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION"
+  ],
+  "positive_external_C4": "OPEN",
+  "full_goal_complete": false
+}

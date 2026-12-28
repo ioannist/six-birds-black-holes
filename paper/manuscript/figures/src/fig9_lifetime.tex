@@ -1,0 +1,42 @@
+% (a) schematic of Proposition prop:lifetime(i): seed lifetime s, target lifetime l, absent from round s+l.
+% (b) Proposition prop:lifetime(ii): rank-two family with K cells of two sites, index 1/K, capacities 2/K.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usetikzlibrary{arrows.meta}
+\definecolor{cblue}{gray}{0.12}
+\definecolor{cverm}{gray}{0.20}
+\definecolor{cgrey}{gray}{0.55}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}
+% panel (a): rounds
+\node[font=\bfseries,anchor=west] at (-1.95,2.35) {(a)};
+\draw[-{Stealth[length=5pt]}] (0,0)--(6.6,0) node[right,font=\scriptsize] {round};
+\foreach \x/\l in {0/0,1.4/$s-1$,2.4/$s$,4.8/$s+\ell$} {\draw (\x,0.08)--(\x,-0.08); \node[below,font=\scriptsize] at (\x,-0.08) {\l};}
+\fill[cblue!45] (0,1.5) rectangle (2.4,1.85); \node[anchor=east,font=\scriptsize] at (-0.08,1.68) {area token};
+\node[font=\scriptsize,text=black,anchor=west] at (2.48,1.68) {expires; nothing produces it};
+\fill[cverm!18] (1.4,0.6) rectangle (4.8,0.95); \draw[cverm,thick,densely dashed] (1.4,0.6) rectangle (4.8,0.95); \node[anchor=east,font=\scriptsize,align=right] at (-0.08,0.78) {target: upper\\bound on presence};
+\draw[cverm,thick,densely dashed] (4.8,0.38)--(4.8,1.22);
+\node[font=\scriptsize,text=black,anchor=west,align=left] at (4.88,0.78) {absent from round $s+\ell$ on,\\under every policy};
+\draw[densely dotted,black!65] (1.4,0)--(1.4,0.95);
+\draw[densely dotted,black!65] (2.4,0)--(2.4,1.85);
+\node[font=\scriptsize,align=left,text=black!90,anchor=north west] at (0,-0.55) {no target rule can fire from round $s$ on;\\a rule fired at $s-1$ can still deliver a target\\in round $s$, which lasts at most $\ell$ rounds};
+% panel (b)
+\begin{axis}[at={(10.5cm,-0.9cm)},width=5.6cm,height=4.4cm,xmin=1.5,xmax=12.5,ymin=0,ymax=1.1,
+  xlabel={number of cells $K$},ylabel={value},xtick={2,4,...,12},
+  tick label style={font=\scriptsize},label style={font=\scriptsize},
+  legend style={font=\scriptsize,draw=none,fill=none,at={(0.46,-0.32)},anchor=north},legend cell align=left]
+\addplot[cverm,thick,mark=square*,mark size=1.6pt,domain=2:12,samples=11] {2/x};
+\addlegendentry{cell-trace and symmetric capacity $2/K$}
+\addplot[cblue,thick,mark=*,mark size=1.6pt,domain=2:12,samples=11] {1/x};
+\addlegendentry{localization index $1/K$}
+\draw[black!55,densely dashed] (axis cs:1.5,1)--(axis cs:12.5,1);
+\end{axis}
+\node[font=\bfseries,anchor=west] at (9.35,2.35) {(b)};
+\end{tikzpicture}
+\end{document}

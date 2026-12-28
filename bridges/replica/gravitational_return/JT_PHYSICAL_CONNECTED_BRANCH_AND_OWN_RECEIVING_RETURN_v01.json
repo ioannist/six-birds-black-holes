@@ -1,0 +1,111 @@
+{
+  "acceptance_input": {
+    "path": "review/execution/P6_JT_PHYSICAL_BRANCH_OWN_RECEIVING_ACCEPTANCE_INPUT_20261111_v01.json",
+    "sha256": "1aee5cd2da0bf84e145d1fc92410dd3ba76d385e6b54e4f4f424e82fb21f3d3a"
+  },
+  "after": {
+    "normalization": "Original endpoint is E[OWN F22], not mandatory Var(F22). Shared cap covariance and variance retained with coefficients -4,+10; combined finite-D b_D permits larger-bias cancellations. Actual lambda0=1 and 6-16+10 cancellation exclude raw-branch/annealed-denominator substitutions.",
+    "physical_branch": "Actual Bessel transfer at SAME endpoints and fixed clock/neck is uniformly dominated by a longer REAL transfer. Hadamard/gap/FK/bridge bounds give subfactorial m^(3m/4), exact eight-list sums and full physical-time contact numerator with a certified truncation inequality.",
+    "source_finding": "Actual individual thermal trace mean has negative bias at least const D^-2/3; canonical cap at least const D^-5/3, preserving existing centered covariance/leading return. Isospectral rotations cannot remove it. Not a full-F22 no-go."
+  },
+  "before": "Spin sewing was fixed-word and real contact sums did not give physical-time whole-branch convergence. Source mean scale/OWN receiving were not identified by matched covariance.",
+  "full_goal_complete": false,
+  "full_original_atom_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "target_gain_complete_original_first_connected_branch_at_physical_times",
+    "strategy_changing_actual_individual_cap_fractional_mean_bias",
+    "target_return_OWN_combined_normalization_without_extra_covariance_gate"
+  ],
+  "independent_review": {
+    "path": "review/P6_JT_PHYSICAL_BRANCH_OWN_RECEIVING_REVIEW_20261111_v01.md",
+    "sha256": "048d60daaa86195e4a3646a91e9e6e2a9c3a6e8a1b70f088ec8484e2e8c32a93"
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_executable_science_runs": 0,
+  "new_independent_reviews": 1,
+  "new_interfaces": [
+    {
+      "path": "review/work/P6_REPLICA/jt_dirac_connected_branch_dyson_summability_20261111/CONNECTED_BRANCH_DYSON_SUMMABILITY_INTERFACE_v01.json",
+      "sha256": "77f8722d58670433b3ba35026ca09ca61fefe812f4c7ce6810115a9780bb1feb"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_dirac_complex_time_annular_dyson_summability_20261111/COMPLEX_TIME_ANNULAR_SUMMABILITY_INTERFACE_v01.json",
+      "sha256": "8cc9abad06c1a2cd200e5ac9699ae18e9c389842c88ae623d158679238c00e5d"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_coupled_tfd_thermal_cap_fractional_bias_20261111/THERMAL_CAP_BIAS_INTERFACE_v01.json",
+      "sha256": "626583c29c2b164d0ee1e757281a960eb8e1098f54af157b4e13d922f45c20ec"
+    }
+  ],
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "new_proofs": [
+    {
+      "path": "review/work/P6_REPLICA/JTDiracConnectedBranchDysonSummability_20261111_v01.md",
+      "sha256": "37d547bda22ee04967372d52cb68d97b33c40a31d934fd35ee4045c9d330e3ad"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTDiracComplexTimeAnnularDysonSummability_20261111_v01.md",
+      "sha256": "f1b9b4138bf79bed055c6da90b31203c3b3a9e736651f77979fa6f4bf6368ea5"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDThermalCapFractionalBias_20261111_v01.md",
+      "sha256": "3508fc7452da1eebc2d2519d4ae1ddfb2954d625c619e7d490fe26146d35a4d9"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDOwnNormalizationTargetReturn_20261111_v01.md",
+      "sha256": "7010e8d2156f86cffb12c3edff0414628954ed0707bbd4d3bdee2b51ef946602"
+    }
+  ],
+  "next_construction": "Target ORIGINAL E[N/Z12^4] and exact same-source geometric return, not an extra Var(F22) prerequisite. The first-branch physical-time sum is PAID. Preserve exact finite-D combined b_D and lambda0=1: individual fractional cap biases can cancel; their separate finite genus limits are not mandatory. Actual interacting coefficient/cap UI/shared-source/topology weighting still unpaid. Current clipped source has a proved individual-cap D^-5/3 mean bias, so do not reuse a conventional cap genus ansatz. Source owner now tries an actual heat-localized L2 response/Parseval tail, weaker than unneeded energy variation. Root considers a genuinely new positive before-input density-deformation carrier (same canonical fields/contact/clock) with exact scalar mean and actual whole-observable C2 laws; old source results remain scoped to their law until an explicit new return. All higher-genus/saddle/remainder, physical S0/b0/global, finite/island/independence and external duties remain. No automatic prototype/smoothing/accepted-review cascade.",
+  "novelty": "project-specific proved coverage; no literature-priority assertion",
+  "old_producers_replayed": 0,
+  "original_endpoint": "Same-source interacting combined two-JT TFD whole1L union1R; OWN-normalized F22=N/Z12(beta)^4, original source-ensemble mean and connected interpretation.",
+  "recorded_utc": "2026-11-11T04:34:44.884425+00:00",
+  "repeated_accepted_reviews": 0,
+  "schema": "jt-physical-connected-branch-and-own-receiving-return-v1",
+  "scope": {
+    "analytic": "raw first-branch numerator entire in lambda, holomorphic physical strips; explicit total-degree error; no normalized-entire-through-cap-zeros claim",
+    "geometry": "declared first BH1 cylinder1-3 plus six disks only; full twist/radial/neck integrations and complete contact sum",
+    "physical": "fixed positive C,beta,a1,a2,b0 and finite Dirac species; every finite real t,tprime; compact thermal/time domains",
+    "receiving": "exact finite-source N/Z^4 remainder; conditional combined coefficient with cap-square UI; no finite individual-bias requirement or assumed interacting matching",
+    "source_bias": "literal current q-loggas plus ENTIRE clipped Ward push and final clip, D first; individual free factor cap only"
+  },
+  "six_birds_certificate": {
+    "applicability": "Same fixed-b/endpoints before integration, actual positive collars/Dirac phases and full list combinatorics; actual infinite mode clips and both edge signs; OWN joint numerator/cap record.",
+    "diagnosis": "Missing complex-transfer domination and dropped normalization information, plus unproved cap mean ansatz; stronger full-F22 variance had become an unnecessary gate.",
+    "independent_laws": [
+      "actual Bessel I/K spectral contour and real conditional-density lower comparison",
+      "Hadamard determinant and adjacent-arc Gaussian bridge variance",
+      "verified analytic one-cut contour cumulant expansion and native soft-edge universality",
+      "exact reciprocal Taylor law with UI remainder and actual zero-contact whole-system purity"
+    ],
+    "return": "Complete physical-time raw first-branch functional; precise original combined receiving target and actual scalar-input failure, without claiming source/geometric matching."
+  },
+  "status": "ACCEPTED_complete_physical_time_first_branch_raw_contact_sum_actual_individual_cap_fractional_bias_and_exact_OWN_combined_receiving",
+  "unchanged_accepted_components": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_FULL_MIXED_RESPONSE_SPIN_CONCENTRATION_RETURN_v01.json",
+      "sha256": "262ba6e5a5d03ec8a212913e31a86fe392943d72c0d836879693c27b4658efd3"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_DIRAC_JOINT_EVEN_MARKED_OPERATOR_SOURCE_RETURN_v01.json",
+      "sha256": "fdbb187e63db95b9af24919fc5630ccba2db231bfbda29f74bae61560ac25270"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_GEOMETRIC_CAP_AND_ACTUAL_DIRAC_SPECTRAL_SOURCE_RETURN_v01.json",
+      "sha256": "8e21f9ecf5fef48868da922d062ed9016c5257dac1551d3853bafa6960f63bfa"
+    }
+  ],
+  "unpaid_original_duties": [
+    "same-source full OWN-normalized geometric equality",
+    "actual interacting combined coefficient and cap UI/remainder",
+    "source weighting and other connected/genus/saddle/remainder terms",
+    "physical S0/finite-scale identification",
+    "b0/global spin/UV completion",
+    "original finite/island and source selection/independence",
+    "external matching physical adapters"
+  ]
+}

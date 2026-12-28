@@ -1,0 +1,80 @@
+{
+  "schema": "bh-curvature-return-contract-v1",
+  "milestone": "P7.CURVATURE",
+  "status": "frozen_protocol",
+  "original_criterion": "All three payloads constructed; route-union estimates and witness-escape controls retained; compactness alone insufficient.",
+  "construction": "Fix accepted stationary EF experiment except mesh. Native P43 K=2^(j+2) fixes h=R/K independently of capacities/curvature; original cell c is SAME sampler acquisition c. Pull derived actual angular sectional curvature through that full sample to an actual Hermitian diagonal observable on original routeDensity.",
+  "payloads": [
+    "Actual original symmetric capacities tend0 with explicit4/K bound and route-union controls.",
+    "Actual density curvature expectation is bounded below by (M/R^3)*K^2 and tends+infinity; original smooth density tends2M/R^3. Actual terminal-cell probability tends0 and conditional full internal state is the genuine plus density.",
+    "Fixed Bool-pool all-test return carries valid cell quantum state, capacity, original analytic sign and bounded curvature with exact raw infinity decoding; original three-process quotient has actual extended-curvature F36 boundary completion."
+  ],
+  "scope": "Declared stationary fixed-policy EF geometry/P43 finite-volume coupling. Angular-plane sectional curvature, not all-plane or Kretschmann bound; extended curvature completion does not imply finite curvature, metric extension or singularity resolution.",
+  "cached_quantum_source": "certificates/witness_return_v2.json",
+  "cached_original_controls": "certificates/singularity_v1/models.json",
+  "selected_cells": [
+    4,
+    8,
+    16
+  ],
+  "geometries": [
+    {
+      "name": "neutral",
+      "M": "1",
+      "R": "3/2",
+      "kappa": "1"
+    },
+    {
+      "name": "scaled_clock",
+      "M": "2",
+      "R": "5/3",
+      "kappa": "3/2"
+    },
+    {
+      "name": "short_ray",
+      "M": "1",
+      "R": "1/2",
+      "kappa": "2"
+    }
+  ],
+  "angles": "v0=phi0=0,theta0=pi/2; exact symbolic sin=1/cos=0",
+  "finite_protocol": "Read hash-bound cached actual original densities/raw vectors and capacity bills; compute only NEW mesh/actual angular-Riemann readouts/weighted trace/terminal conditioning/clock/new curvature controls. No parent producer or full source/model/audit/control rerun.",
+  "controls": [
+    "Final positive-radius event is not absent endpoint or retained receipt.",
+    "Original cell order retained; zero cell is outer, final is inner.",
+    "Vanishing cell probabilities do not imply a bounded mean of growing curvature.",
+    "Exact terminal off-diagonals required for plus density.",
+    "Original coherent span retains a fully cell-localized needle, whose curvature is finite at the outer cell.",
+    "Product zero-vector validity escape and old plus/minus sign obstruction remain; extended-curvature descent does not repair sign.",
+    "Bounded code0 decodes as positive infinity using extended arithmetic, not real totalized inverse."
+  ],
+  "retained_original_obligations": [
+    "P9.TRANSLATION/P9.RESIDUE physical observer, operation/resource/J_D, global and evaporation recognition.",
+    "P9.SMOOTHNESS actual infalling correlations and smoothness; null affine clock is not a person proper time.",
+    "P7.C2_ADAPTER external Lorentzian family/regime/patch matching."
+  ],
+  "accepted_reviews_repeated": false,
+  "old_model_or_canonical_build_repeated": false,
+  "parent_evidence": [
+    {
+      "path": "review/execution/P7_EXIT_LIMIT_ACCEPTANCE_v01.json",
+      "sha256": "f0ca787d872d6861356d2701ab0d531a2e3a40617092b56c738a5826275c0a2a"
+    },
+    {
+      "path": "review/execution/P7_CALIBRATION_ACCEPTANCE_v01.json",
+      "sha256": "114306a3bad14bfac7babbd69251a660bf9d0e7eddfebc7aac0fa3f4fd5bb8f6"
+    },
+    {
+      "path": "certificates/witness_return_v2.json",
+      "sha256": "f077d563140b32c4f8d41d1069a777528a2c1c47f5cb232849299dc0dd15bf47"
+    },
+    {
+      "path": "certificates/singularity_v1/models.json",
+      "sha256": "ade1a0e526f291c88d67022269143b8813268f2c396d668c89dc3c2640e9aad7"
+    },
+    {
+      "path": "docs/sources/P7_CALIBRATION_SOURCES.json",
+      "sha256": "253ddf4d43e859b57aece5af6e37b8ea284e22b2108267e485b1f36c0343b784"
+    }
+  ]
+}

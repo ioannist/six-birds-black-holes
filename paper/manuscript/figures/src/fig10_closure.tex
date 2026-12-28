@@ -1,0 +1,41 @@
+% A diagram of Theorem thm:closure as stated in Sections 1 and 3; no computed values.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\definecolor{cblue}{gray}{0.12}
+\definecolor{cverm}{gray}{0.30}
+\definecolor{cgrey}{gray}{0.55}
+\definecolor{cgreen}{gray}{0.18}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[
+  pr/.style={draw,thick,cblue,rounded corners=2pt,text width=4.05cm,align=flush left,inner sep=4.5pt,text=black,fill=white},
+  der/.style={draw,very thick,black,rounded corners=2pt,text width=5.15cm,align=flush left,inner sep=4.5pt,text=black,fill=white},
+  asm/.style={draw,thick,cgreen,rounded corners=2pt,text width=5.15cm,align=flush left,inner sep=4.5pt,text=black,fill=black!6},
+  ar/.style={-{Stealth[length=6pt]},thick}]
+\node[font=\bfseries,text=cblue] at (0,3.85) {premises};
+\node[pr] (p1) at (0,2.70) {\textbf{1. Rows.} Actual next-step rows agree with the finite island law \(K_{\mathrm{isl}}\) on every row of positive probability.};
+\node[pr] (p2) at (0,0.65) {\textbf{2. Bell.} At the chosen cut, YES probability is at least \(1-\delta\) on the named pair, reference retained.};
+\node[pr] (p3) at (0,-1.45) {\textbf{3. Ancillas.} Ancilla cap is at least the number of diary qubits.};
+
+\node[draw,very thick,minimum width=2.55cm,minimum height=1.40cm,align=center,fill=black!8] (T) at (4.35,0.65) {conditional\\closure theorem\\{\scriptsize\itshape Lean-core}};
+\draw[ar,cblue] (p1.east)--([yshift=0.38cm]T.west);
+\draw[ar,cblue] (p2.east)--(T.west);
+\draw[ar,cblue] (p3.east)--([yshift=-0.38cm]T.west);
+
+\node[font=\bfseries,text=black] at (9.35,3.85) {derived vs.\ assembled outputs};
+\node[der] (d1) at (9.35,2.75) {\textbf{Derived (premise 1 + determinism):} zero intrinsic prediction deficit~(a) and exact KL-optimal kernel characterization.};
+\node[asm] (a1) at (9.35,0.65) {\textbf{Assembled certificate (zero residual):} packages derived~(a) with supplied row agreement~(b) and Bell bound~(f), plus separately proved least interior-access budgets~(c)--(e).};
+\draw[ar,black] (T.east)--(d1.west);
+\draw[ar,cgreen] (T.east)--(a1.west);
+
+\node[draw,thick,dashed,rounded corners=2pt,text width=5.15cm,align=flush left,inner sep=4.5pt,fill=black!3] (R) at (9.35,-1.45) {\textbf{Derived (legality + premise 3 only):} from coherent recovery onset, an explicit native code attains least decoding depth at the fixed cap.};
+\node[draw,thick,dashed,rounded corners=2pt,align=center,inner sep=3.5pt,font=\scriptsize] (LC) at (4.35,-1.45) {legality and the cap\\premise only};
+\draw[ar,dashed,black!80] (p3.east) -- ++(0.32,0) |- (LC.west);
+\draw[ar,dashed,black!80] (LC.east)--(R.west);
+\end{tikzpicture}
+\end{document}

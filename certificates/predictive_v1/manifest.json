@@ -1,0 +1,14 @@
+{
+  "artifacts": {
+    "certificates/predictive_v1/models.json": "ee2dd5b485016ed67d44f4ed8a0bd61a62242736d835e69d6884f088ee7809db"
+  },
+  "sources": {
+    "scripts/run_predictive_models.py": "755d08dccbc949ce53c1ae256a968509a4d6514b9e3d310177fa287c6c04ef51",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/multiwire_programs.py": "ed44228636e47a99056f554318975d37eea2ee30c454e4afd937c4a952f37060",
+    "src/six_birds_bh/predictive.py": "cb2e0dd2b671e3da6c68bb1cada22331010a83b5716f1644c530aa7055be7980",
+    "src/six_birds_bh/recorded_instruments.py": "179b52a492698c9027cdf4cc9d54be774d7674398b4ab538ea0a16ef25ec9ec6",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9",
+    "src/six_birds_bh/tomography.py": "27df1e26d133eb44fac3588a145878173a4536b651e824323d51edda783f1f30"
+  }
+}

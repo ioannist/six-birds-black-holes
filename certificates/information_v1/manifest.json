@@ -1,0 +1,10 @@
+{
+  "artifacts": {
+    "certificates/information_v1/models.json": "3d2f8fcb36e8df013e7a1be7988eff08fdb86c9c90137bb5207a49ada887ad02"
+  },
+  "sources": {
+    "certificates/small_v1/models.json": "d28312008c85e05eabd44dae3caa9220741914e32b631c7538e34b6de8820e26",
+    "scripts/run_information_models.py": "9dca457a73b47e9d0c78a3fb5e4eb5e2d7c847f221c228ed268ffe2be6bb05b9",
+    "src/six_birds_bh/information.py": "835bba11a9a2012d8f6319f88126e46d7029f54c345648b2322dfa0fce12d77c"
+  }
+}

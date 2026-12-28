@@ -1,0 +1,57 @@
+{
+  "schema": "scrambling-source-contract-v1",
+  "milestone": "P6.SCR_SOURCE",
+  "status": "accepted_proved_declared_MM_relative_frame_design",
+  "original_criterion": "Gravitational design order/error exposed; decoupling/fluctuation bounds; hardness and smoothness remain independent inputs.",
+  "original_milestone_complete": true,
+  "gravitational_source": {
+    "model": "Accepted MM topological gravity, fixedZ=N>=1,2N EOW species,fullGram X\u2020X of X=[R C], independent square Gaussian blocks",
+    "observable": "U=A^-1/2 K B^-1/2=Q_R\u2020Q_C from retained diagonal Grams A,B and crossGramK; total Borel null extensionI",
+    "law": "Haar U(N), independent of diagonal blocks; ensemble property over retained alpha, not per-fixed-alpha randomness",
+    "design": "Every finite balanced unitary moment order t has full diamond error0; conditional genus cutoff error0",
+    "boundary_protocol": "New coherent orthonormal-frame input/output basis-change experiment; differs from normalized rawGaussian tensor and MM zero-Hamiltonian time evolution"
+  },
+  "finite_original_return": {
+    "domain": "n>=4,physicalN=2^n, original H/S/T/CX NativeHistory(order,L,zeroDepth)",
+    "construction": "Measurable finite eta-net selector after global phase removal, exactcommon-length padding by identity words of lengths2and5, gravitational pushforward prior",
+    "moment_error": "e_t<=min(2,2*t*eta)",
+    "prior": "New declared finite source; NOT uniform iid nativeHistoryLaw. Old iid hiddenness/profile probabilities do not transfer.",
+    "coupling": "One retained originalG/history across all observation clocks; actual Ref/EF and declared catalog retained"
+  },
+  "decoupling": {
+    "source": "Original Phi_RefD tensor Phi_EF,F tensor zeroZ; Uonlyphysical;N=rfz=ab;complementB*EF",
+    "haar_mean_energy": "mu2=a*(b^2-1)*(r^2-1)/(r^2*(N^2-1)),N>1",
+    "design_mean_error": "epsilon_h<=min((1-1/r^2)*e2,N*sqrt(1-1/r^2)*gamma/(r*f))",
+    "trace_tail": "P(||D||1>x)<=min(1,r*b*f*(mu2+epsilon_h)/x^2)",
+    "recovery": "Finite CPTP exists with squared Bell fidelity>=(1-||D||1/2)^2; ifXi<=delta_fail*theta^2 then F_e>=1-theta withfailure<=delta_fail",
+    "boundaries": "r1 or b1 actualdefect0 for everyU;N1 handleddirectly"
+  },
+  "fluctuations": {
+    "input_ranks": "Conditioned classicalq1, conditioned quantumq=r, operational formationpurifiedq=rf are distinct",
+    "purity": "pH(q)=beta+alpha/q, rankceilingk=min(a,bq)",
+    "entropy_tail": "P(log(k)-H2>=s)<=min(1,(k*pH(q)-1+k*epsilonP)/(exp(s)-1));epsilonP<=min(e2,(N/q)*gamma)",
+    "grid": "Original nearest-up lower bin margin; qubit integer ceiling margin1/(2j)bit; all T clocks/C catalog labels cost explicit union sum",
+    "zero_error": "Exact design retains finite-size fluctuations; no exact tropical/conditional rows inferred"
+  },
+  "mechanization_boundary": "Lean proves full-Gram relative-unitary/gauge algebra and actual finite-state complement/HS/zero/Markov returns. Gaussian Haar law, measurable finite native-net approximation, two-copy integration and trace-norm inequalities, entropy margins and approximate CPTP Uhlmann/Fuchs return are explicit mathematical derivations/import applications, not new kernel probability/diamond/fidelity formalizations.",
+  "source_derivations": [
+    "review/work/P6_SCR_SOURCE/DecouplingAndFluctuations.md",
+    "review/work/P6_SCR_SOURCE/RelativeFrameDesign.md"
+  ],
+  "scoped_component_check": "review/execution/P6_SCR_SOURCE_v01/SCOPED_COMPONENT_CHECK.json",
+  "new_exact_model": "certificates/scrambling_source_v1.json",
+  "model_receipt": "review/execution/P6_SCR_SOURCE_v01/SCRAMBLING_TOY_a1.json",
+  "not_claimed": [
+    "MM Lorentzian evaporation or localUV control implementation",
+    "Equality with old raw-block preparation or primary iid nativeprior",
+    "Logical AandXandnotGamma independence witness or final source selection",
+    "Decoder hardness/nonClifford resources or infaller smoothness",
+    "NearPage vanishing, exact islandlaw, or new kernel Haar/Uhlmann probability proof"
+  ],
+  "retained_physical_obligations": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "optional_empirical_catalog_estimate_not_needed_for_acceptance": true,
+  "accepted_reviews_repeated": false,
+  "independent_review": "review/P6_SCR_SOURCE_ACCEPTANCE_REVIEW_v01.md",
+  "independent_review_sha256": "12d94c40d16cee58740601e7fa4c82d703de8ca898cc50fabe816704a4aacb3a",
+  "retained_scrambling_obligations": "closure/scrambling_source/RETAINED_OBLIGATIONS.json"
+}

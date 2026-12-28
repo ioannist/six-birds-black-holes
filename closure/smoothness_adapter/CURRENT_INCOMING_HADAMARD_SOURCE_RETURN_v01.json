@@ -1,0 +1,137 @@
+{
+  "schema": "six-birds-bh-local-mathematical-input-return-v01",
+  "id": "CURRENT_INCOMING_HADAMARD_SOURCE_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_SAME_INCOMING_STATE_PROTECTED_COMPACT_BULK_HADAMARD_AND_LOCAL_MARGINAL_FIELD_CRITERION",
+  "accepted_utc": "2026-11-17T05:24:50.924045+00:00",
+  "statement": "For each fixed sufficiently weak accepted current-enriched static preparation and protected compact regular consumer of its prescribed smooth forming development, the SAME actual h_in map constructed from advanced bulk tests is a positive quasifree Hadamard state with actual EOM/CCR, exact static-past ground restriction and the original stationary incoming/reference host. Its fixed-prescription local Wick/stress is smooth. The existing local-horizon adapter supplies finite cap-supported modes and the original completed marginal Bell criterion at its unchanged LOCAL FIELD scope.",
+  "input_scope": {
+    "initial_preparation": {
+      "path": "closure/smoothness_adapter/CURRENT_ENRICHED_FLUX_STATIC_SOURCE_RETURN_v01.json",
+      "sha256": "88c348b19c8e1a6dd660644a5f27e4d320ae532f074c55643f68798dd65c02e8"
+    },
+    "same_preparation_smoothness": {
+      "path": "closure/smoothness_adapter/CURRENT_FLUX_FORMING_STATE_RETURN_v01.json",
+      "sha256": "b1b01402eb21bdbbe0426546d002243936057500fe1e020fa1c450f506c9453d"
+    },
+    "regular_incoming_state": {
+      "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/DERIVATION.md",
+      "sha256": "bc1cbfeb4c3f2bcac4251a005088e49b407ee0e0ec6906f4c245aec4f86e6f82"
+    },
+    "stationary_incoming_spectral_theory": {
+      "path": "review/work/P9_SMOOTHNESS/actual_radial_in_state_return_2225/ActualRadialIncomingGroundAndFormingCompletionStop_v01.md",
+      "sha256": "ff3328fdfed182c1db94f082ff7402caccc25bc01dccd3ac6e37dc656d736074"
+    },
+    "geometry": "Same prescribed G=-C(r)^2[F_s(r)-2m(v)/r]dv^2+2C(r)dvdr+r^2dOmega^2, unchanged smooth nonnegative pulse and complete actual areal potentials; no claim that G solves future Einstein equations.",
+    "quantifiers": "Each fixed actual member and each stated protected compact regular bulk domain. Constants may depend on member, compact domain and finite order; no uniform all-orders family constant.",
+    "references": "Actual stationary incoming/current vectors and both quantum covariance legs retained. No product identity for arbitrary already correlated original histories."
+  },
+  "independent_laws": [
+    "Accepted current-index elliptic/free-source estimates with translated-cutoff uniformity for the actual solution.",
+    "Localized Landau interpolation: fifth-jet AF decay plus uniform high local derivatives gives weak all-order decay, with the real areal-coordinate loss.",
+    "Exact all-angular characteristic evolution with integrable real-principal symbol; convergent Hamilton flow and mixed-seminorm Borel/FIO construction.",
+    "Actual static spectral identification, HLS massless half-norm price and inhomogeneous null-energy Duhamel law.",
+    "Positivity, actual EOM/CCR and orientation return to the full Hadamard wavefront relation."
+  ],
+  "changed_applicability": [
+    "Uniform high local bounds belong to the SAME elliptic solution, not to arbitrary locally smooth AF5 functions; disjoint-spike false control distinguishes them.",
+    "No all-orders weighted AF expansion or smooth timelike conformal completion is assumed. The derived weak all-order coefficients are enough for weighted-integrable symbol seminorms.",
+    "Transport amplitudes have bounded symbol seminorms and nonzero limits. Their derivatives and generator-weighted residuals have weighted L1 bounds. U-independent diagonal cutoffs preserve that distinction.",
+    "The smoothing residual is priced in the actual host through BOTH kappa_s(R) and -kappa_s(D E_adv R), including residual_u. The three-dimensional shell and r^1/2 HLS price leave an integrable tail.",
+    "Finite-angular positive-k packets identify the same strong Bochner map; no monochromatic limit, unrestricted-radiation norm or forming onto-scattering assumption."
+  ],
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/INCOMING_HADAMARD_RETURN_WORKING.md",
+    "sha256": "e3ebb4bc20b6da1acb9f944c24dd3c1ae96435361bbf99038e0b70ea1300f61e"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/INCOMING_HADAMARD_SELF_PASS.md",
+    "sha256": "a9a05d3f207f20b6177a4f5903cc48b29d1c97e1ed246dd9360c56eb664a8c62"
+  },
+  "source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/INCOMING_HADAMARD_SOURCE_PINS.json",
+    "sha256": "1ecac3f4d9f23ef16ad326fe1385b629ad9967727ef9aedf3bc238564dc0c489"
+  },
+  "regular_state_packet": {
+    "DERIVATION.md": {
+      "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/DERIVATION.md",
+      "sha256": "bc1cbfeb4c3f2bcac4251a005088e49b407ee0e0ec6906f4c245aec4f86e6f82"
+    },
+    "RESULT.md": {
+      "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/RESULT.md",
+      "sha256": "f3ddaa3950aa0b9dfe3e2aa4352c4f87716bf048513b67028668d0c1a4f2be9c"
+    },
+    "SELF_PASS.md": {
+      "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/SELF_PASS.md",
+      "sha256": "7035d2e5e479e5390c4f141f46d6f184aec2b3fa0d261483d94b2977d58d6ed1"
+    },
+    "SOURCE_PINS.json": {
+      "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/SOURCE_PINS.json",
+      "sha256": "f9899f8a1b9ddf9ef410e8a86ae4f9ab356e33398b1662cb49c4a917c64d4f31"
+    }
+  },
+  "independent_acceptance": {
+    "path": "review/P9_INCOMING_HADAMARD_RETURN_REVIEW_20261117_v01.md",
+    "sha256": "faccb3dfc3e709ca9d49bd8ef97e4126830eab8dd9579776d553480839c17266"
+  },
+  "review_lifecycle": {
+    "owner": "/root/current_flux_static_acceptance_20261117",
+    "status": "COMPLETE_ACCEPT_ROOT_READ_FULL_AND_INTEGRATED",
+    "scope": "ONE changed incoming Hadamard/source and local marginal-field applicability question. Accepted static/cone/field parents carried; no repeat parent review.",
+    "routine_clarifications": "Within the same review: inhomogeneous Duhamel energy and bounded-amplitude versus weighted-L1 derivative/residual Borel distinction. No second full review.",
+    "accepted_parent_reviews_repeated": 0,
+    "process_review": false
+  },
+  "checks": {
+    "script": {
+      "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/check_incoming_hadamard_law.py",
+      "sha256": "b5f4bd447a6e59b5b766629bb6d2c4ea0c237efd8685a71f1495f82a7643f3a9"
+    },
+    "receipt": {
+      "path": "review/work/P9_SMOOTHNESS/actual_incoming_preparation_return_20261117/INCOMING_HADAMARD_EXACT_CONTROLS.json",
+      "sha256": "0d1ca9ef0096cd4682ea1f53c3ad26534eebbc8c9d5cf66f83e106283a2c3a80"
+    },
+    "status": "PASS",
+    "new_exact_groups": 4,
+    "candidate_input_pins_checked": 14,
+    "candidate_output_pins_checked": 4,
+    "reviewed_artifact_hashes_checked": 8,
+    "root_read_full_proof_and_report": true,
+    "accepted_parent_controls_rerun": 0,
+    "builds_or_suites_rerun": 0,
+    "scope": "Finite exact controls support only the stated identities and false-target distinctions; analytic validity is the written proof and focused independent acceptance."
+  },
+  "same_action_source_return": {
+    "existing_law": {
+      "path": "review/work/P9_SMOOTHNESS/actual_moving_composition_return_20261117/FluxQuantumStressReturn_WORKING.md",
+      "sha256": "3e555f7a7d8baea1682415170d4a45e8aa3719ed65db9632b0d767d785cbb84a"
+    },
+    "scope": "On the protected current-free spherical branch, the now smooth actual f_a determines F_em=(4H0_s-4sum f_a V_a_s)P. Radial dF_em=0 and actual Gauss law solve the mean A/P equations. Delta p_t=-(r/2)sum f_a V_a_r supplies the opposite profile Ward force. This reuses the accepted universal action identity for the NEW state, on GIVEN G, not an evolving Einstein-source norm."
+  },
+  "local_field_return": {
+    "adapter": {
+      "path": "closure/smoothness_adapter/ACTUAL_LOCAL_HORIZON_FIELD_ADAPTER_RETURN_v01.json",
+      "sha256": "46ad0105622b035dfcb98f4708daee2a02b52ff52bc314538ddf4ca495cf5176"
+    },
+    "conclusion": "Finite smooth cap-supported exterior/interior canonical pairs in this same state, squared TMS fidelity>399/400 and unconditional completed marginal Bell YES>1199/1620>7/10, at qualitative finite parameter choices.",
+    "not_original_full_instrument": "No numerical old16 fixed smear comparison, unknown joint DF/Ref/ORIGINAL_E_F or exterior-record process, original actual acquisition/calendar/controller/resource/encoded-history return is supplied."
+  },
+  "old_source_relation": "This is a compatible incoming state, different from the old areal-cone covariance. Its protected-interior accepted results and whole-cone nonextension remain unchanged; no equality of complete source histories or new whole-cone ambient extension theorem is claimed.",
+  "not_paid": [
+    "Full original joint input/reference instrument and actual loaded material/controller work, budget, calibration and process-error return.",
+    "Actual constrained coupled Einstein/core/state history, finite-grade causal null-stress differences, and original finite-calendar continuation.",
+    "Historical old-density/source-specific and neutral thermodynamic consumers; whole radiation/late/global/endpoint duties.",
+    "Complete full4D/transverse recognition duty or external physical C4."
+  ],
+  "classification": "DIRECT_ACTUAL_INCOMING_SOURCE_APPLICABILITY_GAIN; ZERO_ORIGINAL85_OR_FULL_DUTY_CREDIT",
+  "new_accepted_mathematical_inputs": 1,
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_core_physical_children": 0,
+  "new_accepted_model_families": 0,
+  "new_Lean_exports": 0,
+  "new_independent_acceptance_reviews": 1,
+  "accepted_parent_reviews_repeated": 0,
+  "new_Fable_calls": 0,
+  "full_goal_complete": false,
+  "next_action": "Use this accepted compatible incoming state/source as an actual input to ONE constrained coupled formation/source or original loaded-instrument construction. The next result must earn a source-specific causal quantitative/coupled return on the original finite history, or an actual original-domain obstruction, rather than another Hadamard/AF/threshold/sector/jet/source-value helper. All old-source and full physical duties/C4 remain explicit."
+}

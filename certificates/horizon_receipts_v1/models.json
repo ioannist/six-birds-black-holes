@@ -1,0 +1,1453 @@
+{
+  "alphabet": [
+    "fetch01",
+    "fetch10",
+    "fetch0",
+    "rent",
+    "observe",
+    "compile",
+    "audit",
+    "maintain",
+    "install"
+  ],
+  "current_reached_classes": 1,
+  "emission_order": [
+    2,
+    0,
+    1
+  ],
+  "exhaustive_acquisitions": [
+    {
+      "accepted": 1,
+      "budget": 0,
+      "installed": 0,
+      "max_length": 4,
+      "result_sha256": "97d5ec0418c9cccc612b7309526d74de4bde4b07ada86b46a7021872e0f68022",
+      "words": 7381
+    },
+    {
+      "accepted": 277,
+      "budget": 3,
+      "installed": 0,
+      "max_length": 4,
+      "result_sha256": "5baf843ca1151ceb516e44549fef95d44083e6625309d11afabeb9724a37685f",
+      "words": 7381
+    },
+    {
+      "accepted": 1762,
+      "budget": 5,
+      "installed": 0,
+      "max_length": 4,
+      "result_sha256": "1d62c82028d3de19791de0258ec115b2bfbf89c2b7c5521207f940cace822ede",
+      "words": 7381
+    },
+    {
+      "accepted": 1767,
+      "budget": 6,
+      "installed": 5,
+      "max_length": 4,
+      "result_sha256": "aa09a538a3b2fa4adf0d9b8838744449bf4f4f49686902f4497123de40f0ab5e",
+      "words": 7381
+    },
+    {
+      "accepted": 1767,
+      "budget": 9,
+      "installed": 5,
+      "max_length": 4,
+      "result_sha256": "aa09a538a3b2fa4adf0d9b8838744449bf4f4f49686902f4497123de40f0ab5e",
+      "words": 7381
+    }
+  ],
+  "failed_guard_controls": [
+    {
+      "commands": [
+        "install"
+      ],
+      "name": "empty_install",
+      "result": null
+    },
+    {
+      "commands": [
+        "compile",
+        "maintain",
+        "install"
+      ],
+      "name": "no_audit",
+      "result": null
+    },
+    {
+      "commands": [
+        "compile",
+        "audit",
+        "install"
+      ],
+      "name": "no_maintenance",
+      "result": null
+    },
+    {
+      "commands": [
+        "fetch01",
+        "observe",
+        "install"
+      ],
+      "name": "no_apparatus",
+      "result": null
+    },
+    {
+      "commands": [
+        "fetch0",
+        "rent",
+        "observe",
+        "install"
+      ],
+      "name": "bad_code",
+      "result": null
+    },
+    {
+      "commands": [
+        "fetch10",
+        "rent",
+        "observe",
+        "install"
+      ],
+      "name": "correct_unregistered_code",
+      "result": null
+    }
+  ],
+  "holonomy": {
+    "acquisition_signature_equal": false,
+    "price_incomparable": true,
+    "same_current": true,
+    "same_interface_price": true,
+    "same_program": true,
+    "same_scalar_price": true,
+    "same_structural_cost": true,
+    "source_kinds_equal": false
+  },
+  "native_programs": [
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": []
+    },
+    {
+      "columns": [
+        0,
+        5,
+        2,
+        7,
+        4,
+        1,
+        6,
+        3
+      ],
+      "goal": false,
+      "program": [
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        6,
+        7,
+        4,
+        5,
+        2,
+        3
+      ],
+      "goal": false,
+      "program": [
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        0,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        0,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        1,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        1,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        2,
+        7,
+        4,
+        1,
+        6,
+        3
+      ],
+      "goal": false,
+      "program": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        6,
+        7,
+        4,
+        5,
+        2,
+        3
+      ],
+      "goal": false,
+      "program": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        6,
+        7,
+        4,
+        5,
+        2,
+        3
+      ],
+      "goal": false,
+      "program": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        2,
+        7,
+        4,
+        1,
+        6,
+        3
+      ],
+      "goal": false,
+      "program": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        6,
+        7,
+        4,
+        5,
+        2,
+        3
+      ],
+      "goal": false,
+      "program": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        2,
+        7,
+        4,
+        1,
+        6,
+        3
+      ],
+      "goal": false,
+      "program": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        2,
+        7,
+        4,
+        1,
+        6,
+        3
+      ],
+      "goal": false,
+      "program": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        6,
+        7,
+        4,
+        5,
+        2,
+        3
+      ],
+      "goal": false,
+      "program": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "columns": [
+        0,
+        5,
+        6,
+        3,
+        4,
+        1,
+        2,
+        7
+      ],
+      "goal": true,
+      "program": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "goal": false,
+      "program": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "native_serial_depth": 2,
+  "observation_horizon": 1,
+  "physical_wires": 3,
+  "price_axes": [
+    "assumptions",
+    "sourceAccess",
+    "interfaceCost",
+    "apparatusCost",
+    "computation",
+    "auditCost",
+    "maintenance",
+    "observerCost",
+    "residualDebt"
+  ],
+  "program": [
+    0,
+    1
+  ],
+  "routes": [
+    {
+      "budget_runs": [
+        {
+          "budget": 0,
+          "result": null
+        },
+        {
+          "budget": 1,
+          "result": null
+        },
+        {
+          "budget": 2,
+          "result": null
+        },
+        {
+          "budget": 3,
+          "result": null
+        },
+        {
+          "budget": 4,
+          "result": null
+        },
+        {
+          "budget": 5,
+          "result": null
+        },
+        {
+          "budget": 6,
+          "result": {
+            "apparatusReady": true,
+            "buffer": [
+              0,
+              1
+            ],
+            "checked": true,
+            "external": true,
+            "history": [
+              "fetch01",
+              "rent",
+              "observe",
+              "install"
+            ],
+            "installed": [
+              0,
+              1
+            ],
+            "maintained": false,
+            "price": [
+              0,
+              1,
+              3,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "budget": 7,
+          "result": {
+            "apparatusReady": true,
+            "buffer": [
+              0,
+              1
+            ],
+            "checked": true,
+            "external": true,
+            "history": [
+              "fetch01",
+              "rent",
+              "observe",
+              "install"
+            ],
+            "installed": [
+              0,
+              1
+            ],
+            "maintained": false,
+            "price": [
+              0,
+              1,
+              3,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "budget": 8,
+          "result": {
+            "apparatusReady": true,
+            "buffer": [
+              0,
+              1
+            ],
+            "checked": true,
+            "external": true,
+            "history": [
+              "fetch01",
+              "rent",
+              "observe",
+              "install"
+            ],
+            "installed": [
+              0,
+              1
+            ],
+            "maintained": false,
+            "price": [
+              0,
+              1,
+              3,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "budget": 9,
+          "result": {
+            "apparatusReady": true,
+            "buffer": [
+              0,
+              1
+            ],
+            "checked": true,
+            "external": true,
+            "history": [
+              "fetch01",
+              "rent",
+              "observe",
+              "install"
+            ],
+            "installed": [
+              0,
+              1
+            ],
+            "maintained": false,
+            "price": [
+              0,
+              1,
+              3,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "commands": [
+        "fetch01",
+        "rent",
+        "observe",
+        "install"
+      ],
+      "final": {
+        "apparatusReady": true,
+        "buffer": [
+          0,
+          1
+        ],
+        "checked": true,
+        "external": true,
+        "history": [
+          "fetch01",
+          "rent",
+          "observe",
+          "install"
+        ],
+        "installed": [
+          0,
+          1
+        ],
+        "maintained": false,
+        "price": [
+          0,
+          1,
+          3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "historical_interface_price": 3,
+      "name": "external",
+      "native": [
+        {
+          "current_sector": 1,
+          "initial": 1,
+          "prepared": 5,
+          "source": 0,
+          "terminal_emission_order": 3,
+          "terminal_physical_order": 5
+        },
+        {
+          "current_sector": 1,
+          "initial": 2,
+          "prepared": 6,
+          "source": 1,
+          "terminal_emission_order": 5,
+          "terminal_physical_order": 6
+        }
+      ],
+      "prefixes": [
+        {
+          "apparatusReady": false,
+          "buffer": null,
+          "checked": false,
+          "external": false,
+          "history": [],
+          "installed": null,
+          "maintained": false,
+          "price": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "apparatusReady": false,
+          "buffer": [
+            0,
+            1
+          ],
+          "checked": false,
+          "external": true,
+          "history": [
+            "fetch01"
+          ],
+          "installed": null,
+          "maintained": false,
+          "price": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "apparatusReady": true,
+          "buffer": [
+            0,
+            1
+          ],
+          "checked": false,
+          "external": true,
+          "history": [
+            "fetch01",
+            "rent"
+          ],
+          "installed": null,
+          "maintained": false,
+          "price": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "apparatusReady": true,
+          "buffer": [
+            0,
+            1
+          ],
+          "checked": true,
+          "external": true,
+          "history": [
+            "fetch01",
+            "rent",
+            "observe"
+          ],
+          "installed": null,
+          "maintained": false,
+          "price": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "apparatusReady": true,
+          "buffer": [
+            0,
+            1
+          ],
+          "checked": true,
+          "external": true,
+          "history": [
+            "fetch01",
+            "rent",
+            "observe",
+            "install"
+          ],
+          "installed": [
+            0,
+            1
+          ],
+          "maintained": false,
+          "price": [
+            0,
+            1,
+            3,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "source_kinds": [
+        "external"
+      ],
+      "structural_profile": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "total": 6
+    },
+    {
+      "budget_runs": [
+        {
+          "budget": 0,
+          "result": null
+        },
+        {
+          "budget": 1,
+          "result": null
+        },
+        {
+          "budget": 2,
+          "result": null
+        },
+        {
+          "budget": 3,
+          "result": null
+        },
+        {
+          "budget": 4,
+          "result": null
+        },
+        {
+          "budget": 5,
+          "result": null
+        },
+        {
+          "budget": 6,
+          "result": {
+            "apparatusReady": false,
+            "buffer": [
+              0,
+              1
+            ],
+            "checked": true,
+            "external": false,
+            "history": [
+              "compile",
+              "audit",
+              "maintain",
+              "install"
+            ],
+            "installed": [
+              0,
+              1
+            ],
+            "maintained": true,
+            "price": [
+              0,
+              0,
+              3,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "budget": 7,
+          "result": {
+            "apparatusReady": false,
+            "buffer": [
+              0,
+              1
+            ],
+            "checked": true,
+            "external": false,
+            "history": [
+              "compile",
+              "audit",
+              "maintain",
+              "install"
+            ],
+            "installed": [
+              0,
+              1
+            ],
+            "maintained": true,
+            "price": [
+              0,
+              0,
+              3,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "budget": 8,
+          "result": {
+            "apparatusReady": false,
+            "buffer": [
+              0,
+              1
+            ],
+            "checked": true,
+            "external": false,
+            "history": [
+              "compile",
+              "audit",
+              "maintain",
+              "install"
+            ],
+            "installed": [
+              0,
+              1
+            ],
+            "maintained": true,
+            "price": [
+              0,
+              0,
+              3,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "budget": 9,
+          "result": {
+            "apparatusReady": false,
+            "buffer": [
+              0,
+              1
+            ],
+            "checked": true,
+            "external": false,
+            "history": [
+              "compile",
+              "audit",
+              "maintain",
+              "install"
+            ],
+            "installed": [
+              0,
+              1
+            ],
+            "maintained": true,
+            "price": [
+              0,
+              0,
+              3,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "commands": [
+        "compile",
+        "audit",
+        "maintain",
+        "install"
+      ],
+      "final": {
+        "apparatusReady": false,
+        "buffer": [
+          0,
+          1
+        ],
+        "checked": true,
+        "external": false,
+        "history": [
+          "compile",
+          "audit",
+          "maintain",
+          "install"
+        ],
+        "installed": [
+          0,
+          1
+        ],
+        "maintained": true,
+        "price": [
+          0,
+          0,
+          3,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "historical_interface_price": 3,
+      "name": "internal",
+      "native": [
+        {
+          "current_sector": 1,
+          "initial": 1,
+          "prepared": 5,
+          "source": 0,
+          "terminal_emission_order": 3,
+          "terminal_physical_order": 5
+        },
+        {
+          "current_sector": 1,
+          "initial": 2,
+          "prepared": 6,
+          "source": 1,
+          "terminal_emission_order": 5,
+          "terminal_physical_order": 6
+        }
+      ],
+      "prefixes": [
+        {
+          "apparatusReady": false,
+          "buffer": null,
+          "checked": false,
+          "external": false,
+          "history": [],
+          "installed": null,
+          "maintained": false,
+          "price": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "apparatusReady": false,
+          "buffer": [
+            0,
+            1
+          ],
+          "checked": false,
+          "external": false,
+          "history": [
+            "compile"
+          ],
+          "installed": null,
+          "maintained": false,
+          "price": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "apparatusReady": false,
+          "buffer": [
+            0,
+            1
+          ],
+          "checked": true,
+          "external": false,
+          "history": [
+            "compile",
+            "audit"
+          ],
+          "installed": null,
+          "maintained": false,
+          "price": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "apparatusReady": false,
+          "buffer": [
+            0,
+            1
+          ],
+          "checked": true,
+          "external": false,
+          "history": [
+            "compile",
+            "audit",
+            "maintain"
+          ],
+          "installed": null,
+          "maintained": true,
+          "price": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "apparatusReady": false,
+          "buffer": [
+            0,
+            1
+          ],
+          "checked": true,
+          "external": false,
+          "history": [
+            "compile",
+            "audit",
+            "maintain",
+            "install"
+          ],
+          "installed": [
+            0,
+            1
+          ],
+          "maintained": true,
+          "price": [
+            0,
+            0,
+            3,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "source_kinds": [
+        "generated"
+      ],
+      "structural_profile": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "total": 6
+    }
+  ],
+  "schema": "six-birds-bh-horizon-receipts-v1",
+  "scope": {
+    "acquisition_is_physical_evaporation_time": false,
+    "audit_semantically_complete": false,
+    "complete_candidate_family": false,
+    "historical_price_removed_on_reuse": false,
+    "native_program_input_reads_source_label": false,
+    "physical_price_calibration": false,
+    "zero_reuse_policy": true
+  }
+}

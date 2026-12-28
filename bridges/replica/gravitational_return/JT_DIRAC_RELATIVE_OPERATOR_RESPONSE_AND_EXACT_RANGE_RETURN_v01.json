@@ -1,0 +1,83 @@
+{
+  "actual_density_and_range": {
+    "applicability": "Explicit endpoint subtraction is locally holomorphic; Abel moments r^(\u00b12is)/(epsilon\u00b12is) combine with rho(s)Gamma(\u00b12is)=O(s). Uniform polynomial-exponential majorant pays EVERY positive double heat and removes all axis defects.",
+    "approximation_caveat": "No rejection of ell-dependent fixed-R generators with exploding costs whose thermal responses approximate on positive compact sets. No controlled distributional limit or growing-R necessity inferred.",
+    "density": "Jmom_b=(4/C)rho(s)rho(t) FP int_0^b dx G_b(x)int_0^infinity dz K0(z)K_(2is)(a_b z)K_(2it)(d_b z).",
+    "exact_obstruction": "A fixed-corner rotation leaves the actual marked spectral measure unchanged for E>R,Eprime>R. The nonzero residual has analytic double-energy density, so heated Laplace uniqueness plus analytic continuation exclude exact all-probe matching in any fixed finite corner.",
+    "nonzero_scope": "Only the already proved sufficiently-large-finite-C mismatch regime. No new arbitrary-C nonvanishing claim.",
+    "original_probe_return": "At fixed positive a, original u,v>0 already give S,T>2a and suffice for uniqueness. Full all-gamma matching first gives fixed-b equality by Gaussian/Laplace uniqueness in b^2."
+  },
+  "actual_law": {
+    "EMPTY": "All thermal traces unchanged EXACTLY per draw. No new source or fitted normalizer per probe.",
+    "actual_covariance": "lim_D kappa^2 Cov(Fprime_D-F_D,Zgamma_D)=ell sum_n n W_n p_gamma,n delta_Kell,n F_ell. The factor n/2 Wp comes from actual weighted covariance; no covariance assigned by definition.",
+    "actual_response": "delta_K F=tau[K i([P exp(-SH)P,P A*exp(-TH)A P]+[P exp(-TH)P,P A exp(-SH)A*P])], S=u+2a,T=v+2a.",
+    "error": "Second rotation remainder at kappa scale O_ell(D^-3/4), actual bounded corner response convergence and UI.",
+    "legal_input": "Finite before-input mode head and bounded even charge-neutral K_ell,n=P_Rell(H0)K_ell,nP_Rell(H0) in ACTUAL right algebra. A finite trace corner is not assumed finite-dimensional.",
+    "positive_source": "G_D=(2ell/kappa)sum_n Yhat_n K_ell,n; U_D=exp(iG_D); Hprime_D=U_D H_D U_D*. Same bare fields and SAME new H in all heat legs, kappa=D Bcal_ell.",
+    "weighted_modes": "Y_n=Tr T_n(z/a_raw)-its exact weighted-law mean, clipped at D^(1/8)n^2 L_n. Raw fixed-mode L4 plus L2 Y\u2248sqrt(W)X pays UI and unclipping."
+  },
+  "after": "A positive actual correlated-rotation law has exact EMPTY invariance, its derived marked covariance scale and complete leading quantum return. Actual analytic geometric density rules out exact fixed-corner matching in the nonzero regime. The full response construction is still unpaid.",
+  "before": "Actual first-even-marked residual was known but no legal operator-response/covariance mechanism, growing-band leading-cap proof or actual geometric-density discriminator was available.",
+  "full_goal_complete": false,
+  "full_original_atom_complete": false,
+  "geometric_density": {
+    "path": "review/work/P6_REPLICA/JTDiracMarkedGeometricEnergyDensity_20261111_v01.md",
+    "sha256": "7cef6d51a1d5d5072679ba410fb3e330b05a76aa21502d0ddd874fa6e5abaf9f"
+  },
+  "geometry_interface": {
+    "path": "review/work/P6_REPLICA/jt_dirac_marked_geometric_energy_density_20261111/DENSITY_AND_RANGE_INTERFACE_v01.json",
+    "sha256": "cbce1f8a564473e7e363ae2c1267a7ed8fbf23c2395fa4c9cc5199b8a926bed5"
+  },
+  "goal_status": "active",
+  "impact_classification": [
+    "strategy_changing_actual_exact_fixed_corner_range_obstruction",
+    "enabling_actual_positive_weighted_mode_relative_operator_response",
+    "enabling_actual_growing_band_leading_quantum_applicability"
+  ],
+  "leading_quantum_rotation_return": {
+    "path": "review/work/P6_REPLICA/JTDiracGrowingBandRotationQuantumReturn_20261111_v01.md",
+    "sha256": "6655e69565ee993b36c1f8b1c89cce8ba5f5e77a16286fbaddba77565da4948f"
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_independent_reviews": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Construct an ACTUAL before-input right-factor generator family K_ell,n whose weighted-mode commutator responses approximate r_C(b;S,T)=M_geo-M_src in the required thermal/head norm and full length tail. EMPTY-law invariance, exact weighted covariance scale, and leading OWN-coupled quantum stability are now paid for the legal finite-head carrier. Exact fixed-corner generators cannot match the nonzero analytic residual. Ell-dependent costly fixed-band approximations and growing bands both remain allowed at Dfirst; do not impose a stronger uniform cost/joint limit. Work on a legal neutral right-word response-range/density construction or a concrete actual annihilator; do not add generic minimum-cost/cap/parity helpers or higher marked words. Global bulk pair Bogoliubov operators need actual right-affiliation/dressed-response proof before use. All original OWN-Z12 mixed-F22, higher topology/genus/saddle, physical S0, cutoff/spin/sewing and finite/island/independence duties remain.",
+  "novelty": "No literature priority claim; new actual derivations and applicability at the stated scope.",
+  "old_scientific_producers_replayed": 0,
+  "original_target": "REPLICA_CONTINUUM_JT_EINSTEIN same-source interacting two-JT OWN-normalized mixed F22 and original unchanged bridge criteria.",
+  "positive_full_repair_complete": false,
+  "quantum_return": {
+    "actual_bounds": "r_ell=max(Rell,Mell), eta<=Jell/Bcal D^-7/8; ||Hprime-H||<=2r_ell eta; B_a=(Eprime_a-E_a)exp(aH) satisfies ||B_a||<=2exp(a r_ell)eta; Tprime=(I+B)T(I+B*).",
+    "order": "D FIRST at each fixed ell. Finite Rell, head and generator costs may grow arbitrarily as ell->0. No additional uniform joint rate, unheated point limit or global HS-to-operator-norm inference.",
+    "whole_return": "Actual complete coupled Hamiltonian difference delta_D=O_ell(D^-7/8). OWN Zprime/Z lies between exp(\u00b1beta delta_D); normalized cap difference <=delta_D(|beta/2+it|+beta/2)exp(beta delta_D/2). F22 differs by <=4(q_t+q_tprime)."
+  },
+  "recorded_utc": "2026-11-11T01:55:20.682918+00:00",
+  "repeated_accepted_reviews": 0,
+  "root_new_mathematical_check": "Read complete new source and geometric notes; checked actual commutator sign and heated corners, second derivative including cross2, raw-L4 UI dependence, kappa remainder and weighted covariance coefficient. Independently derived growing-band whole-cap applicability. Checked new triple-K Jacobian/prefactor, Mellin coefficients, explicit Abel/axis and Gaussian limits, exact fixed-a uniqueness and approximation caveats. Accepted parent proofs/reviews carried; no repeat independent review.",
+  "schema": "jt-dirac-relative-operator-response-and-exact-range-return-v1",
+  "six_birds_certificate": {
+    "applicability_paid": "Heated unbounded field legs, finite corner trace, actual mode UI/centering, rotation Taylor bill, correct n/2 and bdb factors, growing-band Dfirst order, endpoint/axis/tail density control.",
+    "independent_laws": "Actual weighted spectral covariance, bounded right-factor rotations/trace cyclicity, bounded thermal-cap perturbation, canonical Bessel transfer and double-Laplace uniqueness.",
+    "retained_information": "Relative orientation of fields and energy states, invisible to the EMPTY spectral law.",
+    "return_unpaid": "Legal source-independent operator family with simultaneous residual response/head/tail convergence, then original higher marked/OWN-Z12 contour and physical bridge returns."
+  },
+  "source_interface": {
+    "path": "review/work/P6_REPLICA/jt_dirac_relative_operator_source_repair_20261111/RELATIVE_RESPONSE_AND_RANGE_INTERFACE_v01.json",
+    "sha256": "7cf8278480196fb22f6c5529b7b87833058ff1e636769d7a3d2e2e012119a1e7"
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_DIRAC_RELATIVE_RESPONSE_AND_RANGE_20261111_v01/SOURCE_PINS.json",
+    "sha256": "87aa9af709383cc1c872e6313293dadc5809bdeef4f70732f44274c1d58ce0b9"
+  },
+  "source_response": {
+    "path": "review/work/P6_REPLICA/JTDiracRelativeOperatorSourceRepair_20261111_v01.md",
+    "sha256": "a54933f201979f2e65a1ec429955bbb4b0002bf2c95319d680d7b937f1ad5db9"
+  },
+  "source_scope": {
+    "path": "review/work/P6_REPLICA/jt_dirac_relative_operator_source_repair_20261111/SCOPE.json",
+    "sha256": "fd213fad531b941a22d6eb9bdaee39dacd90e9767fd7797b9aa4c24830b35b4c"
+  },
+  "status": "root_checked_legal_correlated_carrier_covariance_scale_and_leading_quantum_return;exact_fixed_corner_repair_rejected;actual_simultaneous_matching_unproved"
+}

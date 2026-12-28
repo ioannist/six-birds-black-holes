@@ -1,0 +1,229 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/COMPLETE_SOURCE_NUMERICAL_BILL_RETURN_v01.json": "5a7095245134d03ade2e818c052d17e134adbb7ffce3b66fb39122eb4889d418",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T13:46:04.614180+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_SOURCE_RESTRICTED_INVERSE_REVIEW_v01.md": "6f8e014a173a8bc729f148efa4019a19457f08dd5a7da16c5046631427039748",
+    "review/P6_REPLICA_THREE_B_FUSION_BLOCK_REVIEW_v01.md": "4f08f858ef9a07274403bf550f58626ea51ad4b395ba85265dcf81470888cbc9",
+    "review/work/P6_REPLICA/CanonicalJTSourceCoefficientReturn.md": "1c30e1bfe7fff5fd55081185d5451ed5d098f81ea15bc1b825be728c75cc3a2f",
+    "review/work/P6_REPLICA/CanonicalJTSourceRestrictedBudgets.md": "3cc05bb0f776fdefb6cc1b16a7c7742a111153766738c844b944846922643394",
+    "review/work/P6_REPLICA/CanonicalJTSourceRestrictedInverse.md": "377dbf374c038bb501de5350438dfac0cc2ab0413752a37d7b92df6f0fae9c74",
+    "review/work/P6_REPLICA/CanonicalJTThreeBFusionBlocks.md": "2f86573ea1ad236ca8ba5faf0124f41eb8b9f16ba0bf7960490471a1ed389259",
+    "review/work/P6_REPLICA/CanonicalJTZeroChannelConnection.md": "c2a87aaafe88af0511affd0de7c0515473a3b743444f54e588952e6a9d1bbd0b",
+    "review/work/P6_REPLICA/SourceCoefficientStripControls.json": "d94525abca546cc0407e190d00864656eedc1de646310f75c1db17bec071cd4c",
+    "review/work/P6_REPLICA/SourceRestrictedNumericalBudgets.json": "44d8e89e7e755184b3eaaf8d2cdd6f95fec3fce53409b2c3b31a162dfa6b54c1",
+    "review/work/P6_REPLICA/ThreeBFusionBlockControls.json": "3672cfe624de6b93ee8d8098cd50acced84d06a31b38c302e1be4ef2b63285bb",
+    "review/work/P6_REPLICA/ZeroChannelConnectionArithmetic.json": "089750c50a310d6b627ef731ca42ed5893141a30f706b5ffb16bb40ed13476d5",
+    "review/work/P6_REPLICA/ZeroChannelConnectionArithmetic.py": "2e4a3a4e5d2e6d3616ec3a35c430b30bf261a14b8ba43557c06c42a6d2b069fe",
+    "review/work/P6_REPLICA/calculate_source_restricted_budgets.py": "87b2c7a8923e4a43d2445989f70dcbe4571b4e7cc54042739f84a883e19f8571",
+    "review/work/P6_REPLICA/calculate_source_strip_bill.py": "4e7fa61c795de53c9d91dfe29758ef62a6c8772105ba3cea6d26875c9131470e",
+    "review/work/P6_REPLICA/check_three_b_fusion_blocks.py": "92eb08b4254d8b0bf2ed269eeb7bff162efe49ce974946c849a0d442028608c2"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": {
+    "fresh_read_only_observations": 0,
+    "matching_C2_C4_delivered": false,
+    "mode": "carry_P5456_accepted_observation_unchanged",
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_checkpoint": "P5456",
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5456_NUMERICAL_BILL.json",
+    "sha256": "b81fca0e3d9bad49be2e523fb28e723cd7e0449bbe0d798bec698e87807464a8",
+    "sibling_mutations": 0,
+    "verified_runtime_wait": false
+  },
+  "final_binding_check": {
+    "accepted_parent_review_replays": 0,
+    "accepted_parent_scientific_replays": 0,
+    "actual_source_restricted_bound": "proved_at_q_4_over_5",
+    "checked_utc": "2026-11-06T13:50:03.889269+00:00",
+    "complete_sector_values": "not_certified",
+    "distinct_new_bounded_reviews": 2,
+    "full_goal_complete": false,
+    "full_physical_S_sign": "unproved",
+    "immutable_pins_checked": 17,
+    "new_lean_theorem_credit": 0,
+    "new_original_row_credit": 0,
+    "original_continuum_atom": "unproved",
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "root_report_source_pins_checked": 13,
+    "status": "PASS"
+  },
+  "focused_checks": {
+    "Euler_minimum_pilot": {
+      "scope": "New exact finite triangular-minimum and parameter diagnostics; all-degree proof is explicit in coefficient-return note, not inferred from finite cases.",
+      "terminal_exit_code": 0,
+      "tool_chunk": "eec84e"
+    },
+    "finite_three_B_blocks": {
+      "full_fusion_blocks": 11,
+      "highest_J": 10,
+      "independent_CG_maximum_discrepancy": 2.72e-73,
+      "initial_chunk": "cf9383",
+      "invocations": 1,
+      "limits": "80-digit diagnostics with rounded matrix exports, not interval enclosures or the selected75block computation.",
+      "maximum_tensor_coordinates": 66,
+      "native_G55_maximum_discrepancy": 2.42e-79,
+      "native_endpoint_identities": 40,
+      "report": "review/work/P6_REPLICA/ThreeBFusionBlockControls.json",
+      "session_id": 36659,
+      "status": "PASS",
+      "terminal_chunk": "f9eb25",
+      "terminal_exit_code": 0
+    },
+    "physical_budgets": {
+      "invocations": 1,
+      "report": "review/work/P6_REPLICA/SourceRestrictedNumericalBudgets.json",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk": "52af88"
+    },
+    "source_strip": {
+      "invocations": 1,
+      "report": "review/work/P6_REPLICA/SourceCoefficientStripControls.json",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk": "01726c"
+    },
+    "zero_channel": {
+      "original_inline_chunk": "ae1b91",
+      "report": "review/work/P6_REPLICA/ZeroChannelConnectionArithmetic.json",
+      "standalone_archive_not_reexecuted": true,
+      "terminal_exit_code": 0,
+      "unused_exploratory_comparison": "K<2^24 was false and unused; final C<2^29 and I<2^41 are exact true comparisons."
+    }
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "next_action_changed": "Move to source coefficient/matrix/outer-integration error control and actual finite-sector values; no more global-price polishing or high-dimensional tensor grids.",
+    "previous_goal_turn": "All global A0 constants paid, exposing conservative138sector cutoff as numerical barrier.",
+    "previous_goal_turn_classification": "progress",
+    "this_goal_turn": "Constructed the actual source-restricted full-fusion estimate, removing dominant global inverse cost and reducing retained sector count138->26; supplied genuine three-B finite blocks and a certified fusion cutoff.",
+    "this_goal_turn_classification": "progress_on_actual_source_estimate_and_finite_evaluator"
+  },
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_SOURCE_RESTRICTED_INVERSE_REVIEW_v01.md": "Candidate independently accepts all-m source-restricted inverse, root coefficient/strip and physical budgets, and capture j0 connection. Own finite-block construction excluded; consumed only through capture independent acceptance. Accepted prior inputs carried.",
+    "review/P6_REPLICA_THREE_B_FUSION_BLOCK_REVIEW_v01.md": "Capture independently accepts candidate actual finite P3 construction/helper/report. Own j0/Dq and the separate all-m source estimate excluded; accepted fusion/source inputs carried."
+  },
+  "mathematical_repairs_required_by_independent_reviews": 0,
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Use the accepted actual P3 fusion blocks and Gaussian full-fusion cutoffK74 to evaluate the complete three-B sector with controlled coefficient/matrix/outer-integration arithmetic errors. Derive the actual finite conditional-ASC polynomial-moment return for its source coefficients, rather than an inner energy grid; current construction is not credited yet. Then evaluate or bound the remaining actual odd-B grades using the source-restricted all-m estimate (26 sectors through B51 for the present conservative1e-3 tail), retaining actual phase/clock/source and error budgets. Do not rederive the paid global or source-restricted inverse, grading, cross-channel regularity or generic selectors; do not launch direct large tensor grids or polish global constants. Full physical S/sign, positive Gibbs selection, original D/S0/genus/normalized UV/gravitational return, physical source/clock/radiation/observer recognition, matched finite/island supported rows, independence/exposure and external C2/C4 remain explicit.",
+  "not_proved": [
+    "Complete physical S(q,q4) value/sign, source stability/instability or selection.",
+    "Certified coefficient/matrix/outer-quadrature arithmetic at selectedK74, complete three-B continuum value, or the remaining26sector sum.",
+    "Positive large-D Gibbs equilibrium or its optimized conditional-pressure variance return.",
+    "Uniform q->1/UV, original D/S0/genus/normalized mixed gravitational boundaries and saddle return.",
+    "Actual physical evaporation/source/clock/radiation/observer recognition, matched supported finite/island rows and source independence/exposure.",
+    "Delivered external C2/C4 and matching black-hole consumers."
+  ],
+  "novelty": {
+    "derived_here": "Source-specific coefficient/fusion inverse return, quantitative retained-structure error budgets and actual finite P3 implementation.",
+    "known_inputs": "Accepted mixed-MS source, native A62/G55 fusion/braid and relative AW chart; Euler/Wiener/finite q-Racah and CG identities.",
+    "literature_originality": "unverified; no literature-first claim"
+  },
+  "numerical_budgets": {
+    "Gibbs_selection_asserted": false,
+    "accepted_entrypoints_executed": 0,
+    "all_comparisons_exact": true,
+    "archived_calculations_replayed": 0,
+    "complete_B_tail_upper": "0.0002612144126272926393109045",
+    "complete_grade_A_dyadic_upper_power2": 292,
+    "complete_grade_A_upper": "4.962852549954143411005757E+87",
+    "complete_grade_D_upper": "51.38567646076607201506098",
+    "finite_sector_values_computed": false,
+    "first_omitted_B_grade": 53,
+    "first_omitted_grade_index": 26,
+    "full_physical_S_sign_asserted": false,
+    "grade_error_target": "1/1000",
+    "grade_first_ratio_index": 5,
+    "grade_polynomial_exponent": 0,
+    "high_grade_tensor_calculations_launched": 0,
+    "matrix_coefficient_quadrature_errors_included": false,
+    "old_global_B_price_used": false,
+    "physical_epsilon": "256/625",
+    "previous_K_three_B_fusion_tail_upper": "0.0003449431797829482718827888",
+    "previous_index_B_tail_upper": "60925.12240237744370884677",
+    "q": "4/5",
+    "retained_B_grade": 51,
+    "retained_M": 25,
+    "retained_odd_B_sectors": 26,
+    "schema": "actual-source-physical-grade-and-fusion-budgets-v1",
+    "source_coefficient_prefactor_power2": 215,
+    "source_fold_prefactor_power2": 240,
+    "source_pins_sha256": {
+      "BGradedSelectorCostIntervals.json": "640834a3118fab8eed3480bd44d59185fb3ae3556ae5bc3d7762b5e2356fb7a2",
+      "CanonicalJTSourceCoefficientReturn.md": "1c30e1bfe7fff5fd55081185d5451ed5d098f81ea15bc1b825be728c75cc3a2f",
+      "CanonicalJTSourceRestrictedBudgets.md": "3cc05bb0f776fdefb6cc1b16a7c7742a111153766738c844b944846922643394",
+      "CanonicalJTSourceRestrictedInverse.md": "377dbf374c038bb501de5350438dfac0cc2ab0413752a37d7b92df6f0fae9c74",
+      "CentralGaugeNumericalBill.json": "6032bd7d3b6b43f55c862c89f149b567b40b3906303e44dadf865cbbbdc84872",
+      "SourceCoefficientStripControls.json": "d94525abca546cc0407e190d00864656eedc1de646310f75c1db17bec071cd4c",
+      "calculate_source_restricted_budgets.py": "87b2c7a8923e4a43d2445989f70dcbe4571b4e7cc54042739f84a883e19f8571"
+    },
+    "status": "PASS",
+    "three_B_full_fusion_blocks": 75,
+    "three_B_fusion_error_target": "1/10000",
+    "three_B_fusion_retained_K": 74,
+    "three_B_fusion_tail_upper": "0.000004252170252871945338556450",
+    "three_B_maximum_block_dimension": 75
+  },
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": [
+    "Exact OUTPUT-prefix P_m cancellation against the full source P_N leaves Q_N inverse with Hilbert block price C(rho)^(m+1); original cyclic leg commutes and is retained.",
+    "Actual A62/A59 normalized gamma factors telescope to the true full ground column. Raw AW joint total degree gives a reciprocal-Mehler connection between half-bank J and FULL L; the two indices are not identified.",
+    "Explicit general-t Euler polynomial approximation, own-coordinate complex AW bound Z<2^54, exact source-strip q-product lower bounds, all-J and all-m generating bounds pay the actual full-fusion coefficient Fourier sum.",
+    "Weighted Fourier coefficient budget sum_L sqrt(d_NL) A_L <=2^215(27/5)^m and genuine ONE-column nuclear return yield actual source fold <=2^240 C(rho)[(243/20)C(rho)]^m rho^tri(m). No arbitrary-input Hilbert-to-S1 transfer and no old global2^11456 price.",
+    "Actual j0 AW-to-ASC connection and uniform Gaussian l-tail, with explicit c00=1/sqrt(k_r3) and certified physical product constants. Its special L=l scope is preserved.",
+    "Complete physical odd-B source-tail upper with A<2^292,D<51.385676461,p=0 selects M25/26sectors/Bgrade51; omitted tail <=0.00026121441262729264 at q=.8.",
+    "Preserved two-channel Gaussian remainder supplies a whole three-B full-fusion cutoffK74/75blocks/maxdimension75 at1e-4 tolerance; its upper is4.252170252871946e-6.",
+    "Actual finite-J P3 source matrices from G33/G55 q-Racah with independent phase-fixed CG construction and native A62 checks. Eleven new high-precision diagnostic blocks cover J0..10; no extension of those diagnostics toK74 is asserted."
+  ],
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "457076"
+  },
+  "schema": "bh-source-restricted-fusion-and-tail-return-v1",
+  "scientific_replays_for_archival": 0,
+  "scope": "Actual all-m full-fusion coefficient/source-restricted inverse return at q=.8, complete B-grade and three-B full-fusion error budgets, plus exact finite P3 fusion blocks. No finite-sector continuum value or full physical sign/Gibbs/gravity completion.",
+  "status": "component_accepted",
+  "work_in_progress_not_credited": {
+    "agent": "/root/approx_acceptance",
+    "note": "review/work/P6_REPLICA/CanonicalJTThreeBFusionShear.md",
+    "scope": "Construction only; not accepted, no result/value or original completion credit in this component.",
+    "target": "Actual three-B full-fusion shear evaluator with finite conditional-ASC source moments"
+  }
+}

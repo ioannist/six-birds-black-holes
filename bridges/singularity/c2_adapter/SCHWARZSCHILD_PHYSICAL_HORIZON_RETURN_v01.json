@@ -1,0 +1,122 @@
+{
+  "after": "Proved actual physical image closure/frontier, reciprocal-radius divergence, future approaches to every boundary point, exact source-to-quotient past/frontier equivalence, and original EF/H9 physical black/horizon/infinity readouts on the same chosen conformal completion.",
+  "artifacts_sha256": {
+    "lean/SixBirdsBH/Singularity/C2/SchwarzschildHorizonReturn.lean": "4ebcb243670ea56475f6646d4478fa2d71e95db6ee18923f5619698d9002bf26",
+    "lean/SixBirdsBH/Theory.lean": "06d977fbb268bcc4938ec804c14bd890a77e7d849063229e571ac306447b6297",
+    "lean/vendor/c2_schwarzschild_horizon_manifest.json": "b8d055ebdcbacb29f176807647321f8812d1dea69f656fb8952015285025aa92",
+    "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/AXIOM_CHECK.log": "370a80887caeb72589536395e68f63c7dd98dbeec0646c639774df9838665741",
+    "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/HorizonAxioms.lean": "799d82b8033b0004e84efbc2e60bd94cc1f6014b9f88acd1e5b98f1e0fc09cb0",
+    "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/IMPORT_CHECK.json": "c879c5ceeec5d3d213dd229fba9b06ffa694e17fc30696720820878268c887e8",
+    "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/SOURCE_AND_AXIOM_CHECK_a2.json": "a3c32864eba6ce42fd9392f91803916e7f0a01e99ab6a025141353f2cd20c738",
+    "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/SOURCE_CHECK_a2.log": "a642e0d07d04d1bc33ad66eb4bf899019f5b06d321537ef07478c26a73b6fcd2",
+    "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/UMBRELLA_JOIN.json": "94f0c913cb62f02ffc3a11579af3f4e69860568ea4702ab7b58063700671de91",
+    "review/work/P7_C2/SchwarzschildHorizonReturn_20261110_v01.md": "500cc1b905750fcf4e190d8b2edc6b1fd6373d5fb5bba1e5d47f105339506bf8"
+  },
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 52822,
+    "roots": 1781
+  },
+  "before": "Actual native radius escape and original EF/H9 source matched, but did not yet return to the actual physical frontier at infinity or the independently constructed quotient causal-past/event-frontier readout.",
+  "current_umbrella_join": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/UMBRELLA_JOIN.json",
+    "sha256": "94f0c913cb62f02ffc3a11579af3f4e69860568ea4702ab7b58063700671de91"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "target_gain_on_actual_Schwarzschild_future_infinity_horizon_and_bifurcation_readout_child",
+  "independent_acceptance_review": false,
+  "literature_novelty": "Not claimed. Familiar classical geometry is now returned rigorously to this experiment source/readout.",
+  "local_import_check": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/IMPORT_CHECK.json",
+    "sha256": "c879c5ceeec5d3d213dd229fba9b06ffa694e17fc30696720820878268c887e8"
+  },
+  "mechanization_scope": "Actual physical image closure/frontier and half-space boundary model, universal net radius->infinity return, every-zero physical future approach, original one-sided/conformal-tail to actual completion past readout, black/frontier/bifurcation correspondence, and literal original EF/H9 consumers are kernel checked. Analytic/null/conformal geometry is the copied independently established source, locally compiled and audited.",
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 29,
+  "new_source_modules": 10,
+  "next_original_action": "Finish same live Kerr import closure82570 and check its frozen actual native capacity-profile application; retain exact original maximality/global/Kerr/evaporation/physical requirements.",
+  "nonempty_actual_geometry": [
+    "Every actual R=0 boundary point has a genuine physical future approach.",
+    "Whole actual bifurcation sphere, including both poles, returned by quotient injection.",
+    "Actual event frontier is inhabited at the native north bifurcation point.",
+    "Existing actual optional-last H9 source event returns to the physical black set."
+  ],
+  "not_proved": [
+    "Formal maximal analytic-extension recognition or full Lorentzian causal/cover/capacity convergence of original C2.",
+    "Kerr global event/Cauchy/maximality, genuine evaporation, quantum/Hawking/observer/resource identification or C4 coefficient/units.",
+    "Equality of entire global curve classes, every alternative completion, locally Lipschitz/infinite concatenation variants, or a person proper-time/experience statement.",
+    "A finite-curvature singularity repair or new black-hole physics beyond this specified classical background."
+  ],
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "original_source_roots": [
+    "original_EF_future_infinity_iff",
+    "original_EF_physical_black_iff",
+    "original_EF_physical_event_horizon_iff",
+    "original_last_H9_physical_black"
+  ],
+  "proof": {
+    "path": "review/work/P7_C2/SchwarzschildHorizonReturn_20261110_v01.md",
+    "sha256": "500cc1b905750fcf4e190d8b2edc6b1fd6373d5fb5bba1e5d47f105339506bf8"
+  },
+  "public_theorem_names": [
+    "source_right_iff_native_end",
+    "source_right_iff",
+    "source_left_iff",
+    "source_end_iff_actual_past",
+    "native_escape_iff_source_ends",
+    "native_escape_iff_actual_boundary_past",
+    "source_black_match",
+    "source_frontier_match",
+    "source_global_event_frontier",
+    "actual_bifurcation_return",
+    "actual_event_frontier_nonempty",
+    "original_EF_boundary_past_iff_exterior",
+    "original_EF_event_frontier_iff",
+    "original_last_H9_no_boundary_past",
+    "every_zero_point_future_approached",
+    "physical_image_closure",
+    "physical_frontier_is_zero",
+    "future_infinity_boundary_components",
+    "physical_end_boundary_model",
+    "native_radius_infinite_at_future_boundary",
+    "future_infinity_past_iff_boundary_pasts",
+    "physical_black_match",
+    "physical_event_horizon_match",
+    "original_EF_future_infinity_iff",
+    "original_EF_physical_event_horizon_iff",
+    "physical_event_horizon_axes",
+    "native_escape_iff_future_infinity",
+    "original_EF_physical_black_iff",
+    "original_last_H9_physical_black"
+  ],
+  "recorded_utc": "2026-11-10T12:20:53.631709+00:00",
+  "review": "Author and root focused self-review of the new mathematical applicability/readout return; accepted source proofs/reviews reused. Three routine set/definition/positivity elaboration repairs, no changed scientific statement. No full original milestone acceptance claimed.",
+  "schema": "bh-actual-schwarzschild-conformal-horizon-return-v1",
+  "scope": "Same genuine full-sphere Schwarzschild/Kruskal target, positive mass, actual analytic two-end conformal completion. Completion causal past uses finite joins of genuine globally-C1 nonzero true-Future arcs withOmega>=0. Source prefix uses the already checked one-sided finite class; only past/frontier readouts are equated, not whole global relations. Original EF/H9 source stays at its explicit positive-V Euler window and unchanged null affine clock.",
+  "six_birds_return": {
+    "actual_return": "Causal past of the proved physical frontier equals the two earned boundary pasts; black/event-frontier and whole bifurcation-sphere readouts match. The literal original source can reach that future infinity iff r>2M, belongs to the black set iff r<=2M, and lies on its horizon iff r=2M. Actual last H9 sample/lens/radius/affine error bounds are retained in that black set.",
+    "constructed_applicability": "physicalImage=range(intoNative); actual future radial approaches prove closure(physicalImage)={Omega>=0} and frontier={Omega=0}; end pullbacks are literalR>=0/R=0; any native approach to that frontier has r->infinity by the reciprocal limit.",
+    "independent_laws": "Accepted genuine conformal metric/Omega=1/r, regular future-null zero components, actual globally-C1 future radial arcs and quotient causal-past/barrier/frontier laws.",
+    "target": "Original actual event-horizon/bifurcation and physical-infinity causal readout, not an undefined stronger uniqueness/class-isomorphism condition."
+  },
+  "source": {
+    "path": "lean/SixBirdsBH/Singularity/C2/SchwarzschildHorizonReturn.lean",
+    "sha256": "4ebcb243670ea56475f6646d4478fa2d71e95db6ee18923f5619698d9002bf26"
+  },
+  "source_and_axioms": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_HORIZON_20261110_v01/SOURCE_AND_AXIOM_CHECK_a2.json",
+    "sha256": "a3c32864eba6ce42fd9392f91803916e7f0a01e99ab6a025141353f2cd20c738"
+  },
+  "status": "kernel_checked_original_source_chosen_physical_conformal_completion_horizon_return",
+  "unchanged_shared_source_modules_reused": 5,
+  "vendor_manifest": {
+    "path": "lean/vendor/c2_schwarzschild_horizon_manifest.json",
+    "sha256": "b8d055ebdcbacb29f176807647321f8812d1dea69f656fb8952015285025aa92"
+  }
+}

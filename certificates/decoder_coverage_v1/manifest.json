@@ -1,0 +1,16 @@
+{
+  "artifacts": {
+    "certificates/decoder_coverage_v1/models.json": "1bb0e15f8e31c77815e6f59362e7024e9282f49358678a1c7c3e661417b37ade"
+  },
+  "sources": {
+    "certificates/multiwire_programs_v1/manifest.json": "51e5d417d7a2ec1c49beed5467f04916b1be60905d4c0478140cec0d1a3cb9fb",
+    "certificates/multiwire_programs_v1/models.json": "fb10171313d53bd127f5e10256aa5baf1c13d8eb7791170dc9ebc92fe0cd8b0b",
+    "certificates/quantum_codes_v1/manifest.json": "25e65329c3d52f8631601e6993d892e15ec07f812e08e092ada4e8d99363a687",
+    "certificates/quantum_codes_v1/models.json": "6983c11dac69405fc95fa9c9294bb86503ad3b1ed60e0594d2af49365a0d7d0b",
+    "scripts/run_decoder_coverage.py": "dadd5c32289aafac320fbadc071a3bf3f7f8afdad6c35e9d969e08e216dad807",
+    "src/six_birds_bh/classical_adequacy.py": "81b85053992477c682b97fb7832548762a0522b62a5aee56c02136354b678df3",
+    "src/six_birds_bh/decoder_coverage.py": "8cdcc0ea02b4ca1e50f8f0d0060a38e2e28ba0d447e70be775cd9b8570463ab8",
+    "src/six_birds_bh/multiwire_programs.py": "ed44228636e47a99056f554318975d37eea2ee30c454e4afd937c4a952f37060",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9"
+  }
+}

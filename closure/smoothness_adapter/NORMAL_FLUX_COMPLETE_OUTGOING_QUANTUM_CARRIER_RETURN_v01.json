@@ -1,0 +1,97 @@
+{
+  "schema": "bh-actual-complete-outgoing-quantum-carrier-return-v1",
+  "id": "NORMAL_FLUX_ACTUAL_COMPLETE_OUTGOING_QUANTUM_CARRIER_AND_ENTROPY",
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_OUTGOING_SOMMERFELD_WEYL_LIMIT_COMPLETE_GLOBAL_FACTOR_AND_TERMINAL_ENTROPY",
+  "accepted_utc": "2026-11-18T16:57:00.567832+00:00",
+  "original_consumer": "SMOOTH_WHOLE_FIELD_RADIATION_MATCH; actual outgoing-state carrier in SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION",
+  "statement": "For an admitted weak normal-flux radiating member with explicit sufficiently small positive release E and finite total u-coefficient variation delta*exp(delta)<1/2, the actual finite-radius Sommerfeld outgoing-news Weyl observables converge in the inherited representation, with one-particle Cook errorO(R^-2/3). Their ALL-retarded-time, ALL-four-species algebra generates the COMPLETE inherited global field factor. The actual post-coupling density/canonical raw entropy are transported exactly, retaining all angular modes, both covariance legs and the sourced affine mean. No auxiliary future vacuum is substituted. This is on the specified proposed future metric; its full coupled quantum-source positivity is still unproved.",
+  "source_grade": "Engineered classical coframe/material and quantum-field/internal-current semiclassical-mean experiment, continued as an ACTUAL linear field state on the specified nonlinear proposed Lorentzian metric. This return does not construct the remaining coupled source.",
+  "parameter_order": "Existing spatial weak/source/apparatus parameters fixed, choose allowed positiveE smaller if needed and allowed slow profile to make finite total u-variation small, then all finite controls/squeezing/resources and M before unknown inputs/settings. It is an explicit permitted source subfamily, not a claim for all previously fixedE.",
+  "physical_observable": "N_R(F)=integral F(u,Omega)[2partial_u-a partial_r](r phi)(u,R,Omega)du dOmega, F smooth compactu/smoothangle; actual known affine mean phase carried. Plainpartial_u(rphi) would retain incoming contamination.",
+  "independent_law_and_return": [
+    "Exact cone Noetherwork plus allowed small total variation => uniform energy of smooth COMPLETE Cauchy slices tau=integral b0du+rstar0; no false moving-front L1sup bound.",
+    "Symplecticity/inverse energy bound => uniform SOFT dual bound; static spectral interpolation gives original MASSLESS one-particle norm, without inserting a gap.",
+    "Actual outgoing F(u,Omega)/r residualO(r^-3) on a fixed-width outward shell gives L1timeL2 tailR^-1 and L1timeH^-1 tailR^-1/3 via three-dimensional Sobolev/L6over5.",
+    "Those TWO norms construct the Cook inverse Q with one-particle tailR^-2/3. Exact pairings give R_N QF=Fprime; dense compact-profile derivatives and closed energy range prove onto, followed by dual/interpolation completeness.",
+    "Exterior physical Greenidentity yields the actual Sommerfeld-news Weyl limit. Dense inherited one-particle range generates the complete represented global factor, not an image-by-definition.",
+    "Normal complete-factor identification preserves canonical rank-one-normalized trace and actual density spectrum, so complete outgoing raw entropy equals complete Cauchy-field entropy."
+  ],
+  "terminal_native_application": "For original finite native output dimensionD_out and words with the accepted field-OFF suffix, choose existing allowed finite squeezingnu so N>=1/(16nu)>D_out. Parent whole-density noise law gives normrho_field<=1/N uniformly over prior field/rest correlations. Hence S_complete_outgoing>=log2N>log2D_out>=S_full_native. All finite costs retained and fixed before finalM. No sourceclock2 prefix is relabeled a null prefix.",
+  "same_history_recovery_corollary": {
+    "status": "EXACT_NORMAL_ISOMORPHISM_COMPOSITION_OF_ACCEPTED_PARENTS; NO_SEPARATE_COUNT_OR_REVIEW",
+    "parent": {
+      "path": "closure/smoothness_adapter/NORMAL_FLUX_4D_FIELD_MEMORY_RECOVERY_RETURN_v01.json",
+      "sha256": "5ceedf1fff4c0a0fe58f65ddb018cc2fb034597c68188dbcd4cbc998d107d219"
+    },
+    "statement": "For the SAME admitted Bell-diary member satisfying both already allowed finite calibrations and field-OFF future, every normal qubit decoder of the COMPLETE outgoing factor pulls back to a normal decoder of the complete postcapture field. Therefore the accepted all-decoder fidelity<=1/2+e, e=1/64000, remains valid for the entire outgoing field, while the original held/native-D readout has fidelity>=1-e. Free-field factor isomorphism leaves the joint Ref state and normal channel class unchanged. This is conditional on the specified future geometry and field-OFF suffix, not an all-future coupled-source proof."
+  },
+  "not_a_regional_or_budget_claim": "All retarded times/global algebra. No proper regional raw entropy, canonical null-time prefix, finite-time detector implementation, affordable decoder or matched Page/island history is supplied.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/actual_outgoing_radiation_carrier_20261118/DERIVATION.md",
+    "sha256": "233c81520b9005a41bfd95e6310fd28a7e3f54ffbfb0ce8c4a1ea85075b73431"
+  },
+  "distinct_root_self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/actual_outgoing_radiation_carrier_20261118/SELF_PASS.md",
+    "sha256": "74dc585786d6a492d149cd92335bfb4aeeee369c875f09401da59e75b929ea20"
+  },
+  "focused_controls": {
+    "path": "review/work/P9_SMOOTHNESS/actual_outgoing_radiation_carrier_20261118/EXACT_CONTROLS.json",
+    "sha256": "ae4ed97ddaceec2c1e81e5df52302329ab3a1018f106dfd71d35f68229a4b34f"
+  },
+  "reproducer": {
+    "path": "review/work/P9_SMOOTHNESS/actual_outgoing_radiation_carrier_20261118/check_carrier.py",
+    "sha256": "9057cd1501c609b880ba68b8305c2b20f6d244f4a44c7eb6029b7e867e3cdd9a"
+  },
+  "author_source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/actual_outgoing_radiation_carrier_20261118/SOURCE_PINS.json",
+    "sha256": "cc0369f2f6511c964dd26a913480de62588d236432dfe9c45a51f3e07a5d0227"
+  },
+  "independent_review": {
+    "path": "review/P9_ACTUAL_OUTGOING_QUANTUM_CARRIER_REVIEW_20261118_v01.md",
+    "sha256": "0fcc37287b91b1e4750d8c26f3058c90ad05b756d7c64efe376d1e12fe99ad01"
+  },
+  "review_pins": {
+    "path": "review/P9_ACTUAL_OUTGOING_QUANTUM_CARRIER_REVIEW_20261118_v01_SOURCE_PINS.json",
+    "sha256": "9518bd6c720c6fa52866bf6628a948f00c1365b118f0356d03f37fdda71b2e56"
+  },
+  "accepted_parents": [
+    {
+      "path": "closure/smoothness_adapter/NORMAL_FLUX_PROGRAMME_GLOBAL_FUTURE_SOURCE_RETURN_v01.json",
+      "sha256": "42120f1ad0243f27505c07be2baff5438919bf257e97a3b6bed2113acc58ef0e"
+    },
+    {
+      "path": "closure/smoothness_adapter/NORMAL_FLUX_COMPLETE_FINITE_PROGRAMME_COUPLED_RETURN_v01.json",
+      "sha256": "f261bb4fb299ba21b6ab78bd26d4e1716e357707dd5e93b0f4a0eb574c5eb6b5"
+    },
+    {
+      "path": "closure/smoothness_adapter/NORMAL_FLUX_4D_GLOBAL_FIELD_ENTROPY_RETURN_v01.json",
+      "sha256": "2dd87465d73026505bf1a4fe6731bb08444f78db7886b51d1ef1a29991852ef6"
+    }
+  ],
+  "root_acceptance": "Complete904word final review read. All22review/context/report pins and13candidate input/output pins match. Exact Noether/symplectic/smooth-clock/shell/source-power and incoming-wave ablation controls PASS. No repair required; ONE review of new hinges only. Accepted parents carried; no repeat parent review, suite/build or additional reviewer.",
+  "proof_mode": "Written analytic quantum-carrier/scattering construction with exact symbolic controls and focused independent acceptance. No new Lean/PDE mechanization.",
+  "classification": "DIRECT_ACTUAL_PRESCRIBED_METRIC_QUANTUM_RADIATION_CARRIER_AND_DECLARED_ENTROPY_RETURN; NOT_FULL_PHYSICAL_DUTY",
+  "novelty": "No literature priority claim; source-specific complete-state/physical-readout return of established conservation, Sobolev and scattering methods.",
+  "count_credit": {
+    "new_accepted_mathematical_inputs": 1,
+    "new_partial4D_children": 1,
+    "new_whole_radiation_children": 1,
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_core_children": 0,
+    "new_global_model_families": 0,
+    "new_Lean_exports": 0,
+    "meaning": "ONE combined carrier/entropy theorem tracked in both supporting categories, not two results. Exact existing recovery composition earns no extra credit."
+  },
+  "still_unpaid": [
+    "Actual nonlocal inherited-vacuum upper quadratic-form bound and COMPLETE positive coupled source on the radiating future.",
+    "Original actual global formation/evaporation/endpoint, including original remaining mass/late owners where required.",
+    "Proper regional radiation algebra and matched bare/inserted finite-prefix entropy histories; an all-u global carrier does not identify them.",
+    "Physical/historical/microscopic recognition and external positive C4 actual black-hole shell matching."
+  ],
+  "stop_rule": "FREEZE this ONE complete quantum carrier/soft/Cook/news/completeness/terminal-entropy return and unchanged parents; no stronger noise/helper/extra-mode sequence. Consume its literal normal-algebra return on original regional/prefix consumers while retaining their actual missing identification and the nonlinear source/global/recognition duties.",
+  "Astra_calls_this_goal_continuation": 1,
+  "Astra_status": "One rare SAME adviser follow-up complete; idle, no follow-up queued.",
+  "Fable_calls_this_goal_continuation": 0,
+  "full_goal_complete": false
+}

@@ -1,0 +1,76 @@
+{
+  "HH_concentration_proof": {
+    "path": "review/work/P7_EVAPORATION/JTHartleHawkingMomentumConcentration_20261110_v01.md",
+    "sha256": "be513bb242f7cbce26b41f2f89a1c94be627592ec6ff07e702cabfb2dfef6392"
+  },
+  "accepted_reviews_repeated": 0,
+  "classical_bathpoint_bothport_proof": {
+    "path": "review/work/P7_EVAPORATION/JTClassicalBathPointAndBothPortReturn_20261110_v01.md",
+    "sha256": "86b30333dc0fac7516f23f1f4d9c0cef5ac8a5885ec64923b81d0ba1f44d685d"
+  },
+  "classical_dilation_moment_proof": {
+    "path": "review/work/P7_EVAPORATION/JTClassicalSourceDilationMoments_20261110_v01.md",
+    "sha256": "24d304884dce4d812bba986b6b8123b4dfe01f335bab05169cc89e7900e56fb7"
+  },
+  "classification": [
+    "direct_actual_HH_momentum_and_clock_applicability_gain",
+    "constructed_classical_comparison_moment_input",
+    "direct_classical_bathsmear_original_bothport_receiver_adapter",
+    "quantum_Duhamel_return_still_unpaid"
+  ],
+  "controls": {
+    "HH": {
+      "path": "review/work/P7_EVAPORATION/jt_HH_momentum_20261110/hh_momentum_controls.json",
+      "sha256": "f51351731f51c333456c813a3092c01e225a0acecdb70becc133623520b3a441"
+    },
+    "classical_bathpoint": {
+      "path": "review/work/P7_EVAPORATION/jt_classical_bath_point_controls_v01.json",
+      "sha256": "1862549989d098ac145458d5c0961d52818e62351d8a7d7abd93bbd4b9c3aa6c"
+    },
+    "scope": "HH exact normalization/ODE/energy and wrong-sign/Jacobian checks plus4 scalar quadrature sanity rows; bathpoint4exact2discriminators. Analytic proofs separate, no full quantum-JT numbers."
+  },
+  "exact_budget_and_unpaid_adapter": {
+    "path": "review/work/P7_EVAPORATION/JTJointSourceDuhamelBudget_20261110_v01.md",
+    "sha256": "0a751578d2520716cb08cfc99773e77beecfd49265ab33c3a16e51f87a864b1e"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "independent_reviews_started": 0,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Close the ACTUAL quantum-to-classical contact applicability in JTJointSourceDuhamelBudget_20261110_v01.md. HH free-gravity momentum concentration sqrt(28/(beta C)), actual comparison J3/J3\u00b2 bounds and classical finite-bath-smear->original two-port/nested receiver return are PAID at declared fixed finite N/T scales; do not rebuild those children. Contact lane owns actual-full-heat versus reference completed-form covariance, reference full-Fock spectator heat versus genuine quadratic contact limit, and correct phase/generator/domain return; finitea spectator heat is not quadratic. Force lane owns the complementary actual linear-cutoff renormalized force/energy estimate to pay comparison completed-form membership. J3\u00b2 moments or covariance continuity alone do not establish that membership/phase/weak evolution. After actual Duhamel applicability, compose the earned state bill T sqrt(7/(beta C))B4^1/4+T sqrt(B4)/(2C), original F22<=8ray and the actual classical bath-point adapter, with a justified joint heat/bath/source family and error budget. Fixed positive heat then largeC remains excluded; no guessed a(C) law. Full unbounded work/accepted phase, growing-N/evaporation-time uniformity, original mixed gravitational saddle/continuation/remainder, topology/island/independence/observer/Einstein/C4 stay tracked. No new source/preparation/normalizer, original scope waiver or paper writing.",
+  "parent": {
+    "path": "bridges/replica/gravitational_return/JT_C2_FINITE_FLAVOR_PROTOCOL_AND_ORIGINAL_RECEIVING_RETURN_v01.json",
+    "sha256": "b12b5c903fca6e0a434f667de6284d4dc19c4fbdab446e7d959c514905fd475a"
+  },
+  "proved_returns": {
+    "HH_actual_factorization": "xi_beta=phi_beta,C tensor invariant vacuum, unchanged by both exact gauges",
+    "HH_clock": "a_cl=-pcl/(2C), tau=(beta/pi)tanh(pi t/beta) with exact physical time/half-density normalization",
+    "HH_momentum": "sup_t ||(p-pcl)exp(-itHchi)phi_HH||/C<=sqrt(28/(beta C)), pcl=-(4pi C/beta)tanh(pi t/beta). Derived independent position/tail law first; no chosen Gaussian or thermal-energy-only inference.",
+    "classical_bathpoint": "Real causal autocorrelation C_epsilon is accretive and tends strongly to I/2. I+(1/2)Mlambda C_epsilon Mlambda has inverse norm<=1. Entire oneparticle/adjoint limit returns BOTH actual S_theta ports with theta=2atan(lambda/2).",
+    "classical_full_dilation": "Full weighted projected source-source Volterra plus full bath-source HS bounds give sup||J3\u00b2psi_cl||<=sqrt(B4), sup||J3psi_cl||<=B4^1/4, explicit B4=16Ns[1+7Nm+6(Nm)\u00b2+(Nm)\u00b3]; actual correlated particle/hole state and zero jets",
+    "classical_original_receiving": "CAR norm continuity on every fixed original packet returns full finite rho_L, actual rho_E partialtrace and E subset L F22, no global sea-Fock gate or PV-state replacement. Explicit forward O(sqrt(epsilon)) bound on H1 data; no arbitrary adjoint rate.",
+    "residual_norm_bill": "Earned inputs bound integral||R_C Phi|| by T sqrt(7/(beta C))B4^1/4+T sqrt(B4)/(2C). Equality to actual state error still requires the named contact applicability."
+  },
+  "recorded_utc": "2026-11-10T22:46:16.825422+00:00",
+  "remaining_exact_hinge": "Actual completed-contact domain/phase/generator applicability and comparison reference-form membership. No full joint theorem claimed from momentum and dilation alone.",
+  "review": "Root read HH and dilation notes fully, checked source normalization/Fourier and convexity applicability, exact modulated energy, Volterra/Hankel/endpoints and full particle/hole moment return. Root separate bathpoint self-pass checked half mass, signs, variable lambda inverse, both ports, original finite CAR return and forward rate. No independent original-milestone review or unchanged review replay.",
+  "schema": "jt-actual-hh-and-classical-joint-inputs-return-v1",
+  "scope": "Actual canonical HH preparation C>=beta/2; all-time FREE gravitational momentum bound. Classical comparison full source/bath at fixed finite N,T,bath-width,join-duration with C1 drift and actual C2 zero jets; classical finite-mode bath-point return at the stated fixed or bounded-convergent controller scope. No coupled quantum-to-classical limit yet.",
+  "six_birds_certificate": {
+    "applicability": "No-insertion invariant matter vacuum, actual HH normalization/length Jacobian; C2 initial zero jets; full source-to-source and bath blocks, both particle/hole marginals; actual real-even bath smear, physical lambda/half-contact, full initial sea and nested finite packet algebra",
+    "chosen_moves": "P1 exact HH Bessel/Fourier and flat kinetic presentation; P4 convex heat-column concentration and monotone modulated energy, opposite-frequency Volterra/Hankel estimates; P3 preserve actual causal two-port/sea maps; P6 normalized accretive inverse, state and finite-density budgets",
+    "independent_laws": "Actual half-disk isometry and exact spectral packet; Fourier/Plancherel and convex Gaussian marginal law; exact exponential-potential relative energy; CAR/Volterra and weighted Hankel identities; Bernoulli Slater fourth moments; accretive half-autocorrelation convolution and approximate identities",
+    "original_endpoint": "Full actual same-source joint semiclassical/replica source and original nested receiving/gravity return",
+    "remaining": "Close the ACTUAL quantum-to-classical contact applicability in JTJointSourceDuhamelBudget_20261110_v01.md. HH free-gravity momentum concentration sqrt(28/(beta C)), actual comparison J3/J3\u00b2 bounds and classical finite-bath-smear->original two-port/nested receiver return are PAID at declared fixed finite N/T scales; do not rebuild those children. Contact lane owns actual-full-heat versus reference completed-form covariance, reference full-Fock spectator heat versus genuine quadratic contact limit, and correct phase/generator/domain return; finitea spectator heat is not quadratic. Force lane owns the complementary actual linear-cutoff renormalized force/energy estimate to pay comparison completed-form membership. J3\u00b2 moments or covariance continuity alone do not establish that membership/phase/weak evolution. After actual Duhamel applicability, compose the earned state bill T sqrt(7/(beta C))B4^1/4+T sqrt(B4)/(2C), original F22<=8ray and the actual classical bath-point adapter, with a justified joint heat/bath/source family and error budget. Fixed positive heat then largeC remains excluded; no guessed a(C) law. Full unbounded work/accepted phase, growing-N/evaporation-time uniformity, original mixed gravitational saddle/continuation/remainder, topology/island/independence/observer/Einstein/C4 stay tracked. No new source/preparation/normalizer, original scope waiver or paper writing.",
+    "return": "Three exact independently constructed inputs now feed actual kinetic residual -(p-pcl)J3/(2C)+J3\u00b2/(2C), whose integrable norm bill is proved. Actual quantum Duhamel/domain identification remains unproved, so its state/receiver inequality is recorded only as an explicit implication, not an accepted physical premise. Classical bathpoint/bothport arrow separately proved.",
+    "unpaid_before": "Actual HH momentum concentration, actual comparison dilation moments, finite bath smear to original junction and quantum contact-domain applicability"
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_JOINT_SOURCE_INPUTS_20261110_v01/SOURCE_PINS.json",
+    "sha256": "a7c9edf3ca4086a4759144676ef3b3ecf6749884ffbd56828b7f341567a98282"
+  },
+  "status": "proved_actual_HH_concentration_and_classical_dilation_bathpoint_inputs;actual_quantum_contact_applicability_open"
+}

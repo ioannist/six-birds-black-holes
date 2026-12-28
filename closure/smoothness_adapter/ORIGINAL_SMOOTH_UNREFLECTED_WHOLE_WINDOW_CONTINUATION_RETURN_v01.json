@@ -1,0 +1,106 @@
+{
+  "schema": "bh-original-smooth-unreflected-whole-earned-window-v1",
+  "id": "ORIGINAL_SMOOTH_UNREFLECTED_WHOLE_WINDOW_CONTINUATION",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_ORIGINAL_PHYSICAL_PREPARED_SMOOTH_REGULATED_RADIAL_H4_H3_GRADE",
+  "accepted_utc": "2026-11-14T17:58:26.419620+00:00",
+  "parent_obligation": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_full_obligation_complete": false,
+  "statement": "For the constructed physically prepared admitted original source family, uniformly over its original unknown-input/reference class and all sufficiently small eta at fixed actual total gamma>0, the SAME actual smooth regulated radial solution continues without a mass/curvature stopping cap on its complete D_R=D+(Sigma_R) through the final already earned incoming edge v=S+.4. It contains an attained original Planck-curvature event and its post-threshold continuation. All lapse/mass/high-norm bounds are derived from actual original boundary data.",
+  "quantifiers": {
+    "physical_family": "One admitted common finite implementation/preparation as constructed by the accepted physical entrance; resources and fixed smooth forming width precede eta and unknown input. No claim over arbitrary unconstructed gain choices.",
+    "input": "Every original allowed DF/Ref/ORIGINAL_E_F input at its uniform prepared M8/number source grade. Each actual geometry/domain may depend on input; bounds and cofinal tests use accepted uniform constants.",
+    "eta": "All sufficiently small original eta, gamma>0 fixed actual total species; no gamma<=1 restriction.",
+    "units": "Original M=1 dimensionless physical-affine p,v chart; physical incoming endpoint is S+0.4M under dilation."
+  },
+  "actual_domain": {
+    "source_window": "I=[S-6.2,S+.4], one attained original state sigma_f and same classical reference waves; postpulse t_p,t_v bounded by epsilon B0.",
+    "fixed_B_return": "The attained r=3 connector and exact full-J compact-hull application give actual B data uniformly for v in[S+.285,S+.4].",
+    "initial_curve": "Sigma_R={(p_R(v),v):S+.29<=v<=S+.4}, R=(1+theta)r_-, J(r_-)=2, actual designated spacelike curve with p_R strictly decreasing.",
+    "full_domain": "D_R={S+.29<=v<=S+.4, p_R(v)<=p<=p_R(S+.29)}. Every horizontal/vertical past entry is on Sigma_R; characteristic right edge has no additional inflow.",
+    "final_edge": "Closed one-sided incoming edge v=S+.4; no source beyond it or all-I-times-I claim.",
+    "pre_eta_span": "H_p<=Hbar_p=c_max*.11/(2G_R,min), using known actual-boundary bounds before eta."
+  },
+  "independent_law": {
+    "primitive": "phi(r)=2alpha integral_R^r d(s)Gamma(s)ds, phi(R)=0; x=U/Gamma,y=Z/Gamma.",
+    "identities": "(P-phi x^2)_x=(phi prime Gamma/Gamma prime-2phi)x; symmetric Q/y identity. Division-free original-coordinate identity holds through both velocity folds.",
+    "mass_free_error": "|DeltaP|+|DeltaQ| <= K(alpha/C)(a+alpha/a), coefficient-only on r~a and finite monotone x,y intervals; no bound on m,k used.",
+    "return": "Negative-current boxes -> negative Riccati barriers -> whole-span velocity/radius control -> h_* from actual initial trace -> geometric mass bound -> original semilinear H4/H3 continuation."
+  },
+  "derived_bounds": {
+    "radius": "3R/4<r<3R/2 throughout D_R",
+    "currents": "Both native P,Q stay in their fixed negative alpha/C boxes",
+    "lapse": "h_R,min exp(-2CA H_p/a)<=h<=h_R,max; positive at each fixed eta, no uniform eta lower bound claimed",
+    "mass": "|m|<=(1+4Ubox Zbox/h_*)/(2j_min), derived after bootstrap",
+    "regularity": "Actual original physical H4/H3 with Ward/null constraints, strict principal gap and fixed-eta finite differentiated energy bounds through final edge",
+    "affine": "d lambda/dv=c_p h with original attained c_p>0; finite earned edge is not declared an inextendible endpoint"
+  },
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/actual_unreflected_core_endpoint_20261114/ActualUnreflectedWholeEarnedWindowContinuation_v01.md",
+    "sha256": "da03659e0f7bb6968f2dea5356851d782bbb1c58876259251a6b832dec9bd8c5"
+  },
+  "exact_checks": {
+    "path": "review/work/P9_SMOOTHNESS/actual_unreflected_core_endpoint_20261114/WholeWindowCurrent_exact_checks_v01.json",
+    "sha256": "ab4c5ac99334a9788d5449b21cf803f838c8cc03cb8d51395a0149696bcd4b28"
+  },
+  "check_script": {
+    "path": "review/work/P9_SMOOTHNESS/actual_unreflected_core_endpoint_20261114/check_whole_window_current.py",
+    "sha256": "5c5b3e1107b6ea729057dd511c3aaade466c8d68a2f7dee3dea6d017a9a95040"
+  },
+  "independent_acceptance": {
+    "verdict": "ACCEPT; no repair required",
+    "review": {
+      "path": "review/P9_ACTUAL_UNREFLECTED_WHOLE_WINDOW_REVIEW_20261114_v01.md",
+      "sha256": "c4d6781ccbead1ed1af3f7ff0259b3f18c6dd27d9b377d91cb3430599cd74956"
+    },
+    "reviewer": "/root/unreflected_whole_window_acceptance_20261114",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "focused_new_delta_only": true
+  },
+  "accepted_dependencies_reused": [
+    {
+      "path": "closure/smoothness_adapter/PHYSICAL_FINITE_PREPARATION_AND_EVENT_APPLICATION_RETURN_v01.json",
+      "sha256": "455d66360baa3d220caf9b03590a0ac430f816b9f0a63b37e177a3f4b5123f48"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_SMOOTH_UNREFLECTED_CURVATURE_EVENT_RETURN_v01.json",
+      "sha256": "f9e4c143c231db69b8c353c02f6a967f0381c881c780353b4742678e4780d724"
+    }
+  ],
+  "source_proof_anchors": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/unreflected_inner_fold_event_20261114/ActualLateFixedRadiusPatch_v01.md",
+      "sha256": "6dfb8792de7ad06b7c12fd27d1047f12133dfcd0c32087f28fd4088ce4fb8875"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/unreflected_inner_fold_event_20261114/ActualUnreflectedFoldAndCurvatureEvent_v02.md",
+      "sha256": "2fcc6430af6e9287a0da909ea177230de06c408006cfcd14438fd08be1d66726"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/physical_active_entrance_20261114/PhysicalPreparedSourcePrefixAndEventEntrance_v01.md",
+      "sha256": "158c816d554387c470387b4a5e24e82409b594447e5d481fdb8317bb4e412c93"
+    }
+  ],
+  "root_inspection": "Read complete new derivation and governing actual source/domain proofs; reran12 new exact controls only. Added explicit pre-eta Hbar_p before independent acceptance; frozen proof hash matches reviewer. Legacy reflected H0 not imported as actual physical solution.",
+  "before": "Current actual smooth physical unreflected construction had current control conditional on the curvature/mass event cap, with native interval ending S+.315.",
+  "after": "Actual no-cap whole D+(Sigma_R) continuation through S+.4 with both current and high-norm/affine bounds derived from attained data.",
+  "classification": "DIRECT_PARTIAL_ORIGINAL_CONTINUATION_TARGET_GAIN",
+  "not_claimed": [
+    "Global evaporation or endpoint",
+    "Late A/flagA/F/D observer/source/ray-map return",
+    "Continuation through unknown later material/source history",
+    "A complete future central Cauchy slice or Cartesian I times I",
+    "Whole-field entropy/radiation identification",
+    "Four-dimensional state/Einstein-source recognition",
+    "External positive C4",
+    "New Lean mechanization or new novelty claim"
+  ],
+  "mechanization": "Written analytic proof with exact symbolic/scaling controls; not kernel mechanization of PDE existence.",
+  "new_original85_rows": 0,
+  "new_full_retained_duties": 0,
+  "new_models": 0,
+  "new_Fable_calls": 0,
+  "accepted_reviews_repeated": false,
+  "next_action": "Do not start a sequence of larger stopping windows/caps. Any further original global return needs an earned actual source/domain interface or an independent construction with its original late-consumer return; preserve all three full duties."
+}

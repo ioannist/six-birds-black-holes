@@ -1,0 +1,488 @@
+\section{Decay of the renormalized stress}\label{sup:stress}
+
+Section~\ref{sup:source} requires bounds on the renormalized stress of the propagated conformally coupled fields and private acoustic sector across the curved dynamic train, the curvature shell, the Stage~6 compact join, the growing core, the early-retarded gap, and the late exterior up to null infinity.
+Section~\ref{sup:st-state} establishes Sturm--Liouville positivity of the repaired seed, introduces the global point-splitting prescription and ledger notation (Table~\ref{tab:sup-bench}), and states the main multi-stage bound (Theorem~\ref{sup:st-main}).
+Section~\ref{sup:st-forms} proves gapless frozen sign comparison by weak Sylvester equations; Section~\ref{sup:st-energy} proves the unrescaled curved Morawetz hierarchy and exterior energy bounds; Section~\ref{sup:st-train} proves Theorem~\ref{sup:st-main}(a) via the \(M_{\rm W}=64\) complex Hermitian Weyl parametrix, five-row exit hierarchy, and ready-graph acoustic charge; Section~\ref{sup:st-ref} proves Theorem~\ref{sup:st-main}(b) on the growing core and early-retarded gap; Section~\ref{sup:st-ward} proves Theorem~\ref{sup:st-main}(c) via the shifted conformal Ward system and five-piece exterior assembly; and Section~\ref{sup:st-lean} lists the correspondence with Lean.
+
+\subsection{The state, the positive seed, and the main theorem}\label{sup:st-state}
+
+\paragraph{The early bent preparation domain.} Fix a small bent-cut slope \(\varepsilon_{\rm cut}>0\). Let \(\Sigma_b\) be a smooth spacelike bent graph \(v=v_{\Sigma_b}(r)\) coinciding with a constant-time slice in the static past \(v\le v_0\) for \(r\) below a large constant and with \(v=v_*+\varepsilon_{\rm cut} r^\alpha\) (\(0<\alpha<1\)) for large \(r\), with \(0<v_{\Sigma_b}'<2/(BC)\) everywhere. Let \(\mathcal W\) be the past of \(\Sigma_b\). On \(\mathcal W\), the metric is \(\Omega^2\) times the static seed metric of Section~\ref{sup:geo-metric}, with \(\Omega=1\) for \(v\le v_0\) and \(\log\Omega=O(r^{\alpha-2})\) at large \(r\).
+
+In the globally hyperbolic static seed spacetime (where \(v\) is the static Eddington--Finkelstein coordinate and \(0<v_{\Sigma_b}'<2/(BC)\)), every inextendible causal curve crosses \(\Sigma_b\) exactly once, so \(\Sigma_b\) is a complete Cauchy surface for the static seed. Because the history metric on \(\mathcal W\) is \(\Omega^2\) times the static seed, conformal pullback from the static past transfers the ground state \(\omega_0\) cleanly to \(\Sigma_b\); all post-\(\Sigma_b\) evolution in this section takes place inside the domain of dependence \(D(\Sigma_b)\) and finite-speed regular-chart \((t,x)\) slabs of Lemma~\ref{sup:geo-time}, without asserting that every inextendible causal curve of the full post-formation history intersects \(\Sigma_b\) (consistent with the open Penrose disjunction of Section~\ref{sup:penrose}). On the early prefront, the two held exterior reset rows \(E_w\) of Section~\ref{sup:early-exchange} lie on a bent cut strictly separated from the compact \(A/B\) acquisition support.
+
+\paragraph{Canonical phase space and ground state.} Each conformally coupled massless scalar obeys \(\mathcal P_g\phi=(\Box_g-\frac16 R_g)\phi=0\). On a spacelike slice with Cauchy data \(z=(\phi,\pi)\), let \(\varsigma(z,z')=\int(\bar\phi\pi'-\bar\pi\phi')\) be the canonical symplectic pairing (conjugate-linear in the first slot on the complexified space). For a stationary metric with generator \(A\) (\(\partial_t z=Az\)), the energy form is \(e(z,z')=-\varsigma(z,Az')\). When \(e\) is strictly positive and equivalent to the homogeneous energy norm \(\|z\|_X^2=\int(|\nabla\phi|^2+|\pi|^2)\,dx\), the operator \(K=iA\) is self-adjoint for \(e\) with trivial kernel, satisfying \(e(z,z')=i\varsigma(z,Kz')\) and \(\varsigma(z,z')=-ie(z,K^{-1}z')\), and
+\begin{equation}\label{sup:st-J}
+\begin{gathered}
+ J = -i\operatorname{sgn}(K) = A|K|^{-1},\qquad
+ \mu(z,z') = e\bigl(z,|K|^{-1}z'\bigr),\\
+ \varsigma(z,z') = \mu(z,Jz'),\qquad
+ \|z\|_Z^2 := \mu(z,z) = -\varsigma(z,Jz)\ge 0
+\end{gathered}
+\end{equation}
+defines the homogeneous half-energy norm \(Z=\dot H^{1/2}\oplus\dot H^{-1/2}\) (interpolating halfway between \(X\) and its symplectic dual \(Y=L^2\oplus\dot H^{-1}\)). The static ground state has two-point function \(\frac12(\mu(z,z')+i\varsigma(z,z'))\) (which equals \(\mu(z,z)>0\) on positive-frequency modes \(Kz=az\), \(a>0\), where \(Jz=-iz\) and \(\varsigma(z,z)=-i\mu(z,z)\), and vanishes on negative-frequency modes \(Kz=-bz\), \(b>0\)).
+
+\begin{lemma}[Sturm--Liouville positivity of the repaired seed and globally Hadamard ground state]\label{sup:st-seed}
+On the stationary prefront \(ds^2=-B(r)^2C(r)\,dt^2+C(r)^{-1}dr^2+r^2d\omega^2=B^2C(-dt^2+dx^2)+r^2d\omega^2\) (\(x'(r)=(BC)^{-1}\), \(x(0)=0\)) with the repaired core profile \(P_{\rm rep}(X)\) (\(X=r/a_{\rm core}\), \(R_0=4\), \(L_0>R_0(1+\frac1{12}\|\chi'\|_\infty)\)) and diffuse stock/lapse parameters obeying \(C_0(\mu+a_{\rm core})<\frac12\):
+\begin{enumerate}[label=(\alph*)]
+\item On spherical harmonics \(\phi(t,r,\omega)=\frac{u(t,r)}{r}Y_{\ell m}(\omega)\) with \(w(r)=\sqrt{B(r)}\,u(r)\), the optical operator \(H_\ell\) satisfies the exact quadratic-form identity
+\begin{equation}\label{sup:st-qform}
+ q_{\ell,\rm act}[u] = \int_0^\infty\!\left(C|w'|^2+\Bigl[U[C]+C\Bigl(\tfrac16 f'-\tfrac1{12}f^2+\tfrac{f}{3r}\Bigr)+\frac{\ell(\ell+1)}{r^2}\Bigr]|w|^2\right)dr,
+\end{equation}
+where \(U[C]:=-\frac16 C''+\frac{1}{3r}C'+\frac{1}{3r^2}(1-C)\). For the dilation-averaged reference core \(C_{\rm ref}(r)=\delta_*+(1-\delta_*)\mathcal C_\sigma(r/a_{\rm core})\) with \(L_1'=16e^\sigma\),
+\[
+ Q_{\rm ref}[w] := \int_0^\infty\bigl(C_{\rm ref}|w'|^2+U[C_{\rm ref}]|w|^2\bigr)dr
+ \ge \delta_*\int_0^\infty|w'|^2dr + \frac{1-\delta_*}{2}\int_{r\ge L_1' a_{\rm core}}|w'|^2dr,
+\]
+and \(q_{0,\rm act}[u]\ge[1-C_0(\mu+a_{\rm core})]Q_{\rm ref}[\sqrt B\,u]\ge\frac12 Q_{\rm ref}[\sqrt B\,u]\).
+\item Uniformly across all angular degrees \(\ell\ge 0\), with constants \(c_{\rm eq},C_{\rm eq}>0\) independent of \(\ell\),
+\begin{equation}\label{sup:st-speceq}
+ c_{\rm eq}\,q_\ell^{\rm flat}[u]\le q_{\ell,\rm act}[u]\le C_{\rm eq}\,q_\ell^{\rm flat}[u],\qquad
+ q_\ell^{\rm flat}[u]:=\int_0^\infty\!\left(|\partial_x u|^2+\frac{\ell(\ell+1)}{x^2}|u|^2\right)dx.
+\end{equation}
+Consequently \(e(z,z)\asymp\|z\|_X^2\), every Friedrichs extension \(H_\ell\) has no negative eigenvalues, no bound state at \(0\), and no zero-energy resonance, its spectrum is purely absolutely continuous \(\sigma(H_\ell)=\sigma_{\rm ac}(H_\ell)=[0,\infty)\) with incoming Jost eigenfunctions \(e_\ell(k,x)\), and the resulting Gaussian ground state \(\omega_0\) is globally Hadamard across \(r=0\)~\cite{sahlmann2000passivity,fulling1981singularity}.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\emph{Quadratic form and \(C^1\) join regularity.} Direct 4D reduction of \((\Box_g-\frac16 R_g)(u Y_{\ell m}/r)=0\) gives \(\partial_t^2 u+H_\ell u=0\) with \(H_\ell=-\partial_x^2+[r_{xx}/r+B^2C(\frac16 R_g+\ell(\ell+1)/r^2)]\) and \(R_g=-C''-3fC'-2C(f'+f^2)+2(1-C)/r^2-4(C'+fC)/r\). Substituting \(w=\sqrt B\,u\) and integrating by parts cancels every mixed \(fC'\) term (with vanishing boundary term \(-BCuu'-\frac12 fCw^2\) for \(u\in C_c^\infty(0,\infty)\)), yielding \eqref{sup:st-qform}. For the dimensionless repaired core \(\mathcal C_0(X)=1-P_{\rm rep}(X)/X\) (Section~\ref{sup:form-metric}), \(\mathcal C_0(1^\pm)=\mathcal C_0'(1^\pm)=0\), \(\mathcal C_0(R_0^\pm)=\mathcal C_0'(R_0^\pm)=0\), and \(P_{\rm rep}\) is smooth at \(L_0\), so \(\mathcal C_0\in W^{2,\infty}_{\rm loc}(0,\infty)\) carries zero distributional point masses in \(-\frac16\mathcal C_0''\), while \(P_{\rm rep}(X)\le 2R_0=8\) gives \(\mathcal C_0(X)\ge\frac12\) for all \(X\ge L_1:=4R_0=16\).
+
+\emph{Exact Sturm--Liouville \(s_0\)-factorization and dilation scaling.} Evaluate \(U[\mathcal C_0]\) piecewise:
+\begin{itemize}
+\item On \(0<X<1\), \(\mathcal C_0(X)=(1-X^2)^2\) and \(U[\mathcal C_0](X)=-X^2\). Putting \(s_0(X):=X/\sqrt{1-X^2}>0\) gives \(-(\mathcal C_0 s_0')'+U[\mathcal C_0]s_0=(1-X^2)s_0\) and \(\mathcal C_0 s_0'/s_0=(1-X^2)/X\). For any \(w\in C^1([0,1])\) with \(w(0)=0\) and \(z:=w/s_0\), direct algebra gives the exact pointwise identity
+\[
+ \mathcal C_0|w'|^2 + U[\mathcal C_0]|w|^2
+ = X^2(1-X^2)|z'|^2 + (1-X^2)|w|^2 + \frac{d}{dX}\!\left(\frac{1-X^2}{X}|w|^2\right).
+\]
+Integrating over \([0,1-\varepsilon]\) and sending \(\varepsilon\downarrow0\) (where \(\frac{1-X^2}{X}|w|^2\) vanishes at both \(X\to0^+\) and \(X\to1^-\)) yields \(\int_0^1(\mathcal C_0|w'|^2+U[\mathcal C_0]|w|^2)\,dX\ge\int_0^1(1-X^2)|w|^2\,dX\ge0\).
+\item On \(1<X<R_0\), \(U[\mathcal C_0](X)=\frac{1}{3X^2}>0\); on \(R_0<X<L_0\), \(U[\mathcal C_0](X)=\frac{2R_0(X-R_0)}{X^4}>0\).
+\item On \(X\ge L_0\), writing \(m(X)=P_{\rm rep}(X)/2\) and \(d(X)=m'(X)/X^2=\frac{R_0^2}{2X^4}\chi(X/L_0)\) gives \(U[\mathcal C_0]=\frac{2m}{X^3}-\frac23 d+\frac13 X d'\ge X^{-3}[2R_0-\frac{R_0^2}{L_0}(2+\frac16\|\chi'\|_\infty)]>0\) on \([L_0,2L_0]\) and \(U[\mathcal C_0]=\frac{2m_\infty}{X^3}>0\) on \(X\ge 2L_0\).
+\end{itemize}
+Hence \(\int_0^\infty(\mathcal C_0|w'|^2+U[\mathcal C_0]|w|^2)\,dX\ge\frac12\int_{L_1}^\infty|w'|^2\,dX\) for every \(w\in H_0^1(0,\infty)\). Because \(U[\mathcal C_0(e^{-t}\cdot)](X)=e^{-2t}U[\mathcal C_0](e^{-t}X)\), changing variables \(X=e^t Y\) and averaging against \(\varphi(t)\) (supported in \((-\sigma,\sigma)\)) cancels \(e^{-t}e^t=1\) identically and yields the constant-free lower bound on \(Q_{\rm ref}[w]\) in (a) with \(L_1'=16e^\sigma\), since \(U[1]\equiv0\). Since \(w(0)=0\) and \(\delta_*\in[c_{\rm ray}a_{\rm core},\frac12]\), Cauchy--Schwarz gives \(|w(r)|^2\le C_*(1+r)Q_{\rm ref}[w]\) globally with \(C_*=\max(2L_1'/c_{\rm ray},8)\) independent of \(a_{\rm core},\mu\).
+
+\emph{Diffuse-stock and lapse perturbation \(V_{\rm diff}\).} Writing \(C=C_{\rm ref}+D\) with \(D(r)=-2(m_s(r)-\mu_{\delta_*}K(r))/r\) gives \(q_{0,\rm act}[u]-Q_{\rm ref}[\sqrt B\,u]=\int_0^\infty(D|w'|^2+V_{\rm diff}|w|^2)\,dr\) where \(V_{\rm diff}=-\frac16 D''+\frac{1}{3r}D'-\frac{1}{3r^2}D+C(\frac16 f'-\frac1{12}f^2+\frac{f}{3r})\). On \(r\le L_1'a_{\rm core}\), \(D(r)=c_2 r^2+O(\mu r^4)\) (\(c_2=O(\mu)\)), and the leading quadratic term cancels identically in \(-\frac16(c_2 r^2)''+\frac{1}{3r}(c_2 r^2)'-\frac{1}{3r^2}(c_2 r^2)\equiv 0\). Thus \(\int_0^\infty(1+r)|V_{\rm diff}(r)|\,dr\le C'(\mu+a_{\rm core})\) and \(\int_0^\infty|D||w'|^2\,dr\le C''(\mu+a_{\rm core})Q_{\rm ref}[w]\), proving part (a).
+
+\emph{Uniform-in-\(\ell\) equivalence, Ismagilov--Morgan--Simon (IMS) zero-resonance exclusion, and Hadamard state.} Because \(0<c_{\min}\le BC\le 1\), integrating \(x'=(BC)^{-1}\) gives \(c_{\min}\le r/x(r)\le 1\) globally. Using 1D Hardy in \(r\) and \(x\) gives \(c_1\int|\partial_x u|^2dx\le q_{0,\rm act}[u]\le C_1\int|\partial_x u|^2dx\). For every \(\ell\ge1\), rewriting \(\int\frac{\ell(\ell+1)}{r^2}|w|^2dr=\int B^2C\frac{\ell(\ell+1)}{r^2}|u|^2dx\) and applying \(c_B^2 c_{\min}\le B^2C\le 1\) and \(c_{\min}\le r/x(r)\le 1\) yields \eqref{sup:st-speceq} with \(c_{\rm eq}=\min(c_1,c_B^2 c_{\min})\) and \(C_{\rm eq}=\max(C_1,c_{\min}^{-2})\) independent of \(\ell\). Writing \(H_\ell=-\partial_x^2+\frac{\ell(\ell+1)}{x^2}+\widetilde V_\ell(x)\), the smooth even cancellation \(\frac{B^2C}{r^2}-\frac{1}{x^2}=O(1)\) at \(r\to0\) and short-range decay \(\widetilde V_\ell(x)=O_\ell(\log(2+x)/x^3)\in L^1((1,\infty),(1+x)\,dx)\) hold for every \(\ell\ge0\). If \(H_\ell u=0\) with regular \(u(x)=O(x^{\ell+1})\) at \(x\to0\) and \(|u(x)|\le M_0 x^{-\ell}\) at \(x\to\infty\), taking \(\chi_R(x)=\chi(x/R)\) (\(\chi\in C_c^\infty([0,2))\), \(\chi\equiv 1\) on \([0,1]\)) in the IMS localization identity gives
+\[
+ c_{\rm eq}\int_0^\infty\bigl|\partial_x(\chi_R u)\bigr|^2dx \le q_{\ell,\rm act}[\chi_R u] = \int_R^{2R}|\chi_R'(x)|^2|u(x)|^2dx \le C M_0^2 R^{-2\ell-1}\xrightarrow[R\to\infty]{} 0.
+\]
+By Fatou's lemma \(u'\equiv 0\), so \(u(0)=0\) forces \(u\equiv 0\), excluding both zero bound states and zero-energy resonances for all \(\ell\ge0\). By short-range Jost scattering theory (Reed--Simon, Theorem~XI.57), \(\sigma(H_\ell)=\sigma_{\rm ac}(H_\ell)=[0,\infty)\) with incoming generalized eigenfunctions \(e_\ell(k,x)\). By L\"owner--Heinz applied to \eqref{sup:st-speceq}, \(H_\ell^{\pm 1/2}\asymp(H_\ell^{\rm flat})^{\pm 1/2}\) uniformly in \(\ell\), defining the regular 4D Gaussian ground state \(\omega_0\), which is globally Hadamard across \(r=0\) by passivity/ground-state regularity~\cite{sahlmann2000passivity,fulling1981singularity}.
+\end{proof}
+
+\paragraph{The state and single global renormalization prescription.} Transferring \(\omega_0\) from the static seed to the bent preparation surface \(\Sigma_b\) via the identity on the equal static compact part and exact two-slot conformal Cauchy-data pullback on the far Weyl end preserves \(\operatorname{WF}(W_2)\subset\mathcal N^+\times\mathcal N^-\) throughout the domain of dependence \(D(\Sigma_b)\)~\cite{fulling1981singularity}. Throughout the spacetime, renormalized stresses are defined by the single global actual-metric point-splitting prescription (\(\eta_4=1/3\) improved differential operator \(\mathcal D^{\rm imp}_g\), fixed physical scale \(\ell_{\rm P}\)) plus the fixed conserved zero-\(\Box R\) curvature counterterm \eqref{sup:src-curct}~\cite{duff1994twenty}. Across active apparatus patches (Section~\ref{sup:early-exchange}), signed switched-Hadamard transport (block-diagonalizing across same-sign speed crossings via Dunford--Riesz contour projectors and transporting an auxiliary pair \(C_{\rm aux}^\pm=C_{\rm GOW}^\pm+\chi_0(C_0^\pm-C_{\rm GOW}^\pm)\chi_0\) obeying the exact canonical commutation relations (CCR), built from the G\'erard--Oulghazi--Wrochna microlocal reference pair \(C_{\rm GOW}^\pm\) at matching Sobolev indices \(\sigma_1=\sigma_2=K_{\rm reg}/2\) for the fixed switched-Hadamard regularity index \(K_{\rm reg}\)) preserves local Hadamard regularity on every active patch and post-switch free collar.
+
+\paragraph{Stress-ledger notation and tied-scale benchmark table.}
+Let \(K=\partial_r|_u\) and \(N=N_-\) be the null frame of Lemma~\ref{sup:geo-ricci} on the retarded exterior (or its advanced counterpart before the loss), put \(w(r)=r^{-3-k}\) and \(\mathsf J=\max(0,-\partial_u m)\) (or \(\partial_v m\) on the advanced exterior), and let \(S_{\rm ext}\) (denoted \(S\) in \eqref{sup:geo-late}) be \(S(q(u),r)\) for \(u\ge u_1\), \(r\ge b\) and \(1\) elsewhere, with radial weight \(W:=S_{\rm ext}\,r^{-3-k}\) and luminosity weight \(D:=\mathsf J/r^2\).
+In the coupled quantum evolution, write \(S\) for the four conformally coupled scalar fields and \(P\) for the private massive acoustic sector; write \(L:=1+|\log a_{\rm tr}|\), \(p_{\rm ac}\ge 0\) for the fixed finite logarithmic exponent in the private acoustic aftercare bound (distinct from the shell curvature floor \(d_{\rm sh}\) and retarded-time magnitude \(d_{\rm ret}\) below), and \(P\ge 0\) for the fixed finite logarithmic power in the baseline and quiet shell bounds.
+Write \(s_{\rm hier}:=31\) for the top Morawetz Sobolev order (distinct from the Sturm--Liouville factor \(s_0(X)\) in Lemma~\ref{sup:st-seed}), \(M_{\rm W}:=2s_{\rm hier}+2=64\) for the order of the complex Hermitian midpoint Weyl parametrix (Lemma~\ref{sup:st-weyllem}), \(\mathcal K_{\rm app}\) for the compact active apparatus support, and \(E_{\rm seed,diff}\subset\{v\le v_{\rm rest},\,r\le R_{\rm diff}\}\) for the compact pre-formation seed-difference region (Lemma~\ref{sup:st-fivepiece}).
+Define the train-perturbation ledger quantities, exterior relative prices, and ready cut entering Theorem~\ref{sup:st-main}:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \(T_a\): the synchronized ordinary ready cut strictly to the future of \(t_{\rm guard}\) and the finite decoupled return of the private acoustic fields to their stationary massive ready operators \(K_j\ge m_j^2>0\), equipped with the unitarily conserved canonical weight \(W_j:=((1+K_j)^2 K_j^{1/2}\oplus(1+K_j)^2)\) (Lemma~\ref{sup:st-exit}(iii));
+\item \(\mathcal S_{\rm in}^{\rm train}(a_{\rm tr})\): the supremum over \(H_{\rm ax}\setminus\mathcal P_{\rm Pl}^{\rm opt}\) (and incident at \(\mathcal P_{\rm Pl}^{\rm opt}\)) of the Einstein-scaled trace-reversed renormalized scalar stress change \(\varepsilon\|\operatorname{TR}(\Delta\langle T_{\mu\nu}^{\rm conf}\rangle_{\rm ren})\|\);
+\item \(\mathcal S_{\rm act}(a_{\rm tr})\) and \(\mathcal S_{\rm int}(a_{\rm tr})\): the Einstein-scaled train stress perturbations across the reached active apparatus supports \(\mathcal K_{\rm fin}\setminus H_{\rm ax}\) and across the intervening post-guard slab \([t_{\rm guard},t_{\rm int}]\times B_{R_K}\), respectively;
+\item \(\mathcal S_{\rm ac,late}^{\rm norm}(a_{\rm tr})\) and \(C_{\rm ac,late}^{\rm norm}\): the normalized Hilbert--Schmidt private acoustic ready-graph covariance increment \(\|(W_j\otimes W_j)\Delta D_j(T_a)\|_{\rm HS}\) at \(T_a\) and its fixed \(a_{\rm tr}\)-independent propagation constant into the post-\(T_a\) exterior aftercare;
+\item \(\mathcal S_{\rm launch}^{\rm norm}(\Delta\Gamma^{(a_{\rm tr})};\Sigma_{\rm j})\) and \(C_{\rm ext}^{\rm norm}\): the normalized \(H^{22}\oplus H^{21}\) compact-plus-crossed launch covariance norm of \(\Delta\Gamma^{(a_{\rm tr})}\) on the bent launch cut \(\Sigma_{\rm j}\) and its fixed \(a_{\rm tr}\)-independent exterior-propagation constant;
+\item \(a_{\rm hom}, u_{\rm seed}, u_{\rm app}, u_{\rm train}, u_{\rm ac}\): the uniform null-frame residual prices of the five exterior stress pieces (homogeneous baseline, strong-seed relative, apparatus relative, curved-train relative, and private acoustic aftercare) in Theorem~\ref{sup:st-main}(c).
+\end{itemize}
+Table~\ref{tab:sup-bench} collects all tied-scale exponents in the common admissible window \(0<\beta_{\rm tr}<\frac{4}{93}<\frac{8}{141}\), \(\frac{2\beta_{\rm tr}}{9}<\gamma_{\rm tr}<\frac{\beta_{\rm tr}}{4}\), together with their rational benchmark values at \((\beta_{\rm tr},\gamma_{\rm tr})=(\frac{1}{100},\frac{9}{4000})\).
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.18\linewidth}@{}}
+\caption{Tied-scale stress, launch, and curvature exponents (\(\varepsilon=8\pi\mathsf M^{-2}=c_\varepsilon a_{\rm tr}^{8/3}\)) and their benchmark values at \((\beta_{\rm tr},\gamma_{\rm tr})=(\frac{1}{100},\frac{9}{4000})\).}\label{tab:sup-bench}\\
+\toprule
+Quantity & Symbolic rate in \(a_{\rm tr}\) & Benchmark & Where proved\\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{Table~\ref{tab:sup-bench}, continued.}}\\
+\toprule
+Quantity & Symbolic rate in \(a_{\rm tr}\) & Benchmark & Where proved\\
+\midrule
+\endhead
+Support clearance \(r_0\) & \(a_{\rm tr}^{\gamma_{\rm tr}}\) & \(a_{\rm tr}^{9/4000}\) & Section~\ref{sup:geo-metric}\\
+Mixed-flux ratio \(Y^2/(X-\mu)\) & \(a_{\rm tr}^{2\gamma_{\rm tr}}\) & \(a_{\rm tr}^{9/2000}\) & Lemma~\ref{sup:src-trainlem}(b)\\
+Reader occupation scale \(r_0^4/\delta_{\rm tr}\) & \(a_{\rm tr}^{4\gamma_{\rm tr}-\beta_{\rm tr}}\) & \(a_{\rm tr}^{-1/1000}\) & Proposition~\ref{sup:ent-bornprop}(ii)\\
+Compact apparatus / held-bank stress & \(a_{\rm tr}^{4/3}\) & \(a_{\rm tr}^{4/3}\) & Section~\ref{sup:src-assembly}\\
+Exterior train price \(u_{\rm train}\) (eigenbasis) & \(a_{\rm tr}^{8/3-62\beta_{\rm tr}}\) & \(a_{\rm tr}^{307/150}\) & Lemma~\ref{sup:st-exit}\\
+Exterior train price \(u_{\rm train}\) (Dirichlet SVD) & \(a_{\rm tr}^{8/3-58\beta_{\rm tr}}\) & \(a_{\rm tr}^{313/150}\) & Lemma~\ref{sup:st-exit}\\
+\(H^{22}\oplus H^{21}\) launch ledger sum & \(a_{\rm tr}^{8/3-47\beta_{\rm tr}}\) & \(a_{\rm tr}^{659/300}\) & Lemma~\ref{sup:st-exit}\\
+Mixed compact--far \(\Sigma_{\rm j}\) launch & \(a_{\rm tr}^{8/3-30\beta_{\rm tr}}\) & \(a_{\rm tr}^{71/30}\) & Lemma~\ref{sup:st-exit}\\
+Private acoustic aftercare \(u_{\rm ac}\) & \(a_{\rm tr}^{8/3-12\beta_{\rm tr}}L^{p_{\rm ac}}\) & \(a_{\rm tr}^{191/75}L^{p_{\rm ac}}\) & Lemma~\ref{sup:st-exit}, \ref{sup:st-fivepiece}\\
+Interior / incident train stress \(\mathcal S_{\rm in}^{\rm train}\) & \(a_{\rm tr}^{8/3-5\beta_{\rm tr}}\) & \(a_{\rm tr}^{157/60}\) & Lemma~\ref{sup:st-duhamel}\\
+Weighted Bach tensor \(\varepsilon\|C^{\rm Bach}\|_{C^0}\) & \(a_{\rm tr}^{8/3+2\gamma_{\rm tr}-4\beta_{\rm tr}}\) & \(a_{\rm tr}^{15787/6000}\) & Lemma~\ref{sup:src-trainlem}(c)\\
+Homogeneous / seed / apparatus exterior & \(a_{\rm tr}^{8/3}L\) & \(a_{\rm tr}^{8/3}L\) & Lemmas~\ref{sup:st-hom}, \ref{sup:st-fivepiece}\\
+\bottomrule
+\end{longtable}
+\end{center}
+\noindent (Here \(L:=1+|\log a_{\rm tr}|\) and \(p_{\rm ac}\ge 0\) is the fixed finite private-acoustic logarithmic exponent; the shell ratios \(|T_{\rm free}|,|T_{\rm inc}|,|T_{\rm quiet}|\) against the shell curvature floor \(d_{\rm sh}:=2f_1/\mathsf M^2=\Theta(a_{\rm tr}^{8/3})\)---denoted \(d\) in Section~\ref{sup:src-shell}---obey \(O(a_{\rm tr}^{8/3}L^P)\) and \(O(a_{\rm tr}^{8/3-5\beta_{\rm tr}})\), since their raw Planck-unit magnitudes are \(O(\mathsf M^{-4})=O(a_{\rm tr}^{16/3})\).)
+
+\begin{theorem}[Multi-stage tied-scale renormalized stress bounds]\label{sup:st-main}
+On the single tied-scale four-dimensional history \(g^{(a_{\rm tr},\mathsf M)}=F_{\rm opt}^{-2}\mathsf M^2\bar g_{\rm train,ax}^{(a_{\rm tr})}\) of Sections~\ref{sup:geo}--\ref{sup:form} (\(\varepsilon=8\pi\mathsf M^{-2}=c_\varepsilon a_{\rm tr}^{8/3}\), \(\delta_{\rm tr}=a_{\rm tr}^{\beta_{\rm tr}}\), \(r_0=a_{\rm tr}^{\gamma_{\rm tr}}\), with \(0<\beta_{\rm tr}<\frac{4}{93}<\frac{8}{141}\) and \(\frac{2\beta_{\rm tr}}{9}<\gamma_{\rm tr}<\frac{\beta_{\rm tr}}{4}\), benchmarked in Table~\ref{tab:sup-bench}):
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Curved dynamic train and coupled quiet acoustic sector} (Section~\ref{sup:st-train}):
+\begin{enumerate}[label=(a\arabic*),itemsep=1pt]
+\item The curved-train renormalized scalar stress on \(H_{\rm ax}\setminus\mathcal P_{\rm Pl}^{\rm opt}\) and incident at \(\mathcal P_{\rm Pl}^{\rm opt}\) obeys \(\mathcal S_{\rm in}^{\rm train}(a_{\rm tr})=O(a_{\rm tr}^{8/3-5\beta_{\rm tr}})\to 0\).
+\item The coupled \((S,P)\) ready-graph private acoustic covariance increment at \(T_a\) obeys \(O(\delta_{\rm tr}^{-12})\) in the unitarily conserved canonical norm \(W_j\otimes W_j\), with Einstein-scaled cost \(O(a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})\to 0\).
+\item The \(H^{22}\oplus H^{21}\) compact-plus-crossed \(\Sigma_{\rm j}\) launch ledger obeys
+\begin{multline*}
+ \mathcal S_{\rm in}^{\rm train}(a_{\rm tr})+\mathcal S_{\rm act}(a_{\rm tr})+\mathcal S_{\rm int}(a_{\rm tr})
+ + C_{\rm ac,late}^{\rm norm}\,\varepsilon\,\mathcal S_{\rm ac,late}^{\rm norm}(a_{\rm tr})\\
+ + C_{\rm ext}^{\rm norm}\,\varepsilon\,\mathcal S_{\rm launch}^{\rm norm}\bigl(\Delta\Gamma^{(a_{\rm tr})};\Sigma_{\rm j}\bigr)
+ = O\!\left(a_{\rm tr}^{8/3-47\beta_{\rm tr}}\right) \to 0 .
+\end{multline*}
+\item The strengthened \(s_{\rm hier}=31\), \(M_{\rm W}=64\) five-row exit hierarchy yields \(H^{26}\oplus H^{26}\) compact--compact launch norm \(O(\delta_{\rm tr}^{-58})\) via Dirichlet singular-value decomposition (\(O(\delta_{\rm tr}^{-62})\) in literal \(C_c^\infty\) Dirichlet eigenmodes) and compact--far 1-slot norm \(O(\delta_{\rm tr}^{-30})\), giving Einstein-scaled exterior train prices \(O(a_{\rm tr}^{8/3-58\beta_{\rm tr}})\) (eigenbasis \(O(a_{\rm tr}^{8/3-62\beta_{\rm tr}})\)) and \(O(a_{\rm tr}^{8/3-30\beta_{\rm tr}})\).
+\end{enumerate}
+\item \emph{Growing core, outer compensation, and early-retarded gap} (Section~\ref{sup:st-ref}): On the late growing core \(r\le 2t^{\gamma_{\rm grow}}\), the absolute renormalized stress is bounded by \(C\,q(u)\) in the static core and fits the ordinary reserve; on the early-retarded gap \(\{-7R^\alpha/4<u=-d_{\rm ret}<-U_0/2,\,y\ge3,\,R\ge R_{\rm gap}\}\) with retarded-time magnitude \(d_{\rm ret}:=-u>0\) and exact early luminosity \(J(u,r)=\epsilon m_+(r)d_{\rm ret}^{-2}\),
+\[
+ R^2|T_{NN}| = o(\hbar J),\qquad R^{3+k}|T_{KK}| = o(\hbar),\qquad R^{(5+k)/2}|T_{KN}+T_{\omega\omega}| = o(\hbar\sqrt J)
+\]
+uniformly as \(U_0\to\infty\) at fixed \(\epsilon>0\).
+\item \emph{Tied-scale five-piece exterior residual assembly and private acoustic aftercare} (Section~\ref{sup:st-ward}): Across the full tied-scale family incorporating the curved dynamic train \eqref{sup:geo-train}, optimal shell \eqref{sup:geo-F}, Stage~6 compact join \eqref{sup:geo-mtheta}, actual Section~\ref{sup:early} apparatus, and private acoustic sector, separate out the prescribed incoming null dust \(\kappa T^{\rm d}=2H(v)\mathsf w(r)\,dv^2/r^2\) (nonzero only on pre-loss advanced points with \(H(v)>0,r>4\) and vanishing identically on \(y\ge 2\) and \(u>u_d\)) and the compact late held-body/guide stress \(\kappa T_{\rm held}^{\rm body}\) (supported strictly inside the compact apparatus zone \(r\le\frac12 R_{\rm sh}<\frac12 b\) on Patch~(P6), obeying \(|\kappa T_{\rm held}^{\rm body}|=O(a_{\rm tr}^{4/3}q(u)^2)\ll c\,q(u)\) and vanishing identically on \(r>b/2\)). Everywhere outside \(E_{\rm Pl}\cup E_{\rm tr}\cup\mathcal K_{\rm app}\cup E_{\rm seed,diff}\) (in particular across Patches~(P6)--(P10)), the complete known stress splits as
+\[
+ \kappa T_{\rm known} = \kappa T^{\rm d} + \kappa T_{\rm held}^{\rm body} + \kappa T'_{\rm ext},
+\]
+where the exterior scalar-plus-private-acoustic residual stress \(T'_{\rm ext}\) (equal to \(T_{\rm known}\) on all retarded patches \(y\ge 2\) and \(u>u_d\) for \(r>b/2\), and equal to \(T_{\rm known}-T^{\rm d}\) on pre-loss advanced exterior points \(y\le 2,r>b/2\)) decomposes without double-counting into five pieces:
+\[
+ \kappa T'_{\rm ext} = \kappa T_{\rm hom} + \kappa T_{\rm seed}^{\rm rel} + \kappa T_{\rm app}^{\rm rel} + \kappa\Delta T_{\rm train}^{\rm rel} + \kappa T_{\rm priv}^{\rm ac}.
+\]
+With \(W=S_{\rm ext}r^{-3-k}\) and \(D=\mathsf J/r^2\), the homogeneous \(SO(3)\)-invariant baseline \(E^{\rm hom}=\operatorname{TR}(\kappa T_{\rm hom})\) satisfies the spherical null-frame bounds \(|E^{\rm hom}_{KK}|\le a_{\rm hom}W\), \(|E^{\rm hom}_{NN}|\le a_{\rm hom}(W+D)\), and \(|E^{\rm hom}_{KN}+E^{\rm hom}_{\omega\omega}|\le a_{\rm hom}W_{\rm ang}(\gamma)\) with price \(a_{\rm hom}(a_{\rm tr})=O(a_{\rm tr}^{8/3}(1+|\log a_{\rm tr}|))\), where the angular envelope equals \(W_{\rm ang}(1):=W+\sqrt{WD}\) at \(\gamma=1\) (note that \(W_{\rm ang}(1)\le 2\sqrt{W(W+D)}\), used in the subsequent comparison bound) and reduces to the near-region \(W\)-only bound \(W_{\rm ang}(\gamma):=W\) whenever \(\gamma\ne 1\). Each of the four relative summands \(E^{(i)}\) (\(i\in\{\mathrm{seed},\mathrm{app},\mathrm{train},\mathrm{ac}\}\)) satisfies all seven literal null-frame relative bounds---specifically \(|E^{(i)}_{KK}|\le u_i W\), \(|E^{(i)}_{NN}|\le u_i(W+D)\), \(|E^{(i)}_{KN}+E^{(i)}_{\omega\omega}|\le u_i W_{\rm ang}(\gamma)\) and separately each angular-anisotropy entry \(|\mathrm{alAnisotropy}(E^{(i)})_{pq}|\le u_i W_{\rm ang}(\gamma)\) (including the near-region \(W\)-only bound for \(\gamma\ne 1\)), together with the transverse Schur bound \(|E^{(i)}_{K\perp}|^2/W+|E^{(i)}_{N\perp}|^2/(W+D)\le u_i^2 W\)---with prices
+\begin{gather*}
+ u_{\rm seed},u_{\rm app}=O(a_{\rm tr}^{8/3}),\qquad
+ u_{\rm train}=O(a_{\rm tr}^{8/3-58\beta_{\rm tr}})\ \bigl(\text{eigenbasis }O(a_{\rm tr}^{8/3-62\beta_{\rm tr}})\bigr),\\
+ u_{\rm ac}=O\!\left(a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}}\right)
+\end{gather*}
+(at the benchmark, \(u_{\rm train}=O(a_{\rm tr}^{313/150})\), eigenbasis \(O(a_{\rm tr}^{307/150})\), and \(u_{\rm ac}=O(a_{\rm tr}^{191/75}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})\)). Consequently there exists a cofinal threshold \(a_{\rm ext}>0\) such that for all \(a_{\rm tr}\in(0,a_{\rm ext}]\):
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item the total exterior residual price \(a_{\rm hom}+u_{\rm seed}+u_{\rm app}+u_{\rm train}+u_{\rm ac}\le c/64\) closes the exterior null-frame budget \eqref{sup:src-small} on all retarded outer regions (\(\{r>b/2,\,u>u_d\}\) and \(\{y\ge 2,\,r>b\}\), where \(T_{\rm known}\equiv T'_{\rm ext}\));
+\item on the advanced exterior \(C_{9,\rm adv}=\{y\le 2,\,r>b\}\) of Patch~(P10) (which lies strictly outside \(E_{\rm Pl}\cup E_{\rm tr}\cup\mathcal K_{\rm app}\cup E_{\rm seed,diff}\) and outside \(J^+(\mathcal K_{\rm app})\cup J^+(E_{\rm tr})\) because \(b\) is chosen at Stage~(7a) sufficiently large beyond those compact Stage~5 supports, so \(T_{\rm app}^{\rm rel}\equiv\Delta T_{\rm train}^{\rm rel}\equiv 0\) and \(T_{\rm known}-T^{\rm d}\equiv T'_{\rm ext}\)), every individual null-frame entry of \(\kappa T'_{\rm ext}\) satisfies \(|(\kappa T'_{\rm ext})_{ij}|\le C_{\rm adv}(a_{\rm tr}^{8/3}(1+|\log a_{\rm tr}|)+a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})\,W\le\frac{c}{128}W\) beside the incoming dust \(\kappa T^{\rm d}\) (whereas the radially bounded advanced sub-patch \(U_{3,\rm adv}\) inside Patch~(P4), which overlaps \(\mathcal K_{\rm app}\cup E_{\rm seed,diff}\), is discharged separately in Theorem~\ref{sup:src-assemblythm} from the compact-tube stress estimates of Section~\ref{sup:src-assembly});
+\item on the enlarged late compact ball \(r\le R_K\) of Patch~(P6), combining \(\kappa T'_{\rm ext}\) with \(\kappa T_{\rm held}^{\rm body}=O(a_{\rm tr}^{4/3}q(u)^2)\) keeps the full \(\kappa T_{\rm known}\) strictly below \(c\,q(u)\); and
+\item since \(T^{\rm d}\equiv 0\) and \(T_{\rm held}^{\rm body}\equiv 0\) at large \(r\) for every fixed retarded date \(u\), the luminosity limit \(\lim_{r\to\infty}B_+^2 r^2(\kappa T_{{\rm known},NN})(u,r)=\lim_{r\to\infty}B_+^2 r^2(\kappa T'_{{\rm ext},NN})(u,r)\) exists for every \(u\) and is at most \((c/64)\,\mathsf J(u,\infty)\).
+\end{itemize}
+\end{enumerate}
+\end{theorem}
+\noindent\emph{Lean correspondence note:} In the formalization (Section~\ref{sup:st-lean}), these exterior bounds populate \lean{Sphere.Base}, \lean{Sphere.Relative} (with angular envelope \lean{angles $\gamma$ W D = W} for \(\gamma\ne 1\)), \lean{Sphere.ExteriorData.full\_bill}, \lean{Sphere.ExteriorData.actual}, and \lean{Ingress.Pad.small} beside \lean{Ingress.dust} in \lean{Site.advance}.
+
+\subsection{Gapless sign variation by weak Sylvester equations}\label{sup:st-forms}
+
+\begin{lemma}[Gapless frozen sign comparison]\label{sup:st-signlem}
+Let \(e_1,e_2\) be two strictly positive quadratic energy forms on the common canonical data space, each uniformly equivalent to \(\|z\|_X^2\), with \(K_j=iA_j\) self-adjoint for \(e_j\) and trivial kernel, and suppose
+\begin{equation}\label{sup:st-relform}
+ \bigl|(e_1-e_2)(z,w)\bigr|\le\eta\,\|z\|_{e_1}\|w\|_{e_2}.
+\end{equation}
+Then the half-energy norms \(\|\cdot\|_{\mu_1}\) and \(\|\cdot\|_{\mu_2}\) of \eqref{sup:st-J} are uniformly equivalent to \(\|\cdot\|_Z\), and the ground-state complex structures \(J_j=-i\operatorname{sgn}(K_j)\) satisfy
+\[
+ \|J_1-J_2\|_{Z\to Z}\le C\eta,\qquad
+ \bigl|\varsigma\bigl(z,(J_1-J_2)w\bigr)\bigr|\le C\eta\,\|z\|_{\mu_1}\|w\|_{\mu_2},
+\]
+with a constant \(C\) depending only on the energy equivalence constants (and no spectral gap assumption).
+\end{lemma}
+\begin{proof}
+Because \(\varsigma(z,w)=-ie_j(z,K_j^{-1}w)\), the symplectic dual \(Y=L^2\oplus\dot H^{-1}\) has norm equivalent to \(\|K_j^{-1}z\|_{e_j}\) on spectral cores bounded away from \(0\) and \(\infty\). Interpolating at exponent \(\frac12\) between \(e_j\) and its dual gives uniform equivalence of \(\mu_j(z,z)=e_j(z,|K_j|^{-1}z)\) with \(\|z\|_Z^2\).
+
+Let \(P_j^\pm\) be the spectral sign projections of \(K_j\). Test a positive-frequency vector \(z\) for \(K_1\) (spectral band in \([a_-,a_+]\subset(0,\infty)\)) against a negative-frequency vector \(w\) for \(K_2\) (spectral band in \([-b_+,-b_-]\subset(-\infty,0)\)), with frequency magnitudes \(a,b>0\). By symplectic self-adjointness of \(K_j=iA_j\) and \(e_j(z,w)=i\varsigma(z,K_j w)\), we obtain the weak Sylvester identity on compact spectral intervals away from \(0\):
+\[
+ \varsigma\bigl(z,(K_1-K_2)w\bigr) = (a+b)\,\varsigma(z,w) = -i(e_1-e_2)(z,w),
+\]
+where on the positive output sign \(\varsigma(z,w)=-i\mu_1(z,w)\) (and symmetrically with reversed signs for the \(P_1^-\text{--}P_2^+\) block). Rescaling the right-hand form by its energy weights \(|K_1|^{-1/2}\) and \(|K_2|^{-1/2}\) defines a bounded operator \(B:\mu_2\to\mu_1\) of norm at most \(\eta\) by \eqref{sup:st-relform}. Solving the weak Sylvester equation multiplies the spectral kernel of \(B\) by the exact Schur multiplier
+\begin{equation}\label{sup:st-schur}
+ \frac{\sqrt{ab}}{a+b} = \frac{1}{2\cosh\bigl((\log a-\log b)/2\bigr)}.
+\end{equation}
+Let \(m(u):=[2\cosh(u/2)]^{-1}\). Both \(m\) and \(m''\) belong to \(L^1(\mathbb R)\), so its Fourier transform \(\widehat m(\xi)=(2\pi)^{-1}\int_{\mathbb R}e^{-iu\xi}m(u)\,du=\frac12\operatorname{sech}(\pi\xi)\) belongs to \(L^1(\mathbb R)\) with \(\|\widehat m\|_{L^1(\mathbb R)}=\frac12\). By Fourier inversion,
+\[
+ \frac{\sqrt{ab}}{a+b} = \int_{\mathbb R}\widehat m(\xi)\,a^{i\xi}b^{-i\xi}\,d\xi,
+\]
+which represents the unique Sylvester solution on every compact spectral band away from \(0\) as the norm-convergent weak integral of \(B\) conjugated on left and right by the unitary spectral groups \(|K_1|^{i\xi}\) and \(|K_2|^{-i\xi}\), hence bounded by \(\|\widehat m\|_{L^1}\|B\|_{\mu_2\to\mu_1}\le\frac12\eta\). Exhausting the dense spectral cores away from \(0\) and \(\infty\) bounds both off-diagonal blocks \(P_1^+P_2^-\) and \(P_1^-P_2^+\), yielding \(\|J_1-J_2\|_{Z\to Z}\le C\eta\).
+\end{proof}
+
+For any evolution \(U(t,s)\) whose instantaneous energy forms \(e_s\) satisfy Lemma~\ref{sup:st-signlem} uniformly with relative time-variation rate \(\eta_s\) and propagated complex structure \(J(t)\), integrating \(\partial_s(U(t,s)J_sU(s,t))=U(t,s)\dot J_sU(s,t)\) gives the history bound
+\begin{equation}\label{sup:st-history}
+ \bigl|\varsigma\bigl(z,(J(t)-J_t)z'\bigr)\bigr|
+ \le \bigl|\varsigma\bigl(z_1,(J(t_1)-J_{t_1})z_1'\bigr)\bigr|
+ + C\int_{t_1}^t \eta_s\,\|U(s,t)z\|_Z\,\|U(s,t)z'\|_Z\,ds,
+\end{equation}
+where \(z_1=U(t_1,t)z\) and \(\eta_s\) may be evaluated after cutting off outside the causal support of \(U(s,t)z\) and \(U(s,t)z'\).
+
+\subsection{Uniform evolution and curved divergence-form Morawetz bounds}\label{sup:st-energy}
+
+\begin{lemma}[Unrescaled curved Morawetz hierarchy and exterior energy bounds]\label{sup:st-energylem}
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Curved dynamic train (\(a_{\rm tr}\)-uniform \(H^s\) propagator bounds, \(1\le s\le 31\)).} Extend the train-free baseline \(\bar g_{\rm norm}\) and train metric \(\bar g_{\rm train,ax}^{(a_{\rm tr})}\) outside \(B_{R_{\rm dom}+1}\) to globally hyperbolic bounded-geometry metrics \(\widetilde g_j^{(a_{\rm tr})}=-N_j^2 dt^2+h_{j,kl}\,dx^k dx^l\) (\(j\in\{0,1\}\)) equal to flat Minkowski outside a fixed ball \(B_{R_{\rm aux}}\), working directly on these \emph{unrescaled} physical extended metrics (without any \(A_0(t)^{-2}\) conformal rescaling, which would inject a nonzero \(\partial_{\tau_{tt}}R\) term on the outer train annulus \(r\asymp r_0\)), and pass directly by constant dilation to \(\hat g_j^{(a_{\rm tr})}=\delta_{\rm tr}^{-2}\widetilde g_j^{(a_{\rm tr})}\) on \([0,\hat T_{\rm hull}]\) (\(\hat T_{\rm hull}=(t_{\rm hull}-t_{\rm train}^-)/\delta_{\rm tr}=\Theta(a_{\rm tr}^{-\beta_{\rm tr}})\)). With \(M_s:=\operatorname{diag}(|D|+|D|^s,\,I+|D|^{s-1})\) in canonical density variables \((w,\pi)^{\mathsf T}\), for every \(1\le s\le 31\) and all \(0\le s'\le s''\le\hat T_{\rm hull}\),
+\begin{equation}\label{sup:st-morawetz}
+ \bigl\|M_s\,U_{\hat g_j}(s'',s')\,M_s^{-1}\bigr\|_{\mathcal B(L^2\oplus L^2)}
+ = \bigl\|M_s^{-1}\,U_{\hat g_j}(s'',s')^*\,M_s\bigr\|_{\mathcal B(L^2\oplus L^2)}
+ \le C_s = O(1),
+\end{equation}
+with \(C_s\) completely independent of \(a_{\rm tr}\), \(\delta_{\rm tr}\), \(r_0\), and the burst count \(N_{\rm b}(a_{\rm tr})=\Theta(a_{\rm tr}^{-\gamma_{\rm tr}})\).
+\item \emph{Exterior energy bounds.} Between \(\Sigma_b\) and any later slice of the global time \(t\) of Lemma~\ref{sup:geo-time}, the evolution outside the dynamic train is uniformly bounded in \(X\), \(Y\), and \(Z\) in both time directions (by a constant independent of the slice and \(L\)).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For (a), write the conformally coupled wave equation directly on unrescaled \(\widetilde g_1^{(a_{\rm tr})}\) in divergence form:
+\[
+ \operatorname{DivEq}[w] := -\partial_t\!\left(\frac{\sqrt{h}}{N}\partial_t w\right)
+ + \partial_i\!\left(N\sqrt{h}\,h^{ij}\partial_j w\right)
+ - \frac16 N\sqrt{h}\,R_{\widetilde g}\,w = F.
+\]
+\emph{Divergence-form \(\partial_t N\)-free energy.} Pairing \(\operatorname{DivEq}[w]\) against \(-N^{-1}\partial_t w\) in \(dt\,d^3x\) yields \(\frac{d}{dt}\mathcal E_{\rm geom}[w](t)\) with \(\mathcal E_{\rm geom}[w]=\frac12\int(N^{-2}(\partial_t w)^2+h^{ij}\partial_i w\partial_j w)\sqrt{h}\,d^3x\) and \emph{exact coefficient zero} for the rapidly oscillating \(\partial_t N\), leaving only the \(O(\lambda_{\rm tr})\) spatial burst terms \(-N^{-1}\sqrt{h}\,h^{ij}(\partial_i N)\partial_j w\,\partial_t w\) and \(+\frac16\sqrt{h}\,R_{\widetilde g}^{\rm burst}w\,\partial_t w\) on \(|\mathbf x|\le r_0\), plus \(O(1)\) spatial-metric derivatives \(\partial_t(\sqrt{h},\sqrt{h}\,h^{ij})\) and compactly supported \(R_{\widetilde g}^{\rm bg}\) on \(B_{R_{\rm aux}}\) (controlled by 3D Hardy \(\|w\|_{L^2(B_{R_{\rm aux}})}\le 2R_{\rm aux}\|\nabla w\|_{L^2}\)).
+
+\emph{Isotropic-axis \(A_0(\theta)\) localized spatial Morawetz.} Fix a small \(a_{\rm tr}\)-independent \(\rho_*\in(0,\rho_{\rm ax}/2]\). By spherical regularity, \(B_0(\theta,r)=A_0(\theta)(1+r^2 b_2(\theta,r))\) and \(R_0(\theta,r)/r=A_0(\theta)(1+r^2\rho_2(\theta,r))\) yield
+\[
+ \sqrt{h}=A_0(\theta)^3\bigl(1+\Delta_{\rm vol}^{\rm curv}(\theta,r)\bigr),\qquad
+ N\sqrt{h}\,h^{ij}=\mathcal M\delta^{ij}+D_{\rm rad}\hat x^i\hat x^j+D_{\rm ang}(\delta^{ij}-\hat x^i\hat x^j),
+\]
+with \(\mathcal M:=N A_0(\theta)\), \(D_\alpha=\mathcal M d_\alpha(\theta,r)\) (\(d_{\rm rad},d_{\rm ang}=O(r^2)\)), and \(|d_{\rm rad}|+|d_{\rm ang}|+|\Delta_{\rm vol}^{\rm curv}|\le\frac14\) on \(B_{\rho_*}\). Choosing \(\chi_{\rm ax}\in C_c^\infty(B_{\rho_*})\) equal to \(1\) on \(B_{\rho_*/2}\Supset B_{r_0}\) and pairing \(-\operatorname{DivEq}[w]\) directly in \(dt\,d^3x\) (without \(1/N\)) against the localized radial multiplier
+\[
+ X_R w:=\chi_{\rm ax}\!\left(f_R(r)\partial_r w+\frac{f_R(r)}{r}w\right),\qquad f_R(r)=\frac{r}{r+R}\quad \bigl(R\in[\delta_{\rm tr},r_0]\bigr),
+\]
+cancels \emph{all} time derivatives (\(\partial_t N,\partial_t B,\partial_t R,\partial_t A_0\) all have exact coefficient zero), eliminates every \(w\partial_r w\) cross term on both \(\mathcal M\) and \(D_{\rm rad}\), and yields the coercive Morawetz bulk
+\[
+ \mathcal B_{\rm Mor}(R) \ge c_{\rm bg}\int_{B_{\rho_*/2}}\!\left(\frac{R}{(r+R)^2}\bigl(N^{-2}(\partial_t w)^2+|\nabla w|^2\bigr)+\frac{R}{r(r+R)^3}w^2\right)d^3x .
+\]
+Differentiating \(D_\alpha=\mathcal M d_\alpha(\theta,r)\) splits \(\partial_r D_\alpha=d_\alpha\partial_r\mathcal M+\mathcal M((\partial_r d_\alpha)|_\theta+(\partial_\theta d_\alpha)|_r\tau_r)\), where \((\partial_r d_\alpha)|_\theta=O(r)\) is absorbed by 3D Hardy in the \(O(1)\) Gr\"onwall budget, while both \(|\partial_r N^{\rm burst}|\) and \(|\tau_r|\) obey the common radial envelope \(E_{\rm env}(r)=a_{\rm tr}^{2\gamma_{\rm tr}}r/(r^2+\delta_{\rm tr}^2)\). Summing dyadically over \([0,\delta_{\rm tr}]\) and \(R_j\in[\delta_{\rm tr},r_0]\) absorbs all burst terms at \(O(\lambda_{\rm tr})=O(a_{\rm tr}^{2\gamma_{\rm tr}}|\log a_{\rm tr}|)\to 0\) across all \(N_{\rm b}(a_{\rm tr})\) bursts with zero \(2^{N_{\rm b}(a_{\rm tr})}\) amplification, closing by 3D Hardy and \(O(1)\) Gr\"onwall.
+
+\emph{Commuted higher-order hierarchy (\(1\le s\le 31\)).} On the unrescaled extended metric, \(\partial_{\tau_{tt}}R_{\widetilde g_1}\equiv\partial_{f_{tt}}R_{\widetilde g_1}\equiv 0\) together with \(\delta_{\rm tr}^{2+q}\le 2^{2+q}a_{\rm tr}^{(2+q)\gamma_{\rm tr}}(1+\hat r)^{-2-q}\) on \(\hat r\le r_0/\delta_{\rm tr}\) bounds all \(\delta_{\rm tr}\)-rescaled metric and curvature jets uniformly to arbitrary order:
+\begin{align*}
+ \bigl|\partial_s^j\hat\nabla^m(\hat h_{kl},\hat h^{kl},\ln\sqrt{\hat h})\bigr| &\le C_{j,m}\delta_{\rm tr}\qquad (j+m\ge 1),\\
+ \bigl|\partial_s^j\hat\nabla^m R_{\hat g}\bigr| &\le C_{j,m}\Bigl(a_{\rm tr}^{2\gamma_{\rm tr}}(1+\hat r)^{-2-m}\mathbf 1_{\hat r\le r_0/\delta_{\rm tr}}+\delta_{\rm tr}^{2+j+m}\mathbf 1_{|\hat{\mathbf x}|\le R_{\rm aux}/\delta_{\rm tr}}\Bigr).
+\end{align*}
+In \(\delta_{\rm tr}\)-rescaled coordinates, with \(\hat T:=\hat N^{-1}\partial_s\), the full curved wave operator
+\[
+ \widehat P w = -\hat T^2 w - (\hat T\ln\sqrt{\hat h})\hat T w + (\hat N\sqrt{\hat h})^{-1}\hat\partial_i(\hat N\sqrt{\hat h}\,\hat h^{ij}\hat\partial_j w) - \frac16 R_{\hat g}w = 0
+\]
+retains the density-damping term \(-(\hat T\ln\sqrt{\hat h})\hat T w\). Inducting on \(m=0,\dots,30\) across words \(D^\alpha\) (\(|\alpha|\le m\)) in \(\{\hat T,\hat\partial_i\}\) produces: (i) zero-derivative lapse factors \(\hat N^{\pm 1}=\hat N_0^{\pm 1}(1+O(\lambda_{\rm tr}))\); (ii) differentiated burst-lapse and \(R_{\hat g}^{\rm burst}\) commutators absorbed into the coercive local Morawetz bulk at \(O_m(\lambda_{\rm tr})\); (iii) first-or-higher derivative commutators of \(\hat h^{ij},\ln\sqrt{\hat h},\hat N^{\rm bg}\) carrying \(O_m(\delta_{\rm tr})\) coefficients; and (iv) background curvature commutators \((D^\gamma R_{\hat g}^{\rm bg})D^\beta w\) supported on \(|\hat{\mathbf x}|\le R_{\rm aux}/\delta_{\rm tr}\), converted via 3D Hardy to \(2C_\gamma R_{\rm aux}\delta_{\rm tr}\|\hat\nabla D^\beta w\|_{L^2}\). Integrating \(O_m(\delta_{\rm tr})\) over \([0,\hat T_{\rm hull}]\) costs \(C_s(t_{\rm hull}-t_{\rm train}^-)=O_s(1)\) in Gr\"onwall. Equivalence of \(\sum_{|\alpha|\le s-1}\mathcal E_{\rm geom}[D^\alpha w]^{1/2}\) with \(\|M_s(w,\pi)^{\mathsf T}\|_{L^2\oplus L^2}\) gives \eqref{sup:st-morawetz} for all \(1\le s\le 31\).
+
+For (b), outside the dynamic train and compact formation tube, use the energy current of \(\partial_t|_x\) multiplied by \(e^{\pm\mathsf g(u)}\) with \(\mathsf g'=c'\sup_{r\ge b}|\partial_u m|\). On the retarded exterior \(\int\mathsf g'\,du<\infty\) (early \(1-\lambda=\epsilon/(-u)\) and late integrable \(q'\)), the \(\partial_u B\) rate is \(O(|q'(t)|)\) inside the saturation radius, and the extra bulk term \(c'\mathsf g'(|K\phi|^2+r^{-2}|\nabla_\omega\phi|^2)\) dominates the \(\partial_u m\) deformation via 3D radial Hardy on constant-\(u\) cones. Between \(\Sigma_b\) and \(y=2\), \(\partial_v m=O(r^{-1})\) and \(\partial_v B=O(r^{-2})\) on the \(O(|t|^\alpha)\) switch shell integrate as \(O(|t|^{-2}dt)\). Symplectic preservation gives the dual \(Y\) bound, and interpolation gives \(Z\).
+\end{proof}
+
+\subsection{Curved train stress, five-row exit, crossed launch, and quiet acoustic source}\label{sup:st-train}
+
+This subsection proves Theorem~\ref{sup:st-main}(a) in three modular steps on the curved dynamic train \eqref{sup:geo-train} at the tied scale \(\varepsilon=8\pi\mathsf M^{-2}=c_\varepsilon a_{\rm tr}^{8/3}\).
+First, Lemma~\ref{sup:st-weyllem} constructs a complex Hermitian \(M_{\rm W}=64\) midpoint Weyl parametrix whose evolution residual is \(O(1)\) in the \(M_{31}\) norm.
+Second, Lemma~\ref{sup:st-duhamel} compares the train and baseline histories via a signed auxiliary entrance kernel and Duhamel's formula to bound the interior and incident renormalized scalar stress \(\mathcal S_{\rm in}^{\rm train}\).
+Third, Lemma~\ref{sup:st-exit} transports all five coupled scalar--private covariance blocks (writing \(S\) for the four conformally coupled scalar fields and \(P\) for the private acoustic sector in \(\Gamma_{SS},\Gamma_{SP},\Gamma_{PP}\)) across the ordered physical-cone cuts \(\Sigma_{\rm in}\le\Sigma_{\rm exit}\le\Sigma_{\rm j}\) and onto the ready cut \(T_a\).
+
+\begin{lemma}[Curved 3+1D complex Hermitian \(M_{\rm W}=64\) Weyl parametrix]\label{sup:st-weyllem}
+In \(\delta_{\rm tr}\)-rescaled canonical density variables \(\Phi=(w,\pi)^{\mathsf T}\) (\(\pi=\sqrt{\hat h}\,\hat N^{-1}\partial_s w\), \(J=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)\)), where \(\partial_s\Phi=\mathcal A(s)\Phi\) with \(\mathcal A=\bigl(\begin{smallmatrix}0&b\\-\mathcal K&0\end{smallmatrix}\bigr)\), \(b=\hat N/\sqrt{\hat h}\), \(a^{ij}=\hat N\sqrt{\hat h}\,\hat h^{ij}\), and \(\mathcal K(s)=-\partial_i(a^{ij}\partial_j\cdot)+\frac16\hat N\sqrt{\hat h}\,R_{\hat g}\), there exists a complex Hermitian adiabatic covariance parametrix \(\Gamma_{\rm ad}[\hat g](s)\) of order \(M_{\rm W}=2s_{\rm hier}+2=64\) (\(s_{\rm hier}=31\)) satisfying the uniform evolution-residual bound
+\begin{equation}\label{sup:st-adrem}
+ \sup_{s\in[0,\hat T_{\rm hull}]}\bigl\|M_{31}\bigl(\partial_s\Gamma_{\rm ad}-\mathcal A\Gamma_{\rm ad}-\Gamma_{\rm ad}\mathcal A^*\bigr)M_{31}\bigr\|_{\mathcal B(L^2\oplus L^2)} \le C_{\rm ad} = O(1).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Under midpoint Weyl quantization (\(A\#_W B=AB-\frac i2\{A,B\}-\frac18\{A,B\}_2+\cdots\)), the exact principal-plus-subprincipal Weyl symbol has the \emph{plus} sign:
+\begin{equation}\label{sup:st-weyl}
+ \mathcal K(s) = \operatorname{Op}_W\!\left(\hat N\sqrt{\hat h}\,\hat h^{ij}\xi_i\xi_j + \frac16\hat N\sqrt{\hat h}\,R_{\hat g} + \frac14\partial_i\partial_j\bigl(\hat N\sqrt{\hat h}\,\hat h^{ij}\bigr)\right).
+\end{equation}
+Set \(\omega=\hat N\sqrt{\hat h^{ij}\xi_i\xi_j}\), \(\Lambda_0=\bigl(\begin{smallmatrix}0&-b/(2\omega)\\\omega/(2b)&0\end{smallmatrix}\bigr)\), and \(\mathbf G_0=-\Lambda_0 J=\operatorname{diag}(\frac{b}{2\omega},\frac{\omega}{2b})\). Work in the complex Hermitian symbol class \(\mathbf G_k^*=\mathbf G_k\) (\(\Lambda_k^*=+J\Lambda_k J\)) with reality parity \(\mathbf G_k(s;\hat{\mathbf x},-\boldsymbol\xi)=\overline{\mathbf G_k(s;\hat{\mathbf x},\boldsymbol\xi)}\). At each order \(k=1,\dots,64\), the purity defect \(E_k:=-[\Lambda^{(k-1)}\#_W\Lambda^{(k-1)}+\frac14 I_2]_{-k}\) satisfies \(E_k^*=-JE_k J\) and \([\Lambda_0,E_k]=0\), so \(\Lambda_k^+:=-2\Lambda_0 E_k\) preserves Hermitian \(\mathbf G_k^+\). Meanwhile the Moyal derivation compatibility identity \(\partial_s P^{(k-1)}-[\mathbf A,P^{(k-1)}]_{\#_W}=F^{(k-1)}\#_W\Lambda^{(k-1)}+\Lambda^{(k-1)}\#_W F^{(k-1)}\) forces the evolution residual \(R_k:=[F^{(k-1)}]_{-k+1}\) to obey \(\Lambda_0 R_k+R_k\Lambda_0=0\) (\(R_k\in\mathcal V_-\)), solved uniquely by \(\Lambda_k^-:=\frac1\omega\Lambda_0 R_k\). Defining \(\Gamma_{\rm ad}[\hat g](s):=\Gamma_{\rm Mink}+\operatorname{Op}_W(\chi_{\rm UV}(\boldsymbol\xi)[(\mathbf G_0-\mathbf G_{\rm Mink})+\sum_{k=1}^{64}\mathbf G_k])\) places every block of \(B_{31}(\partial_s\Gamma_{\rm ad}-\mathcal A\Gamma_{\rm ad}-\Gamma_{\rm ad}\mathcal A^*)B_{31}\) (\(B_{31}=\operatorname{diag}(\langle D\rangle^{31},\langle D\rangle^{30})\)) inside \(S^{-2}\subset S^0_{1,0}\) and cancels \(|D|^{-1}\) in \(M_{31}\Gamma_{\rm Mink}M_{31}\) on \(|\boldsymbol\xi|\le 2\), yielding \eqref{sup:st-adrem} by Calder\'on--Vaillancourt.
+\end{proof}
+
+\begin{lemma}[Signed auxiliary entrance comparison and interior/incident train stress]\label{sup:st-duhamel}
+Let \(\Gamma_{\rm aux}(0)\) be the signed auxiliary entrance kernel coinciding with the physical scalar state \(\Gamma_{SS}(\Sigma_{\rm in})\) inside the flat quiet-hull cutoff \(\chi_{\rm tr,2}\) and with \(S_{\delta_{\rm tr}}^{-1}\Gamma_{\rm ad}[\hat g_0](0)(S_{\delta_{\rm tr}}^{-1})^*\) outside. Then:
+\begin{enumerate}[label=(\roman*),itemsep=1pt]
+\item The initial difference \(\Delta_0^{\rm aux}:=S_{\delta_{\rm tr}}\Gamma_{\rm aux}(0)S_{\delta_{\rm tr}}^*-\Gamma_{\rm ad}[\hat g_0](0)\) obeys \(\|M_{31}\Delta_0^{\rm aux}M_{31}\|_{\mathcal B(L^2\oplus L^2)}\le C_0=O(1)\) uniformly in \(a_{\rm tr}\), and by two-history Duhamel,
+\[
+ \sup_{s\in[0,\hat T_{\rm hull}]}\bigl\|M_{31}\bigl(\Delta\Gamma_{\rm aux}(s)-(\Gamma_{{\rm ad},1}(s)-\Gamma_{{\rm ad},0}(s))\bigr)M_{31}\bigr\|_{\mathcal B(L^2\oplus L^2)} \le C_{31}'(1+\hat T_{\rm hull}) = O(a_{\rm tr}^{-\beta_{\rm tr}}).
+\]
+\item The Einstein-scaled renormalized scalar stress change satisfies \(\mathcal S_{\rm in}^{\rm train}(a_{\rm tr})=O(a_{\rm tr}^{8/3-5\beta_{\rm tr}})\to 0\) everywhere on \(H_{\rm ax}\setminus\mathcal P_{\rm Pl}^{\rm opt}\) and incident at \(\mathcal P_{\rm Pl}^{\rm opt}\) (scaling as \(O(a_{\rm tr}^{8/3-5\beta_{\rm tr}}\mathsf M^{-2})\) in Planck units across \(\mathcal P_{\rm Pl}^{\rm opt}\) after multiplying by \(F_{\rm opt}^4\)).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\emph{Step 1: Initial difference \(\Delta_0^{\rm aux}\).} Keep the positive physical state \(\Gamma_{SS}(\Sigma_{\rm in})\) strictly separate from the signed auxiliary comparison kernel below (since patching a local block into an entangled reference can violate positivity, whereas linear evolution and subtraction need only symmetry and exact CCR). Using nested cutoffs \(\chi_{\rm mid}\in C_c^\infty(B_{R_{\rm train,0}+\frac32\varepsilon_{\rm pad}})\) (\(\chi_{\rm mid}\equiv 1\) on \(B_{R_{\rm train,0}+\frac54\varepsilon_{\rm pad}}\)) and \(\chi_{\rm tr,2}\in C_c^\infty(B_{R_{\rm train,0}+\frac74\varepsilon_{\rm pad}})\) (\(\chi_{\rm tr,2}\equiv 1\) on \(B_{R_{\rm train,0}+\frac32\varepsilon_{\rm pad}}\), strictly inside the flat switch-free quiet hull \(B_{R_{\rm train,0}+2\varepsilon_{\rm pad}}\Subset H_{\rm ax}\) where \(\Sigma_{\rm in}\equiv\{t=t_{\rm train}^-\}\)), set
+\[
+ \Gamma_{\rm aux}(0) := S_{\delta_{\rm tr}}^{-1}\Gamma_{\rm ad}[\hat g_0](0)(S_{\delta_{\rm tr}}^{-1})^*
+ + \chi_{\rm tr,2}\Bigl(\Gamma_{SS}(\Sigma_{\rm in}) - S_{\delta_{\rm tr}}^{-1}\Gamma_{\rm ad}[\hat g_0](0)(S_{\delta_{\rm tr}}^{-1})^*\Bigr)\chi_{\rm tr,2},
+\]
+where \(S_{\delta_{\rm tr}}=\operatorname{diag}(\delta_{\rm tr}^{-1/2}U_{\delta_{\rm tr}},\delta_{\rm tr}^{1/2}U_{\delta_{\rm tr}})\) is the pure dilation of unrescaled \(\widetilde g_0\). Inserting the positive exact-CCR G\'erard--Oulghazi--Wrochna Hadamard reference \(\Gamma_{\rm Had}[\widetilde g_0](0)\) (G\'erard--Oulghazi--Wrochna, Theorem~7.8 \& Proposition~7.14) inside \(\chi_{\rm tr,2}\) splits the compactly supported difference \(\Delta_0^{\rm aux}\) into four bounded terms: a \(C_c^\infty\) Radzikowski difference, the \(k\ge 65\) parametrix tail (\(M_{31}^{\rm phys}S^{-65}M_{31}^{\rm phys}\subset S^{-4}\)), compact low-frequency smoothing (\(O(\delta_{\rm tr})\)), and the mid-frequency cutoff shift \(\chi_{\rm mid,freq}(\mathbf k)=\chi_{\rm UV}(\mathbf k)-\chi_{\rm UV}(\delta_{\rm tr}\mathbf k)\) supported strictly on \(1\le|\mathbf k|\le 2/\delta_{\rm tr}\) (where \(\delta_{\rm tr}\langle\mathbf k\rangle^{1-k}\le 2\) in \(S^0_{1,0}\)). This proves \(\|M_{31}\Delta_0^{\rm aux}M_{31}\|_{\mathcal B(L^2\oplus L^2)}\le C_0=O(1)\) uniformly in \(a_{\rm tr}\).
+
+\emph{Step 2: Bridge kernels and two-history Duhamel.} On the core \(B_{R_{\rm exit}}^2\) and on \((H_{\rm ax}\setminus\mathcal P_{\rm Pl}^{\rm opt})^2\),
+\[
+ \Delta\Gamma_{SS}^{\rm free}\equiv\Delta\Gamma_{\rm aux}+\Bigl(\Delta U_S\bigl[\chi_{\rm tr}\Gamma_{SS}(\Sigma_{\rm in})(1-\chi_{\rm mid})\bigr]U_{S,0}^*-\Delta U_S\bigl[\chi_{\rm tr}\Gamma_{\rm aux}(0)(1-\chi_{\rm mid})\bigr]U_{\widetilde g_0}^*+\mathrm{h.c.}\Bigr),
+\]
+where both bridge kernels have arguments spacelike separated by \(\ge\frac14\varepsilon_{\rm pad}>0\) (hence \(C^\infty\), 1-slot \(O(\delta_{\rm tr}^{-30})\) on \(B_{R_{\rm exit}}^2\) and \(O(\delta_{\rm tr}^{-4})\) in interior stress). Combining with Duhamel, \eqref{sup:st-morawetz}, and \eqref{sup:st-adrem} proves (i).
+
+\emph{Step 3: Exterior and incident stress.} For (ii), at \(\delta_{\rm tr}\)-rescaled distance \(\ge 2\) from the train (including all \(t\ge t_{\rm exit}\) and the incident state at \(\mathcal P_{\rm Pl}^{\rm opt}\)), \(\Gamma_{{\rm ad},1}-\Gamma_{{\rm ad},0}\) vanishes identically on \(B_1(X_0)^2\), and the 3D \(M_4\) Dirac norms give pointwise stress \(O(\delta_{\rm tr}^{-5})\). Hence \(\varepsilon\|\Delta T^{\rm conf}\|=O(a_{\rm tr}^{8/3-5\beta_{\rm tr}})\to 0\) (and \(O(a_{\rm tr}^{8/3-5\beta_{\rm tr}}\mathsf M^{-2})\) in Planck units across \(\mathcal P_{\rm Pl}^{\rm opt}\) after multiplying by \(F_{\rm opt}^4\)).
+
+\emph{Step 4: Interior train zone and affine flattening.} Inside \(E_{\rm tr}\) and its \(2\)-collar (including regular-centre jets at \(r=0\)), slice-preserving affine flattening \(L_{X_0}\) maps the local taper box uniformly inside a fixed Minkowski-past box where \(L_{X_0,*}\hat g_{\rm loc}^{(X_0)}-\eta=O_{C^m_b}(\lambda_{\rm tr})\). Evolving exact Minkowski vacuum forward yields an actual Hadamard pure comparator state \(\Gamma_{\rm loc}^{(X_0)}\) sharing a common causal normal neighbourhood with \(L_{X_0,*}\hat g_1^{(a_{\rm tr})}\), whose finite-order Hadamard defect is controlled uniformly by \(O(1)\) via two successive finite-time energy estimates. Together with the Brown--Ottewill constant-dilation logarithm \(O(|\log\delta_{\rm tr}|)\) upon returning to physical \(\ell_{\rm P}\) scale, this yields \(O(1+|\log\delta_{\rm tr}|)\ll O(\delta_{\rm tr}^{-1})\) in \(\hat g_1\)-units before \(\delta_{\rm tr}^{-4}\) rescaling, proving \(\mathcal S_{\rm in}^{\rm train}(a_{\rm tr})=O(a_{\rm tr}^{8/3-5\beta_{\rm tr}})\to 0\) everywhere on \(H_{\rm ax}\setminus\mathcal P_{\rm Pl}^{\rm opt}\) with zero \(A_0(t)\) conformal anomaly.
+\end{proof}
+
+\begin{lemma}[Ordered physical-cone cuts, five-row exit hierarchy, and ready-graph acoustic charge]\label{sup:st-exit}
+Splicing constant-\(t\) physical caps \(t=t_{\rm train}^-<t_{\rm exit}<t_{\rm cap}\) on \(r\le R_0\) onto the common bent Weyl end yields globally ordered complete spacelike cuts \(\Sigma_{\rm in}\le\Sigma_{\rm exit}\le\Sigma_{\rm j}\) with \(t'(r)\le 0\) on \(r\ge R_0\). Across \(\Sigma_{\rm exit}\), \(\Sigma_{\rm j}\), and the synchronized ready cut \(T_a\) (retaining the fixed \(a_{\rm tr}\)-independent finite-rank smooth occupied code term \(\Delta\Gamma^{\rm code}\) at \(O(\delta_{\rm tr}^{-52})\ll O(\delta_{\rm tr}^{-58})\)):
+\begin{enumerate}[label=(\roman*),itemsep=1pt]
+\item \emph{Compact--compact \(\Sigma_{\rm j}\) launch:} The launch norm obeys \(O(\delta_{\rm tr}^{-47})\) in \(H^{22}\oplus H^{21}\) (Einstein-scaled \(O(a_{\rm tr}^{8/3-47\beta_{\rm tr}})\)), \(O(\delta_{\rm tr}^{-58})\) into \(H^{26}\oplus H^{26}\) via Dirichlet singular-value decomposition, and \(O(\delta_{\rm tr}^{-62})\) in literal \(C_c^\infty\) Dirichlet eigenmodes.
+\item \emph{Mixed near--far \(\Sigma_{\rm j}\) and smooth pre-train \(SP/PS\) blocks:} Far--far \((1-\chi)\Delta\Gamma^{(a_{\rm tr})}(1-\chi)^{\mathsf T}\equiv 0\) identically, while \(SS_{\rm rem}\), \(SP\), \(PS\), and both compact--far orientations obey \(O(\delta_{\rm tr}^{-30})\) in \(H^{31}\oplus H^{30}\) (Einstein-scaled \(O(a_{\rm tr}^{8/3-30\beta_{\rm tr}})\)).
+\item \emph{Coupled \((S,P)\) ready-graph private acoustic covariance at \(T_a\):} In the exact unitarily conserved canonical weight \(W_j:=((1+K_j)^2 K_j^{1/2}\oplus(1+K_j)^2)\asymp H^5(\mathbb R^3)\oplus H^4(\mathbb R^3)\),
+\[
+ \bigl\|(W_j\otimes W_j)\,\Delta D_j(T)\bigr\|_{\rm HS}
+ \equiv \bigl\|(W_j\otimes W_j)\,\Delta D_j(T_a)\bigr\|_{\rm HS}
+ \le C_{\rm ac}\,\delta_{\rm tr}^{-12}
+ \qquad (\forall\,T\ge T_a),
+\]
+controlling all order-\(3\) coincidence jets of \(\Delta V_j\) and \(\nabla\Delta V_j\) at Einstein-scaled cost \(O(a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})\to 0\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Put \(\beta_{\rm geo}:=1-\alpha=2k<\frac18\). Enlarging \(R_{\rm sh}\ge 4\Lambda R_{\rm sp}\) at Stage~(7a) of Table~\ref{tab:sup-11stage} so that \(B_+,C_+\in[\frac{99}{100},1]\) on \(r\ge\frac12 R_{\rm sh}\) and setting \(W(r):=t(r)+x_+(r)\) on \(r\ge R_{\rm sh}\) yields universal Stage~(7a) cone bounds \(0\le\frac{2}{B_+C_+}-\frac{2}{BC}\le L_{\rm cone}(r)<\frac14\varepsilon_{\rm cut}\alpha r^{-\beta_{\rm geo}}<\min(\frac{2V'}{BC},\frac{2}{B_+C_+})\), independent of all Stage~(7b) retirement profiles, together with the uniform slab speed bound \(|dr/dt|\le c_{\max}^{\rm slab}:=\max(c_{\max}^{\rm core},2)\). Splicing the caps \(t=t_{\rm train}^-<t_{\rm exit}<t_{\rm cap}\) on \(r\le R_0\) monotonically onto the common bent Weyl end \(W_{\rm low}(r)=V(v_*+\varepsilon_{\rm cut}s(r)^\alpha)\) across \([R_0,R_1]\) (writing \(\Sigma_{\rm low}:=\Sigma_{\rm j}\cap\{r\ge R_1\}\)) gives globally ordered complete spacelike cuts \(\Sigma_{\rm in}\le\Sigma_{\rm exit}\le\Sigma_{\rm j}\) with \(t'(r)\le 0\) on \(r\ge R_0\), so \(t(p)\le t_{\rm exit}\) everywhere on \(\Sigma_{\rm exit}\).
+
+We distinguish two exit cutoffs: (a) the Stage~5 small train-output cutoff \(\chi_{\rm out,tr}\in C_c^\infty(B_{R_{\rm out,tr}+\eta_{\rm out}})\) enclosing \(\operatorname{Ran}(\Delta U_S)\subset B_{R_{\rm out,tr}}\Subset H_{\rm ax}\) via the local hull speed \(c_{\rm light,max}\), whose coupled forward reach on \(\Sigma_{\rm j}\) lies strictly inside the launch plateau \(\{\chi\equiv 1\}\) (giving \((1-\chi)L_{SS}\Delta U_S\equiv 0\) and \((1-\chi)L_{SP}\equiv 0\)); and (b) the Stage~(7a) large localized-Sobolev cutoff \(\chi_{\rm exit}\in C_c^\infty(B_{R_{\rm exit}+1})\) enclosing all backward causal dependencies of \(\operatorname{supp}\chi\) and switch footprints through \(T_a\). Because \(\Delta U_{\rm tot}(\Sigma_{\rm exit},\Sigma_{\rm in})=\operatorname{diag}(\Delta U_S,0)\) with \(\Delta U_S=(U_{S,1}-U_{S,0})\chi_{\rm tr}\) and \(\Gamma_{{\rm ad},1}-\Gamma_{{\rm ad},0}\equiv 0\) on a time collar around \(t_{\rm exit}\), localized 3D Hardy yields \(\|\Lambda_{\rm phys}^k\chi_{\rm exit}S_{\delta_{\rm tr}}^{-1}M_s^{-1}\|_{\rm op}\le C_{\chi,k}\delta_{\rm tr}^{1/2-k}\) (\(1\le k\le s\le 31\)).
+
+For (i), at \(k=23\) (\(H^{22}\oplus H^{21}\)) this gives \(O(\delta_{\rm tr}^{-46})\subset O(\delta_{\rm tr}^{-47})\) (discharging \lean{UnifiedFourD.\allowbreak tiedPhysicalMass} in \lean{UnifiedFourD\allowbreak MatchedHistory.lean}). At \(k=29\), let \(\mathbf\Lambda_D:=(-\Delta_D)^{1/2}\) be the positive Dirichlet square-root Laplacian on a fixed ball enclosing \(\operatorname{supp}\chi_{\rm cc}\), let \(\psi_2\in C_c^\infty\) be a nested smooth cutoff equal to \(1\) on \(\operatorname{supp}\chi_{\rm cc}\), and let \(R_{29}:=\mathbf\Lambda_D^{29}\chi_{\rm cc}\Lambda_{\rm phys}^{-29}\) be the bounded \(L^2\) intertwining factor; the Dirichlet singular-value factorization
+\[
+ \chi_{\rm cc}\Delta\Gamma\chi_{\rm cc}
+ = \bigl(\psi_2\mathbf\Lambda_D^{-27}\bigr)\mathbf\Lambda_D^{-2}
+   \bigl(R_{29}\Lambda_{\rm phys}^{29}\Delta\Gamma\Lambda_{\rm phys}^{29}R_{29}^*\bigr)
+   \mathbf\Lambda_D^{-2}\bigl(\psi_2\mathbf\Lambda_D^{-27}\bigr)^*
+\]
+(with \(\|\mathbf\Lambda_D^{-2}\|_{\rm HS}<\infty\)) yields \(O(\delta_{\rm tr}^{-58})\) into \(H^{26}\oplus H^{26}\), and at \(k=31\) it yields \(O(\delta_{\rm tr}^{-62})\) in literal \(C_c^\infty\) Dirichlet eigenmodes.
+
+For (ii), \((1-\chi)L_{SS}\Delta U_S\equiv 0\) and \((1-\chi)L_{SP}\equiv 0\) force \((1-\chi)\Delta\Gamma^{(a_{\rm tr})}(1-\chi)^{\mathsf T}\equiv 0\), while \(\Gamma_{SP}(\Sigma_{\rm in})\in C^\infty(B_{R_{\rm train,0}+\varepsilon_{\rm pad}}\times B_{R_{\rm exit}})\) by past-axis bicharacteristic non-intersection with early switches. Applying the changed slot \(\Delta U_S\) at \(s=31\) gives \(O(\delta_{\rm tr}^{-30})\) in \(H^{31}\oplus H^{30}\) for \(SS_{\rm rem}\), \(SP\), \(PS\), and both compact--far orientations.
+
+For (iii), with \(\Delta\Gamma_{PP}(\Sigma_{\rm exit})\equiv 0\), applying \eqref{sup:st-morawetz} at \(s=7\) (\(M_7\le M_{31}\)) across the smooth pre-train \(K_{SP}^{(0)},K_{SS}^{\rm rem}\) blocks and post-exit coupled transport into the massive ready operators \(K_j\ge m_j^2>0\) yields the stated unitarily conserved \(W_j\otimes W_j\) Hilbert--Schmidt bound \(\le C_{\rm ac}\delta_{\rm tr}^{-12}\) for all \(T\ge T_a\), controlling all order-\(3\) coincidence jets of \(\Delta V_j\) and \(\nabla\Delta V_j\) at the stated Einstein-scaled cost \(O(a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})\).
+\end{proof}
+
+Multiplying Lemmas~\ref{sup:st-duhamel} and~\ref{sup:st-exit} by \(\varepsilon=c_\varepsilon a_{\rm tr}^{8/3}\) establishes Theorem~\ref{sup:st-main}(a).
+
+\subsection{Growing-core comparison, outer compensation, and early-retarded gap}\label{sup:st-ref}
+
+\paragraph{Frozen growing-core family \(g_f\).} On the late retirement region \eqref{sup:geo-late}--\eqref{sup:geo-core}, for each constant \(q_f\in(0,q_0]\) define the frozen static metric \(g_f=-B_f^2 C_f dt_f^2+C_f^{-1}dr^2+r^2d\omega^2\) with the exact two independent late radial profiles \(m_{f,r}=S(q_f,r)p(r)\), \(f_f=(\log B_f)_r=S(q_f,r)\bar f(r)\), \(S(q_f,r)=\mathfrak s(q_f A(r))\), and \(B_f=\exp(-\int_r^\infty f_f)\). Write \(\langle r\rangle=1+r\) and \(L_r=1+\log(2+r)\). Differentiating \(S(q_f,r)\) across the transition \(q_f A(r)\asymp 1\) yields
+\[
+ |\partial_q m_f|+q_f^{-1}|m_f|\le C,\qquad
+ |\partial_r^j\partial_q\log B_f|+q_f^{-1}|\partial_r^j\log B_f|\le C_j L_r\langle r\rangle^{a-2-j},
+\]
+and the exact static scalar curvature \(\mathcal R_f=4m_{f,r}/r^2+2m_{f,rr}/r-3f_f C_{f,r}-2C_f(f_f'+f_f^2)-4C_f f_f/r\) cancels the central mass pole, giving in Euclidean Cartesian coordinates
+\begin{equation}\label{sup:st-gf}
+ |\partial_x^j(\mathsf A_f-I)|\le C_j q_f\langle r\rangle^{-1-j},\qquad
+ |\partial_x^j U_f|\le C_j q_f L_r\langle r\rangle^{a-4-j}.
+\end{equation}
+
+\begin{lemma}[Frozen growing-core static stress and sign comparison]\label{sup:st-static}
+For all sufficiently small \(q_f>0\), the signed potential \(U_f\) of \eqref{sup:st-gf} has negative radial Kato moment \(\int r|(U_f)_-|\,dr=O(q_f)\). Consequently:
+\begin{enumerate}[label=(\alph*)]
+\item The static elliptic/heat Green kernel of \(g_f\) satisfies uniform Gaussian bounds with the signed Kato potential, giving the absolute renormalized stress of the frozen ground state \(W_f\) in the ordinary frame:
+\[
+ \bigl|T_f\bigr|_{\rm ord} \le C\,q_f L_r\langle r\rangle^{-4-b}
+\]
+for a positive exponent \(b>0\) (and \(O(q_f)\) in the regular core).
+\item Comparing the instantaneous late-slice complex structure \(J_t\) to \(J_f\) at \(q_f=q(t)\) by Lemma~\ref{sup:st-signlem} yields \(\|J_t-J_f\|_{Z\to Z}\le C/t\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+By \eqref{sup:st-gf}, \(a<k<\frac1{16}\) makes \(r|U_f|\le C q_f L_r\langle r\rangle^{a-3}\in L^1(0,\infty)\) with integral \(O(q_f)\). For small \(q_f\) this is a small Kato perturbation of the uniform divergence-form Laplacian, preserving the positive bounded ground-state transform and the uniform elliptic/heat Green kernel bounds (including smooth local cutoffs to flat space around an observation point). Evaluating the point-split stress of \(W_f\) from the heat/spectral kernel gives (a), with linear vanishing as \(q_f\to 0\) since \(g_f\) reduces to flat Minkowski at \(q_f=0\). Part (b) follows from Lemma~\ref{sup:st-signlem} because on the ordinary slice \(t\), the time-varying profiles differ from the frozen profiles at \(q_f=q(t)\) with relative energy-form discrepancy \(O(1/t)\).
+\end{proof}
+
+\begin{lemma}[Ancient Weyl-undo chart and outer compensation]\label{sup:st-reflem}
+Define the ancient Weyl-undo exponent \(\omega=\chi((v-v_*)/r^\alpha)\log\Omega_{\rm W}\) (equal to \(\log\Omega_{\rm W}\) on and below \(\Sigma_b\) and vanishing below the settled exterior), rescaled area variable \(\rho=e^{-\omega}r\), and early ordinary time \(T=v-x_+(\rho)+\chi_1((v-v_*)/r^\alpha)(V(v)-v)\) (agreeing with the seed stationary time up to an \(O(r^{-1})\) spatial shift below the switch and with \(T=u+x_+(r)\) after it). Then:
+\begin{enumerate}[label=(\alph*)]
+\item For \(T\asymp -Y\ll -1\) (\(Y=1+|T|\)), the switch, undo transition, and retarded splice lie at \(r\asymp Y\) in shells of width \(O(Y^\alpha)\), where the time-differentiated principal coefficients are \(O(Y^{-2})\) and scalar time jets are \(O(Y^{-3-\alpha}+Y^{-2-3\alpha})\), giving an integrable relative generator variation \(\eta_T\) into \eqref{sup:st-history}.
+\item Cutting off outside a ball of radius \(R\) yields the outer-compensation estimate
+\[
+ \int\bigl\|(1-\chi_R)\dot H_t\bigr\|_{\rm rel}\,dt \le \frac{C L_R^A}{R},
+\]
+where \(L_R:=1+\log(2+R)\) and \(A>0\) is a fixed constant, bounding the low-band relative sign difference \(J_{W_{\rm w}}(t)-J_t\) (with \(J_{W_{\rm w}}(t)\) the complex structure of the Weyl-undo comparison state \(W_{\rm w}\) evolved to time \(t\)) and completing the absolute stress bound on the growing core \(r\le 2t^{\gamma_{\rm grow}}\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+In the ancient chart, \(V'-1=O(v^{-(1+\beta)/\alpha})\) and \(V-v=O(v^{-2\beta/\alpha})\) on the \(r\asymp Y\) switch shell, while \(m_v=O(r^{-1})\), \(f_v=O(r^{-3})\), and \(\partial_v^i\partial_r^j\omega=O(r^{\alpha-2-i\alpha-j})\). Because \(g^{vv}=0\), \(\Box_g\omega=O(r^{-3})\) with ordinary time derivative \(O(r^{-3-\alpha})\). On the retarded splice \(B=B_+\) and \(1-\xi=O(r^{-1})\), giving scalar curvature time jets \(O(r^{-2-3\alpha})\). Combining with Hardy's inequality yields an integrable relative form rate \(\eta_T\) over \((-\infty,-Y]\), and localizing outside radius \(R\) gains \(L_R^A/R\) from the radial decay of the time-varying coefficients. Combining the low-band relative sign difference \eqref{sup:st-history} with Lemma~\ref{sup:st-static} and the high-frequency parametrix yields the growing-core bound of Theorem~\ref{sup:st-main}(b).
+\end{proof}
+
+\paragraph{Early-retarded gap, stationary floor, exact shifted dyadic telescope, and crossed tail.} On the pre-\(u_d\) exterior Patch~(P10) of Theorem~\ref{sup:src-assemblythm}, the spatial/advanced regime \(v-v_*<2r-\frac54 r^\alpha\) gives stress \(o(R^{-3-k})\), and the finite passing strip \(-2U_0<u<u_d+\delta_u\), \(R\ge R_I\) places its compact remainder inside the occupied compact patches. On the intervening early-retarded gap \(\mathcal G_{\rm gap}=\{-7R^\alpha/4<u=-d_{\rm ret}<-U_0/2,\,y\ge 3,\,R\ge R_{\rm gap}\}\) with retarded-time magnitude \(d_{\rm ret}:=-u>0\) (which overlaps the spatial collar on \(\frac32 R^\alpha<d_{\rm ret}<\frac74 R^\alpha\) and the finite strip on \(-2U_0<u<-U_0/2\)):
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Stationary floor \(r\le d_{\rm ret}/8\).} Along any future causal curve starting in \(r\le d_{\rm ret}/8\) above the stationary collar \(v=v_0-1\) and ending at \((-d_{\rm ret},R)\), let \(p_*\) be its last crossing of \(r=d_{\rm ret}/4\). If \(y(p_*)\ge 3\) then \(u(p_*)\ge V(v_0-1)-2x_+(d_{\rm ret}/4)>-d_{\rm ret}\). Otherwise, at its first subsequent crossing \(p_2\) of \(y=3\) (radius \(r_2\)), monotonicity of \(t=V(v)-x_+(r)\) gives \(-d_{\rm ret}/4-O(1+\log d_{\rm ret})\le t(p_*)\le t(p_2)=-r_2+3r_2^\alpha+O(1+\log r_2)\), forcing \(r_2<d_{\rm ret}/3\) and \(u(p_2)>-d_{\rm ret}\). Since \(y=3\) is one-way to the future (\((1-x_+'BC+\frac{3\alpha}{2}V'BC r^{\alpha-1})\dot u>0\)), \(u\) cannot decrease back to \(-d_{\rm ret}\), contradicting arrival at \((-d_{\rm ret},R)\). Thus the entire causal past of \((-d_{\rm ret},R)\) below \(r\le d_{\rm ret}/8\) is strictly stationary.
+\item \emph{Exact shifted dyadic telescope.} Choosing the unique dyadic \(P_1\in[4d_{\rm ret},8d_{\rm ret})\) and the first \(P_*=2^{j_*}P_1>C_I(1+R)^{1/\alpha}\) gives the exact local tensor identity
+\[
+ T^{\rm act}(-d_{\rm ret},R) = T^{[P_1]}(-d_{\rm ret},R) + \sum_{j=0}^{j_*-1}\bigl(T^{[2P]}-T^{[P]}\bigr)(-d_{\rm ret},R),\qquad P=2^j P_1,
+\]
+in which local Hadamard subtractions cancel identically across each dyadic difference \(T^{[2P]}-T^{[P]}\) (comparing the metric truncated at scale \(2P\) to that truncated at scale \(P\)). Writing \(F,G\) for the two point-split test distributions split into exterior (\(e_F,e_G\), supported in \(r\gtrsim a_P\asymp P^\alpha\)) and stationary-core (\(c_F,c_G\)) components, each dyadic difference separates into a pure exterior \(10\text{--}00\) term (the exterior-only difference between the \(2P\)- and \(P\)-truncated propagators) and crossed exterior--core pairings \(\mu(e_F,c_G)+\mu(c_F,e_G)\) on causally separated supports (contributing only for \(R\gtrsim a_P\asymp P^\alpha\)).
+\item \emph{Crossed tail via the \(r^{\mathfrak p}\) outgoing identity and pure exterior wings.} Multiplying the area wave equation \(p_{UV}+Qp=F\) by \(2r^{\mathfrak p}p_V\) (\(1<\mathfrak p<2\)) gives
+\[
+ \partial_U(r^{\mathfrak p}|p_V|^2)+\partial_V(r^{\mathfrak p}Q|p|^2)
+ = \mathfrak p r^{\mathfrak p-1}r_U|p_V|^2 + \partial_V(r^{\mathfrak p}Q)|p|^2 + 2r^{\mathfrak p}p_V F,
+\]
+where \(r_U=-BC/2<0\) and \(\partial_V(r^{\mathfrak p}Q_{\rm cent})\le 0\) for \(\mathfrak p<2\) on the centrifugal potential \(Q_{\rm cent}=\ell(\ell+1)BC/r^2\). Combining the separated stationary resolvent column bound \(B_P=C_m P^{-1/2+N_m\beta}\) (at fixed integer \(N_m\)) with the \(d_{\rm ret}\)-divided propagation factor \(\Gamma=\min\{1,d_{\rm ret}^{-1+O(\beta)}P^\beta+d_{\rm ret}^{-2}P^\alpha\}\) bounds the exterior--core crossed stress components \(T^{E,C}\) by
+\[
+ R^2|T_{NN}^{E,C}|\lesssim \hbar d_{\rm ret}^{-3/2+O(\beta)}P^{-1/2+O(\beta)}\Gamma,\quad
+ R^{3+k}|T_{KK}^{E,C}|\lesssim \hbar P^{-\alpha(1-k)+O(\beta)},
+\]
+\[
+ R^{(5+k)/2}|T_{KN+\omega\omega}^{E,C}|\lesssim \hbar P^{O(\beta)}\bigl[R^{-(3-k)/2}+d_{\rm ret}^{-1/2}P^{-1/2}R^{-(1-k)/2}\bigr],
+\]
+which sum over \(c d_{\rm ret}^{1/\alpha}\le P\le d_{\rm ret}^{3/2}\) and \(P>d_{\rm ret}^{3/2}\) to \(o(\hbar J)\), \(o(\hbar)\), and \(o(\hbar\sqrt J)\) against \(J=\epsilon M_T d_{\rm ret}^{-2}\). Choosing fixed wing exponents \(0<\zeta_{\rm mod}<1\) and \(\gamma_0>0\), the pure exterior moderate (\(4d_{\rm ret}\le P\le R^{\zeta_{\rm mod}}\)), far (\(P^{1+\gamma_0}<R<P^{1/\zeta_{\rm mod}}\)), and comparable (\(L=C\max(P,R)\)) wings satisfy the same three strict bounds, proving the early-retarded gap statement of Theorem~\ref{sup:st-main}(b).
+\end{enumerate}
+
+\subsection{Conformal Ward system, tied-scale five-piece exterior return, and private aftercare}\label{sup:st-ward}
+
+This subsection proves Theorem~\ref{sup:st-main}(c) in three lemmas: Lemma~\ref{sup:st-wardlem} sets up the finite-radius shifted conformal Ward system on the retarded exterior; Lemma~\ref{sup:st-hom} bounds the homogeneous \(SO(3)\)-invariant baseline \(T_{\rm hom}\) on \(\bar g_{\rm norm}\) (including Stage~6); and Lemma~\ref{sup:st-fivepiece} discharges the four relative exterior pieces and private acoustic aftercare.
+
+\paragraph{Static seed, bent barriers, and zero-\(\Box R\) spatial end.} On the stationary seed, the fixed-point-split stress satisfies \(|T|=O(R^{-4})\) at large radius \(R\), and on the pre-output spatial/Weyl end \(\mathcal W\), exact conformal transformation under the zero-\(\Box R\) counterterm \eqref{sup:src-curct} eliminates every linear-in-\(\omega\) non-curvature term, keeping \(|T|=O(R^{-4})\) up to the bent barrier \(\Sigma_b\).
+
+\begin{lemma}[Exact finite-radius shifted conformal Ward system]\label{sup:st-wardlem}
+On the retarded exterior \(r\ge A d_{\rm ret}\) (\(B=B_+(r)\), with \(d_{\rm ret}:=-u>0\) on the early-retarded regime), set \(x(r)=\int_0^{1/r}B(1/s)\,ds\), \(\widehat g=r^{-2}g=-D(u,x)\,du^2+2\,du\,dx+d\omega^2\) with \(D=B^2C/r^2\), \(X=\partial_x|_u=-\frac{r^2}{B}K\), and \(L=\partial_u|_x+\frac D2 X=B N\), so \(\widehat g(L,X)=1\) and \([L,X]=-\frac12 D_x X\). Put \(\mathcal T_{\mu\nu}=r^2 T_{\mu\nu}\), \(\vartheta=r^4\operatorname{tr}_g T\), \(\Pi=T_{\omega\omega}\), \(Q=r^4(T_{KN}+\Pi)=2r^4\Pi-\frac12\vartheta\), \(E=B^2 r^2 T_{NN}=\mathcal T_{LL}\), \(W_B=[r(p)r(p')(W-H_g^{(N)})]\), and \(A_\Omega=[\gamma^{AB}\nabla_A\nabla_{B'}(r(p)r(p')(W-H_g^{(N)}))]\). Then for any conserved spherical Hadamard stress \(T\), the shifted Ward system
+\begin{equation}\label{sup:st-shiftward}
+\begin{aligned}
+ (L+D_x)\bigl(\mathcal T_{xx}+\tfrac16 X^2 W_B\bigr) &= \tfrac12 X A_\Omega + \tfrac{2-D_{xx}}{12} X W_B + \tfrac12 XG + N_x,\\
+ X\bigl(E+\tfrac16 L^2 W_B-\tfrac{D_x}{12}L W_B\bigr) &= \tfrac12 L A_\Omega + \tfrac{2-D_{xx}}{12} L W_B + \tfrac12 LG + N_L
+\end{aligned}
+\end{equation}
+holds with \(N_x=-\frac14 X\vartheta+\vartheta X\log r\), \(N_L=-\frac14 L\vartheta+\vartheta L\log r\), and purely local geometric tensor \(G=\frac12\vartheta+r^4(2T^{\rm loc}_{\omega\omega}-\operatorname{tr}_g T^{\rm loc})\). If in addition the state satisfies the Wick-derivative bounds
+\[\begin{aligned}
+ |A_\Omega|+r^{-1}|X A_\Omega|+d_{\rm ret}|L A_\Omega| &\le C\hbar r^{1-k},
+ &\qquad |L^2 W_B| &\le C\hbar J(u),\\
+ |W_B|+r^{-1}|X W_B|+d_{\rm ret}|L W_B|+|X L W_B|+r^{-2}|X^2 W_B| &\le C\hbar r^{1-k}, &&
+\end{aligned}\]
+together with the two finite-radius shifted anchors \(|\mathcal T_{xx}+\frac16 X^2 W_B|\le C\hbar R^{3-k}\) at the incoming intersection with \(r=Ad_{\rm ret}\) and \(|E+\frac16 L^2 W_B-\frac{D_x}{12}L W_B|\le C\hbar J(u)\) at \(r_0=Ad_{\rm ret}\), then integrating \eqref{sup:st-shiftward} bounds \(|T_{KK}|\le C'\hbar R^{-3-k}\), \(|T_{NN}|\le C'\hbar J(u)/R^2\), and \(|T_{KN}|+|\Pi|\le C'\hbar(R^{-3-k}+\sqrt J R^{-(5+k)/2})\), and establishes absolute \(L^1(dr)\)-integrability of the shifted Ward radial integrand, giving \(\lim_{r\to\infty}B_+^2 r^2 T_{NN}(u,r)\) once \(\lim_{r\to\infty}L^2 W_B(u,r)\) exists.
+\end{lemma}
+\begin{proof}
+For any smooth conserved spherical tensor \(\nabla_g^\mu T_{\mu\nu}=0\), 4D conformal divergence \(\widehat\nabla^\mu\mathcal T_{\mu\nu}=\vartheta\partial_\nu\log r\) yields the exact finite-radius conformal Ward equations
+\begin{equation}\label{sup:st-wardeq}
+ (L+D_x)\mathcal T_{xx} = \tfrac12 XQ - \tfrac14 X\vartheta + \vartheta X\log r,\qquad
+ XE = \tfrac12 LQ - \tfrac14 L\vartheta + \vartheta L\log r.
+\end{equation}
+Off-shell conformal covariance of \(B(p,p')=r(p)r(p')(W-H_g^{(N)})\) gives the exact pressure identity \(Q=A_\Omega+\frac13 W_B-\frac13 XL W_B-\frac13\Delta_\Omega W_B+G\); substituting into \eqref{sup:st-wardeq} produces \eqref{sup:st-shiftward}. On the stock-retaining retarded metric, \(\partial_J R\equiv 0\), \(\partial_J(R_{ab}R^{ab})=8f_+/(B_+ r^3)=O(r^{-5-k})\), and \(\partial_J^2(R_{ab}R^{ab})\equiv 0\), giving the local curvature ledger \(|XG|+|N_x|\le C\hbar(r^{-k}+Jr^{1-k})\) and \(|LG|+|N_L|\le C\hbar(r^{-2-k}+Jr^{-1-k}+|J'|)\). Integrating the first line of \eqref{sup:st-shiftward} along incoming rays \(L\) from \(r_{\rm tube}=Ad_{\rm ret}\) gives \(|T_{KK}|=\frac{B^2}{r^6}|\mathcal T_{xx}|\le C\hbar R^{-3-k}\); integrating the second line in \(x\) from \(r_0=Ad_{\rm ret}\) to \(R\) yields the \(E\), \(T_{NN}\), luminosity-limit, and mixed/angular bounds.
+\end{proof}
+
+\begin{lemma}[Homogeneous \(SO(3)\)-invariant baseline on \(\bar g_{\rm norm}\)]\label{sup:st-hom}
+On the train-free, shell-free normalized baseline \(\bar g_{\rm norm}\) (incorporating the slow Stage~6 compact join \eqref{sup:geo-mtheta}), multiplying the homogeneous baseline stress by \(\varepsilon=c_\varepsilon a_{\rm tr}^{8/3}\) yields a quarter-turn-invariant stress \(T_{\rm hom}\) obeying \lean{Sphere.Base} across the spatial/advanced regime, early-retarded gap, finite passing strip, bounded-ratio tube, and late exterior with uniform price \(a_{\rm hom}(a_{\rm tr})=O(a_{\rm tr}^{8/3}(1+|\log a_{\rm tr}|))\to 0\), late-core bound \(|\kappa T_{\rm hom}|_{r\le R_K}\le C_{\rm hom,c}a_{\rm tr}^{8/3}(1+|\log a_{\rm tr}|)q(u)\), and fixed-\(u\) luminosity limit \(\lim_{r\to\infty}B_+^2 r^2(\kappa T_{{\rm hom},NN})(u,r)\le a_{\rm hom}(a_{\rm tr})\mathsf J(u,\infty)\).
+\end{lemma}
+\begin{proof}
+Undoing only the compact early Jordan factor \(F_{\rm early}=\Omega\) on \(\bar g_{\rm norm}\) leaves a globally smooth spherically symmetric areal geometry with \(C>0\) globally (including across the Stage~6 join \eqref{sup:geo-mtheta}) and a single \(a_{\rm tr}\)-independent global outgoing optical chart \((w,x)\). Introduce a globally weak \(SO(3)\)-invariant auxiliary comparison metric \(g_{\rm comp}^{\rm aux}\) agreeing identically with \(\bar g_{\rm norm}\) across Stage~6, \(J^+(\Sigma_*)\), and \(r\ge R_{\rm aux}\) (and smoothly replacing only the strong pre-formation seed core). Its characteristic covariance assembly---combining a cutoff-free commutator hierarchy with finite-cone characteristic energy estimates, half-line spectral representations, strong past-radiation convergence, and exact \(n=2\) angular cancellation---discharges all coincidence bounds on \(A_\Omega,W_B\) and both shifted anchors in Lemma~\ref{sup:st-wardlem}. Multiplying by \(\varepsilon=c_\varepsilon a_{\rm tr}^{8/3}\) yields \lean{Sphere.Base} (\lean{advance}, \lean{early}, \lean{paid}), including the near-region \lean{angles $\gamma$ W D = W} bound whenever \(\gamma\ne 1\) and the \(b/2<r\le b\) collar, with the stated price, late-core, and luminosity bounds.
+\end{proof}
+
+\begin{lemma}[Five-piece exterior residual assembly and private acoustic aftercare]\label{sup:st-fivepiece}
+Under the once-counted exterior splitting \(\kappa T'_{\rm ext}=\kappa T_{\rm hom}+\kappa T_{\rm seed}^{\rm rel}+\kappa T_{\rm app}^{\rm rel}+\kappa\Delta T_{\rm train}^{\rm rel}+\kappa T_{\rm priv}^{\rm ac}\) of Theorem~\ref{sup:st-main}(c), all four relative summands satisfy the seven null-frame relative bounds (\lean{Sphere.Relative}) with prices \(u_{\rm seed},u_{\rm app}=O(a_{\rm tr}^{8/3})\), \(u_{\rm train}=O(a_{\rm tr}^{8/3-58\beta_{\rm tr}})\) (eigenbasis \(O(a_{\rm tr}^{8/3-62\beta_{\rm tr}})\)), and \(u_{\rm ac}=O(a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})\), summing below \(c/64\) for all \(a_{\rm tr}\in(0,a_{\rm ext}]\) and discharging Theorem~\ref{sup:st-main}(c) across Patches~\textup{(P6)}--\textup{(P10)}.
+\end{lemma}
+\begin{proof}
+Let \(E_{\rm seed,diff}\subset\{v\le v_{\rm rest},\,r\le R_{\rm diff}\}\) denote the compact pre-formation seed-difference region (lying inside Patch~(P4)), and let \(K_{\mathcal G}^{\rm app}\subset\Sigma_b\) denote the compact backward causal footprint on \(\Sigma_b\) of the active apparatus \(\mathcal K_{\rm app}\), the launch ball \(B_{R_{\rm mask,0}}\), and the occupied initial columns. Everywhere outside \(E_{\rm Pl}\cup E_{\rm tr}\cup\mathcal K_{\rm app}\cup E_{\rm seed,diff}\), all four scalar comparison histories share the identical metric \(g^{(a_{\rm tr},\mathsf M)}\equiv\mathsf M^2\bar g_{\rm norm}\), free wave operator, and local Hadamard subtraction germ, while \(F_{\rm opt}\) produces zero exterior scattering (Lemma~\ref{sup:src-shellrem}). We bound the four relative pieces in turn (each verifying transverse rows \(T_{K\perp},T_{N\perp}\), trace-free anisotropy \(T^{\rm tf}\), Schur bound \(\mathrm{sides}_0/W+\mathrm{sides}_1/(W+D)\le u_i^2 W\), near-region \(W\)-only estimate, and enlarged nested-cylinder elliptic bootstrap across \(r\le R_K\)):
+\begin{enumerate}[label=(\arabic*),itemsep=1pt]
+\item \emph{Strong-seed relative \(\kappa T_{\rm seed}^{\rm rel}[W_{\rm free}^{(0)}-W_{\rm comp}^{\rm aux}]\):} Carries a fixed \(a_{\rm tr}\)-independent launch norm into the Dafermos--Rodnianski polarized \(r^p\) exterior hierarchy (\(p=\frac74\), \(N=8\), \(N_0=20\), \(H^{26}\)) on \(\bar g_{\rm norm}\), yielding \(u_{\rm seed}=O(a_{\rm tr}^{8/3})\), late-ball \(O(a_{\rm tr}^{8/3}T^{-7/4})\ll q(u)\) on \(r\le R_K\), and luminosity \(O(a_{\rm tr}^{8/3}T^{-5/4})\ll\mathsf J(u,\infty)\).
+\item \emph{Actual baseline apparatus relative \(\kappa T_{\rm app}^{\rm rel}[W_{\rm act}^{(0)}-W_{\rm free}^{(0)}]\):} Vanishes identically outside \(J^+(\mathcal K_{\rm app})\) (hence identically zero across the spatial/advanced regime and early-retarded gap). Choosing \(R_2\) at Stage~(7c) so that \(J^-_{\bar g_{\rm norm}}(\Sigma_{\rm low}\cap\{s\ge R_2\})\) stays inside \(\{y\le 1\}\) and misses \(\mathcal K_{\rm app}\cup E_{\rm tr}\cup E_{\rm Pl}\cup K_{\mathcal G}^{\rm app}\) makes every occupied column and remote private coupling vanish on \(s(y)\ge R_2\). Applying the fixed order-\(31\) compact-slot difference \(\chi_1(U_{\rm app,j}^{SS}-U_{\rm free,j})\) against the stationary-seed weighted kernel (\(M_2=15\), \(m+|\alpha|\le 27\)) bounds the compact--far block uniformly in \(H^{26}\), yielding \(u_{\rm app}=O(a_{\rm tr}^{8/3})\), late-ball \(O(a_{\rm tr}^{8/3}T^{-7/4})\), and luminosity \(O(a_{\rm tr}^{8/3}T^{-5/4})\).
+\item \emph{Tied-scale curved-train relative \(\kappa\Delta T_{\rm train}^{\rm rel}[W_{\rm act}^{(a_{\rm tr})}-W_{\rm act}^{(0)}]\):} Evaluated with the identical actual apparatus active on both sides, vanishing outside \(J^+(E_{\rm tr})\). Decompose \(\Sigma_{\rm j}\) via \(1=\chi_1+\chi_{\rm mid}+(1-\chi_2)\) (\(\chi_1=\chi\) in \(B_{R_{\rm mask,0}}\), \(\chi_2\in C_c^\infty(B_{2R_2})\) equal to \(1\) on \(B_{R_2}\), \(\chi_{\rm mid}:=\chi_2-\chi_1\)): the outer block \((1-\chi_1)\Delta\Gamma_*(1-\chi_1)^{\mathsf T}\equiv 0\) vanishes identically; on \(B_{2R_2}^2\), Lemma~\ref{sup:st-exit}(i) gives \(O(\delta_{\rm tr}^{-58})\) (eigenmodes \(O(\delta_{\rm tr}^{-62})\)) with intermediate collar \(O(\delta_{\rm tr}^{-30})\); on the compact--far block (\(x_1\in B_{R_{\rm mask,0}}, s(y)\ge R_2\)), applying \(\chi_1 L_{SS}\chi_{\rm out,tr}\Delta U_S\) at \(s=31\) to the pre-train compact-slot kernel (\(M_2=15\to H^{26}\), Weyl exponent \(\frac43>1\)) gives \(O(\delta_{\rm tr}^{-30})\) in both orientations; and on the compact overlap envelope \(\overline K_{\rm ov}:=\{u\in[-U_0,w_1],\,b/2\le r\le R_{\rm strip}\}\), pushing the \(H^4\oplus H^3\) exit covariance forward yields \(O(a_{\rm tr}^{8/3-8\beta_{\rm tr}})\ll a_{\rm tr}^{8/3-58\beta_{\rm tr}}\). Multiplying by \(\varepsilon=c_\varepsilon a_{\rm tr}^{8/3}\) gives \(u_{\rm train}=O(a_{\rm tr}^{8/3-58\beta_{\rm tr}})\) (eigenbasis \(O(a_{\rm tr}^{8/3-62\beta_{\rm tr}})\)), late-ball \(O(a_{\rm tr}^{8/3-58\beta_{\rm tr}}T^{-7/4})\ll q(u)\), and luminosity \(O(a_{\rm tr}^{8/3-58\beta_{\rm tr}}T^{-5/4})\ll\mathsf J(u,\infty)\) (since \(\frac54>1+\sigma\)).
+\item \emph{Complete private acoustic aftercare \(\kappa T_{\rm priv}^{\rm ac}=\kappa\sum_j\eta_{\rm ac}(T)V_j\):} For \(T\le T_a\), finite subluminal speed confines all switch- and train-affected private perturbations to a fixed compact radius \(r\le R_a\) (where \(|\kappa V_j|=O(\varepsilon\delta_{\rm tr}^{-12}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})\)), while on \(r>R_a\) the stationary massive ready ground decays exponentially \(O(\varepsilon(1+|\log a_{\rm tr}|)^{p_{\rm ac}} e^{-c_j r})\) via the twice-iterated massive resolvent \(K_j^{-1/2}=\frac1\pi\int_0^\infty\tau^{-1/2}(K_j+\tau)^{-1}d\tau\). For \(T\ge T_a\), combining exact unitary conservation of \(\|(W_j\otimes W_j)D_j(T)\|_{\rm HS}\equiv\|(W_j\otimes W_j)D_j(T_a)\|_{\rm HS}\) (Lemma~\ref{sup:st-exit}(iii)), exponential tail decay outside the sound cone \(r>R+D(1+s)\), and the smooth time-only constitutive suffix \(\eta_{\rm ac}(T)=(1+s\zeta(s))^{-8}\) (\(s=T-T_a\ge 0\), leaving \(a_j[g_{\rm target},\mathrm{id}]\equiv a_{j,*}\) untouched) gives across all \(T\ge T_a\):
+\[
+ \bigl\|\kappa T_{\rm priv}^{\rm ac}\bigr\| + M\bigl\|\nabla(\kappa T_{\rm priv}^{\rm ac})\bigr\|_{\rm phys}
+ \le C_{\rm ac}'\,a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}}\,W\,(1+s)^{-4+\beta_{\rm geo}},
+\]
+verifying \lean{Sphere.Relative} with \(u_{\rm ac}=O(a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})\to 0\), zero luminosity at \(\Scri\), and decay below \(q(u)\) on \(r\le R_K\).
+\end{enumerate}
+Summing Lemma~\ref{sup:st-hom} and items (1)--(4) yields \(a_{\rm hom}+u_{\rm seed}+u_{\rm app}+u_{\rm train}+u_{\rm ac}\le c/64\) for all \(a_{\rm tr}\in(0,a_{\rm ext}]\) across \(0<\beta_{\rm tr}<\frac{4}{93}\). On all retarded outer patches (\(y\ge 2,r>b\) and \(u>u_d,r>b/2\), where \(T^{\rm d}\equiv 0\) and \(T_{\rm held}^{\rm body}\equiv 0\)), \(T_{\rm known}\equiv T'_{\rm ext}\) directly discharges \lean{Sphere.ExteriorData.full\_bill} and \lean{Sphere.ExteriorData.actual}. On the advanced exterior \(C_{9,\rm adv}=\{y\le 2,\,r>b\}\) of Patch~(P10) (strictly outside \(J^+(\mathcal K_{\rm app})\cup J^+(E_{\rm tr})\) by Stage~(7a), so \(T_{\rm app}^{\rm rel}\equiv\Delta T_{\rm train}^{\rm rel}\equiv 0\) and \(T_{\rm known}-T^{\rm d}\equiv T'_{\rm ext}\)), spherical symmetry of \(T_{\rm hom}\) and \(T_{\rm seed}^{\rm rel}\) with \(\operatorname{tr}_g T_{\rm seed}^{\rm rel}\equiv 0\) and zero-\(\Box R\) trace anomaly \(|\operatorname{tr}_g(\kappa T_{\rm hom})|=O(a_{\rm tr}^{8/3}r^{-5-k})\) gives \(|(\kappa T'_{\rm ext})_{ij}|\le C_{\rm adv}(a_{\rm tr}^{8/3}(1+|\log a_{\rm tr}|)+a_{\rm tr}^{8/3-12\beta_{\rm tr}}(1+|\log a_{\rm tr}|)^{p_{\rm ac}})W\le\frac{c}{128}W\), discharging \lean{Ingress.Pad.small} beside \lean{Ingress.dust}. Adding \(\kappa T_{\rm held}^{\rm body}=O(a_{\rm tr}^{4/3}q(u)^2)\) on \(r\le R_K\) keeps \(\kappa T_{\rm known}<c\,q(u)\) on Patch~(P6), and vanishing of \(T^{\rm d},T_{\rm held}^{\rm body}\) at large \(r\) gives the fixed-\(u\) luminosity bound, completing Theorem~\ref{sup:st-main}(c).
+\end{proof}
+
+\subsection{Correspondence with Lean}\label{sup:st-lean}
+
+The modules are in \lean{Singularity/} unless another directory is shown.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.58\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:stress}.}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{MatchedSourceExterior.lean}: \lean{Sphere.Base} (\lean{advance}, \lean{early}, \lean{paid}), \lean{Sphere.Relative}, \lean{Sphere.ExteriorData} (\lean{full\_bill}, \lean{actual}) & Theorem~\ref{sup:st-main}(b)--(c): homogeneous baseline, early-retarded gap (\(W,D,\sqrt{WD}\)), and tied-scale five-piece exterior assembly (\(a_{\rm hom}+u_{\rm seed}+u_{\rm app}+u_{\rm train}+u_{\rm ac}\le c/64\), including transverse rows, anisotropy, and near-region \lean{angles $\gamma$ W D = W}). \\
+\lean{MatchedSourceWeights.lean}: \lean{Sphere.full}, \lean{Sphere.gap}, \lean{Sphere.spatial}, \lean{Sphere.mixed}; \lean{MatchedSourceCollar.lean}: \lean{Charges} & Conversion of the tied-scale stress envelopes of Theorem~\ref{sup:st-main} into the local positive-coframe budgets and finite Frobenius \lean{Charges} of Section~\ref{sup:source}. \\
+\lean{MatchedSourceOpticalShell.lean}: \lean{Shoulder.Optical} (\lean{rel}, \lean{train}, \lean{off}) & Incident curved-train scalar stress \(O(a_{\rm tr}^{8/3-5\beta_{\rm tr}}\mathsf M^{-2})\) (\(O(a_{\rm tr}^{157/60}\mathsf M^{-2})\) at the benchmark; Section~\ref{sup:st-train}), transported baseline scalar stress \(O(\mathsf M^{-4}(1+\log\mathsf M)^P)\), and nonzero quiet acoustic stress \eqref{sup:early-acbound} on \(\mathcal P_{\rm Pl}^{\rm opt}\). \\
+\lean{MatchedSourceRadialSite.lean}, \lean{MatchedSourceGluedSite.lean} & Exterior advanced and retarded site stress budgets consumed on Patches~(P7)--(P10). \\
+\lean{Closure/Smoothness/}\allowbreak\lean{UnifiedFourDMatchedHistory.lean}: \lean{UnifiedFourD.tiedPhysicalMass} & The tied scaling \(\varepsilon=8\pi\mathsf M^{-2}=c_\varepsilon a_{\rm tr}^{8/3}\), vanishing train-stress exponent \(\frac83-47\beta_{\rm tr}\) (\(\frac{659}{300}>0\) at the benchmark), and strengthened \(s_{\rm hier}=31,M_{\rm W}=64\) tied exterior prices of Theorem~\ref{sup:st-main}(a),(c) (algebraic and exponent identities cross-checked in the public verification script \lean{scripts/verify\_actual\_main\_lab\_stress\_finite.py}). \\
+\bottomrule
+\end{longtable}
+\end{center}

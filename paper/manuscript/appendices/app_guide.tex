@@ -1,0 +1,56 @@
+\clearpage
+\section*{Guide to the appendices}\label{app:guide}
+\addcontentsline{toc}{section}{Guide to the appendices}
+
+The appendices come in three groups. Appendix~\ref{app:o} states in full the further results of
+Sections~\ref{sec:s02}--\ref{sec:s10}, the ones the main text does not carry. Appendices~\ref{app:a}--\ref{app:j} give the proofs, first of the circuit, the layer and the history, then puzzle by puzzle. For results with continuum steps they give the structure and key steps of the proof, whose continuum steps are in the proof supplement; for the four-dimensional history, Appendix~\ref{app:c} explains how that proof is organized. Appendices~\ref{app:k}--\ref{app:n}
+are reference material: the constants, the Lean correspondence, the glossary and the literature search.
+Table~\ref{tab:guide} says where to look for what. Where an appendix discusses the circuits of the main text, it uses the notation of
+Table~\ref{tab:notation} in Section~\ref{sec:s01}, such as \(n\) wires, the clock \(t\) and the
+preparations \(P_1\)--\(P_4\) of the five-qubit circuit. A symbol that an appendix defines locally,
+such as the continuous time \(t\) of a Jackiw--Teitelboim (JT) model or a projector \(P_2\), has the local meaning there.
+Three standard abbreviations recur across the appendices: TV for total variation, KL for Kullback--Leibler (divergence), and JT for Jackiw--Teitelboim (gravity).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.06}
+\caption{The appendices, what each holds, and the part of the main text it serves.}
+\label{tab:guide}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.09\linewidth}>{\raggedright\arraybackslash}p{0.60\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}@{}}
+\toprule
+Appendix & What it holds & Serves \\
+\midrule
+\ref{app:o} & Further results by section, each stated in full with its grade; a table at the start of each block lists them & Sections~\ref{sec:s02}--\ref{sec:s10} \\
+\rowrule
+\ref{app:a} & The five-qubit circuit: states in closed form, readouts and limits, with hand proofs & Section~\ref{sec:s02}, Theorem~\ref{thm:one} \\
+\rowrule
+\ref{app:b} & Typed definitions of the constructed finite layer; proofs of the closure results; the hypotheses H0--H9 & Section~\ref{sec:s03} \\
+\rowrule
+\ref{app:c} & How the proof of the four-dimensional history is organized & Section~\ref{sec:s04} \\
+\rowrule
+\ref{app:d} & Proofs for information loss, the Page curve and islands & Section~\ref{sec:s05} \\
+\rowrule
+\ref{app:f} & Proofs for recovery and decoding & Section~\ref{sec:s07} \\
+\rowrule
+\ref{app:g} & Proofs for entropy and thermodynamics & Section~\ref{sec:s08} \\
+\rowrule
+\ref{app:h} & Proofs for hair & Section~\ref{sec:s09} \\
+\rowrule
+\ref{app:e} & Proofs for the AMPS firewall & Section~\ref{sec:s06} \\
+\rowrule
+\ref{app:i} & Proofs for the singularity & Section~\ref{sec:s10} \\
+\rowrule
+\ref{app:j} & Proof outlines for the separate physical realizations, and the full proof of the fixed-background collapse & Sections~\ref{sec:s05}, \ref{sec:s07} and~\ref{sec:s06} \\
+\rowrule
+\ref{app:k} & The constants and closed-form bounds in the theorem statements, plus the quoted run, search and audit counts, each with how it is checked & Sections~\ref{sec:s02}--\ref{sec:s04} and Appendix~\ref{app:o} \\
+\rowrule
+\ref{app:l} & What the Lean grades certify, the axioms, the evidence behind each result (Lean modules and declarations, verifier families, published inputs and the proof supplement), and how to rerun the evidence & Section~\ref{sec:s13} \\
+\rowrule
+\ref{app:m} & Glossary of the core vocabulary and an index of every other defined term & All sections \\
+\rowrule
+\ref{app:n} & How comparisons were chosen, the literature search, and the search of the programme's records & Sections~\ref{sec:s11} and~\ref{sec:s12} \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier

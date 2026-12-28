@@ -1,0 +1,86 @@
+{
+  "actual_contact_proof": {
+    "path": "review/work/P7_EVAPORATION/JTFlatContactSemiclassicalDuhamelApplicability_20261110_v01.md",
+    "sha256": "68f08f2f852a2ce60926987d3f3652786c227deede0748c9fe529331d23f301e"
+  },
+  "actual_cutoff_force_energy_proof": {
+    "path": "review/work/P7_EVAPORATION/JTClassicalRenormalizedForceEnergy_20261110_v01.md",
+    "sha256": "a16a64cdf3e0566e80a7fe2e7ab9fa515a5960cbd046a4e1d342671b1acee6b3"
+  },
+  "after": "Actual/reference completions, exact finite scheme, actual cutoff force/energy, full-HS/projective Fock return, canonical weak phase and completed-form Duhamel applicability are proved and independently accepted. Full actual source state and original nested F22 now return to the derived classical clock; its exact delta dependence gives a nonempty joint bath/semiclassical family.",
+  "before": "Actual HH momentum, classical dilation and bathpoint inputs were earned, but quantum completed-contact/reference-form/phase applicability remained unpaid. Earlier state budget was conditional.",
+  "critical_scope_limits": [
+    "Finite physical observation and actual fixed join duration; no macroscopic evaporation/growing-time conclusion",
+    "Joint bath regime proved from explicit constants; growing-bank/other-N regimes retain their exact bounds",
+    "Canonical UV-completed model used; no universal simultaneous finiteheat power law",
+    "Strong bounded-state return does not imply unbounded quantum work or complete physical phase/stress matching",
+    "Full original replica saddle/continuation/topology, finite/island/source selection, observer/Einstein/C4 remain open",
+    "Analytic proofs and carried controls; no new Lean or full quantum-JT numerical prediction"
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "historical_sources_unchanged": true,
+  "impact_classification": [
+    "direct_actual_quantum_source_to_classical_and_original_receiver_target_gain",
+    "direct_nonempty_joint_bath_semiclassical_regime",
+    "new_contact_applicability_obligation_closed_without_changing_original_atom_criteria"
+  ],
+  "joint_bath_scaling_proof": {
+    "path": "review/work/P7_EVAPORATION/JTJointBathSemiclassicalScaling_20261110_v01.md",
+    "sha256": "ea8af471bc9671699ad9b88caabe7602806ea3a68a3ecf138b646ec768343944"
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_independent_acceptance_reviews": 1,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Return DIRECTLY to the unchanged original continuum-replica payload: inspect its actual acceptance/source contract and compare the now-earned complete canonical JT mixed functional plus actual UV-completed source/semiclassical/original-receiver return with the unpaid gravitational mixed-replica saddle/continuation/limit remainder and original-source/finite/island matching. Fixed-data C2 heat, actual contact-domain/phase/weak Duhamel, HH clock, classical J moments/force-energy and the derived joint bath/source family are PAID; stop adding helpers or rerunning reviews for those. The accepted first contact/force review carries through integration/editorial patches. Use the exact physical source and Z(beta)^4, not a fitted new ensemble or independent clock. Determine the next missing original estimate from its real specification before extending another branch; do not impose optional all-state/Fock or stronger universality gates. Keep required unbounded quantum work/physical phase/stress, finite-heat rate when claimed, growing observation/evaporation-time and detector regimes, topology, island/source independence, observer/Einstein and C4 explicit; do not make a stronger extension a prerequisite for an already-paid bounded result. No paper writing, source/model/preparation/normalizer change or fresh upstream poll/import.",
+  "old_scientific_producers_replayed": 0,
+  "parent": {
+    "path": "bridges/replica/gravitational_return/JT_ACTUAL_HH_AND_CLASSICAL_JOINT_INPUTS_RETURN_v01.json",
+    "sha256": "46823c10a9f4680ce01e123b58f49dea66ac163423630bf276bbc9ab33abf454"
+  },
+  "proved_returns": {
+    "actual_completed_contact_covariance": "Actual versus reference heat contact defect O(sqrt(a)) on D(p\u00b2) intersect D(J3\u00b2); exact t_C\u2212t_R and completed-form cancellation give h_C\u2212h_R=\u2212pJ3/(2C)+J3\u00b2/(2C).",
+    "actual_force_energy": "Actual finiteeta renormalized force, one-leg cutoff force and positive bath energy are uniform. Exact virial/energy Gronwall bounds reference completed energy and dilation EXPECTATION without borrowing a point-state graph norm.",
+    "complete_canonical_gravity_functional": "Accepted finitea exact actual F22 equals whole canonical JT contour functional with Z(beta)^4. Its actual heat-completed semiclassical scalar return therefore has same bound, without termwise physical-Dyson/saddle interchange; no other topology/legacy source identification inferred.",
+    "derived_joint_family": "At fixed join duration x=delta/delta0, kappa=C/C0, B4(N,delta)<=N4 x^-12 Bstar. Stateerror<=Astar*zeta+Dstar*zeta\u00b2, zeta=N/(sqrt(kappa)x\u00b3). FixedN delta=delta0*kappa^-1/12 gives O(kappa^-1/4) state error. Classical actual bathpoint theorem then returns BOTH original S_theta ports and fixed-bank sea densities/F22.",
+    "faithful_Duhamel": "Regular tests extended to actual energy class; pairing only backward PRINCIPAL W and bounded-connection Volterra gives actual-state Duhamel. Full actual propagator preservation of Dcal or energy domain is neither needed nor assumed.",
+    "finite_heat_scope": "For each fixed parameter set the actual C2 heat error tends to0 uniformlyfiniteT. Add it by triangle; diagonal finiteheat sequences exist, but no universal simultaneous heat-power rate or computational certificate is claimed.",
+    "full_actual_state": "At fixed finite N,T,beta,delta, C>=beta/2: error<=T sqrt(7/(beta C))B4^(1/4)+T sqrt(B4)/(2C), B4 explicit. Exact actual HH preparation and derived tau=(beta/pi)tanh(pi t/beta), all coupling orders.",
+    "original_nested_receiving": "Original physical-u E subset L full density and F22 return, trace<=2state-error and F22<=8state-error; early/late coherence retained, physical scalar phases cancel.",
+    "reference_state_phase_domain": "Fixed bath HS factors give full oneparticle HS and projective Fock convergence; energy/Mosco gives point reference-form membership; moving nonzero test overlaps and weak form passage fix SAME canonical finite phase and reference generator.",
+    "same_reference_completion": "Full-Fock spectator heat and quadratic linear collar have identical normalized resolvent and finite c_a limit; chi spectator leaves no finite extra counterterm."
+  },
+  "recorded_utc": "2026-11-10T23:14:17.737021+00:00",
+  "repeated_accepted_reviews": 0,
+  "review_scope": "First independent review ACCEPTED only the new substantive contact/force completion, state-form/phase/test extension and actual Duhamel at fixed finite N,T,beta,delta. Accepted HH/moment/C2/static/clock inputs carried; root independently derived/cross-checked the elementary explicit joint scaling and composed original receiver. No mathematical repair or second review required.",
+  "root_end_to_end_proof": {
+    "path": "review/work/P7_EVAPORATION/JTActualSemiclassicalSourceAndJointReceiving_20261110_v01.md",
+    "sha256": "82a4a7d6afd51794fd995537a122a4c173dca2c4849832f95860eaa5e2936a8f"
+  },
+  "schema": "jt-actual-semiclassical-source-and-joint-bath-return-v1",
+  "scope": "Same actual canonical JT/NS Dirac source and normalized HH plus bath sea, all source/bath modes, actual zero-jet C2 controller. C>=beta/2, fixed finite N,T,beta,delta,join duration: full renormalized state comparison. Root explicit joint bath family in the actual UV-completed source at fixed join duration; fixed finite receiving bank. No full gravitational replica/Einstein/physical-work completion.",
+  "six_birds_certificate": {
+    "applicability": "Same actual heat/source, complete flavor/particle/hole terms, no bare L domain or cutoff J graph assumption, actual initial zero jets/HH state, same c_a finite scheme; common regular form identity and test density paid before propagator pairing",
+    "chosen_moves": "P1/P3 retain full-Fock spectator heat and compare exact completed squares to genuine quadratic cutoff; P6 actual covariance-force logarithm, partial-cutoff virial and bath energy; P4 fixed HS factors upgrade CAR return to Fock rays and moving overlap phase; P3 extend actual energy tests before PRINCIPAL-W Duhamel; P6 price full delta/N loss before joint family selection",
+    "independent_laws": "Exact CAR pull-through/resolvent and semigroup covariance, full finite-cutoff causal response and scalar Frullani reference, normal-ordered virial/energy identities, Hilbert--Schmidt compact ideal, Fock excitation/vacuum bound, Mosco lower bound, subcritical form interpolation, moving overlap compactness and bounded Volterra uniqueness",
+    "original_endpoint": "Original complete same-source continuum replica/physical/gravity requirement with normalized mixed receiving and controlled return",
+    "remaining_original_return": "Return DIRECTLY to the unchanged original continuum-replica payload: inspect its actual acceptance/source contract and compare the now-earned complete canonical JT mixed functional plus actual UV-completed source/semiclassical/original-receiver return with the unpaid gravitational mixed-replica saddle/continuation/limit remainder and original-source/finite/island matching. Fixed-data C2 heat, actual contact-domain/phase/weak Duhamel, HH clock, classical J moments/force-energy and the derived joint bath/source family are PAID; stop adding helpers or rerunning reviews for those. The accepted first contact/force review carries through integration/editorial patches. Use the exact physical source and Z(beta)^4, not a fitted new ensemble or independent clock. Determine the next missing original estimate from its real specification before extending another branch; do not impose optional all-state/Fock or stronger universality gates. Keep required unbounded quantum work/physical phase/stress, finite-heat rate when claimed, growing observation/evaporation-time and detector regimes, topology, island/source independence, observer/Einstein and C4 explicit; do not make a stronger extension a prerequisite for an already-paid bounded result. No paper writing, source/model/preparation/normalizer change or fresh upstream poll/import.",
+    "return": "Actual full-state error<=T sqrt(7/(beta C))B4^1/4+T sqrt(B4)/(2C), original finite rho trace<=2state and E subset L F22<=8state. Full canonical contour functional inherits the same whole-object limit with Z(beta)^4. Explicit B4<=N4 x^-12 Bstar gives joint finite-bath/semiclassical original receiving return.",
+    "unpaid_requirement_before": "Actual contact completion covariance and state-side reference form/phase/weak evolution applicability of the product residual"
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_ACTUAL_SEMICLASSICAL_SOURCE_20261110_v01/SOURCE_PINS.json",
+    "sha256": "85802c83874cd4ae07219f942704cf7496c494c26b104c5c45daf52f80b04cba"
+  },
+  "specific_independent_acceptance": {
+    "path": "review/P6_JT_ACTUAL_SEMICLASSICAL_CONTACT_SPECIFIC_REVIEW_20261110_v01.md",
+    "sha256": "47974e0677d08c923691ab5be1e3d8b3928c071a156f2b544bea1ae4ff9ac5d9"
+  },
+  "status": "accepted_actual_fixed_parameter_quantum_to_classical_source_and_original_receiving;proved_joint_bath_semiclassical_family;original_gravity_atom_open",
+  "supersedes_unpaid_applicability_status_in": [
+    "review/work/P7_EVAPORATION/JTJointSourceDuhamelBudget_20261110_v01.md",
+    "bridges/replica/gravitational_return/JT_ACTUAL_HH_AND_CLASSICAL_JOINT_INPUTS_RETURN_v01.json"
+  ]
+}

@@ -1,0 +1,2610 @@
+{
+  "accepted_component_reviews_carried_forward": true,
+  "accepted_table_inputs": {
+    "N4_Bell_entries": 448,
+    "N4_P202_comparisons": 20,
+    "N4_actual_stored_actions": 14,
+    "N4_budget_values": 15,
+    "N4_marginals": 279,
+    "N4_states": 45,
+    "N4_subset_decisions": 31,
+    "acceptance": {
+      "path": "review/execution/P5_TARGETS_COMPLETE_RETAINED_PAYLOAD_ACCEPTANCE_v01.json",
+      "sha256": "42dd3ada3c31144c37246b13e1798e7f69f5f338b5ec47e9b92c0d1f81ac3c07"
+    },
+    "conditioned_entropy_values": 9216,
+    "contexts": 5250,
+    "member_context_pairs": 9216,
+    "native_records": 453,
+    "negative_original_source_edges": 3992,
+    "negative_physical_iff_composition_source_reviewed_not_3992_new_compiled_applications": true,
+    "positive_aliases": 14440,
+    "raw_diagnostic_fields_all_Lean_certified": false,
+    "semantic_duties_each": 430,
+    "semantic_duty_roots": 330240,
+    "semantic_members": 768
+  },
+  "actual_owned_scorer_exit_code": 0,
+  "actual_owned_scorer_reaped": true,
+  "counts": {
+    "declared_cells": 192,
+    "degenerate_cells": 57,
+    "failures": 156,
+    "full_range_cells": 0,
+    "informative_cells": 192,
+    "informative_failures": 156,
+    "informative_passes": 36,
+    "invalid_source": 0,
+    "no_prediction_cells": 15,
+    "passes": 36,
+    "structural_cells": 3
+  },
+  "evidence": [
+    {
+      "path": "review/execution/P5_SCORE_v01/ROOT_GO.json",
+      "sha256": "aff4fa3d36b8318d4f6b9acf20394f50113883f4360b2475ea4e8bad1a4fa663"
+    },
+    {
+      "path": "review/execution/P5_SCORE_v01/SCORER_STARTED.json",
+      "sha256": "55f3380c141ccfeb9a1f2301ef6eaa19ee7fd98721d2a77623e06903cdba31dd"
+    },
+    {
+      "path": "review/execution/P5_SCORE_v01/SCORER_OWNED_WAIT.json",
+      "sha256": "3be29b4585a3117a7996ce7e3f769ecc116f674c9ef055be5f015ee088034439"
+    },
+    {
+      "path": "review/execution/P5_SCORE_v01/SCORER_TERMINAL.json",
+      "sha256": "b4bb223b23f69fd8f622d4df94077e99e7d417335786aa10baafb0e11632ca32"
+    },
+    {
+      "path": "review/execution/P5_SCORE_v01/INDEPENDENT_SCOREBOARD_CHECK.json",
+      "sha256": "62b10b6f01c1d25a55a9f7ca030d47c0833d95146543eef49d682b2daedbb518"
+    },
+    {
+      "path": "review/execution/P5_SCORE_v01/INDEPENDENT_CHECK_REUSE_RECORD.json",
+      "sha256": "032282bb4fd98d412094270872e544007e94d7d4a95d3db726777f95ec0a437e"
+    },
+    {
+      "path": "review/execution/P5_SCORE_v01/check_frozen_scoreboard.py",
+      "sha256": "faf5ca93921eff5d70fba576541d9c48c7b7d83d732583b064ccb0bb2424684c"
+    },
+    {
+      "path": "review/execution/P5_FREEZE_ACCEPTANCE_v01.json",
+      "sha256": "b621e8249b58da3165bf8cbbb775d8db464892a79ac0fa95bc07fa1e4bc81ad8"
+    },
+    {
+      "path": "review/execution/P5_TARGETS_COMPLETE_RETAINED_PAYLOAD_ACCEPTANCE_v01.json",
+      "sha256": "42dd3ada3c31144c37246b13e1798e7f69f5f338b5ec47e9b92c0d1f81ac3c07"
+    },
+    {
+      "path": "review/execution/P5_TARGETS_PAYLOAD_ACCEPTANCE_v26.json",
+      "sha256": "4ec975d8a97ad21b58e656ee8b201a7dbc7c9d988f31e5a9b25e97c38db10fb4"
+    },
+    {
+      "path": "review/P5_TARGETS_FINAL_MILESTONE_MATHEMATICAL_SCOPE_REVIEW_v01.md",
+      "sha256": "bfb33673555b3e76032d4813c32a89f7727bb5256d84010755b890768a85ce78"
+    },
+    {
+      "path": "review/P271_FULL_ORIGINAL_CONTROLS_SAVED_EVIDENCE_AND_SCOPE_REVIEW_v01.json",
+      "sha256": "94d3e9ea16833a15ba91147806e050951571a1cf621e5c53dab22b607488301d"
+    },
+    {
+      "path": "review/P241_ROOT_RAW_BASELINE_ACCEPTANCE_v01.json",
+      "sha256": "b6dc89d67c319e9998ef671871423425b0791f8d5f3f2388a06daed991aa3968"
+    }
+  ],
+  "forecast_cells": [
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "c4e4b4ecef12bfeef96b7c418446508f53ed9b94453ec9f0650bffcf61f69509",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/whole_tropical_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "ea11cd1b71bcd4a704b12a5f2776d6df38606668601d6c4feab55fd1c4d3aa6c",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/mean_H_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "5b821a274a700e9201abf2f9d6f35e361cd0be44040aeb1b5cfd93a8d6820272",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "61/80",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/mean_I_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e824fa486d6f87bfe0ef708a30ce901bc012a417fa27d2c9c0c4ccc24359bd0e",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "83/160",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z1/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b4488aa4f408437d6877b69ab95d2dc3c5be95217e8989854583f3ace43d60dd",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z1/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b5fd2cff55672f3259631a0ef6ead74a2002f86450df609cd8827843dff1da09",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z1/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "1b0a217a7a680316db2028df14a0e964fbf1c7dc1a45bd34da33de241136e9ae",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "4/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z2/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "3a64fa6ee6b8ad60c778dcc122ab8d6b0f1bb98b1b938468f49388ff61780315",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z2/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b0a2127c10396af7d0042a14c0ef72b4b637310097e8fb2cc76a2ec8154cd313",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z2/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "208164117da08d2214c6148fa16683ea1a12d7d4b938b9aa979081e2bbc8be17",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z3/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "49fca5ffd2caa400f387fcab673719f6a071e07f299d4222b0870f786a2e623a",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/10",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z3/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a6a36e90faa94231f00b1714120d6498684253bdcf586813e9f1ac4226451b7c",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/classical/feature_quantile/z3/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "f396f91bdc4819f81d6f3abc46cc7373092bea0a1250088e2488ce2522fcdc29",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "db8691417e51b9ef29f0b9a22bce86a180772050a9008047cd7b10cc45caa533",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/whole_tropical_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7acea99a28d1a442afc8564fed7d136625f22ad1edcd23214d3ae0dfbe344b81",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/mean_H_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "859e3a675df6159f5a38735633eb1bf56347d20c6c285cc6bd6b880934cc85a2",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "13/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/mean_I_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "3f594802862346a68b84a12abe060578b369c73ca40550867a0388e622d6c2cd",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "19/40",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z1/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "4eca8035528be6084626853f7c79a834b0018952af1490676079fdb7d1961305",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z1/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7825914e7a99c3793157e008250176c0bcc17082d41ad74c96a7acce84c76f64",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z1/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e454ec6635ede61d90ff4114ac7981357ccbf531667519883d2ac1b99e4e0548",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "4/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z2/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b56082997e587c19b4113ad68b088e3f276b4f89df83c92fd547be7dc1191436",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z2/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "54474354ffadda2269fab26b3aee6d1422b82ed5bb2a432d9b5003394d48a898",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z2/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "63fcd61cc0fb4f2068c6dcd2f59c4fb0b6d06773579e6134d5193960ac275ef9",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z3/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "05ccae964ec92def4b3c84c957cb782ea5f9f2198616a2d06dfb650c921b0bc1",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/10",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z3/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "f85e0650367170772f0e6421a79b462f4966a1e90d5bcb23b55f9b54f5cf78cc",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/quantum/feature_quantile/z3/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "c38dc5a3f81c7136ab60f21d7a930636dad2d4baffa8f5b33049fb0280a44506",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/geometric/paired/paired_star_order_mass/starQ>=starC",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "1be8d43e1d21c0750aebc9d2f19cd3d38e6f08ba2cc7ea2f0f695db90321358a",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_C_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "06b921c6ce17c77cc0344fbabb7e570cc8773c0559f2b7d591ac1a64849702a8",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_C_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "4326640f6b0f06664590788cfb6500bf46e19e5357e1e04f4b12d247fd86c9f5",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_C_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "2ec4aafd629cc58451d08abf0d0186e3d5c781851a0286c341449e7344e9c55f",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_Q_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b53dc1c8ac230f542ab6992327e7748756b518100d00db6f514b3fe4b04c07ac",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_Q_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "155ae9ac6cff475e8d010abf7cc3f18003a18c33146b85b2800a8fbffb635930",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_Q_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0fe62a0690db5c1db93ede4bb3baab192bbe13c9f394fc7888a4838cee324f3f",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_gap_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0257acee5024c7b7576ad68cfbc54aebc3fdda45f0c47e798d49ebe34c771275",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_gap_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b219620339dd19f55014a3efe5ec8293df6b2bdb266c133b01d743e66f173498",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/HP_gap_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7a26e4e2153e8270ec1f66b8489eeade31e1cfd96e65a7ad89a84f9072a23fde",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/positive_clock_area_C/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "f7035564564fa2432f54795b8b4ddf78bff14b9c9b5300f147290a20da6f9ee5",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/positive_clock_area_C/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0fc4ccf11376dd404ee9bd05ca36fa82f3cef6ab552e3214fb6ee7cbe351fbed",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/positive_clock_area_C/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a924043edaa2fe9abb108cffe4e4c5e1dcd8d83af2053b01be055c89df59dd1f",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "2/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/positive_clock_area_Q/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "10a7c04ae9de067f4be8a8dd8003db9981bb5f84cd72ae3fe9e828cb213abc31",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/positive_clock_area_Q/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "fef3475e3a6ae258dadcc0316cd8f43f1e886f27e6ed2554ba89d8c0e50f055c",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "2/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/positive_clock_area_Q/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "5b3a004a541da78337fa1d8fd5e21643e24312e9305d69a2a14642bd8fcc81c4",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_quarter/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "9dc2740179c8225cad7ad4356eda14cdb8e435f3ee4dfef0bdf2af8682daa54d",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_quarter/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "708c1ccc53e3fbf9aded951e287f0e3d6dc67c6e8c595a16c108edbdab57e959",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_quarter/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "c2e7a00429e0547654228f91eb629a94c0e242609b234b186f63e18570918a7e",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_quarter/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0e2369377db0939041c99aa100f40ddbcadd61c5724033d3f0d54a3a7375ef8f",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_quarter/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "38452760e58599f840c43d2a22f52fc5e3709c78e7f34b57ca155657647e9691",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_quarter/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "8e87827b336fe96bc08901f8ea01fd8f9a4f56125196a45aa004f5cb30d4cb26",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_half/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "014f13172cf3316881317da09b011c07f824d48907a819b44fc554a324d4f0b9",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_half/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d8f8c796f6afbd51c19a8715c3ee18b5b7d9c6c1a923a89164231d5bce27f694",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_half/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d33c2edc5454f5f615db82bdcd385560170d526ac89b96c9768259af1ee278ad",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_half/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "8ef74061436ce8b609de3a943351991e16dd6a60da4dd0c2ce2afb7de8d0ba75",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_half/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a3b43eae319a51b828ccd5a9684fb5cc51dedee4344a0a20c5dc27637c956901",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_half/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "6c22f7cf99ac490a852717bceca64213cb04bad963f63df5b3aac62c14cbdc22",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_three_quarters/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "98797c536c1b6e2c6822b41b024beed58fdb0c05b4cecec60214ee2c9a168802",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_three_quarters/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "06f070e0f9229dae1e6007b91682815ab00daf6e037a6f78fcfee90b79e6c3e8",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_C_at_three_quarters/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "469a9e44d4fa42b3d87abe4c47897baf83c9d14ad7c950b54410373ad6c4c63b",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_three_quarters/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0d1194c273973d11fdf1d52742950ee12fdb4f662e33dde62ddbdcb96923ef30",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_three_quarters/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "1d6dbf1fe36ce1f24f1da27a3ef9c5731f5839de87d8e06d29068467cbc89236",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/feature_quantile/budget_Q_at_three_quarters/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a4a3c3e1c01319a75e6f5492d0d55d918dc449a460cfc50db8e4dda1e55ace3c",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/resource/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b41ef7d48e2f17786bf171e10900059d29f972fe47d2fffd8f3dc5576202d152",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/paired/matched_HP_star_mass/HP_C>=starC",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "6f9f8518466252f72019f7843e9e7d016bce2e1ff0711fc510e9bd465f65851f",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "3/8",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/geometric/paired/matched_HP_star_mass/HP_Q>=starQ",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "02c5cc59453670349ecadfc74e9dddd3f9f68038b3a409641418263789cb2591",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "9/16",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "same_member_conditioned_entropy_and_budget_profiles",
+      "cell_id": "joint/geometric/joint/joint_box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0430b1ee360b60f88044bcf6583aa145228b958afb40b591f88497c5daefc840",
+      "observation_ref": "f097089f5777789dba81688e30fbd6428e2f28f9dc709acf59eb4e4fd0130064",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "3c1438d0e0037b8e551c59c767346069b3d4339bd4050e8f9656706f9cbba85d",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/whole_tropical_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "62c1641ee53db205f9de72b05f7421011d0845ed6c5e2c8d7d84fe846e243d82",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "5/16",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/mean_H_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "90a113d47b715dd50363b751e2707eeffd5766ed07e212ea727463a7a96de671",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "29/40",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/mean_I_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d650be47c616174d2e423fb2afd96ad1f6f7e80c0449164f2968e3fcfcdd7f4e",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "7/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z1/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7b64f3d9f607bcd20e16871c1299eb02f8b01b4689d5f1f9f91c609bcc570c49",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z1/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0256f912235cabca7c277449f76fc1a6e27c8a07533eb3a5bf7a7d4bc67cd6ac",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z1/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "ff51ba17223e1a89dd057b7b9868ef602e8576aaa366d905884b7830dc13d931",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z2/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "31c4444a1d5a1d9327c506fa422951f24c36b466820447e1aed2688fdef63f76",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z2/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "8d1dffb885b51a8911d592ad5b76a87190ca68ad93f2743961df7b37a841252e",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z2/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "f06c4d1fa879b46e659efb371732acf53f545ab1e0feee07bdfd182c434691c2",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z3/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "46b02bad5997c2941d060597e2c8f99a1b4f5fc82cd3b7afe1ffb4a2e43a346e",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z3/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "fc0312e8cde948ab0d695fbfe0def036957fc4bd0d5436c696eb8a2db0a4b092",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/10",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/classical/feature_quantile/z3/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a61b78e30f64544041a7f362bb68e113d43c4618bbfd3ff50801921fd32d9f89",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/10",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "53b7fa4c04506b0a27b9932a027e6a53cf0040aae6d5d1f7c5a62ea8a93e69e6",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/whole_tropical_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "57c6ef669f76e680e9bd7492e04a5133ad69ceed865e963f3e5797dc2cc363ca",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/4",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/mean_H_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e3bddf4b18d8444e3cb1a8a656c5fd69eff05e7e8c7c7d28af80dd36fc4b8ea7",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/mean_I_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "74df2737d156710a68c92fe70ff11a203ff16586635eb88354e95afc2f1f8c07",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "7/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z1/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "6beb7baa79a339b3b556c850b43592b79785a43084c0c2d9e4df50585b01c3bb",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z1/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "36c3ce04162c8558c57cf1145b8d655ad8aff277a7889594b13ddff174ded8a0",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z1/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "ee17cac0ca78a339f948d69f96dbbc14cd8ecf65f2cf56cca402f03b4a4ea72e",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z2/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "3450d0cd6f6de030cea8674bb722d9193dadf3d1595f797583ff6622e2795cb3",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z2/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "4fd5e0198fc83eeb8248b965fb143b9114efe4bbba80169f1734eb215d9247d3",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z2/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0911b13f51b0fa86c1ee918e019eab768463f264faa3c16798a940fec0210fd9",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z3/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "2988f5a27bd50d9648e21696245bc081bc54905a346d2e7b9ed1aa77c5c51269",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z3/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "fc3b1c801ce2269d280c71ed8cc39c680c818436b8096e345b5098543193ae9a",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/10",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/quantum/feature_quantile/z3/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e627b0062f7f4c327e35e1842cf5713dcdec26e0ee998017979a608254d50be7",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/10",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/gate/paired/paired_star_order_mass/starQ>=starC",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "becb59fa04079d136e7da0f8e234982b7bbe1d776fb83ef4e74cd0c70f4949a1",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_C_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "59e4a8467126bbcc5f9b68ccb3d7165d8831fee7d6564184a91e429faa366941",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_C_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "79d103d4c11dde2799673401d4155c0157d601e208af03e2269605fa4c2ea980",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_C_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "9dfb5b60270953b1c270418810ce4e338383c6ebfa0fcacf960e02910d2276cd",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_Q_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "728bedd8aaaae6991d66cacfd69bddc98d197115f6e6a4da18b83ef182e1d546",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_Q_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e9fc9995237c11f4166861af0755f8812454e317bfdbee70c24c7e06b92345f0",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_Q_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a104ce3dddbd9c0ca1e3e3bd7f5cac221512960562f36115bbf7df4d710922fd",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_gap_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "2fdf079b169d5f0d4206e7a6435050369cff3210ba4c303c293fe5edfe256449",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_gap_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "4b6ceb9a6964e5f05f29333ac1bac06f993e52e8d81c965f38ba897c348adcf4",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/HP_gap_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "17f88d329fd5a34f13b21522417bad8bfea68553df01d23fd13f182384885bb7",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/positive_clock_area_C/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "8f26787b77447b4c276973105d3b784c55df745bbc4ffb4fdb80cedaa83fd9f7",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/positive_clock_area_C/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "bee0e00bdbe7df28f331acb64efb9b2c559fc09a718edb8c5371c870e37a8d5c",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "2/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/positive_clock_area_C/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "f5b4e6ba3fc7894002f8eb5396b83333acaab5e0390f017b20c58e9acc257f1d",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "2/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/positive_clock_area_Q/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a5a1d5e1865d27640ca92943c5ab8f887ab9e41e01c714f013256b2b8e07a9c3",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "2/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/positive_clock_area_Q/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e146981b401363a7a373a50de6ff54a037af0d85907b5194b78626ba0958302a",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "2/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/positive_clock_area_Q/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e3adefdbb31030c70d51d1f39b144ac125b9d41d44d2fe720a010084d762dd7f",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "4/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_quarter/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a621be92ac8eee45c8659b1fa535a082239d2bb2bb50d4b4ae1fc7c6f8d89641",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_quarter/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "08d4f114bf7c5a4ec6c88de3bafc240c3d1915ff11878121dab44390d514a5c1",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_quarter/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "558cd015719309b8f02bee595606cbb0e2614730935c2c45509db08b6d1641a0",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_quarter/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d26127ee61f59cf4e2ae5e31c0e1b744b0820201c837964d9641608d4de80c90",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_quarter/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "512ec97bb1b35f579d86bc0752a4875eda471278bc2487d8bae116f8f07d1cbd",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_quarter/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "dea54ed04e111dd2ad5686fe7a6a838d2cc3d14d195ca9b1a6ece84e4ace289a",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_half/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "091e95a44ad00049d0909f09ee81680e8cb60a0981f13f3a2ea90725d4567543",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_half/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "5ef3efba474e14e5aa2da4f5e15c5b41fcd29b58109541603b97ba2be0fe501f",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_half/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "73621d202cb7888a0712b9ab56016d79b76132c653df63c5b3da138120b2813e",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_half/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b81e7bfb145fba14611cf4f64e1ea82206bb7c5bd792659f13226addd0ba0b54",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_half/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "eae9100d2314e2d4ae44ece98c49a76f1b99693e4c8fa573f70692f8e239dbf5",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_half/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "491a84c3da0e61068e3975b61dc4511ac1efb491c553adc10b272752870aa02a",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_three_quarters/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d80ed259de1766b6a0962079ace8ad4f457910dac5d11d88cd02b2958a4cf2f6",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_three_quarters/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "9173d5d14d5f44b7fe2c552a8f05756915b2868b7082f16f5615bd091cb52a29",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_C_at_three_quarters/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "45e9d0481c3b96ee61d69eb0a25936653e5fa4105f55149a3cc580880b8a80cc",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_three_quarters/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e3e628ac85f9fa3a16eef07606feded790e5edf7918c2e69eb3cc2da7f0d6b50",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_three_quarters/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "a796ae857bdb6907094648cde2b0feee8eb9ff42079bd45b755fe36639d484e1",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/feature_quantile/budget_Q_at_three_quarters/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "1e261b6ea25f4fdfcff617eeb7c8de3cd65220055ce870c403641243d7d5d208",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/resource/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "9cf7bb83554ac6a1041007d890326e63c032274f8d15de4075bdefb0ce8d9a1b",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/paired/matched_HP_star_mass/HP_C>=starC",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "61acbb25575525b37657994cc395550b83d81bebf7d7a0f220cf1a0e4f33bb53",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "11/16",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/gate/paired/matched_HP_star_mass/HP_Q>=starQ",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "8fc2bd0a2c7a2ed521ba8967aea8bea0dbf7c75fb6190d8bbc99049d45409b9b",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "57/64",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "same_member_conditioned_entropy_and_budget_profiles",
+      "cell_id": "joint/gate/joint/joint_box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "c6f1ed40c8dcc1329a5dcdf6fee0bc337038306d818bc1f70538bf41dce12257",
+      "observation_ref": "472aad1889ad82ed0a3af5b6503c0e995ef227211e882a5e47098998c75e46f1",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "9322655f1961eb4a9c1b5f76b5f7b0d55c05e27d8b49517e0397809152bc4401",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/whole_tropical_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "52d698a7952e74808fe4787761f8012fbd261271f98792da4f3efa4294361d4d",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/mean_H_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "4cb53116da26183a0a6fa0d880040be2a7a330ba84fb5cb3cdebfad78c3e5848",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "13/16",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/mean_I_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "8258f580fdfcbe2e9883b95e244a362d73ae27b9c0910e735d3f2f16b015ed4b",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "7/10",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z1/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "3d41f40acf5d5da172ee6d7868a66cca143b71f6b3bc748ada92dd3ffc8e5bc9",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z1/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "055c9be67bcde03f0c4f92b63af629f3ddcfca87d6dc5022ee748ab7ad2f4283",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z1/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "24a51cec4baa3e987169eccb587c8750d17fe73d4788a0750a3d624c6e8f233f",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "4/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z2/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "42a80eb9e346f5170531676b4b1965e5cbe39b2da2f175eb4142e878d2d3c221",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z2/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e2c831da9c31684c16f8db3911186308c02bc07fd129cac6347f62098a2d65ad",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z2/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "87e23894b69d586647e6fbc7aaee078a64244ba537933b4d643e9e435c4ab6d8",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z3/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d2309b6769ddca4dd6bfd1fbf54a5fa9872503f1dbd82024187feea21f5881f7",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "3/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z3/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "057c0d5fbdc53bb0bd14c82d8b079c56db1a1aeee5c3f7eaeaa8f79e6887fb0a",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/classical/feature_quantile/z3/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d39637cf07243a24ce1c808188b260eaeed8af97337e9b6df978ce5713f6b34a",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/4",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7f4d8c0a0e69e1f711b49b74f3c1de4dd8d611aa247731ad60e146c8d1e47643",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/whole_tropical_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "4fa442920fa809160148228e3c49c2bcac170e1cf9d0b81ca6743f4fbb4bdaad",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/mean_H_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7bf32f4ef7f164c63e52e2b17798cac6cb7869ca0ee4342259d81901c294448e",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "13/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/mean_I_fraction",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "118105a265559ee6883bc728ec910ac7bf238d99f9cf1aed9b83b824733364d3",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/2",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z1/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "bfa723581974b1bc6ea568a37c07387b31a7007fe2ee5122f4a0c9e0350ab6df",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z1/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "36694e7e99dc4082c617aa209f5432322b1971908232b20c92dce7786b3d196f",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "3/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z1/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b5792bf7246b375fb15c2238252a725458de48c6982089e726271dff6dca0f4a",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "4/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z2/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "591e49b0da2f13d9635cbc878c39b47cbc5b188fa52ebe4d91a4355957b71285",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z2/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7dfe00e62d2bd4a96ec81baf82558816849db9072cc7d32dd8564613b92279e8",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z2/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "4afe12dc4688487a8a3c48e11974887e8e4dcc61dbec30b41aa2107d8ace915c",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z3/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0a7f03a96b922ec0264cf6779e796f313023b77de4dc5341ffd57d51dc4ef14d",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/10",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z3/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "556abcf3aea0c894e35cca5c1ae12e47f03a86f41f25459d797e93e26dcc53bb",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "3/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/quantum/feature_quantile/z3/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "aa521d9c1a2237429c515d97e19c814481a5596c0fc9217b7ea25a0f6d83036b",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "3/20",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "conditioned_entropy_values",
+      "cell_id": "entropy/brick/paired/paired_star_order_mass/starQ>=starC",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d60d7f216b01bd99183221b0086fb1ff65dcebea66f7ad00712fd34b5f58680e",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_C_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7427aa5bfd52575080764015839bc5dba27523838dd3d3b9aeccf8af7faabf22",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_C_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "20e8675eb9b62481bc9b59f8ec8731ef0a315f58317b49c831300bea384011c4",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_C_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "6b858093e56ac71165d03faa80c6f67575fdcba03b48cf0fcf7de2d73e3e4db9",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_Q_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "ed9a62429a44429782a4ce840b6bc01b7b9066cc957d0597a5ee7256c653837f",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_Q_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "06459898193a4fe062662a50d9e3c33cc8ebbd8a63b61f92597b5a5b5eaf6912",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_Q_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0f6d4e2a0614371830af0a6c34cab6bd97031d43a8fafdc8e306d910c9b8da85",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "2/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_gap_over_n/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "0b6256492bcd8346b6b618cf83699463a37e0c3b754fb9772e88bdffa73bdade",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_gap_over_n/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7fa9d0404c5137292e15b96c85773c7eb6e90fc26fe55a6ddcb1fb1748f64e35",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/HP_gap_over_n/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "d8e3016abe6f7a9c0d86336e71e59eb3763b68a8a13e91fe10869f6c81e025f4",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/positive_clock_area_C/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "120efec25869af91667ae54c3054b62ad13f98822ee79cf3be00dcf57036b439",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/positive_clock_area_C/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7cc7245646dd5c276d3025be049f490a62907cc2cb0d7eb426b2da3e50550db7",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/positive_clock_area_C/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "2427a2ee0ed00ca58829884698375f4b67a0640d93acc3dbeb0ea655fd6b3ba3",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/positive_clock_area_Q/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "6bf77ba79cc12524edbe867745d3bcde3a3de3ec58f5ea99b2c2b0be65248121",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/positive_clock_area_Q/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "05ebda22289f30daa68c602d8177da0143dcadf52f2ea69b0b1de8dc026a5d5a",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/positive_clock_area_Q/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "7106eac8a58cb61fa710cbe8f8c02bf59cdbc7eeaa4edfd1bbc67c34c46698a6",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/25",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_quarter/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "b4eb1bc2e25ff0f0e74ab38e911396551fcda544e841a059e2e72db4b3403305",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_quarter/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "540f097c2df406f2b5de10b7056e8248a14bb68ddc138adaa07210dc005c1053",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_quarter/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "9fda0ca864de97ea2a53fb56ba0350a88c332978a37ada2daa37f6075317178a",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_quarter/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "9980bb9f3e4a1921464aab98e102d2ad27496748192bfd2b159e160d9a8607e0",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_quarter/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "81b81d063140d782c0a10c5ccf80d4bf3cba22f88e468d605661c6632906195a",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_quarter/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "290f98fe1d093f2b9a340b8a2a886bfd4f328282c95d037a39c66f90b714c3f5",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "1/5",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_half/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "2b9335b1716934814580300be4f51b94f257c8baa330cd30765df42c0fa5d35e",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_half/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "82331651f21cf2f1117d83ee48d0d5984c289c5b7d904417d792dfd8acd3cc2c",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_half/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "6f9fb84c8862f90972f5da3ebdf74f2be572e55849cc5193630793ff741d71a1",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_half/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "e3dd59d40b4500140d410135ad0e3bf45cdf41f26c1c7b34da43dff464f6ee5a",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_half/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "6b7c55d158d6edceea9ca4e64df18502d89399ccf3d86d87cd3c6700c6aeba4d",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_half/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "ddc5dda513a81da650f9512ce0120687e4cb08f4e5cd279903a516d6f7dcbb21",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_three_quarters/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "4bc228c02918ca63bf58a71a9927d17c67595f0bfded15a56f33eb572920531e",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_three_quarters/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "1adccd4c43475cee6d27960ae2b1160fba28709c379e6ad7aa8b90294da9c07d",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_C_at_three_quarters/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "41f4e28d08634562d2052d90200d4e27c151403a389edba96fb9881885a3ef71",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_three_quarters/q1_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "c20246a0d965cbe5d357d4e771cd25c99a7ed33e3c9f9ceab7722ddd278ca7b0",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_three_quarters/q1_2",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "be91854acfa6c2df9c254b699f98771bbac31b392d903a3056a0acc53d288bb0",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/feature_quantile/budget_Q_at_three_quarters/q3_4",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "2f626b8e87c2ea192034f01e72bc725e5497fbb595763cdec4f7ab4c0434a08b",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "pass"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/resource/box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "69875f07d01924f76e313990409f89eed6c2718a52f3db1810cb5dee4e2f8e24",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/paired/matched_HP_star_mass/HP_C>=starC",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "c6f99b5cd1d82ca9e60340391554a7fd5bba66f14624b142c17026ad19e40b6d",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "3/32",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "semantic_budget_profiles_and_all_smaller_exclusions",
+      "cell_id": "resource/brick/paired/matched_HP_star_mass/HP_Q>=starQ",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "1e7c6973e0446919851f41d8761837629bc7a05ea494681ebf93b1cf36434cad",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "9/64",
+      "verdict": "fail"
+    },
+    {
+      "accepted_table_inputs": "same_member_conditioned_entropy_and_budget_profiles",
+      "cell_id": "joint/brick/joint/joint_box_mass",
+      "claim_kind": "empirical_cross_size_cross_ensemble_heuristic",
+      "confidence_claim": false,
+      "forecast_or_aggregate_compiled_as_Lean_theorem": false,
+      "independent_check_ref": "38302ff4f11f4b2f465c229c213d10cc7886bd186a6c3d8daf8ccd10fbef4863",
+      "observation_ref": "ae4a492d4c3f04b8b4375a00b3bc988a23f84881066d30565a791212888be6c5",
+      "observed": "0",
+      "verdict": "fail"
+    }
+  ],
+  "full_P5_complete": false,
+  "full_goal_complete": false,
+  "independent_comparator_actual_wait_exit_code_not_captured": true,
+  "independent_comparison": "Original frozen P241 scoreboard_review schema/equality/value/denominator/verdict checks, with exact hash-bound accepted independent raw audit reused. The physical reconstruction was not repeated.",
+  "metric_coverage": [
+    {
+      "available_data": "exact_conditioned_entropy_paths",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "retained_entropy_summary_forecasts",
+      "metric": "saturation_time",
+      "unpaid_child": "full original acceptance beyond these finite summary cells"
+    },
+    {
+      "available_data": "exact_conditioned_entropy_paths",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "retained_entropy_summary_forecasts",
+      "metric": "Hawking_mismatch_set",
+      "unpaid_child": "full original acceptance beyond these finite summary cells"
+    },
+    {
+      "available_data": "exact_conditioned_entropy_paths",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "retained_entropy_summary_forecasts",
+      "metric": "island_mismatch_set",
+      "unpaid_child": "full original acceptance beyond these finite summary cells"
+    },
+    {
+      "available_data": "exact_conditioned_entropy_paths",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "retained_entropy_summary_forecasts",
+      "metric": "entropy_profile",
+      "unpaid_child": "full original acceptance beyond these finite summary cells"
+    },
+    {
+      "available_data": "exact_all_clock_budget_minima_and_lower_exclusions",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "resource_quartiles_areas_and_box_only",
+      "metric": "descriptive_budget_profile",
+      "unpaid_child": "whole budget-profile distribution prediction remains no_prediction"
+    },
+    {
+      "available_data": "exact_all_clock_budget_minima_and_lower_exclusions",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "resource_quartiles_areas_and_box_only",
+      "metric": "operational_classical_budget_profile",
+      "unpaid_child": "whole budget-profile distribution prediction remains no_prediction"
+    },
+    {
+      "available_data": "exact_all_clock_budget_minima_and_lower_exclusions",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "resource_quartiles_areas_and_box_only",
+      "metric": "operational_coherent_budget_profile",
+      "unpaid_child": "whole budget-profile distribution prediction remains no_prediction"
+    },
+    {
+      "available_data": "exact_least_zero_budget_clocks",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "resource_coordinate_quartiles",
+      "metric": "HP_descriptive",
+      "unpaid_child": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight"
+    },
+    {
+      "available_data": "exact_least_zero_budget_clocks",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "resource_coordinate_quartiles",
+      "metric": "HP_operational_classical",
+      "unpaid_child": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight"
+    },
+    {
+      "available_data": "exact_least_zero_budget_clocks",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "resource_coordinate_quartiles",
+      "metric": "HP_operational_coherent",
+      "unpaid_child": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight"
+    },
+    {
+      "available_data": "exact_same_word_HP_C_HP_Q_starC_starQ",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "two_matched_order_frequency_intervals",
+      "metric": "HP_vs_saturation_order_distribution",
+      "unpaid_child": "other joint distribution functionals remain no_prediction"
+    },
+    {
+      "available_data": "actual_native_upper_witness_only",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "no_prediction",
+      "metric": "exact_classical_depth_minimum",
+      "unpaid_child": "certified exact declared-language minimum depth including valid lower bound"
+    },
+    {
+      "available_data": "actual_native_upper_witness_only",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "no_prediction",
+      "metric": "exact_coherent_depth_minimum",
+      "unpaid_child": "certified exact declared-language minimum depth including valid lower bound"
+    },
+    {
+      "available_data": "checked_Ronly_NoSemantic_Accessible_unknown_at_grade_at_fixed_grid",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "no_prediction",
+      "metric": "declared_grade_status_sequences",
+      "unpaid_child": "complete statuses; NoCode and OverBudget lower proofs; approximate optimal fidelity and tolerances"
+    },
+    {
+      "available_data": "old_law_response_and_separate_source_decoder_witnesses_only",
+      "counts_as_full_original_metric_completion": false,
+      "forecast_scope": "no_prediction",
+      "metric": "resolution_repair_cost_table",
+      "unpaid_child": "full resolution operations and physical memory/access/depth price table"
+    }
+  ],
+  "milestone_acceptance_review_pending": true,
+  "new_Lean_theorem_credit": 0,
+  "no_prediction_cells": [
+    {
+      "id": "unpaid:saturation_time",
+      "metric": "saturation_time",
+      "reason": "full original acceptance beyond these finite summary cells",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "full original acceptance beyond these finite summary cells"
+    },
+    {
+      "id": "unpaid:Hawking_mismatch_set",
+      "metric": "Hawking_mismatch_set",
+      "reason": "full original acceptance beyond these finite summary cells",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "full original acceptance beyond these finite summary cells"
+    },
+    {
+      "id": "unpaid:island_mismatch_set",
+      "metric": "island_mismatch_set",
+      "reason": "full original acceptance beyond these finite summary cells",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "full original acceptance beyond these finite summary cells"
+    },
+    {
+      "id": "unpaid:entropy_profile",
+      "metric": "entropy_profile",
+      "reason": "full original acceptance beyond these finite summary cells",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "full original acceptance beyond these finite summary cells"
+    },
+    {
+      "id": "unpaid:descriptive_budget_profile",
+      "metric": "descriptive_budget_profile",
+      "reason": "whole budget-profile distribution prediction remains no_prediction",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "whole budget-profile distribution prediction remains no_prediction"
+    },
+    {
+      "id": "unpaid:operational_classical_budget_profile",
+      "metric": "operational_classical_budget_profile",
+      "reason": "whole budget-profile distribution prediction remains no_prediction",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "whole budget-profile distribution prediction remains no_prediction"
+    },
+    {
+      "id": "unpaid:operational_coherent_budget_profile",
+      "metric": "operational_coherent_budget_profile",
+      "reason": "whole budget-profile distribution prediction remains no_prediction",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "whole budget-profile distribution prediction remains no_prediction"
+    },
+    {
+      "id": "unpaid:HP_descriptive",
+      "metric": "HP_descriptive",
+      "reason": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight"
+    },
+    {
+      "id": "unpaid:HP_operational_classical",
+      "metric": "HP_operational_classical",
+      "reason": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight"
+    },
+    {
+      "id": "unpaid:HP_operational_coherent",
+      "metric": "HP_operational_coherent",
+      "reason": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "whole HP distribution prediction remains no_prediction; descriptive reuses classical data without double weight"
+    },
+    {
+      "id": "unpaid:HP_vs_saturation_order_distribution",
+      "metric": "HP_vs_saturation_order_distribution",
+      "reason": "other joint distribution functionals remain no_prediction",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "other joint distribution functionals remain no_prediction"
+    },
+    {
+      "id": "unpaid:exact_classical_depth_minimum",
+      "metric": "exact_classical_depth_minimum",
+      "reason": "certified exact declared-language minimum depth including valid lower bound",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "certified exact declared-language minimum depth including valid lower bound"
+    },
+    {
+      "id": "unpaid:exact_coherent_depth_minimum",
+      "metric": "exact_coherent_depth_minimum",
+      "reason": "certified exact declared-language minimum depth including valid lower bound",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "certified exact declared-language minimum depth including valid lower bound"
+    },
+    {
+      "id": "unpaid:declared_grade_status_sequences",
+      "metric": "declared_grade_status_sequences",
+      "reason": "complete statuses; NoCode and OverBudget lower proofs; approximate optimal fidelity and tolerances",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "complete statuses; NoCode and OverBudget lower proofs; approximate optimal fidelity and tolerances"
+    },
+    {
+      "id": "unpaid:resolution_repair_cost_table",
+      "metric": "resolution_repair_cost_table",
+      "reason": "full resolution operations and physical memory/access/depth price table",
+      "source_scope": "P226 finite summary forecasts only",
+      "unpaid_child": "full resolution operations and physical memory/access/depth price table"
+    }
+  ],
+  "original_acceptance": "No refit; failures, no_prediction and censored searches explicit; theorem-grade cells have actual returns.",
+  "owner": "root",
+  "per_family_counts": {
+    "brick": {
+      "declared_cells": 64,
+      "degenerate_cells": 19,
+      "failures": 54,
+      "full_range_cells": 0,
+      "informative_cells": 64,
+      "informative_failures": 54,
+      "informative_passes": 10,
+      "invalid_source": 0,
+      "no_prediction_cells": 0,
+      "passes": 10,
+      "structural_cells": 0
+    },
+    "gate": {
+      "declared_cells": 64,
+      "degenerate_cells": 19,
+      "failures": 48,
+      "full_range_cells": 0,
+      "informative_cells": 64,
+      "informative_failures": 48,
+      "informative_passes": 16,
+      "invalid_source": 0,
+      "no_prediction_cells": 0,
+      "passes": 16,
+      "structural_cells": 0
+    },
+    "geometric": {
+      "declared_cells": 64,
+      "degenerate_cells": 19,
+      "failures": 54,
+      "full_range_cells": 0,
+      "informative_cells": 64,
+      "informative_failures": 54,
+      "informative_passes": 10,
+      "invalid_source": 0,
+      "no_prediction_cells": 0,
+      "passes": 10,
+      "structural_cells": 0
+    }
+  },
+  "per_head_counts": {
+    "entropy": {
+      "declared_cells": 81,
+      "degenerate_cells": 33,
+      "failures": 74,
+      "full_range_cells": 0,
+      "informative_cells": 81,
+      "informative_failures": 74,
+      "informative_passes": 7,
+      "invalid_source": 0,
+      "no_prediction_cells": 0,
+      "passes": 7,
+      "structural_cells": 0
+    },
+    "joint": {
+      "declared_cells": 3,
+      "degenerate_cells": 0,
+      "failures": 3,
+      "full_range_cells": 0,
+      "informative_cells": 3,
+      "informative_failures": 3,
+      "informative_passes": 0,
+      "invalid_source": 0,
+      "no_prediction_cells": 0,
+      "passes": 0,
+      "structural_cells": 0
+    },
+    "resource": {
+      "declared_cells": 108,
+      "degenerate_cells": 24,
+      "failures": 79,
+      "full_range_cells": 0,
+      "informative_cells": 108,
+      "informative_failures": 79,
+      "informative_passes": 29,
+      "invalid_source": 0,
+      "no_prediction_cells": 0,
+      "passes": 29,
+      "structural_cells": 0
+    }
+  },
+  "predictions_or_frozen_sources_changed": false,
+  "registry": {
+    "path": "experiments/freeze_registry.json",
+    "sha256": "2ab6e3678832b81a06e398eda59d1364a9c1beb7181d8d0a363db8c861b45ebd"
+  },
+  "schema": "p5-score-frozen-scoreboard-table-return-binding-v1",
+  "scientific_result": "36/192 frozen heuristic forecasts passed and156failed on the declared finite held-out domain; this rejects their transfer accuracy at these cells, without establishing an asymptotic law or a gravitational conclusion.",
+  "scoreboard": {
+    "path": "certificates/scoreboard/frozen_scoreboard_v1.json",
+    "sha256": "6914c7d989623444769ef629a98515965b2bbeee907c2b7f3cb0aec72485c129"
+  },
+  "search_reporting": {
+    "additional_searches_run_for_scoring": false,
+    "exact_large_depth_minima": "no_prediction; supplied native upper witnesses carry no optimality claim",
+    "uncertified_lower_bounds_or_timeouts_promoted": false
+  },
+  "source_identity_count": 659,
+  "status": "PASS_UNEDITED_SCOREBOARD_AND_ACCEPTED_TABLE_RETURN_BINDING",
+  "structural_cells": [
+    {
+      "accepted_finite_application_evidence": {
+        "path": "review/execution/P5_TARGETS_COMPLETE_RETAINED_PAYLOAD_ACCEPTANCE_v01.json",
+        "sha256": "42dd3ada3c31144c37246b13e1798e7f69f5f338b5ec47e9b92c0d1f81ac3c07"
+      },
+      "frozen_null_applicability_reference_not_edited": true,
+      "frozen_record": {
+        "applicability_certificate_ref": null,
+        "counts_as_learned_forecast": false,
+        "declaration": "SixBirdsBH.Evaporation.GeometricFrontier.comparison_classical_source5",
+        "hypotheses": [
+          "literal family/incidences/order match",
+          "local words exactly serialized",
+          "original physical/Ref/EF wire chart"
+        ],
+        "id": "original_frontier_source",
+        "proof_sha256": "b768c17996255d288b2eb29203ac9c79a17af62ba29ccce05073f3b7d12e7e4e",
+        "proof_source": "lean/SixBirdsBH/Evaporation/GeometricFrontier/Comparison5.lean",
+        "scope": "All literal local words, original physical zero blanks, current partial frontier and all original diary/formation inputs",
+        "statement": "SixBirdsBH.Evaporation.GeometricFrontier.comparison_classical_source5",
+        "status": "proper_generic_conditional"
+      },
+      "scope": "Only actual original N4/N5,m=k=1 source/access/entropy/native applications accepted in P5.TARGETS; no new universal application or forecast theorem is asserted.",
+      "status_preserved": "proper_generic_conditional"
+    },
+    {
+      "accepted_finite_application_evidence": {
+        "path": "review/execution/P5_TARGETS_COMPLETE_RETAINED_PAYLOAD_ACCEPTANCE_v01.json",
+        "sha256": "42dd3ada3c31144c37246b13e1798e7f69f5f338b5ec47e9b92c0d1f81ac3c07"
+      },
+      "frozen_null_applicability_reference_not_edited": true,
+      "frozen_record": {
+        "applicability_certificate_ref": null,
+        "counts_as_learned_forecast": false,
+        "declaration": "SixBirdsBH.Recovery.InputKernel.noBadQ_iff_coherent_success",
+        "hypotheses": [
+          "actual original S.compiled prefix",
+          "actual selected A chart",
+          "finite NoBad applicability proved locally"
+        ],
+        "id": "original_kernel_semantics",
+        "proof_sha256": "35017f1c0703c06e63fe320c94ebfaf4b5449c024f77c65f10a86246fb2a49cd",
+        "proof_source": "lean/SixBirdsBH/Recovery/InputKernel/Return.lean",
+        "scope": "Original coherent source with actual reference and formation purifier; generic iff only",
+        "statement": "SixBirdsBH.Recovery.InputKernel.noBadQ_iff_coherent_success",
+        "status": "proper_generic_conditional"
+      },
+      "scope": "Only actual original N4/N5,m=k=1 source/access/entropy/native applications accepted in P5.TARGETS; no new universal application or forecast theorem is asserted.",
+      "status_preserved": "proper_generic_conditional"
+    },
+    {
+      "accepted_finite_application_evidence": {
+        "path": "review/execution/P5_TARGETS_COMPLETE_RETAINED_PAYLOAD_ACCEPTANCE_v01.json",
+        "sha256": "42dd3ada3c31144c37246b13e1798e7f69f5f338b5ec47e9b92c0d1f81ac3c07"
+      },
+      "frozen_null_applicability_reference_not_edited": true,
+      "frozen_record": {
+        "applicability_certificate_ref": null,
+        "counts_as_learned_forecast": false,
+        "declaration": "SixBirdsBH.Recovery.InputKernel.Decision.original_classical_minimum",
+        "hypotheses": [
+          "successful actual legal J",
+          "ALL smaller legal K check false",
+          "literal prefix/mask/chart identity"
+        ],
+        "id": "finite_minimum_bridge",
+        "proof_sha256": "d7c53f1cdc3be6d61f5b7c3fdf128542d7a35b9baf4c924926ce1b20c4bec913",
+        "proof_source": "lean/SixBirdsBH/Recovery/InputKernel/Decision.lean",
+        "scope": "Owned generic finite Boolean checks and all-smaller legal-J exclusions; no local numeric table is yet certified",
+        "statement": "SixBirdsBH.Recovery.InputKernel.Decision.original_classical_minimum",
+        "status": "proper_generic_conditional"
+      },
+      "scope": "Only actual original N4/N5,m=k=1 source/access/entropy/native applications accepted in P5.TARGETS; no new universal application or forecast theorem is asserted.",
+      "status_preserved": "proper_generic_conditional"
+    }
+  ],
+  "utc": "2026-10-31T23:59:13.144966+00:00"
+}

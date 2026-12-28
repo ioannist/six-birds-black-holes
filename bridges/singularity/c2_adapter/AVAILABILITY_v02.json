@@ -1,0 +1,108 @@
+{
+  "expected_canonical_modules": [
+    {
+      "module": "Continuum/CausalFamily",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/CausalFamily.lean",
+      "present": false,
+      "sha256": null
+    },
+    {
+      "module": "Continuum/CausalConvergence",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/CausalConvergence.lean",
+      "present": false,
+      "sha256": null
+    },
+    {
+      "module": "Continuum/CausalConsumption",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/CausalConsumption.lean",
+      "present": false,
+      "sha256": null
+    },
+    {
+      "module": "Continuum/C2Obstruction",
+      "path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/C2Obstruction.lean",
+      "present": false,
+      "sha256": null
+    }
+  ],
+  "external_node": "E.C2",
+  "full_goal_complete": false,
+  "independent_review_requested": false,
+  "local_action": "No import, build or parent review: without the required consuming theorem this would not close the adapter. Carry accepted local conditional bridges unchanged.",
+  "marginal_negative_inference": false,
+  "milestone": "P7.C2_ADAPTER",
+  "milestone_complete": false,
+  "new_lean_roots": 0,
+  "next_local_step_when_delivered": "Read exact delivered marginal consumer theorem and proof, pin/copy its complete transitive closure locally, check standalone, then construct family/cover/capacity/topology/regime applicability.",
+  "observation_scope": "Current authoritative selected C2/C4 obligation rows and their named canonical modules. Not a corpus-wide absence or foreclosure theorem.",
+  "observed_utc": "2026-11-03T01:58:55.146818+00:00",
+  "owner": "six-birds-qg-gr",
+  "partial_upstream_progress": "Existing local Lorentzian/native-order/mass/Hilbert results remain narrower than the required BH patch/capacity/global/evaporating consumer.",
+  "previous_observation": "bridges/singularity/c2_adapter/AVAILABILITY_v01.json",
+  "previous_observation_sha256": "1e932ea69dc0f5f55abc08728e8a77743ed674db0ce802cae91ebabe4441cc35",
+  "schema": "bh-external-availability-v2",
+  "selected_upstream_rows": [
+    {
+      "current_evidence_tail": "ns retained. It is not a checked result. Global causal/metric/native protocol/field/joint limits, stationary Kerr coverage, genuine physical evaporation and original C2 duties remain open. P4095: after recovery the actual Euler/EF and native-box metric-volume bridge is fully checked and canonical as Continuum/EFGlobalVolume.lean. Its88 written declarations and59 named theorem reports have a complete public/private TYPE+VALUE audit, standard-three axioms, missing0/external0 and clean current source/object checks. The actual Euler strip surface measure is derived by an E3 Jacobian/cone proof. The actual radial and literal four-dimensional EF Jacobians earn all-r>0 transport, including r=2M, to the positive-V Euler image of the same genuine sphere/Kruskal measure. The accepted native Ioc box and original coordinateVolume have exact measure equality for all measurable target sets and all nonnegative readouts; this strengthens the prior28/3 scalar mass. All injectivity, angular-window and image restrictions are explicit. Accepted parents are reused without rebuilding or copying, and no review was launched for the routine repair. No global V<=0/Euler-complement coverage, global causal/event-horizon or Einstein recognition, full native protocols/cuts/updates/fields, Kerr/physical evaporation, causal/metric/quantum or joint convergence, consumption or original C2 completion is claimed.",
+      "depends_on": [
+        "V2.D3.CARRIER"
+      ],
+      "id": "V2.C2.FAMILY",
+      "lean_modules": [
+        "Continuum/CausalFamily"
+      ],
+      "statement": "Construct dimension/time-oriented order+measure embeddings, topology and target data including BH stationary causal patches and distinct evaporating subtargets.",
+      "status": "in_progress"
+    },
+    {
+      "current_evidence_tail": "054: Actual native timelike-order return is fully Lean-checked and canonical: 69 written,119 public,0 private,45 named reports,35619 TYPE+VALUE dependencies,standard-three axioms,missing0,external0,C-D[]. For continuous m and fixed positive cell inset rho, velocity bound B and actual timelike margin mu>0, every declared coordinate-differentiable cell path earns accepted perturbed Arcs and strict native finite-event comparison at all sufficiently fine stages, uniformly over original chart parameters/cells/paths. Actual position and velocity bounds are2/N and4/N. The path class can be empty in thin cells; an explicit static interior example is constructed. Reverse-time and exactly synchronized angular exclusions and a necessary outer-limit time inequality are proved separately. No full reverse/null/global causal graph, metric reconstruction, physical common-H order-query protocol, fields/cuts/updates or original joint/consumption closure. P4055 retains16 exact rational interval cases, not Lean-imported certificates. P4051 fixed-volume spatial-phase handoff is immutable Source only: uncompiled, with actual frozen native gate/effect alphabet membership unpaid; no original negative certificate. The only final-owner repair removed two generated imported equations from one proof, without changing the audit policy or rebuilding accepted objects. No new review or original status change.",
+      "depends_on": [
+        "V2.C2.FAMILY",
+        "V2.C1.INTERFACE"
+      ],
+      "id": "V2.C2.JOINT",
+      "lean_modules": [
+        "Continuum/CausalConvergence"
+      ],
+      "statement": "Prove tightness/compactness and joint q_G/q_Q convergence with protocols in same witness space; verify actual imported causal-set assumptions.",
+      "status": "planned"
+    },
+    {
+      "current_evidence_tail": "",
+      "depends_on": [
+        "V2.C2.FAMILY"
+      ],
+      "id": "V2.C2.CONSUMPTION",
+      "lean_modules": [
+        "Continuum/CausalConsumption"
+      ],
+      "statement": "Prove matched readout/topology/parameter consumer rules; negative joint obstruction discharges marginal only by marginal obstruction or every-candidate lift.",
+      "status": "planned"
+    },
+    {
+      "current_evidence_tail": "",
+      "depends_on": [
+        "V2.C2.FAMILY"
+      ],
+      "id": "V2.C2.NEGATIVE",
+      "lean_modules": [
+        "Continuum/C2Obstruction"
+      ],
+      "statement": "Construct the scoped negative-certificate interface over a frozen admissible embedding family, with coverage and original-payload obstruction soundness; deliver actual foreclosure only with an accepted certificate, or refute that obstruction with a matching lawful positive witness.",
+      "status": "planned"
+    }
+  ],
+  "sibling_mutated": false,
+  "source_bindings": [
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/plans/theorem_backlog.json",
+      "sha256": "d6e425aa7055d9c358a0ca077a0a0797a9e92d65633b13889829cc307ec5cff6"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/docs/STATE.md",
+      "sha256": "8c61566044ebb86da692d726d30c7c72d155fad10ff4bc89a9b0bab271b2bcae"
+    }
+  ],
+  "source_or_model_runtime_performed": false,
+  "status": "matching_consumer_not_delivered_at_bounded_snapshot"
+}

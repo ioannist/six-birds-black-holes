@@ -1,0 +1,175 @@
+{
+  "auxiliary_files": [
+    {
+      "sha256": "0c4b567bfa579cddbb21fac25fc7b38d867fd5d052a4fc1a6f27d584aab3e754",
+      "target": "lean/vendor/xi/LICENSE"
+    },
+    {
+      "sha256": "c6d6e79f638dbbd42337b2bb2476b08590b799db1e489ad6e5c5fe3b2ea9ee4b",
+      "target": "lean/vendor/xi/upstream_manifest.json"
+    },
+    {
+      "sha256": "b472f9c69ab25e7beab30e635796e1d8e17ac149b1e9d97c346247b54d01cfa8",
+      "target": "lean/vendor/xi/UPSTREAM_ATTRIBUTION.md"
+    }
+  ],
+  "files": [
+    {
+      "module": "Sbtq.QuantumChannel",
+      "sha256": "27a81bda58b5f9738b2f77df556d8ed1435c791b086a2c4bf24e19284c5ecdc1",
+      "source": "/home/repos/six-birds-qg-gr/lean/vendor/quantum/Sbtq/QuantumChannel.lean",
+      "target": "lean/vendor/quantum/Sbtq/QuantumChannel.lean",
+      "upstream_provenance": {
+        "module": "Sbtq.QuantumChannel",
+        "sha256": "27a81bda58b5f9738b2f77df556d8ed1435c791b086a2c4bf24e19284c5ecdc1",
+        "source": "/home/repos/six-birds-quantum/lean/Sbtq/Sbtq/QuantumChannel.lean",
+        "target": "lean/vendor/quantum/Sbtq/QuantumChannel.lean"
+      }
+    },
+    {
+      "module": "Sbtq.QuantumDephase",
+      "sha256": "622a1f4c1163a0b4f0c67b9037c8dd5d5a7d79adc1c8708520d868d89b355b7c",
+      "source": "/home/repos/six-birds-qg-gr/lean/vendor/quantum/Sbtq/QuantumDephase.lean",
+      "target": "lean/vendor/quantum/Sbtq/QuantumDephase.lean",
+      "upstream_provenance": {
+        "module": "Sbtq.QuantumDephase",
+        "sha256": "622a1f4c1163a0b4f0c67b9037c8dd5d5a7d79adc1c8708520d868d89b355b7c",
+        "source": "/home/repos/six-birds-quantum/lean/Sbtq/Sbtq/QuantumDephase.lean",
+        "target": "lean/vendor/quantum/Sbtq/QuantumDephase.lean"
+      }
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.DataProcessing",
+      "sha256": "5dc53c7a955c866823d23c6f25bda4b17c0a851ecfb96d43126306ff7ba27d36",
+      "source": "/home/repos/six-birds-qg-gr/lean/vendor/xi/SixBirdsNeedles/XiCore/DataProcessing.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/DataProcessing.lean",
+      "upstream_provenance": {
+        "module": "SixBirdsNeedles.XiCore.DataProcessing",
+        "sha256": "5dc53c7a955c866823d23c6f25bda4b17c0a851ecfb96d43126306ff7ba27d36",
+        "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/DataProcessing.lean",
+        "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/DataProcessing.lean"
+      }
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.Extension",
+      "sha256": "89360a45fa365e2fbd1eb6c03e3d32ba54d82d557da7b28d31b5bacd9d158028",
+      "source": "/home/repos/six-birds-qg-gr/lean/vendor/xi/SixBirdsNeedles/XiCore/Extension.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Extension.lean",
+      "upstream_provenance": {
+        "module": "SixBirdsNeedles.XiCore.Extension",
+        "sha256": "89360a45fa365e2fbd1eb6c03e3d32ba54d82d557da7b28d31b5bacd9d158028",
+        "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/Extension.lean",
+        "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Extension.lean"
+      }
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.Gram",
+      "sha256": "3eab52893bf3c142180e893c00d5ac31e0c1638b870880ba61e10da1ae5e4aae",
+      "source": "/home/repos/six-birds-qg-gr/lean/vendor/xi/SixBirdsNeedles/XiCore/Gram.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Gram.lean",
+      "upstream_provenance": {
+        "module": "SixBirdsNeedles.XiCore.Gram",
+        "sha256": "3eab52893bf3c142180e893c00d5ac31e0c1638b870880ba61e10da1ae5e4aae",
+        "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/Gram.lean",
+        "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Gram.lean"
+      }
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.Pseudoinverse",
+      "sha256": "7664e87ee56df74c28219426b1da49d576542415c00bb0983ab2e47d6708c688",
+      "source": "/home/repos/six-birds-qg-gr/lean/vendor/xi/SixBirdsNeedles/XiCore/Pseudoinverse.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Pseudoinverse.lean",
+      "upstream_provenance": {
+        "module": "SixBirdsNeedles.XiCore.Pseudoinverse",
+        "sha256": "7664e87ee56df74c28219426b1da49d576542415c00bb0983ab2e47d6708c688",
+        "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/Pseudoinverse.lean",
+        "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Pseudoinverse.lean"
+      }
+    },
+    {
+      "module": "SixBirdsNeedles.XiCore.Residual",
+      "sha256": "ce8b72dcdd8ba6f99571798f8becc7736c384fb1b11e93ab3a3c11e3a7edfa52",
+      "source": "/home/repos/six-birds-qg-gr/lean/vendor/xi/SixBirdsNeedles/XiCore/Residual.lean",
+      "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Residual.lean",
+      "upstream_provenance": {
+        "module": "SixBirdsNeedles.XiCore.Residual",
+        "sha256": "ce8b72dcdd8ba6f99571798f8becc7736c384fb1b11e93ab3a3c11e3a7edfa52",
+        "source": "/home/repos/six-birds-needles/lean/SixBirdsNeedles/XiCore/Residual.lean",
+        "target": "lean/vendor/xi/SixBirdsNeedles/XiCore/Residual.lean"
+      }
+    },
+    {
+      "module": "SixBirdsQGGR.Adequacy.HermitianAdapter",
+      "sha256": "abf277cd4f24bb889edfabf485af3b8d50f2bd13e2912f4b6478c8329f0cb2e8",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Adequacy/HermitianAdapter.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Adequacy/HermitianAdapter.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Adequacy.LinearRepair",
+      "sha256": "818750c872ed7f881e84843e2e690fe0afcd13af1c7b8ab61f14e191db54f6df",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Adequacy/LinearRepair.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Adequacy/LinearRepair.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Adequacy.MinimumRepair",
+      "sha256": "28d69960f53416999c3a59785bcbd309ad23fbcc8bf76bd4afa4fea36c9ba28f",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Adequacy/MinimumRepair.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Adequacy/MinimumRepair.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Adequacy.RowSelector",
+      "sha256": "fd8650e383a61c0a20348184caa15ca7b8db4ee6cb916d83ae0d6a2f2a72f483",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Adequacy/RowSelector.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Adequacy/RowSelector.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Adequacy.XiImports",
+      "sha256": "9d5cdc685fbe894402c261e3a7e2bb63a79ff1792de20e2851f2c0953dc5d950",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Adequacy/XiImports.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Adequacy/XiImports.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.Hermitian",
+      "sha256": "bcba494b8d01f0b56578f80c71cab4d8ef084030258a3c2ea2d18ef98f7ddf17",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Hermitian.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Hermitian.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.HilbertSchmidt",
+      "sha256": "53119ef2aef9e491858997a8adc83c61c7ee9b49843d63c4c7bafd5fabba0398",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/HilbertSchmidt.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/HilbertSchmidt.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.Pinching",
+      "sha256": "0843725fcd039ff09ad062034e895fb88b9b4299a10cb246f56dcaf8641190ac",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Pinching.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Pinching.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.Quantum",
+      "sha256": "8bb932fe8d2234c7b20337b99d45b8b2f47d388f86277bbf34c4f44acc50104f",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Quantum.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Quantum.lean"
+    },
+    {
+      "module": "SixBirdsQGGR.Foundation.Traceless",
+      "sha256": "398894184b15c3fa025952a05d782cbd9814d18e5b31f8cad775b9cab0d879d4",
+      "source": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Traceless.lean",
+      "target": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Traceless.lean"
+    }
+  ],
+  "mathlib_revision": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "provenance_note": "Unmodified selected QG-GR worktree copies. XiCore is the QG-GR pinned copy from Six Birds Needles; its upstream source records and license are retained. No live sibling imports, no absent Adequacy/Interface.lean, and no native-pinching identification with physical partial trace are asserted.",
+  "roots": [
+    "SixBirdsQGGR.Adequacy.LinearRepair",
+    "SixBirdsQGGR.Adequacy.HermitianAdapter"
+  ],
+  "schema_version": 1,
+  "source_configuration_sha256": {
+    "lake-manifest.json": "173bf6e8c45e3c92d19e99ff4dad912afd5c50c3526fd365dc5c02f7f1e71355",
+    "lakefile.toml": "87294474a40ba17aa9227018aee12fce32d4a3f3c4f780db012204d5e52653f6",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+  },
+  "toolchain": "leanprover/lean4:v4.28.0"
+}

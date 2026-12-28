@@ -1,0 +1,5 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Lake version 5.0.0-src+7e01a1b (Lean version 4.28.0)
+git version 2.43.0
+3.12.3 9.0.3 1.14.0
+/archive/lean/.lake/packages/Cli/.lake/build/lib/lean:/archive/lean/.lake/packages/batteries/.lake/build/lib/lean:/archive/lean/.lake/packages/Qq/.lake/build/lib/lean:/archive/lean/.lake/packages/aesop/.lake/build/lib/lean:/archive/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/archive/lean/.lake/packages/importGraph/.lake/build/lib/lean:/archive/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/archive/lean/.lake/packages/plausible/.lake/build/lib/lean:/archive/lean/.lake/packages/mathlib/.lake/build/lib/lean:/archive/lean/.lake/build/lib/lean:/lean-toolchain/lib/lean

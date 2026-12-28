@@ -1,0 +1,490 @@
+% Sources: the Lean statements cited in Section 8 and their records; the shell, sign, first-law and
+% normalization records; the emission, clip/soft, clock, completion, spectral and heat returns.
+\section{Entropy and thermodynamics proofs}\label{app:g}
+
+This appendix proves the results of Section~\ref{sec:s08} and of
+Appendices~\ref{sec:s08-catalan}, \ref{sec:s08-emission} and~\ref{sec:s08-spectral}. Propositions~\ref{prop:fibre},
+\ref{prop:midpoint}, \ref{prop:gibbs-deficit}, \ref{prop:shells}, \ref{prop:normalization} and~\ref{prop:catalan} get hand proofs, in that order. For
+Propositions~\ref{prop:cooling} and~\ref{prop:spectral}, which are Lean-focused and rest on long
+developments, we give the structure of each argument and its key steps.
+
+\subsection{Within-class entropy, Gibbs weights and energy-matched transport}\label{app:g-1}
+
+This subsection proves Propositions~\ref{prop:fibre}, \ref{prop:midpoint} and~\ref{prop:gibbs-deficit}.
+
+\emph{Proposition~\ref{prop:fibre}(i)} (total Shannon entropy splits into exterior-class entropy plus
+mean within-class entropy, which equals the averaged central area observable). A catalogue entry is a sector \(s\) together with an interior label \(i\) from a set
+\(I(s)\). At the sector-first cut the complete exterior state determines \(s\) and nothing more, so the
+reached exterior class of an entry is its sector. For a uniform law on the entries, the chain rule for
+Shannon entropy gives
+\[
+H(\text{entry})=H(s)+\sum_s\Pr[s]\,H(\text{entry}\mid s).
+\]
+Conditioned on \(s\), the law is uniform on \(I(s)\), so \(H(\text{entry}\mid s)=\ln|I(s)|\). The
+central observable takes the value \(\ln\dim I(s)\) on sector \(s\), and its expectation in the
+catalogue's averaged state is therefore \(\sum_s\Pr[s]\ln|I(s)|\).
+
+\emph{Proposition~\ref{prop:fibre}(ii)} (maximum entropy at a mean cost \(b\) is uniquely attained by
+the exponential Gibbs law, with \(V'(b)=\lambda^\star\) and \(d\lambda^\star/db=-1/\operatorname{Var}_{\lambda^\star}(w)\)). For a real \(\lambda\) let \(p_\lambda(i)=e^{-\lambda w_i}/Z(\lambda)\), with mean cost
+\(m(\lambda)\). Differentiating gives \(m'(\lambda)=-\operatorname{Var}_\lambda(w)\), which is negative
+for a nonconstant cost. So \(m\) decreases strictly and continuously, from the uniform mean at
+\(\lambda=0\) towards \(\min w\) as \(\lambda\to\infty\), without reaching it. For \(b\) strictly between
+the two there is a unique \(\lambda^\star>0\) with \(m(\lambda^\star)=b\). For any law \(p\) with mean
+cost at most \(b\), the nonnegativity of the Kullback--Leibler divergence from \(p_{\lambda^\star}\)
+gives
+\[
+H(p)\le-\sum_ip_i\ln p_{\lambda^\star}(i)=\lambda^\star\sum_ip_iw_i+\ln Z(\lambda^\star)
+\le\lambda^\star b+\ln Z(\lambda^\star)=H(p_{\lambda^\star}),
+\]
+with equality only at \(p=p_{\lambda^\star}\). So \(V(b)=\lambda^\star b+\ln Z(\lambda^\star)\), and the
+optimizer is unique. Differentiating in \(b\), with \((\ln Z)'=-m\), gives
+\(V'(b)=\lambda^\star+(b-m(\lambda^\star))\,d\lambda^\star/db=\lambda^\star\). The inverse-function
+rule gives \(d\lambda^\star/db=1/m'(\lambda^\star)=-1/\operatorname{Var}_{\lambda^\star}(w)\).
+
+\emph{Proposition~\ref{prop:midpoint}} (the rational midpoint update exists uniquely and satisfies
+exact storage balance: change of storage equals port supply minus dissipation). The system has storage \(H(x)=\tfrac12x^{\mathsf T}Sx\), drift \(A=(J-R)S\) and port
+matrix \(B\). The midpoint update \(x'\) solves \(x'-x=Av+Bu\) with \(v=(x+x')/2\), that is,
+\((I-A/2)x'=(I+A/2)x+Bu\). If \((I-A/2)y=0\), then \(y=\tfrac12(J-R)Sy\), and so
+\(y^{\mathsf T}Sy=\tfrac12(Sy)^{\mathsf T}(J-R)(Sy)=-\tfrac12(Sy)^{\mathsf T}R(Sy)\le0\), since \(J\) is skew.
+Positive definiteness of \(S\) forces \(y=0\). So \(I-A/2\) is invertible over the rationals, and the
+update exists and is unique. For the balance,
+\[
+H(x')-H(x)=v^{\mathsf T}S(x'-x)=(Sv)^{\mathsf T}(J-R)(Sv)+(B^{\mathsf T}Sv)^{\mathsf T}u
+=-(Sv)^{\mathsf T}R(Sv)+y^{\mathsf T}u,
+\]
+with output \(y=B^{\mathsf T}Sv\). This is the port supply \(y^{\mathsf T}u\) minus the loss
+\((Sv)^{\mathsf T}R(Sv)\), exactly.
+
+\emph{Proposition~\ref{prop:gibbs-deficit}} (replacing each reached six-wire radiation density by its
+energy-matched diagonal Gibbs state incurs intrinsic prediction deficit \((\ln 2)/3\)). The energy is the expected number of excited wires. The six wires are four sector
+wires and two diary wires, emitted in that order; after formation the total occupation is two. The input with diary value \(d\) has diary wire \(d\) excited and every other wire empty. The
+formation word is the same for both inputs: two CX gates, one from each diary wire onto sector wire
+\(0\). On the input with diary \(d\) only the gate from wire \(d\) fires. So the prepared state has
+sector wire \(0\) and diary wire \(d\) excited, and later steps only emit wires. The radiation at cut
+\(t\) is the first \(t\) wires in emission order: the sector wires \(0\) to \(3\), then diary wire \(0\),
+then diary wire \(1\). Its words and energies are as follows.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Cut & Diary \(0\) & Diary \(1\) & Energies\\
+\midrule
+\(4\) & \(1000\) & \(1000\) & \(1,1\)\\
+\rowrule
+\(5\) & \(10001\) & \(10000\) & \(2,1\)\\
+\rowrule
+\(6\) & \(100010\) & \(100001\) & \(2,2\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each reached pair of width \(n\) and energy \(E\), with \(0<E<n/2\), part (ii) gives the unique
+diagonal Gibbs density with energy \(E\). So the Gibbs description of a radiation state is determined
+by \((n,E)\), and it keeps the expected excitation count. Under the uniform prior on the diary and the
+three cuts, the description at cut four is \((4,1)\) for both diaries, while the next descriptions
+are \((5,2)\) and \((5,1)\). The description therefore predicts the next one with the law
+\((\tfrac12,\tfrac12)\), whereas the microstate predicts it exactly. The divergence is \(\ln2\) at cut
+four. At cut five the two descriptions already differ, and at cut six the next description is common,
+so the divergence vanishes there. The deficit is \(\tfrac13\ln2\). At cut six the radiation is the whole register in a basis state, and its last two bits hold the diary in one-hot form.
+
+\subsection{Shell first laws, the Catalan entropy law and conditional normalization}\label{app:g-2}
+
+This subsection proves Propositions~\ref{prop:shells} and~\ref{prop:normalization} of
+Section~\ref{sec:s08} and Proposition~\ref{prop:catalan} of Appendix~\ref{sec:s08-catalan}. Throughout,
+\(M(r,Q)=r/2+Q^2/(2r)\), and shell \(j\) has area \(A_j=aj=4\pi r_j^2\) and entropy \(S_j=j\ln2\).
+
+\paragraph*{Proposition~\ref{prop:shells}.}
+\emph{Part (i).} The code gives shell \(j\) the interior
+\(\{0,1\}^j\), with \(2^j\) states, and an exterior that records the charge slot and the radius. Under
+the charge-slot hypothesis, distinct admitted shells have distinct stationary exteriors \((M,Q)\): at
+fixed charge, \(M\) increases strictly with \(r\) on the strictly outer branch, since
+\(\partial_rM=\tfrac12(1-Q^2/r^2)>0\). So the states sharing one exterior are exactly the \(2^j\)
+interior states of one shell. The uniform law on them has entropy \(j\ln2\). The orthogonality of the
+encoded vectors makes this also its von Neumann entropy.
+
+\emph{Part (ii).} The radial leg changes the mass by \(M(r_1,Q_0)-M(r_0,Q_0)\), and \(T_f\) is that change
+divided by \(\Delta S\). The charge leg changes it by
+\[
+M(r_1,Q_1)-M(r_1,Q_0)=\frac{Q_1^2-Q_0^2}{2r_1}=\frac{Q_0+Q_1}{2r_1}\,(Q_1-Q_0)=\Phi_f\,\Delta Q .
+\]
+The two legs sum to \(\Delta M\).
+
+\emph{Part (iii).} Each step adds entropy \(\ln2\), so the secant is \(\ln2/\Delta M\), and the later
+secant is larger exactly when the later mass step is smaller. Let \(\delta=r_1^2-r_0^2=r_2^2-r_1^2\).
+Since \(r_1-r_0=\delta/(r_0+r_1)\) and \(1/r_1-1/r_0=-(r_1-r_0)/(r_0r_1)\),
+\[
+M(r_1,Q)-M(r_0,Q)=\frac{\delta}{2(r_0+r_1)}\Bigl(1-\frac{Q^2}{r_0r_1}\Bigr),
+\]
+and likewise for the second step, with \(r_1,r_2\). Both are positive on the strictly outer branch.
+Comparing them, and using \(r_2(r_1+r_2)-r_0(r_0+r_1)=(r_2-r_0)(r_0+r_1+r_2)\), the first step exceeds the
+second exactly when
+\[
+r_2-r_0>Q^2\,\frac{(r_2-r_0)(r_0+r_1+r_2)}{r_0r_1r_2},\qquad\text{that is,}\qquad
+Q^2<\frac{r_0r_1r_2}{r_0+r_1+r_2}.
+\]
+Equality and the reverse inequality follow in the same way.
+
+\emph{Parts (iv) and (vi).} At \(Q=0\), \(r=2M\), so \(S=(\ln2/a)A=(16\pi\ln2/a)M^2\). The continuum inverse
+temperature is \(\beta_\infty(M)=dS/dM=(32\pi\ln2/a)M\), which is linear in \(M\). The secant between two
+shells is \((16\pi\ln2/a)(M_1^2-M_0^2)/(M_1-M_0)=(16\pi\ln2/a)(M_0+M_1)\), the value of \(\beta_\infty\) at the
+midpoint. Finally \(\beta_\infty=8\pi M\) exactly when \(32\pi\ln2/a=8\pi\), that is, \(a=4\ln2\).
+
+\emph{Part (v).} The wall at radius \(R\) carries the quasilocal energy \(E_R(M)=R(1-\sqrt{1-2M/R})\) and the
+inverse temperature \(\beta_{\rm wall}=\beta_\infty\sqrt{1-2M/R}\), proportional to
+\(M\sqrt{1-2M/R}\). For \(0<M<R/2\), \(E_R'=1/\sqrt{1-2M/R}>0\), and
+\[
+\frac{d}{dM}\Bigl(M\sqrt{1-2M/R}\Bigr)=\frac{1-3M/R}{\sqrt{1-2M/R}}.
+\]
+The heat capacity is \(C=dE_R/dT=-\beta_{\rm wall}^2E_R'/\beta_{\rm wall}'\). Its sign is opposite to that
+of \(\beta_{\rm wall}'\): negative for \(0<M<R/3\) and positive for \(R/3<M<R/2\).
+
+\emph{Part (vii).} Along a differentiable curve, \(dM=\partial_rM\,dr+\partial_QM\,dQ\), with
+\(\partial_QM=Q/r\). Since \(dS=(8\pi\ln2/a)\,r\,dr\), the first term is \(T\,dS\) with
+\(T=\partial_rM/(dS/dr)\).
+
+\paragraph*{Proposition~\ref{prop:normalization}.} Write the recognitions at shells \(j\) and \(j+1\) as
+\(\sigma j\ln2+s_{\rm conv}=\alpha aj/(4G\hbar)+s_0\), and the same with \(j+1\). Subtracting gives
+\(\sigma\ln2=\alpha a/(4G\hbar)\), which is the stated relation and the spacing
+\(a=4G\hbar\sigma\ln2/\alpha\). Substituting back gives \(s_{\rm conv}=s_0\). The converted inverse
+temperature is \(dS_{\rm sh}/dM_{\rm phys}=(\sigma/\mu)\,\beta_\infty(M_{\rm phys}/\mu)\). By part (iv)
+and the spacing,
+\[
+\beta_{\rm phys}(M)=\frac{\sigma}{\mu}\cdot\frac{32\pi\ln2}{a}\cdot\frac{M}{\mu}
+=\frac{8\pi\alpha M}{G\hbar\mu^2}=\frac{8\pi GM}{\hbar},
+\]
+using \(\alpha=G^2\mu^2\). Along the global curve \(A_{\rm phys}=16\pi G^2M^2\), the external law gives
+\(S_{\rm sh}=4\pi GM^2/\hbar+s_0\), whose derivative is the same function at every positive mass.
+
+\paragraph*{Proposition~\ref{prop:catalan}.} For any affine function \(f\) of \(\ell\), and hence of
+\(A_\ell=a\ell\), let \(e_\ell=S_\ell-f(\ell)\). The second difference of \(S\) on
+\(\ell,\ell+1,\ell+2\) equals that of \(e\), since \(f\) has none. So
+\(\Delta^2S=e_\ell-2e_{\ell+1}+e_{\ell+2}\le4\max|e|\), and the largest residual is at least
+\(\Delta^2S/4\). With \(L\ge K\) the height cutoff removes no path of semilength at most \(K\), so the
+count is \(\mathrm{Cat}_\ell\). Then
+\[
+S_{\ell+1}-S_\ell=\ln\frac{\mathrm{Cat}_{\ell+1}}{\mathrm{Cat}_\ell}=\ln\frac{2(2\ell+1)}{\ell+2}
+=\ln4+O(1/\ell),\qquad
+M_{\ell+1}-M_\ell=\frac{m_{\rm Cat}}{\sqrt{\ell+1}+\sqrt\ell}.
+\]
+The ratio \(r_\ell=2(2\ell+1)/(\ell+2)\) increases strictly, since
+\[
+r_{\ell+1}-r_\ell=\frac{2\bigl[(2\ell+3)(\ell+2)-(2\ell+1)(\ell+3)\bigr]}{(\ell+2)(\ell+3)}
+=\frac{6}{(\ell+2)(\ell+3)}>0 .
+\]
+So \(\Delta^2S=\ln(r_{\ell+1}/r_\ell)>0\) on every triple, in particular on the admitted triples
+\(\ell\ge1\), \(\ell+2\le K\), and the residual bound \(\Delta^2S/4\) is positive there. Hence
+\[
+\frac{\beta_\ell}{M_\ell}=\frac{\ln\bigl(2(2\ell+1)/(\ell+2)\bigr)\,(\sqrt{\ell+1}+\sqrt\ell)}{m_{\rm Cat}^2\sqrt\ell}
+=\frac{2\ln4}{m_{\rm Cat}^2}+O(1/\ell).
+\]
+
+\subsection{Thermal emission, cooling and late quantum fates}\label{app:g-3}
+
+This subsection outlines the proof of Proposition~\ref{prop:cooling}. Part~(i) compares the quantum
+instrument with a classical population chain and takes three limits in order. Part~(ii) solves the
+mean equation of the continuum process and controls the fluctuations by a stopped martingale.
+Part~(iii) expands the two-emission rate in \(1/D\). Parts~(iv)--(vi) treat the hard-clipped source,
+the corrected soft source and the two completions.
+
+\emph{Notation.} Throughout this subsection we write \(q=e^{-\lambda}\) for \(q_{\rm H}\) (so the
+ultraviolet limit is \(\lambda\to0\)) and \(u,v\) for the spectral coordinates \(u_{\rm sp},v_{\rm sp}\)
+of Proposition~\ref{prop:cooling}(ii).
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{Spectrum and energies.} The source has Hilbert dimension \(D=D_N\). The raw eigenvalues
+\(t_1<\dots<t_D\) of the drawn \(q\)-Hermite random-matrix Hamiltonian are shifted by a small
+displacement \(\Delta_D\) and clipped to \([-a,a]\), where \(a=2/\sqrt{1-q}\). A level with clipped
+value \(z\) carries energy \(c(1-z/a)\) with \(c=1/(2\Phi_{\rm em}\lambda^2)\) (fixed at each
+regulator and growing as \(\lambda\to0\)), so the upper edge \(a\) has zero energy.
+\item \emph{Coupling and transition rates.} The coupling operator is \(a_\lambda B_p\), where \(B_p\)
+is the source's physical pair-transfer coupling matrix (subscript \(p\) for physical) and
+\(a_\lambda=[\lambda(1-q)^3]^{-1/2}\). One tick lasts \(\delta>0\). From a simple level \(i\) of
+energy \(E_i\), the transition strength to level \(j\) is
+\(r_{ji}=g^2a_\lambda^2J_\Omega(E_i-E_j)|(B_p)_{ji}|^2\), with total exit rate \(r_i=\sum_jr_{ji}\)
+and uniform rate ceiling \(C_D=g^2\|J_\Omega\|_\infty a_\lambda^2\|B_p\|^2\).
+\item \emph{Prior and spectral projectors.} The normalized partition function of the initial thermal
+prior is at least \(z_{\min}>0\). \(P_E\) denotes the spectral projector of the source at energy \(E\),
+and \(P_{<E}\) the projector onto energies strictly below \(E\).
+\end{itemize}
+
+\emph{Part (i).} Each step of the conserving instrument couples the source to a fresh radiation
+register and keeps the total energy. Every emission lowers the source energy by the emitted frequency.
+Prior radiation and outside references are spectators throughout.
+
+The source populations are not a Markov chain in general: at a degenerate energy the emission block
+need not be scalar, and populations can then carry memory. The proof isolates that case.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Simple block.} If a source energy and its target energies are simple, the one-tick law is
+exact: the source stays with probability \(e^{-\delta r_i}\) and moves to \(j\) with probability
+\((1-e^{-\delta r_i})r_{ji}/r_i\). Equal Bohr
+frequencies do no harm, since a source energy and a frequency fix the target energy.
+\item \emph{Clipping block.} The drawn energies are distinct away from the two clipping endpoints, so
+only the endpoint eigenspaces can be degenerate. Their total rank \(k_{\rm bad}\) is at most \(C_qD^{1/12}\), for a constant \(C_q\), on an event
+of probability tending to one. A first visit to them can happen only at the start or by an emission.
+With the rate ceiling \(C_D\) and the bound on the state's norm, the probability of a visit by time
+\(T\) is at most \(k_{\rm bad}/(Dz_{\min})\,[1+C_DTe^{TC_D}]\). This tends to zero.
+\item \emph{Comparison.} Until such a visit, the quantum record of energies and frequencies is
+exactly the classical population chain. So for bounded history tests the two laws differ by at most
+four times that visit probability times the test's bound.
+\end{itemize}
+The limits are then taken in order.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item The tick tends to zero at fixed \(D\) and \(q\), giving the quantum expectation with a continuous
+clock. On a degenerate block this expectation can differ from the classical population chain.
+\item \(D\) tends to infinity at fixed \(q\). The comparison above removes the difference between the
+quantum expectation and the classical population chain, and the limit is the chain with the native Mehler
+kernel.
+\item The physical ultraviolet limit \(\lambda\to0\), that is \(q=e^{-\lambda}\uparrow1\), is taken at fixed
+physical coupling \(g\), scale \(\Phi_{\rm em}\) and bath. On each energy interval \([0,U]\) the rates are
+bounded uniformly, and the row kernels converge in \(L^1\). So the generators converge in operator norm on
+\(C[0,U]\), and by Duhamel's formula the semigroups converge uniformly on finite horizons. The process only
+moves down, so it stays in \([0,u_0]\) and does not explode.
+\end{enumerate}
+No joint uniformity in \(D\) and \(\lambda\) is claimed. Changing the limiting kernel to the variable of
+emitted frequency gives the frequency law at each finite energy.
+
+\emph{Part (ii).} The jump rate from \(u\) to \(v<u\) carries the bath weight \(J_\Omega\) at the
+emitted frequency \(\omega=(u^2-v^2)/(4\Phi_{\rm em})\). An exact Gamma-function identity evaluates the
+kernel. Write \(x=u-v\) for the drop. The drop density, divided by \(g^2u^4\), converges in every
+polynomially weighted \(L^1\) norm to
+\begin{equation}\label{eq:g3-h}
+h(x)=\tfrac83\,\frac{x(1+x^2)}{e^{2\pi x}-1}.
+\end{equation}
+The finite-energy law is not exactly Planckian. With \(\beta_{\rm H}=4\pi\Phi_{\rm em}/u\), the exact
+recoil identity reads
+\begin{equation}\label{eq:g3-recoil}
+2\pi x=\beta_{\rm H}\omega+\frac{\pi x^2}{u},
+\end{equation}
+so the first occupation factor is \(1/(e^{\beta_{\rm H}\omega+\pi x^2/u}-1)\). A second occupation term is of order \(e^{-2\pi(2u-x)}\), and
+the bath factor differs from one by \(O(1/(ux))\). These pointwise corrections are controlled only on a window of drops \(x_0\le x\le R\) with \(x_0>0\);
+the bath error, in particular, is not uniform as the drop tends to zero. Over all drops the
+comparison is the weighted \(L^1\) convergence above, with separate bounds for the infrared end. So the
+Bose factor \(1/(e^{\beta_{\rm H}\omega}-1)\) is reached in that sense, not as uniform Planckian control
+down to zero frequency.
+
+\emph{The mean path.} The mean drop rate is then \(g^2u^4 c_1\), with
+\(c_1=\int_0^\infty xh(x)\,dx=2\zeta(3)/(3\pi^3)+2\zeta(5)/\pi^5\). In the variables \(Y=u/u_0\) and
+\(s_{\rm em}=g^2u_0^3t_{\rm em}\), the mean path solves \(dY/ds=-c_1Y^4\), so
+\(Y=(1+3c_1s)^{-1/3}\), and the energy, which is proportional to \(u^2\), follows
+\((1+3c_1s)^{-2/3}\). This equation is for the deterministic limiting comparator; a single jump of the actual process can
+remove almost all of \(Y\). The comparison therefore uses moments, not jump sizes.
+
+\emph{Fluctuations.} For \(u\ge1\) the finite-energy moment estimates bound the scaled mean drop rate
+within \(C_1/u\) of \(c_1\), for a constant \(C_1\), and the scaled second moment by \(V=5a_2/4\), where
+\(a_2=\int_0^\infty x^2h(x)\,dx=31/1890\) is the exact second moment of Eq.~\eqref{eq:g3-h}. They hold for \(u_0Y\ge1\), so the comparison is confined to a region
+where \(Y\) stays positive. There the scaled drift is \(-c_1Y^4+e(Y)\) with \(|e|\le C_1/u_0\), and the
+density of the predictable quadratic variation is at most \(V/u_0\). Stop the process when \(Y\) first falls below a quarter of the comparator's value at
+time \(T\). The stopped compensated process is a square-integrable martingale. Its compensator uses the
+state before each jump, so the jump that exits the region is paid for, and Doob's inequality bounds its
+mean squared supremum by \(4VT/u_0\).
+
+Let \(y_T=(1+3c_1T)^{-1/3}\) and \(u_0\ge4/y_T\). Grönwall's inequality, with the Lipschitz constant
+\(4c_1\) of \(-c_1y^4\), bounds the expected squared supremum over \([0,T]\) of the stopped deviation by
+\(C_{\rm stop}(T)/u_0\), and stopping before \(T\) has probability at most \(16C_{\rm stop}(T)/(9y_T^2u_0)\). Because both paths lie in \([0,1]\), the unstopped deviation has expected squared supremum at most \(C_T/u_0\), where
+\begin{equation}\label{eq:g3-gronwall}
+C_{\rm stop}(T)=e^{8c_1T}\bigl(8VT+2C_1^2T^2\bigr),
+\qquad
+C_T=C_{\rm stop}(T)\Bigl(1+\frac{16}{9y_T^2}\Bigr).
+\end{equation}
+The
+energy fraction \(\vartheta\) is reached when \((1+3c_1s)^{-2/3}=\vartheta\), at
+\(s=(\vartheta^{-3/2}-1)/(3c_1)\). The path crosses that level with nonzero slope, so the scaled hitting
+time converges in probability to this value.
+
+\emph{Part (iii).} The ordered limits send the tick to zero at fixed \(D\) and then take the source
+limit. The two-emission rate is a Haar average of products of four source kernels. Its leading term
+\(\mathcal Q_0\) is the two-tag rate on the shared intermediate source, carried over unchanged from the
+scalar-pair baseline; it is not a product of two one-tag rates. The connected four-kernel term enters
+at order \(1/D\). Write \(c_4^Q(x,y,z,u)\) for the connected four-point cumulant density of the
+\(q\)-Hermite ensemble (superscript \(Q\) for \(q\)-Hermite) in the four spectral labels. It is pinched: the old middle label appears in both of its middle slots,
+\(c_4^Q(x,y,z,y)\), rather than as two independent labels. The finite tagged coefficient of this term
+converges to \(C_{\boldsymbol\chi}\), a weighted integral of the pinched density \(c_4^Q(x,y,z,y)\), and the
+finite inverse-Gram remainders are of higher order. So the two-tag rate is
+\(\mathcal Q_0+C_{\boldsymbol\chi}/D+o(1/D)\). The first-tag rate is \(\mathcal A_0+o(1/D)\), with no
+\(1/D\) term and \(\mathcal A_0>0\). Dividing gives the conditional rate
+\(\mathcal Q_0/\mathcal A_0+C_{\boldsymbol\chi}/(D\mathcal A_0)+o(1/D)\).
+
+\emph{Part (iv).} The steps are as follows.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Edge law.} The relevant pair is the two largest raw eigenvalues \(t_D,t_{D-1}\), at the upper
+edge \(a\). Near that edge the raw equilibrium density, not the density of the clipped levels, is
+\begin{equation}\label{eq:g3-edge}
+C_{\rm edge}\sqrt{a-t}\,\bigl(1+O(a-t)\bigr),
+\qquad
+C_{\rm edge}=\frac{(1-q)^{3/4}(q;q)_\infty^3}{\pi}.
+\end{equation}
+The reflected coordinate \(\ell=s_q(a-t)\), with
+\(s_q=C_{\rm edge}^{2/3}\), turns them into the two lowest, and in it the
+edge has density \(\sqrt\ell\,(1+O(\ell))\). The reflected global potential is smooth, convex enough and confining, with
+a regular one-cut equilibrium, so the edge universality theorem for \(\beta=2\) ensembles applies to it.
+The actual source is that ensemble conditioned to a narrower wall. The wall lies beyond the edge, so
+the conditioning fails with probability smaller than any power, and the edge law carries over to the
+source in total variation.
+\item \emph{Probability.} In the limiting stochastic Airy operator, two sine bumps on disjoint
+intervals are orthogonal trial vectors. On a tube where the Brownian motion stays within \(3/2\) of
+the line \(-20x\) on \([0,2]\), their Rayleigh quotients put the second eigenvalue below \(-1\). Stopping \(B_t^2-t\) shows that a Brownian motion stays within \(3/2\) of zero on \([0,2]\) with
+probability at least \(1/9\). Under the tilt \(\exp(-20B_2-400)\), the process \(B_t+20t\) is a Brownian
+motion, and on the tube the inverse tilt density is at least \(e^{-430}\). So the tube has probability
+at least \(c_0=e^{-430}/9\) under the original law.
+\item \emph{Clipping.} The actual displacement, scaled by \(D^{2/3}\), is \(O(D^{-5/24})\). The shifted map
+\(x\mapsto x+\Delta_D(x)\), before clipping, is strictly increasing, so the two largest raw entries stay the two largest after the shift. The hard clip at the upper level
+\(a\) is nondecreasing and constant beyond \(a\), so both shifted entries above \(a\) are sent to the same
+endpoint \(a\). By Slutsky's lemma and the portmanteau theorem for this open event, the probability that
+both shifted entries exceed \(a\) has \(\liminf\) at least \(c_0\) along the specified subsequence.
+\end{itemize} On that event clipping sends both raw values exactly to \(a\), and their physical
+energies are then exactly zero, so the ground space has dimension at least two. On this event the two protected slots are
+zero-energy ground vectors, and their radiation stays in the vacuum, so every radiation-only decoder
+has Bell overlap at most \(1/4\). Averaging over the source,
+\begin{equation}\label{eq:g3-clip}
+\limsup\,\mathbb E\,F_{\rm Bell}\le(1-c_0)\cdot1+c_0\cdot\tfrac14=1-\tfrac34c_0=1-e^{-430}/12
+\end{equation}
+along the same subsequence, where \(F_{\rm Bell}\) is the late Bell fidelity of the protected code.
+
+\emph{Part (v).} The corrected soft source and its compiled decoder proceed in three steps.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Good draw events (spacing, direct-ground rate, norm).} The corrected soft source replaces the coupling matrix by \(B_p+\epsilon_D\eta T_D\), where \(\epsilon_D=D^{-3}\), \(\mathbf 1\) is the all-ones vector in \(\mathbb R^D\), and \(T_D=(\mathbf 1\mathbf 1^{\mathsf T}-I)/D\). Here \(\eta\) is uniform on \([1,2]\) and independent of the rest of the source, and the energies are smoothed at scale proportional to \(\epsilon_D\). Three failure events are bounded. First, a grid lower bound on the partition function keeps the probability of an adjacent spacing below the chosen threshold at most \(1/D\). Second, conditioning on everything except \(\eta\), each of the \(D-1\) complex ground-coupling entries is affine in \(\eta\) and hits a small cancellation disk on a set of length at most \(1/D^2\). A union bound then holds even if cancellation points coincide. Third, Markov's inequality bounds the large-norm probability by \(1/D\). Off these events the gap and direct-ground rate have explicit lower bounds.
+\item \emph{Deterministic decay clock and polar decoder.} On the norm event, every rate is bounded by \(\bar R_D\) and each tick \(\delta\) contracts the excited probability by at most the factor
+\begin{equation}\label{eq:g3-rbar}
+\bar R_D=g^2a_\lambda^2\bigl(M_q\sqrt D+2\epsilon_D\bigr)^2,
+\qquad
+1-\min\bigl\{\tfrac12,\,k_Da_\delta(\bar R_D)\bigr\}.
+\end{equation}
+Here \(M_q\) is a fixed constant of the source, \(k_D>0\) is the explicit lower bound on the direct-ground jump rate, and \(a_\delta(r)=(1-e^{-\delta r})/r\ge\delta/(1+\delta r)\). Eq.~\eqref{eq:g3-rbar} fixes a deterministic late clock at which every input, with any reference, has excited
+probability at most \(\epsilon_{\rm tol}/6\). The \emph{polar decoder}—built from the
+polar-decomposition unitary mapping the compressed final radiation isometry back onto the diary
+qubit—then has diamond error at most three times that probability.
+\item \emph{Streaming compression and native compilation.} To compile the decoder, the radiation is
+compressed as it streams: the span of all \(D^2\) source input and output radiation vectors supports
+every input and reference, and a recurrence builds it inside the previous memory times the next packet.
+Completing a fixed basis turns each compression into a unitary on the whole padded space leaving the
+consumed packet in zero. The polar decoder on the final memory (with its complement term and a
+Stinespring completion) likewise becomes a unitary on fresh zeros. A native circuit for these unitaries adds error at most \(\epsilon_{\rm tol}/2\). Gate, \(T\), and depth counts follow from QR decomposition into two-level operations, Gray-code paths, seven-\(T\)-gate Toffoli words, and Solovay--Kitaev approximation; the resource count charges every input, fresh zero, padding, and garbage wire.
+\end{enumerate}
+
+\emph{Part (vi).} The dark space is the joint kernel of the emission operators. In the energy block
+\(P_E\) it is the kernel of the positive jump-rate block, which, since the rates are positive at every
+positive frequency, is the kernel of the collective lowering map \(P_{<E}B_pP_E\). So
+\(d_{\rm dark}=\sum_E[\operatorname{rank}P_E-\operatorname{rank}(P_{<E}B_pP_E)]\) is computable. DARK fixes the rank-two coordinate projector \(P\) onto the basis states \(|0\rangle,|1\rangle\), before any input,
+and compresses the energy and coupling by \(I-P\). The energy on \(P\) is then zero and no coupling
+touches \(P\), so \(P\) is a protected dark subspace. The complementary block may contain dark vectors
+too; the argument needs only \(P\), where the diary is encoded, and no classification of the whole
+dark kernel. On it the radiation stays in the vacuum,
+and tracing the source leaves the reference maximally mixed and independent of the radiation. Every radiation-only decoder therefore has overlap \(1/4\).
+
+PLUS adds an independent energy splitting
+of size \(\epsilon_D=D^{-3}\), so the spectrum is simple almost surely and the ground state is unique. It also adds a coupling of norm \(\epsilon_D\) to the ground state, which gives a positive direct-ground
+rate. At fixed \(D\), each jump lowers the energy, so the excited probability decays in time, and the
+polar decoder's error tends to zero: this is late recovery for the fixed source.
+
+The two completions keep the specified thermal-kinetic fingerprint (the asymptotic covariances and
+fixed-horizon emission-record limits in the limit \(D\to\infty\)). They do so by different arguments.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{DARK.} The edit has fixed rank but is not small in norm. Every term of a trace difference
+contains the rank-two projector, so the edit is a bounded deterministic bias plus a vanishing random
+part. The bias is an explicit deterministic sequence: the same trace word evaluated on the compressed
+and uncompressed deterministic reference operators. It is bounded at fixed \(q\), and centring on each
+source's exact own mean removes it. For the kinetic law, outside \(P\) only the rates into \(P\) change.
+For a bounded energy test \(f\), the average over rows of the squared row change is at most
+\(4\|f\|_\infty^2C_D^2\operatorname{rank}P/D\), where \(C_D\) bounds the row and column sums of the rates;
+the rows in \(P\) cost a further multiple of \(\operatorname{rank}P/D\). The bad sector now includes both
+the original clipped blocks and \(P\). Its total rank is \(o(D)\), so its visiting probability vanishes as
+in part (i).
+\item \emph{PLUS.} The edit is small in norm, but its splitting has growing rank. Its unnormalized
+trace error is of order \(D\epsilon_D\to0\). The rates change by at most a multiple of \(\epsilon_D\) in
+every row and column sum, so the semigroups agree on fixed horizons by Duhamel's formula.
+\end{itemize}
+
+\subsection{Spectral entropy limit and divergent edge partition functions}\label{app:g-4}
+
+This subsection outlines the proof of Proposition~\ref{prop:spectral}. Part~(i) controls the replica
+moments; part~(ii) turns them into an entropy lower bound and adds an upper bound by a low-rank
+approximation; part~(iii) bounds the two edge partition functions from below.
+
+\emph{Notation for parts (i) and (ii).} \(H_g\) is the two-bank Hamiltonian at the drawn coupling
+vector \(g\), and \(D\) the dimension of its Hilbert space. \(\tau=\operatorname{Tr}/D\) is the
+normalized trace, and \(\|X\|_{2,\tau}^2=\tau(X^\dagger X)\). The thermofield vector is built from
+\(K_t=e^{-(\beta/2+it)H_g}\), and \(Z_g=\operatorname{Tr}e^{-\beta H_g}=Dz_g\) with \(z_g\ge1\), so
+\(Z_g\ge D\). \(J\) and \(\widehat J\) fix the variances of the local and the interbank couplings, and
+\(B_0^2=J^2/32+\widehat J^2/64\).
+
+\emph{Part (i).} The trace-weighted measure \(\nu\), with mass \(\mu_j\) at each eigenvalue \(\mu_j\), has
+moments \(\int x^{n-1}\,d\nu=\operatorname{tr}\rho_A^n\). The source is the finite Majorana model on two systems of \(N_1\) and \(N_2\) Majoranas, with three
+Gaussian coupling banks drawn once and shared by every fold, time and replica; write
+\(N_*=N_{\min}=\min(N_1,N_2)\). Contracting
+the indices of the thermofield double gives the physical cycle: both indices of the subsystem advance
+around the same cycle, and each source has its own normalizer \(Z_g\). These are finite identities. The
+limit needs a separate estimate. A Gaussian comparison with the moment-error envelope gives
+\begin{equation}\label{eq:g4-envelope}
+\mathbb E\sup_{|t|\le T}\bigl|\operatorname{tr}\rho_A^n(t)-\varrho(t)^n\bigr|\le\frac{A(n+1)^7e^{C_1n^2}}{N_*},
+\qquad n\ge2,\ N_*\ge6 ,
+\end{equation}
+where \(C_1=1+8B_0^2\max(1,\beta+2T)^2\) and the constant \(A\) depends only on \(\beta\), \(T\), \(J\)
+and \(\widehat J\).
+So for each fixed \(n\) the moment converges to \(\varrho(t)^n\) in mean and in probability, uniformly on
+compact time intervals, and the total mass is one. These are the moments of
+\(\varrho\,\delta_\varrho+(1-\varrho)\,\delta_0\). A measure on \([0,1]\) is determined by its moments, so
+the measures converge in the same sense.
+
+\emph{Part (ii), lower bound: polynomial moment filter.} The entropy is \(\int(-\ln x)\,d\nu\), and \(-\ln x\) is unbounded at zero, so weak
+convergence alone does not bound it. The proof uses the polynomial \((1-x)^K\): its integral against
+\(\nu\) is a combination of the first \(K+1\) moments, and it bounds the mass on \([0,\eta]\) from below
+up to \((1-\eta)^K\).
+
+\emph{Choice of degree \(K_N\) and resulting coefficient.} Choose the order \(K_N=\lfloor(\ln N_{\min}/(16C_1))^{1/2}\rfloor\). The bound uses moments up to
+order \(K_N+1\), and by Eq.~\eqref{eq:g4-envelope} their summed error satisfies
+\begin{equation}\label{eq:g4-poly}
+\frac{A\,2^{K_N}(K_N+2)^7e^{C_1(K_N+1)^2}}{N_{\min}}\ \longrightarrow\ 0.
+\end{equation}
+With \(\eta_N=\ln K_N/K_N\), the
+mass at eigenvalues below \(\eta_N\) is at least \(1-\varrho-1/K_N\) minus a vanishing random error.
+On that mass, \(-\ln x\ge\ln K_N-\ln\ln K_N\), and \(\ln K_N\) grows like
+\(\tfrac12\ln\ln N_{\min}\). This order is one sufficient choice that the envelope pays for (not the largest possible), yielding the coefficient \((1-\varrho)/2\) as a lower bound in
+probability and in mean.
+
+The upper bound has four steps. The state is the normalized thermofield vector at heat time and
+real time, \(\operatorname{vec}(K_t)/\sqrt{Z_g}\). Let \(P_L\) be the Taylor polynomial of degree \(L\) of \(K_t\).
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Rank.} The Hamiltonian has operator-Schmidt rank at most
+\(r_H=2+\binom{N_{\min}}2\) across the cut, so \(P_L\) has rank at most \(R_L=(r_H+1)^L\), and
+\(\ln R_L\le2L\ln N_{\min}\).
+\item \emph{Tail.} The Gaussian bound \(\mathbb E\,\tau H_g^{2k}\le(2k-1)!!B_0^{2k}\) gives, with
+\(c=B_0\sqrt{\beta^2/4+T^2}\), a Hilbert--Schmidt tail
+\(\bigl(\mathbb E\sup_{|t|\le T}\|K_t-P_L\|_{2,\tau}^2\bigr)^{1/2}\le b_L(c)\), and
+\(b_L^2\le4(2e^2c^2/(L+1))^{L+1}\) once \(L\ge8c^2\). This tail bound, not the replica envelope, is what
+the upper bound uses.
+\item \emph{Ledger.} For a pure state and any vector of Schmidt rank at most \(R\), projecting onto the
+rank-\(R\) support leaves outside mass \(p_{\rm out}\) at most the squared distance. Pinching does not decrease
+entropy, so \(S\le\ln R+\ln2+p_{\rm out}\ln d\), where \(d\le2^{N_{\min}}\) is the dimension of the smaller side. Since \(Z_g\ge D\), the squared
+distance to \(\operatorname{vec}(P_L)/\sqrt{Z_g}\) is at most \(\|K_t-P_L\|_{2,\tau}^2\).
+\item \emph{Degree.} Choose \(L_N=\max\{1,\lceil8c^2\rceil,\lceil8\ln N_{\min}/\ln\ln N_{\min}\rceil\}\)
+before the draw. Then eventually \(b_{L_N}^2\le4N_{\min}^{-4}\), so the leakage term is negligible, and
+\(\mathbb E\sup S\le2L_N\ln N_{\min}+O(1)=O(\ln^2N_{\min}/\ln\ln N_{\min})\). The entropy per Majorana
+tends to zero.
+\end{enumerate}
+
+\emph{Part (iii).} Here the regulator is \(\lambda\in(0,1]\), with \(q=e^{-\lambda}\). The uncoupled
+Hamiltonian \(H_0\) is the sum of the two banks' level-energy operators, which carry the fixed scale \(\Phi>0\), and
+\(H=H_0+V\) adds an interaction \(V\) proportional to a real coupling \(g\ne0\). \(\tau\) is now the
+trace of the native field, and \(z_\lambda=\tau(e^{-\beta H})\) the partition function before
+calibration. At finite \(\lambda\) the native field is not finite-dimensional, but its operators are
+bounded and its trace is a positive probability trace, so the partition function is finite at each
+regulator. The two divergences have different mechanisms.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \(d_{\rm int}=2\). The synchronized interaction field \(Y\) is symmetric, with \(\tau(Y^2)=1\) and
+\(\tau(Y^4)\le3\). By Cauchy--Schwarz, its spectral measure puts mass at least \(3/16\) on \(|Y|\ge1/2\), and by symmetry the spectral projection \(P\) of the tail on the side selected by the sign of \(g\),
+where the interaction is negative, has \(\tau(P)\ge3/32\). This projection
+exists before any heat comparison. Compress to the state \(\omega_P=\tau(P\,\cdot\,)/\tau(P)\). Jensen's
+inequality gives \(\omega_P(e^{-\beta H})\ge e^{-\beta\omega_P(H)}\), and positivity bounds the full trace
+below by \(\tau(P)\) times that. With the free bandwidth \(0\le H_0\le2/(\Phi\lambda^2)\) and \(\lambda^2\le|g|\Phi/8\), this gives
+\begin{equation}\label{eq:g4-zdiv}
+z_\lambda\ \ge\ \frac{3}{32}\exp\!\Bigl(\frac{\beta|g|}{4\lambda^4}\Bigr),
+\end{equation}
+which diverges as \(\lambda\to0\). The calibrated function divides by the
+square of the one-bank conversion factor, which is at most one, so Eq.~\eqref{eq:g4-zdiv} holds for it as well.
+\item \(d_{\rm int}=1/2\). Every term of the full coupling series is nonnegative, by the
+identical-colour Wick law. So the partition function is at least its second Duhamel term, whose
+coefficient is positive. Near collision the limiting one-bank kernel at heat times \(s\) and \(\beta-s\) obeys
+\(C(s,\beta-s)\ge c/s\) for a constant \(c>0\), and its square
+gives a lower bound of order \(1/\delta\) on the part of the integral with separation at least
+\(\delta\). The order of limits matters: fix \(\delta>0\), take the regulator limit, and only then let
+\(\delta\) tend to zero. The lower bound then diverges.
+\end{itemize} \(F_{22}\) is a ratio of
+normalized quantities, so a scalar shift of energy, which changes the partition function, cancels
+from it. The divergence therefore decides nothing about \(F_{22}\).

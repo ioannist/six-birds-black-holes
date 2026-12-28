@@ -1,0 +1,347 @@
+% Sources: the four-qubit source word and instruments in the Lean development (Access/Partner), the
+% passive-history and causal-boundary returns, the flagged-port return, the interior assembly, the
+% cut-indexed reader return; Section 6 of the paper.
+\section{AMPS-sector proofs}\label{app:e}
+
+This appendix proves the results of Section~\ref{sec:s06-shared}, of
+Appendices~\ref{sec:s06-order}, \ref{sec:s06-cech} and~\ref{sec:s06-kkr}, and of Appendices~\ref{sec:s06-passive}, \ref{sec:s06-interior} and~\ref{sec:s06-terminal}. The subsections follow the order of the
+statements in Appendix~\ref{app:o}; the shared-qubit test of Section~\ref{sec:s06-shared} is proved
+with the sum bound. The three
+physical realizations of Appendix~\ref{sec:s06-realizations} are treated in Appendix~\ref{app:j-1}. Most of the finite results follow from one explicit state, which \ref{app:e-1} writes down. The decoder floors for the complete terminal outgoing field in \ref{app:e-6} rest on one inequality, which we prove, and on the proof supplement for the three families.
+
+\subsection{The four-qubit source and the chronological obstruction}\label{app:e-1}
+
+This subsection writes down the state at cut two and proves Proposition~\ref{prop:chronology}.
+
+\emph{The state.} The source has a diary wire \(B\), a formation wire \(A\) and two blank wires
+\(C\) and \(D\). The diary holds \(|d_{\rm in}\rangle\), the formation qubit is purified by \(E_F\),
+and the blanks start in \(|0\rangle\). The word is \(H\) on \(B\), CX from \(B\) to \(C\), \(H\) on
+\(C\), and CX from \(C\) to \(D\). Following it through,
+\[
+|d_{\rm in}\rangle|00\rangle\ \mapsto\ \tfrac1{\sqrt2}\bigl(|0\rangle_B\,\Phi^+_{CD}
++(-1)^{d_{\rm in}}|1\rangle_B\,\Phi^-_{CD}\bigr),
+\qquad \Phi^\pm=\tfrac1{\sqrt2}(|00\rangle\pm|11\rangle).
+\]
+With \(E_F\) traced out, \(A\) is maximally mixed and independent of the rest. At cut two, \(C\) and
+\(D\) have left. Three facts follow.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item The pair \(AB\) is maximally mixed, so the Bell test on it returns YES with probability \(1/4\).
+\item Both \(\Phi^+\) and \(\Phi^-\) give equal \(Z\) values on \(C\) and \(D\). The exterior \(Z\)
+string is therefore \((u,u)\), with \(u\) a fair bit.
+\item \(X_CX_D\) is \(+1\) on \(\Phi^+\) and \(-1\) on \(\Phi^-\). The partner bit therefore equals
+the \(Z\) value of \(B\), and measuring it leaves \(B\) in \(|0\rangle\) or \(|1\rangle\).
+\end{itemize}
+
+\emph{Part (i).} In the raw experiment the Bell test acts on \(AB\) and the \(Z\) round on \(CD\);
+these commute, and the flag is independent of \(u\). The supported cells have mass
+\(\tfrac14\cdot\tfrac12=1/8\) for YES and \(\tfrac34\cdot\tfrac12=3/8\) for NO. In the
+partner-first experiment the partner bit \(t\) is fair. Given \(t\), \(B\) is in \(|t\rangle\) and
+\(A\) is maximally mixed, so YES again has probability \(1/4\), and \(u\) is again a fair bit. Each
+supported cell \((\text{flag},t,u)\) has mass \(1/16\) for YES and \(3/16\) for NO. Summing over \(t\)
+gives back the raw cells, zero cells included.
+
+\emph{Part (ii).} An exterior code with no gate layer measures \(C\), \(D\) and any fresh ancillas in
+\(Z\) at the end. Its complete raw record is the flag together with the string \((u,u)\) and zeros on
+the fresh wires. The two histories \((\text{YES},t=0,u=0)\) and \((\text{YES},t=1,u=0)\) have the same
+record, opposite partner values and mass \(1/16\) each. Every selector and every handler sees only the
+record, so none separates them. This holds for every ancilla cap and both diary inputs.
+
+\emph{Part (iii).} Apply \(H\) to \(C\) and to \(D\), measure both in \(Z\), and output the parity.
+Since \(H\otimes H\) maps \(X\otimes X\) to \(Z\otimes Z\), the effect for each parity outcome is the
+projector onto the matching eigenspace of \(X_CX_D\). So on every early density of the two wires this
+reproduces the outcome law of the partner measurement. It is a statement about effects and outcome
+laws only: the full \(Z\) measurement can also dephase within a parity eigenspace, so its post-measurement
+state need not be the binary Lüders output. It uses one gate layer, one measurement round, native
+depth two and no fresh ancilla.
+
+\emph{Part (iv).} Apply CX from \(C\) to \(D\), then \(H\) on \(C\). This undoes the last two gates of
+the source, sending \(\Phi^+_{CD}\) to \(|0\rangle_C|0\rangle_D\) and \(\Phi^-_{CD}\) to
+\(|1\rangle_C|0\rangle_D\). The state becomes
+\(\tfrac1{\sqrt2}(|0\rangle_B|0\rangle_C+(-1)^{d_{\rm in}}|1\rangle_B|1\rangle_C)\otimes|0\rangle_D\),
+the phase-Bell target on \(B\Cdec\) with \(\Cdec=C\). Wire \(D\) is returned to \(|0\rangle\) in a
+product, so discarding it acts as the identity on every reference. The decoder is the same for both
+inputs.
+
+\emph{Part (v).} Suppose one channel gave both outputs on the same \(B\). Its \(B\Cdec\) marginal
+would be a pure Bell state. A pure marginal forces a product with everything else, so the joint state
+of the flag, \(A\), \(B\) and \(\Cdec\) would be \(\sigma_{\text{flag},A}\otimes\Phi_{B\Cdec}\). Then
+\(B\) would be maximally mixed and uncorrelated with \(A\) on the YES branch. The specified YES block, however, is \(E/4\), where \(E\) is the YES projector of the bare Bell
+test on \(AB\) (Section~\ref{sec:s06}); it is a multiple of a pure entangled state of \(AB\). So no such channel exists. When
+the two operations act on disjoint physical factors, apply each to its own factor. The tensor product
+of the two channels is complete and leaves any outside reference untouched.
+
+\subsection{The Čech obstruction and all-cut logical encoding}\label{app:e-2}
+
+This subsection proves Proposition~\ref{prop:cech}.
+
+\emph{Part (i).} On each qubit, let \(N\) be the projector onto one fixed eigenvalue of \(Y\), so that it counts that outcome. The comparison
+cover uses the edge observables \(N_A+N_B\), \(N_B+N_R\) and \(N_A-N_R\). They satisfy the identity
+\((N_A+N_B)-(N_B+N_R)-(N_A-N_R)=0\) for every state. On the Bell pair \(\Phi^+\), \(Y\otimes Y=-1\), so
+the two \(Y\) outcomes always differ and exactly one is counted: every outcome of positive probability
+has edge value one on \(AB\) and on \(BR\). The pair \(AR\) is independent and maximally mixed. Its
+outcome in which \(R\) is counted and \(A\) is not has positive probability and edge value \(-1\). The datum is therefore \((1,1,-1)\). The
+coboundary of vertex values \((a,b,r)\) is \((a+b,\,b+r,\,a-r)\), with the signed restrictions read off
+the three observables.
+
+The functional \(c_1-c_2-c_3\) vanishes on every coboundary and equals one on
+the datum. So the class is nonzero, and its pairing with the three-edge cycle is one. Each restriction
+is plus or minus the identity, so every restriction is surjective. On any two edges, which form a
+forest, the datum lifts: set one vertex freely and solve along the two edges.
+
+\emph{Part (ii).} The adapter builds a three-qubit Hermitian matrix from three pair matrices \(X\)
+on \(AB\), \(Y\) on \(BR\) and \(Z\) on \(AR\) by inclusion and exclusion. It adds the three pair
+matrices tensored with \(\tfrac12 I\) on the missing qubit, subtracts the double-counted one-body
+marginals, and restores the common trace. Tracing out \(R\) gives
+\begin{equation*}
+\operatorname{tr}_R(\rho_{\rm ext})
+= X + (Z_A-X_A)\otimes\tfrac12 I_B + (\operatorname{tr}X-\operatorname{tr}Y)\tfrac14 I,
+\end{equation*}
+where \(X_A,Z_A\) are the \(A\)-marginals and the \(\tfrac12 I_A\otimes Y_B\) term cancels the
+subtracted \(B\)-marginal. When the pair matrices agree on their shared one-body marginals and traces,
+\(Z_A=X_A\) and \(\operatorname{tr}X=\operatorname{tr}Y\), so the \(AB\) marginal is exactly \(X\);
+cyclically, the \(BR\) and \(AR\) marginals are \(Y\) and \(Z\). The Bell, Bell and independent data
+all have one-body marginal \(I/2\), so the adapter gives a Hermitian extension with all three marginals.
+
+It is not positive. Suppose a density \(\rho\) had a Bell pair as its marginal on qubits one and two. A
+pure marginal forces a product, \(\rho=\Phi\otimes\sigma\). Then the marginal on qubits one and three
+would be \(\tfrac12I\otimes\sigma\), which is not a Bell pair. So no positive density has Bell marginals
+on two pairs sharing a qubit, with or without the third marginal.
+
+\emph{Part (iii).} Physical encoding attaches the formation word and the blank wires to the diary.
+The schedule then applies its unitary word, and selection traces out everything outside the chosen
+access. Logical encoding with selection is the same composite, grouped differently: first the
+preparation channel on the diary, then evolution and selection. Composition of channels is
+associative, so the two routes agree on every matrix. Attaching fixed states and applying unitaries
+is an isometry, at every cut. At the terminal cut the radiation is the whole register. The compiled
+inverse undoes the schedule's unitary and discards the formation and blank wires. That returns the
+diary for every formation word, because those wires then carry only the formation word and the blanks,
+in a product with the diary.
+
+\subsection{The shared-qubit test and the sum bound}\label{app:e-4}
+
+This subsection proves Propositions~\ref{prop:sharedqubit} (main text, Section~\ref{sec:s06-shared})
+and~\ref{prop:sumbound} (Appendix~\ref{sec:s06-kkr}). Write \(P_2\) for the target projector on \(B\Cdec\), a two-qubit maximally entangled projector. Write
+\(Q\) for the Bell projector on \(AB\), the YES projector \(E\) of Section~\ref{sec:s06}, and
+\(P=I_A\otimes P_2\), both as projectors on the three qubits,
+and \(R=I-Q\). Then
+\begin{equation}\label{eq:i3-bell-alg}
+QPQ=\tfrac14Q,\qquad PQP=\tfrac14P .
+\end{equation}
+Indeed, with \(Q_2=|\Phi^+\rangle\langle\Phi^+|_{AB}\), so that \(Q=Q_2\otimes I_{\Cdec}\), we have
+\(QPQ=Q_2\otimes M\), where \(M=\langle\Phi^+_{AB}|P|\Phi^+_{AB}\rangle=\tfrac12\operatorname{tr}_BP_2\) acts on
+\(\Cdec\). This is \(\tfrac14I\) because \(P_2\) is maximally entangled; the other identity is the same
+computation.
+
+\paragraph*{Proposition~\ref{prop:sharedqubit} (the shared-qubit test).}
+\emph{Part (i).} The bound of Appendix~\ref{app:a-6} applies with the diary-dependent target \(P_2\) in
+place of \(\Phi^+\). The YES block, of mass \(1/4\), fixes a pure Bell state on \(AB\) for the state conditioned on YES,
+so the conditional overlap on that branch is \(1/4\). On the NO branch, of mass \(3/4\),
+\(PQP=\tfrac14P\) gives a conditional overlap of at most \(3/4\). The total is at most
+\(\tfrac14\cdot\tfrac14+\tfrac34\cdot\tfrac34=5/8\).
+
+\emph{Part (ii).} Run the decoder of \ref{app:e-1}(iv) and then the Bell test. Before the test the state of \(AB\Cdec\) is \(\tfrac12I_A\otimes P_2\), and the computation of
+Appendix~\ref{app:a-6} gives overlap \(5/8\) at each input's own phase. After the test, the \(B\Cdec\) state is
+\(\tfrac58P_2+\tfrac18(I_4-P_2)\). It commutes with \(P_2\), so its half-trace distance from the target
+is exactly \(1-\tfrac58=\tfrac38\).
+No completion can do better, since the distance from a pure target is at least one minus the overlap.
+One channel is optimal at each input's own phase. The worst-input optimum and every fixed-prior
+optimum therefore coincide at \(5/8\).
+
+\emph{Part (iii).} Let the candidate's flagged output be within \(\epsilon_{AB}\) of the specified one.
+The specified face of the YES branch is the range of \(Q\), and that of the NO branch is the range of
+\(R\). Let \(p_{\rm yes}\) be the YES mass, and \(\ell_{\rm yes}\), \(\ell_{\rm no}\) the masses each branch
+puts on its wrong face. Then \(\ell=\ell_{\rm yes}+\ell_{\rm no}\le\epsilon_{AB}\), and
+\(|p_{\rm yes}-\tfrac14|\le\epsilon_{AB}\). Compress each branch state by \(Q\) and \(R\). The diagonal
+terms use Eq.~\eqref{eq:i3-bell-alg} (giving \(RPR\le\tfrac34R\)), and yield
+\begin{equation}\label{eq:i3-robust}
+\tfrac14p_{\rm yes}+\tfrac34(1-p_{\rm yes})+\tfrac12(\ell_{\rm yes}-\ell_{\rm no})\le\tfrac58+\epsilon_{AB}.
+\end{equation}
+The cross terms involve \(QPR\) and its adjoint. Since
+\(\|QPR\|^2=\|QP(I-Q)PQ\|=\|\tfrac14Q-\tfrac1{16}Q\|=\tfrac3{16}\), we have \(\|QPR\|=\sqrt3/4\). By
+Cauchy--Schwarz each branch's cross terms are at most \(2\cdot\tfrac{\sqrt3}4\) times the square root of
+the product of its two face masses. Summing the two branches, and applying Cauchy--Schwarz again, gives
+at most \(\tfrac{\sqrt3}2\sqrt{\ell(1-\ell)}\le\sqrt{3\epsilon_{AB}}/2\). The distance bound follows, since the distance from a pure target is at
+least one minus the overlap.
+
+\emph{Part (iv).} Attach to the decoded state a flag drawn independently, YES with probability
+\(1/4\). The \(AB\) marginal and the flag frequencies are unchanged, and the \(B\Cdec\) overlap stays
+one. The flagged blocks, however, are wrong: each is a quarter or three quarters of the unflagged
+state rather than \(E/4\) and \((I_4-E)/4\).
+
+\paragraph*{Proposition~\ref{prop:sumbound} (the sum bound).}
+For any two nonzero projections, \(\|P+Q\|=1+\|PQ\|\). For the two Bell projectors \(P,Q\) above,
+\(\|PQ\|^2=\|QPQ\|=1/4\). So
+\(\|P+Q\|=3/2\), and \(\operatorname{tr}\rho(P+Q)\le3/2\) for every density \(\rho\) of three
+qubits.
+
+\subsection{Passive records and causal agency}\label{app:e-3}
+
+This subsection proves Proposition~\ref{prop:passive}.
+
+\emph{Part (i).} Given the exterior string \((u,u)\), the state of \ref{app:e-1} puts \(B\) in the \(X\)
+eigenstate with eigenvalue \((-1)^{d_{\rm in}+u}\). Write \(x\) for that \(X\) value of \(B\), and
+\(\bar x\) for the opposite one. In the refined experiment, \(A\) is maximally mixed, so it is
+\(|x\rangle\) or \(|\bar x\rangle\) in the \(X\) basis with probability \(1/2\) each. In the \(X\)
+basis, \(\Phi^+=\tfrac1{\sqrt2}(|{+}{+}\rangle+|{-}{-}\rangle)\).
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item If \(A\) is \(|\bar x\rangle\), then \(|\bar x x\rangle\) is orthogonal to \(\Phi^+\). The test
+returns NO with certainty, and the \(X\) reading is \((\bar x,x)\).
+\item If \(A\) is \(|x\rangle\), the test returns YES or NO with probability \(1/2\) each. On either
+flag the post-test state gives the \(X\) readings \((x,x)\) and \((\bar x,\bar x)\) with equal
+weight, so each of these four cells has mass \(1/8\).
+\end{itemize}
+So in the raw law the event ``NO, with unequal \(X\) values'' has probability \(1/2\), and on it the
+\(X\) value of \(B\) is always \(x\). In the partner-first experiment \(B\) is first put in a \(Z\)
+eigenstate, so \(AB\) is \(\tfrac12I\otimes|z\rangle\langle z|\), whatever \(u\). The YES flag has mass
+\(1/4\), and its post-test state \(\Phi^+\) again gives the two equal readings \(1/8\) each. The NO
+flag has mass \(3/4\): its equal readings again have \(1/8\) each, and the two unequal readings have
+\(1/4\) each. So, for each \(u\) and each diary input, the two laws agree on the six equal-reading and
+YES cells, and differ only on the two NO cells with unequal readings, where they are
+\((\tfrac12,0)\) against \((\tfrac14,\tfrac14)\). The TV distance is
+\(\tfrac12\bigl(|\tfrac12-\tfrac14|+|0-\tfrac14|\bigr)=1/4\) for each \(u\). The exterior flag \(u\) is a
+fair bit common to the two experiments and recorded in both, so averaging over it keeps the
+distance at \(1/4\). For a single passive map, the triangle inequality
+makes the two approximation errors sum to at least this distance.
+
+\emph{Part (ii).} Let the instrument draw a fair setting and record it. On one setting it runs the
+raw experiment; on the other it measures the partner first and forgets the result. Each conditional
+law is then exactly the required one.
+
+\emph{Part (iii).} Take the two inputs \(|00\rangle\) and \(|10\rangle\) of \(AB\). Both have
+\(B=|0\rangle\), so the exterior sees the same state. The nonselective binary Lüders channel maps
+\(|00\rangle\) to a mixture of \(\Phi^+\) and \(\Phi^-\), each with \(B\) marginal \(I/2\). It leaves
+\(|10\rangle\), which is orthogonal to \(\Phi^+\), unchanged, with \(B\) marginal
+\(|0\rangle\langle0|\). An exterior simulation gives the same output \(\sigma\) on both inputs. The
+half-trace distance between \(I/2\) and \(|0\rangle\langle0|\) is \(1/2\), so by the triangle
+inequality \(\sigma\) is at distance at least \(1/4\) from one of them. The conclusion about a
+physical exterior uses, in addition, that \(A\) is inside and \(B\) required outside at the stated
+time; the matrix computation alone does not give that.
+
+\subsection{The non-isometric interior map}\label{app:e-5}
+
+This subsection proves Proposition~\ref{prop:interior}.
+
+\emph{The channel.} The complete channel has the two Kraus operators \(K_0=[I_2\ 0]\) and
+\(K_1=[0\ R]\). It keeps the left block, rotates the right block by \(R\), and adds the two. Since
+\(R^{\mathsf T}R=I_2\), we have \(K_0^\dagger K_0+K_1^\dagger K_1=I_4\).
+
+\emph{Part (i).} Take \(u=\tfrac15(1,-2,4,2)\) and \(v=\tfrac15(4,2,-1,2)\). Both are unit vectors,
+and they are orthogonal. The right block of \(u\) is rotated to \(\tfrac15(4,2)\), the left block of
+\(v\); the right block of \(v\) is rotated to \(\tfrac15(1,-2)\), the left block of \(u\). So both
+outputs equal
+\[
+\frac1{25}\begin{pmatrix}17&6\\6&8\end{pmatrix}.
+\]
+The projector onto the first basis vector has expectation \(1/25\) on \(u\) and \(16/25\) on \(v\).
+
+\emph{Part (ii).} On the span of the first two basis vectors, \(K_1\) vanishes and \(K_0\) is the
+identity, so the channel returns every density there unchanged.
+
+\emph{Part (iii).} Each radius is computed from its definition: the least, over the allowed centres,
+of the largest absolute loss over the inputs that share a key.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Low.} The two basis inputs have distinct keys and their correct centres are allowed:
+radius \(0\).
+\item \emph{Pair.} \(u\) and \(v\) share a key. With centres \(1/25\) or \(16/25\) only, the worst
+loss is \(15/25=3/5\). With the midpoint \(17/50\) also allowed, it is \(3/10\).
+\item \emph{Fixed raw key.} The raw output \(V\) sends the first basis vector, \(u\) and \(v\) all to
+\((1,0)\). That group has the single centre \(1\), so \(u\) has loss \(24/25\).
+\item \emph{Fixed channel key.} The colliding pair is one fibre with the single centre \(1\). Again
+\(u\) has loss \(24/25\).
+\item \emph{Product centres.} The basis fibres are exact. The pair fibre has the centres \(1/25\) and
+\(16/25\), so its worst loss is \(3/5\).
+\end{itemize}
+
+\emph{Part (iv).} The four descriptions are the projectors onto the normalized columns of \(V\):
+\((1,0)\), \((0,1)\), \(\tfrac15(3,4)\) and \(\tfrac15(4,-3)\). The acquisition fills its buffer in two classical stages, with the two history bits \(a\) and \(b\).
+A fixed terminal compiler, the same for every history, sends the pair to the index \(i=2a+b\) and the
+index to the \(i\)-th projector. The store writes six lanes: a control lane, one lane holding the two
+bits of the index, and four empty lanes. The loader sees only these six lanes. It parses the control
+lane, rejects any payload that is not two bits, and rebuilds the index and hence the projector. Since
+\(2a+b\) determines \(a\) and \(b\), reading the loaded record returns both history bits. No source label
+is consulted at any step. This is a
+statement about a classical description, not about the Hilbert dimension of the sector or about
+discriminating inputs.
+
+\subsection{The terminal outgoing field and the earlier live outputs}\label{app:e-6}
+
+This subsection proves the inequality behind the floors of Proposition~\ref{prop:terminal-field} and
+outlines the rest. We first establish the general private-copy overlap bound and derive the decoder
+floors of clauses~(ii) and~(iii), then verify the spectator-vacuum preservation of clause~(i), and
+close with the compensated-idle control of Remark~\ref{rem:compensated-idle}.
+
+\emph{The inequality.} Let \(\omega\) be a normal state on an algebra that contains a downstream
+algebra, the one the decoder may use, and the operators on a reference of dimension \(d\), the two
+commuting. Let \(P_0,\ldots,P_{d-1}\) be orthogonal private-copy projections summing to the identity
+and commuting with both. Write \(m=\omega\bigl(I-\sum_sP_s\otimes|s\rangle\langle s|\bigr)\) for the
+probability, in the joint downstream law of private copy and reference, that they disagree. Let
+\(\sigma\) be the output of any normal decoder from the downstream algebra to a system of dimension
+\(d\), acting as the identity on the reference. Then the overlap of \(\sigma\) with the maximally entangled state is at most
+\begin{equation}\label{eq:i6-overlap}
+\frac1d\Bigl(1+(d-2)m+2\sqrt{(d-1)m(1-m)}\Bigr).
+\end{equation}
+\emph{Proof.} Split \(\sigma=\sum_s\sigma^{(s)}\), where \(\sigma^{(s)}\) inserts \(P_s\) on both
+sides of \(\omega\) before decoding (valid by commutation). Since the decoder is unital and leaves the
+reference untouched, the reference weight \(q_{s;a}\) of value \(a\) in \(\sigma^{(s)}\) is
+\(\omega(P_s\otimes|a\rangle\langle a|)\). Put \(M_s=q_{s;s}\) and \(L_s=\sum_{a\ne s}q_{s;a}\), so
+\(\sum_sM_s=1-m\) and \(\sum_sL_s=m\). Positivity gives
+\(|\langle aa|\sigma^{(s)}|a'a'\rangle|\le\sqrt{q_{s;a}q_{s;a'}}\), and Cauchy--Schwarz over the
+\(d-1\) indices \(a\ne s\) yields
+\begin{equation*}
+\frac1d\sum_s\sum_{a,a'}\langle aa|\sigma^{(s)}|a'a'\rangle
+\ \le\ \frac1d\sum_s\Bigl(\sqrt{M_s}+\sqrt{(d-1)L_s}\Bigr)^2.
+\end{equation*}
+Expanding the square and applying Cauchy--Schwarz over \(s\) yields Eq.~\eqref{eq:i6-overlap}.
+
+\emph{The floors.} The half-trace distance between two states is at least the difference of their
+overlaps with any projector. Take the Bell projector, and compare the earlier state, whose overlap is \(f\), with the decoder's
+output. The early overlaps \(f\) and the disagreement masses \(m\) are calibrated hypotheses, each
+within \(1/64\). For \(F\) or \(D\) alone, \(d=2\), with \(f\ge1-\tfrac1{64}\) and
+\(m\le\tfrac1{64}\). The bound is \(\tfrac12+\sqrt{m(1-m)}\), so the error is at least
+\[
+\tfrac{63}{64}-\tfrac12-\tfrac{\sqrt{63}}{64}=\tfrac{31-\sqrt{63}}{64}>\tfrac13 .
+\]
+For the pair, \(d=4\). A union bound over the two pairs adds the allowances, so \(f\ge1-\tfrac2{64}\) and
+\(m\le\tfrac2{64}\). The allowance for \(F\) here counts its recapture and reissue through cut four,
+although no logical gate acts on \(F\) there. The
+bound is \(\tfrac14+\tfrac m2+\tfrac{\sqrt3}2\sqrt{m(1-m)}\), so the error is at least
+\[
+\tfrac{62}{64}-\tfrac14-\tfrac1{64}-\tfrac{\sqrt{93}}{64}=\tfrac{45-\sqrt{93}}{64}>\tfrac12 .
+\]
+
+\emph{What the proof supplement supplies.} The floors are applied to the complete terminal algebra
+through a specified word. Its six ticks, two Pauli rounds and one gate end at clock six with the single
+native round that measures \(X_F\) and \(X_D\). That round makes four commuting private-copy projections,
+completed by a failure convention so that they sum to the identity. The application then needs three
+inputs, which the proof supplement supplies on each of the three families.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Same quantities in both histories.} The exact guarded pullback, carried through clock six,
+shows that the early Bell overlaps and the disagreement masses are identical in the history the floor
+concerns and in the comparison history.
+\item \emph{Commutation with the complete terminal algebra.} After clock six the private copies sit in
+detached material holds. Later public copies act through separate diagonal bits, the last launches act
+only on fresh writers, and the final map carries free exterior fields with no material contact. So
+the private copies commute with every outgoing observable, including the complementary ones, and with
+every public record and reference.
+\item \emph{Calibration.} The \(1/64\) allowances above are hypotheses of the result, not
+consequences of it.
+\end{itemize}
+For part (i), the reader's spectator modes are compared with their vacuum. With \(k\) spectator modes, the
+mean of their total occupation is at most \(k\delta\) at every mark, so the probability that the modes are
+not all in the vacuum is at most \(k\delta\). Gentle projection onto the joint vacuum then moves the joint
+record and reference state by at most \(\sqrt{k\delta}+k\delta/2\) in half-trace distance. Adding this
+amount to the baseline ledger of record and reference errors gives a bound on the total distance, that is,
+the half-trace distance in the full comparison of records and references.
+
+Each of the five witnesses then has its own estimate and its own margin. The probability of a test outcome,
+which is the expectation of an effect between zero and one, changes by at most the total distance if the
+states compared have equal total weight. A purity changes by at most twice the total distance, while the
+entropy witness uses the bound on the mean occupation. If a witness is conditioned on a public record, its
+states are the normalized blocks of that record, one from each of the two states compared. The distance
+between these two blocks is at most twice the total distance divided by the smallest positive ideal
+probability of a record. The total distance is chosen small in comparison with this probability, so the
+distance between the two blocks is small too.
+
+\emph{Remark~\ref{rem:compensated-idle} (compensated-idle control).} In the compensated-idle control no private copy is
+made, and the same induction carries both Bell pairs to future null infinity with overlap at least
+\(1-2e_{\rm tot}\).

@@ -1,0 +1,115 @@
+{
+  "accepted_full_S": {
+    "path": "bridges/replica/gravitational_return/ORIGINAL_FSTAR_FULL_S_SIGN_RETURN_v01.json",
+    "sha256": "e169698e5199ebdfd51e3742ecc22387031221e559106c1931f0e69042417e01",
+    "status": "Carried unchanged; no re-evaluation or repeated review"
+  },
+  "accepted_results": {
+    "actual_contour_applicability": "Dimension-uniform nonautonomous coupled spectral/Schur flow is onto the WHOLE original compact contour and equals the original Schur-ratio path at the native source. Weak outlier fractions pay the Jacobian defect.",
+    "actual_native_gradient": "The full physical cyclic B-gradient Kstar is selfadjoint and kappa=phi(Kstar^2)>0, using the complete MS action, Lie/parity noncancellation and analytic source faithfulness. No rational/decimal lower certificate for kappa.",
+    "actual_source_extremality": "Original source is a factor; its bounded universal trace is extreme. Assumed annealed word selection forces all finite normalized-trace products and fixed continuous A-square kernels to return.",
+    "conditional_relaxation": "Under the selection premise, liminf D^-2 E Var_(B|A)(Wprime_0)>=kappa^2/M>0, with a finite dimension-independent explicit majorant expression M.",
+    "fixed_order_limit": "Derivative-compatible polynomial approximation of smooth cutoff via Fourier/Duhamel and analytic kernels via fixed Dunford contours; no sampled operator-norm concentration or differentiated unproved free-energy limit.",
+    "strengthened_necessary_test": "Under selection, H_MS[fstar]>=limsup D^-2 E Var_(B|A)(Wprime_0)>=kappa^2/M>0. The generator Fisher limit Ephi(Kstar)>0 and H_MS[fstar]*Ephi(Kstar)>=kappa^2."
+  },
+  "accepted_source_import": {
+    "path": "bridges/replica/gravitational_return/MICRO_SOURCE_AND_EIGHT_POINT_RETURN_v01.json",
+    "sha256": "081a9b80509f74ab491446da1f437f2d05816ccc86b1bfd1ed0c993b07be8672",
+    "status": "Carried unchanged, including verified all-word import dependence"
+  },
+  "artifact_sha256": {
+    "review/P6_REPLICA_SOURCE_SELECTION_FISHER_REVIEW_v01.md": "3735e89a0f45a3fab3f99ba610bbe51fb61f06c8cdd6a11c4a1218036f78ac9d",
+    "review/execution/P6_SOURCE_SELECTION_FISHER_ACCEPTANCE_INPUT_20261107_v01.json": "5fce4cce2b3838d48b34b535904b4555b0582e56777d58687f26733d7f81356b",
+    "review/execution/P6_SOURCE_SELECTION_FISHER_REVIEW_DELTA_20261107_v01.json": "1171eeea409736c0d426d31fe6191cd82e623cb48654b14a37a7ced3320b2675",
+    "review/work/P6_REPLICA/source_selection_conditional_fisher_return_v01.md": "2b3cd700ecc197c97fd8968c0c4b506906731747f8837481f687368689ad6f95",
+    "review/work/P6_REPLICA/source_selection_conditional_fisher_return_v02.md": "528e99ee77c8d5b567345746e54913fd816c1d3405447ffaca87cf759b97de5c",
+    "review/work/P6_REPLICA/source_selection_conditional_fisher_toy_v01.json": "f95c535e561bbd1adef6e34b6f165a82a911d346767523de9c46e76b43bfd138",
+    "review/work/P6_REPLICA/source_selection_conditional_fisher_toy_v01.py": "7fefda936682bacda46ce1b19c6d071cf2b6f0378618916881eccd929341781e",
+    "review/work/P6_REPLICA/source_selection_coupled_flow_return_v01.md": "10d48765d6e2b0fb15a4ee60b6a9d2948dd2f88be1c2aa136f58ff5bbad3f4e2",
+    "review/work/P6_REPLICA/source_selection_factorial_native_return_v01.md": "8cde3b985d6e4b8da681c11be7633261fb91d6945455a8416cabe07678077912",
+    "review/work/P6_REPLICA/source_selection_score_analytic_faithfulness_v01.md": "606f8fe5d577c69f000e964e98733ed151861e97549085f1c5e9693c3e06d12d",
+    "review/work/P6_REPLICA/source_selection_score_controls_v01.json": "e80997ea93fe3f4bcde64a2e69ddf30d136beebb33948357ab6da7addd85d019",
+    "review/work/P6_REPLICA/source_selection_score_controls_v01.py": "2b5a10b08c97062d5d2491ef89fc7a1777ba4039e8e154820a5efe5e454c5070",
+    "review/work/P6_REPLICA/source_selection_score_obstruction_v01.md": "fa58a9de5ea9a4f8f546b865c1269d929a2f8ad6ae2cdc2c506c01df30b3d1f4"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "explicit_selection_premise": "E tr_D w(A_D,B_D) -> phi(w(A,B)) for every fixed noncommutative word w. This premise is NOT proved here.",
+  "focused_checks": {
+    "bindings_and_syntax": "99a49d: nine pinned new inputs, two script ASTs, two JSON files; unchanged accepted source and full-S hashes",
+    "new_fisher_toy_execution": "ac2c67: exit 0/PASS; all 105 exact GUE Wick pairings; sharp limit 9/4; real-Hermitian Fisher identity; negative divergence control",
+    "review_delta": "926f69: sole real/complex trace qualifier in NEW Fisher v02; old pinned v01 unchanged",
+    "score_controls": "New exact actual B-marginal grade-six derivative and Lie identities; author exit 0; immutable output inspected without replay",
+    "toy_scope": "Normalization control only; NOT a substitute native source or physical-q lower enclosure"
+  },
+  "foundation": "Written mathematical proofs plus exact scalar/matrix normalization controls; not a new Lean formalization.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Target gain on these specified unpaid source-selection children; original selection itself remains unresolved.",
+  "independent_review": {
+    "accepted_parent_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_SOURCE_SELECTION_FISHER_REVIEW_v01.md",
+    "reasoning": "high",
+    "remaining_corrections": 0,
+    "sha256": "3735e89a0f45a3fab3f99ba610bbe51fb61f06c8cdd6a11c4a1218036f78ac9d",
+    "sole_scoped_correction": "Section 4 equation (13): real trace for total Hermitian-preserving map; complex trace for individual UHW summands. Closed in v02 by bounded diff only.",
+    "verdict": "ACCEPT consuming v02"
+  },
+  "new_Lean_builds": 0,
+  "new_Lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Decide actual native/Gibbs selection for the SAME compact MS candidate: construct its global weak-moment selection return, or a same-source quantitative lawful obstruction strong enough to decide the question. The accepted strict but unquantified correction and H_MS*Ephi>=kappa^2 are necessary tests, not selection or instability. Do not add more score-existence lemmas, toy families, full-S/sector/tail refinements or duplicate accepted reviews without a decision-strength consumer. Original normalized continuum JT/Einstein/UV/saddle, physical source/evaporation/clock/radiation/observer recognition, matched finite/island rows, independence/exposure and external C2/C4 remain open. No paper writing.",
+  "not_proved": [
+    "Actual compact Gibbs/native selection premise",
+    "A positive rational or decimal enclosure for the native score norm",
+    "A dominance or instability conclusion deciding selection",
+    "Universal or UV-uniform Hessian positivity",
+    "Normalized continuum JT/Einstein/genus/UV/saddle return",
+    "Physical evaporation/clock/radiation/observer recognition",
+    "Actual matched supported finite and island rows",
+    "WCE exposure/source independence",
+    "External C2/C4 delivery and applicability",
+    "Full original goal completion"
+  ],
+  "novelty": "Unverified against the literature; standard IBP, Cauchy, extremal-barycenter and holomorphic laws are not claimed as discoveries.",
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "paid_subobligations": [
+    "NativeDensitySelection equation (8) product-return applicability under the sole annealed-selection premise",
+    "NativeDensitySelection equation (11) whole-contour coupled-flow/Jacobian applicability",
+    "Full physical cyclic-score noncancellation and actual native positive norm for one explicit endpoint direction",
+    "Strict positive D^2-scale conditional-relaxation lower bill in equations (12)-(14), conditional on selection"
+  ],
+  "parameters": {
+    "Q": "(q,q^2,q^4)",
+    "contour": "||A_D||<=2/sqrt(1-q), ||B_D||<=4/sqrt(1-q)",
+    "direction": "fstar(a)=R_A(1-(a/R_A)^2)(1+a/R_A)",
+    "potential": "SAME actual entire MS potential",
+    "q": "Every individual fixed 0<q<1; no uniform UV assertion",
+    "source": "SAME original probability-normalized mixed-q fields and trace"
+  },
+  "recorded_utc": "2026-11-07T03:21:27.463648+00:00",
+  "schema": "accepted-native-source-selection-conditional-fisher-return-v1",
+  "scope": "Actual fixed-q mixed source; strict D^2 conditional relaxation bill and strengthened necessary native/Gibbs selection test, conditional on the candidate annealed word selection.",
+  "status": "accepted_component"
+}

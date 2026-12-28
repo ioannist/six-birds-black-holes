@@ -1,0 +1,142 @@
+{
+  "Lean_Python_interpreter_equivalence_newly_proved": false,
+  "claims": [
+    {
+      "boundary": "Admission contains causal syntax and fixed resource bounds only; choices are a Sigma, not simultaneous incompatible outcomes.",
+      "claim": "Exact source/target-independent finite experiment class and complete free handlers",
+      "roots": [
+        "Contexts.context_coverage_bounds",
+        "Contexts.idle_spec",
+        "Contexts.endClock_eq_tick_count",
+        "Contexts.handler_coverage",
+        "CompiledContexts.whole_handler_return"
+      ]
+    },
+    {
+      "boundary": "All private Kraus indices are summed; arbitrary off-diagonal Ref/E_F blocks remain. Prefix continuation retains the pool.",
+      "claim": "Actual chronological instrument on the original source, fresh zero pool and final trace",
+      "roots": [
+        "TemporalSource.program_reference_branch",
+        "TemporalSource.realized_reference_branch",
+        "CompiledContexts.family_reference_branch",
+        "Layer.compiled_branch_return"
+      ]
+    },
+    {
+      "boundary": "Full support is constructed from idle/nonempty finite syntax; no desired access, source or target equality is assumed.",
+      "claim": "Independent complete-context choice and actual coupled host",
+      "roots": [
+        "CompiledContexts.setting_positive",
+        "CompiledContexts.source_setting_independent",
+        "CompiledContexts.context_law_return",
+        "OperationalView.joint_weighted_state",
+        "OperationalView.supported_state_return",
+        "Layer.supported_formation",
+        "Layer.joint_quantum_return"
+      ]
+    },
+    {
+      "boundary": "This is a full visible chronology law. No iteration of one current-view conditional table is asserted.",
+      "claim": "Actual history-conditioned temporal law, including zero histories",
+      "roots": [
+        "HistoryRows.chain_return",
+        "ChronologyRows.project_final_faithful",
+        "ChronologyRows.actual_prefix_mass",
+        "ChronologyRows.chronology_chainLaw_eq",
+        "Layer.whole_history_return"
+      ]
+    },
+    {
+      "boundary": "Runtime description input is only clock, faithful characteristic-polynomial key and local-law bins. Exact statistical coordinates are not a one-shot joint measurement oracle.",
+      "claim": "Saturated original-clock and actual post-history descriptions on the same physical source",
+      "roots": [
+        "OriginalDescriptions.original_saturation",
+        "OriginalDescriptions.local_coordinate_from_actual_record",
+        "OperationalView.view_coordinates",
+        "OperationalView.supported_implementable_iff_fiber",
+        "Layer.bare_context_source_join",
+        "Layer.post_description_saturation",
+        "Layer.same_current_return"
+      ]
+    },
+    {
+      "boundary": "The next observation is explicitly declared on the same carrier. No autonomous coarse dynamics, island agreement or zero deficit is an admission condition.",
+      "claim": "All total macro tables admitted; actual rows derived by disintegration",
+      "roots": [
+        "Layer.CandidateKernel",
+        "Layer.actualKernel",
+        "Layer.actual_kernel_disintegration",
+        "Layer.actual_kernel_null"
+      ]
+    },
+    {
+      "boundary": "The literal native alphabet is Radiation_t plus Fin a. The old Radiation-only P285 word is not silently identified with Radiation_t plus Fin 0.",
+      "claim": "Actual non-Clifford original interpretation and old native alphabet return",
+      "roots": [
+        "NativeEvolution.tick_word_legal",
+        "NativeEvolution.prefixMatrix_step",
+        "NativeEvolution.bare_reference_branch",
+        "TemporalNativeReturn.native_word_reference_branch",
+        "TemporalNativeReturn.native_word_handler",
+        "Layer.native_post_description_saturation",
+        "Layer.native_original_prefix_return"
+      ]
+    },
+    {
+      "boundary": "Accepted parent controls retain their original carriers and reviews. The new exact common-source witness separately instantiates profile/record separation, measurement backaction and retained-ancilla continuation in the new class.",
+      "claim": "Strictness and discriminating controls",
+      "roots": [
+        "Layer.strictness_controls",
+        "Layer.actual_hawking_mismatch"
+      ]
+    }
+  ],
+  "criterion": "Admissibility, saturation and strictness established independently of source/target; nonempty instances and discriminating fixtures.",
+  "exact_witness": {
+    "artifact": "certificates/layer_join_v1.json",
+    "checker": "scripts/check_layer_join.py",
+    "contract": "closure/layer/TOY_MODEL.md",
+    "controls": [
+      "same full spectrum and all one-body densities but different actual native record laws",
+      "same current density but different subsequent interferometric records",
+      "visible insertion changes certainty to one half",
+      "private two-Kraus insertion has no extra visible outcome",
+      "retained ancilla copy/uncompute restores certainty",
+      "premature ancillary trace/re-prepare gives one half",
+      "all whole Boolean handlers and all null histories checked"
+    ],
+    "producer": "src/six_birds_bh/layer_join.py",
+    "receipt": "review/execution/P9_LAYER_v01/LAYER_JOIN_a1.json",
+    "reproduce": "make layer-join",
+    "source": "Bell plus/minus on physical 0,1 times an untouched Bell pair on Ref,physical2; identity schedule, actual emitted-wire order 0,1,2."
+  },
+  "finite_evidence_grade": "Actual source-bound whole-Kraus producer checked against independent exact density-entry chronology; general quantum compiler and returns are Lean checked. No new Lean JSON interpreter equivalence is claimed.",
+  "full_goal_complete": false,
+  "full_goal_status": "active_incomplete",
+  "milestone": "P9.LAYER",
+  "milestones_accepted_before_this_candidate": 75,
+  "retained_original_consumers": [
+    "P9.TRANSLATION",
+    "P9.SMOOTHNESS",
+    "P9.INDEPENDENCE",
+    "P9.EXACT",
+    "P9.APPROX",
+    "P9.RESIDUE",
+    "P9.AUDIT",
+    "P7.C2_ADAPTER",
+    "P7.C4_ADAPTER"
+  ],
+  "review_policy": "One independent original-criterion acceptance review only after final relevant compiler/model/source checks. Accepted unchanged parent reviews carry without rerun.",
+  "schema": "bh-formed-exterior-layer-results-v1",
+  "source_independence_scope": "Syntax, full-support setting and admissible class do not inspect a source/target conclusion. The independent recognition-source witness A and X and not Gamma remains P9.INDEPENDENCE.",
+  "source_scope": "Arbitrary correlated finite original inputs and every declared legal finite schedule; literal non-Clifford NativeSchedule interpretation is also constructed. Gravitational observer recognition is a separate original consumer.",
+  "status": "all_relevant_checks_passed_candidate_pending_independent_acceptance",
+  "syntax_parameters": [
+    "physical order and finite clock",
+    "native ancilla cap",
+    "length, native instruction/gate-layer/gate/measurement/T and infaller bounds",
+    "finite declared infaller primitive alphabet/support/instruments",
+    "local-body bound k and bin precision N"
+  ],
+  "total_original_milestones": 85
+}

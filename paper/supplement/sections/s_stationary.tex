@@ -1,0 +1,242 @@
+\section{Stationary black holes}\label{sup:stationary}
+
+This section proves the continuum steps of Proposition~\ref{P-prop:stationary}. Part (i) needs only an identification of two manifolds. Part (ii) needs most of the work: a Kerr geodesic cannot leave the full carrier at a finite parameter with bounded curvature, and the horizons of the carrier are the stated null surfaces. Part (iii) needs the attachment of null infinity. Part (iv) is proved in Lean.
+
+\subsection{Schwarzschild}\label{sup:sta-schw}
+
+Let \(M>0\). The full manifold is \(\{(U,V):UV<1\}\times S^2\) with the metric
+\[
+ g=-C\,(dU\,dV+dV\,dU)+r^2h,\qquad C=\frac{16M^3}{r}e^{-r/2M},\qquad \Bigl(1-\frac r{2M}\Bigr)e^{r/2M}=UV,
+\]
+where \(h\) is the round metric. The function of \(r\) on the left decreases strictly on \((0,\infty)\) from \(1\) to \(-\infty\), so \(r>0\) is unique. The sampled window embeds by \(U=(1-\frac r{2M})e^{r/2M}e^{-v/4M}\), \(V=e^{v/4M}\), with its angular coordinates on the sphere. Lean proves that this map carries the window's metric to \(g\) on all pairs of tangent vectors, keeps \(r\) and the affine parameter, and is defined at the last retained sample.
+
+Sbierski's manifold is the same set with the same metric \cite[Section~4.1]{sbierski2018inextendibility}. He writes the relation for \(r\) with the opposite sign on both sides. By uniqueness both functions \(r\) agree. So the identity map is an isometry at every point, including the horizons, the bifurcation sphere and the poles. His Theorem~4.9 excludes an isometric embedding as a proper subset of a connected Lorentzian manifold of the same dimension with a continuous metric. The larger manifold need not be symmetric or time-orientable. This is the statement of part (i).
+
+\subsection{The Kerr carrier}\label{sup:sta-carrier}
+
+Let \(M>0\) and \(0<a^2<M^2\); \(a\) may have either sign. Put
+\[
+ \Delta=(r-r_+)(r-r_-),\quad \Sigma=r^2+a^2\cos^2\theta,\quad \mathsf R=r^2+a^2,\quad \mathsf d=r_+-r_->0 .
+\]
+In Boyer--Lindquist form the metric is
+\begin{equation}\label{sup:sta-bl}
+ g=-\frac\Delta\Sigma\bigl(dt-a\sin^2\theta\,d\phi\bigr)^2+\frac\Sigma\Delta dr^2+\Sigma\,d\theta^2+\frac{\sin^2\theta}\Sigma\bigl(a\,dt-\mathsf R\,d\phi\bigr)^2 .
+\end{equation}
+Choose \(r_*\) and \(A\) with \(r_*'=\mathsf R/\Delta\) and \(A'=a/\Delta\). Ingoing coordinates are \(v=t+r_*\), \(\phi+A\), and outgoing ones are \(u=t-r_*\), \(\phi-A\).
+
+Lean constructs the carrier \(\mathcal K\) with its metric and time orientation, proves that it is an analytic Hausdorff manifold, and proves that its Ricci tensor is zero. It consists of these pieces.
+\begin{itemize}
+\item \emph{Sheets.} For each integer \(k\) and each \(b\in\{0,1\}\) there is one ingoing and one outgoing sheet \((k,b)\). Each contains all \(r\in\mathbb R\) and the whole sphere, without the ring \(\Sigma=0\).
+\item \emph{Gluing.} The outgoing sheet \((k,b)\) and the ingoing one overlap where \(r\ne r_\pm\). For \(r>r_+\) outgoing \((k,b)\) is ingoing \((k,1-b)\). For \(r_-<r<r_+\) it is ingoing \((k,b)\). For \(r<r_-\) a sheet \((k,0)\) is the sheet \((k-1,1)\) of the other kind.
+\item \emph{Corners.} At each root and each \(k\) there is a chart \((U,V)\) times the sphere, defined for small \(|UV|\), with all \(U\) and all \(V\). There
+\(|U|\) and \(|V|\) are \(e^{-\kappa u}\) and \(e^{\kappa v}\), up to factors absorbed in \(r_*\), with \(\kappa\) the surface gravity of the root. The product \(UV\) is an analytic function of \(r\) with a simple zero at the root. The azimuth rotates with the horizon. The sphere \(U=V=0\) is the \defterm{bifurcation sphere} of the corner.
+\end{itemize}
+At the outer corner \(k\), \(U>0\) lies in the outgoing sheet \((k,0)\), \(U<0\) in \((k,1)\), \(V>0\) in the ingoing sheet \((k,0)\) and \(V<0\) in \((k,1)\).
+
+\emph{Time orientation.} At fixed ingoing or outgoing coordinates the radial direction is null. The future is decreasing \(r\) in a sheet with \(b=0\) and increasing \(r\) in a sheet with \(b=1\). At an outer corner \(dU\ge0\) on future causal vectors at points with \(U=0\), and \(dV\ge0\) at points with \(V=0\). At other points of the axes neither coordinate need be monotone. At an inner corner the future directions of the axes are \(+\partial_U\) and \(-\partial_V\). The exterior where \(U>0>V\) at the outer corner \(k\) is called the left exterior \(\mathsf E_k\), and the other one the right exterior. On the left \(-t\) increases to the future, on the right \(t\) does.
+
+\emph{A height function.} Let \(f(r)=\min(1,\max(0,(r_+-r)/\mathsf d))\). The function
+\begin{equation}\label{sup:sta-height}
+ \mathcal T=k+(b-\tfrac12)f(r)
+\end{equation}
+respects all the gluings, so it is continuous on \(\mathcal K\).
+
+\subsection{Geodesics at a finite end}\label{sup:sta-geodesics}
+
+\begin{proposition}\label{sup:sta-end}
+Let \(\gamma:[0,T)\to\mathcal K\), \(T<\infty\), be an affinely parametrized geodesic of any causal type on which the two curvature contractions \(R_{abcd}R^{abcd}\) and \(R_{abcd}{}^\star R^{abcd}\) are bounded. Then \(\gamma\) extends in \(\mathcal K\) beyond \(T\).
+\end{proposition}
+\begin{proof}
+\emph{Step 1: distance from the ring.} The squares of the two contractions add up to \(2304M^4/\Sigma^6\). This is the curvature input of Chru\'sciel, Maliborski and Yunes~\cite{chrusciel2020structure}, and Lean proves the identity. So \(\Sigma\ge\Sigma_0>0\) on \(\gamma\).
+
+\emph{Step 2: constants of motion.} Let \(E=-g(\partial_t,\gamma')\), \(L=g(\partial_\phi,\gamma')\), \(\sigma=-g(\gamma',\gamma')\), and let \(p\) be the restriction of \(g(\gamma',\cdot)\) to the tangent space of the sphere. Carter's constant~\cite{carter1968global} is
+\[
+ K=|p|_h^2-2aEL+a^2E^2\sin^2\theta+a^2\sigma\cos^2\theta .
+\]
+This expression is smooth at the poles. It is the same in all sheets and corners, because their angular coordinates differ by rotations about the axis that depend only on the other two coordinates. With \(P=E\mathsf R-aL\)
+\begin{equation}\label{sup:sta-radial}
+ \Sigma^2r'^2=\mathcal R(r):=P^2-\Delta(\sigma r^2+K) .
+\end{equation}
+In particular \(|p|_h\) is bounded on \(\gamma\).
+
+\emph{Step 3: bounds on the radius and the copies.} \(\mathcal R\) has degree at most four and \(\Sigma\ge r^2\). So \(|r'|\) is bounded for \(|r|\ge1\), and \(r\) stays bounded. By Step~1 \(|r'|\le C\) throughout, and \(r\to r_0\). In \eqref{sup:sta-height} only \(f\) varies along \(\gamma\) within a sheet, and \(\mathcal T\) is continuous. So \(\mathcal T\) has the Lipschitz constant \(C/2\mathsf d\) along \(\gamma\) and stays bounded. Since \(|\mathcal T-k|\le\frac12\), only finitely many \(k\) occur.
+
+\emph{Step 4: \(\Delta(r_0)\ne0\).} Near the end, by \eqref{sup:sta-bl},
+\[
+ \Sigma t'=\frac{\mathsf RP}\Delta+a(L-aE\sin^2\theta),\qquad \Sigma\,\omega'=p^\sharp+\Bigl(\frac{aP}\Delta-aE\Bigr)\partial_\phi,
+\]
+where \(\omega\) is the point of the sphere and \(p^\sharp\) is raised with \(h\). Both are bounded. So \(t\) and \(\omega\) converge, and the limit is a point of \(\mathcal K\) because \(\Sigma\ge\Sigma_0\).
+
+\emph{Step 5: \(r_0=\mathsf h\) is a root and \(P(\mathsf h)\ne0\).} Then \(\mathcal R(\mathsf h)=P(\mathsf h)^2>0\), and \(r'\) has a fixed sign near the end. If this sign is opposite to that of \(P\), use \(v\), and otherwise \(u\). The dangerous term in the derivative of this coordinate is
+\[
+ \frac{\mathsf R}{\Delta}\bigl(P-\operatorname{sign}(P)\sqrt{\mathcal R}\bigr)=\frac{\mathsf R\,(\sigma r^2+K)}{P+\operatorname{sign}(P)\sqrt{\mathcal R}},
+\]
+which is bounded. The azimuth has the same term with \(a\) for \(\mathsf R\). So the coordinates of this sheet converge, to a point with \(r=\mathsf h\) in the sheet.
+
+\emph{Step 6: \(r_0=\mathsf h\), \(P(\mathsf h)=0\), and \(r\) is not constant.} Then \(\mathcal R(\mathsf h)=0\). If the zero were multiple, then \(|r'|\le C|r-\mathsf h|\), and \(r\) could not reach \(\mathsf h\) at a finite parameter. So the zero is simple, and
+\[
+ \Bigl|\frac{d}{d\tau}\sqrt{|r-\mathsf h|}\Bigr|=\frac1{2\Sigma}\sqrt{\Bigl|\frac{\mathcal R}{r-\mathsf h}\Bigr|}
+\]
+is bounded, and bounded away from zero near the end. The curve turns only at zeros of \(\mathcal R\), and near \(\mathsf h\) there is no other. So it approaches \(\mathsf h\) from one side. The quotient \(P/\Delta\) is analytic at \(\mathsf h\). By the formulas of Step~4 \(t\) and \(\omega\) converge. In the corner chart \(|U|\) and \(|V|\) are \(e^{\mp\kappa t}\sqrt{|r-\mathsf h|}\) times smooth positive functions of \(r\). They tend to zero with bounded derivatives, and the corotating point of the sphere converges. So \(\gamma\) tends to a point of the bifurcation sphere.
+
+\emph{Step 7: \(r\) is constant and equal to a root.} Then \(UV=0\) on \(\gamma\). If \(U=V=0\) and \(U'=V'=0\) at one point, the curve stays in the bifurcation sphere. This sphere is totally geodesic, as the fixed set of the isometries \((U,V)\mapsto(\lambda^{-1}U,\lambda V)\), and it is compact. Otherwise the curve stays on one axis, say \(U\equiv0\). The metric of the corner has the form
+\begin{gather*}
+ g_{UV}=\mathsf A,\quad g_{UU}=V^2\mathsf B,\quad g_{VV}=U^2\mathsf B,\quad g_{U\,\cdot}=V\mathsf C,\quad g_{V\,\cdot}=-U\mathsf C,\quad g|_{S^2}=\mathsf Q,
+\end{gather*}
+where the coefficients are smooth functions of \(s=UV\) and \(\omega\). At \(s=0\), \(\mathsf A\) has no zero and \(\mathsf Q\) is positive definite. On \(U\equiv0\) the angular equations say that \(\omega\) is a geodesic of \(\mathsf Q_{s=0}\). So it is defined for all parameters and has constant speed. The equation for \(U\) is
+\[
+ \mathsf AV''+\bigl[d\mathsf A(\omega')+2\mathsf C(\omega')\bigr]V'+\bigl[(\nabla_{\omega'}\mathsf C)(\omega')-\tfrac12\partial_s\mathsf Q(\omega',\omega')\bigr]V=0 .
+\]
+It is linear in \(V\) with bounded coefficients, so \(V\) and \(V'\) have limits at \(T\). The axis is complete in the chart, so the limit point lies in \(\mathcal K\). The other axis is the same.
+
+\emph{Conclusion.} In all cases \(\gamma\) has a limit in \(\mathcal K\). A geodesic with a limit point at a finite affine parameter extends beyond it.
+\end{proof}
+
+\begin{theorem}\label{sup:sta-inext}
+\(\mathcal K\) is not isometric to a proper open subset of a connected Lorentzian four-manifold with a \(C^2\) metric.
+\end{theorem}
+\begin{proof}
+Suppose it is, and let \(q\) be a boundary point of \(\mathcal K\) in the larger manifold. In a convex normal neighbourhood of \(q\) choose a geodesic segment from a point of \(\mathcal K\) to \(q\). Its first parameter \(T\) outside \(\mathcal K\) is positive and finite. The curvature of the larger metric is continuous, so on the compact segment both contractions are bounded. By Proposition~\ref{sup:sta-end} the part before \(T\) has a limit in \(\mathcal K\). The limit is unique in the larger manifold, so \(\gamma(T)\in\mathcal K\), a contradiction.
+\end{proof}
+The theorem does not exclude an extension with a continuous metric.
+
+\subsection{Null infinity of the chosen end}\label{sup:sta-scri}
+
+The chosen end is the left exterior \(\mathsf E=\mathsf E_0\). There \(r\) increases to the future at fixed ingoing \(w=v\) and \(\omega\). In these coordinates put \(R=1/r\). With \(\alpha=\sin^2\theta\,d\phi\), \(\mathsf N=dw-a\alpha\), \(B=1+a^2R^2\cos^2\theta\) and \(\mathsf H=2MR/B\),
+\begin{equation}\label{sup:sta-scrimetric}
+ \hat g=R^2g=Bh-(\mathsf N\otimes\mathsf L+\mathsf L\otimes\mathsf N),\qquad \mathsf L=dR+aR^2\alpha+\tfrac12R^2(1-\mathsf H)\mathsf N .
+\end{equation}
+This is analytic and Lorentzian also at \(R=0\) and at the poles. Lean proves this, the identity with \(R^2g\), and the statements of part (iii) at \(R=0\).
+
+It remains to attach the boundary to the whole carrier. Fix \(2M<R_0<R_1<R_2\). The set \(\{r>R_0\}\cap\mathsf E\) is open, and \(\{r\ge R_1\}\cap\mathsf E\) is closed in \(\mathcal K\). Indeed, a limit point has \(r\ge R_1\), so it lies in some exterior, and the exteriors are open and disjoint. Let \(\chi(r)\) be a smooth cutoff, zero for \(r\le R_1\) and one for \(r\ge R_2\). Put
+\[
+ \Omega=1-\chi+\chi/r\ \text{ on }\mathsf E,\qquad \Omega=1\ \text{ elsewhere.}
+\]
+Then \(\Omega\) is smooth and positive on \(\mathcal K\), and it equals \(R\) for \(r\ge R_2\) in \(\mathsf E\). Glue \(\mathcal K\) to \(\{0\le R<1/R_2\}\times\mathbb R_w\times S^2\) along \(R>0\). The metric \(\Omega^2g\) extends smoothly by \eqref{sup:sta-scrimetric}. The result is Hausdorff: a point of \(\mathcal K\) has a neighbourhood with bounded \(r\), and this is disjoint from the collar with small \(R\). Call the added boundary \(\mathscr I\). It has two properties that we use:
+\begin{enumerate}[label=(\alph*)]
+\item every point of \(\mathsf E\) lies on a future null curve that ends on \(\mathscr I\), with \(w\) and \(\omega\) fixed and \(r\to\infty\);
+\item a curve in \(\mathcal K\) that ends on \(\mathscr I\) is finally in \(\mathsf E\).
+\end{enumerate}
+
+\subsection{The event horizon of the chosen end}\label{sup:sta-event}
+
+Causal curves are locally Lipschitz curves whose tangent is almost everywhere nonzero and causal. We need one estimate.
+
+\begin{lemma}\label{sup:sta-barrier}
+Let \(\{z=0\}\) be a smooth null hypersurface with \(dz\ne0\), and let \(dz\ge0\) on future causal vectors at its points. Then a future causal curve cannot pass from \(z\ge0\) to \(z<0\) near the hypersurface. A past causal curve cannot pass from \(z\le0\) to \(z>0\).
+\end{lemma}
+\begin{proof}
+Near a point of the hypersurface extend \(dz\) to a smooth field of null covectors \(\ell\) that are nonnegative on future causal vectors. Then \(|\ell-dz|\le C|z|\). Along a future causal curve \(z'\ge-C|z||\gamma'|\) almost everywhere. By Gronwall, applied to \(\max(0,-z)\), a curve with \(z\ge0\) keeps \(z\ge0\). Applied to \(z\) where it is positive, it shows that a curve with \(z>0\) keeps \(z>0\). The second fact, read backwards, is the second statement.
+\end{proof}
+
+\begin{theorem}\label{sup:sta-eventthm}
+In the outer corner \(k=0\) let \(\mathsf n=\{V=0\}\), with all \(U\in\mathbb R\). Then
+\[
+ J^-(\mathscr I)\cap\mathcal K=\mathcal C:=\{\mathcal T>0\}\cup\mathsf E\cup\{U=0,\ V<0\},\qquad \partial J^-(\mathscr I)=\mathsf n\cong\mathbb R\times S^2 .
+\]
+\end{theorem}
+\begin{proof}
+\emph{The set \(\mathcal C\).} \(\mathcal T\) equals \(k\) in the exteriors and at the outer roots of index \(k\). It is less than \(k\) in the middle region with \(b=0\) and greater with \(b=1\). It is \(k-\frac12\) at the inner roots of index \(k\), and \(j+\frac12\) in an inner region with sheet \((j,1)\). So \(\mathcal T=0\) only on the two exteriors and the outer roots of index zero. In the outer corner \(0\), \(\mathcal C\) is the set \(V<0\). Away from this corner every point of \(\{\mathcal T=0\}\) lies in one of the two open exteriors. So \(\mathcal C\) is open, and its boundary is \(\mathsf n\).
+
+\emph{\(\mathcal T\) does not increase to the future.} It is constant in the exteriors and inner regions. In a middle region \(dr\) is timelike, and \(r\) decreases to the future for \(b=0\) and increases for \(b=1\). By \eqref{sup:sta-height} \(\mathcal T\) decreases in both cases. The function is locally Lipschitz, so this holds along every causal curve.
+
+\emph{No entry into \(\mathcal C\).} At its boundary \(\mathsf n\), \(dV\ge0\) on future causal vectors. By Lemma~\ref{sup:sta-barrier} a future causal curve cannot enter \(\{V<0\}\). So a future causal curve that starts outside \(\mathcal C\) stays outside. By property (b) a curve that ends on \(\mathscr I\) is in \(\mathsf E\subset\mathcal C\) before. So its whole part in \(\mathcal K\) lies in \(\mathcal C\).
+
+\emph{Every point of \(\mathcal C\) reaches \(\mathsf E\).} Radial null curves can be followed to the future as long as they miss the ring. This gives three moves.
+\begin{enumerate}[label=(\arabic*)]
+\item From the middle region \((k,1)\) follow the ingoing sheet \((k,1)\) with \(r\) increasing. This leads to the left exterior \(\mathsf E_k\).
+\item From an exterior or the middle region \((k,0)\) follow a sheet with \(b=0\) and \(r\) decreasing to some \(r\in(0,r_-)\). This is an inner region with sheet \((k-1,1)\).
+\item From an inner region with sheet \((j,1)\) move first to a pole at some fixed \(r\in(0,r_-)\), then increase \(r\) to the middle region \((j,1)\).
+\end{enumerate}
+The first part of (3) needs a future timelike curve. The vector \(X=\partial_t+\frac a{\mathsf R}\partial_\phi\) has \(g(X,X)=-\Delta\Sigma/\mathsf R^2<0\) in an inner region. Join the starting point to the pole by a path in \((r,\omega)\) that avoids the ring. If \(r=0\) at the start, first move to the pole of the same hemisphere. Add a sufficiently large multiple of \(X\), with the future sign, to its velocity. The path is compact and \(\Delta\) and \(\Sigma\) are bounded below on it, so the lifted curve is timelike. The rotation fixes the poles.
+
+By (1)--(3) every left exterior \(\mathsf E_k\) with \(k\ge1\) reaches \(\mathsf E_{k-1}\), and so \(\mathsf E\) after finitely many steps. Points with \(\mathcal T>0\) in a middle or inner region reach some \(\mathsf E_k\), \(k\ge0\), by the same moves, and a right exterior with \(k\ge1\) reaches \(\mathsf E_{k-1}\). From a point with \(\mathcal T>0\) on a root, a short future timelike curve leads into one of these regions, with \(\mathcal T>0\) by continuity. On \(U=0>V\) a short future timelike curve leads to \(U>0>V\), which is in \(\mathsf E\). Property (a) finishes the proof.
+\end{proof}
+Neither \(r\) nor \(\mathcal T\) alone determines the horizon. Other copies of \(r=r_+\) lie inside or outside \(\mathcal C\), and the right exterior has the same \(\mathcal T\) as \(\mathsf E\).
+
+\subsection{The future Cauchy horizon of the two-ended slice}\label{sup:sta-cauchy}
+
+Let \(S\) be the set \(t=0\) in both exteriors of index zero, together with the bifurcation sphere of the outer corner \(0\). In this corner it is \(V=-U\). It is a smooth closed embedded hypersurface \(\cong\mathbb R\times S^2\), because \(-UV\) is a smooth increasing function of \(r\ge r_+\) with nonzero derivative at \(r_+\) that maps onto \([0,\infty)\). It is spacelike: outside the sphere by \eqref{sup:sta-bl}, and at the sphere because \(g_{UV}<0\) there. Let \(\bar t\) be \(-t\) in the left exterior and \(t\) in the right one, so that \(\bar t\) increases to the future.
+
+\begin{theorem}\label{sup:sta-cauchythm}
+\(S\) is acausal. Its future domain of dependence \(D^+(S)\) is the union of \(S\), the parts \(\bar t>0\) of the two exteriors, the two rays \(\{U=0<V\}\) and \(\{V=0<U\}\) of the outer corner \(0\), and the middle region \((0,0)\). Its future Cauchy horizon is
+\[
+ H^+(S)=\{U=0,\ V\ge0\}\cup\{V=0,\ U\le0\}
+\]
+in the inner corner \(0\). The two branches meet in the bifurcation sphere of this corner.
+\end{theorem}
+\begin{proof}
+Let \(\mathsf D\) be the stated union, and write \(\mathsf m\) for the middle region \((0,0)\). For \(r>r_-\) the metric is
+\begin{equation}\label{sup:sta-adm}
+ g=-\frac{\Sigma\Delta}{\mathsf a}dt^2+\frac\Sigma\Delta dr^2+\Sigma d\theta^2+\frac{\mathsf a}\Sigma\sin^2\theta\,(d\phi-\varpi dt)^2,\qquad \mathsf a=\mathsf R^2-a^2\Delta\sin^2\theta>0,\quad\varpi=\frac{2Mar}{\mathsf a} .
+\end{equation}
+
+\emph{Exterior estimate.} Let \(s(r)\) satisfy \(s'=\sqrt{\mathsf R^2-a^2\Delta}/\Delta\). It maps \((r_+,\infty)\) onto \(\mathbb R\). By \eqref{sup:sta-adm} every causal vector in an exterior satisfies \(|ds|\le|dt|\), and \(|d\omega|\le C|dt|\) where \(r\) is in a compact set.
+
+\emph{Middle estimate.} In \(\mathsf m\) a past causal curve has increasing \(r\), and
+\begin{equation}\label{sup:sta-middle}
+ \Bigl|\frac{dt}{dr}\Bigr|\le\frac{\sqrt{\mathsf a}}{|\Delta|}\le|r_*'|+C\qquad\text{near }r_+,
+\end{equation}
+because \((\sqrt{\mathsf a}-\mathsf R)/|\Delta|=a^2\sin^2\theta/(\sqrt{\mathsf a}+\mathsf R)\).
+
+\emph{\(\mathsf D\subset D^+(S)\).} Take a past-inextendible causal curve from a point of \(\mathsf D\setminus S\).
+
+In an exterior \(\bar t\) decreases along it. While \(0<\bar t\le\bar t_0\), the exterior estimate keeps \(s\), and so \(r\), in a compact set, and the curve has finite length. So it does not end there and does not leave the exterior, and it reaches \(\bar t=0\).
+
+In \(\mathsf m\) the curve has increasing \(r\). If \(r\) tends to a limit below \(r_+\), then \(t\) and \(\omega\) converge by \eqref{sup:sta-adm}, and the curve has an endpoint, which is excluded. So \(r\to r_+\), or the curve leaves \(\mathsf m\) at \(r_+\) before. Suppose \(r\to r_+\). In the outer corner \(U,V>0\) in \(\mathsf m\), with \(\ln U=-\kappa(t-r_*)\) and \(\ln V=\kappa(t+r_*)\). Since \(r_*'<0\), \eqref{sup:sta-middle} gives
+\[
+ \frac{d\ln U}{dr}\le\kappa C,\qquad\frac{d\ln V}{dr}\le\kappa C .
+\]
+So \(U\) and \(V\) are bounded, their positive variations are bounded, and therefore so are their total variations. They converge to nonnegative limits with product zero. In the corner chart the angular part of the metric is uniformly positive, so for causal vectors \(|\omega'|\le C(|U'|+|V'|)\) with the corotating \(\omega\). So \(\omega\) converges too, and the curve reaches the closure of the two rays.
+
+Now let the curve be on the ray \(U=0<V\); the other ray is the same. To the past \(U\) cannot become positive, by Lemma~\ref{sup:sta-barrier} with \(z=U\). So the curve stays on the ray or enters the adjacent exterior. On the ray \(\omega\) is constant and \(V\) decreases to the past. A curve that stays there has an endpoint with \(V>0\), which is excluded, or reaches \(U=V=0\), which is in \(S\). If the curve enters the exterior, then \(\bar t\) comes from \(+\infty\) at the horizon. So \(\bar t>0\) at first, and the exterior case applies.
+
+\emph{Points outside \(\mathsf D\) are outside \(D^+(S)\).} From each such point we give a past-inextendible causal curve that misses \(S\).
+\begin{enumerate}[label=(\arabic*)]
+\item Inner regions: in the sheet with \(b=1\) decrease \(r\). The curve runs into the ring or to \(r=-\infty\).
+\item Middle regions with \(b=1\): decrease \(r\) through \(r_-\), then use (1).
+\item Middle regions \((k,0)\) with \(k\ne0\): increase \(r\) through \(r_+\) to \(r=\infty\) in an exterior of index \(k\).
+\item Exteriors with \(k\ne0\), and the parts \(\bar t<0\) for \(k=0\): follow \(\partial_t+\varpi\partial_\phi\) to the past at fixed \(r\) and \(\theta\). It is timelike by \eqref{sup:sta-adm}.
+\item Outer roots with \(k\ne0\): on an axis follow the null curves of (2) or (3); on the bifurcation sphere follow an axis to the past.
+\item The rays \(\{U=0>V\}\) and \(\{V=0>U\}\) of the outer corner \(0\): follow the ray to the past.
+\item All inner roots, with their bifurcation spheres: follow the axis to the past through all its values.
+\end{enumerate}
+None of these curves has a past endpoint. On an axis the coordinate \(U\) or \(V\) tends to infinity, and a limit point would have to lie at the same root. There every point has a finite value of this coordinate.
+
+\emph{Acausality.} Let a future causal curve start on \(S\). In an exterior \(\bar t\) increases strictly, so it does not meet \(S\) again there. It cannot leave the exterior through \(\{V=0>U\}\) or \(\{U=0>V\}\), where \(\bar t=-\infty\). From the bifurcation sphere, and from the future rays, Lemma~\ref{sup:sta-barrier} keeps \(U,V\ge0\), and on a ray the other coordinate increases. In \(\mathsf m\) we have \(\mathcal T<0\), and \(\mathcal T\) does not increase. Since \(\mathcal T=0\) on \(S\), the curve does not return.
+
+\emph{The horizon.} The finite limit points of \(\mathsf D\) outside \(\mathsf D\) are those of \(\mathsf m\) at \(r=r_-\). In the inner corner \(0\), \(\mathsf m\) is the sector \(U<0<V\). So \(\overline{D^+(S)}=\mathsf D\cup\mathsf H\), with \(\mathsf H\) the stated set. Every point of \(\mathsf D\) has points of \(\mathsf D\) in its timelike future. At points of \(\mathsf H\), \(\mathcal T=-\frac12\), while \(\mathcal T>-\frac12\) on \(\mathsf D\). So no point of \(\mathsf H\) has points of \(\mathsf D\) in its future. By definition \(H^+(S)=\overline{D^+(S)}\setminus I^-(D^+(S))=\mathsf H\).
+\end{proof}
+
+\emph{Past domain and smooth extendibility inside \(\mathcal K\).} \(\mathcal K\) has an isometry that maps ingoing sheets \((k,b)\) to outgoing sheets \((-k,1-b)\), and outgoing to ingoing ones, with \((t,\phi)\mapsto(-t,-\phi)\). It respects the gluings, exchanges future and past, and maps \(S\) to itself. So the past domain of dependence \(D^-(S)\) is the image of \(D^+(S)\), with past Cauchy horizon \(H^-(S)\) the image of \(H^+(S)\). The union \(D^+(S)\cup D^-(S)\) consists of the two exteriors of index zero, the outer corner \(0\) and the middle regions \((0,0)\) and \((0,1)\). Inside the analytic carrier \(\mathcal K\), the metric is smooth across both branches of \(H^+(S)\) and across \(H^-(S)\), so \(D^+(S)\) and \(D^-(S)\) extend smoothly across these horizons within \(\mathcal K\). This establishes the domains of dependence and Cauchy horizons of \(S\) inside the constructed carrier \(\mathcal K\), without invoking an external maximal-globally-hyperbolic-development uniqueness theorem.
+
+\subsection{Correspondence with Lean}
+
+Names without a file are in \lean{Singularity/C2/GlobalCausalBridges.lean}. All files are in \lean{Singularity/C2}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.50\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:stationary}.}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{SbierskiTheorem49} in \lean{SbierskiPublished.lean} & Published input: Theorem~4.9 of~\cite{sbierski2018inextendibility}. \lean{ContinuousLorentzianAdmissible} is the class of larger manifolds in Section~\ref{sup:sta-schw}. \\
+\lean{hx}, \lean{hd} in \lean{SchwarzschildSource.lean} & The sampled window: \(r>0\), its angular chart, and a positive width of the infall region. \\
+\lean{ProperC2Ext}, \lean{hFirstExit} in \lean{KerrCurvatureAndCarterODE.lean} & An extension as in Theorem~\ref{sup:sta-inext}. Its proof gives the geodesic, with bounded contractions and no limit in \(\mathcal K\). Lean derives \eqref{sup:sta-radial} and Steps~1 and~3 for it. \\
+\lean{hConfinedHasEndpoint} & Steps~4--7 of Proposition~\ref{sup:sta-end}. \\
+\lean{attachedHeight} & \(2\mathcal T+1\). \\
+\lean{hS}, \lean{hB}, \lean{hbound}, \lean{hu} & \(\Sigma>0\), the bound on the contractions, and a point of a chart. \\
+\lean{chosen\_event\_horizon\_null\_\allowbreak and\_radial\_trapping} & Lean proves that \(\mathsf n\) is null with future generator \(\partial_U\), that \(r\) decreases to the future in \(\mathsf m\), and property (a) near infinity. Its set \lean{chosenEventHorizon} is the part \(U\ge0\) of \(\mathsf n\). That \(\mathsf n\) is the boundary of the past of \(\mathscr I\) is Theorem~\ref{sup:sta-eventthm}. \\
+\lean{kerr\_future\_cauchy\_branches\_\allowbreak and\_bifurcation} & Lean proves that the two branches of \(\mathsf H\) are null and meet exactly in the bifurcation sphere. That \(\mathsf H\) is the Cauchy horizon of \(S\) is Theorem~\ref{sup:sta-cauchythm}. \\
+\lean{hx} in \lean{KerrFutureInfinity.lean} & A point with \(R=0\) (Section~\ref{sup:sta-scri}). \\
+\lean{exists\_local\_\allowbreak admissible\_window} in \lean{SchwarzschildCapacityLimit.lean} & Part (iv) for Schwarzschild. Lean constructs small windows at every point and proves the convergence. The conditions on source and sink are those of the proposition: disjoint, measurable, with boundaries of volume zero. \\
+\lean{native\_capacity\_profile\_tendsto} in \lean{FullKerrCapacity.lean} & Part (iv) for Kerr, also with its windows. \\
+\bottomrule
+\end{longtable}
+\end{center}

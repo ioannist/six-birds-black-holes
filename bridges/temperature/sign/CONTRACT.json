@@ -1,0 +1,126 @@
+{
+  "schema": "bh-temperature-sign-contract-v1",
+  "milestone": "P7.TEMP_SIGN",
+  "status": "proved_at_original_sign_and_quantitative_return_criterion",
+  "original_milestone_complete": true,
+  "original_criterion": "Sign proved for declared family or tested-family rejection with forced next route; enclosure and sector routes scoped.",
+  "accepted_source": "P7.SHELLS actual shared-center microcanonical quantum code, independently geometric mass/charge, full fixed-exterior physical joint-fiber return and native readouts. Carry all prior reviews and models.",
+  "neutral_target": "Actual finite quotient beta=DeltaS/DeltaM increases strictly with source mass along neutral C=0 shells at any a>0, plus exact source-matching continuum entropy derivative and relative error<=1/(4n).",
+  "charged_target": "Exact finite RN turnover at Q^2=tau=r0*r1*r2/(r0+r1+r2) for adjacent equal-squared-radius shells. Preserve positive/equal/negative sign and outer-horizon/denominator conditions. Continuum r^2=3Q^2 is not substituted into finite cells.",
+  "charged_quantitative_return": "r0^2/3<tau<r2^2/3; original square stepD=a/(4pi) yields (tau-r0^2/3)/r0^2<2/(3n), equivalently relative to r0^2/3 <2/n. These are different normalizations.",
+  "enclosure_comparison": "Independent stationary neutral Brown-York energy E_R(M), proper-wall clock and fixed R. Same source entropy extension gives beta_wall=(dS/dM)/(dE/dM), stable positive heat branch R/3<M<R/2, small negative heat branch0<M<R/3. Actual code/readout and finite quotient return required; derivative-to-finite-chord argument may be mathematical with exact model controls.",
+  "physical_scope": "Declared stationary geometric code adapters. No replacement of ADM mass by proper-wall energy or finite quotient by an installed target beta without proved source return.",
+  "route_ladder": {
+    "primary": "Independently justified accepted code/area-mass source; seek positive original neutral branch.",
+    "area_budget": "Free area scale remains explicit, not post-fitted to normalize temperature.",
+    "enclosure": "Deliver declared stable-branch comparison with different boundary energy/clock explicit.",
+    "sector_fusion": "Forced alternative only if the earlier tested routes fail; a successful primary branch does not prove a universal statement about other sector families."
+  },
+  "frozen_exact_model_protocol": {
+    "arithmetic": "Producer supplies directed rational enclosures of radicals. Independent checker uses exact Fraction square/interval inequalities and original source mass/entropy differences. Positive log2 factors divided out only for sign/error comparisons.",
+    "source_families": [
+      {
+        "name": "neutral",
+        "radius_unit": "1",
+        "charge": "0",
+        "n": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "neutral_changed_area",
+        "radius_unit": "3/2",
+        "charge": "0",
+        "n": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "charged_far",
+        "radius_unit": "1",
+        "charge": "1/2",
+        "n": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "charged_near",
+        "radius_unit": "1",
+        "charge": "9/10",
+        "n": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "cavity_families": [
+      {
+        "wall_radius": "10",
+        "n": [
+          1,
+          2,
+          3
+        ],
+        "branch": "small"
+      },
+      {
+        "wall_radius": "5/2",
+        "n": [
+          3,
+          4,
+          5
+        ],
+        "branch": "stable"
+      }
+    ],
+    "parent_evidence": "Pin/carry passed P7 shell model/actual code and joint-fiber identities, no matrix/model rerun. New parameter/arithmetic return uses parent general source theorems.",
+    "controls": [
+      "Strictly outer charged source can have decreasing finite beta near extremality.",
+      "Finite turnover differs from continuum r^2=3Q^2.",
+      "Energy/clock substitution changes enclosure beta.",
+      "Finite neutral beta differs from its lower-shell continuum derivative by the earned finite-cell error.",
+      "Targeted malformed source/branch/interval/correction corruptions."
+    ]
+  },
+  "retained_original_obligations": [
+    "P7.TEMP_NORM coefficient/reference entropy",
+    "P7.C4_ADAPTER absolute area/entropy/units match",
+    "P7.FIRST_LAW conjugate work potentials",
+    "P9 stationary-to-evaporating code/geometry recognition and final closure"
+  ],
+  "source_record": "docs/sources/P7_TEMP_SIGN_SOURCES.json",
+  "source_record_sha256": "72acb069e12cc9365566bc61978a097fcb39a057c9c5526da23ce796b748135e",
+  "old_models_or_canonical_build_repeated": false,
+  "accepted_parent_reviews_repeated": false,
+  "independent_acceptance_review_requested": true,
+  "realized_spacing_control": "Strictly outer a=4pi,h=7/10,C=1,n1,2,3, selected analytically to discriminate exact finite threshold from lower-end continuum derivative; base source protocol unchanged.",
+  "current_evidence": {
+    "neutral_pass": "review/execution/P7_TEMP_SIGN_v01/Neutral_a2.json",
+    "charged_pass": "review/execution/P7_TEMP_SIGN_v01/Charged_a2.json",
+    "cavity_pass": "review/execution/P7_TEMP_SIGN_v01/Cavity_a3.json",
+    "exact_model_pass": "review/execution/P7_TEMP_SIGN_v01/TEMP_SIGN_TOY_a1.json",
+    "claim_map": "bridges/temperature/sign/RESULTS.json",
+    "scoped_checks": "review/execution/P7_TEMP_SIGN_v01/SCOPED_COMPONENT_CHECK.json",
+    "independent_acceptance_review": "review/P7_TEMP_SIGN_ACCEPTANCE_REVIEW_v01.md",
+    "acceptance_record": "review/execution/P7_TEMP_SIGN_ACCEPTANCE_v01.json"
+  }
+}

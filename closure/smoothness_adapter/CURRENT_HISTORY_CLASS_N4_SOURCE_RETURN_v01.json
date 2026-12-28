@@ -1,0 +1,73 @@
+{
+  "accepted_utc": "2026-11-17T12:20:30.682277+00:00",
+  "class_hypotheses": [
+    "One fixed smooth nonnegative dimensionless pulse, support[0,d],0<d<=1/4, integral1, and one fixed finite T>274, chosen before Z; broader original pulse class is not settled.",
+    "Exact SAME static past tau<=0 and complete stationary ground/host, positive massless coercivity and accepted finite static jets.",
+    "Post-0 protected causal past, inner shield and common compact temporal/enclosure margins; no invented core completion.",
+    "C>=c_C, abs(C)+abs(F)<=L, F-2/C<=-c_t and jets through the selected J_* bounded by L on the stated compact causal region.",
+    "Far C=C_s,Z+c, F=F_s,Z-2*mhat(tau)/rho+f; all selected mixed jets of c,f bounded by L*rho^-2*log^q(2+rho). Static lapse 1/r pole is time independent; true incoming mass/ADM/Gauss charge are retained.",
+    "Class constants, pulse and finite time window fixed independently of Z; no closeness to the trial metric near the outer horizon is imposed."
+  ],
+  "endpoint": "There exists one finite coefficient-jet order J_* such that, on the explicit H_Z class of DERIVATION section2, for Z sufficiently large, the SAME incoming N4 host obeys abs(T(k,k))<=hbar/M^4*(B0+B1*abs(log(M/ell_p))) on K=[d,T]x[29/16,35/16]xS\u00b2, with B0,B1,Z0 independent of Z and class member.",
+  "full_goal_complete": false,
+  "id": "CURRENT_HISTORY_CLASS_N4_SOURCE_RETURN",
+  "independent_review": {
+    "path": "review/P9_HISTORY_CLASS_N4_SOURCE_REVIEW_20261117_v01.md",
+    "sha256": "d41cf91aa6818adafd95c3a6ae625e08e744653059959ab434141180ec198091"
+  },
+  "independent_review_scope": "ONE focused delta acceptance;21 fixed-G inputs carried without proof re-review. Root read full new proof and distinct self-pass;27 author pins matched before manager context edits;28 delta-review/parent artifact pins matched.",
+  "new_Lean_exports": 0,
+  "new_accepted_core_physical_children": 0,
+  "new_accepted_mathematical_inputs": 1,
+  "new_argument": "Exact variable-C wave and curvature identities; common-density J=sqrt(C/C_s); full-angular energy with q0=O(rho^-2); exact two-term incoming host map with integrable rho^-3/2 logarithmic tail; changed hypotheses supply the accepted finite microlocal/CCR diagonal mechanism.",
+  "new_full_model_families": 0,
+  "new_full_physical_duties": 0,
+  "new_independent_delta_acceptances": 1,
+  "new_original85_rows": 0,
+  "parent": {
+    "path": "closure/smoothness_adapter/CURRENT_UNIFORM_HORIZON_N4_SOURCE_RETURN_v01.json",
+    "sha256": "7f3965f7fa00c75e88643d6cb2961c8daeb5cc65ea22f484ace0d5f3369569a3"
+  },
+  "physical_return": {
+    "conditions": "ACTUAL coupled spherical member of H_Z, regular outer branch entirely within K during integration, C>=c_C,F_r>=c_F/M,h<=c_r*M,time<=L_v*M,W=c_r/(c_C*c_F), actual net shrink d_gap*M. Larger motion only through first inner-tube hit from an earned positive initial gap.",
+    "equation": "DERIVATION(6.3): integral[h/(C*F_r)]*[-T_extra,vv]_+dv >= d_gap*M/(8*pi*G) - L_v*W*hbar/M*(B0+B1*abs(log(M/ell_p)))",
+    "extra_source": "All unmatched original D/F preparations, native apparatus and apparatus-induced field changes retained. Positive rest energy/work is not NEC.",
+    "scope": "If extra negative source also has hbar/M^4 times fixed-polylog bound, such fixed macroscopic shrink on O(M) time is impossible at large M within this class/regime. Neither that extra-source bound nor actual membership/gap is proved."
+  },
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_coupled_source_history_return_20261117/DERIVATION.md",
+      "sha256": "2b96e7c45fef42826b1cb5743b1c1e96fe7d30404251bdee7356958b217aa932"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_coupled_source_history_return_20261117/RESULT.md",
+      "sha256": "5e37c7bb958145699bd30aadeb4e2b95fd6ace628d30a5ee134cb336f2adcd72"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_coupled_source_history_return_20261117/SELF_PASS.md",
+      "sha256": "8019911d53c40d390af50d7051a804ec69fa19a58b58d235826b23ecc6b4dad8"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_coupled_source_history_return_20261117/SOURCE_PINS.json",
+      "sha256": "6a74ff8783f6520253ee2e0d528dbe6c52bf069eecf4f96288f064ff5a07ac84"
+    }
+  ],
+  "review_pins": {
+    "path": "review/work/P9_SMOOTHNESS/history_class_N4_source_acceptance_20261117/REVIEW_PINS.json",
+    "sha256": "5500b44c61e5200160719afa4ded65f79f87335e0767962d59fc920ff2d2dfbe"
+  },
+  "root_noncircularity_control": {
+    "bounds": "63/34<=h/M<=32/15 inside K;4/137<=radius_loss/M<=4/119. Three exact assertions pass using accepted F_s and (rho F_s)prime bounds.",
+    "metric": "C=C_s; F=F_s-2*mhat/rho+q(tau)*chi(rho)/rho, chi smooth supported(7/4,9/4), equal1 on K; q rises0->1/32 during tau1..2.",
+    "required_geometric_source": "T_vv=\u2212C*qdot/(8*pi*G*r\u00b2) at horizon; this Einstein residual is not assigned as an admissible matter tensor.",
+    "status": "EXACT_FRACTION_GEOMETRY_CONTROL_PASS_NOT_LAWFUL_MATTER_CONSTRUCTION"
+  },
+  "schema": "six-birds-bh-local-mathematical-input-return-v01",
+  "status": "INDEPENDENTLY_ACCEPTED_HISTORY_CLASS_SAME_INCOMING_N4_HOST_STRESS_AND_REGULAR_BRANCH_EXTRA_SOURCE_COST",
+  "unpaid": [
+    "Actual constrained Einstein/current-core/Born/N4 solution, causal inverse/differences, actual class membership and original-calendar continuation.",
+    "Original native/reference instrument, matched D/F encodings, active apparatus and total source/work/resource admission.",
+    "Actual inside-event/gap identification, late release/terminal/global/whole-radiation/endpoint and C4.",
+    "Time-dependent incoming 1/r lapse coefficients, unbounded class constants, Z-dependent pulse shapes and M-dependent lifetime windows lie outside this theorem."
+  ]
+}

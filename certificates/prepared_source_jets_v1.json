@@ -1,0 +1,157 @@
+{
+  "milestone_accepted": false,
+  "new_operator_identities": {
+    "covariant_U4_fiber": true,
+    "mixed_inverse_entries_checked": 9,
+    "ordered_terms_required": 2,
+    "seagull_required": true
+  },
+  "nonlinear_Einstein_solution": false,
+  "normalizations": {
+    "P2_split_and_restoration_derivative_cancel": true,
+    "Wick_square_output_log_coefficient": "hbar*P/(144*pi^2)",
+    "Wick_square_overall_scale_log": "0",
+    "bridge_sixth_moment_envelope": 62208,
+    "first_Born_conformal_contact": "hbar/(288*pi^2)",
+    "fourth_derivative_Dini_split": true,
+    "integrated_heat_frequencies": [
+      "1/(16*pi*t^2)",
+      "1/(32*pi*t^3)"
+    ],
+    "optical_Holder_integral_bound": "3724452000/516961",
+    "positive_chain_P3_coefficient": "11/(384*pi^2)",
+    "positive_chain_f3_coefficient": "9/(128*pi^2)"
+  },
+  "profiles": {
+    "P_log2": 1048576,
+    "body_edge_orders_checked": 17,
+    "bump_orders": [
+      {
+        "normalised_sup_bound_binary_bits": 5,
+        "order": 0,
+        "terms": 1
+      },
+      {
+        "normalised_sup_bound_binary_bits": 10,
+        "order": 1,
+        "terms": 1
+      },
+      {
+        "normalised_sup_bound_binary_bits": 20,
+        "order": 2,
+        "terms": 3
+      },
+      {
+        "normalised_sup_bound_binary_bits": 33,
+        "order": 3,
+        "terms": 5
+      },
+      {
+        "normalised_sup_bound_binary_bits": 47,
+        "order": 4,
+        "terms": 9
+      },
+      {
+        "normalised_sup_bound_binary_bits": 63,
+        "order": 5,
+        "terms": 12
+      },
+      {
+        "normalised_sup_bound_binary_bits": 79,
+        "order": 6,
+        "terms": 18
+      },
+      {
+        "normalised_sup_bound_binary_bits": 95,
+        "order": 7,
+        "terms": 22
+      },
+      {
+        "normalised_sup_bound_binary_bits": 113,
+        "order": 8,
+        "terms": 30
+      },
+      {
+        "normalised_sup_bound_binary_bits": 130,
+        "order": 9,
+        "terms": 35
+      },
+      {
+        "normalised_sup_bound_binary_bits": 149,
+        "order": 10,
+        "terms": 45
+      },
+      {
+        "normalised_sup_bound_binary_bits": 167,
+        "order": 11,
+        "terms": 51
+      },
+      {
+        "normalised_sup_bound_binary_bits": 187,
+        "order": 12,
+        "terms": 63
+      },
+      {
+        "normalised_sup_bound_binary_bits": 206,
+        "order": 13,
+        "terms": 70
+      },
+      {
+        "normalised_sup_bound_binary_bits": 226,
+        "order": 14,
+        "terms": 84
+      },
+      {
+        "normalised_sup_bound_binary_bits": 246,
+        "order": 15,
+        "terms": 92
+      },
+      {
+        "normalised_sup_bound_binary_bits": 266,
+        "order": 16,
+        "terms": 108
+      }
+    ],
+    "largest_body_edge_bound_binary_bits": 192,
+    "reference_jet_log2_bound": 277888
+  },
+  "schema": "bh-prepared-source-jets-v1",
+  "scope": "Exact profile/finite-bootstrap and source/heat normalization checks. Continuum regularity, renormalized estimates and nonlinear gravity are not inferred from this certificate.",
+  "source_bills": {
+    "AF5_and_B0_upper": "exp(-2^199) < 2^-1000",
+    "AF5_threshold": "1/128",
+    "AF_metric_prefactor_log2_bound": "2^90",
+    "B0_threshold": "2^-28",
+    "advected_V_C8_log2_bound": "2^68",
+    "canonical_M_log": "2^200",
+    "force_polynomial_degrees": [
+      31,
+      69,
+      123,
+      193
+    ],
+    "material_C9_log2_bound": "2^62",
+    "material_Holder_exponents": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16",
+      "1/32"
+    ],
+    "material_bootstrap_exponents_base_P": [
+      1,
+      2048,
+      2098176,
+      2148533248,
+      2200098046976
+    ],
+    "source_H4_H6_log2_bound": "2^80"
+  },
+  "source_hashes": {
+    "review/work/P9_SMOOTHNESS/ActualPreparedSourceMetricReturn.md": "aff2dd65995cd67fa89d349a5cd6e0fa80439d06d57d36b64059f84d60d005e8",
+    "review/work/P9_SMOOTHNESS/ConformalMaterialRegionResponse.md": "2a9e0f5e23a221e31470434d208bf178bbda0b168a23e315daac6a4946a16f63",
+    "review/work/P9_SMOOTHNESS/DressedOpticalVacuumReturn.md": "1f57249487baa0e366d63d142454c43141479fcf6dfbe22bb04d61f0d8e38976",
+    "review/work/P9_SMOOTHNESS/FlatPreparedSourceJetReturn.md": "d926e43fc929289accfb921885c4c47e12e32433ee49663a3724c4f8506eddb9",
+    "scripts/check_prepared_source_jets.py": "b75602db0e4ced9ae3d6575b1b3ba87c972f3d589a2ec8ac3c0d202cb3a3bbdb"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "bh-uninserted-smooth-radial-global-original-time-return-v1",
+  "id": "UNINSERTED_SMOOTH_RADIAL_GLOBAL_ORIGINAL_TIME_CONTINUATION",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_UNINSERTED_SMOOTH_RADIAL_GLOBAL_ORIGINAL_TIME_H4_H3_MODEL_GRADE",
+  "accepted_utc": "2026-11-15T09:24:50.599654+00:00",
+  "parent_obligation": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_full_obligation_complete": false,
+  "statement": "At one fixed admitted positive eta with strict global w margin, the original UNINSERTED smooth radial collapse model with J=r+C/r^2,C=eta^(3/2),alpha=gamma eta^2, compact positive real forming scalar H, t_p=H(p),t_v=H(v), zero incoming vacuum state functions with geometric anomaly retained, and S_pv=f_r=0 has its actual constrained regular reflecting-axis H4/H3 solution through EVERY finite ORIGINAL T, with a constructed genuine asymptotically flat incoming end. One exterior cutoff and one finite B constant serve all original terminal times.",
+  "scope_and_quantifiers": {
+    "source": "The explicit bare smooth-source specialization in the original forming-source construction, not the full apparatus/encoded-DF/Ref/E_F family. Reflected H(p) is the same incoming forming scalar, not a second mass.",
+    "incoming_profile": "H=(M/delta)b^2, b smooth compactly supported in(0,1), integral b^2=1; finite M and delta>0 fixed before eta.",
+    "eta": "ONE fixed positive eta with strict global w margin; original cofinal sufficient choice 3gamma eta<=1/2. No terminal-time-dependent reduction of eta.",
+    "clock": "Original physical-affine incoming/prefront labels and T=(p+v)/2. No conclusion about infinite-coordinate-time limits or proper/geodesic completeness.",
+    "actual_application": "The full nonfree-source late experiment is still unpaid; no actual unknown-input/context uniformity is inferred from this vacuum/bare specialization."
+  },
+  "new_independent_construction": {
+    "global_exterior": "Five-jet Volterra contraction on p<=S-2R,v>=S with r,rho reconstructed, one fixed R. Integrable radius^-2/radius^-3 kernels give Lipschitz const(M/R+alpha/R^2) independently of future v.",
+    "incoming_mass": "The original vv constraint and empty past force M_in(v)=integral_S^v H in[0,M]; the tail realizes it rather than supplying future finite-radius mass.",
+    "constraint_and_Cauchy_return": "Differentiated tails and the original homogeneous null/mass defects return both constraints and geometric mass. A complete early Cauchy slice glues tail to flat past, with its constructed genuine background and finite H4/H3 perturbations.",
+    "asymptotic_limits": "Qp_infinity=-C beta_infinity/2,a_infinity=1/(C beta_infinity),N_flux_infinity=(dP)_infinity=-2M_in(v), all at incoming p->-infinity and constructed from the input.",
+    "global_B": "Accepted finite-segment energy/occupation proof passes to the constructed end: E0=2M,I0=2A0F_*+alpha K_*E0,D0=2M+wmax E0+sqrt(alpha E0 I0),K_B=(E0+D0/wmin)/(2alpha), all independent of terminal time.",
+    "all_finite_time_return": "A single fixed-eta maximal-time contradiction uses the already accepted one-B continuation proof on the compact remaining region and the independently global exterior tail. No arbitrary-prefix or shrinking-eta ladder."
+  },
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/global_radial_free_source_return_20261115/GlobalOriginalBareRadialContinuation_v01.md",
+    "sha256": "68380d8812a6d5e32f345a759a7cb72f6e2e1a6590bc37705ef093139b9eca7e"
+  },
+  "construction_result": {
+    "path": "review/work/P9_SMOOTHNESS/global_radial_free_source_return_20261115/RESULT.md",
+    "sha256": "7b26ea2a406cf1ee58ab8162b35f14c505e423d414a1bbee75917171791f32f3"
+  },
+  "new_exact_checks": {
+    "script": {
+      "path": "review/work/P9_SMOOTHNESS/global_radial_free_source_return_20261115/check_new_asymptotic_kernels.py",
+      "sha256": "008025f203e93a228c5aec7450f06d8e89d5f711cb8686da0df5b77eba0fc851"
+    },
+    "receipt": {
+      "path": "review/work/P9_SMOOTHNESS/global_radial_free_source_return_20261115/NEW_ASYMPTOTIC_KERNEL_CHECKS_v01.json",
+      "sha256": "35d278a783ed2de7648d5a279ba74bdfd38567b3847b20ffc7e656957046adff"
+    },
+    "count": 11,
+    "scope": "Elementary NEW kernel/asymptotic algebra; the global contraction, constraints, Cauchy-tail and maximal-time arguments are written analytic proof and independently reviewed."
+  },
+  "independent_acceptance": {
+    "verdict": "ACCEPT the new analytic model theorem; no substantive blocking defect or extra future premise.",
+    "review": {
+      "path": "review/P9_GLOBAL_BARE_RADIAL_CONTINUATION_REVIEW_20261115_v01.md",
+      "sha256": "ce63f3f9b0757efce1aee4ed4f82d9b71c8453646856d3295e9defebbafba7ab"
+    },
+    "reviewer": "/root/actual_core_positive_energy_acceptance_20261115",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "delta_only": true,
+    "reviewer_is_independent_of_constructor": true,
+    "accepted_core_review_reused_unchanged": true,
+    "scope": "New global exterior, AF/Cauchy adapters, infinite-end energy adapter and fixed-eta global application only."
+  },
+  "accepted_energy_and_continuation_reused": {
+    "path": "closure/smoothness_adapter/ORIGINAL_SMOOTH_WHOLE_CORE_TSTAR_CONTINUATION_RETURN_v01.json",
+    "sha256": "c6d430863df38a275dc3c6726caf9828bf60a63f83013ae7566b6746564dfe6a"
+  },
+  "classification": "ACCEPTED_GLOBAL_ORIGINAL_TIME_MODEL_GAIN; NOT_ACTUAL_FULL_SOURCE_LATE_APPLICATION",
+  "not_claimed": [
+    "Proper/geodesic completeness or a positive future lower lapse",
+    "No event horizon or complete evaporation",
+    "Uniform future curvature or a physical T=infinity endpoint",
+    "Actual late A/flagA/F/D exterior availability with nonfree source",
+    "Full unknown DF/Ref/E_F/context applicability",
+    "Whole-radiation entropy identification",
+    "4D/transverse/Einstein recognition or externalC4",
+    "New Lean PDE, numerical trajectory or external novelty"
+  ],
+  "new_original85_rows": 0,
+  "new_full_retained_duties": 0,
+  "new_accepted_model_results": 1,
+  "new_accepted_physical_children": 0,
+  "new_Lean_exports": 0,
+  "new_independent_delta_reviews": 1,
+  "accepted_reviews_repeated": 0,
+  "new_Fable_calls": 0,
+  "next_action": "Core B/Tstar and the UNINSERTED bare model all-finite-original-T theorem are accepted; do not repeat them. The actual full-source late/global consumer remains the target. Use the exact sourced ledger (mixed stress and the anomaly-subtracted conformal-frame force F0+4(J_prime/J)S0/h) to seek a same-action source-inclusive estimate and actual causal/exterior return, or a correctly scoped actual-family obstruction. Do not assume source signs, erase future owners/guides, copy the old reached state to later interacting regions, or count a finite calendar/prefix extension as that return. Proper/geodesic future and evaporation still need an argument even in the bare model. Whole-radiation,4D and positive externalC4 remain separate. Reuse accepted reviews; no paper writing or Fable without a new specific grant."
+}

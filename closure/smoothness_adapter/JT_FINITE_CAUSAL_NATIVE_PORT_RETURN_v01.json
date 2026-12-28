@@ -1,0 +1,83 @@
+{
+  "schema": "jt-finite-causal-native-port-return-v1",
+  "id": "JT_FINITE_CAUSAL_NATIVE_CELL_PORT_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_FINITE_CAUSAL_RENORMALIZED_EXPECTATION_LOADED_MODEL_AND_ORIGINAL_BOUNDED_CELL_PORT_RETURN_GRADE",
+  "accepted_utc": "2026-11-15T23:48:17.576120+00:00",
+  "statement": "One finite initially untrapped positive-dilaton JT+physical-wire causal model, with actual retarded trapped A/flagA and outgoing exterior B/flagB, actual complete native/source/controller/reference/record history, one input/setting-independent correlated CAR state and actual infaller deadline, returns the FULL original n6/cap1/length16 CELL/PORT consumer uniformly over DF/Ref/ORIGINAL_E_F and every Context, at original error allocations. A strict one-pass wire cover holds for every actual fixed finite preparation D>=2; no copied future returning source is used.",
+  "construction": {
+    "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/one_pass_consumer_return/DERIVATION.md",
+    "sha256": "91ddeaf720a50330b309c005b6e88cae3e6ebc7acd43db28f465799bd7c6feb4"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/one_pass_consumer_return/SELF_PASS.md",
+    "sha256": "d97291cf39e47002bab6641ce76a8da8c78956815059f6f89f0fc35386d0b970"
+  },
+  "result": {
+    "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/one_pass_consumer_return/RESULT.md",
+    "sha256": "ac6fa8bfb5315f27a81d85885d7fbcd94a9428010de77916c040b0c56b01775e"
+  },
+  "nominal_producer": {
+    "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/nominal_producer_return/DERIVATION.md",
+    "sha256": "07509b1b84f57109d7c307694300677b909cc1df5b209164af3ca5e71796249c"
+  },
+  "actual_native_source": {
+    "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/full_native_source_return/DERIVATION.md",
+    "sha256": "feea23abbdcd5ff27bf2d6986d5d1889d0b8970874ef724619117f2d4cc576ac"
+  },
+  "retarded_kernel_and_scoped_stop": {
+    "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/retarded_trap_return/DERIVATION.md",
+    "sha256": "87cf0ae837a2cb4ffcf172322dda4b7280db81d6d0f710ed900062d31fb64517"
+  },
+  "actual_record_clock": {
+    "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/geometric_port_return/AdSGeodesicRecordDeadline_v02.md",
+    "sha256": "7ca146298f74b50c9748644d37377dfb49cb9456d03929a207f41d3ddb9a849e"
+  },
+  "independent_review": {
+    "path": "review/P9_JT_FINITE_CAUSAL_RETURN_REVIEW_20261115_v01.md",
+    "sha256": "2975b3114a83056706b3bfd593a83d8271e930a638da1ac5ba7d9ff46f8e08e4"
+  },
+  "review_lifecycle": {
+    "status": "COMPLETE_ACCEPT_READ_AND_INTEGRATED",
+    "owner": "/root/jt_finite_causal_return_acceptance_20261115",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "scope": "NEW finite causal/source/state/clock return and original bounded-port coverage. Unchanged accepted parent reviews reused.",
+    "root_read_complete_report": true,
+    "no_repeat_review_for_unchanged_result": true
+  },
+  "exact_check_receipts": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/one_pass_consumer_return/EXACT_RETURN_CONTROLS.json",
+      "sha256": "27dd6f80f9d5c119a55f1539a5758ba99111fa8e8f08368cd44f745d37c90a02"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/geometric_port_return/EXACT_CLOCK_CONTROLS.json",
+      "sha256": "1ee7bb86e26feaac591009f9990de66817a94c0e91fd2c78b4042a91e0dbb7c7"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/retarded_trap_return/ALGEBRA_CHECKS.json",
+      "sha256": "c45f58938890f1bdecdac5583a99e6326e76839aaa2564324290b3dd4c7b1cef"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/nominal_producer_return/ALGEBRA_CONTROLS.json",
+      "sha256": "c665409e74af13f0c2752776ac40f7ed303ee04c6807af9d9cbb8021dca15aad"
+    }
+  ],
+  "original_contract_coverage": "All bounded CELL/PORT words/inputs/ticks/failures/records/poststates. Actual contract permits operation-free passive transport between exterior operation cuts; no permanent-worldtube or selected-asymptotic-end premise occurs in that finite contract.",
+  "physical_identification_unpaid": "Early outgoing B is on right exterior; late collector is LEFT exterior, where Q-constant right-moving rays are locally inward in Phi. No permanently exterior observer, one physical outgoing radiation end, full evaporating-hole exterior Layer or whole-field-radiation identification is established.",
+  "model_grade": "Expectation-loaded per-state regulated semiclassical matter with renormalized JT clocks and specified counted CFT Cauchy resources. Per-history quantum CPTP plus uniform estimate is not an exactly autonomous linear quantized-apparatus channel or microscopic NS preparation.",
+  "other_retained_duties": [
+    "original radial/global source and actual evaporation/endpoint",
+    "whole-field radiation/island/source identification",
+    "4D/transverse recognition",
+    "external positive C4"
+  ],
+  "novelty": "UNVERIFIED; no new literature novelty claim",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_physical_children": 0,
+  "new_independent_model_family": 1,
+  "new_Lean_proofs": 0,
+  "new_Fable_calls": 0
+}

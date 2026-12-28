@@ -1,0 +1,78 @@
+{
+  "schema": "six-birds-bh-scoped-model-return-v01",
+  "id": "BARE_RETARDED_CFT_QUANTUM_TRAP_EXCLUSION",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_BARE_DELAYED_COMPACT_CFT_REGULAR_ORIGINAL_AFFINE_AF_EXCLUSION_GRADE",
+  "observed_utc": "2026-11-15T19:50:00.786309+00:00",
+  "statement": "For an admitted original narrow smooth mass-one forming pulse and sufficiently small fixed eta, the actual bare A-label interval at Tstar has chi_v<0. No finite future compact-diffeomorphism CFT pulse collection in already-counted species can produce regular original-affine AF causal escape from an attained point of this interval.",
+  "quantifiers": {
+    "forming_profile": "One admitted original fixed sufficiently narrow smooth H>=0, total mass1, original M=1 units; chosen before eta.",
+    "parameter": "Fixed counted gamma>0, alpha=gamma eta^2, C=eta^(3/2), all sufficiently small eta under the original strict principal margin.",
+    "future_states": "EVERY finite collection of V_i in Diff_c(R), with supports strictly above attained v0 and counted weights sum a_i<=alpha; profiles fixed before terminal time.",
+    "causal_domain": "ENTIRE causal future in actual uninserted reflected radial geometry; no unknown-input apparatus geometry is identified with this bare future.",
+    "normalization": "Original physical-affine incoming labels. Regular AF return has r->infinity and rho=o(I(r)), I=r^2/2-C/r+constant."
+  },
+  "new_independent_law": "Exact flattened null constraint gives Y_vv=(d^2 r_v^2/alpha^2+theta(v)/alpha)Y for Y=exp(-chi/alpha). Accepted weighted-variance gauge gives nonnegative coefficient; attained negative chi_v makes Y initially increasing. Accepted chibar_p<0 then bounds chi throughout the causal future.",
+  "actual_applicability": "Actual early sign -413/128000 in M=1 units is earned from the accepted absolute A tube, smooth/sharp and actual/smooth first jets, and small fixed alpha; separate actual H-only bare comparison, not apparatus-to-bare gluing.",
+  "physical_return": "Causal-future chi ceiling contradicts the divergent chi of a regular original-affine AF end. On earliest outgoing ray eventual r>=rmin>0 also forces finite physical null affine length; no claim when r repeatedly tends to0.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/retarded_cft_quantum_trap_return_20261115/DERIVATION.md",
+    "sha256": "8d67062c6f82b0d3ab9728a3a6fd17138c14a8184e73343d2c607f98a1e8d6a1"
+  },
+  "constructor_self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/retarded_cft_quantum_trap_return_20261115/SELF_PASS.md",
+    "sha256": "0864c30f689d0b16851463ab5f06819337a6aee1af25d2687fb7cfa0625d33ae"
+  },
+  "constructor_result": {
+    "path": "review/work/P9_SMOOTHNESS/retarded_cft_quantum_trap_return_20261115/RESULT.md",
+    "sha256": "2ad7d275a0e840e03321cabb5662fcc09b57cf84c269efcdcd6c932192351b88"
+  },
+  "exact_new_controls": {
+    "path": "review/work/P9_SMOOTHNESS/actual_global_source_energy_20261115/RETARDED_TRAP_ALGEBRA_CONTROLS_v01.json",
+    "sha256": "7a39e71b8f1a46735d5a9e731a2f5b40fface6f00247e20c271482eacb0ef1ca"
+  },
+  "accepted_parents_reused": [
+    {
+      "path": "closure/smoothness_adapter/UNINSERTED_SIGNED_CFT_GLOBAL_ORIGINAL_TIME_RETURN_v01.json",
+      "sha256": "ba5d5f66f6b50deda5204660218905317dd53efcf98fbc44f88096a58862b59a"
+    },
+    {
+      "path": "review/P9_SIGNED_CFT_GLOBAL_MODEL_DELTA_REVIEW_20261115_v01.md",
+      "sha256": "498c18895cb9638780f879824d84ee54a2f65dfbb213cd18831b47519331bcb7"
+    }
+  ],
+  "review_lifecycle": {
+    "owner": "/root/cft_quantum_trap_delta_acceptance_20261115",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "status": "COMPLETE_ACCEPT_INTEGRATED",
+    "scope": "Only new trap identity, actual early sign/application, causal and physical AF/affine return. Accepted parents reused unchanged.",
+    "report_path": "review/P9_RETARDED_CFT_QUANTUM_TRAP_DELTA_REVIEW_20261115_v01.md",
+    "report": {
+      "path": "review/P9_RETARDED_CFT_QUANTUM_TRAP_DELTA_REVIEW_20261115_v01.md",
+      "sha256": "b8cd908c4cfc796eff7dd4dfdc29858a4eea11f629641a07c735bfe7d4854e13"
+    },
+    "no_further_review_required_for_unchanged_result": true
+  },
+  "classification": "STRUCTURAL_MODEL_SOURCE_CLASS_EXCLUSION; NO_FULL_PHYSICAL_DUTY_CLOSURE",
+  "not_claimed": [
+    "Finite prescribed X64 coordinate collector crossing exclusion",
+    "Future complete nonchiral apparatus source positivity or its causal no-go",
+    "States already active before the trapped point, different early designs or noncompact source classes",
+    "Evaporation endpoint, whole radiation, four-dimensional identification or full experiment",
+    "Literature novelty, conflict with numerical apparent-horizon disappearance, Lean mechanization"
+  ],
+  "next_action": "Stop the delayed bare compact-CFT rescue strategy if accepted. Full source-derived causal transfer/endpoint still requires a genuinely different actual source/geometry argument; no pulse, local-bounce, regularity or repeated-review helper queue.",
+  "new_original85_rows": 0,
+  "new_full_retained_duties": 0,
+  "new_accepted_physical_children": 0,
+  "new_Lean_exports": 0,
+  "new_independent_reviews_completed": 1,
+  "accepted_parent_reviews_repeated": 0,
+  "new_Fable_calls": 0,
+  "accepted_utc": "2026-11-15T19:54:38.344565+00:00",
+  "independent_acceptance": {
+    "path": "review/P9_RETARDED_CFT_QUANTUM_TRAP_DELTA_REVIEW_20261115_v01.md",
+    "sha256": "b8cd908c4cfc796eff7dd4dfdc29858a4eea11f629641a07c735bfe7d4854e13"
+  }
+}

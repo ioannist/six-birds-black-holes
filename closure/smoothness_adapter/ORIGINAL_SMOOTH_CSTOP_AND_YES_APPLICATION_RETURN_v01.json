@@ -1,0 +1,115 @@
+{
+  "schema": "original-smooth-all-cstop-history-and-yes-return-v1",
+  "id": "ORIGINAL_SMOOTH_FULL_EARLY_CSTOP_HISTORY_AND_COMPLETED_YES",
+  "accepted_utc": "2026-11-14T09:24:53.415196+00:00",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_ORIGINAL_SMOOTH_PHYSICAL_REGULATED_RADIAL_PER_STATE_FULL_EARLY_CLASS_APPLICATION_GRADE",
+  "parent_obligations": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+    "SMOOTH_PHYSICAL_OBSERVER_RESOURCE_MATCH",
+    "SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH"
+  ],
+  "parent_full_global_obligation_complete": false,
+  "statement": "One admitted finite original smooth physical source/profile/resource family uniformly executes every original C_stop context at f1,n6,cap1,length16,source clocks<=2, including native-after-fine, failures and full DF/Ref/ORIGINAL_E_F histories, with half trace distance<=33/64000 to the SAME original nominal stopped history. Its designated original completed YES test succeeds with probability>147559/207360>7/10 at the actual supported infalling reader before its original.21M deadline.",
+  "quantifiers": "Finite original quantum profiles/programmes/IDs and declared class maxima/minima, smooth positive physical unit-affine forming profile, preparation/reference/body/medium gains and actual total gamma>0 fixed before unknown input/outcomes and final eta. Sufficiently small eta works uniformly over the original finite context class and continuous admitted quantum input/reference density class. Per-state unfiltered semiclassical histories may differ across inputs/settings.",
+  "candidate": {
+    "path": "review/work/P9_SMOOTHNESS/original_early_class_return_20261114/CANDIDATE_v01.json",
+    "sha256": "1c2f904a4742d10b5e7e5cbb4c7768ee610c4cadb3e397fb88329ca8a4e8754d"
+  },
+  "candidate_status_note": "Frozen candidate/proof headings retain historical preacceptance labels; the pinned independent ACCEPT governs this application.",
+  "new_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_early_class_return_20261114/ActualOriginalCstopHistoryAndCompletedYesReturn_v01.md",
+      "sha256": "4b65cc0d47ab654726a405d3ba7c65ea9a6911bb826e751a87cc24c35f73c7fb"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_early_class_return_20261114/SELF_REVIEW_v01.md",
+      "sha256": "220fa2d638b633d9ca995a196b86a1fa24ee16846431422d5338dc904e73cfdc"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_early_class_return_20261114/PhysicalBillAndOperationalLawReturn_v01.md",
+      "sha256": "954487a8f15df39aae7f208ce220f3f80991ccd758dc1aa487b008b71675a165"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_early_class_return_20261114/ROOT_BILL_LAW_SELF_REVIEW_v01.md",
+      "sha256": "dd0be7c1f8d357bb1be00be63be2064e83faa3d127243c124b7515c09872d68f"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/original_early_class_return_20261114/CompletedYesRationalChecks_v01.json",
+      "sha256": "3ad02267191d75166dca26f2e5d9df649f857e0141a464261f8ec45ba50a7b16"
+    }
+  ],
+  "independent_acceptance": {
+    "path": "review/P9_ORIGINAL_SMOOTH_CSTOP_AND_YES_APPLICATION_REVIEW_20261114_v01.md",
+    "sha256": "444b8f0080604f27e0a6bdd2fddea8c71c47287d726f9b188ff30c9c9562d5af"
+  },
+  "reviewer": "/root/physical_preparation_acceptance_20261114",
+  "review_model": "gpt-6.1-sol",
+  "review_reasoning_effort": "high",
+  "accepted_dependencies_reused": [
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_SMOOTH_PHYSICAL_R2_APPLICATION_RETURN_v01.json",
+      "sha256": "b34f45f6de29048145beaaa6d5f2f91cd482775e5636c4da967e74d891b2e605"
+    },
+    {
+      "path": "closure/smoothness_adapter/ORIGINAL_OBSERVER_RESOURCE_RETURN_v01.json",
+      "sha256": "b16fb999fe560cfd2f9c92752b87829971c71fbc037a95b1ad3e0987e1fabfe9"
+    },
+    {
+      "path": "closure/smoothness_adapter/PHYSICAL_FINITE_PREPARATION_AND_EVENT_APPLICATION_RETURN_v01.json",
+      "sha256": "455d66360baa3d220caf9b03590a0ac430f816b9f0a63b37e177a3f4b5123f48"
+    }
+  ],
+  "actual_return": {
+    "uniform_family": "Finite original context/dictionary/call-index minima of positive margins and maxima of actual profile, source, graph, force and error prices give ONE triangular finite resource/gain/eta choice. Same complete18-slot54-wire source/reader footprint,201 real wires/idle hardware and actual field-ID union.",
+    "geometry": "Accepted source-closed common-clock Kdag development is applied at those actual finite class constants; its comparison envelope and radius barrier carry. No new geometry proof/review, future hull or horizontal-top/central Cauchy claim.",
+    "quantum_error": "Accepted uniform sharp-to-smooth number/material action modulus retaining density variance, followed by fixed-delta loaded smooth tracking and physical-entry error, fits the old positive disjoint source/provider subdivisions. Complete unfiltered whole-reference history comparison instantiates old33u ledger ONCE.",
+    "read_and_cost": "Refined Z compiler changes physical micro reservation to72+22*N_Z, with N_Z=94+fixed actual flatten/restore/compensate count, and the same44 read/copy registers/eight banks/cap1/ready69+|Zaux|. All real pulse duration/subcell/gain/rest/source costs are charged. Old292 was sufficient old reservation, not a hard physical cap.",
+    "operational_law": "Pointwise full-history comparison contracts to record TV. Averaging per-state experiments with independent original mu(h)pi_stop(c) gives TV(L_act,L_0)<=33/64000; bounded whole-record handlers contract. The exact nominal source-setting Layer semantics are imported, not asserted as an exact new actual geometry/quantum factorization.",
+    "completed_yes": "The original designated both-success/fine-parity00 effect and its original supported source/input regime retain their bound1199/1620-7/250. Actual error33/64000 leaves exact lower threshold147559/207360=7/10+2407/207360 and conservative strict gap901/81000.",
+    "reader": "All original early words use the same real record resources, source launch/transport/handler guards and achieved proper clock. Delivery/processing remains inside actual Kdag/T* and original.21M deadline; loaded bank is not renamed a force-free geodesic."
+  },
+  "root_derived_corollary": {
+    "status": "ROOT_CHECKED_APPLICATION_AFTER_ACCEPTANCE; NOT_INCLUDED_IN_INDEPENDENT_REVIEW",
+    "proof": {
+      "path": "review/work/P9_SMOOTHNESS/original_early_class_return_20261114/HeldFlaggedPairEntanglementCorollary_v01.md",
+      "sha256": "0dfd134aad481fc3b26e38c8cec9aca8f14e6a83e868031b3060ef93ba3161e4"
+    },
+    "arithmetic": {
+      "path": "review/work/P9_SMOOTHNESS/original_early_class_return_20261114/HeldPairRationalChecks_v01.json",
+      "sha256": "d0b0ca742e83412f28723b65bdfa94d7771d5868889553564b8a7c72e561bf70"
+    },
+    "statement": "For the two-tick NO-observer hold word in the designated YES source regime, actual held/released FLAGGED A:B pair has flag-success times Bell-projector expectation>147559/207360. Every state separable across(A,flagA):(B,flagB) has that expectation<=1/2, so distance to separable states exceeds43879/207360>1/5. Success probability and conditional success DATA-pair Bell overlap exceed147559/207360. No unconditioned data-only entanglement claim.",
+    "output_signature": "H retains held A/flagA and released B/flagB post-qubit P density; OriginalLayerPortReturn(11) discard_a traces only the fresh native pool. Independent reviewer confirmed this signature only, not a separate corollary proof review.",
+    "scope": "Uses the hold experiment actual state and its same NOMINAL producer comparison. Does not identify actual c_hold/c_Y geometries or recompute a postselected gravitational source."
+  },
+  "before": "Actual original smooth R2/read/local-waste application accepted; full stopped-class/YES geometry/provider premise of old clock/history theorem still unpaid.",
+  "after": "That full EARLY history/YES applicability is independently accepted with physical refined bill and operational-law error. A direct separately root-checked held flagged-pair entanglement corollary is also available.",
+  "classification": "DIRECT_ORIGINAL_DOMAIN_FULL_EARLY_CLASS_AND_NAMED_COMPLETED_YES_APPLICABILITY_GAIN",
+  "evidence_grade": "Written analytic application; one focused new class/application acceptance, accepted R2/source/geometry/prep/read reviews carried. Six exact rational YES checks plus4 root-corollary checks support arithmetic only. No new Lean/PDE simulation.",
+  "not_claimed": [
+    "Context clocks>2 or lateDF/A/flagA handoff",
+    "Full postfront central Cauchy halfline or global evaporation/endpoint",
+    "Exact actual autonomous quantum-gravity channel or new exact source-setting independence",
+    "Old binary-Lueders full-quantum-history realization, all-hardware reverse compilation or new hard physical cost ceiling",
+    "Gibbs spectral gap for arbitrary source inputs",
+    "Whole-field entropy/Page,scalar4D or external positiveC4",
+    "Original85/full-duty completion",
+    "The root held-state corollary was not independently reviewed",
+    "Unconditioned data-only entanglement after discarding flags or exact freely falling observer motion"
+  ],
+  "counts": {
+    "new_independently_accepted_application_components": 1,
+    "new_root_checked_direct_corollaries": 1,
+    "new_curvature_event_theorems": 0,
+    "new_original85_rows_closed": 0,
+    "new_full_retained_physical_duties_closed": 0,
+    "new_Lean_exports": 0,
+    "new_models": 0,
+    "new_independent_application_reviews": 1,
+    "accepted_geometry_or_parent_reviews_repeated": 0,
+    "new_Fable_calls": 0
+  },
+  "novelty": "Not assessed against literature; general Bell separability/TV laws are elementary known inputs, while progress here is their actual original coupled-model application.",
+  "full_original_goal_complete": false,
+  "no_paper_writing": true
+}

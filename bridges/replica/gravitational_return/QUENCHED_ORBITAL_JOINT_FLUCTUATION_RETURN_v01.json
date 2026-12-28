@@ -1,0 +1,110 @@
+{
+  "accepted_inputs_carried_sha256": {
+    "bridges/replica/gravitational_return/ACTUAL_FERMION_SOURCE_AND_FLUCTUATION_RETURN_v01.json": "78d5d8e26965ad92687abcfa5e570f74debd479ab797e69f8ea9f5779d1804c4",
+    "bridges/replica/gravitational_return/SOURCE_COMPLETION_SCALAR_JT_AND_FAMILY_RETURN_v01.json": "5addbe2e0622dc4ffaa8b173f8103ae7c424c70c53006ef6d1e02a898216293c",
+    "review/work/P6_REPLICA/source_selection_q_loggas_JT_cylinder_return_v01.md": "35ff4b960ce4d82df3591e1a20cc8419a7d686e2d2e4b96c6e4d98d665679ae7",
+    "review/work/P6_REPLICA/source_selection_q_loggas_mixed_alignment_v02.md": "1d8056e804390509be3402986f080f11e82ecaca138fa3fa48546c982ff02d88",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874"
+  },
+  "accepted_results": {
+    "exact_all_fixed_mixed_variance": "For any real coordinate-Lipschitz F, Var F<=L_F\u00b2 Var(sum_i t_i). Rank-one cyclic/heat bounds give L_F independent of D for every fixed covered mixed word and per-draw HH quotient. Hence limsup Var F<=L_F\u00b2 a\u00b2/4; normalized variance is O(D^-2).",
+    "exact_ordered_association": "For every finite D and continuous compact one-body potential, ordered unitary loggas eigenvalues are positively associated. Self-contained MTP2/conditional-MLR/tangent-log regularization and sorted-extension proof; no convexity/Poincare premise.",
+    "full_native_source": "All fixed native mixed disk words, continuous heat/matter/HH readouts and normalized finite Schatten/source-column norms return by SAME-carrier quantile alignment; fixed-time thermal density comparison is trace norm.",
+    "genuine_mixed_scale_change": "Previous redraw hybrid Var of unnormalized two-B HH traces was at least order D\u00b2/M_B and divergent. This declared NEW quenched law has actual O(1) variance with the same leading native mixed source and fixed HH convention.",
+    "positive_covariance_compactness": "For countably many fixed readouts, bounded covariance entries have simultaneous diagonal subsequential limits; every finite limit matrix is PSD. No unique mixed kernel/Gaussianity/full-sequence limit follows.",
+    "positive_gap_two_B": "Q_D=Tr[e^(-beta0 E/2)X_epsilon\u00b2e^(-beta0 E/2)]/z_D, X_epsilon=e^(-epsilon E)(a_lambda B0)e^(-epsilon E)/C_epsilon, z_D=tr e^(-beta0 E). beta0>0,epsilon>0, both cyclic gaps beta0+2epsilon and2epsilon positive. K_B=(2a_lambda b/C_epsilon)\u00b2; L_Q=K_B(c/a)(2beta0+4epsilon)e^(2beta0c); limsup Var Q_D<=K_B\u00b2 c\u00b2(beta0+2epsilon)\u00b2e^(4beta0c).",
+    "pure_H_carries": "Exact clipped scalar marginal/cylinder and accepted iterated same-clock JT return carry unchanged; no scalar or Bessel estimate repeated."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T05:22:21.517214+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_QUENCHED_ORBITAL_JOINT_REVIEW_v01.md": "633bdcfc0ec0d8c19d1c8b1627ec10026f405167c0e28f756929a00e4432524b",
+    "review/execution/P6_QUENCHED_ORBITAL_JOINT_ACCEPTANCE_INPUT_20261107_v01.json": "28f8713328c978f81a5c2e1cf93223039644cd116d00500482f7b9c8e3ea6f0d",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_association_v01.md": "3aee46facb987a17c4c167a24f9e6bdfa73888fd44139b13f0953457697c91df",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_controls_v01.json": "9b4d7090f7c212c8b09ace5fc967108e64b704526ebb89662542d2371f316e93",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_controls_v01.py": "dfd47f730946cea6bd9b29557c15c39346779c4a5bc99e917a7514f96e0b4561",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_joint_return_v01.md": "ea13996e3272708a7cedee8e785d852363ca738bbc1335754622d5d1933baf01"
+  },
+  "before_after": {
+    "after": "A different explicit positive JOINT finite source now retains all native leading words and has actually bounded mixed connected readouts, including the original positive-gap per-draw HH class. The precise gravitational mixed covariance is still unpaid.",
+    "before": "A positive scalar-JT marginal with full native leading mixed words was populated, but fresh B disorder caused divergent mixed fluctuations."
+  },
+  "centering": "Exact finite-N means of this one quenched source; no claim E F_D-D phi(native) is O(1) or o(1).",
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "actual_positive_gap_HH_cases": 2,
+    "association_increasing_set_indicator_pairs": 512,
+    "command": "python3 review/work/P6_REPLICA/source_selection_quenched_orbital_controls_v01.py",
+    "execution": "9ac152",
+    "exit_code": 0,
+    "large_jobs": 0,
+    "negative_association_gate": "discriminates",
+    "old_producers_replayed": 0,
+    "ordered_MTP2_pairs": 200,
+    "status": "PASS",
+    "unfrozen_matrix_ablation": "discriminates"
+  },
+  "foundation": "Written mathematical construction and self-contained variance proof plus exact finite controls, carrying accepted source/scalar imports. No new Lean proof credit.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Target gain on the joint positive bounded mixed-fluctuation child: the previous redraw hybrid matter-radius D\u00b2/M_B variance is replaced by an actual O(1) bound for all fixed covered readouts in this declared new law. Original full gravitational/mixed covariance duties remain.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_QUENCHED_ORBITAL_JOINT_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "633bdcfc0ec0d8c19d1c8b1627ec10026f405167c0e28f756929a00e4432524b",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Calculate the ACTUAL prescribed mixed covariance of the accepted quenched orbital source, beginning with the positive-gap per-draw HH two-B readout Q_beta,epsilon against pure thermal Tr exp(-gamma E). Seek the scalar-loggas Ward identity with Xi_v=V_prime*v-2integral[(v(x)-v(y))/(x-y)]mu(dy), pay the quadratic centered-resolvent remainder using accepted scalar moment bounds and the new O(1) mixed variance, and return D^-1 E derivative_v Q through the original native mixed law. A candidate explicit Xi inverse uses mu=h_q(x)sqrt(a\u00b2-x\u00b2)dx/(2pi) and v_f=(2/(a*h_q))sum_(n>=1)hat_f_n U_(n-1)(x/a); hard-contour cutoff, true HH denominator derivative, normalization and sign/factor controls must be proved. This is an UNPROVED next construction, not an accepted covariance formula. Compare the resulting actual mixed kernel and then its UV behavior with the declared gravitational kernel; boundedness/pure-H JT alone do not select it. Keep the original full mixed/all-genus/JT/Einstein/uniform saddle, physical formation/evaporation/clock/radiation/observer, matched finite/island rows, source independence/exposure and external C2/C4 duties. Do not return to stopped MS affine tensor heads, more norm-only assets, scalar polish or duplicate accepted reviews. No paper writing.",
+  "not_proved": [
+    "Actual prescribed mixed thermal covariance formula or uniqueness",
+    "Mixed Gaussian CLT/higher cumulants",
+    "Native deterministic mean-bias rate and full genus/S0 expansion",
+    "Mixed JT/Einstein/UV and uniform saddle return",
+    "Original compact mixed-MS selection or equality to literal annealed disorder",
+    "Physical formation/evaporation/clock/radiation/observer/operational recognition",
+    "Matched finite and island rows",
+    "Source independence/exposure",
+    "External C2/C4",
+    "Full original goal"
+  ],
+  "novelty": "Unverified against literature; association/variance domination and deterministic quenching are not claimed as discoveries.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; pure-H and bounded joint mixed fluctuation children only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-quenched-orbital-joint-fluctuation-return-v1",
+  "scope": "Explicit NEW quenched-relative-basis positive finite matrix source, all native mixed disk/heat/HH return, exact association/coordinate-Lipschitz domination, actual O(1) unnormalized mixed variances with per-draw positive-gap HH readouts; no mixed JT covariance/kernel/CLT/genus/UV claimed",
+  "source": {
+    "dimension": "D_N=2^(N/2), original physical N,p_N sequence; no fitted size",
+    "finite_law": "One frozen simultaneous good original clipped Clifford sequence/tie basis BEFORE independent accepted scalar loggas spectra; A is sorted spectral replacement in this fixed basis, B stays frozen; optional common Haar changes no cyclic readout.",
+    "not_the_same_finite_ensemble": "Not literal annealed Gaussian fermion disorder; not original compact mixed-MS Gibbs equilibrium. Earlier counterexamples remain unchanged.",
+    "parameters": "Every fixed 0<q<1; Q=(q,q\u00b2,q\u2074), a=2/sqrt(1-q), b=2/sqrt(1-q\u2074), E=c(1-A/a), c=1/(2Phi lambda\u00b2), original a_lambda,Bcal,C_epsilon and clocks retained.",
+    "source_choice": "Probability-one simultaneous sequence exists; optional effective rational certificate-search subsequence at q4/5 is proved as existence/effectivity, not run or practical."
+  },
+  "status": "accepted_component"
+}

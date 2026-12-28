@@ -1,0 +1,1980 @@
+% unchanged apart from headings and cross-reference words; the body lists each with its grade.
+\section{Further results by section}\label{app:o}
+
+This appendix states in full the results of Sections~\ref{sec:s02}--\ref{sec:s10} that the body does not
+carry. They are further limits and companion results around the five-qubit circuit, further results of
+the closure framework, and, for each puzzle section except the hair section, further results on its own carriers and on
+others. Each is stated at its own grade and scope, unchanged from
+the body text it came from. Each body section names them, and a table at the start of its block here
+lists them. Some results on further carriers stay in the body, among them the stationary scalar
+scattering of Section~\ref{sec:s09} and the stationary Schwarzschild and Kerr identifications of
+Section~\ref{sec:s10}.
+
+% --- From Section 2.
+\bigskip\needspace{8\baselineskip}
+\noindent{\large\bfseries Results of Section~\ref{sec:s02}: \nameref{sec:s02}}\par\nopagebreak\medskip
+
+% Index table.
+\begin{table}[H]
+\centering
+\caption{Results of this appendix that belong to Section~\ref{sec:s02}, each at its own grade and scope.}
+\label{tab:s02-further}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}
+\hline\hline
+Result & Grade & Where \\
+\hline
+Three-slice sweep cost comparison & Standalone Lean (the costs); its coupling to the diary marker is open & Remark~\ref{rem:threeslice}, App.~\ref{sec:s02-rownotes} \\
+\rowrule
+The one-bit rank deficit & Standalone Lean & Prop.~\ref{prop:rankdeficit}, App.~\ref{sec:s02-morelimits} \\
+\rowrule
+Companion obstructions & Standalone Lean & Prop.~\ref{prop:companions}, App.~\ref{sec:s02-morelimits} \\
+\rowrule
+Companion obstructions on other models & Standalone Lean & Prop.~\ref{prop:companions-models}, App.~\ref{sec:s02-companions} \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+% Full statement and discussion of further results.
+\subsection{Notes on the readout rows of the five-qubit circuit}\label{sec:s02-rownotes}
+
+These notes supplement Section~\ref{sec:s02} and Table~\ref{tab:readouts} by recording the supporting
+details, exact scope distinctions, and open couplings for the individual readout rows of the five-qubit
+circuit and the separate three-slice sweep comparison.
+
+\paragraph*{Recovery rows.} They contain two results. From cut 3,
+the ordinary supported Petz map recovers the diary exactly from the radiation, with no interior
+access. It is a left inverse of each fixed-formation forward channel on every complex diary
+matrix. For the Schur residual, the probe receives the radiation only; the diary reference and formation purifier stay
+in the \(P_4\) source. On this circuit's formation-averaged access channel, a zero residual is
+equivalent to exact coherent recovery uniformly over formation labels. The residual is \(4I\) before
+cut 3 and zero from cut 3, in line with the decoding row.
+
+\paragraph*{Hair row.} It is linked to the stationary scan of Section~\ref{sec:s09}. The scan applies the same
+action on formation labels as the circuit's reversible interventions, and under that identification
+its two orders end in different labels. Its order diagnostic is one, and its stationary entropy
+production is exactly zero.
+
+\paragraph*{Flagged row.} It has the same form as the shared-qubit test of Section~\ref{sec:s06}, but the two
+\(5/8\) results are different theorems. The bound here covers every completion that fixes both full
+flagged blocks on \(\wire{A}\wire{B}\), and \(P_4\) attains it. The four-qubit result of
+Section~\ref{sec:s06} constrains the full flagged output and has a target that depends on the diary.
+There \(C\) is an emitted wire of the four-qubit source and \(\Cdec\) the retained output of its exterior
+decoder; here \(\wire{C}\) is the original wire and \(\wCdec\) its decoded output.
+
+On \(P_4\), the uninserted decoded pair is obtained by decoding the
+pre-release state before any test, and its Bell overlap is one. The flagged output on
+\(\wire{A}\wire{B}\) and this decoded pair cannot both be marginals of one state with a single
+physical \(\wire{B}\). Section~\ref{sec:s06} discusses how this bears on the AMPS argument; it is
+not a general AMPS argument.
+
+\paragraph*{Selected-YES row.} It compares Pauli-\(Y\) statistics on a triangle with vertices \(\wire{A}\),
+\(\wire{B}\) and \(\wCdec\). Edge \(\wire{A}\wire{B}\) carries the normalized YES state, edge
+\(\wire{B}\wCdec\) the uninserted decoded pair, and edge \(\wire{A}\wCdec\) the separate marginal of
+\(\wire{A}\) with the decoded partner. Their statistics reproduce a three-edge datum taken over from
+the original programme's Čech analysis. In the declared affine comparison, the datum has an affine lift over each proper pair of edges. Its
+pairing with the three-edge cycle is one, however, so its class is nonzero and no affine lift covers
+all three edges. This affine statement is separate from any question of a positive density.
+Appendix~\ref{sec:s06-cech} treats the separate question whether two Bell-pair marginals and an independent
+third marginal can come from one positive density.
+
+\paragraph*{Further rows.} The last two rows test other questions on the same circuit. The interior row concerns a non-isometric map that merges labels. For the
+input's \(00\)-projector on the \(00,11\) collision fibre, the attained deterministic minimax
+absolute error is \(1/2\); this is not an error for recovering the label over all four formation
+labels. The marker row asks how much storage an exact later reader of the diary bit
+needs, and the answer is two states.
+
+\begin{remark}[The three-slice sweep, and what lies outside the standalone build]\label{rem:threeslice}
+\grade{Standalone Lean}
+A separate three-slice sweep comparison is inside the standalone build: it proves the endpoint costs,
+\(8/3\) originally and \(2\) and \(1\) after additive and bottleneck completion. Its coupling to the
+stored diary marker is not proved; the comparison is not an operational reading of that marker. Some identifications remain outside the build. The composed partner-first native instrument has not
+been shown to give the same outcome-tagged output states, retained references included, as its
+comparison instrument. Four optional matching conditions of the original proposal also remain open
+(shell normalization, BMS action, curvature, and general access defect; Section~\ref{sec:s11}).
+\end{remark}
+
+% --- U2.3: the same-cut obstruction, the one-bit deficit, the two wire minima, the companion results. Rows: C-04.
+
+% Full statement and discussion of further results.
+\subsection{Further limits around the circuit}\label{sec:s02-morelimits}
+
+Section~\ref{sec:s02} ends with the first of three limits around the circuit, the same-cut
+obstruction. The second limit trades a certain test for a bit of entropy.
+
+\begin{proposition}[The one-bit rank deficit]\label{prop:rankdeficit}
+\grade{Standalone Lean}
+On the same pure closed carrier, let a positive projection on the smaller side have Born weight one
+and rank at most half the dimension of that side. Then the radiation Rényi-2 entropy is at most
+\(\min\{t,n-t\}-1\).
+\end{proposition}
+
+If a projective test on the smaller side always passes and accepts at most half of it, the radiation
+entropy lies at least one bit below the saturation value. The premises here are the Born weight and the rank, not saturation. Read the other
+way, a saturated pure closed input admits no such test on its smaller side. Appendix~\ref{app:a-8} gives the three-line proof.
+
+The third limit counts wires and is stated in the body as Proposition~\ref{prop:wireminima}
+(Section~\ref{sec:s02-limits}). Five wires is the least either class allows, and the circuit uses
+exactly five in each. Each bound belongs to its class; neither says that the six readouts of
+Theorem~\ref{thm:one} need five qubits. The two classes are chosen because each joins two readouts of
+Theorem~\ref{thm:one}. The first joins
+the hair readout's noncommuting actions on formation labels with the firewall readout's early pair,
+whose Bell overlap exceeds one half on every input. The second joins two conditions around the emission of \(\wire{B}\). On the state just before that
+emission, a fixed isometry of the old radiation forms a pure Bell pair between \(\wire{B}\) and its
+decoded partner there; and just after \(\wire{B}\) is emitted, the quantum Page value is exact. This
+pure pre-release Bell pair is not the flagged \(5/8\) test.
+
+Appendix~\ref{app:a-8} proves both bounds in full and verifies how the five-qubit circuit attains them.
+The first class uses label-permutation noncommutativity (\(k\ge2\)) and Bell-projector rank on the
+eight inputs of \(P_1\) (\(k=2, m=1\), with \(\wire{C}\wire{B}\) at cut~1). The second splits
+off the pure pre-release Bell pair on \(P_2\) (\(p=3, m=1\), yielding radiation entropy \(2=\min\{4,2\}\)
+after release). It simultaneously gives the pre-release rank-doubling identity: the old-exterior marginal
+has twice the rank of the radiation marginal just after \(\wire{B}\) leaves (a property of that
+pre-release state, not a general wire-release rule).
+
+The same Lean development proves five companion results, each on its own carrier: four hold at any
+wire count, and one concerns the five-wire order of the circuit. Each closes off a shortcut that a reader might try for one of the puzzles. In order, they answer these questions.
+\begin{enumerate}
+\item Can a product chart, with no entanglement across the cut, carry the Page and island law?
+\item Can a common closed unitary evolution give two different input densities the same complete
+terminal tomographic laws?
+\item Can the middle value of the shifted island profile lie strictly below both outer values?
+\item Can localization vanish at fixed wire count?
+\item Can the declared access records be mapped into a class that ends at the late clock while every
+end clock is preserved?
+\end{enumerate}
+The answer is no in each case, under the conditions of each item.
+
+\begin{proposition}[Companion obstructions]\label{prop:companions}
+\grade{Standalone Lean}
+\begin{enumerate}[label=(\roman*)]
+\item \textup{\emph{Product chart} (Page and islands).} For pure closed inputs, assume exact
+agreement with the finite island law at shift zero and full support on clock--catalogue pairs. Then
+an exact factorwise chart of the cut onto the specified native product catalogue with a shared centre forces all reached labels into one and the same sector. At an interior
+cut, where \(\min\{t,n-t\}>0\), a charted entry has product form and so zero radiation Rényi-2
+entropy, which contradicts exact saturation.
+\item \textup{\emph{Closed suffix} (hair).} Two input densities on one closed physical carrier have
+equal complete terminal depth-two tomographic laws after a common legal closed unitary suffix exactly
+when the densities are equal.
+\item \textup{\emph{Strict valley} (Page and islands).} For any \(n\) and \(m\) and any three ordered
+valid clocks, the middle value of the shifted island profile \(\min\{t,n-t+m\}\) is never strictly
+below both outer values.
+\item \textup{\emph{Localization} (singularity).} On a fixed \(n\)-wire basis, the localization index
+is at least \(2^{-n}\) for every nonzero route space and every partition into nonempty basis cells,
+however both vary. Likewise, any complete measurement with at most \(2^n\) outcomes has some Born
+weight of at least \(2^{-n}\).
+\item \textup{\emph{Access records} (firewall access).} On the five-wire order, the declared
+access-record type includes a clock-zero idle record at every cap and limit. Hence no map into a
+class whose records all end at the designated late clock keeps every end clock. This limit concerns
+the whole declared record type, not the narrower late test of Table~\ref{tab:readouts}.
+\end{enumerate}
+\end{proposition}
+
+Item (ii) is an equivalence: after a common legal closed unitary suffix, two input densities have the
+same complete terminal tomographic laws exactly when they are equal. The other four are impossibility statements, each about the
+construction or behaviour named in its item and only under its stated conditions. Sections~\ref{sec:s05}--\ref{sec:s10} use them where their puzzles arise.
+
+The same development proves two more companion results on other models of the programme, also
+Standalone Lean; Appendix~\ref{sec:s02-companions} states them (Proposition~\ref{prop:companions-models}).
+
+Appendix~\ref{app:a-8} contains the companion proofs. We claim no external priority for the companion
+results.
+
+
+\subsection{Companion obstructions on other models}\label{sec:s02-companions}
+
+The Lean development of Section~\ref{sec:s02} proves two companion results on other models of the
+programme. They answer two questions. Can the dissipative midpoint step of the original thermodynamic
+model be made isometric without extra storage? Can the gate language synthesize exactly the
+probability \(9/25\) of the original programme's non-isometric interior model? The answer is no in
+each case, under the conditions of each item.
+
+\begin{proposition}[Companion obstructions on other models]\label{prop:companions-models}
+\grade{Standalone Lean}
+\begin{enumerate}
+\item[(i)] \textup{\emph{Midpoint} (thermodynamics).} The zero-input dissipative midpoint step multiplies
+quadratic storage by \(13/29\). On an encoding whose full squared norm equals that storage, no square
+isometry intertwines the step, even at a single nonzero state.
+\item[(ii)] \textup{\emph{Exact synthesis of \(9/25\)} (fixed-language synthesis).} No fixed word in the
+declared native Clifford+\(T\) alphabet, run on a basis input, produces the specified probability
+\(9/25\) exactly and deterministically as a terminal computational event. Deterministic grouping and
+discarded outputs are included. Adaptive intermediate measurement, postselection and random mixtures
+are not.
+\end{enumerate}
+\end{proposition}
+
+Giles and Selinger showed that a unitary can be implemented exactly by a Clifford+\(T\) circuit, using local ancillas, each prepared in and returned to a fixed state, exactly when its entries lie in
+the fixed ring
+\(\mathbb Z[1/\sqrt2,i]\)~\cite{giles2013exact}. Their result is the precedent for item (ii).
+The Lean proof does not invoke it. It derives the ring membership it needs directly, for the allowed
+words and for sums over terminal events, and then excludes \(9/25\). Appendix~\ref{app:a-8} contains the proofs. We claim no external priority
+for these results.
+
+% --- From Section 3: The constructed finite layer.
+\bigskip\needspace{8\baselineskip}
+\noindent{\large\bfseries Results of Section~\ref{sec:s03}: \nameref{sec:s03}}\par\nopagebreak\medskip
+
+% Index table.
+\begin{table}[H]
+\centering
+\caption{Results of this appendix that belong to Section~\ref{sec:s03}, each at its own grade and scope.}
+\label{tab:s03-further}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}
+\hline\hline
+Result & Grade & Where \\
+\hline
+Terminal-test completeness and strictness & Lean-theory & Prop.~\ref{prop:terminal}, App.~\ref{sec:s03-terminal} \\
+\rowrule
+Notes on the approximate assembly and its 127-qubit instance (including positive-probability failure of exact Theorem~\ref{thm:closure}) & Lean-focused, with published input and exact code (notes on Props.~\ref{prop:approx}--\ref{prop:instance}) & App.~\ref{sec:s03-approx-notes} \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+% Full statement and discussion of further results.
+\subsection{Terminal-test completeness and strictness}\label{sec:s03-terminal}
+
+What can the radiation reveal about the initial state on a known schedule? The next result answers
+this, and it supplies one of the layer's strictness witnesses. Its grade is Lean-theory. An \defterm{admitted terminal test} is any test in the declared test language. It applies at most two
+quantum gate layers, acting on the current radiation register only, then one round of \(Z\)
+measurements on all current radiation wires, then a free Boolean function of the whole bit string.
+
+\begin{proposition}[Terminal-test completeness and strictness]\label{prop:terminal}
+\grade{Lean-theory}
+Fix a known legal schedule \(\mathcal{G}\) and any natural-number clock \(t\). Take two initial
+density operators on the same physical carrier together with the same environment type, both evolved
+under \(\mathcal{G}\). They give the same law for every admitted terminal test exactly when they give
+the same current radiation density operator. (With empty radiation the density is trivially unique.)
+Moreover, at the terminal cut of one fixed schedule, two actual sources agree in clock, in the full
+spectrum of the current radiation density, and in every declared bin of single-wire outcome
+probabilities, yet one admitted test separates them.
+\end{proposition}
+
+On a known schedule the admitted tests see exactly the current radiation state, at every clock and
+from any initial state with an environment, and nothing more. Correlations with the hole or a
+reference, and the laws of later emissions, are outside the result. It compares one radiation register
+under one test menu on one known schedule, so it cannot recover a hidden schedule or that schedule's
+future. The second part is a strictness witness: clock, spectrum and single-wire bins together are
+strictly coarser than the test menu. Two gate layers is an upper bound, not a minimum
+(Appendix~\ref{app:b-3}). This result is about the present state; the closure theorem of Section~\ref{sec:s03-exact} is about
+predicting the next reading.
+
+Huang, Kueng and Preskill assume tomographic completeness of their measurement primitive, which local
+random Pauli measurements provide~\cite{huang2020predicting}. Our result is different: a fixed
+implementation with at most two gate layers, disjoint \(S^\dagger\) gates then disjoint Hadamards
+where needed, before one full-register \(Z\) round, and its equivalence with the radiation density at
+every clock of a fixed schedule.
+
+% Extended notes on the approximate assembly and its 127-qubit instance (stated in Section 3.5).
+\subsection{Notes on the approximate assembly and its 127-qubit instance}\label{sec:s03-approx-notes}
+
+Propositions~\ref{prop:approx} and~\ref{prop:instance} are stated in Section~\ref{sec:s03-approx}. We
+record here the construction details of the 127-qubit circuit law, the different averaging regimes of
+Proposition~\ref{prop:instance}, and why exact Theorem~\ref{thm:closure} does not apply to this source.
+
+In Proposition~\ref{prop:approx}, both TV errors equal the probability that the finite island law
+mispredicts. The proof charges every transition into \(W\) in full, controls rounding outside \(W\)
+through the purity bounds, and uses absorption at the terminal. Because the bound averages over all
+clocks, a single clock or a rare row may carry a larger error. The purity bounds are inputs to the
+proposition, not outputs.
+
+The 127-qubit instance applies the assembly to one specified law on native circuits, with one diary
+qubit and no formation qubits. Its family has odd sizes \(n=2h+1\). The exact certificate checks the
+sizes 19, 31, 63, 127 and 511, and \(n=127\) is the smallest of them at which the displayed bounds
+certify both a joint failure probability below \(1/100\) and a full-clock TV error below \(1/8\).
+Its grades are mixed. Lean-focused modules prove the bounds, the source estimates and the receiver
+for this circuit law. The concentration theorem of Meckes and Meckes~\cite{meckes2013spectral} is a
+published input, and \defterm{exact code} rechecks the finite native controls. The receiver's clock, its
+gates and its score are proved in Lean. The error of its physical operation is not derived: it is a
+stated allowance of the experiment.
+
+The instance's law starts from the Gram matrix of Marolf and Maxfield's model at a fixed value of
+\(Z\)~\cite{marolf2020transcending}, the matrix of overlaps of their brane states, in the sector where
+their one-boundary partition-function operator has the eigenvalue \(2^n\). The relative-frame
+construction that turns it into a unitary, and the finite native approximation, are constructions of
+this programme (Appendix~\ref{sec:s05-replica}). One draw fixes the initial gate sequence for all
+clocks. The same draw must pass six checks, on entropy, on leakage of exact recovery, on the lower
+bound over all subsets, on late native recovery, on the zero-gate case, and on the receiver.
+
+The three items of Proposition~\ref{prop:instance} average differently. The TV bound averages over the
+circuit law, the preparation law and all clocks; it is not a bound on each drawn circuit or each clock.
+Because the island successor is deterministic, the weighted TV error equals the probability of a
+mismatch under the full law, so the fraction bounds both; it is not an attained error rate. The pass
+probability is about one draw. On a passing circuit the receiver, paid for in the resource budget, acts
+on the wires still inside and hands over the partner for the Bell test with the first emitted wire.
+Appendix~\ref{app:l-3} indexes the Lean modules for Proposition~\ref{prop:instance}, and
+Appendix~\ref{app:f-3} outlines the related recovery-budget proof. The Bell bound counts every outcome
+of the completed instrument, under the stated total error budget.
+
+Why is the exact theorem not enough here? On the same law, a set of circuits of positive probability
+breaks the prediction made from the supported row at clock zero: the finite island law prescribes an
+entropy reading of one at clock one, and these circuits show zero. The same positive-probability
+obstruction holds under both roundings, the floor of Theorem~\ref{thm:closure} and the nearest-up
+rounding of Proposition~\ref{prop:approx}. The exact row premise therefore fails for this source.
+
+% --- From Section 5: Information loss, the Page curve and islands.
+\bigskip\needspace{8\baselineskip}
+\noindent{\large\bfseries Results of Section~\ref{sec:s05}: \nameref{sec:s05}}\par\nopagebreak\medskip
+
+
+% Index table of further results.
+\begin{table}[H]
+\centering
+\caption{Results of this appendix that belong to Section~\ref{sec:s05}, each at its own grade and scope.}
+\label{tab:s05-further}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}
+\hline\hline
+Result & Grade & Where \\
+\hline
+Long iid native words & Lean-focused, with published inputs and exact code & Prop.~\ref{prop:iid}, App.~\ref{sec:s05-iidlast} \\
+\rowrule
+The regularized last emission & Lean-theory; Lean-focused for the matching losses and their limits & Prop.~\ref{prop:lastemission}, App.~\ref{sec:s05-iidlast} \\
+\rowrule
+Equal one-time laws and different two-time laws & By item: Lean-theory; Lean-focused with exact code & Prop.~\ref{prop:twotime}, App.~\ref{sec:s05-twotime} \\
+\rowrule
+Perfect-tensor circuits & By item: Lean-theory for the specified four-wire encoder, source, entropy paths and rows, with exact code where stated (i); exact code (ii); Lean-core with exact code (iii)--(iv) & Prop.~\ref{prop:codes}, App.~\ref{sec:s05-codes} \\
+\rowrule
+Named gravitational models & Lean-focused on the stated preparations: with exact code (i)--(iii); with published inputs (iv)--(v); with continuum steps in the proof supplement (iv)--(vi) & Prop.~\ref{prop:replica}, App.~\ref{sec:s05-replica} \\
+\rowrule
+Two Dirac/JT comparisons: the normalized \(\lambda_{\rm int}^2\) observable coefficient and the centred co-moving source's mismatch & Lean-focused, with exact code; continuum steps in the proof supplement & Remark~\ref{rem:dirac-jt}, App.~\ref{sec:s05-replica} \\
+\rowrule
+The full-Gram exposure & Lean-focused & Prop.~\ref{prop:gram}, App.~\ref{sec:s05-replica} \\
+\rowrule
+Logical information in emission & Lean-focused; continuum steps in the proof supplement (ii)--(v) & Prop.~\ref{prop:emission}, App.~\ref{sec:s05-emission} \\
+\rowrule
+The fixed-background conformal collapse & Lean-focused, with exact code; continuum steps in the proof supplement & Prop.~\ref{prop:collapse}, App.~\ref{sec:s05-collapse} \\
+\hline\hline
+\end{tabular}
+\end{table}
+The comparisons in Remark~\ref{rem:dirac-jt} with earlier work remain unresolved (Section~\ref{sec:s12}).
+
+% Full statement and discussion of further results.
+\subsection{Long iid native words and the regularized last emission}\label{sec:s05-iidlast}
+
+Does the same hold for random circuits rather than one known schedule? A long ensemble of independent,
+identically distributed (iid) gates tests this. The diary stays the same finite size, and the entropy
+grid keeps its spacing, as the hole grows. Draw the initial gates independently and uniformly from the
+declared native alphabet H, S, T, CX. Then apply the gates that act on the shrinking hole as wires
+leave, in the prescribed emission order and at stated depths.
+
+The initial word must be at least as long as the larger of two stated depth bounds. Both are
+sufficient lengths, given explicitly in the Lean development.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{Joint mixing and escape.} This bound is the larger of two lengths. At the first, the
+initial gate-word length \(L\) is chosen so that the fixed native two-copy contraction rate \(q_W\)
+satisfies \(q_W^{\,L}\le2^{-5n}\);
+it is the norm of the mean one-letter two-copy action off its fixed space
+(Section~\ref{sec:s07-depth}). At the second, the
+quartic escape estimate of Section~\ref{sec:s07-depth} gives a bound \(e^{-5n}\) for each locus
+and, by a union bound, at most \(e^{-n}\) in all.
+\item \emph{Design accuracy at balanced order \(4n\).} At this length the balanced moment operator of
+order \(4n\) of the iid word law reaches the prescribed accuracy. This does not make an individual
+sampled word a design.
+\end{itemize}
+The \defterm{window} of the next proposition is the set of
+clocks \(t<n\) with \(|t-n/2|<w_n+m/2+1\), where \(m\) is the number of diary qubits,
+\(w_n=\lceil\log_2n\rceil+c\), and \(c\) depends only on \(m\) and the grid spacing
+(Appendix~\ref{app:d-2}).
+
+One sampled full history of gates, initial word and suffix together, is kept for all clocks and applied to every input of the two
+uniform conditioned catalogues of the circuit model. The statement is one of high probability over
+these native draws, not an approximation to a random unitary in total variation.
+
+\begin{proposition}[Long iid native words]\label{prop:iid}
+\grade{Lean-focused, with published inputs and exact code}
+With probability tending to one as \(n\) grows, the intrinsic prediction deficit of this ensemble is
+exactly zero in both conditioned branches at every clock outside the specified \(O(\ln n)\) window
+about \(n/2\). The maximum deficit over both branches and all clocks, the window included, tends to
+zero in probability.
+\end{proposition}
+
+Under the stated depth bounds, then, the predictive information beyond clock and entropy disappears as the
+wire count grows, even at the worst clock. The whole statement is proved from two published theorems: the
+spectral gap of Brand\~ao, Harrow and Horodecki~\cite{brandao2016local} and the concentration theorem of
+Meckes and Meckes~\cite{meckes2013spectral}. The spectral-gap theorem requires the products of the two-wire
+comparison gates to be dense in \(SU(4)\), and this density is proved from finite matrix and generator facts
+about those gates.
+
+Could smoothing rescue the clamped Hawking-style law? Not at the last emission. Let \(n>0\) be the
+number of wires and let the entropy grid have spacing \(1/q\), for an integer \(q>0\), so that it has
+\(qn+1\) bins. On the original conditioned classical source, keep the next clock fixed and mix the
+clamped prediction with weight \(1-\eta\) and the uniform law on all bins with weight \(\eta\), where
+\(0<\eta<1\).
+
+\begin{proposition}[The regularized last emission]\label{prop:lastemission}
+\grade{Lean-theory; Lean-focused for the matching losses and their limits}
+At the last active emission \(t=n-1\), for every legal schedule and every finite prior on schedules
+and conditioned labels, the predictive loss and the conditional candidate-law error both equal
+\(\ln((qn+1)/\eta)\) in nats. At fixed \(\eta\) this grows without bound in \(n\) or \(q\). The same smoothing applied to the
+actual next-step row, the \defterm{matching baseline}, has loss \(-\ln(1-\eta+\eta/(qn+1))\), which
+stays bounded. At the absorbing
+terminal row both losses are zero (Lean-theory).
+\end{proposition}
+
+At the last emission the actual next reading is fixed, so the intrinsic prediction deficit is zero by
+the Lean-theory lemmas on the last clock and on deterministic deficits. The whole loss is therefore
+the law's error. Smoothing keeps the loss finite, but it grows like \(\ln(qn)\), while the matching
+baseline stays bounded. Appendices~\ref{app:d-2} and~\ref{app:d-3} give the proofs.
+
+% Full statement and discussion of further results.
+% --- U5.3: equal one-time laws, different two-time laws; Figure 5. Rows: C-15, C-15a.
+\subsection{Equal one-time laws and different two-time laws}\label{sec:s05-twotime}
+
+Reproducing Page's entropy curve is often read as evidence that information comes
+out~\cite{yu2022islands,nam2022entanglement,almheiri2021entropy,bousso2020unitarity}. What does a
+curve of entropy against time say about how the entropy at one time relates to the entropy at the
+next? Here we show that equal radiation Rényi-2 entropy distributions at every clock leave that
+relation open. The examples are actual legal schedules, and we compare actual sources and their
+specified interventions.
+
+The quantum example runs on the \defterm{four-wire source}. It is a four-wire host with one diary
+qubit paired to an inaccessible reference in a Bell state, the formation bit fixed at zero, and two
+blank wires at zero. Each of two ensembles picks one of its two specified legal Clifford words with
+probability one half and keeps that word for all clocks. The first ensemble picks qA or qB, the second qC or qD. Each word is built from three local pieces:
+a \defterm{root} on wires 0 and 2 and a left piece on wires 0 and 1, both at clock zero, and a right
+piece on wires 2 and 3 at clock two. Explicitly, in chronological order on wires \(0,\dots,3\), the words are these.
+\begin{itemize}
+\item \(q_A\) is the swap of wires 0 and 2, written as \(\mathrm{CX}_{0\to2},\mathrm{CX}_{2\to0},\mathrm{CX}_{0\to2}\).
+\item \(q_B\) is empty.
+\item \(q_C\) is the swap of wires 0 and 1.
+\item \(q_D\) is the swap of wires 0 and 2 followed by \(H_0\) and \(\mathrm{CX}_{0\to1}\).
+\end{itemize} The right piece and all later gate words are empty, so every actual gate precedes the first
+emission. We call the two
+ensembles \defterm{the two-time pair}.
+
+\begin{proposition}[Equal one-time laws and different two-time laws]\label{prop:twotime}
+\leavevmode
+\begin{enumerate}
+\item[(i)] \textbf{Lean-theory.} Two laws over classical legal schedules, each a fair choice between
+two specified words kept for all clocks, give the same radiation Rényi-2 entropy distribution at every
+clock. Their two-clock joint laws are at TV distance one, and so are both compared next-clock rows of
+positive probability.
+\item[(ii)] \textbf{Lean-focused, with exact code for (ii)--(iv).} On the
+four-wire source, the two ensembles give the same radiation Rényi-2 entropy
+distribution at all five clocks. From the first emission to the second, the entropy stays put in one
+ensemble and switches between zero and one bit in the other. The joint laws, and both next-clock rows
+of positive probability, are at TV distance one.
+\item[(iii)] Drawing the word afresh at each clock keeps all five one-time laws. The resulting joint
+law is at TV distance \(1/2\) from each retained joint law.
+\item[(iv)] Removing the SWAP in qA's root, a SWAP of wires 0 and 2 built from three CX gates, turns qA into qB and
+destroys the equality of the one-time laws.
+\end{enumerate}
+\end{proposition}
+
+So a clock-by-clock record of the entropy distribution does not fix how the entropy moves between
+clocks. In the first ensemble the entropies at clocks one and two are \((0,0)\) or \((1,1)\), each
+with probability one half. In the second they are \((0,1)\) or \((1,0)\). No function of the one-time
+laws can return the next-clock rows of both ensembles. Keeping the word across clocks is what makes
+the difference: resampling preserves the one-time laws but turns both joint laws into a single
+product law. Removing the SWAP in qA's root shows that the equality of one-time laws is not automatic in this
+pair.
+
+Three limits apply. The one-time objects that agree are entropy distributions, not one-time quantum
+states. The joint law of entropy values over retained circuit draws is not the record of a sequence
+of quantum measurements. And nothing here makes entropy curves uninformative about real black holes.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.62\linewidth]{figures/fig5_twotime.pdf}
+\caption{\textbf{Entropy laws that agree at every clock can disagree about consecutive clocks.} The
+four-wire source with its Bell-reference diary and formation fixed at zero. Each of two fair
+ensembles keeps its sampled legal Clifford word for all clocks: words \(q_A,q_B\) in the first
+ensemble and \(q_C,q_D\) in the second (defined in Appendix~\ref{sec:s05-twotime}). (a) Both ensembles give the same
+radiation Rényi-2 entropy distribution at all five clocks. (b) From the first emission to the second,
+the entropy stays put in one ensemble and switches between zero and one bit in the other. The joint
+laws and both next-clock rows of positive probability are at total-variation distance one, so no
+function of the one-time laws gives both ensembles' next-clock rows. Lean-focused with exact code.}
+\label{fig:twotime}
+\end{figure}
+
+Figures~\ref{fig:tail} and~\ref{fig:twotime} are consistent. In Figure~\ref{fig:tail} the schedule
+is known, and Theorem~\ref{thm:repair} applies. In Figure~\ref{fig:twotime} the law is averaged over retained sampled words, and equal one-time laws
+leave the next-step law open. Within each ensemble the next-clock rows on the compared step are
+deterministic, so the pair shows no positive intrinsic prediction deficit; what it shows is that
+one-time laws do not determine those rows.
+
+Multi-time correlations of evaporating black holes have been studied before. Waghmare keeps the
+single-bin states and lower-order process marginals fixed and finds the first detectable change at
+order three or higher~\cite{waghmare2026page}. Xenos, Anastopoulos and Terzis study multi-time
+correlations in collapse and evaporation~\cite{xenos2026unruh}. We fix a different object, the
+entropy distribution at each clock, and separate the two-clock joint law and both next-clock rows at
+TV distance one. In the search of Section~\ref{sec:s12} we found no paper claiming that Page's entropy curve
+determines the full temporal law, and no result matching these witnesses. Appendix~\ref{app:d-5} gives
+the proofs.
+
+% --- U5.4: the perfect-tensor circuits. Rows: C-16.
+\subsection{Perfect-tensor circuits}\label{sec:s05-codes}
+
+HaPPY codes build holographic error-correcting codes out of perfect
+tensors~\cite{pastawski2015holographic}. Two finite circuits of that kind test whether circuit
+entropies match graph min-cuts on selected prefixes, and give separate island, Bell and decoding
+results. Both are separate from the five-qubit circuit and the four-wire source. The first is a
+four-wire \defterm{perfect-tensor circuit}. The second, the \defterm{56-gate code}, is a
+double-perfect-tensor circuit.
+
+Four terms are used. A \defterm{point law} draws one fixed full unitary with probability one. The
+\defterm{native spectra} are the eigenvalues of the circuit's reduced radiation states. In the
+\defterm{replica continuation}, the actual finite spectrum gives \(\operatorname{tr}\rho^p\) for real
+\(p\) near one, and from it the von Neumann entropy. A \defterm{selected-prefix graph match} means that
+on each selected prefix, the least cut cost in the specified graph equals the circuit's entropy for
+that preparation.
+
+\begin{proposition}[Perfect-tensor circuits]\label{prop:codes}
+\leavevmode
+\begin{enumerate}
+\item[(i)] \textbf{Lean-theory for the specified four-wire encoder, source, entropy paths and rows;
+exact code where stated.} The four-wire perfect-tensor circuit gives exact
+conditioned rows of the finite island law for any joint prior on clocks and catalogue, and the stated
+native spectra. With exact code it also gives the replica continuation, the
+selected-prefix graph match, and a 19-gate radiation decoder at cut three for the full input with its
+references. The six-leg state of the encoder is absolutely maximally entangled: every three-leg
+marginal is maximally mixed. In the changed order \(0,3,1,2\), the classical entropy at the middle cut
+is one, while the graph gives two.
+\item[(ii)] \textbf{Exact code.} The 56-gate double-perfect-tensor circuit
+makes an actual Bell pair of outgoing wire 0 and interior wire 3 at clock one. On the selected
+prefixes its entropies equal the graph min-cuts, and its rows of positive probability agree with the
+finite island law. Its least interior-access budgets at clocks 0 to 4, in hole wires, are \((1,2,1,0,0)\) for each of the
+three diary-recovery criteria, descriptive, classical and coherent, and \((2,2,1,0,0)\) for recovering the
+full input.
+\item[(iii)] \textbf{Lean-core, with exact code.} At cuts three and four, one CX recovers
+the diary exactly, and one more Hadamard recovers the full input. At those cuts, on the named
+purified-formation source, every admitted native depth-zero code with a one-qubit output has squared
+Bell overlap at most \(1/2\); the direct output of wire 1 attains it. The exact depth of diary
+decoding is one.
+\item[(iv)] \textbf{Lean-core, with exact code.} For the 56-gate source the changed order
+\(0,3,1,2\) gives entropy zero at the middle cut, against graph value two. The point law on the full
+dimension-16 unitary fails the full two-copy moment-channel diamond tolerance \(e_2\le1/64\); this tolerance bounds the diamond-norm distance between the law's two-copy moment
+channel and the Haar one.
+\end{enumerate}
+\end{proposition}
+
+What do these circuits show? Both obey the finite island law exactly on the rows that occur, and on
+selected prefixes their entropies are the graph min-cuts, as the holographic codes would suggest. The
+match is not structural: change the order of emission and it fails. The 56-gate code also shares three features with the five-qubit circuit: an early Bell pair across
+the cut, least interior-access budgets that fall to zero, and a decoding depth of exactly one. It has
+them while its point law fails the two-copy scrambling test of (iv). So these results can hold without that kind of scrambling.
+
+HaPPY codes and random tensor networks are conditional precedents for min-cut
+formulas~\cite{pastawski2015holographic,hayden2016holographic}. The Horodeckis prove the general
+\(1/2\) bound on the singlet fraction of separable qubit pairs~\cite{horodecki1999general}. That bound
+alone does not give the source result in (iii). The proof classifies the depth-zero outputs
+allowed at cuts three and four and computes the named source marginals directly; it shows that the
+actual marginal reaches \(1/2\) and that one CX recovers the diary. The changed-order and point-unitary
+results hold at their stated scopes and do not show that min-cut identification fails in general.
+Appendix~\ref{app:d-6} gives the proofs.
+
+% --- U5.6: replica and island results on named gravitational models and their separate finite comparisons. Rows: C-18.
+\subsection{Replica and island results on named gravitational models}\label{sec:s05-replica}
+
+Replica calculations compute entropies in specified gravitational models. Do such models obey the
+finite island law step by step? For the selected approximate Marolf--Maxfield law~\cite{marolf2020transcending} they do not: under its
+own joint law of successive readings for a retained source, a set of source draws of positive
+probability has a next reading off the law. Separately, the conditioned model yields, from its
+topology sum, nested joint laws of successive readings on one preparation. The other models are a regulated
+Jackiw--Teitelboim (JT) model with end-of-the-world (EOW) branes and an apparatus, and an interacting
+thermofield double (TFD) of two JT systems.
+
+Two finite comparisons sit beside them: a matched wedge
+comparison, and an exposed finite tensor circuit on which a wedge's premise can be tested. Here
+\(Z\) is the Marolf--Maxfield partition-function operator, \(\alpha_{\rm MM}\) the retained sector,
+fixed by a positive value of \(Z\) and the complete Gram matrix of the brane states, and \(\kappa_{\rm reg}\) the
+large finite regulator of the JT/EOW model.
+
+\begin{proposition}[Named gravitational models]\label{prop:replica}
+\grade{Lean-focused on the stated preparations: with exact code (i)--(iii); with published inputs (iv)--(v); with continuum steps in the proof supplement (iv)--(vi)}
+\begin{enumerate}
+\item[(i)] The selected approximate Marolf--Maxfield law has a set of source draws of positive
+probability whose selected unitary is close enough to the identity. On that set a successor of
+positive probability lies off the finite island law. The TV distance from the law is therefore
+positive, and the unregularized KL divergence from the deterministic finite island law is infinite.
+\item[(ii)] From the declared topology sum, the conditioned Marolf--Maxfield model derives nested joint
+laws of successive readings with the same \(\alpha_{\rm MM}\) and the same preparation, under
+controlled truncation of the genus sum and replica continuation.
+\item[(iii)] The selected matched wedge comparison gives TV distance \(1/2\) on both rows of positive
+probability. On the exposed finite tensor circuit, exact rows of the finite island law and the computed
+observables force the wedge premise tested there.
+\item[(iv)] The four replica requirements of the original proposal are met, each at the grade of its
+controlled model. They are a controlled comparison of the JT and Einstein continua, a physical
+emission clock, the comparison of finite and island rows, and source selection with independence.
+\item[(v)] Take the specified JT/EOW source with walls, its apparatus, fixed receiving dimensions and
+fixed compact receiving packets. At sufficiently large finite \(\kappa_{\rm reg}\), the normalized conditional
+observable has its intrinsic JT correction from the first Euler term, of order \(\kappa_{\rm reg}^{-2}\), with mean
+and covariance contributions, a source-specific denominator and coefficient, and a uniform
+\(O(\kappa_{\rm reg}^{-4})\) remainder.
+\item[(vi)] At fixed regulator, the interacting two-JT thermofield double has its own replica moments,
+from the specified sum over disk and cycle contributions, its own replica continuation and its ordinary
+entropy.
+\end{enumerate}
+\end{proposition}
+
+Part (i) is the result that Section~\ref{sec:s05} most needs from gravity. The finite island law is not the
+next-step law of the selected Marolf--Maxfield source: on a set of positive probability the model's
+next reading is one the law forbids, so a deterministic island prediction there has infinite loss. Part (ii) is a separate positive result: both readings come from one preparation and one retained
+sector, and at fixed positive \(Z\), cutting off the genus on each connected component leaves the
+conditional Gram law unchanged.
+
+In (iii) the matched wedge comparison sets independently obtained rows
+side by side for the stated preparation, cuts and bins, and differs by TV \(1/2\). On the exposed circuit, the premise tested is that the actual joint law is exposed and that its rows of
+positive probability agree with the finite island law. Finite replica inversion establishes the
+exposure independently, and exact row agreement supplies the rest. The matched wedge comparison is a
+different carrier. Parts (v) and (vi) are model results at their stated
+regulators.
+
+\begin{remark}[Two Dirac/JT comparisons]\label{rem:dirac-jt}
+\grade{Lean-focused, with exact code; continuum steps in the proof supplement}
+Two further comparisons concern yet other sources. An independent Dirac/JT calculation gives the
+coefficient of order \(\lambda_{\rm int}^2\) of the observable normalized by its own source
+denominator, where \(\lambda_{\rm int}\) multiplies the declared Dirac/JT interaction. The law of the
+asymptotic boundary is part of that coefficient, defined by the Brownian measure of rigorous
+Schwarzian theory with total mass that of the JT trumpet. The specified centred co-moving source fails
+the match: its coefficient cannot agree with this one on any open time window. Lean proves this
+failure from geometric facts about JT gravity established in the proof supplement;
+Appendix~\ref{app:l-5} says which step rests on what.
+\end{remark}
+
+A last construction turns the Marolf--Maxfield Gram data into a unitary. Fix \(Z=N_{\rm G}\) at a
+positive integer and take two square Gaussian frames \(G_1,G_2\). Write \(A_{\rm G}=G_1^\dagger G_1\),
+\(B_{\rm G}=G_2^\dagger G_2\) and \(K_{\rm G}=G_1^\dagger G_2\).
+
+\begin{proposition}[The full-Gram exposure]\label{prop:gram}
+\grade{Lean-focused}
+At fixed \(Z=N_{\rm G}\), the full Gram data determine
+\begin{equation}
+U=A_{\rm G}^{-1/2}K_{\rm G}B_{\rm G}^{-1/2}.
+\end{equation}
+This unitary is Haar distributed, so its balanced
+moments of every finite order are exactly Haar. Take the native \(n\)-qubit carrier with \(n\ge4\) and \(N_{\rm G}=2^n\). A measurable classical selector chooses, after removing the phase, a native word from a prechosen
+operator-norm net of radius \(\eta_{\rm net}\), and a native circuit executes that word. The moment
+channel of order \(\nu\) of the executed circuits is within diamond distance
+\(\min(2,2\nu\eta_{\rm net})\) of the Haar one.
+\end{proposition}
+
+So the gravitational model supplies genuinely random unitaries, and finite native circuits approximate
+them in every fixed moment. This is the positive half of a test of whether the closure theorem's
+premises depend on scrambling. The padded rainbow circuit of Section~\ref{sec:s03} meets the premises while failing the full two-copy
+design test; the executed native circuits pass it at the stipulated net radius. This positive exposure
+does not establish exact closure on the selected Marolf--Maxfield source.
+Neither shows that a gravitational wedge exists or that two sources are equal; those questions are
+separate.
+
+Marolf and Maxfield~\cite{marolf2020transcending,marolf2021observations}, Penington, Shenker, Stanford
+and Yang~\cite{penington2022replica}, Almheiri et al.~\cite{almheiri2019entropy,almheiri2020replica}
+and work on JT with EOW branes~\cite{gao2022effective} are the model and replica precedents. What is
+new is the joint law for one preparation obtained from the topology sum, and the row comparisons with
+the finite island law on the declared sources. External comparisons for the co-moving obstruction and the
+\(\lambda_{\rm int}^2\) coefficient remain unresolved. Appendix~\ref{app:d-7} gives the proofs.
+
+% --- U5.7: logical information in emission from the specified sources. Rows: C-19.
+\subsection{Logical information in emission from the specified sources}\label{sec:s05-emission}
+
+When does an emitted field carry the logical input along with its references, and what does it cost?
+Several sources answer this, each charging its own resources. They are driven native and
+microcanonical shell/Fock sources, Marolf--Maxfield photon leads under control together with a
+separate autonomous full-Fock deformation, and the named Pauli--Fierz and body-energy carriers.
+
+The two \defterm{reference slots} are the diary reference and the formation purifier. The
+\defterm{certified bin margin} is the certified gap between a purity and the nearest bin boundary.
+The \defterm{flagged terminal channel} is the terminal channel that keeps the success or failure flag,
+for a receiver who knows the source's control programme. \defterm{Half-diamond error} is half the diamond-norm distance between
+channels, reference inputs included. \defterm{Emission-drive work} is work done by an external drive
+during emission.
+
+\begin{proposition}[Logical information in emission]\label{prop:emission}
+\grade{Lean-focused; continuum steps in the proof supplement (ii)--(v)}
+\begin{enumerate}
+\item[(i)] The driven native-source and microcanonical shell/Fock constructions carry the logical
+input, both reference slots and actual finite emission readouts, with the work charged or an exact
+energy ledger kept.
+\item[(ii)] A controlled Marolf--Maxfield construction maps the original logical source to actual
+photon leads. Its separate autonomous positive full-Fock deformation fixes its couplings at launch.
+\item[(iii)] Choose the complete-source error \(\epsilon_{\rm acc}\) so that the induced purity error
+is strictly below the certified bin margin. Then at each original emission mark, matched to its
+prescribed time in the autonomous source, the unchanged finite prior gives exactly the same joint
+binned laws and rows of positive probability. The success branch has exact conditional polarization.
+The flagged terminal channel has half-diamond error at most \(\epsilon_{\rm acc}^2\). Emission-drive
+work is zero, while preparation, programme and readout are still charged.
+\item[(iv)] A Pauli--Fierz weak-coupling limit gives the full outgoing state at finite code size and
+fixed rescaled time.
+\item[(v)] On a body with a sharp energy spectrum, vacuum input and a normalizable continuum without
+atoms, strong conservation of the same free-energy spectral projections keeps the radiation in its
+vacuum. On a body-energy carrier with a continuous spectrum of finite width, the stated spectral
+intertwining holds, and the transport preserves the references.
+\end{enumerate}
+\end{proposition}
+
+In (ii) the two constructions differ: one uses controlled leads, the other fixes positive couplings
+before launch and then runs on its own. The bound in (iii) is quadratic because an amplitude error of at most \(\epsilon_{\rm acc}\) makes the
+probability of a wrong occupation at most its square. The polarization channel on success is exact and
+the failure probability does not depend on the input. Together these give the flagged bound for the
+admitted code and a receiver who knows the programme.
+
+Part (iii) is the payoff of the autonomous version. Once its couplings are set, no external drive does work during emission. Yet the binned laws and rows
+that the finite theory uses come out exactly as before, and the input can be read from the terminal
+channel up to the stated error. What still costs is preparing the source, setting its programme and reading out.
+
+In (iv) the limit gives the whole outgoing state, with its reference correlations, at fixed finite
+code size and fixed rescaled time. Part (v) separates two body-energy carriers. On a sharp spectrum, with vacuum input, a normalizable
+atomless continuum and strong conservation of the same free-energy spectral projections, the radiation
+stays in its vacuum. On the declared carrier with a continuous band of finite width, the construction
+supplies the spectral intertwining that allows transport.
+
+The Pauli--Fierz limit is of the kind treated by the extended weak-coupling theorem of Dereziński and
+De Roeck~\cite{derezinski2008extended}; for the finite code it is proved here directly, without that
+theorem. Cirac, Zoller, Kimble and Mabuchi showed how photons can carry a
+quantum state from one cavity to another~\cite{cirac1997quantum}, and Hiroshima gives weak-coupling
+background~\cite{hiroshima2025weak}. The results show that logical information survives emission
+on the declared carriers; they do not show it for physical Hawking emission. Appendix~\ref{app:d-8}
+gives the proofs.
+
+% --- U5.8: the fixed-background conformal collapse. Rows: C-37.
+\subsection{A fixed-background collapse without a finite Page maximum}\label{sec:s05-collapse}
+
+The \defterm{conformal collapse} is the fixed-mass \(1+1\)-dimensional collapse of a null shell of
+massless conformal matter, with the incoming field in its vacuum in the past. Its outgoing entropy and
+flux are computed for the source as it is, with no intervention inserted; in particular no early
+apparatus captures part of the field before it would radiate. It is a different carrier from the four-dimensional
+history and from the prescribed mixed source of Appendix~\ref{sec:s06-realizations}. Lean-focused modules prove it, with exact code; the identifications of the continuum vacuum state, its renormalized stress, the physical entropy and the represented incoming and outgoing algebras are written analysis in the proof supplement (Section~\ref{sec:s13}).
+
+\begin{proposition}[The fixed-background conformal collapse]\label{prop:collapse}
+\grade{Lean-focused, with exact code; continuum steps in the proof supplement}
+On the specified fixed-mass \(1+1\)-dimensional conformal collapse, with no intervention inserted, the actual vacuum-subtracted outgoing entropy increases without a finite Page maximum. The cumulative emitted
+energy is unbounded. A nontrivial incoming algebra stays outside the entire future radiation. This is
+a fixed-background counterexample to identifying that field with a complete finite-energy evaporation
+channel.
+\end{proposition}
+
+On this background the outgoing field cannot serve as a complete channel of finite energy for
+evaporation. Its entropy never turns over, its energy is unbounded, and some incoming observables
+never reach it. Because the background is fixed, nothing follows about whether evaporation purifies in
+general.
+
+Bianchi, De Lorenzo and Smerlak give the entropy and steady flux for fixed-mass
+Vaidya~\cite{bianchi2015entanglement}. Fiola, Preskill, Strominger and Trivedi find a divergence of
+exterior entropy with a compensating incoming flux~\cite{fiola1994black}. What is new here is the
+explicit incoming algebra missed by all future radiation on this collapse, together with the other
+two properties. Appendix~\ref{app:j-4} gives the proof.
+
+% --- From Section 7: Recovery versus decoding cost.
+\bigskip\needspace{8\baselineskip}
+\noindent{\large\bfseries Results of Section~\ref{sec:s07}: \nameref{sec:s07}}\par\nopagebreak\medskip
+
+
+% Index table of further results.
+\begin{table}[H]
+\centering
+\caption{Results of this appendix that belong to Section~\ref{sec:s07}, each at its own grade and scope.}
+\label{tab:s07-further}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}
+\hline\hline
+Result & Grade & Where \\
+\hline
+Exact recovery on the formation-averaged Clifford channel & Lean-core (i)--(ii); Lean-theory (iii)--(v) & Prop.~\ref{prop:petz}, App.~\ref{sec:s07-exact} \\
+\rowrule
+Recovery times and ensemble-dependent recovery-budget profiles & Lean-theory (i); Lean-focused (ii); Lean-core (iii); Lean-focused (iv); Lean-focused with published inputs (v)--(vi) & Prop.~\ref{prop:clocks}, App.~\ref{sec:s07-clocks} \\
+\rowrule
+Recovery countermodels and the noisy two-wire optimum & Lean-theory (i)--(ii); Lean-core (iii) & Prop.~\ref{prop:countermodels}, App.~\ref{sec:s07-counter} \\
+\rowrule
+The out-of-sample forecast test & Exact code & Prop.~\ref{prop:forecast}, App.~\ref{sec:s07-forecast} \\
+\rowrule
+Thermal response, deterministic access and heralded recovery & Lean-focused; continuum steps in the proof supplement & Prop.~\ref{prop:thermal}, App.~\ref{sec:s07-thermal} \\
+\rowrule
+The normal-flux finite programme & Lean-focused, with exact code; continuum steps in the proof supplement; classical-material and finite internal-current, unconditioned semiclassical-mean level & Prop.~\ref{prop:normalflux}, App.~\ref{sec:s07-histories} \\
+\rowrule
+Scoped continuations of the normal-flux history & Lean-focused: the future relative-stress estimate (i); the finite memory (ii), reusing the Lean monogamy law; the outgoing field (iii)--(iv), with exact code; continuum steps in the proof supplement; each on its own domain & Prop.~\ref{prop:normalflux-cont}, App.~\ref{sec:s07-histories} \\
+\rowrule
+The retimed regulated construction & Lean-focused, with exact code; continuum steps in the proof supplement; cofinal prescribed-source and semiclassical-mean level with a regulated finite form factor & Prop.~\ref{prop:retimed}, App.~\ref{sec:s07-histories} \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+% Full statement and discussion of further results.
+% --- U7.1: exact subset recovery, the full complement and the completion of the supported Petz map. Rows: C-25.
+\subsection{Exact recovery on the formation-averaged Clifford channel}\label{sec:s07-exact}
+
+On the formation-averaged Clifford channel, four conditions for exact recovery of the diary turn out
+to be the same. Before stating them we fix the three recovery tasks. \defterm{Descriptive recovery} holds when the
+diary label is a function of the exact density descriptions on the accessed subsystem. Classical operational recovery uses one measurement that
+separates the formation-averaged diary classes. Coherent recovery uses one channel that keeps the
+diary's quantum reference. The formation-averaged Clifford channel sends the diary to the selected
+access output and averages uniformly over formation labels; the formation purifier \(E_F\) stays out of
+reach. Let \(d\) be the dimension of the diary input and \(\rhoref=I/d\) the maximally mixed reference
+state used by the Petz map.
+
+The supported Petz map of Section~\ref{sec:s02} preserves trace only on the support of the reference
+output. To act on the whole access space it must be completed off that support. The
+\defterm{completion of the supported Petz map} sends the trace weight off the support to the
+maximally mixed diary state, and the result is a CPTP map.
+
+The physical Schur residual has an explicit form. Write \(E_t\) for the real-linear map from traceless Hermitian diary matrices \(M\) to traceless
+Hermitian matrices on all physical wires. It prepares the formation register and blank spectators,
+evolves to cut \(t\), and averages uniformly over formation words. On the range of \(E_t\), with the physical Hilbert--Schmidt metric, the
+\defterm{diary probe} \(X_{\rm d}\) sends \(E_t(M)\) back to \(M\), and the \defterm{access probe}
+\(X_{\rm a}\) sends it to its partial trace on the selected access. With these probes, and \(P_{\ker X_{\rm a}}\) the
+orthogonal projection in the physical Hilbert--Schmidt geometry, it is
+\begin{equation}
+X_{\rm d}\,P_{\ker X_{\rm a}}\,X_{\rm d}^\dagger .
+\end{equation}
+It measures the diary directions that the access cannot see, and it vanishes exactly when the access
+sees them all.
+
+The access here contains all the radiation emitted so far and the selected hole wires. The
+\defterm{full complement} is everything outside it: the unselected hole wires and the purifier
+\(E_F\). The diary reference
+is tested for decoupling from it.
+
+For the five-qubit circuit's Standalone Lean specialization of these objects (residual \(4I\) at cuts
+0--2 and \(0\) from cut~3, and the supported Petz left inverse from cut~3), see
+Appendix~\ref{sec:s02-rownotes} and Appendix~\ref{app:a-4} (Table~\ref{tab:readouts}).
+
+\begin{proposition}[Exact recovery on the formation-averaged Clifford channel]\label{prop:petz}
+\grade{Lean-core (i)--(ii); Lean-theory (iii)--(v)}
+\begin{enumerate}
+\item[(i)] Over legal subsets of hole wires, the declared Clifford sources have least interior-access
+budgets for the three tasks, with attaining and excluding witnesses; each exclusion rules out every
+smaller legal subset. The descriptive and classical operational minima coincide, and coherent recovery
+has its own criterion.
+\item[(ii)] For each declared legal schedule, cut and access, with its formation-averaged channel at
+reference \(\rhoref\), three conditions are equivalent: decoupling from the full complement, \(E_F\) included; exact recovery
+uniform over formation; and zero physical Schur residual.
+\item[(iii)] Each is also equivalent to exact recovery by the completed map.
+\item[(iv)] Exact recovery extends to every finite extension of the reference: any finite ancillary
+factor carried by the identity, including mixed or entangled joint inputs.
+\item[(v)] The completed CPTP map exists whether or not exact recovery succeeds.
+\end{enumerate}
+\end{proposition}
+
+On this channel, then, three properties coincide: one channel recovers the diary exactly for every
+formation, the reference decouples from all that is left untouched, and a computable residual
+vanishes. Success of one fixed map, the completed Petz map, is a fourth equivalent. Because that map
+exists in any case, (iii) tests a definite map and does not assume success. The residual and the
+completed map are thus two tests of one property.
+
+The complement must include \(E_F\). Here is why. Apply a controlled-\(Z\) from an unknown uniform
+formation bit onto a Bell diary and then emit the diary. The reference decouples from the remaining hole, yet the averaged state of reference and radiation is
+separable, so recovery fails: the missing correlation has gone into \(E_F\). Part (iv)
+carries exact recovery to every finite extension of the reference. Part (i) gives each task an attained minimum that no smaller legal subset achieves; the two classical
+minima agree, and coherent recovery is judged by its own criterion.
+
+Decoupling, exact correction and reversal by the supported transpose channel have well-known
+precedents: Schumacher and Nielsen~\cite{schumacher1996quantum}, Schumacher and
+Westmoreland~\cite{schumacher2002approximate}, Barnum and Knill~\cite{barnum2002reversing}, and Hayden,
+Jozsa, Petz and Winter~\cite{hayden2004structure}. The first two relate exact correction to
+decoupling. Hayden, Jozsa, Petz and Winter give Petz recovery for equality in the monotonicity of
+relative entropy on the stated support. The general principles are therefore known. What is specific
+here is the identification, for this Clifford channel, of the full complement including \(E_F\), the
+physical Schur residual with its decoder, and the completed map, with exact recovery on every finite
+reference extension. Penington, Shenker, Stanford and Yang use the Petz map to reconstruct interior
+operators from radiation in their replica model~\cite{penington2022replica}. Appendix~\ref{app:f-1}
+gives the proofs.
+
+% Full statement and discussion of further results.
+% --- U7.3: recovery times and ensemble-dependent recovery-budget profiles. Rows: C-27.
+\subsection{Recovery times and ensemble-dependent recovery-budget profiles}\label{sec:s07-clocks}
+
+When does recovery from radiation alone become possible, compared with when the entropy saturates? We
+use three carriers: the declared uniform Clifford source with a nonempty diary, a separately declared
+long iid native ensemble, and a separately selected Marolf--Maxfield-style source. As before, \(n\),
+\(m\) and \(k\) count wires, diary qubits and formation qubits, and recovery and saturation are
+measured on the same sampled schedule.
+
+The proposition uses these terms.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item A \defterm{recovery time} is the first clock at which a task needs no hole wire; for coherent
+recovery it is the coherent recovery onset of Section~\ref{sec:s03}.
+\item A \defterm{saturation clock} is the first saturation clock of Section~\ref{sec:s05-repair}, with
+\(\meff=0\) for the classical preparation and \(\meff=m\) for the reference-conditioned quantum one.
+\item The \defterm{ensemble-dependent recovery-budget profiles} are the least budgets as functions of
+the clock on each ensemble.
+\item The \defterm{linear forecast} is the line of slope \(-1\) in the clock, clipped at zero, that
+the research proposal put forward for the budget profiles, with its intercept at low formation.
+\item The \(q\)-ary entropy is \(h_q(x)=x\ln(q-1)-x\ln x-(1-x)\ln(1-x)\). Let \(\ell=m\) for classical and \(\ell=2m\) for coherent recovery, and take \(\bar t\) and
+\(\varphi\) as in part (ii). The \defterm{finite-alphabet entropy exponent} at a normalized budget
+\(\beta\) is \(\ell\,(2\bar t-1-\varphi)\ln2+(1-\bar t)\,h_{4^\ell}\bigl(\beta/(1-\bar t)\bigr)\). For \(\varphi<1\), \(\bar t<1\) and \(2\bar t<1+\varphi\), its zero on the increasing branch of
+\(h_{4^\ell}\) is the limiting normalized budget; the other regimes are stated separately in part (ii).
+\item \(\Cstab=\prod_{j\ge1}(1-2^{-j})\) and \(B_{+}=\prod_{j\ge1}(1+2^{-j})\).
+\end{itemize}
+
+The good events of part (vi) below are properties of one sampled native source word of the selected
+Marolf--Maxfield-style family, with \(n=2h+1\) wires and \(w=5+\lceil\log_2(h+1)\rceil\). On the
+\defterm{exact good event}, for every physical wire \(j\) the expectation of \(Z_j\) differs between the
+evolved logical inputs \(0\) and \(1\), and also between the evolved inputs \(+\) and \(-\). On the
+\defterm{approximate lower-bound event}, every access of at most \(h-w\) wires leaves the joint state of
+reference and access within trace norm \(1/8\) of maximally mixed. On the \defterm{approximate
+upper-bound event}, the reference decouples from the inaccessible complement to within trace norm
+\(1/16\) on each of the nested accesses of sizes \(h+1+w,\dots,n\).
+
+\begin{proposition}[Recovery times and ensemble-dependent recovery-budget profiles]\label{prop:clocks}
+\grade{Lean-theory (i); Lean-focused (ii); Lean-core (iii); Lean-focused (iv); Lean-focused with published inputs (v)--(vi)}
+\begin{enumerate}
+\item[(i)] On the uniform Clifford source with nonempty diary, the three recovery times concentrate
+near \((n+m+k)/2\), and the classical and reference-conditioned saturation clocks near \(n/2\) and
+\((n+m)/2\). For each nonnegative integer \(L\), each branch's paired bound on recovery and saturation
+holds on the same sampled schedule: the times lie within \(L+1\) clocks of their centres, except with
+probability at most \(3\cdot4^{-L}\).
+\item[(ii)] Fix a nonempty diary, and let the clocks be eventually positive with \(t/n\to\bar t\) and
+formation fractions \(k/n\to\varphi\). The normalized classical and coherent budgets converge in
+probability to their entropy-root profiles. For \(\varphi<1\), \(\bar t<1\) and \(2\bar t<1+\varphi\),
+the profile is the zero on the increasing branch of the finite-alphabet entropy exponent, with
+alphabet sizes \(4^m\) and \(16^m\) respectively. The profile is zero when \(2\bar t\ge1+\varphi\). At
+\(\varphi=1\) the limits are \((1-4^{-m})(1-\bar t)\) and \((1-16^{-m})(1-\bar t)\). With one diary
+qubit, no formation qubits, \(n=40(\nu+1)\) and \(t=n/4\), the probability that the normalized
+coherent budget differs from \(1/4\) by more than \(1/25\) tends to one as \(\nu\to\infty\).
+\item[(iii)] At \(m=1\), \(k=0\) and even \(n\ge4\), classical operational recovery from radiation
+alone becomes possible before classical saturation with probability at least \(1/9-2^{-n}\).
+\item[(iv)] In the same regime, the probability of that strict order tends to
+\((13-15\Cstab/B_{+})/64\) along even \(n\) and to \((13+15\Cstab/B_{+})/64\) along odd \(n\). There is
+no common limit over all sizes, even though the normalized times converge.
+\item[(v)] On the declared long iid native ensemble, an event of probability at least \(1-e^{-n}\), at the stated sufficient length, gives the exact least budgets
+\((0,n-t,n-t)\) at positive clocks and recovery times \((1,n,n)\).
+\item[(vi)] The selected native Marolf--Maxfield-style family behind the 127-qubit instance of Section~\ref{sec:s03-approx} has its own exact-recovery result. On its exact good event, at every positive
+clock, perfect classical discrimination and perfect coherent recovery each need all physical wires. On
+its separate approximate good events at tolerance \(\pi/10\), the lower bound over all subsets and the attained upper bound for nested access place the recovery
+boundary at half evaporation, within a normalized error that tends to zero.
+\end{enumerate}
+\end{proposition}
+
+Part (i) puts the centre of the recovery times \((m+k)/2\) clocks after the centre of classical
+saturation and \(k/2\) after that of quantum saturation. The paired bounds control both on one
+schedule, with failure probability \(3\cdot4^{-L}\) per branch pairing and \(6\cdot4^{-L}\) for the
+joint statement. Parts (iii) and (iv) show that
+the order is not fixed. With one diary qubit and no formation, classical operational recovery can come
+first, with probability at least \(1/9-2^{-n}\) at even sizes. In the limit this probability is about
+\(0.1747\) along even \(n\) and \(0.2315\) along odd \(n\), although the normalized times converge.
+
+Part (ii) gives the limiting profiles. At its test point the linear forecast predicts \(1/4\), while
+the true limit of the normalized coherent budget is the root \(b\) on the increasing branch of
+\begin{equation}
+\tfrac34h_{16}(4b/3)=\ln2;
+\end{equation}
+that root differs from
+\(1/4\) by more than \(1/25\). No failure at every point is claimed.
+
+On its high-probability event, the native ensemble of (v) has a very different profile. Descriptive
+recovery needs no hole wire from clock one,
+while classical operational and coherent recovery need all \(n-t\) remaining hole wires until the end.
+On the selected family of (vi), no proper subset of physical wires suffices for perfect classical
+discrimination or exact coherent recovery at any positive clock. None of this says that Page time and recovery time differ in gravity.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.62\linewidth]{figures/fig7_budgets.pdf}
+\caption{\textbf{How many hole wires recovery needs depends on the ensemble.} The least
+interior-access budget, as a fraction of the wire count, against the clock. On the five-qubit circuit
+(\(n=5\); Standalone Lean), descriptive and classical operational recovery on \(P_1\) and coherent
+recovery on \(P_4\) each need one hole wire at cuts 0--2 and none from cut 3. The long iid native ensemble of Proposition~\ref{prop:clocks}(v), with a nonempty diary and
+\(n\ge4\), is shown on its event of probability at least \(1-e^{-n}\), at the stated sufficient word length.
+That one event controls every positive clock of one sampled history (Lean-focused, with published
+inputs). There descriptive recovery needs no hole
+wire from clock one, while classical operational and coherent recovery need all \(n-t\) remaining hole wires at every positive
+clock. Budgets are defined at integer clocks; the lines for the long ensemble are drawn against \(t/n\) as a
+guide for positive clocks, and the open circles exclude clock zero.}
+\label{fig:budgets}
+\end{figure}
+
+Czech, Shuai and Tang find a delay of the diary in the Haar case, using approximate maximal mixing of
+early and emitted radiation~\cite{czech2024entropies}. Our Clifford comparison controls recovery and
+saturation on one schedule and resolves the strict-order probability by parity. Appendix~\ref{app:f-3} gives the
+proofs.
+
+% --- U7.2: recovery countermodels and the noisy two-wire optimum. Rows: C-26.
+\subsection{Recovery countermodels and a noisy two-wire optimum}\label{sec:s07-counter}
+
+Entropy data do not settle recovery, and approximate recovery can be optimal while exact recovery is
+impossible. Three finite carriers show this, each separate from the five-qubit circuit. On the first,
+every emitted qubit is replaced by the maximally mixed state \(I/2\). The second compares an idle step
+with a SWAP on the all-zero baseline. The third is a noisy two-wire preparation, different from the
+two-wire counting carrier of Section~\ref{sec:s07-controls}.
+
+\begin{proposition}[Recovery countermodels and the noisy two-wire optimum]\label{prop:countermodels}
+\grade{Lean-theory (i)--(ii); Lean-core (iii)}
+\begin{enumerate}
+\item[(i)] Keep the same legal schedule words, but after each active emission replace the emitted
+qubit by \(I/2\). The radiation entropy is then exactly \(t\) bits at clock \(t\). For any finite
+catalogue and clock prior, the intrinsic prediction deficit and the candidate-law error of the clamped
+Hawking-style law both vanish, at the absorbing terminal clock as well. With a nonempty diary, exact
+terminal recovery from the radiation alone is impossible.
+\item[(ii)] On the all-zero baseline, idle and SWAP give the same reduced density on every physical
+subset at every clock. At clock one, all three recovery budgets are zero for idle and one for SWAP.
+\item[(iii)] On the fixed noisy two-wire preparation, the best Bell overlaps over all output channels
+are \(1/4\), \((2+\sqrt 2)/4\) and \(1\) at clocks zero, one and two. One native Hadamard attains the
+middle value, though exact recovery is still impossible at clock one. The value \(1/4\), at the empty
+initial radiation cut, is an optimum over unrestricted channels.
+\end{enumerate}
+\end{proposition}
+
+The replacement substrate reproduces Hawking's entropy path exactly and makes both prediction losses
+vanish, yet the terminal radiation alone cannot return a nonempty diary. It is a changed CPTP
+substrate, not the original channel; it shows that an exact entropy path and zero prediction loss do
+not fix terminal recovery, and it does not show that recovery fails physically. Idle and SWAP agree in every reduced density on the all-zero baseline. They still differ in all three
+budgets at clock one, which are taken over the whole diary catalogue, so the difference is not one of
+entropy on the baseline. On the noisy preparation each clock has an attained optimum. At clock one a single Hadamard reaches \((2+\sqrt2)/4=\cos^2(\pi/8)\) although exact recovery is
+impossible there. At clock zero, with no radiation at all, the optimum is \(1/4\), the overlap with a
+maximally entangled two-qubit target that an uncorrelated output reaches.
+
+Engelhardt and Folkestad give a different example in which entropy alone does not fix spacetime
+connectivity~\cite{engelhardt2022canonical}. Fullwood, Guo and Yang give an operational diagnostic of
+a complementary kind, which does not need the radiation entropy curve~\cite{fullwood2026quantum}.
+ Appendix~\ref{app:f-2} gives the proofs.
+
+% --- U7.4: the out-of-sample forecast test. Rows: C-28.
+\subsection{An out-of-sample forecast test}\label{sec:s07-forecast}
+
+Do precommitted forecasts of these profiles carry over to other sizes and ensembles? An
+\defterm{out-of-sample forecast test} answered this. Forecasts were committed before scoring and then
+scored on held-out families of three kinds—gate-generated, geometric and brickwork (three five-qubit
+local-slot Clifford families defined in Appendix~\ref{app:f-4})—also fixed in
+advance. Each \defterm{cell} scores one forecast, from a rule fixed in advance, against its declared
+pass criterion. Forecasts fall into three \defterm{heads}. Entropy forecasts predict summaries of the
+conditioned entropy paths and saturation. Resource forecasts predict summaries of exact access budgets
+and recovery times, including their order relative to saturation. Joint forecasts predict the mass
+meeting the combined entropy and resource criteria.
+
+\begin{proposition}[The out-of-sample forecast test]\label{prop:forecast}
+\grade{Exact code}
+On the gate-generated, geometric and brickwork held-out families, fixed before scoring, 36 of 192 precommitted forecast cells passed and 156 failed. The entropy, resource and joint heads
+passed \(7/81\), \(29/108\) and \(0/3\).
+\end{proposition}
+
+Fewer than one forecast in five carried over. The joint forecasts failed in every cell, and the
+entropy forecasts passed in 7 of 81. All 192 precommitted cells were scored, so this is not a choice of bad cases. The score is computed exactly by the verification script, compared with a separate computation of the frozen score that does
+not reconstruct its source inputs. Its inputs carry their own grades:
+Lean-theory for the conditioned entropy formulas, Lean-core for the exact recovery criteria with checked
+applications to the inputs, and finite and written source evidence for joining entropy and budget records on one sampled member. None of this turns the forecasts into theorems about other sizes or ensembles. The negative result is about
+these precommitted forecasts only, and it does not say that forecasting is impossible. Appendix~\ref{app:f-4} (Table~\ref{tab:forecast}) lists the scored
+cells and ties each input table to its source and proof.
+
+% --- U7.6: thermal response with poor deterministic access and accurate heralded recovery. Rows: C-30.
+\subsection{Thermal response and heralded recovery}\label{sec:s07-thermal}
+
+Does a thermal response imply that information can be recovered, and does poor deterministic access
+rule it out? The carrier for this question is a declared canonical JT Hamiltonian at thermal scale,
+with shrinking width. It is separate from the five-qubit circuit, from the four-dimensional history,
+and from the JT models of Appendices~\ref{sec:s05-replica} and~\ref{sec:s06-realizations}. \defterm{Heralded recovery} succeeds on a flagged branch; its accuracy is stated on the success flag
+and its success probability separately. KMS stands for Kubo--Martin--Schwinger. The thermal width is
+\(\varepsilon_{\rm th}=\kappa_{\rm JT}\beta/(1+\mu_{\rm JT})\), with inverse temperature \(\beta\)
+and fixed \(\kappa_{\rm JT}>0\); it shrinks relative to \(\beta\) as the source parameter \(\mu_{\rm JT}=\Phi/\beta\) grows, where
+\(\Phi\) is the canonical JT energy scale. The channel comparison is uniform for
+\(0\le t_{\rm JT}\le \exp(\pi^2\mu_{\rm JT}/4)\), where \(t_{\rm JT}\) is the evolution time of the canonical JT--bath Hamiltonian in its fixed bath time unit.
+
+In item (i) below, the clock \(t\) is the continuous physical evolution time of the stated
+thermal-scale JT--bath Hamiltonian, a variable of the same kind, and \(\eta_\mu\) is the coupling
+strength multiplying its JT--bath interaction term. In item (iv), \(C_0\) and \(C_1\) are
+the two fixed isometries of the right algebra that prepare the two diary columns of the heat-aligned
+code from the Hartle--Hawking vector.
+
+\begin{proposition}[Thermal response, deterministic access and heralded recovery]\label{prop:thermal}
+\grade{Lean-focused; continuum steps in the proof supplement}
+\begin{enumerate}
+\item[(i)] In the shrinking-width family, the Hartle--Hawking reference has the physical-frequency KMS
+response on the right JT algebra, the observables acted on by the right Hamiltonian. For each of the
+two specified logical inputs, the right energy falls once the work of release is accounted for. An
+early bound limits every deterministic radiation-only recovery channel with the full reference: at
+clock \(t\) its Bell overlap is at most \(1/4+\min(1,|\eta_\mu|t)\), with
+\(|\eta_\mu|=\eta_c\mu_{\rm JT}^{-44}\) for a constant \(\eta_c>0\).
+\item[(ii)] In the separate \defterm{heat-aligned branch}, the two code columns are aligned in advance
+with the actual heat-coupling blocks, and the same interaction stays on without resets. At the
+specified candidate time, the ordinary entropy of the complete bath radiation has asymptotic lower
+bound one bit. As \(\mu_{\rm JT}\to\infty\), the complete coherent radiation channel approaches an
+entanglement-breaking comparison, uniformly through the stated exponential window of clocks.
+\item[(iii)] Fix an admissible source of positive width and a nonzero coupling in the kept-on
+Hamiltonian. Then the actual outgoing algebra admits heralded qubit recovery with the full reference to any accuracy, with positive success probability that may be very small; this proof gives no lower bound on it that
+is uniform in \(\mu_{\rm JT}\).
+\item[(iv)] With the same fixed Hamiltonian left on, deterministic exact radiation-only recovery is
+possible only at zeros of a real-analytic witness: the difference of the two evolved input
+expectations of the body observable \(C_0C_0^*-C_1C_1^*\), which equals two initially. Those zeros are
+locally finite.
+\end{enumerate}
+\end{proposition}
+
+So the reference responds thermally and the energy falls. Yet every deterministic recovery from
+radiation with the full reference stays near the uncorrelated value \(1/4\) at the cooling clock
+\(t=|\eta_\mu|^{-1/2}\), of order \(\mu_{\rm JT}^{22}\), and a fixed gain above \(1/4\) needs a clock of
+order at least \(\mu_{\rm JT}^{44}\). Thermal response does not imply
+recovery. In the other direction, a heralded receiver on the outgoing algebra recovers a qubit with
+the full reference as accurately as one likes, at a success probability that may be tiny. Poor
+deterministic access therefore does not rule out accurate access.
+
+The early obstruction, the heralded
+recovery and the zero-set condition are separate statements. The last is a necessary condition on
+recovery times: with the Hamiltonian left on, exact deterministic recovery can happen only at the
+isolated zeros of the witness. At the candidate time of (ii) the bath-vacuum probability tends to one half and the coherence between
+vacuum and nonvacuum is controlled, which together give the one-bit bound, and the channel comparison separately limits coherent recovery
+on the stated window. All four parts hold under the stated scalings and windows.
+
+Heralded recovery is known in kind from Yoshida and Kitaev's postselected
+decoding~\cite{yoshida2017efficient}. Here the receiver uses bounded operators of the outgoing algebra
+and flags, and calls no supplied conjugate or transpose, so its resource contract differs from theirs
+(Section~\ref{sec:s07-depth}). Appendix~\ref{app:f-6} gives the
+proofs.
+
+% --- U7.7: the normal-flux finite programme, its scoped continuations, and the retimed regulated construction. Rows: C-36.
+\subsection{The normal-flux and retimed histories}\label{sec:s07-histories}
+
+Recovery questions also arise on spacetimes: can stored quantum information be kept and later read
+out on a constructed history? On the four-dimensional history of Section~\ref{sec:s04}, the designated
+captures and the systems \(F\) and \(D\) remain retrievable along protected paths
+(Proposition~\ref{prop:prefix}). Two more constructed realizations of the
+original finite programme are proved on other histories, where the programme's storage and retrieval run for the admitted protocols and designated outputs
+through their actual cuts, within the limits stated below. No map is claimed between these histories, that history and the five-qubit circuit.
+
+The first is the \defterm{normal-flux} realization, named for the prescribed normal flux of its
+classical scalar-current construction. It has classical material and a finite internal current, at the grade of \defterm{unconditioned semiclassical mean}: its source uses field
+expectations with every outcome included. The second is \defterm{the retimed regulated construction},
+at semiclassical-mean grade with a regulated finite form factor. It is a \defterm{cofinal
+prescribed-source} construction: the prescribed profiles, padding and margins are fixed before the
+permitted cofinal family of wide members is taken. The \defterm{final programme cut and collar} are
+the last cut of the admitted finite protocol and the neighbourhood next to it that the construction
+covers. The \defterm{known-source functional} is the fixed rule that assigns the constructed source
+tensor to the declared preparation and apparatus data.
+
+\begin{proposition}[The normal-flux finite programme]\label{prop:normalflux}
+\grade{Lean-focused, with exact code; continuum steps in the proof supplement; classical-material and finite internal-current, unconditioned semiclassical-mean level}
+One engineered asymptotically flat four-dimensional history realizes the complete original finite
+experiment through its final programme cut and collar. One fixed action, geometry and known-source
+functional serve every admitted input and context. The history has a nondegenerate future outer
+trapping horizon, and its early unconditioned Bell YES probability exceeds \(7/10\). For the specified
+conditioned-quantum primary input, the prefix purities of the finite Page comparison lie above
+\(2/3-1/128\) and below \(61/128\) at the specified marks.
+\end{proposition}
+
+The point is that nothing is tuned per input: one action, one geometry and one source rule serve every
+admitted input and context. The Bell bound, this history's own, counts every trial. The earlier specified prefix is the purer one,
+above \(2/3-1/128\), and the later one is below \(61/128\). One thing is left open. The total outgoing flux of order \(r^{-2}\) over the whole
+future has not been matched to the \defterm{static reserve}, the stationary stock of source against
+which it would have to balance.
+
+Four continuations follow, each on its own domain. In (ii), \(D\) and \(F\) are the diary and
+formation capture systems on this carrier, and the held \(D\) is its whole stored material subsystem.
+In (iv), \(d_{\rm out}\) is the dimension of the finite native output, \(N_{\rm sq}\) the entropy-bound
+parameter fixed by the finite squeezing calibration, and \(S_{\rm out}\) and \(S_{\rm full\,native}\)
+the ordinary entropies of the complete outgoing field and of the full native output. The field-OFF
+suffix acts on the material and native system with no further coupling to the field.
+
+\begin{proposition}[Scoped continuations of the normal-flux history]\label{prop:normalflux-cont}
+\grade{Lean-focused: the future relative-stress estimate (i); the finite memory (ii), reusing the Lean monogamy law; the outgoing field (iii)--(iv), with exact code; continuum steps in the proof supplement; each on its own domain}
+\begin{enumerate}
+\item[(i)] On the specified weakly radiating family, with the allowed slow release profile and a strict
+onset gap, a separate estimate bounds the stress of the programme minus the evolved baseline
+throughout the future after the cut. It uses the same metric and subtraction and has an integrable
+outgoing null term.
+\item[(ii)] Take the designated refined fixed member, the original Bell diary, fixed formation or its
+separately retained original purification, and the admitted empty context. At the specified complete
+cut after capture and before the first \(D/F\) handoff, the held memory has squared Bell overlap at
+least \(63999/64000\). Every normal qubit-output decoder of the simultaneous field has squared Bell
+overlap at most \(32001/64000\), even when enlarged by operations commuting with the whole held \(D\)
+and the untouched reference.
+\item[(iii)] On the admitted weakly radiating continuation, choose the permitted positive release and
+slow profile so that the total variation of the retarded-time coefficient is at most
+\(\delta_{\rm rel}\), with \(\delta_{\rm rel}e^{\delta_{\rm rel}}<1/2\). The limiting outgoing-news
+observables of all four field species, over all retarded times, then generate the complete inherited
+field factor, and the normal identification preserves its actual density spectrum after coupling.
+\item[(iv)] The separately established field-OFF suffix, on its own comparison domain, with the chosen finite squeeze gives, for \(N_{\rm sq}>d_{\rm out}\),
+\begin{equation}
+S_{\rm out}\ge\log_2N_{\rm sq}>\log_2d_{\rm out}\ge S_{\rm full\,native}.
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+At the cut after capture, the held memory keeps the Bell pair to within \(1/64000\) of overlap one,
+while no normal decoder of the simultaneous field gets more than \(1/64000\) above one half. The same
+pair of numbers appears for the global JT model of Appendix~\ref{sec:s06-realizations}, but that is a
+separate model. On the small-release continuation the limiting outgoing fields carry the whole
+inherited field state, density spectrum included. In the field-OFF comparison at the terminal cut, the
+complete outgoing field has strictly more ordinary entropy than the finite native output; this is a
+terminal comparison and identifies no prefix entropy at null infinity. The stress bound in (i) is
+relative to the evolved baseline, with the same metric and subtraction, under the slow-release and
+onset hypotheses. It is not a bound on the absolute inherited vacuum, and full coupled positivity has
+its own requirements.
+
+In the retimed construction, \defterm{inverse replay} is the scheduled reverse switch for the captured
+diary and formation modes, and narrowed-mask capture refers to loading those modes through the shielded
+capture window (Appendix~\ref{app:j-3}).
+
+\begin{proposition}[The retimed regulated construction]\label{prop:retimed}
+\grade{Lean-focused, with exact code; continuum steps in the proof supplement; cofinal prescribed-source and semiclassical-mean level with a regulated finite form factor}
+On the selected wide family, with the original incoming waveform and protected prepared state, the
+retimed construction carries the loaded Planck-scalar-curvature event and completes the
+narrowed-mask capture of diary and formation and its inverse replay. One installed member supports
+every read in the original bounded six-wire context catalogue, each at its actual cut in the
+specified enlarged reader. The catalogue has one formation qubit, one diary qubit, at most one fresh
+ancilla and words of length at most sixteen. The history has a complete normal terminal outgoing map,
+future causal geodesic completeness and zero limiting Bondi mass. Terminal transport keeps the actual
+subnormalized blocks and complementary correlations with no additional transport error. A partial
+pulse gives a nonzero spacelike Weyl response.
+\end{proposition}
+
+On this history the capture and its inverse replay complete, the bounded context reads all run at
+their actual cuts, and the subnormalized output blocks reach the terminal outgoing factor with their
+complementary correlations and no added error. Its source is prescribed, and one point remains open:
+a time-resolved causal implementation of its literal localized controller.
+
+Hayward introduced future outer trapping horizons~\cite{hayward1994general}, and
+Varadarajan gives a separate balance of Bondi mass and flux in spherical
+collapse~\cite{varadarajan2025spherical}. Appendices~\ref{app:j-2} and~\ref{app:j-3} give the proofs.
+
+% --- From Section 8: Entropy and thermodynamics.
+\bigskip\needspace{8\baselineskip}
+\noindent{\large\bfseries Results of Section~\ref{sec:s08}: \nameref{sec:s08}}\par\nopagebreak\medskip
+
+
+% Index table of further results.
+\begin{table}[H]
+\centering
+\caption{Results of this appendix that belong to Section~\ref{sec:s08}, each at its own grade and scope.}
+\label{tab:s08-further}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}
+\hline\hline
+Result & Grade & Where \\
+\hline
+Entropy and inverse temperature on the uniform Dyck code & Lean-focused & Prop.~\ref{prop:catalan}, App.~\ref{sec:s08-catalan} \\
+\rowrule
+Thermal emission, cooling and late quantum fates & Lean-focused, with exact code and published random-matrix inputs; continuum steps in the proof supplement & Prop.~\ref{prop:cooling}, App.~\ref{sec:s08-emission} \\
+\rowrule
+Spectral entropy limit and divergent edge partition functions & Lean-focused & Prop.~\ref{prop:spectral}, App.~\ref{sec:s08-spectral} \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+% Full statement and discussion of further results.
+\subsection{The Catalan entropy law}\label{sec:s08-catalan}
+
+Can the inverse temperature grow in proportion to mass while the entropy fails an exact affine area
+law? The \defterm{Catalan entropy law} answers yes on a distinct carrier, the specified uniform Dyck
+code. A \defterm{Dyck path} starts at zero, takes unit up and down steps, never goes below zero and
+returns to zero; its \defterm{semilength} is its number of up steps. The code groups Dyck paths by
+semilength, its exterior sector records the semilength, and the distribution within a sector is
+uniform. At size \(\ell\), its semilength, it has \(\mathrm{Cat}_\ell\) states and entropy
+\(\ln\mathrm{Cat}_\ell\), in nats. It assigns model area \(A_\ell=a\ell\) and mass
+\(M_\ell=m_{\rm Cat}\sqrt\ell\) with \(m_{\rm Cat}>0\). Here \(K\) is the largest admitted semilength, and \(L\) the \defterm{height cutoff}, a ceiling on the
+number of up steps minus down steps after every prefix; \(L\ge K\) admits every path. Then
+\begin{equation}
+\beta_\ell=\frac{S_{\ell+1}-S_\ell}{M_{\ell+1}-M_\ell}.
+\end{equation}
+The affine-fit comparison uses three adjacent positive sizes \(\ell,\ell+1,\ell+2\le K\).
+
+\begin{proposition}[The Catalan entropy law]\label{prop:catalan}
+\grade{Lean-focused}
+The Dyck code has \(S_\ell=\ln\mathrm{Cat}_\ell\) and \(A_\ell=a\ell\). A strictly positive admitted
+second difference of \(S_\ell\) obstructs an exact affine fit in \(A_\ell\): the residual is at least
+a quarter of that difference. For \(\ell\ge1\), \(K(\ell)\ge\ell+2\), \(L(\ell)\ge K(\ell)\) and
+\(M_\ell=m_{\rm Cat}\sqrt\ell\) with \(m_{\rm Cat}>0\), the ratio \(\beta_\ell/M_\ell\) tends to
+\(2\ln 4/m_{\rm Cat}^2\) at rate \(O(1/\ell)\).
+\end{proposition}
+
+On every admitted triple, then, any affine function of model area misses the entropy somewhere by at
+least a quarter of the second difference. Yet with mass growing as the square root of size, the
+discrete inverse temperature becomes asymptotically proportional to mass. On this code, then, inverse temperature proportional to mass comes without an affine area law. Davidson gives Catalan counting and
+square-root mass scaling~\cite{davidson2014holographic}; the rate and the obstruction to an affine fit are separate results here. Appendix~\ref{app:g-2} gives
+the proof.
+
+% --- U8.3: thermal emission, cooling and late quantum fates. Rows: C-09.
+\subsection{Thermal emission, cooling and late quantum fates}\label{sec:s08-emission}
+
+Do thermal emission and cooling determine whether information can be recovered late? On several declared emission sources, the proofs show that they need not. The carriers are a conserving quantum
+instrument, a declared downward continuum process, a hard-clipped source, a corrected soft source, and
+two completions named DARK and PLUS. Each is separate from the shells, the five-qubit circuit and the
+four-dimensional history.
+
+The high-energy scaling of part (ii) and the infinitesimal limit of part (iii) each keep their own
+clock. Part (iii) uses smooth frequency tags \(\boldsymbol\chi\), and part (v) a decoding tolerance
+\(\epsilon_{\rm tol}\). The \defterm{physical tick} is the duration of one interaction with a fresh radiation
+register. The \defterm{diamond error} is the diamond-norm distance from the ideal recovery channel,
+allowing an arbitrary reference. The bath weight at emitted frequency \(\omega\) is
+\(J_\Omega(\omega)=\omega_+/(\Omega+\omega_+)\), with \(\omega_+=\max(\omega,0)\) and a fixed bath
+frequency scale \(\Omega>0\). The parameter \(q_{\rm H}\in(0,1)\) deforms the source's \(q\)-Hermite law. We write \(g\) for the
+emission coupling, \(u_0\) for the initial spectral coordinate and \(t_{\rm em}\) for elapsed time on
+the interaction clock.
+
+\begin{proposition}[Thermal emission, cooling and late quantum fates]\label{prop:cooling}
+\grade{Lean-focused, with exact code and published random-matrix inputs; continuum steps in the proof supplement}
+\begin{enumerate}
+\item[(i)] The conserving quantum instrument keeps prior radiation and arbitrary reference systems.
+For the declared thermal or positive-mass energy-conditioned priors, the averaged energy populations
+and Born emission records converge to the declared jump-process laws, and the continuum kernel gives
+the emitted-frequency law at finite energy for the selected bath.
+\item[(ii)] The downward continuum process jumps from \(u_{\rm sp}\) to \(v_{\rm sp}<u_{\rm sp}\), where
+\(u_{\rm sp}\) is the spectral energy coordinate and a fixed \(\Phi_{\rm em}>0\) sets the energy scale
+\(E(u_{\rm sp})=u_{\rm sp}^2/(4\Phi_{\rm em})\). In the high-energy scaling its inverse thermal scale is
+\(\beta_{\rm H}=4\pi\Phi_{\rm em}/u_{\rm sp}\). Starting at \(u_{\rm sp}=u_0\), in the rescaled time \(s_{\rm em}=g^2u_0^3t_{\rm em}\), the normalized
+energy converges on finite rescaled horizons to
+\begin{equation}
+(1+3c_1s_{\rm em})^{-2/3},\qquad c_1=2\zeta(3)/(3\pi^3)+2\zeta(5)/\pi^5.
+\end{equation}
+For each fixed
+\(0<\vartheta<1\), the scaled first time at which the energy falls to \(\vartheta\) times its initial
+value or less converges in probability to \((\vartheta^{-3/2}-1)/(3c_1)\).
+\item[(iii)] Let \(D=D_N\) be the physical Hilbert-space dimension. At fixed \(q_{\rm H}\), first send the
+physical tick to zero at each finite \(D\), and then take the source limit. For fixed smooth tags
+\(\boldsymbol\chi=(\chi_1,\chi_2)\), the tagged two-emission rate is
+\(\mathcal Q_0+C_{\boldsymbol\chi}/D+o(D^{-1})\). Here \(\mathcal Q_0\) is the leading two-tag rate,
+\(C_{\boldsymbol\chi}\) the connected four-kernel contribution, and \(\mathcal A_0\) the leading rate
+of the first tag. Where \(\mathcal A_0>0\), the infinitesimal conditional rate of the next emission is
+\(\mathcal Q_0/\mathcal A_0+C_{\boldsymbol\chi}/(D\mathcal A_0)+o(D^{-1})\).
+\item[(iv)] In the hard-clipped source, clipping sets the energies of outlying levels at the lower edge
+to zero. Along the specified subsequence \(D_N\), the probability that the ground eigenspace
+has dimension at least two has liminf at least \(e^{-430}/9\). The two fixed slots of the protected
+diary code are the topmost slots in the source's own spectral order, and on the clipping event
+they sit at zero energy. The late source-averaged Bell fidelity of this code has limsup at most
+\(1-e^{-430}/12\).
+\item[(v)] The corrected soft source has a simple spectrum and a coupling with positive rate into its
+unique ground state. At the fixed positive tick, for each sufficiently large admitted dimension and fixed tolerance
+\(0<\epsilon_{\rm tol}<1\), choose the late clock deterministically before the source
+is drawn. With probability at least \(1-2/D-(D-1)/D^2\) over the draw, a source-known streaming
+native decoder acting on the charged encoded radiation input has diamond error at most
+\(\epsilon_{\rm tol}\). The
+resource bound charges the input wires, fresh zeros, padding and garbage, and bounds the native gate
+count, \(T\)-count and depth.
+\item[(vi)] DARK and PLUS keep the specified asymptotic thermal-kinetic data, including the covered
+covariances centred on the exact mean and the thermal limits of the emission record at fixed horizon.
+DARK installs a protected rank-two subspace whose radiation stays in the vacuum, so every
+radiation-only decoder of its diary has Bell overlap at most \(1/4\). PLUS splits the levels and
+couples them to a unique ground state; at each fixed admitted finite source, its source-known ideal
+decoder approaches unit accuracy at late times.
+\end{enumerate}
+\end{proposition}
+
+Parts (i)--(iii) describe emission and cooling. On the continuum process, cooling predicts the scaled
+time to reach any fixed fraction of the initial energy, and in the high-energy scaling the thermal scale \(1/\beta_{\rm H}\) falls as the energy falls. Here \(u_{\rm sp}\) is a spectral coordinate proportional to \(\sqrt E\), not a gravitational mass.
+Since \(1/\beta_{\rm H}\) grows like \(\sqrt E\), the heat capacity for this effective high-energy
+relation between thermal scale and energy is positive: the source cools as it radiates, whereas a
+Schwarzschild hole heats up. It is a model of thermal emission and cooling, not of Schwarzschild
+evaporation, and no claim is made about the exact canonical heat capacity of the finite source.
+
+After a first tagged emission, the connected four-kernel term adds \(C_{\boldsymbol\chi}/(D\mathcal A_0)\)
+to the rate of the next one, where \(\mathcal A_0>0\). This is a connected correction of order
+\(1/D\) for the selected tagged rates, under the ordered limits, which send the tick to zero at each
+finite \(D\) before the source limit. It need not be nonzero for every pair of tags, and it does not
+say that all dependence between successive emissions is of order \(1/D\).
+
+Parts (iv)--(vi) describe late recovery, each with its own clock and preparation. The hard-clipped code keeps a fidelity deficit, with an explicit positive lower bound on the event of
+two ground states. The constant \(e^{-430}\) shows that the deficit exists, not that it is large; the
+bound holds only on the specified subsequence and the protected code. The soft decoder succeeds to fixed tolerance with probability tending to one. Its late clock is fixed
+before the draw for each dimension, tolerance and tick, and on the good event the recovered channel is
+uniform over unknown inputs and references. DARK and PLUS share the same thermal and kinetic limits but differ in late recoverability, so those
+limits do not determine it.
+
+These limits follow from the declared instrument, source and bath. They are not identified with the
+gravitational models of Appendix~\ref{sec:s05-replica} or with the four-dimensional history, which
+supplies no Hawking spectrum for its outgoing field (Section~\ref{sec:s04-entropy}). Emission models of
+this class are partly known, from Bekenstein and Mukhanov~\cite{bekenstein1995spectroscopy} and from
+Nation and Blencowe~\cite{nation2010trilinear}. Appendix~\ref{app:g-3} gives the proofs.
+
+% --- U8.4: spectral entropy limit and divergent edge partition functions. Rows: C-10.
+\subsection{Spectral entropy limit and divergent edge partition functions}\label{sec:s08-spectral}
+
+How can ordinary entropy grow while the entropy per degree of freedom vanishes? A replicated coupled
+Sachdev--Ye--Kitaev (SYK) thermofield-double source gives an example, through a trace-weighted spectral
+limit proved in Lean. Two separate bare canonical comparisons ask whether the calibrated bare edge partition function stays
+finite as the regulator is removed; it does not. Whether a normalized canonical state survives is a
+separate question, left open.
+% the physical replica fold (higher-cycle identity) and its independent acceptance.
+The SYK model and its coupled variants are the
+background~\cite{sachdev1993gapless,kitaev2015simple,maldacena2018eternal}.
+
+The spectral result uses the normalized thermofield double of the finite two-bank Hamiltonian, as a
+physical tensor factor, with the covariance convention of Penington, Shenker, Stanford and Yang and
+evolution on the right only~\cite[arXiv v2, pp.~40--42, Eqs.~(5.2), (5.3), (5.7) and
+(5.8)]{penington2022replica}. Let \(\rho_A(t_{\rm R})\) be its reduced density on the left and right
+factors of the first bank.
+
+The spectral measure gives mass \(\mu_j\) to each eigenvalue \(\mu_j\) of \(\rho_A(t_{\rm R})\), counted
+with multiplicity. \(N_{\min}\) is the number of Majoranas in the smaller bank,
+and
+\begin{equation}
+\varrho(t_{\rm R})=\exp\bigl[-b_V^2(\beta^2/4+t_{\rm R}^2)\bigr],
+\end{equation}
+where \(b_V^2=\widehat J^2/64\) is the
+limiting variance of the interaction, \(\beta\) the inverse temperature of the preparation and
+\(t_{\rm R}\) the elapsed time of right evolution. \(\widehat J\) fixes the variance of the Gaussian
+coupling between banks. Each local term has \(p\) Majoranas from one bank and each interaction term
+\(\widehat p\) from each bank; the limits use \(p=4\), \(\widehat p=2\), both bank sizes tending to
+infinity, fixed physical parameters and compact time intervals. These sources and the gravitational
+sources of Appendix~\ref{sec:s05-replica} each keep their own identification and limit, and none is the
+five-qubit circuit or the four-dimensional history.
+
+\begin{proposition}[Spectral entropy limit and divergent edge partition functions]\label{prop:spectral}
+\grade{Lean-focused}
+\begin{enumerate}
+\item[(i)] The trace-weighted spectral measure of \(\rho_A(t_{\rm R})\) converges to
+\(\varrho(t_{\rm R})\,\delta_{\varrho(t_{\rm R})}+(1-\varrho(t_{\rm R}))\,\delta_0\).
+\item[(ii)] When \(\varrho(t_{\rm R})<1\), the entropy divided by \(\ln\ln N_{\min}\) has lower
+coefficient \((1-\varrho(t_{\rm R}))/2\), in probability and in mean, while the entropy divided by
+\(N_{\min}\) tends to zero. The quantitative lower bound controls the replica errors up to a specified
+growing cutoff.
+\item[(iii)] The separate bare canonical branches use the ratio \(d_{\rm int}=\widehat p/p\) of the
+degree of the interaction to that of the local Hamiltonian. The calibrated edge partition function is
+the interacting Gibbs trace in the normalized trace convention, divided by the square of the one-bank
+edge trace conversion. At fixed nonzero coupling it is finite at each finite regulator and diverges as
+the regulator is removed, separately for \(d_{\rm int}=2\) and for the source's own ratio \(d_{\rm int}=1/2\). The divergence leaves undecided the limit of \(F_{22}\), the product of the
+source's two reduced purities at the prescribed times, each with that source's own normalization.
+\end{enumerate}
+\end{proposition}
+
+In the limit, trace weight \(\varrho(t_{\rm R})\) sits at the value \(\varrho(t_{\rm R})\) and the
+rest at zero. When \(\varrho(t_{\rm R})<1\), the entropy grows at least like
+\((1-\varrho(t_{\rm R}))/2\) times \(\ln\ln N_{\min}\), while the entropy per Majorana of the smaller
+bank tends to zero. This bounds the growth of entropy; it gives no count of eigenvalues and no rank
+law. At \(\varrho(t_{\rm R})=1\) the lower coefficient vanishes, which is why part (ii)
+needs the strict inequality. On the two bare branches the calibrated partition function is finite at
+every finite regulator and diverges only as the regulator goes. At \(d_{\rm int}=1/2\) this is a
+statement about the calibrated function; divergence of the unscaled probability trace is not
+established. Neither divergence decides the limit of \(F_{22}\), the replica observable of interest here: it is a
+normalized ratio, and a scalar shift of energy that changes the partition function cancels from it.
+
+The atom of Penington, Shenker, Stanford and Yang counts exact zero
+eigenvalues~\cite{penington2022replica}. Our limit weights the actual eigenvalues of the thermofield
+double by their trace, so exact zeros carry no weight before the limit. Gao, Jafferis and Kolchmeyer
+find a small-length divergence for a single EOW brane~\cite{gao2022effective}. Our two divergences
+concern the calibrated bare canonical heat of specified synchronized two-bank sources at fixed nonzero
+coupling, and leave normalized \(F_{22}\) undecided. The mechanisms differ and we make no wider
+identification. Each divergence has its own source and coupling, so neither rules out canonical
+thermodynamics in general. Appendix~\ref{app:g-4} gives the proofs.
+
+% --- From Section 6: The AMPS firewall.
+\bigskip\needspace{8\baselineskip}
+\noindent{\large\bfseries Results of Section~\ref{sec:s06}: \nameref{sec:s06}}\par\nopagebreak\medskip
+
+
+% Index table of further results.
+\begin{table}[H]
+\centering
+\caption{Results of this appendix that belong to Section~\ref{sec:s06}, each at its own grade and scope.}
+\label{tab:s06-further}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}
+\hline\hline
+Result & Grade & Where \\
+\hline
+The chronological obstruction and access in context & (i) Lean-core; (ii) Lean-theory; (iii) code Lean-core, application Lean-theory; (iv), (v) Lean-theory & Prop.~\ref{prop:chronology}, App.~\ref{sec:s06-order} \\
+\rowrule
+The Čech obstruction and logical encoding & Lean-core, with exact code for the adapter in (ii) & Prop.~\ref{prop:cech}, App.~\ref{sec:s06-cech} \\
+\rowrule
+The Kay--Kaszlikowski--Ramanathan operator bound & Lean-core & Prop.~\ref{prop:sumbound}, App.~\ref{sec:s06-kkr} \\
+\rowrule
+Passive records and causal agency & Exact code, with a Lean-focused causal witness & Prop.~\ref{prop:passive}, App.~\ref{sec:s06-passive} \\
+\rowrule
+Collisions of the non-isometric interior map and reconstruction error radii & Lean-core, with exact code & Prop.~\ref{prop:interior}, App.~\ref{sec:s06-interior} \\
+\rowrule
+Preservation and the error floors & Lean-focused on the three families; continuum steps in the proof supplement & Prop.~\ref{prop:terminal-field}, App.~\ref{sec:s06-terminal} \\
+\rowrule
+The compensated-idle control: without the noncommuting measurement, the field keeps the reference pairs up to the stated allowance on one specified word & Lean-focused for the Bell floor on the executed word; its identification at future null infinity in the proof supplement; separate from the error floors & Remark~\ref{rem:compensated-idle}, App.~\ref{sec:s06-terminal} \\
+\rowrule
+Three separate physical realizations & Lean-focused, at the level in each clause; continuum steps in the proof supplement & Prop.~\ref{prop:realizations}, App.~\ref{sec:s06-realizations} \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+% Full statement and discussion of further results.
+% --- U6.1: the chronological obstruction and access in context. Rows: C-20.
+\subsection{Chronological obstruction and access in context}\label{sec:s06-order}
+
+Can a zero-gate exterior code distinguish whether the decoded partner was measured before the bare Bell
+test, or obtain both the selective \(AB\) record and the coherent \(B\Cdec\) pair on one shared qubit
+\(B\)? The carrier here is the original four-qubit source at cut two, averaged over formation, which is
+separate from the five-qubit circuit. Its wires leave in the order \(C,D,B,A\) (unlike the five-qubit
+circuit's emission order \(\wire{C},\wire{L},\wire{D},\wire{B},\wire{A}\), here \(A\) and \(B\) remain
+in the hole while \(C\) and \(D\) are the two emitted wires). At cut two, \(A\) and
+\(B\) are still in the hole and \(B\) leaves next. The emitted wires \(C\) and \(D\) feed the exterior decoder, whose retained output we call \(\Cdec\). These labels hold in
+Appendix~\ref{sec:s06-order} and Section~\ref{sec:s06-shared}. We write \(E_F\) for the formation purifier and
+\(d_{\rm in}\in\{0,1\}\) for the input value of the diary.
+
+The experiment is a Bell test on \(AB\) of \defterm{Lüders} type: the projector of the observed
+outcome is applied and the conditional state kept, and for the binary test the NO projector is kept
+whole. The complete raw record is the binary Bell flag together with the exterior \(Z\) string,
+fresh-zero bits included. An inserted partner measurement reads \(X_CX_D\) on the emitted wires. The
+\defterm{raw law} is the law without that insertion; the \defterm{partner-first law} is the joint law with the partner measured first. Both live on one \defterm{eight-point sample space}, whose points are
+triples of the Bell flag, the partner bit and the \defterm{common old-radiation bit} \(u\): the
+supported old-radiation strings are \((u,u)\), with the fresh bits zero.
+
+The exterior codes considered apply no gate layer before the terminal \(Z\) measurement. A selector
+picks the retained quantum output, and a record handler may process the Bell flag and the whole
+measured string in any classical way. The target on \(B\Cdec\) is the phase-Bell state \((|00\rangle+(-1)^{d_{\rm in}}|11\rangle)/\sqrt2\). \defterm{Access in
+context} means access achieved by a specified admissible sequence of operations together with its
+retained records (Section~\ref{sec:s03}).
+
+\begin{proposition}[The chronological obstruction and access in context]\label{prop:chronology}
+\grade{Lean-core and Lean-theory, by clause}
+\begin{enumerate}
+\item[(i)] \textbf{Lean-core.} With \(E_F\) traced out, the original cut-two Bell Lüders experiment gives
+its actual raw and partner-first laws as Born-law pushforwards on one eight-point sample space, cells
+of zero mass included. In the partner-first law each supported YES cell has mass \(1/16\) and each supported NO cell
+\(3/16\); the raw law puts \(1/8\) and \(3/8\) on the corresponding supported cells, and both keep
+their zero cells.
+Forgetting the partner outcome in the partner-first law recovers the whole raw law.
+\item[(ii)] \textbf{Lean-theory.} For either diary input, every admitted zero-gate exterior code, at any ancilla cap, with
+any selector and any handler of the complete record, shows the same positive split of the partner. It
+consists of two atoms of mass \(1/16\) each, with opposite partner values and the same raw record.
+\item[(iii)] \textbf{Lean-core for the code, Lean-theory for its application to the source.} A
+separate code with no fresh ancilla, one gate layer and one measurement round has native
+depth two and implements the exact partner POVM on every early density. Densities are written in the declared basis
+chart of the early radiation, which identifies its two old bits.
+\item[(iv)] \textbf{Lean-theory.} One fixed coherent decoder with two gate layers gives the exact phase-Bell output for each
+of the two original diary inputs, and preserves the reference as a channel identity.
+\item[(v)] \textbf{Lean-theory.} On input \(d_{\rm in}=0\), no complete joint channel gives both the selective \(AB\) output
+with its outcome record and the coherent \(B\Cdec\) output on the same physical \(B\). So no such channel
+works for both inputs. If the two operations act on disjoint physical input factors, a separate
+complete construction exists, and it keeps an arbitrary outside reference.
+\end{enumerate}
+\end{proposition}
+
+The \defterm{chronological obstruction} is part (ii): the order of operations that the exterior is
+allowed cannot produce the record the partner-first experiment would need. Two histories of positive
+mass share their raw record but disagree about the partner, and no permitted processing of the record
+can separate them. The obstruction belongs to the zero-gate class. A code with one gate layer and one
+measurement round, as in (iii), reads the partner exactly, and the coherent decoder of (iv) gives its
+own output exactly. What fails, in (v), is asking for both outputs on one shared \(B\). \defterm{Disjoint input
+ownership}, in which the two operations act on disjoint physical inputs and share only an outside
+reference, removes the obstruction.
+
+These are statements about access and order on one experiment; they do not prove or refute a
+firewall. The five-qubit circuit has its own result on non-joint access, on its own preparation and
+admitted class (Table~\ref{tab:readouts}).
+
+The order of noncommuting measurements was already discussed by Almheiri, Marolf, Polchinski,
+Stanford and Sully~\cite{almheiri2013apologia}. Chandrasekaran's Eq.~(7.2) computes one ordered
+experiment, with an earlier distillation or purity measurement and a later measurement of the horizon
+vacuum~\cite{chandrasekaran2026smooth}. What is new here is the comparison of the raw and partner-first laws on one sample space, holding uniformly over the zero-gate exterior class, with its
+two atoms of mass \(1/16\). Appendix~\ref{app:e-1} gives the proofs.
+
+% Full statement and discussion of further results.
+% --- U5.5: the Čech obstruction and all-cut logical encoding and access compatibility. Rows: C-17.
+\subsection{The Čech obstruction and all-cut logical encoding}\label{sec:s06-cech}
+
+AMPS-type arguments rest on an incompatibility between Bell correlations. Section~\ref{sec:s02} gave an instance on the five-qubit circuit: Pauli-\(Y\) statistics on the three
+edges of a triangle of qubits, whose affine data lift over any two edges but not over all three. This subsection gives three results around that instance: the obstruction
+itself, a separate failure of positivity, and an exact logical identity on every legal schedule of the
+circuit model. Here \(A\), \(B\) and \(R\) label the three access sets of the original affine comparison cover. Its
+datum matches the five-qubit triangle as affine data; the physical access sets of the two carriers are
+not identified.
+
+The cover formed by the three access sets is \defterm{triple-free}: no point lies in all three. A
+\defterm{Čech obstruction} here means that the specified datum can be lifted on every proper forest of
+two edges but has no global affine lift on the three-edge cover. Equivalently, no assignment to the vertices has the edge data as its coboundary, computed with the
+signed restrictions to the two endpoints of each edge. So the datum defines a nonzero first cohomology
+class of the cover, which pairs to one with the three-edge cycle.
+
+The next proposition uses four terms.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item The natural \defterm{density-marginal adapter} builds a Hermitian extension of the specified
+pair marginals.
+\item The \defterm{preselection encoding} is the full physical encoding before any access is selected.
+\item A \defterm{compiled terminal radiation inverse} is one inverse, compiled for the schedule, that
+recovers the logical matrices from the terminal radiation for every formation word.
+\item \defterm{All-cut logical encoding and access compatibility} is the following property. On every
+original legal schedule and at every cut, preparing and evolving the physical code and then selecting
+the stated access agrees, on every logical matrix, with logical encoding followed by the same
+selection.
+\end{itemize}
+
+\begin{proposition}[The Čech obstruction and logical encoding]\label{prop:cech}
+\grade{Lean-core, with exact code for the adapter in (ii)}
+\begin{enumerate}
+\item[(i)] On the triple-free cover by \(A\), \(B\) and \(R\), the physical Pauli-\(Y\) datum has
+pairing one and a nonzero first cohomology class. This holds although every restriction is
+surjective and every proper two-edge forest solves its data.
+\item[(ii)] In its Bell/Bell/independent test, the natural density-marginal adapter gives a Hermitian
+extension that is not positive. Indeed no positive three-qubit density of trace one has the two
+specified Bell-pair marginals, with or without the independent third marginal.
+\item[(iii)] For any original legal schedule, cut, selected physical access and formation word, the two routes agree on every complex logical matrix: encoding physically, evolving and then
+selecting the access, or encoding logically and then selecting. The full
+preselection encoding is an isometry at every cut. One compiled terminal radiation inverse works for
+every formation word.
+\end{enumerate}
+\end{proposition}
+
+Part (i) is the obstruction for the datum that Section~\ref{sec:s02} matched to the five-qubit
+circuit's selected-YES statistics. Part (ii) answers the separate density question raised there, and the answer is negative: it is
+monogamy of entanglement, since one qubit cannot be maximally entangled with two others. It uses only
+the two Bell marginals, whereas (i) concerns the affine three-edge datum. Part (iii) says that, on every legal schedule and at every cut, the two maps to the selected access,
+physical and logical, agree on every logical matrix. It also gives one inverse of the final radiation
+that serves every formation word; it does not give a decoder on every selected access.
+
+The cohomological method is that of Abramsky, Mansfield and Barbosa~\cite{abramsky2012cohomology};
+the specific triple-free cover, the pairing one and the solvable proper forests are ours, at their
+scope. The AMPS argument is the background for the positivity failure~\cite{almheiri2013black}. We do
+not claim that the AMPS paradox is a cohomology obstruction in general. Nor is the result just
+contextuality: the datum with pairing one and the all-cut logical identity are specific results.
+Island reconstruction work~\cite{penington2020entanglement} is the conceptual precedent for (iii);
+the all-cut identity on legal words and the terminal inverse uniform over formation words are the
+results here. Appendix~\ref{app:e-2} gives the proofs.
+
+% Full statement and discussion of further results.
+\subsection{The Kay--Kaszlikowski--Ramanathan operator bound}\label{sec:s06-kkr}
+
+Proposition~\ref{prop:sumbound} supplies the general three-qubit monogamy ceiling used both as an
+unflagged foil for the \(5/8\) flagged test of Section~\ref{sec:s06-shared} and as the reusable bound
+behind the physical-realization decoder ceilings of Appendix~\ref{app:j}. A different inequality concerns a different instrument. It applies to arbitrary three-qubit
+densities, uses the prescribed \(\Phi^+\) projections on two pairs, and involves no flagged output.
+Here \(A\), \(B\) and \(C\) simply label the three qubits.
+
+\begin{proposition}[Kay--Kaszlikowski--Ramanathan operator bound]\label{prop:sumbound}
+\grade{Lean-core}
+For every three-qubit density on \(ABC\), the overlaps with the prescribed \(\Phi^+\) projections on
+\(AB\) and on \(BC\) sum to at most \(3/2\).
+\end{proposition}
+
+So on any three-qubit state the two Bell overlaps cannot both be close to one. The numbers \(5/8\) and
+\(3/2\) answer different questions and are not compared. The first is the attained maximum of one
+overlap on the specified four-qubit source with both flagged blocks fixed. The second bounds a sum of
+two overlaps over all three-qubit densities.
+
+Kay, Kaszlikowski and Ramanathan analyse the Bell-projector operator whose case of two output qubits
+gives the \(3/2\) bound~\cite{kay2009optimal}; their work on shared-qubit monogamy is also the
+background for the flagged test. We prove the bound for all three-qubit densities in Lean-core. Appendix~\ref{app:e-4} gives the proofs.
+
+% --- U6.2: passive records and causal agency. Rows: C-21.
+\subsection{Passive records and causal agency}\label{sec:s06-passive}
+
+Can one record, made before anyone decides what to measure later, serve every later choice? Here a
+single record map, fixed before the later setting is chosen, must reproduce both the raw law and the
+law obtained by measuring the decoded partner first and then forgetting the result. A second question, this programme's own finite test, is whether the exterior can stand in for an
+operation on a qubit that is already inside. Both limits happen to equal
+\(1/4\), but they bound different quantities on different carriers.
+
+A \defterm{passive record} is an earlier record made by one fixed operation before the later setting
+is chosen. \defterm{Causal agency over the qubit} specifies who can act on it at the stated cut and by
+the stated clock. The first carrier is the \defterm{retained product-\(X\) refinement}: the binary
+Bell Lüders test followed by a retained product-\(X\) reading of \(A\) and \(B\), with the diary input
+fixed. Both laws compared keep the product-\(X\) outcomes: the raw law of this refined experiment, and its
+\defterm{partner-forgotten law}, the partner-first joint law with the partner outcome summed out. In
+the unrefined experiment of Appendix~\ref{sec:s06-order}, forgetting the partner recovers the raw law
+exactly; the gap of \(1/4\) comes with the retained product-\(X\) reading. The second carrier is the original
+binary Lüders operation, with qubit \(A\) inside and output \(B\) retained outside.
+
+\begin{proposition}[Passive records and causal agency]\label{prop:passive}
+\grade{Exact code, with a Lean-focused causal witness}
+\begin{enumerate}
+\item[(i)] For either fixed diary input of the retained product-\(X\) refinement, the raw and partner-forgotten laws are at total-variation (TV) distance \(1/4\). Any common passive raw map
+therefore has two approximation errors whose sum is at least \(1/4\).
+\item[(ii)] A complete instrument with an independent fair setting realizes both conditional laws.
+\item[(iii)] Suppose \(A\) is already inside and the quantum output \(B\) is required outside at the
+stated time. Then any simulation that uses only the initial exterior state has worst-case half-trace
+error at least \(1/4\) on the two specified inputs. The Lean-focused witness computes the two different exterior outputs of the original nonselective
+binary Lüders channel.
+\end{enumerate}
+\end{proposition}
+
+A single passive map, fixed in advance, cannot serve both laws well. An instrument that tosses a
+fair coin for the setting serves both exactly, so the first limit is about passivity, not about access
+in general. In the causal comparison the two inputs look the same to the exterior, but the required
+outputs of \(B\) are \(I/2\) and \(\lvert0\rangle\langle0\rvert\). Any common exterior output is
+therefore at half-trace distance at least \(1/4\) from one of them.
+
+The two limits measure different things. The passive one bounds a sum of two TV errors for one map,
+at either fixed diary input. The causal one bounds the worst-case half-trace error of an exterior
+simulation on two inputs, at the stated location and timing. Neither says that access is impossible
+in general.
+Appendix~\ref{app:e-3} gives the proofs.
+
+% --- U6.4: non-isometric interior collisions and reconstruction error radii. Rows: C-23.
+\subsection{Collisions of the non-isometric interior map and reconstruction error radii}\label{sec:s06-interior}
+
+How does worst-case reconstruction error behave on collision fibres of a non-isometric interior map,
+and why must classical description capacity be kept apart from Hilbert dimension and physical input
+discrimination? Akers, Engelhardt, Harlow, Penington and Vardhan proposed that the black-hole interior may be
+encoded by a non-isometric code~\cite{akers2024black}. The original finite interior assembly is a
+small instance, separate from the five-qubit circuit. A \defterm{non-isometric interior map} does not
+preserve inner products. Here it is
+\begin{equation}
+V=[I_2\ R]\colon\mathbb C^4\to\mathbb C^2,\qquad R=\begin{pmatrix}3/5&4/5\\4/5&-3/5\end{pmatrix},
+\end{equation}
+with \(I_2\) the two-dimensional identity block. The assembly
+turns \(V\) into a complete channel with two Kraus operators.
+
+\begin{definition*}[Terms]
+\defterm{Collisions} are distinct normalized inputs with the same complete channel output. A
+\defterm{reconstruction error radius} is the least worst-case error achievable for the specified
+inputs and loss. Each of six \defterm{surrogate problems} estimates the expectation of one fixed input projector with
+absolute loss. Comparing these six problems tests how worst-case reconstruction error drops as the
+allowed estimate centres widen (from single collision-fibre values to midpoints) or as the shared key
+coarsens. Its radius is the least, over the allowed centres, of the largest loss over the inputs that
+share a key. Table~\ref{tab:surrogates} lists the six.
+\end{definition*}
+
+\begin{table}[H]
+\centering
+\caption{The surrogate problems of Proposition~\ref{prop:interior}: which inputs share a key, and
+the centres allowed.}
+\label{tab:surrogates}
+\small
+\begin{tabular}{@{}p{0.2\linewidth}p{0.72\linewidth}@{}}
+\hline\hline
+Problem & Inputs, keys and allowed centres \\
+\hline
+Low & Two basis inputs with distinct keys; correct centres \(1\) and \(0\). \\
+\rowrule
+Pair & \(u\) and \(v\) share a key; centres \(1/25\) and \(16/25\). \\
+\rowrule
+Pair with midpoint & As the pair problem, also allowing \(17/50\). \\
+\rowrule
+Fixed raw key & Four inputs grouped by the raw linear output, each with the single centre \(1\) or \(0\) given by its key. \\
+\rowrule
+Fixed channel key & The same four inputs grouped by channel output, into two basis fibres and the colliding pair, with single centres \(1\), \(0\) and \(1\). \\
+\rowrule
+Product centres & Those fibres, with centre sets \(\{1\}\), \(\{0,1/5\}\) and \(\{1/25,16/25\}\). \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+A \defterm{lane} is one component of a stored classical record. A two-stage
+classical acquisition fills an \defterm{acquired buffer}, and a terminal compiler turns it into a record
+of six lanes: one control lane, one lane holding both payload bits, and four empty lanes.
+
+\begin{proposition}[Collisions of the non-isometric interior map and reconstruction error radii]\label{prop:interior}
+\grade{Lean-core, with exact code}
+\begin{enumerate}
+\item[(i)] Two specified orthogonal normalized inputs \(u,v\) have the same complete channel output,
+although the input projector whose expectation the surrogate problems estimate takes the values
+\(1/25\) on \(u\) and \(16/25\) on \(v\).
+\item[(ii)] On the two-dimensional input subspace embedded by the identity block of \(V\), the
+complete channel recovers every density exactly.
+\item[(iii)] The six surrogate problems attain the reconstruction error radii \(0\), \(3/5\),
+\(3/10\), \(24/25\), \(24/25\) and \(3/5\).
+\item[(iv)] A separate classical record of six lanes, compiled from the acquired buffer, returns four specified density-matrix descriptions, the projectors onto the normalized columns of
+\(V\) (Appendix~\ref{app:e-5}).
+\end{enumerate}
+\end{proposition}
+
+Because \(u\) and \(v\) give the same output, no processing of the output separates them, although
+the projector they are asked about tells them apart. Yet on
+the subspace that the identity block embeds, everything is recovered exactly. The radii measure how
+well each problem can be solved in the worst case: the low-subspace problem exactly, the two
+fixed-key problems only to error \(24/25\).
+
+Part (iv) concerns how much a classical description can hold. Three quantities must be kept apart:
+classical description capacity, Hilbert dimension, and the ability to discriminate physical inputs.
+The four descriptions of (iv) say nothing about the Hilbert dimension of the sector or about
+discriminating inputs. The radii and the six-lane record are confined to their declared problems and
+descriptions. The assembly is finite and does not show that the black-hole interior is physically
+non-isometric. The five-qubit circuit's own interior row (Table~\ref{tab:readouts}) has its own
+collision and a worst-case error of \(1/2\).
+
+DeWolfe and Higginbotham~\cite{dewolfe2023nonisometric}, Antonini et al.~\cite{antonini2025nonisometry}
+and Wang, Xu and Liu~\cite{wang2026approximate} give further results on non-isometric codes. The
+exact recovery on the two-dimensional sector and the attained radii are specific to this assembly.
+Appendix~\ref{app:e-5} gives the proofs.
+
+% --- U6.5: the complete terminal outgoing field and the earlier live outputs. Rows: C-24.
+\subsection{The complete terminal outgoing field and the earlier live outputs}\label{sec:s06-terminal}
+
+Suppose a protocol measures an earlier quantum output and keeps a private copy of the result. Can the
+complete terminal outgoing field, together with the public record, still rebuild that earlier output with
+its reference? Three physical families answer this question: the shrinking multi-core family, the
+cone-changing geometric family at fixed radius, and the oscillatory Weyl family at fixed radius. Each is
+separate from the five-qubit circuit and has its own histories. A member of a family differs from the
+four-dimensional comparison history only inside a compact core, in its metric or by a potential for the
+field. The early cuts of each member and the distant spectator modes miss the changed core in their causal past, while the late cuts carry the same guarded isolation and pullback protection as in Section~\ref{sec:s04-source} and Appendix~\ref{app:e-6}. From here on \(F\) and \(D\) denote the
+formation and diary systems, not wires; they play the same protocol
+roles as in Section~\ref{sec:s04}, on these different carriers. \(E_F\) is again the formation purifier and
+\(\mathrm{Ref}\) the diary reference.
+
+Each protocol cut has its own radiation subsystem, and the \defterm{cut-indexed reader} is the family of
+these subsystems, with a specified algebra at each completed mark. Its five operational witnesses are of the same five kinds as the protocol tests listed in
+Section~\ref{sec:s04-entropy}, at each family's own marks. The comparison uses the \defterm{complete terminal
+outgoing field} together with the public records.
+
+The \defterm{earlier live outputs} are the quantum systems available at their designated cuts, before
+the read at clock six. The decoders are normal maps (Section~\ref{sec:s04-entropy}) and
+\defterm{reference-preserving}, meaning that they act as the identity on the retained reference
+algebra. The \defterm{calibration states} are the actual earlier states of \(F\), of \(D\) and of the pair, with
+their references, against which a decoder's output is scored. The \defterm{calibration errors} bound
+how far the early Bell overlaps fall short of one and how likely a private copy is to disagree with its
+reference. \(\mathcal M_X\) is one round that measures \(F\) and \(D\) in the \(X\) basis; the two
+measurements commute.
+
+For the decoder comparison, take the admitted Bell inputs \(F:E_F\) and \(D:\mathrm{Ref}\), the
+specified word with the measurement \(\mathcal M_X\) at clock six, and calibration errors and
+private-copy disagreement masses each at most \(1/64\). The private copies stay in detached material,
+and their projections commute with the complete terminal outgoing field, the public records and the
+retained references.
+
+\begin{proposition}[Preservation and the error floors]\label{prop:terminal-field}
+\grade{Lean-focused on the three families; continuum steps in the proof supplement}
+\begin{enumerate}
+\item[(i)] With the stated spectator allowance below \(1/1024\), the cut-indexed reader keeps the full
+comparison of records and references within the stated classical--quantum half-trace bound, and the
+five operational witnesses survive.
+\item[(ii)] Even given the complete terminal outgoing field and the public records, every
+reference-preserving normal decoder has half-trace error at least \((31-\sqrt{63})/64>1/3\) on the
+designated earlier calibration state of \(F\) or of \(D\).
+\item[(iii)] Under the same conditions, every such decoder has half-trace error at least
+\((45-\sqrt{93})/64>1/2\) on the joint calibration state.
+\end{enumerate}
+Errors are measured against the actual earlier states with their references: at cut three for \(F\),
+and at cut four for \(D\) and for the joint state. Both floors hold with the original references and
+the private-copy conditions.
+\end{proposition}
+
+The cut-indexed reader keeps the live readouts, with their records and references. Once the protocol has measured the outputs and copied the results privately, the complete terminal outgoing field and
+public records are not enough to rebuild them: the error stays above \(1/3\) for each output and
+above \(1/2\) for the pair. Two things drive the floors, the noncommuting later measurement and the
+private copies of its outcomes. The result does not say that information is lost.
+
+\begin{remark}[Compensated-idle control]\label{rem:compensated-idle}
+\grade{Lean-focused; continuum identification in the proof supplement}
+A control shows that the measurement is what matters. On the specified alternate word, replace
+\(\mathcal M_X\) at clock six by its \defterm{compensated idle}, which omits the measurement while
+keeping its timing and the matched variation of the material source (so expected material stress
+matches across both words). Then at future null infinity the joint Bell overlap with the two reference
+pairs is at least \(1-2e_{\rm tot}\), where \(e_{\rm tot}\) is the total half-trace allowance for the
+joint comparison of records and references (capture, \(F/D\), stages, and spectator allowance). Lean
+proves the two-reference Bell floor on the executed alternate word; identifying its output with the
+field at future null infinity is a continuum step in the proof supplement. The control is not part of
+the decoder floors. Appendix~\ref{app:e-6} gives the proofs.
+\end{remark}
+
+% --- U6.6: three separate physical realizations of the original protocol. Rows: C-35.
+\subsection{Three separate physical realizations}\label{sec:s06-realizations}
+
+How much of the bounded six-wire protocol—early Bell readouts, prefix-purity ordering, and held-memory
+monogamy—can be realized on simpler prescribed spacetimes independent of the four-dimensional history
+of Section~\ref{sec:s04}? The original protocol, in its bounded six-wire realization, has been realized on three further
+physical carriers, each at its own
+written-analysis grade: a prescribed \(1+1\) mixed source, a global JT model, and a closed Einstein static
+universe. All three are separate from the four-dimensional history and from the five-qubit circuit.
+In part (ii), \defterm{expectation-loaded} means that the regulated source enters the coupled
+equations through quantum expectation values, and the \defterm{held memory} is the exterior material
+memory that holds the captured diary qubit. In part (i), \(A\) and \(B\) label the early inner and
+outer capture ports of the Bell pair, and \(D\) labels the diary port captured later.
+
+\begin{proposition}[Three separate physical realizations]\label{prop:realizations}
+\grade{Lean-focused, at the level in each clause; continuum steps in the proof supplement}
+\begin{enumerate}
+\item[(i)] \emph{Lean-focused, with exact code where recorded; continuum steps in the proof supplement.}
+The prescribed \(1+1\) mixed source implements the complete original bounded protocol on six source
+wires, with one formation qubit, at most one fresh native ancilla and words of length at most
+\(16\). The early \(A/B\) record is complete before \(0.21M\) on the central observer's proper clock,
+where \(M\) is the mass scale of the prescribed Schwarzschild geometry. The completed early Bell YES
+probability exceeds \(1199/1620-4/250\). The conditioned quantum bare purities exceed \(2/3\) at the
+early prefixes, and the purity at the later \(D\) cut is below \(15/32\).
+\item[(ii)] \emph{Lean-focused, with continuum steps in the proof supplement, for the regulated,
+finite-density, expectation-loaded global JT model.} This model realizes the original protocol in its bounded six-wire realization, reaches permanent shutdown of its native
+interactions, and continues with positive interior dilaton. On its refined member with fixed
+parameters, take the admitted empty context and the original Bell input of diary and reference, with
+the formation and reference preparation retained. At the common cut \(\tau_{\rm JT}=69/50\) of global
+strip time, the held exterior diary memory has Bell overlap at least \(63999/64000\). Every normal
+qubit decoder on the specified simultaneous postcollector outgoing algebra has Bell overlap at most
+\(32001/64000\).
+\item[(iii)] \emph{Lean-focused, with continuum steps in the proof supplement, for the Einstein static universe model}, with classical continuum
+matter, a quantum internal current and an unconditioned semiclassical-mean source. The engineered closed Einstein
+static universe gives a four-dimensional model governed by one action, with transient trapping. It
+runs the original finite context programme with the early Bell and finite Page comparisons. The free
+evolution that follows is exactly recurrent, and the field flux through a fixed sphere integrates to
+zero over a free period.
+\end{enumerate}
+\end{proposition}
+
+The \(1+1\) mixed source is not the conformal collapse of Appendix~\ref{sec:s05-collapse}. On it every
+step of the bounded protocol runs, the early Bell record is complete before the deadline, and the
+early prefixes are purer than the prefix at the later \(D\) cut. The purities give an ordering, not a
+Page turnover.
+
+The JT bounds set two numbers side by side at one cut of global strip time, with the empty context and
+the original Bell input. The held diary memory is almost perfectly paired with the reference. Any
+normal qubit decoder acting on the specified simultaneous outgoing algebra scores at most just above one
+half. These bounds are for the refined fixed member only. Almheiri et al.\ and Hollowood and Kumar are
+precedents for evaporating JT black holes coupled to a bath~\cite{almheiri2019entropy,hollowood2020islands}.
+
+On the closed Einstein static universe, one action governs everything. Trapping is transient, the
+finite context programme runs with its Bell and Page comparisons, and the free evolution afterwards
+recurs exactly. Its Page comparisons are between prefixes; whole-exterior Page turnover is not shown,
+nor is the Hilbert-space question for a closed universe addressed. Astefanesei and Radu analyse
+Vaidya's stationary black hole in an Einstein-universe background~\cite{astefanesei1999gravitational},
+and Ellis discusses marginal equatorial spheres in the unperturbed Einstein static
+universe~\cite{ellis2003closed}.
+
+None of the three joins the joint result on the four-dimensional history, and no map is claimed
+between them, the five-qubit circuit and that history. Appendix~\ref{app:j-1} gives the proofs. Every
+result here holds only on its stated carrier, family or model. None proves or refutes a
+firewall for a black hole (Section~\ref{sec:s11}).
+
+% --- From Section 10: The singularity.
+\bigskip\needspace{8\baselineskip}
+\noindent{\large\bfseries Results of Section~\ref{sec:s10}: \nameref{sec:s10}}\par\nopagebreak\medskip
+
+
+% Index table of further results.
+\begin{table}[H]
+\centering
+\caption{Results of this appendix that belong to Section~\ref{sec:s10}, each at its own grade and scope.}
+\label{tab:s10-further}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.4\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}@{}}
+\hline\hline
+Result & Grade & Where \\
+\hline
+Type-A anomaly obstruction at the attained high-curvature endpoint & Lean-focused; continuum steps in the proof supplement & Prop.~\ref{prop:typea}, App.~\ref{sec:s10-typea} \\
+\rowrule
+The separate subcritical construction, which leaves a positive limiting Bondi mass & Lean-focused for the residual mass; the spacetime construction in the proof supplement, on its own scope & Remark~\ref{rem:subcritical}, App.~\ref{sec:s10-typea} \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+% --- U10.4: the Type-A anomaly obstruction at the attained high-curvature endpoint. Rows: C-34.
+\subsection{The Type-A anomaly obstruction at the attained high-curvature endpoint}\label{sec:s10-typea}
+
+With the positive Type-A coefficient kept, can the optional trace profile be changed or removed to
+smooth an attained high-curvature endpoint? Turning off the geometric anomaly itself would change a
+hypothesis, and is not considered. On an earlier high-curvature branch of the programme, a construction separate from the later history
+of Section~\ref{sec:s04}, changing or removing the switch cannot do it while the branch and the stated
+bounds are kept. 
+
+\begin{definition*}[Terms]
+The
+\defterm{Type-A} anomaly is the Euler-density part of the four-dimensional trace anomaly. The \defterm{effective mean} \(F_{\rm tot}\) is the effective spherical coefficient of the nonminimal
+coupling to curvature. A \defterm{switch} is an optional smooth trace profile that shifts it.
+
+The
+Type-A tensor \(T^A\) is the stress of the Euler anomaly, \(c_{\rm cap}\mathcal E^J\) is a specified
+weighted Weyl term of the physical metric, and \(S_{\rm rem}\) is a controlled symmetric remainder of
+the stress. The \defterm{coframe test} checks the two radial null entries and the mixed angular-null
+combination of the residual \(A[F_{\rm tot}]-T^A-c_{\rm cap}\mathcal E^J-S_{\rm rem}\), where
+\(A[F_{\rm tot}]\) is the source the effective mean requires. The endpoint is
+the attained terminal event of the branch, and its rays are the two radial null directions of the
+constructed metric there. We write \(\ell_{\rm A}\) for the small positive scale parameter of the
+source construction, whose quantum coupling factor is \(\ell_{\rm A}^4\).
+
+The \defterm{slope} of \(F_{\rm tot}\) along a ray is \(DF_{\rm tot}\), with \(D\) the physical affine derivative along the ray, and its
+\defterm{weighted current} is \(r^{-4}D(r^2F_{\rm tot})\), with \(r\) the areal radius. The positivity test
+asks for two strictly positive residual null entries and a nonnegative sum of the mixed angular-null
+combination and their geometric mean.
+\end{definition*}
+
+\begin{proposition}[Type-A anomaly obstruction at the attained high-curvature endpoint]\label{prop:typea}
+\grade{Lean-focused; continuum steps in the proof supplement}
+Let \(F_{\rm tot}\) be any spherical \(C^2\) effective mean that is uniformly bounded on the certified
+branch domain. Assume that the residual \(A[F_{\rm tot}]-T^A-c_{\rm cap}\mathcal E^J-S_{\rm rem}\) passes the coframe
+test at every point. Assume also that the two null components of \(S_{\rm rem}\) and its mixed
+angular-null combination obey the stated uniform bound on the certified branch.
+
+Then, for the attained high-curvature branch with positive Type-A coefficient and all sufficiently
+small \(\ell_{\rm A}\), at least one endpoint ray has slope at most \(-c\ell_{\rm A}^{-15/2}\) and,
+on the same ray, current at most \(-c'\ell_{\rm A}^{-21/2}\). The positive constants \(c,c'\) depend
+neither on \(\ell_{\rm A}\) nor on the choice of mean within the stated bounds.
+\end{proposition}
+
+The bounds hold whether the trace profile is kept, changed or set to zero, as long as the effective
+mean and the residual source still meet the hypotheses. Under those bounds, no change or removal of the profile keeps both radial null rays free of the forced
+negative slope and weighted current. A steep negative slope is not a loss of differentiability at the
+endpoint. It means that a bounded continuation must turn the slope on a short affine scale, end its
+permitted outlet, or pay for additional source, under the stated comparison hypotheses after the
+endpoint.
+
+The
+obstruction constrains this source construction on this branch; it does not exclude Type-A anomalies
+in general. The \defterm{earlier entering wedge} is a part of the earlier Type-A branch lying in the coordinate
+past of the wedge's own attained target, which may lie below the branch's terminal cap. An extension
+toward it is proved on the certified domain where the overlap and
+remainder bounds hold; beyond that domain it needs bounds of its own.
+
+\begin{remark}[Separate subcritical construction]\label{rem:subcritical}
+\grade{Lean-focused for the residual mass; spacetime construction in the proof supplement}
+The separate subcritical construction depends on its full unaveraged stress envelope and leaves a
+positive limiting Bondi mass. The later history of Section~\ref{sec:s04}, whose Bondi mass tends to
+zero under prescribed mass loss, has its own construction and proof.
+\end{remark}
+Appendix~\ref{app:i-4} outlines the proof of Proposition~\ref{prop:typea}, the Type-A anomaly obstruction at the attained high-curvature endpoint.
+

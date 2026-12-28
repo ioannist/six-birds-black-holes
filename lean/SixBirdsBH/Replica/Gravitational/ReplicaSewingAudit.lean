@@ -1,0 +1,146 @@
+import SixBirdsBH.Replica.Gravitational.ReplicaDiskOverlap
+import SixBirdsBH.Replica.Gravitational.ReplicaGradedWords
+import SixBirdsBH.Replica.Gravitational.ReplicaDiskLimit
+import SixBirdsBH.Replica.Gravitational.ReplicaSewingReturn
+import SixBirdsBH.Replica.Gravitational.ReplicaStandardHilbert
+import SixBirdsBH.Replica.Gravitational.ReplicaContinuumReturn
+
+/-!
+# Rejecting Axiom Audit — Coupled Two-JT Disk-Overlap Sewing & Standard-Form Replica Return (`prop:replica` (vi))
+-/
+
+-- ReplicaDiskOverlap.lean (19)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cycleAltArgs
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cycleEvenSlot
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cycleOddSlot
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cycle_orientation_n3_witness
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.norm_replicaCycleContraction_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.norm_replicaCycleMultilinear_le_one
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.ordinary_vs_graded_swap_contrast
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.replicaCycleContraction
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.replicaCycleContraction_eq_chain_trace
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.replicaCycleContraction_eq_physicalTFDGram_pow_trace
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.replicaCycleMultilinear
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.replicaCycleMultilinear_cycleAltArgs
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.replicaCycle_truncation_error
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.replicaGramChain
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.separatedAmplitude
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.separated_f22_eight_overlap_expansion
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.separated_replicaCycleContraction_expansion
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.separated_replica_cycle_expansion
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.testA3
+
+-- ReplicaGradedWords.lean (36)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.IsEvenOp
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.IsOddOp
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.all_odd_cycle_branch_witness
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cfhClosingSign
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cfhClosingSign_ns_composition
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cfhClosingSign_one
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cfhClosingSign_two
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cfhSeamMatrix2
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.cfhSeamMatrix2_sq
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.grade_mul_self
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.grade_pow_add_eq_one
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.grade_pow_two_mul
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.grade_pow_two_mul_add_one
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.heatedWord
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.heatedWord_leftFactor_eq_vertexPhase
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.heatedWord_leftFactor_overlap_eq_raw
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.heatedWord_overlap_parity_zero
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.heatedWord_parity
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.isEvenOp_exp
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.isOddOp_conjTranspose
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.leftFactor_eq_neg_I_right_grade
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.odd_parity_trace_zero
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.oppositeTwist
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.oppositeTwist_even_fixed
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.oppositeTwist_odd_left1
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.oppositeTwist_odd_left2
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.oppositeTwist_unitary
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.physicalPartialCycle_pow_eq_one
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.rawLeftEvent
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.vertexPhase
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.vertexPhase_even
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.vertexPhase_norm
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.vertexPhase_odd
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.vertexPhase_star_mul_eq_one
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.vertexPhase_succ
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.vertexPhase_zero
+
+-- ReplicaDiskLimit.lean (20)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.IteratedSimplexIntegrable
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.continuous_dysonWordTerm
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.dysonTermAt_eq_sum_dysonWordTerm
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.dysonTrunc
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.dysonTrunc_f22_error_and_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.dysonTrunc_hopping_replicaCycle_raw_overlap_expansion
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.dysonTrunc_replicaCycle_disk_overlap_expansion
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.dysonTrunc_replicaCycle_error_and_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.dysonWordTerm
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.dysonWordTerm_eq_iteratedSimplexIntegral
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.heatedWordTensor
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.iteratedSimplexIntegral
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.iteratedSimplexIntegral_congr
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.map_iteratedSimplexIntegral
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.map_multiSimplexIntegral
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.multiSimplexIntegral
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.multiSimplexIntegral_congr
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.slotDegree
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.slotDegree_even
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.slotDegree_odd
+
+-- ReplicaSewingReturn.lean (6)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.coupled_hopping_disk_sewing_master_return
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.coupled_hopping_entropy_poly_disk_word_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.diskOverlapCycleSum
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.hoppingOpNormBill
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.hoppingOpNormBill_nonneg
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.hopping_leftFactor_rightFactor_bill
+
+-- ReplicaStandardHilbert.lean (30)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.IsSimplexPoint
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.IsSubOrthonormal
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.IsSubOrthonormal.comp
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.StandardHilbertTensor
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.continuous_iteratedSimplexIntegral
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.continuous_multiSimplexIntegral
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.hsNorm_windowMat_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.isSimplexPoint_mono
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.iteratedSimplexIntegrable_of_continuous
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.iteratedSimplexIntegral_tendsto_of_dominated
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.multiSimplexIntegral_tendsto_of_dominated
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.norm_iteratedSimplexIntegral_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.norm_standardTensor
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.norm_windowCycleArgs_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.norm_windowCycleMultilinear_le_one
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.norm_windowInner_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.schmidt_hasSum_norm_and_inner
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.schmidt_simple_tensor_sum_le
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.separated_windowCycle_expansion_and_tendsto
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.standardHilbertTensor_euclidean
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.subOrthonormal_bessel
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.subOrthonormal_standardTensor_diag
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.subOrthonormal_standardTensor_prod
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.windowCycle
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.windowCycleArgs
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.windowCycleArgs_simple_tensors
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.windowCycleMultilinear
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.windowCycle_truncation_error
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.windowInner
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.windowMat
+
+-- ReplicaContinuumReturn.lean (13)
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.CanonicalStandardFormSource
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.GradedHilbertParity
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.canonical_source_disk_word_moment_return
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.canonical_source_f22_return
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.canonical_source_nuclear_sqrt_bound
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.canonical_standard_form_disk_sewing_return
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.graded_word_overlap_eq_raw
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.sourceBill
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.sourceBill_nonneg
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.sourceDysonTruncVec
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.sourceDysonWordVec
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.sourceKleinWord₁
+#print axioms SixBirdsBH.Replica.Gravitational.ReplicaSewing.windowCycle_schmidt_tendsto

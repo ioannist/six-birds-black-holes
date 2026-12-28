@@ -1,0 +1,764 @@
+{
+  "actual_pair_Bell": "1",
+  "actual_reference_retained": true,
+  "cached_source": "certificates/rainbow_independence_v1.json",
+  "cached_source_sha256": "fc4521b923bb45f3f5e1c6dff4be4dd11dd8f574fd92a12dc0de8632fb900b58",
+  "carried_full_zero_code_output_upper": "1/4",
+  "carried_paid_one_H_fidelity": "1",
+  "law_controls": [
+    {
+      "actual_current": [
+        {
+          "mass": "1/6",
+          "point": [
+            0,
+            0
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            2,
+            2
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            3,
+            2
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            4,
+            1
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            5,
+            0
+          ]
+        }
+      ],
+      "actual_joint": [
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        }
+      ],
+      "actual_null_fallback": [
+        {
+          "mass": "1/6",
+          "point": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            2,
+            2
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            3,
+            2
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            4,
+            1
+          ]
+        },
+        {
+          "mass": "1/3",
+          "point": [
+            5,
+            0
+          ]
+        }
+      ],
+      "catalog_weights": [
+        "1/2",
+        "1/2"
+      ],
+      "clock_weights": [
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6"
+      ],
+      "different_total_kernel_same_zero_loss": true,
+      "island_joint_and_weighted_TV": "0",
+      "null_rows": 30,
+      "reference_qubits": 0,
+      "supported_hard_change_KL": "+infinity",
+      "supported_hard_change_TV": "1/6",
+      "supported_rows": 6,
+      "supported_soft_change_KL_ln2_coefficient": "1/6",
+      "supported_soft_change_TV": "1/12",
+      "terminal_absorbs": true
+    },
+    {
+      "actual_current": [
+        {
+          "mass": "1/6",
+          "point": [
+            0,
+            0
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            2,
+            2
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            3,
+            3
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            4,
+            2
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            5,
+            1
+          ]
+        }
+      ],
+      "actual_joint": [
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              1
+            ]
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "actual_null_fallback": [
+        {
+          "mass": "1/6",
+          "point": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            2,
+            2
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            3,
+            3
+          ]
+        },
+        {
+          "mass": "1/6",
+          "point": [
+            4,
+            2
+          ]
+        },
+        {
+          "mass": "1/3",
+          "point": [
+            5,
+            1
+          ]
+        }
+      ],
+      "catalog_weights": [
+        "1"
+      ],
+      "clock_weights": [
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6"
+      ],
+      "different_total_kernel_same_zero_loss": true,
+      "island_joint_and_weighted_TV": "0",
+      "null_rows": 30,
+      "reference_qubits": 1,
+      "supported_hard_change_KL": "+infinity",
+      "supported_hard_change_TV": "1/6",
+      "supported_rows": 6,
+      "supported_soft_change_KL_ln2_coefficient": "1/6",
+      "supported_soft_change_TV": "1/12",
+      "terminal_absorbs": true
+    },
+    {
+      "actual_current": [
+        {
+          "mass": "1/21",
+          "point": [
+            0,
+            0
+          ]
+        },
+        {
+          "mass": "2/21",
+          "point": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": "1/7",
+          "point": [
+            2,
+            2
+          ]
+        },
+        {
+          "mass": "4/21",
+          "point": [
+            3,
+            2
+          ]
+        },
+        {
+          "mass": "5/21",
+          "point": [
+            4,
+            1
+          ]
+        },
+        {
+          "mass": "2/7",
+          "point": [
+            5,
+            0
+          ]
+        }
+      ],
+      "actual_joint": [
+        {
+          "mass": "1/21",
+          "point": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "mass": "2/21",
+          "point": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "mass": "1/7",
+          "point": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "mass": "4/21",
+          "point": [
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "mass": "5/21",
+          "point": [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "mass": "2/7",
+          "point": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        }
+      ],
+      "actual_null_fallback": [
+        {
+          "mass": "1/21",
+          "point": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": "2/21",
+          "point": [
+            2,
+            2
+          ]
+        },
+        {
+          "mass": "1/7",
+          "point": [
+            3,
+            2
+          ]
+        },
+        {
+          "mass": "4/21",
+          "point": [
+            4,
+            1
+          ]
+        },
+        {
+          "mass": "11/21",
+          "point": [
+            5,
+            0
+          ]
+        }
+      ],
+      "catalog_weights": [
+        "3/10",
+        "7/10"
+      ],
+      "clock_weights": [
+        "1/21",
+        "2/21",
+        "1/7",
+        "4/21",
+        "5/21",
+        "2/7"
+      ],
+      "different_total_kernel_same_zero_loss": true,
+      "island_joint_and_weighted_TV": "0",
+      "null_rows": 30,
+      "reference_qubits": 0,
+      "supported_hard_change_KL": "+infinity",
+      "supported_hard_change_TV": "2/21",
+      "supported_rows": 6,
+      "supported_soft_change_KL_ln2_coefficient": "2/21",
+      "supported_soft_change_TV": "1/21",
+      "terminal_absorbs": true
+    },
+    {
+      "actual_current": [
+        {
+          "mass": "1/21",
+          "point": [
+            0,
+            0
+          ]
+        },
+        {
+          "mass": "2/21",
+          "point": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": "1/7",
+          "point": [
+            2,
+            2
+          ]
+        },
+        {
+          "mass": "4/21",
+          "point": [
+            3,
+            3
+          ]
+        },
+        {
+          "mass": "5/21",
+          "point": [
+            4,
+            2
+          ]
+        },
+        {
+          "mass": "2/7",
+          "point": [
+            5,
+            1
+          ]
+        }
+      ],
+      "actual_joint": [
+        {
+          "mass": "1/21",
+          "point": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "mass": "2/21",
+          "point": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "mass": "1/7",
+          "point": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "mass": "4/21",
+          "point": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        },
+        {
+          "mass": "5/21",
+          "point": [
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              1
+            ]
+          ]
+        },
+        {
+          "mass": "2/7",
+          "point": [
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "actual_null_fallback": [
+        {
+          "mass": "1/21",
+          "point": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": "2/21",
+          "point": [
+            2,
+            2
+          ]
+        },
+        {
+          "mass": "1/7",
+          "point": [
+            3,
+            3
+          ]
+        },
+        {
+          "mass": "4/21",
+          "point": [
+            4,
+            2
+          ]
+        },
+        {
+          "mass": "11/21",
+          "point": [
+            5,
+            1
+          ]
+        }
+      ],
+      "catalog_weights": [
+        "1"
+      ],
+      "clock_weights": [
+        "1/21",
+        "2/21",
+        "1/7",
+        "4/21",
+        "5/21",
+        "2/7"
+      ],
+      "different_total_kernel_same_zero_loss": true,
+      "island_joint_and_weighted_TV": "0",
+      "null_rows": 30,
+      "reference_qubits": 1,
+      "supported_hard_change_KL": "+infinity",
+      "supported_hard_change_TV": "2/21",
+      "supported_rows": 6,
+      "supported_soft_change_KL_ln2_coefficient": "2/21",
+      "supported_soft_change_TV": "1/21",
+      "terminal_absorbs": true
+    }
+  ],
+  "milestone": "P9.EXACT",
+  "milestone_accepted": false,
+  "new_law_hosts": 4,
+  "null_kernel_controls": 4,
+  "old_dense_source_replays": 0,
+  "old_model_runs": 0,
+  "original_diary_qubits": 1,
+  "original_formation_qubits": 0,
+  "original_milestones_complete": 80,
+  "original_source_physical_qubits": 5,
+  "schema": "bh-exact-closure-cache-consumption-v1",
+  "scope": "Exact actual joint/conditional law consumption of accepted original n5 source cache. Generic supported uniqueness proved in Lean; no enumeration of all stochastic kernels. This exact source is different from the selected MM prior, whose positive exact-law obstruction is written separately. No new continuum/physical recognition.",
+  "source_hashes": {
+    "scripts/check_exact_closure.py": "39748c36e33cddbb8877d1e2f6f6e106bac6c51a7815672614c970b569847bca"
+  },
+  "supported_hard_and_soft_controls": 8
+}

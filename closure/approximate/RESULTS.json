@@ -1,0 +1,110 @@
+{
+  "schema": "bh-approximate-closure-claim-map-v1",
+  "milestone": "P9.APPROX",
+  "status": "accepted_proved_original_selected_MM_finite_approximate_criterion",
+  "original_milestone_complete": true,
+  "original_milestones_complete": 80,
+  "full_goal_complete": false,
+  "criterion": "TV/regularized error, finite-size/design fluctuations and failure probabilities; semantic vs budget boundary and separate access certificate retained.",
+  "contract": "closure/approximate/CONTRACT.json",
+  "scope_return": "review/work/P9_APPROX/ApproximateClosureReturn.md",
+  "scoped_check": "review/execution/P9_APPROX_v01/SCOPED_CONSTRUCTION_CHECK_a1.json",
+  "claims": [
+    {
+      "target": "Actual same-source island joint/conditional law tolerance",
+      "inputs": "Independent raw purity means under actual nonuniform retained-word law; actual original classical and quantum sources, reference, clock and nearest-up readout",
+      "kernel_return": [
+        "Approximate.NativeMomentTail.arbitrary_law_quarter_tail",
+        "Approximate.NativeLaw.classical_weighted_eq_jointTV",
+        "Approximate.NativeLaw.quantum_weighted_eq_jointTV",
+        "Approximate.NativeSourceReturn.classical_uniform_return",
+        "Approximate.NativeSourceReturn.quantum_uniform_return",
+        "Approximate.classical_mean_to_law",
+        "Approximate.quantum_mean_to_law"
+      ],
+      "source_applicability": "EntropyLawReturn.md: full two-copy design mean, finite-size/design fluctuations, actual all-input per-cut geometric sum, no iid substitution",
+      "readout": "Full-clock tau<=min(1,(w+1)/(h+1)+11/[2(h+1)^3]); actual current marginal retained",
+      "limits": "No unweighted rare-row or Page-clock supremum; old floor quotient has an explicit contrary lower bound"
+    },
+    {
+      "target": "Hiddenness scope and saturation/Hawking distinction",
+      "kernel_return": [
+        "Approximate.NativeLaw.classical_mismatch_only_shifted",
+        "Approximate.NativeLaw.quantum_mismatch_only_shifted",
+        "Approximate.NativePersistence.roundedTime_persistent",
+        "Approximate.NativePersistence.roundedTime_hawking_wrong",
+        "Approximate.original_quantum_hawking_wrong"
+      ],
+      "written_return": "EntropyLawReturn.md and HawkingMarginReturn.md: same original roundedTime localization, fixed-word hiddenness window vs pooled Fano bound, equally regularized excess with actual shared Shannon subtraction",
+      "readout": "Original first saturation persists; clamped Hawking mismatch at all post-hit active steps; eventual positive pooled regularized margin",
+      "limits": "Terminal absorption and empty quantum tail retained; deterministic KL may remain infinite"
+    },
+    {
+      "target": "Actual recovery threshold, native existence and resource boundary",
+      "written_return": "RecoveryAndResourceReturn.md supplies actual all-subset lower/nested upper estimates and exact logical leakage; NativeRecoveryReturn.md supplies attained algebraic Choi optimum and paid positive-gap cap4 native construction at theta=pi/10",
+      "kernel_return": [
+        "Approximate.radiationSource",
+        "Approximate.NativeStatus.code_channel_sound",
+        "Approximate.NativeMinimum.minimum_actual_bill",
+        "Approximate.NativeMinimum.over_budget_iff",
+        "Approximate.NativeStatus.semantic_obstruction",
+        "Approximate.original_zero_over_budget",
+        "Approximate.original_conditional_return"
+      ],
+      "readout": "Exact perfect boundary n and approximate near-half boundary differ; actual finite minimum with exclusion below it; semantic impossibility differs from over-budget",
+      "limits": "Known-program per-source decoder, fixed threshold; no arbitrary-zero-margin completeness or exponential hardness inferred"
+    },
+    {
+      "target": "Actual same-source outgoing/interior readout and pre-Page timing",
+      "written_return": "InteriorReceiverReturn.md, CommonAuxiliaryReturn.md and ApproximateClosureReturn.md5: actual rho_RefB polar receiver, native/full-reference error, common header/full-context bill, actual named A0/B0 end selector and fine-instrument histories",
+      "carried_kernel_interfaces": [
+        "Closure.Layer.native_original_prefix_return",
+        "Closure.Translation.QuantumOutput.run_reference",
+        "Closure.Translation.QuantumOutput.native_at_cut_return",
+        "Closure.Translation.QuantumOutput.native_code_fidelity_return"
+      ],
+      "readout": "Actual Bell>=383/512>7/10 outside receiver failure; n127 entropy-good event puts actual bare Page maximum after first release; actual all-port/proper-time chronology",
+      "limits": "Written prescribed1+1 occupied-cell/guide model and explicit implementation-error corollary, no new mechanized PDE or hardware/4D/evaporation recognition"
+    },
+    {
+      "target": "Common A, source independence and joint nonvacuity",
+      "written_return": "CommonAuxiliaryReturn.md and ApproximateClosureReturn.md1,6,7: one padded raw source carrier/context/header class for positive and negative laws; six actual events on same positive word with union bound",
+      "readout": "n127 genuine complete finite ensemble instance: total source failure<1/100, full-clock TV57355/524288<1/8; accepted rainbow countermodel retains same enlarged A/target and not selected Gamma",
+      "limits": "No success-conditioned prior, no claim a good Dirac word is a design; A includes neither Haar-coupling identity nor one MM exact-profile value"
+    }
+  ],
+  "source_regime": "Original m1,k0 native MM pushforward, fixed retained known program, odd n>=5; genuine joint positive instance n127. Other m/k and ensembles retain their own original matched certificates.",
+  "quantifier_boundary": "Exact n-t/all-subset near-half lower profiles are MM-realization/coupling corollaries, not consequences of arbitrary Gamma2. Original selected-source closure uses actual tolerance boundary/native status; common A and the independence witness do not assume one universal profile.",
+  "separate_certificate_gates": [
+    "Original C5 classical-record or quantum operational joint-access exclusion",
+    "Temperature sign, normalization and first-law payloads with matching source/units",
+    "Calibrated singularity source/readout/geometry and external C2",
+    "Soft-hair memory/action and declared physical source recognition",
+    "Absolute entropy-area coefficient and external C4"
+  ],
+  "retained_physical_recognition": [
+    "Canonical Hawking outgoing/interior modes",
+    "MM/frame protocol coupled to an actual Lorentzian evaporating black hole and observer clock",
+    "Whole-field/4D and material implementation calibration",
+    "Coupled formation/endpoint and total inserted stress/backreaction",
+    "Uniform decoder over an unavailable unknown source encoding"
+  ],
+  "carried_acceptances": [
+    "review/execution/P6_SCR_SOURCE_ACCEPTANCE_v01.json",
+    "review/execution/P9_LAYER_ACCEPTANCE_v01.json",
+    "review/execution/P9_TRANSLATION_ACCEPTANCE_v01.json",
+    "review/execution/P9_SMOOTHNESS_ACCEPTANCE_v01.json",
+    "review/execution/P9_INDEPENDENCE_ACCEPTANCE_v01.json"
+  ],
+  "new_model": "certificates/approximate_closure_v1.json",
+  "new_model_interpretation": "Exact five-wire native semantic control and rational evaluation of independently derived bounds. It is not a MM-source draw, net-law enumeration, sampled limit proof or continuum implementation certificate.",
+  "new_kernel_scope": "Seven modules82public theorems75queried roots and public umbrella passed/reaped0/current, with standard axioms only; raw probability means/analytic source estimates remain explicit at the accepted written parent boundary.",
+  "accepted_parent_reviews_repeated": false,
+  "accepted_parent_rebuilds": 0,
+  "old_model_runs": 0,
+  "independent_review": "review/P9_APPROX_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_review_sha256": "b99b191822d3660ad56f6048378287403e0696186b6f000593aaea2e7e90988d",
+  "root_acceptance": "review/execution/P9_APPROX_ACCEPTANCE_v01.json",
+  "acceptance_scope": "Fixed exposed MM/frame/native-net original m1k0 selected-source approximate branch; explicit law/recovery/native/receiver errors and nonempty joint instance. Strong exact/all-subset profiles use independently proved MM coupling, not arbitrary Gamma2. Optional physical/certificate gates and partial mechanization remain explicit.",
+  "historical_candidate_metadata": "Frozen prereview receipts/model count79 and false acceptance flags record their actual preacceptance status; root acceptance is authoritative. No scientific rerun for metadata."
+}

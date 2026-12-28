@@ -1,0 +1,100 @@
+{
+  "accepted_first_obstruction": {
+    "component": "bridges/replica/gravitational_return/AFFINE_NATIVE_GRADE2_EVALUATION_RETURN_v01.json",
+    "review_repeated": false,
+    "sha256": "9e2dc2c390e509fb235e0dfa42b10d114c3bef6356519e4f4c7214fb5c7bca7e"
+  },
+  "accepted_results": {
+    "actual_affine_tail": "Factorial-free Wick evaluation plus the RAW-word primitive integral yields error<=24Lambda Dplus^(L+1) q^[(L+1)(L+2)/2]/(1-Dplus q^(L+2)). Both force roots, all counterterms and actual affine source retained.",
+    "actual_endpoint_degree_invariance": "All-energy polynomial layers INCLUDING both endpoints are reducing for actual ground-gauged native braids; full A-number weights commute with true P_b and inverse, retaining the physical B coset constant<5/2.",
+    "fusion_only_obstruction": "Endpoint-only even grade2 packets lie at fusion J=0, native norms tend0, but EXACT affine cost is77/4 for every n. A weight on fusion J alone cannot repair evaluation.",
+    "populated_actual_MS_analytic_norm": "Mixed MS omega comparison gives actual pure-degree packets ||eta_i,j||<=kappa B^j q^[j(j+1)/2], hence genuine summability in every exponential native endpoint-number norm.",
+    "priced_stop": "For Lambda=8019/112 and Dplus=8681088735/50176, first bill<1 is L107 with tail<7/200, requiring retained degree215 and a direct balanced block of dimension2855351640300335135874704656325238916641722640732981173940924200. No such head is allocated. This selected bound is infeasible, not an actual-cost lower bound or universal algorithmic obstruction."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T05:09:30.787605+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_AFFINE_ANALYTIC_REPAIR_REVIEW_v01.md": "e04e54dd2762e73e96f4692ddf850fa470d2a91bc87c1e1a6549c63f2a818a80",
+    "review/execution/P6_AFFINE_ANALYTIC_REPAIR_ACCEPTANCE_INPUT_20261107_v01.json": "26bd8b12ceddc62b6209a25d7679b2033c1edbe906e20bba81f031c58eb9e51d",
+    "review/work/P6_REPLICA/source_selection_affine_analytic_price_controls_v01.json": "01da13744a40b13177892fa3b84d85a23a09c6f57295dff982834ee89d15d590",
+    "review/work/P6_REPLICA/source_selection_affine_analytic_price_controls_v01.py": "27cc0adba3ffd0e08b5f652bbc22a9fd19cf43fc3f8d004a84d8e6be3b9a1f70",
+    "review/work/P6_REPLICA/source_selection_affine_analytic_repair_v01.md": "27ab6866ac15254ed79407a1509f98c7ab62da5b27225cd4b1e8441cb9f0b873"
+  },
+  "carried_input_interfaces_sha256": {
+    "docs/sources/external/miyagawa_speicher_2203_00547v3.txt": "216d9846436d7adb6f29c2899c70f5085ca8171ca2f84d18629f533cea1f7237",
+    "review/work/P6_REPLICA/CanonicalJTFstarPolynomialFiltration.md": "402bd726131fba458992794757dace551301df5db6eba63246b31f7bae5ae8a3",
+    "review/work/P6_REPLICA/CanonicalJTPairedAWPolynomialCalculus.md": "eaa72e32cc7df84694cf382c1a6fb49662e92a4d516a786f557eb4d504a6ffee",
+    "review/work/P6_REPLICA/source_selection_affine_grade2_controls_v01.py": "9c1834f11813130031bf3a3cbc4181609bfb6a59cb354d2669a3d3df1323d163"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "command": "python3 review/work/P6_REPLICA/source_selection_affine_analytic_price_controls_v01.py",
+    "execution": "bdd8ac",
+    "exit_code": 0,
+    "head_degree": 215,
+    "large_heads_allocated": 0,
+    "new_packet_cases": 3,
+    "rational_tail_cutoff": 107,
+    "safe_tail_bound": "7/200",
+    "status": "PASS"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Strategy-changing evidence for STOP of this selected whole-tensor MS evaluation route; populated analytic estimates remain enabling assets, not a completed original physical atom.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_delta_reviews": 1,
+    "path": "review/P6_REPLICA_AFFINE_ANALYTIC_REPAIR_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "e04e54dd2762e73e96f4692ddf850fa470d2a91bc87c1e1a6549c63f2a818a80",
+    "verdict": "ACCEPT"
+  },
+  "large_heads_allocated": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "next_construction": "Construct and test the declared QUENCHED-relative-microstate positive joint completion: freeze one original native mixed-word Clifford sequence before independent accepted scalar q-loggas spectral alignment, preserve physical D=2^(N/2), all native mixed disk/HH/clock readouts and pure-H JT. Prove ordered-loggas association and the exact coordinate-Lipschitz variance bound, then apply it to ALL fixed mixed traces including per-draw HH-normalized positive-gap two-B readouts. This must remove the previous redraw hybrid matter-radius divergence; boundedness alone does not supply the required mixed JT covariance/genus/UV. Stop current raw-tensor MS affine heads and further norm-only refinements: native L2 and fusion-only weights fail, while the paid full-number repair still leaves an infeasible degree215 head. Retain the ultimate full mixed JT/Einstein/uniform saddle, physical formation/evaporation/radiation/observer, finite/island rows, source independence/exposure and external C2/C4 requirements. No paper writing.",
+  "not_proved": [
+    "Full affine cost sign",
+    "Original compact-MS global source selection/nonselection",
+    "Feasible source-specific B-count kernel action evaluation",
+    "Full mixed JT/Einstein/UV/genus and uniform saddle",
+    "Physical formation/evaporation/clock/radiation/observer recognition",
+    "Matched finite/island rows",
+    "Source independence/exposure",
+    "External C2/C4",
+    "Full original goal"
+  ],
+  "novelty": "Unverified against literature; MS comparison, Wick recurrence and AW identities are carried tools, not claimed discoveries.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; pure-H child only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "parameters": {
+    "Q": "(q,q\u00b2,q\u2074)",
+    "affine_tuple": "(A/2,B/2+2sqrt5 I)",
+    "q": "4/5",
+    "source_and_potential": "Original probability trace and entire mixed MS action; unchanged"
+  },
+  "schema": "accepted-affine-analytic-repair-and-price-return-v1",
+  "scope": "New fusion-only obstruction; full endpoint A-number invariant analytic norm, ACTUAL MS summability and paid affine-action tail; infeasible price and stop, no C_aff sign",
+  "status": "accepted_component"
+}

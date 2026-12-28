@@ -1,0 +1,26 @@
+{
+  "exact_model": {
+    "PE_basis_cases": 12,
+    "actual_bus_emptied_on_success": true,
+    "both_echo_branches": true,
+    "clean_vacancy_probe_from_uncomputed_work_bit": true,
+    "coherent_low_occupation_returns": 6,
+    "copy_only_and_wrong_phase_controls_rejected": true,
+    "dimensions": [
+      2,
+      4
+    ],
+    "dirty_high_alias_bus_control_rejected": true,
+    "full_input_matrix_units": 20,
+    "high_occupation_rejections": 6,
+    "premature_release_support_control_rejected": true
+  },
+  "milestone": "P9.SMOOTHNESS",
+  "milestone_accepted": false,
+  "original_milestones_complete": 77,
+  "schema": "bh-native-occupation-export-v1",
+  "scope": "Finite exact PE/echo/ladder and reference/matrix-unit controls. Not continuum capture, full-Rabi error, physical clock/calibration or whole original radiation-prefix proof.",
+  "source_hashes": {
+    "scripts/check_native_occupation_export.py": "ec038e36dea58db04afa62e050eb25a88100f39c0211878a052e2b6b63994d88"
+  }
+}

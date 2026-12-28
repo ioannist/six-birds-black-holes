@@ -1,0 +1,560 @@
+% Sources: the Lean statements cited in Section 7 and their records; the recovery-time, profile,
+% depth, countermodel and thermal returns; the frozen forecast registry and its score record.
+\section{Recovery and decoding proofs}\label{app:f}
+
+This appendix proves the results of Sections~\ref{sec:s07-decoding}--\ref{sec:s07-controls}, of
+Appendices~\ref{sec:s07-exact} and~\ref{sec:s07-clocks}, and of Appendices~\ref{sec:s07-counter}, \ref{sec:s07-forecast} and~\ref{sec:s07-thermal}. The
+normal-flux and retimed histories of Appendix~\ref{sec:s07-histories} are treated in
+Appendices~\ref{app:j-2} and~\ref{app:j-3}. As before, Lean-core and Lean-theory results get hand proofs that follow the
+checked ones, and results with continuum steps get the structure of the argument and its key steps.
+
+\subsection{Access statuses, decoding depth and cost controls}\label{app:f-5}
+
+This subsection proves Proposition~\ref{prop:decoding-compilers}, Theorem~\ref{thm:decoding}, and
+Proposition~\ref{prop:decoding-controls}, in statement order.
+
+\emph{Proposition~\ref{prop:decoding-compilers}(i)} (the four access statuses partition all sources
+and each is realized). The statuses are defined by three predicates on a source: semantic separation (the
+two diary values give different radiation densities), existence of a correct code in the declared
+language, and existence of one within the budget. A correct code implies separation, and a code within
+budget is a correct code. So exactly one of four cases holds: no separation; separation but no code; a
+code but none within budget; a code within budget. The three sources realize the first three, and the
+last.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item On the SWAP source at cut one the two diary values give the same radiation density, so there is
+no separation.
+\item On the source of sixteen Clifford+\(T\) primitives the radiation is \(|0\rangle\) for one diary
+value and \(|+\rangle\) for the other. The densities differ, so there is separation. An exact readout
+would need an effect \(E\) with \(\langle0|E|0\rangle=0\) and \(\langle+|E|+\rangle=1\). The first forces
+\(E|0\rangle=0\), so \(\langle0|E|+\rangle=0\). The second forces \(E|+\rangle=|+\rangle\), so
+\(\langle0|E|+\rangle=1/\sqrt2\). No code in any language exists.
+\item On the Hadamard source, a code with no instruction makes no measurement, so its record does not
+depend on the input and it cannot be correct. One \(X\) measurement with no fresh ancilla is correct.
+With a budget of no instruction this gives the third status, and with one instruction the fourth.
+\end{itemize}
+
+\emph{Proposition~\ref{prop:decoding-compilers}(ii)} (single-bit exact Clifford readout takes at most
+one gate layer with Pauli axes, or two before a terminal \(Z\) round). On a successful exact Clifford access the diary bit is the sign of one Pauli
+operator on the access. The native program measures each \(X\) or \(Z\) factor directly. One layer of
+single-wire gates rotates each \(Y\) factor to \(X\). One measurement round of the selected axes and
+the parity of the outcomes, with the known sign, then give the bit: at most one gate layer and one
+measurement round. If every factor is to be read in \(Z\), an \(X\) needs a Hadamard and a \(Y\) needs two
+native gates, so up to two gate layers precede the single round. If the support is empty, the bit is
+a constant and no quantum step is needed.
+
+\emph{Proposition~\ref{prop:decoding-compilers}(iii)} (general multi-bit classical and coherent
+Clifford compilers meet the \(m(4s+3)\) and \(m(12s+5)\) gate bounds with no \(T\) gates). Write
+\(|D|=m\) for the number of diary qubits and \(|A|=s\) for the access size. The classical compiler uses phase kickback. For each diary bit it takes a fresh control in \(|0\rangle\) and applies \(H\), the controlled version of
+that bit's logical \(Z\) representative \(Q\) on the access, and \(H\) again. Measuring the control's \(Z\)
+afterwards is the same as measuring \(Q\) times the control's \(Z\) beforehand. The control starts in
+\(|0\rangle\), so the outcome is the eigenvalue of \(Q\), the diary bit. Each bit costs at
+most \(4|A|+3\) gates on an access of \(|A|\) wires. All controls are measured jointly in one final
+round, so the code has one measurement round, depth at most one more than the gate count, and no \(T\)
+gate.
+
+The coherent compiler swaps each logical qubit into a fresh output wire. For bit \(d\), with logical
+representatives \(P_d\) and \(Q_d\) on the access, the encoded swap is a product of three
+controlled-Pauli factors, like the three CX gates of an ordinary SWAP. It costs at most \(12|A|+5\) gates
+and conjugates \(P_d\) and \(Q_d\) to the output's \(X\) and \(Z\). Representatives of different bits
+commute, so the factors for one output leave the logical pairs of the other bits unchanged. After all
+\(|D|\) swaps, each output with its reference is stabilized by \(X\otimes X\) and \(Z\otimes Z\), which fixes
+the Bell pair, so the full Bell readout is exact. The word has at most \(|D|(12|A|+5)\) gates and
+layers, no measurement and no \(T\) gate.
+
+\emph{Theorem~\ref{thm:decoding}} (on iid \(H/S/T/\mathrm{CX}\) words with \(n\ge4\), exact full-emission
+decoding exists yet requires depth above \(\max(n,T_{\rm scr})\) with probability at least \(1-e^{-n}\)).
+Fix a finite cap and the depth ceiling \(b=\max(n,T_{\rm scr})\), with \(T_{\rm scr}\) the two-copy
+mixing threshold of Section~\ref{sec:s07-depth}. The codes of depth at
+most \(b\) at that cap form a finite pool. For each code, exact success at full emission forces a
+real polynomial of degree at most two in the source unitary to vanish. That polynomial compares the
+code's responses on two inputs that differ in one diary bit. It is not identically zero on the group:
+the native word that flips that bit gives two points where its values sum to two. Conditioning on the
+retained suffix translates the polynomial without changing its degree or properness. The quartic
+escape estimate, derived in \ref{app:f-3}(v) from published theorems, bounds the probability that the sampled word lands in its zero
+set.
+
+A union over the finite pool, paid by the length of the initial word, and averaging over suffixes
+bound the probability that some code of depth at most \(b\) succeeds by \(e^{-n}\). An exact decoder
+always exists at full emission, by inverting the retained word, so the least exact depth is finite. With probability at least \(1-e^{-n}\) every code of depth at most \(b\) fails, and the least exact
+depth exceeds \(b\).
+
+\emph{Proposition~\ref{prop:decoding-controls}(i)} (address-late recovery needs Hilbert dimension
+\(2^K\), while the two-operation sweep shares one carrier of log-dimension \(K\)). Suppose a stored state on a register \(H\) lets a later decoder recover, for every
+address \(a\) chosen afterwards, the \(a\)-th of \(K\) data bits exactly. Take two data words that
+differ at bit \(a\). The decoder for \(a\) outputs different bits on them with certainty, so their
+stored states are orthogonal. All \(2^K\) stored states are therefore pairwise orthogonal, and \(H\) has
+dimension at least \(2^K\). The lookup that stores the whole word attains this. The sweep has two
+charged stages, each of log-dimension \(K\). They charge the same retained carrier, so the bottleneck is
+\(K\); adding the two charges gives \(2K\) only by counting that carrier twice.
+
+\emph{Proposition~\ref{prop:decoding-controls}(ii)} (on the two-wire terminal carrier, zero-charge
+projection codes hit \(2/6\) targets and \(8/24\) labels, bounding coherent codes by \(1/3\)). The diary has two bits, and the \(24\) reversible relabellings of its four values are
+the labels. A label \(p\) sets the target: the first bit of \(p(x)\) as a function of the diary value
+\(x\). These targets are the six balanced Boolean functions of two bits, each arising from four labels.
+With zero ancilla, gate-prefix and Boolean-expression charges, a classical code can only report the
+bit of one wire from the paid final \(Z\) round. The carrier has two wires, so there are exactly two
+projection codes. They compute the two coordinate functions, which are two of the six targets and
+eight of the \(24\) labels. A coherent code with no instruction and unit Bell fidelity is correct on
+every classical basis input. It therefore yields a classical code on the same wire once the final read
+is paid, so the coherent class reaches at most the fraction \(1/3\).
+
+\emph{Proposition~\ref{prop:decoding-controls}(iii)} (under the two-code membership promise, decision
+and find-or-none require two queries while certificate verification takes one). The tree may query only membership: whether a named candidate code is correct for
+the source. Three actual sources realize the three promised masks. The parity label makes neither
+candidate correct, the identity label makes the first one correct, and the swap of the two middle
+values makes the second one correct. Deciding whether some candidate is correct is then the OR of two
+bits. Against any deterministic tree, an adversary answers ``incorrect'' to the first query; after that answer, two masks that need different outputs both remain possible, so a second query is
+needed. Querying
+both candidates in turn attains two and finds a correct one if there is one. Checking a supplied
+candidate takes one query.
+
+\subsection{Exact recovery on the formation-averaged Clifford channel}\label{app:f-1}
+
+This subsection proves Proposition~\ref{prop:petz}. The core equivalence establishes a four-way implication cycle. Exact recovery uniform over formation words is equivalent to decoupling of the reference from the full complement (via Uhlmann's theorem). It implies zero physical Schur residual (via injectivity of the averaged channel), and follows back from zero residual via injectivity and the stabilizer cleaning lemma. We then identify the supported Petz map (with its CPTP completion) with the affine residual decoder and deduce reference extensions and subset budget minima. Fix a legal schedule, a cut and an access. For a
+formation word \(f\), let \(\mathcal E_f\) prepare the diary with that word, run the schedule to the
+cut and keep only the access. The averaged channel is \(\mathcal E=\sum_f\pi_f\mathcal E_f\), with
+\(\pi\) uniform. Its Stinespring complement is the full complement: the unselected hole wires and the
+formation purifier \(E_F\). Write \(d\) for the diary dimension, \(\rhoref=I/d\), and
+\(\Omega=\mathcal E(\rhoref)\).
+
+\emph{One recovery for every formation word.} Suppose a channel \(\mathcal R\) on the access recovers the
+averaged channel exactly: \((\mathcal R\mathcal E\otimes{\rm id})(\Phi)=\Phi\), with \(\Phi\) maximally
+entangled between the diary and a reference. The left side is \(\sum_f\pi_f(\mathcal R\mathcal
+E_f\otimes{\rm id})(\Phi)\), a convex combination of states. A pure state is an extreme point, so every
+component with \(\pi_f>0\) equals \(\Phi\). The same \(\mathcal R\) therefore recovers each
+\(\mathcal E_f\) exactly, and the converse is immediate.
+
+\emph{Decoupling and exact recovery.} If the reference is decoupled from the full complement, the joint
+state of reference and complement is a product. Purifications of a product are related by an
+isometry on the purifying system, by Uhlmann's theorem. That isometry acts on the access alone and
+returns the diary with its reference. Conversely, if a channel on the access returns the diary
+exactly, the reference ends maximally entangled with the output. A pure marginal forces a product with
+everything else, so the reference was decoupled from the complement.
+
+\emph{Zero residual and injectivity.} The two probes are linear maps on one common domain, the
+encodings of traceless Hermitian diary operators: the access probe \(X_{\rm a}\) and the diary probe \(X_{\rm d}\), as in Appendix~\ref{sec:s07-exact}.
+The residual is the Schur complement \(X_{\rm d}X_{\rm d}^\dagger-X_{\rm d}X_{\rm a}^\dagger(X_{\rm a}X_{\rm a}^\dagger)^{+}X_{\rm a}X_{\rm d}^\dagger\).
+It equals \(X_{\rm d}\) composed with the projection onto \(\ker X_{\rm a}\), times its adjoint, so it is zero
+exactly when \(\ker X_{\rm a}\subseteq\ker X_{\rm d}\). The probes are tied to the channel by two identities. On the encoding of a traceless diary
+operator \(v\), the access probe returns \(\mathcal E(v)\) and the diary probe returns \(v\). So if
+\(\mathcal E(v)=\mathcal E(w)\) for traceless \(v,w\), the access probe vanishes on the encoding of
+\(v-w\), hence so does the diary probe, and \(v=w\). The channel preserves trace, so injectivity on
+traceless operators extends to all complex diary operators. Conversely, exact recovery makes
+\(\mathcal E\) injective, and injectivity gives the kernel containment.
+
+\emph{Injectivity and decoupling.} On this stabilizer source a diary Pauli operator \(\sigma\) survives
+on the access exactly when some logical representative of it is supported there. Then
+\(\mathcal E(\sigma)=d\,\sigma_J\Omega\), with \(\sigma_J\) that representative, and otherwise
+\(\mathcal E(\sigma)=0\). Injectivity therefore puts a representative of every logical Pauli operator
+on the access. By the cleaning lemma for stabilizer codes, no nontrivial logical operator is then
+supported on the complement, and the reference is decoupled.
+
+\emph{The completed Petz map.} The access state is flat: \(\Omega^2=\alpha\Omega\) for some \(\alpha>0\),
+so \(\Omega=\alpha P\), with \(P\) the projector onto its support. The supported Petz map is
+\[
+Y\mapsto\rhoref^{1/2}\mathcal E^\dagger\bigl(\Omega^{-1/2}Y\Omega^{-1/2}\bigr)\rhoref^{1/2}
+=\frac1{d\alpha}\,\mathcal E^\dagger(PYP),
+\]
+a multiple of the adjoint, compressed to the support. Its trace is \(\operatorname{tr}(PY)\). Adding
+\(\operatorname{tr}((I-P)Y)\,I/d\) completes it to a CPTP map, whether or not the residual is zero; this
+is part (v). For the residual decoder, the representatives give
+\(\langle\mathcal E(\tau),\mathcal E(\sigma)\rangle=d^2\alpha^2\operatorname{tr}(P\tau_J^\dagger\sigma_J)\),
+which is \(d\cdot d\alpha\) when \(\tau=\sigma\) and zero otherwise, because \(\Omega\) gives every
+nontrivial logical operator expectation zero. So \(\mathcal E^\dagger\mathcal E\) acts as \(d\alpha\) on the surviving Paulis and as zero on the others.
+Adjoints and orthogonality here are in the Hilbert--Schmidt metric of the physical operators. The
+residual decoder \(X_{\rm d}X_{\rm a}^\dagger(X_{\rm a}X_{\rm a}^\dagger)^+\) acts on centred traceless access operators.
+Split such an operator as \(\mathcal E(v)+Z\), with \(v\) traceless and \(Z\) orthogonal to every
+\(\mathcal E(v')\) with \(v'\) traceless.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item On \(\mathcal E(v)\), the decoder returns the projection of \(v\) onto the surviving Paulis.
+So does the completed map, since \((d\alpha)^{-1}\mathcal E^\dagger(P\mathcal E(v)P)=(d\alpha)^{-1}
+\mathcal E^\dagger\mathcal E(v)\).
+\item On \(Z\), the decoder returns zero. For the completed map, \(\mathcal E^\dagger(PZP)\) pairs with
+a traceless \(v'\) to \(\langle Z,\mathcal E(v')\rangle=0\), and with \(I\) to
+\(\langle Z,\mathcal E(I)\rangle=d\alpha\operatorname{tr}(PZ)\). So
+\((d\alpha)^{-1}\mathcal E^\dagger(PZP)=\operatorname{tr}(PZ)\,I/d\), and adding the completion term
+\(\operatorname{tr}((I-P)Z)\,I/d\) gives \(\operatorname{tr}(Z)\,I/d=0\).
+\end{itemize}
+The completed map also sends \(\Omega\) to \(I/d\), since \(\mathcal E^\dagger(P)=I\). So on every
+input \(Y\) it equals \(\operatorname{tr}(Y)\,I/d\) plus the residual decoder applied to
+\(Y-\operatorname{tr}(Y)\Omega\): the completed Petz map is the affine residual decoder.
+When the residual is zero it returns every complex diary operator, for every formation word, which
+gives (iii).
+
+\emph{Reference extensions and budgets.} The recovery map acts on the access alone, so tensoring it
+with the identity on any finite ancilla carries exact recovery over to every reference extension,
+mixed or entangled; this is (iv). For (i), classical success on an access means that, for each diary
+bit, some correction by blank \(Z\) operators carries that bit's logical \(Z\) onto the access. Coherent
+success needs the same for both the logical \(X\) and the logical \(Z\) of each bit. Success is
+monotone in the access and holds for the full access. So the least legal budget is the minimum, over the finitely many corrections, of the number of hole
+wires in the union of the corrected supports; emitted wires cost nothing.
+
+The minimum is attained. Each source's minima come with an attaining subset and a check that every smaller legal
+subset fails. The descriptive and classical operational minima coincide: two stabilizer states with
+the same group and opposite signs on an element supported on the access have orthogonal supports, so
+one measurement separates them.
+
+\subsection{Recovery times and budget profiles}\label{app:f-3}
+
+This subsection outlines the proof of Proposition~\ref{prop:clocks}. Parts~(i) and~(ii) pair Pauli union bounds and first/second-moment counts to locate recovery times and entropy-root budget profiles on uniform Clifford schedules. Parts~(iii) and~(iv) count commuting Pauli cosets and symplectic hole-rank crossings to resolve early classical recovery and its parity limits. Parts~(v) and~(vi) apply quartic algebraic escape (Becker--Breuillard) and Haar anti-concentration/decoupling to the iid native and selected Marolf--Maxfield-style families. Write \(B=n+m+k\).
+
+\emph{Part (i).} Recovery from radiation alone needs, at least, a logical \(Z\) of the diary supported on
+the radiation. Before the centre, a union bound over the possible corrections by blank \(Z\) operators,
+with the exact probability \((4^c-1)/(4^n-1)\) that a fixed nonidentity Pauli lands on a cut of \(c\)
+wires, gives \(\Pr[T\le c]\le2^{-(B-2c)}\) for each recovery time \(T\), when \(2c\le B\). Past the
+centre, a matching count of the configurations in which recovery can still fail gives the late bound
+\(\Pr[c<T]\le2^{-(2c-B)}\) for \(B\le2c\). Rounding to the nearest cut gives a deviation of more than
+\(L+1\) clocks with probability at most \(2\cdot4^{-L}\). The saturation clocks satisfy a bound
+\(4^{-L}\) on the same sampled schedule, about the centres \(n/2\) and \((n+m)/2\). A union bound gives
+\(3\cdot4^{-L}\) for each pairing.
+
+\emph{Part (ii).} Let \(\ell=m\) for classical recovery and \(\ell=2m\) for coherent recovery, and let
+\(h_q(x)=x\ln(q-1)-x\ln x-(1-x)\ln(1-x)\) be the \(q\)-ary entropy. Below the critical line, the
+limiting normalized budget \(\beta\) solves
+\begin{equation}\label{eq:f3-root}
+\ell\,(2\bar t-1-\varphi)\ln2+(1-\bar t)\,h_{4^\ell}\!\Bigl(\frac{\beta}{1-\bar t}\Bigr)=0
+\end{equation}
+on the increasing branch of \(h\). The left side is, to leading order in \(n\), the exponential rate of
+the expected number of logical representatives that an access of \(\beta n\) hole wires can carry. A
+first-moment bound shows that below the root this expected number tends to zero, so recovery fails
+with probability tending to one. A second-moment bound shows that above the root representatives exist
+with probability tending to one. For \(2\bar t\ge1+\varphi\) the root is \(\beta=0\), so the normalized
+budget tends to zero; this is a statement about the limit, not exact success from radiation alone at
+each finite cut. At \(\varphi=1\) the limits are the linear profiles stated in the proposition. At the
+test point an exact estimate of the root shows that it differs from the linear forecast's \(1/4\) by
+more than \(1/25\).
+
+\emph{Part (iii).} Take \(m=1\), \(k=0\) and even \(n\), at the clock \(c=n/2-1\), and write \(N=2^n\). The
+products of the diary \(Z\) with the blank \(Z\) operators form a coset of \(M=N/2\) commuting Paulis. If
+any member lands wholly on the radiation, one projective measurement of it reads the diary, so classical
+recovery has happened. Let \(X\) count the members that land there, on the same retained history. A
+fixed member lands there with probability \(p_1=(4^c-1)/(4^n-1)\). An ordered pair of distinct commuting members lands there with probability \(p_2=D(c)/D(n)\). Here
+\(D(s)=(4^s-1)(2^{2s-1}-2)\) counts ordered pairs of distinct commuting nonidentity Paulis on \(s\)
+wires. Indeed, the second element lies in the kernel of a nonzero symplectic functional, which has
+\(2^{2s-1}\) elements, less \(0\) and the first. So
+\begin{equation}\label{eq:f3-second-moment}
+\mathbb E X=Mp_1=\frac{N(N-4)}{8(N^2-1)},\qquad
+\mathbb E X^2=Mp_1+M(M-1)p_2=\frac{9N^2(N-4)}{64(N^2-1)(N+2)} .
+\end{equation}
+By Cauchy--Schwarz, \(\Pr[X>0]\ge(\mathbb EX)^2/\mathbb EX^2=(N-4)(N+2)/(9(N^2-1))\), which is at least
+\(1/9-2^{-n}\). At that clock the entropy is at most \(c<n-c-1\), so classical saturation has not yet
+occurred.
+
+\emph{Part (iv).} With \(m=1\) and \(k=0\), strict order holds exactly when the diary is detected at the
+cut \(c\) just before the hole rank first falls to at most one. These events are disjoint across cuts.
+The rank falls by at most two per emission, so at \(c\) it is two or three. From rank two every fall
+crosses, to one or to zero, which has probability \(1-p_0\), with \(p_0\) the chance of no fall. From
+rank three only the fall by two crosses, with probability \(p_2\). So the probability is
+\(\sum_c\bigl[m(c,2)(1-p_0)g_2(c)+m(c,3)\,p_2\,g_3(c)\bigr]\). Here \(m(c,r)\) is the exact mass of hole
+rank \(r\) at cut \(c\), and \(g_r(c)\) the detection factor, each an exact count of symplectic
+subspaces.
+Those counts are products of factors \(1-2^{-j}\) and \(1+2^{-j}\). The parity of \(n\) fixes which
+crossings are feasible near the centre. Taking the limit of the sum separately along even and odd
+\(n\) gives \((13\mp15\Cstab/B_+)/64\).
+
+\emph{Part (v).} Assume a nonempty diary and \(n\ge4\). The argument proceeds in three steps.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Polynomial witnesses.} Fix a positive clock and a proper subset of the wires. A real
+polynomial of degree at most four in the entries of the source unitary measures the overlap of the
+access states of two canonical inputs that differ in one diary bit. For each nonempty subset and each
+pair of catalogue labels with different diaries, another such polynomial measures the collision of
+their access densities. Each polynomial is nonzero at an explicit native point of \(SU(2^n)\). For the overlap, a native SWAP of three CX gates moves the differing diary wire out of the access so the two access states coincide (overlap one). For the collision, a SWAP moves a differing wire into the access so the access states are orthogonal basis states (polynomial value two). Hence each zero set
+\(V\) is a proper algebraic subset.
+\item \emph{Algebraic complexity and escape bound.} The native letters have determinant one and
+generate a dense subgroup, no coset of a proper algebraic subgroup contains the alphabet, and the
+uniform letter law has coset defect at least \(1/(n(n+2))\). The escape theorem requires a complexity
+bound for each zero set \(V\), not only the degree of its defining polynomial. In the \(2D^2\) real
+coordinates of \(SU(D)\) (\(D=2^n\)), the group is cut out by equations of degree at most \(D\), so an
+affine Bézout bound gives \(\deg SU(D)\le D^{2D^2}\). Because \(SU(D)\) is geometrically irreducible,
+a quartic nonzero at one point cuts it properly and multiplies the degree by at most four, giving
+\begin{equation}\label{eq:f3-bezout}
+\sqrt{1+\dim V}\,\deg V\ \le\ 4D^{2D^2+1}
+\end{equation}
+for every locus. With Eq.~\eqref{eq:f3-bezout} and the inputs above, Theorem~1.3 of Becker and
+Breuillard~\cite{becker2025uniform} bounds the probability that an iid word lands in \(V\)
+exponentially in the word length.
+\item \emph{Union bound and budget deduction.} Conditioning on the retained suffix translates each
+polynomial without changing its degree or properness. A union over clocks, subsets and pairs,
+followed by averaging over suffixes, gives failure probability at most \(e^{-n}\) at the stated
+sufficient length. Off that event, nonzero overlap on every proper subset excludes perfect classical discrimination, and hence coherent recovery, below the full access. Noncollision on every nonempty access gives descriptive recovery from the first emitted wire, and inverting the retained word shows that the full access succeeds. This yields budgets \((0,n-t,n-t)\) and times \((1,n,n)\).
+\end{enumerate}
+
+\emph{Part (vi).} On the selected Marolf--Maxfield-style family, two exact tests are made for each
+physical wire \(j\). Both measure the physical \(Z_j\): \(d_{Z,j}\) compares its expectations on the
+outputs of the logical inputs \(0\) and \(1\), and \(d_{X,j}\) on those of \(+\) and \(-\). An anti-concentration bound for Haar vectors, transferred through the native coupling, and a
+union over wires and both tests make all of them nonzero except with small probability. On that
+event, a missing wire \(j\) excludes coherent recovery, since \(d_{Z,j}\ne0\) distinguishes the diary in
+the inaccessible complement. It also excludes perfect classical discrimination. Orthogonal access supports would force the partial trace of \(|\psi_0\rangle\langle\psi_1|\) over the
+access to vanish. That trace is an operator on the complement, and its contraction with \(Z_j\) at the
+missing wire has real part \(d_{X,j}/2\ne0\).
+
+The approximate result has two separate steps. Let \(h\) be about half the wires and \(w\ge5\). For the lower bound, every access of at most \(h-w\)
+wires leaves the reference nearly independent. A two-copy mean estimate, Haar concentration and a
+union over all subsets give Bell fidelity at most \(3/8\) and classical success at most \(5/8\). For the upper bound, nested access of at least \(h+1+w\) wires has a small decoupling defect, and a
+decoder followed by a native approximation reaches Bell fidelity at least \(7/8\). Reading its output
+in the \(Z\) basis then errs with probability at most \(1/4\) on each diary value, which gives the
+classical upper bound. With \(w=5+\lceil\log_2(h+1)\rceil\), the failure probability of the nested
+accesses tends to zero, and \(w/n\to0\). Both bounds lie on the right sides of the tolerance
+\(\pi/10\), so the boundary sits at half evaporation.
+
+\subsection{Recovery countermodels and the noisy two-wire optimum}\label{app:f-2}
+
+This subsection proves Proposition~\ref{prop:countermodels}.
+
+\emph{Part (i).} After each active emission, the replacement channel discards the emitted qubit and
+prepares \(I/2\) in its place. For any input, correlated or not, it outputs the input's other marginal
+tensored with \(I/2\). By induction, the radiation at clock \(t\) is \(t\) independent copies of \(I/2\),
+uncorrelated with everything else, so its entropy is exactly \(t\). The next reading is then fixed by the
+clock, so the deficit is zero. It is \(\min\{t+1,n\}\), which is the clamped Hawking-style prediction,
+so the law error is zero too; the terminal clock absorbs. At the end the radiation is independent of
+the diary, so a nonempty diary cannot be recovered from it.
+
+\emph{Part (ii).} The carrier has a diary wire, emitted first, and one blank. On the all-zero baseline
+both wires are \(|0\rangle\), and a SWAP leaves \(|00\rangle\) unchanged. So idle and SWAP give the same
+density at every clock, and hence on every subset. The budgets are taken over the whole diary
+catalogue. Under idle the diary leaves at clock one, so every recovery task needs no hole wire. Under
+SWAP the diary sits on the blank, still inside at clock one, so each task needs one hole wire.
+
+\emph{Part (iii).} The preparation applies \(H\) to the diary wire and then the noisy word on the diary wire and a blank.
+The word is \(H\) on the blank, \(\mathrm{CX}\) from the diary to the blank, \(T\) on the blank, the same
+\(\mathrm{CX}\), and \(H\) on the blank. With \(\zeta=e^{i\pi/4}\), the middle three gates
+give the phase \(\zeta^{b\oplus d}\) on \(|d,b\rangle\), which is
+\(\tfrac{1+\zeta}2+\tfrac{1-\zeta}2(-1)^{b\oplus d}\), that is, \(\alpha I+\beta\,Z\otimes Z\). The outer
+Hadamards turn the second \(Z\) into \(X\), so the word is
+\[
+W=\alpha I+\beta\,Z\otimes X=e^{i\pi/8}\bigl(\cos\tfrac\pi8\,I-i\sin\tfrac\pi8\,Z\otimes X\bigr),\qquad
+\alpha=\tfrac{1+\zeta}2,\ \beta=\tfrac{1-\zeta}2,\ \zeta=e^{i\pi/4},
+\]
+with \(Z\) on the diary wire and \(X\) on the blank. The blank starts in \(|0\rangle\), and \(X\) sends it
+to the orthogonal \(|1\rangle\). Tracing the blank therefore leaves the diary wire and reference in the
+mixture \(q\,\Phi_H+p\,\Phi_{ZH}\), with \(q=|\alpha|^2=\cos^2(\pi/8)=(2+\sqrt2)/4\) and \(p=|\beta|^2\).
+Here \(\Phi_U\) is the Bell state with \(U\) applied to the diary half.
+
+For any channel \(\Lambda\) with Kraus operators \(K_k\), the Bell overlap of
+\((\Lambda\otimes{\rm id})(\Phi_U)\) is \(\tfrac14\sum_k|\operatorname{tr}(K_kU)|^2\). Write
+\(K_kH=a_kI+\mathbf b_k\cdot\boldsymbol\sigma\). Completeness gives
+\(\sum_k(|a_k|^2+|\mathbf b_k|^2)=1\). Since \(ZH=HX\), the two branches give
+\(\tfrac14|\operatorname{tr}(K_kH)|^2=|a_k|^2\) and
+\(\tfrac14|\operatorname{tr}(K_kHX)|^2=|b_{k,x}|^2\). The overlap is therefore
+\(q\sum_k|a_k|^2+p\sum_k|b_{k,x}|^2\le\max(q,p)=q\). A single Hadamard maps \(\Phi_H\) to \(\Phi^+\) and
+attains \(q\). Exact recovery would need overlap one, which is impossible since \(q<1\). At clock zero
+the radiation is empty, so every output is a fixed state uncorrelated with the reference, whose
+marginal is \(I/2\); the overlap is then exactly \(1/4\) for every channel. At clock two the access is
+the whole register, and inverting the compiled word returns the Bell pair.
+
+\subsection{The out-of-sample forecast test}\label{app:f-4}
+
+This subsection lists the scored cells of Proposition~\ref{prop:forecast} and ties each input table to
+its source.
+
+\emph{Training set and held-out families.} The training set consists of \(384\) conditioned Clifford
+schedules (\(128\) seeded random words of length \(8n^2\) over the native \(H,S,\mathrm{CX}\) alphabet
+at each size \(n=8,10,12\), with \(m=1\) diary qubit and \(k=1\) formation qubit, applied before
+emission zero). Each of the three held-out families consists of all \(4^4=256\) five-qubit (\(n=5\)) schedules generated by choosing one of four local Clifford words (\(\varnothing\), \(\mathrm{CX}\), \(H\mathrm{CX}\), or \(H\mathrm{CX}S\)) in four fixed wire-pair/clock slots. The \emph{gate-generated} layout uses slots \((0,4),(1,3),(0,2),(2,4)\) at clock~\(0\). The \emph{geometric} layout uses \((0,2),(0,1)\) at clock~\(0\), \((2,3)\) at clock~\(2\), and \((3,4)\) at clock~\(3\). The \emph{brickwork} layout uses \((0,1),(2,3)\) at clock~\(0\), \((1,2)\) at clock~\(1\), and \((2,3)\) at clock~\(2\).
+
+\emph{How each cell was scored.} Each training word of sizes \(n=8\), \(10\) and \(12\) gives a
+classical and a quantum conditioned entropy path, \(S(t)\), with shift \(\meff=0\) and \(\meff=1\), and exact least
+classical and coherent budgets at every clock. Let \(P(t)=\min(t,n-t+\meff)\) be the Page path. The
+forecasts use the following quantities.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Entropy features,} for each branch. First, \(z_1\), the first clock \(t\) with
+\(S(t)\ge n-t+\meff-1\), divided by \(n\). Next, \(z_2\), the first of the \(n\) transitions \(t=0,\ldots,n-1\) at which
+\(S(t+1)\ne\min(S(t)+1,n)\), divided by \(n\), with \(z_2=1\) if there is none. Last,
+\(z_3=\sum_{t=1}^{n-1}|P(t)-S(t)|/(n(n-1))\).
+\item \emph{Entropy masses,} for each branch: the fraction of words whose path is exactly the Page
+path, and the mean over words of the fractions of the \(n\) transitions at which the clamped
+Hawking-style law and the island law err.
+\item \emph{Resource features:} the classical and coherent recovery times, which are the first clocks
+with zero budget, and their difference, each divided by \(n\). Also the budgets at the clocks
+\(\lfloor n/4\rfloor\), \(\lfloor n/2\rfloor\) and \(\lfloor3n/4\rfloor\), divided by \(n\), and the area
+\(\sum_{t\ge1}b(t)/n^2\) under each budget profile.
+\item \emph{Order masses:} the fraction of words whose quantum saturation clock is not earlier than the
+classical one. Also, matched by branch, the fractions whose classical recovery time is not earlier
+than classical saturation, and whose coherent recovery time is not earlier than quantum saturation.
+\item \emph{Box masses:} for each of the three heads, the fraction of words whose features all lie in
+a fixed box. Each side of a box runs from the \(1/20\) to the \(19/20\) rank of that feature over all
+\(384\) training words, where the rank of order \(p\) is the \(\lceil p\cdot384\rceil\)-th smallest
+value, ties included. The joint cells count the words that lie in all three boxes at once.
+\end{itemize}
+A feature quantile cell forecasts one quartile of one feature, with the same rank rule. Each forecast
+is the closed interval from the least to the greatest of the three training-size values. A cell passes
+when the held-out value lies in that interval exactly, with no rounding. Across the \(192\) held-out
+cells, \(36\) pass: late-cut budgets at \(\lfloor3n/4\rfloor\) and the classical-coherent recovery gap track the
+training band (\(25/27\)), while entropy trajectories and full-box intersections shift systematically
+across families. Table~\ref{tab:forecast} lists the outcomes.
+
+\emph{Input tables.} The conditioned entropy values are the Lean-theory paths of Section~\ref{sec:s05}.
+The budget criteria are the Lean-core criteria of \ref{app:f-1}, and the input roots they are applied to are
+checked in Lean. Exact code recomputes the budget paths of the scored input tables by applying those
+criteria: \(3{,}992\) failures of radiation-only access, and \(4{,}592\) exclusions of all subsets
+strictly below the two recovery minima. These are not separate kernel-checked applications. The joint cells
+join the entropy and budget records on the same sampled member, a finite join. The verification script computes the score itself exactly, and compares it with a separate computation of the frozen score.
+
+{\footnotesize
+\begin{longtable}{@{}llcccc@{}}
+\caption{The \(192\) forecast cells by quantity and held-out family. Each entry is passes over cells.
+Quartile rows hold three cells per family, one for each quartile.}\label{tab:forecast}\\
+\toprule
+Head & Quantity & Gate & Geometric & Brick & All\\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\emph{Table~\ref{tab:forecast}, continued.}}\\
+\toprule
+Head & Quantity & Gate & Geometric & Brick & All\\
+\midrule
+\endhead
+entropy & classical: in the training box & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+entropy & classical: exact Page path & 1/1 & 0/1 & 0/1 & 1/3\\
+\rowrule
+entropy & classical: clamped Hawking-style law error fraction & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+entropy & classical: island-law error fraction & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+entropy & classical: saturation clock \(z_1\), quartiles & 0/3 & 0/3 & 0/3 & 0/9\\
+\rowrule
+entropy & classical: first clamped Hawking-style law error \(z_2\), quartiles & 0/3 & 0/3 & 0/3 & 0/9\\
+\rowrule
+entropy & classical: Page-path deviation \(z_3\), quartiles & 1/3 & 0/3 & 0/3 & 1/9\\
+\rowrule
+entropy & quantum: in the training box & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+entropy & quantum: exact Page path & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+entropy & quantum: clamped Hawking-style law error fraction & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+entropy & quantum: island-law error fraction & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+entropy & quantum: saturation clock \(z_1\), quartiles & 1/3 & 0/3 & 0/3 & 1/9\\
+\rowrule
+entropy & quantum: first clamped Hawking-style law error \(z_2\), quartiles & 0/3 & 0/3 & 0/3 & 0/9\\
+\rowrule
+entropy & quantum: Page-path deviation \(z_3\), quartiles & 1/3 & 0/3 & 0/3 & 1/9\\
+\rowrule
+entropy & paired: quantum saturation not before classical & 1/1 & 1/1 & 1/1 & 3/3\\
+\rowrule
+resource & classical recovery time, quartiles & 1/3 & 0/3 & 0/3 & 1/9\\
+\rowrule
+resource & coherent recovery time, quartiles & 1/3 & 0/3 & 0/3 & 1/9\\
+\rowrule
+resource & gap between the two, quartiles & 3/3 & 2/3 & 3/3 & 8/9\\
+\rowrule
+resource & classical budget area, quartiles & 0/3 & 0/3 & 0/3 & 0/9\\
+\rowrule
+resource & coherent budget area, quartiles & 0/3 & 0/3 & 0/3 & 0/9\\
+\rowrule
+resource & classical budget at \(\lfloor n/4\rfloor\), quartiles & 1/3 & 1/3 & 0/3 & 2/9\\
+\rowrule
+resource & coherent budget at \(\lfloor n/4\rfloor\), quartiles & 0/3 & 0/3 & 0/3 & 0/9\\
+\rowrule
+resource & classical budget at \(\lfloor n/2\rfloor\), quartiles & 0/3 & 0/3 & 0/3 & 0/9\\
+\rowrule
+resource & coherent budget at \(\lfloor n/2\rfloor\), quartiles & 0/3 & 0/3 & 0/3 & 0/9\\
+\rowrule
+resource & classical budget at \(\lfloor3n/4\rfloor\), quartiles & 3/3 & 3/3 & 3/3 & 9/9\\
+\rowrule
+resource & coherent budget at \(\lfloor3n/4\rfloor\), quartiles & 2/3 & 3/3 & 3/3 & 8/9\\
+\rowrule
+resource & in the training box & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+resource & paired: classical recovery not before saturation & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+resource & paired: coherent recovery not before saturation & 0/1 & 0/1 & 0/1 & 0/3\\
+\rowrule
+joint & in all three training boxes & 0/1 & 0/1 & 0/1 & 0/3\\
+\midrule
+all & & 16/64 & 10/64 & 10/64 & 36/192\\
+\bottomrule
+\end{longtable}}
+
+\subsection{Thermal response and heralded recovery}\label{app:f-6}
+
+This subsection outlines the proof of Proposition~\ref{prop:thermal}. Part~(i) uses conserved
+blocks to give both inputs a bath-energy floor, from which the cooling follows; a separate Duhamel
+comparison with the constant vacuum channel gives the early access bound. Part~(ii) compares the heat-aligned radiation channel with a measure-and-prepare channel.
+Part~(iii) builds a heralded instrument from outgoing operators, and part~(iv) uses analyticity in
+time.
+
+\emph{Notation for part (i).} We write \(\mu\) for \(\mu_{\rm JT}\). The Hamiltonian is
+\(H_R+H_B+\eta_\mu V_\mu\), where \(H_R\) is the right energy of the JT body and \(H_B\) the energy of
+a bath of frequencies in \([1,3]\). The coupling \(V_\mu\) is a bounded self-adjoint body operator
+\(B_\mu\), with \(\|B_\mu\|\le1\), times the bath field smeared with the constant profile \(1/\sqrt2\)
+on that band; \(c_g^2=(\ln3)/2\) is the squared norm of that profile divided by \(\sqrt\omega\).
+\(N_1\) and \(N_2\) count the quanta of the two scalar flavours and \(N_B\) those of the bath.
+\(r_*\in(0,1]\) is a positive constant fixed by \(\beta\) and \(\kappa_{\rm JT}\). The designated clock
+is \(T_\mu=\eta_c^{-1/2}\mu^{22}\), and \(E_{B,i}\) is the bath energy of input \(i\) at that clock.
+Each logical input has weight \(p\in\{1/4,1/3\}\) on the Hartle--Hawking seed.
+
+\emph{Part (i).} In the shrinking-width family the Hartle--Hawking state of the JT model, restricted to
+the right algebra, satisfies the KMS condition at the physical frequencies. The cooling argument has three steps.
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Conserved blocks.} The parity \(\Pi=(-1)^{N_1+N_B}\) of the first scalar flavour and the bath, and the
+number \(N_2\) of the second flavour, commute with the full dynamics. The three seeds, the
+Hartle--Hawking vector and the two one-particle vectors, each with the bath in its vacuum, lie in the
+three distinct conserved blocks \((+1,0)\), \((-1,0)\) and \((+1,1)\). Both logical inputs contain the
+Hartle--Hawking seed, with weight \(p\ge1/4\). The bath energy preserves the blocks, so cross terms vanish and each input's bath energy is at least \(p\) times that of the Hartle--Hawking seed. The proof supplement derives the first-order emission floor \((r_*/8)\,\eta_c^{3/2}\mu^{-70}\) of the Hartle--Hawking seed at \(T_\mu=\eta_c^{-1/2}\mu^{22}\), yielding
+\[
+E_{B,i}\ \ge\ p\,\frac{r_*}{8}\,\eta_c^{3/2}\mu^{-70}\ \ge\ \frac{r_*}{32}\,\eta_c^{3/2}\mu^{-70}\ >\ 0 .
+\]
+\item \emph{Domination.} For every state, \(|\eta_\mu\langle V_\mu\rangle|\le2|\eta_\mu|c_g\sqrt{E_B}\). The
+coupling is fixed beforehand to satisfy \(\eta_c\le\min\{(r_*/2304)^2,[r_*/(512c_g^2)]^2\}\); the first bound
+is used for the floor itself. With the floor the second gives
+\(E_{B,i}/\eta_\mu^2\ge16c_g^2\), that is, \(2|\eta_\mu|c_g\sqrt{E_{B,i}}\le E_{B,i}/2\).
+\item \emph{Cooling.} The bath starts in its vacuum and the interaction starts at zero, so energy
+conservation gives
+\[
+\Delta\langle H_R\rangle\ =\ -E_{B,i}-\eta_\mu\langle V_\mu\rangle\ \le\ -\frac{E_{B,i}}{2}\ <\ 0
+\]
+for both inputs. The work of releasing the coupling is \(-\eta_\mu\langle V_\mu\rangle\), of size at
+most \(E_{B,i}/2\), and is charged separately from that loss.
+\end{itemize} For the obstruction, compare the actual evolution with the free one, in which the
+radiation is the vacuum for every input: the free channel is the constant vacuum channel. On every
+normalized logical input, with any reference, the interaction has norm at most \(|\eta_\mu|\). A
+Duhamel estimate then bounds the difference of the two isometries by \(|\eta_\mu|t\) in operator norm,
+and hence the two channels by that amount in half-diamond distance. A radiation-only decoder applied to
+the constant channel gives Bell overlap \(1/4\), so on the actual channel it gives at most
+\(1/4+\min(1,|\eta_\mu|t)\).
+
+\emph{Part (ii).} In the heat-aligned branch the code columns match the heat-coupling blocks and the
+interaction stays on. At the candidate time the probability that the bath is in its vacuum tends to one
+half, and the coherence between vacuum and nonvacuum is controlled; together these give the one-bit
+lower bound on the entropy. The statement about the channel is a separate comparison. An explicit
+measure-and-prepare channel is built from the supported source. A nuclear-norm bound over the whole
+field, together with the complete comparison of the source, shows that the complete radiation channel
+lies within a vanishing distance of it. The bound is uniform in time through \(\exp(\pi^2\mu/4)\), and
+every window at the stated scaling eventually lies inside that range. Composing with any decoder keeps
+the bound.
+
+\emph{Part (iii).} The heralded receiver is constructed in three steps.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item \emph{Approximating the code rows.} Let \(B\) be the bounded self-adjoint body operator coupled
+to the bath field in the kept-on Hamiltonian \(H\). At fixed nonzero coupling, the von Neumann algebra generated by the time orbit \(e^{itH}Be^{-itH}\) is the right algebra tensored with all bounded operators on the bare field. It therefore contains the two rows \(L_i=C_0C_i^*\otimes I\) sending encoded input \(i\) to one fixed unit vector and the other to zero. By density, on any nonempty hard frequency
+band \((a,b)\) (\(0<a<b\)) and at any tolerance, outgoing annihilation polynomials \(P_i\) built from
+band packets approximate \(L_i\) in norm on both code vectors simultaneously. Cutting off the left
+outgoing number at a finite level \(R\) yields bounded outgoing-algebra operators \(A_i\) with explicit
+norm bounds \(\|A_i\|\le h_i\).
+\item \emph{Building the heralded instrument.} Put \(r=1/(2\sqrt{1+h_0^2+h_1^2})\). The single success
+Kraus operator
+\begin{equation}\label{eq:f6-ksucc}
+K_{\rm succ}\ =\ r\bigl(|0\rangle\otimes A_0+|1\rangle\otimes A_1\bigr)
+\end{equation}
+writes the two amplitudes coherently into an output qubit. Completing Eq.~\eqref{eq:f6-ksucc} with two failure operators—one on occupations up to a finite total and one on all higher occupations—yields a complete instrument on the outgoing field. It acts as the identity on the left system and the external reference.
+\item \emph{Diamond-norm and post-selection error bounds.} Let \(d\) bound the distance between the
+actual source map and the code isometry after removing the nominal success amplitude. With the chosen
+packet tolerance, \(d\le\tau/16\) for a fixed \(\tau\le1/2\), so \(u=2d+d^2<\tau/4<1\). Expanding the
+success map gives two linear error terms and one quadratic term, bounding its diamond-norm distance
+from \(r^2\) times the identity by \(r^2u\). Thus the success probability lies within \(1\pm u\) of
+\(r^2\), and the normalized success output lies within \(u/(1-u)\) of the ideal qubit in half-trace
+distance for every unknown input and reference; nothing bounds this probability uniformly in
+\(\mu_{\rm JT}\).
+\end{enumerate}
+
+\emph{Part (iv).} Write \(\Psi_i\) for encoded input \(i\): the column \(C_i\) applied to the
+Hartle--Hawking vector, with the bath in its vacuum. Let \(E_0\) be a lower bound of the spectrum
+of \(H\), and \(K_H=H-E_0\ge0\). The source construction gives some \(a>0\) with
+\(\|e^{aK_H}\Psi_i\|<\infty\) for both encoded inputs. With the Hamiltonian fixed and kept on, this
+makes \(t\mapsto\langle\Psi_i,e^{itH}Ae^{-itH}\Psi_i\rangle\) extend holomorphically to a strip
+around the real axis, for the body observable \(A=C_0C_0^*-C_1C_1^*\). The difference of the two
+expectations is therefore real-analytic in \(t\), and it equals two at \(t=0\). Exact deterministic
+recovery from the radiation alone would need it to vanish. A real-analytic function that is not
+identically zero has locally finite zeros.

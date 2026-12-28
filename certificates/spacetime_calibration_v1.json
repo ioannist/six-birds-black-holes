@@ -1,0 +1,5375 @@
+{
+  "controls": [
+    {
+      "correct_affine_time": "4/15",
+      "correct_radius": "19/15",
+      "experiment": "partial_cell",
+      "incorrect_affine_time": "2/5",
+      "incorrect_radius": "16/15",
+      "name": "wrong_clock",
+      "round": 1
+    },
+    {
+      "current": null,
+      "experiment": "partial_cell",
+      "name": "receipt_is_not_current_point",
+      "raw_radius": "-1/3",
+      "round": 5,
+      "screen": 1
+    },
+    {
+      "M1": "1",
+      "M2": "2",
+      "difference": "2",
+      "gvv1": "1",
+      "gvv2": "3",
+      "name": "radius_does_not_fix_mass_metric",
+      "r": "1"
+    },
+    {
+      "M": "1",
+      "gphiphi1": "1",
+      "gphiphi2": "9/25",
+      "name": "radius_does_not_fix_angle_metric",
+      "r": "1",
+      "sin1": "1",
+      "sin2": "3/5"
+    },
+    {
+      "acceleration": [
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "kappa": "1",
+      "killing_energy": "1/2",
+      "name": "nonaffine_null_reparametrization",
+      "null_value": "0",
+      "r0": "3/2",
+      "radius": "23/16",
+      "time": "1/4",
+      "velocity": [
+        "0",
+        "-1/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "ef_regular": true,
+      "metric_record": "horizon",
+      "name": "horizon_chart",
+      "static_lapse": "0",
+      "static_transform_valid": false
+    },
+    {
+      "M": "1",
+      "cos": "1",
+      "kernel_vector": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "metric": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "name": "angular_pole",
+      "r": "1",
+      "regular": false,
+      "sin": "0"
+    },
+    {
+      "experiment": "exact_cells",
+      "name": "deleted_acquisition",
+      "op_state": [
+        3,
+        0
+      ],
+      "round": 1,
+      "source_point": "exact_cells:1",
+      "state_current": null
+    }
+  ],
+  "experiments": [
+    {
+      "M": "1",
+      "angle": "pi/2",
+      "cell_count": 4,
+      "cos": "0",
+      "delta": "3/8",
+      "encoding_squares": [
+        {
+          "cursor": 0,
+          "encoded": [
+            4,
+            0
+          ],
+          "encoded_next": [
+            3,
+            1
+          ],
+          "h9_next": [
+            3,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 0,
+          "encoded": [
+            4,
+            1
+          ],
+          "encoded_next": [
+            3,
+            1
+          ],
+          "h9_next": [
+            3,
+            1
+          ],
+          "receipt": true,
+          "source_current": "exact_cells:0",
+          "state_current": "exact_cells:0"
+        },
+        {
+          "cursor": 1,
+          "encoded": [
+            3,
+            0
+          ],
+          "encoded_next": [
+            2,
+            1
+          ],
+          "h9_next": [
+            2,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 1,
+          "encoded": [
+            3,
+            1
+          ],
+          "encoded_next": [
+            2,
+            1
+          ],
+          "h9_next": [
+            2,
+            1
+          ],
+          "receipt": true,
+          "source_current": "exact_cells:1",
+          "state_current": "exact_cells:1"
+        },
+        {
+          "cursor": 2,
+          "encoded": [
+            2,
+            0
+          ],
+          "encoded_next": [
+            1,
+            1
+          ],
+          "h9_next": [
+            1,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 2,
+          "encoded": [
+            2,
+            1
+          ],
+          "encoded_next": [
+            1,
+            1
+          ],
+          "h9_next": [
+            1,
+            1
+          ],
+          "receipt": true,
+          "source_current": "exact_cells:2",
+          "state_current": "exact_cells:2"
+        },
+        {
+          "cursor": 3,
+          "encoded": [
+            1,
+            0
+          ],
+          "encoded_next": [
+            0,
+            1
+          ],
+          "h9_next": [
+            0,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 3,
+          "encoded": [
+            1,
+            1
+          ],
+          "encoded_next": [
+            0,
+            1
+          ],
+          "h9_next": [
+            0,
+            1
+          ],
+          "receipt": true,
+          "source_current": "exact_cells:3",
+          "state_current": "exact_cells:3"
+        },
+        {
+          "cursor": 4,
+          "encoded": [
+            0,
+            0
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 4,
+          "encoded": [
+            0,
+            1
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": true,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 5,
+          "encoded": [
+            0,
+            0
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 5,
+          "encoded": [
+            0,
+            1
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": true,
+          "source_current": null,
+          "state_current": null
+        }
+      ],
+      "kappa": "1",
+      "name": "exact_cells",
+      "phi0": "0",
+      "r0": "3/2",
+      "sin": "1",
+      "states": [
+        {
+          "affine_time": "0",
+          "cursor": 0,
+          "op_state": [
+            4,
+            1
+          ],
+          "receipt": true,
+          "round": 0,
+          "source_current": "exact_cells:0",
+          "source_radius": "3/2",
+          "state_current": "exact_cells:0"
+        },
+        {
+          "affine_time": "3/8",
+          "cursor": 1,
+          "op_state": [
+            3,
+            1
+          ],
+          "receipt": true,
+          "round": 1,
+          "source_current": "exact_cells:1",
+          "source_radius": "9/8",
+          "state_current": "exact_cells:1"
+        },
+        {
+          "affine_time": "3/4",
+          "cursor": 2,
+          "op_state": [
+            2,
+            1
+          ],
+          "receipt": true,
+          "round": 2,
+          "source_current": "exact_cells:2",
+          "source_radius": "3/4",
+          "state_current": "exact_cells:2"
+        },
+        {
+          "affine_time": "9/8",
+          "cursor": 3,
+          "op_state": [
+            1,
+            1
+          ],
+          "receipt": true,
+          "round": 3,
+          "source_current": "exact_cells:3",
+          "source_radius": "3/8",
+          "state_current": "exact_cells:3"
+        },
+        {
+          "affine_time": null,
+          "cursor": 4,
+          "op_state": [
+            0,
+            1
+          ],
+          "receipt": true,
+          "round": 4,
+          "source_current": null,
+          "source_radius": null,
+          "state_current": null
+        },
+        {
+          "affine_time": null,
+          "cursor": 5,
+          "op_state": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "round": 5,
+          "source_current": null,
+          "source_radius": null,
+          "state_current": null
+        }
+      ],
+      "v0": "0"
+    },
+    {
+      "M": "2",
+      "angle": "arcsin(3/5)",
+      "cell_count": 5,
+      "cos": "4/5",
+      "delta": "2/5",
+      "encoding_squares": [
+        {
+          "cursor": 0,
+          "encoded": [
+            5,
+            0
+          ],
+          "encoded_next": [
+            4,
+            1
+          ],
+          "h9_next": [
+            4,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 0,
+          "encoded": [
+            5,
+            1
+          ],
+          "encoded_next": [
+            4,
+            1
+          ],
+          "h9_next": [
+            4,
+            1
+          ],
+          "receipt": true,
+          "source_current": "partial_cell:0",
+          "state_current": "partial_cell:0"
+        },
+        {
+          "cursor": 1,
+          "encoded": [
+            4,
+            0
+          ],
+          "encoded_next": [
+            3,
+            1
+          ],
+          "h9_next": [
+            3,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 1,
+          "encoded": [
+            4,
+            1
+          ],
+          "encoded_next": [
+            3,
+            1
+          ],
+          "h9_next": [
+            3,
+            1
+          ],
+          "receipt": true,
+          "source_current": "partial_cell:1",
+          "state_current": "partial_cell:1"
+        },
+        {
+          "cursor": 2,
+          "encoded": [
+            3,
+            0
+          ],
+          "encoded_next": [
+            2,
+            1
+          ],
+          "h9_next": [
+            2,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 2,
+          "encoded": [
+            3,
+            1
+          ],
+          "encoded_next": [
+            2,
+            1
+          ],
+          "h9_next": [
+            2,
+            1
+          ],
+          "receipt": true,
+          "source_current": "partial_cell:2",
+          "state_current": "partial_cell:2"
+        },
+        {
+          "cursor": 3,
+          "encoded": [
+            2,
+            0
+          ],
+          "encoded_next": [
+            1,
+            1
+          ],
+          "h9_next": [
+            1,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 3,
+          "encoded": [
+            2,
+            1
+          ],
+          "encoded_next": [
+            1,
+            1
+          ],
+          "h9_next": [
+            1,
+            1
+          ],
+          "receipt": true,
+          "source_current": "partial_cell:3",
+          "state_current": "partial_cell:3"
+        },
+        {
+          "cursor": 4,
+          "encoded": [
+            1,
+            0
+          ],
+          "encoded_next": [
+            0,
+            1
+          ],
+          "h9_next": [
+            0,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 4,
+          "encoded": [
+            1,
+            1
+          ],
+          "encoded_next": [
+            0,
+            1
+          ],
+          "h9_next": [
+            0,
+            1
+          ],
+          "receipt": true,
+          "source_current": "partial_cell:4",
+          "state_current": "partial_cell:4"
+        },
+        {
+          "cursor": 5,
+          "encoded": [
+            0,
+            0
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 5,
+          "encoded": [
+            0,
+            1
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": true,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 6,
+          "encoded": [
+            0,
+            0
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 6,
+          "encoded": [
+            0,
+            1
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": true,
+          "source_current": null,
+          "state_current": null
+        }
+      ],
+      "kappa": "3/2",
+      "name": "partial_cell",
+      "phi0": "1/7",
+      "r0": "5/3",
+      "sin": "3/5",
+      "states": [
+        {
+          "affine_time": "0",
+          "cursor": 0,
+          "op_state": [
+            5,
+            1
+          ],
+          "receipt": true,
+          "round": 0,
+          "source_current": "partial_cell:0",
+          "source_radius": "5/3",
+          "state_current": "partial_cell:0"
+        },
+        {
+          "affine_time": "4/15",
+          "cursor": 1,
+          "op_state": [
+            4,
+            1
+          ],
+          "receipt": true,
+          "round": 1,
+          "source_current": "partial_cell:1",
+          "source_radius": "19/15",
+          "state_current": "partial_cell:1"
+        },
+        {
+          "affine_time": "8/15",
+          "cursor": 2,
+          "op_state": [
+            3,
+            1
+          ],
+          "receipt": true,
+          "round": 2,
+          "source_current": "partial_cell:2",
+          "source_radius": "13/15",
+          "state_current": "partial_cell:2"
+        },
+        {
+          "affine_time": "4/5",
+          "cursor": 3,
+          "op_state": [
+            2,
+            1
+          ],
+          "receipt": true,
+          "round": 3,
+          "source_current": "partial_cell:3",
+          "source_radius": "7/15",
+          "state_current": "partial_cell:3"
+        },
+        {
+          "affine_time": "16/15",
+          "cursor": 4,
+          "op_state": [
+            1,
+            1
+          ],
+          "receipt": true,
+          "round": 4,
+          "source_current": "partial_cell:4",
+          "source_radius": "1/15",
+          "state_current": "partial_cell:4"
+        },
+        {
+          "affine_time": null,
+          "cursor": 5,
+          "op_state": [
+            0,
+            1
+          ],
+          "receipt": true,
+          "round": 5,
+          "source_current": null,
+          "source_radius": null,
+          "state_current": null
+        },
+        {
+          "affine_time": null,
+          "cursor": 6,
+          "op_state": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "round": 6,
+          "source_current": null,
+          "source_radius": null,
+          "state_current": null
+        }
+      ],
+      "v0": "1/3"
+    },
+    {
+      "M": "1",
+      "angle": "pi/2",
+      "cell_count": 1,
+      "cos": "0",
+      "delta": "3/4",
+      "encoding_squares": [
+        {
+          "cursor": 0,
+          "encoded": [
+            1,
+            0
+          ],
+          "encoded_next": [
+            0,
+            1
+          ],
+          "h9_next": [
+            0,
+            1
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 0,
+          "encoded": [
+            1,
+            1
+          ],
+          "encoded_next": [
+            0,
+            1
+          ],
+          "h9_next": [
+            0,
+            1
+          ],
+          "receipt": true,
+          "source_current": "single_cell:0",
+          "state_current": "single_cell:0"
+        },
+        {
+          "cursor": 1,
+          "encoded": [
+            0,
+            0
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 1,
+          "encoded": [
+            0,
+            1
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": true,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 2,
+          "encoded": [
+            0,
+            0
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "source_current": null,
+          "state_current": null
+        },
+        {
+          "cursor": 2,
+          "encoded": [
+            0,
+            1
+          ],
+          "encoded_next": [
+            0,
+            0
+          ],
+          "h9_next": [
+            0,
+            0
+          ],
+          "receipt": true,
+          "source_current": null,
+          "state_current": null
+        }
+      ],
+      "kappa": "2",
+      "name": "single_cell",
+      "phi0": "0",
+      "r0": "1/2",
+      "sin": "1",
+      "states": [
+        {
+          "affine_time": "0",
+          "cursor": 0,
+          "op_state": [
+            1,
+            1
+          ],
+          "receipt": true,
+          "round": 0,
+          "source_current": "single_cell:0",
+          "source_radius": "1/2",
+          "state_current": "single_cell:0"
+        },
+        {
+          "affine_time": null,
+          "cursor": 1,
+          "op_state": [
+            0,
+            1
+          ],
+          "receipt": true,
+          "round": 1,
+          "source_current": null,
+          "source_radius": null,
+          "state_current": null
+        },
+        {
+          "affine_time": null,
+          "cursor": 2,
+          "op_state": [
+            0,
+            0
+          ],
+          "receipt": false,
+          "round": 2,
+          "source_current": null,
+          "source_radius": null,
+          "state_current": null
+        }
+      ],
+      "v0": "-2"
+    }
+  ],
+  "metric_records": [
+    {
+      "M": "1",
+      "connection": [
+        [
+          [
+            "4/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-3/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-3/2"
+          ]
+        ],
+        [
+          [
+            "-4/27",
+            "-4/9",
+            "0",
+            "0"
+          ],
+          [
+            "-4/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/2"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2/3",
+            "0"
+          ],
+          [
+            "0",
+            "2/3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "2/3"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "2/3",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "0",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-8/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "3"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-2/3",
+          "1/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "2/3"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-1/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4/9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "4/9"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "1/3",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "2/3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "3/2"
+        ]
+      ],
+      "kappa": "1",
+      "killing_normalization": "1",
+      "metric": [
+        [
+          "1/3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9/4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "9/4"
+        ]
+      ],
+      "name": "exact_cells:0",
+      "null_value": "0",
+      "r": "3/2",
+      "sin": "1",
+      "tangent": [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "1",
+      "connection": [
+        [
+          [
+            "64/81",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-9/8",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-9/8"
+          ]
+        ],
+        [
+          [
+            "-448/729",
+            "-64/81",
+            "0",
+            "0"
+          ],
+          [
+            "-64/81",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "7/8",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "7/8"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "8/9",
+            "0"
+          ],
+          [
+            "0",
+            "8/9",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "8/9"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "8/9",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "0",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-128/81",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "9/4",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "9/4"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-8/9",
+          "1/9",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "8/9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "8/9"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-7/9",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "64/81",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "64/81"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "1/9",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "8/9",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9/8",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "9/8"
+        ]
+      ],
+      "kappa": "1",
+      "killing_normalization": "1",
+      "metric": [
+        [
+          "7/9",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "81/64",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "81/64"
+        ]
+      ],
+      "name": "exact_cells:1",
+      "null_value": "0",
+      "r": "9/8",
+      "sin": "1",
+      "tangent": [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "1",
+      "connection": [
+        [
+          [
+            "16/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-3/4",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-3/4"
+          ]
+        ],
+        [
+          [
+            "-80/27",
+            "-16/9",
+            "0",
+            "0"
+          ],
+          [
+            "-16/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "5/4",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "5/4"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "4/3",
+            "0"
+          ],
+          [
+            "0",
+            "4/3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "4/3"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "4/3",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "0",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-32/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "3/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "3/2"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-4/3",
+          "-1/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "4/3"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-5/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "16/9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "16/9"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "-1/3",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "4/3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3/4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "3/4"
+        ]
+      ],
+      "kappa": "1",
+      "killing_normalization": "1",
+      "metric": [
+        [
+          "5/3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9/16",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "9/16"
+        ]
+      ],
+      "name": "exact_cells:2",
+      "null_value": "0",
+      "r": "3/4",
+      "sin": "1",
+      "tangent": [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "1",
+      "connection": [
+        [
+          [
+            "64/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-3/8",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-3/8"
+          ]
+        ],
+        [
+          [
+            "-832/27",
+            "-64/9",
+            "0",
+            "0"
+          ],
+          [
+            "-64/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "13/8",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "13/8"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "8/3",
+            "0"
+          ],
+          [
+            "0",
+            "8/3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "8/3"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "8/3",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "0",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-128/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "3/4",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "3/4"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-8/3",
+          "-5/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "8/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "8/3"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-13/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "64/9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "64/9"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "-5/3",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "8/3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3/8",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "3/8"
+        ]
+      ],
+      "kappa": "1",
+      "killing_normalization": "1",
+      "metric": [
+        [
+          "13/3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9/64",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "9/64"
+        ]
+      ],
+      "name": "exact_cells:3",
+      "null_value": "0",
+      "r": "3/8",
+      "sin": "1",
+      "tangent": [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "2",
+      "connection": [
+        [
+          [
+            "18/25",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-5/3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-3/5"
+          ]
+        ],
+        [
+          [
+            "-126/125",
+            "-18/25",
+            "0",
+            "0"
+          ],
+          [
+            "-18/25",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "7/3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "21/25"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "3/5",
+            "0"
+          ],
+          [
+            "0",
+            "3/5",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-12/25"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "3/5"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "4/3"
+          ],
+          [
+            "0",
+            "3/5",
+            "4/3",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "4/5",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-36/25",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "10/3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "6/5"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "8/3"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-6/5",
+          "-1/5",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3/5",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-7/5",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9/25",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "-1/5",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "6/5",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "5/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "kappa": "3/2",
+      "killing_normalization": "3/2",
+      "metric": [
+        [
+          "7/5",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "25/9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "name": "partial_cell:0",
+      "null_value": "0",
+      "r": "5/3",
+      "sin": "3/5",
+      "tangent": [
+        "0",
+        "-3/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "2",
+      "connection": [
+        [
+          [
+            "450/361",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-19/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-57/125"
+          ]
+        ],
+        [
+          [
+            "-18450/6859",
+            "-450/361",
+            "0",
+            "0"
+          ],
+          [
+            "-450/361",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "41/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "123/125"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "15/19",
+            "0"
+          ],
+          [
+            "0",
+            "15/19",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-12/25"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "15/19"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "4/3"
+          ],
+          [
+            "0",
+            "15/19",
+            "4/3",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "4/5",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-900/361",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "38/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "114/125"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "2888/1875"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-30/19",
+          "-11/19",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "15/19",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "25/19"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-41/19",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "225/361",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "625/361"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "-11/19",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "30/19",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "19/15",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "19/25"
+        ]
+      ],
+      "kappa": "3/2",
+      "killing_normalization": "3/2",
+      "metric": [
+        [
+          "41/19",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "361/225",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "361/625"
+        ]
+      ],
+      "name": "partial_cell:1",
+      "null_value": "0",
+      "r": "19/15",
+      "sin": "3/5",
+      "tangent": [
+        "0",
+        "-3/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "2",
+      "connection": [
+        [
+          [
+            "450/169",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-13/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-39/125"
+          ]
+        ],
+        [
+          [
+            "-21150/2197",
+            "-450/169",
+            "0",
+            "0"
+          ],
+          [
+            "-450/169",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "47/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "141/125"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "15/13",
+            "0"
+          ],
+          [
+            "0",
+            "15/13",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-12/25"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "15/13"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "4/3"
+          ],
+          [
+            "0",
+            "15/13",
+            "4/3",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "4/5",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-900/169",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "26/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "78/125"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1352/1875"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-30/13",
+          "-17/13",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "15/13",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "25/13"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-47/13",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "225/169",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "625/169"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "-17/13",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "30/13",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "13/15",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "13/25"
+        ]
+      ],
+      "kappa": "3/2",
+      "killing_normalization": "3/2",
+      "metric": [
+        [
+          "47/13",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "169/225",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "169/625"
+        ]
+      ],
+      "name": "partial_cell:2",
+      "null_value": "0",
+      "r": "13/15",
+      "sin": "3/5",
+      "tangent": [
+        "0",
+        "-3/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "2",
+      "connection": [
+        [
+          [
+            "450/49",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-7/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-21/125"
+          ]
+        ],
+        [
+          [
+            "-23850/343",
+            "-450/49",
+            "0",
+            "0"
+          ],
+          [
+            "-450/49",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "53/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "159/125"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "15/7",
+            "0"
+          ],
+          [
+            "0",
+            "15/7",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-12/25"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "15/7"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "4/3"
+          ],
+          [
+            "0",
+            "15/7",
+            "4/3",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "4/5",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-900/49",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "14/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "42/125"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "392/1875"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-30/7",
+          "-23/7",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "15/7",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "25/7"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-53/7",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "225/49",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "625/49"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "-23/7",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "30/7",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "7/15",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "7/25"
+        ]
+      ],
+      "kappa": "3/2",
+      "killing_normalization": "3/2",
+      "metric": [
+        [
+          "53/7",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "49/225",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "49/625"
+        ]
+      ],
+      "name": "partial_cell:3",
+      "null_value": "0",
+      "r": "7/15",
+      "sin": "3/5",
+      "tangent": [
+        "0",
+        "-3/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "2",
+      "connection": [
+        [
+          [
+            "450",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-1/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-3/125"
+          ]
+        ],
+        [
+          [
+            "-26550",
+            "-450",
+            "0",
+            "0"
+          ],
+          [
+            "-450",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "59/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "177/125"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "15",
+            "0"
+          ],
+          [
+            "0",
+            "15",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-12/25"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "15"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "4/3"
+          ],
+          [
+            "0",
+            "15",
+            "4/3",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "4/5",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-900",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2/15",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "6/125"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "8/1875"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-30",
+          "-29",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "15",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "25"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-59",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "225",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "625"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "-29",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "30",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/15",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/25"
+        ]
+      ],
+      "kappa": "3/2",
+      "killing_normalization": "3/2",
+      "metric": [
+        [
+          "59",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/225",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/625"
+        ]
+      ],
+      "name": "partial_cell:4",
+      "null_value": "0",
+      "r": "1/15",
+      "sin": "3/5",
+      "tangent": [
+        "0",
+        "-3/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "1",
+      "connection": [
+        [
+          [
+            "4",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-1/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1/2"
+          ]
+        ],
+        [
+          [
+            "-12",
+            "-4",
+            "0",
+            "0"
+          ],
+          [
+            "-4",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "3/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "3/2"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2",
+            "0"
+          ],
+          [
+            "0",
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "2",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "0",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-8",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-2",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "2"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "4"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "-1",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/2"
+        ]
+      ],
+      "kappa": "2",
+      "killing_normalization": "2",
+      "metric": [
+        [
+          "3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/4"
+        ]
+      ],
+      "name": "single_cell:0",
+      "null_value": "0",
+      "r": "1/2",
+      "sin": "1",
+      "tangent": [
+        "0",
+        "-2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "1",
+      "connection": [
+        [
+          [
+            "1/4",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-2"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-1/4",
+            "0",
+            "0"
+          ],
+          [
+            "-1/4",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1/2",
+            "0"
+          ],
+          [
+            "0",
+            "1/2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/2"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1/2",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "0",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-1/2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "4",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "4"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1/2",
+          "1/2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/2"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/4"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "1/2",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "1/2",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "2"
+        ]
+      ],
+      "kappa": "1",
+      "killing_normalization": "1",
+      "metric": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "4"
+        ]
+      ],
+      "name": "horizon",
+      "null_value": "0",
+      "r": "2",
+      "sin": "1",
+      "tangent": [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "1",
+      "connection": [
+        [
+          [
+            "1/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-3"
+          ]
+        ],
+        [
+          [
+            "1/27",
+            "-1/9",
+            "0",
+            "0"
+          ],
+          [
+            "-1/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1/3",
+            "0"
+          ],
+          [
+            "0",
+            "1/3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1/3"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1/3",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "0",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-2/9",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "6",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "6"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1/3",
+          "2/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/3"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/9"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "2/3",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "1/3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "3"
+        ]
+      ],
+      "kappa": "1",
+      "killing_normalization": "1",
+      "metric": [
+        [
+          "-1/3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "9"
+        ]
+      ],
+      "name": "exterior",
+      "null_value": "0",
+      "r": "3",
+      "sin": "1",
+      "tangent": [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": "1",
+      "connection": [
+        [
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1"
+          ]
+        ],
+        [
+          [
+            "-1",
+            "-1",
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "cos": "0",
+      "covariant_acceleration": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "derivatives": [
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "2"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "frame": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "inverse": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "inverse_frame": [
+        [
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "kappa": "1",
+      "killing_normalization": "1",
+      "metric": [
+        [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "name": "interior",
+      "null_value": "0",
+      "r": "1",
+      "sin": "1",
+      "tangent": [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "parent_evidence": [
+    {
+      "path": "review/P287_ROOT_FOUR_LEAF_RAW_ACCEPTANCE_v01.json",
+      "sha256": "1e782fe7b2fed5998d0b5994f92ee304db080beade42fb25f178987e5bb48fc5"
+    },
+    {
+      "path": "review/P287_RADIAL_EXPANDED_PROOF_REVIEW_v01.md",
+      "sha256": "93d045445a552596019f40b663d27b7a3cade00075596d861b27df40ee4bb2ab"
+    },
+    {
+      "path": "review/exploration/P287_RADIAL_CALIBRATION_TOY_v01.json",
+      "sha256": "8853f97886d7156175a97a1fb174dcf82dec6d503971c08d7723d0d92239a6e2"
+    },
+    {
+      "path": "review/execution/P7_CALIBRATION_v01/ACCEPTED_PROTOTYPE_IMPORT_SOURCE.json",
+      "sha256": "10c819cc65321fa95b337dc77f99b8e02a99d9c44a691f390c48b9490742285a"
+    },
+    {
+      "path": "docs/sources/P7_SHELL_GEOMETRY_SOURCES.json",
+      "sha256": "69908d770639cb1ac7b0aab9e5f5be831f15898b163e335032759d9e598934d6"
+    }
+  ],
+  "schema": "bh-spacetime-calibration-v1",
+  "scope": "declared_stationary_symbolic_sampler"
+}

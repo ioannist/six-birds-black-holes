@@ -1,0 +1,63 @@
+{
+  "schema": "wedge-source-comparison-contract-v1",
+  "milestone": "P6.WEDGE_SOURCE",
+  "status": "accepted_proved_finite_exact_discrepancy",
+  "accepted_parent": "review/execution/P6_REPLICA_ACCEPTANCE_v01.json",
+  "source_gain": "Actual original source/observation/bin and conditional-row match plus exact finite island discrepancy, accepted after relevant checks and one independent review. Physical evaporation and closure independence remain unpaid.",
+  "gravitational_source": {
+    "model": "Accepted exact MM fixedZ2,d=a=b2,L4,K16, full retained alpha Gram; uniform preparation label",
+    "readout": "Actual intrinsic vN entropy converted from nats to bits and proposal nearest-up j1 in fullFin4",
+    "comparison_event": "Physical PSD rank<=2 Gram Frobenius ball radius1/1024 about independently specified accepted four-block center",
+    "positive_probability": "At least exp(-8)/(32!*8192^64) under the ORIGINAL Gaussian law conditionalZ2, without conditioning on desired rows",
+    "entropy_error_nats": "(2+7*log2)/32 <log2/2",
+    "for_each_alpha_in_event": "Allfour jointcells1/4, currentmasses1/2 at0,1, supportedrowsfair0/1; unsupportedrows separate"
+  },
+  "original_finite_source": {
+    "carrier": "Original NativeHistory(order,8,zeroDepth) times full classical diary/conditioned-formation catalog, n3,m1,k1, no Ref",
+    "wires": "H=diary0,A=formation1,B=blank2; emitted orderA,B,H",
+    "clock_pair": [
+      1,
+      2
+    ],
+    "initial_words": [
+      "T_H^8",
+      "H_H CX_HA CX_HB T_H T_H S_H S_H S_H",
+      "H_A CX_AB H_H^6",
+      "H_B CX_BH H_H^6"
+    ],
+    "conditioned_comparison": "Pushforward of uniform four historylabels times independent uniform fullDF catalog. Equivalently original iid source conditioned on fixed four-history syntax event, NOT the unconditioned prior.",
+    "unconditioned_iid_source": "Original nativeHistoryLaw initial length8, legal empty suffixes, uniform fullDF; each literalhistorymass15^-8",
+    "unconditioned_consequence": "Badjointcells(0,0),(1,0)>=15^-8, bothactualsupportedrows have TV>=15^-8 to originalislandpoint1; weightedTV>=2*15^-8. No enumeration of15^8 histories.",
+    "nonzero_suffix_variant": "Eightletters on everyhole with explicitidentitytails: bound q=(15*8*3)^-8; summing the unused postclock2tail gives sharper q=(15*8)^-8. Not yet claimed kernel-checked."
+  },
+  "matching_return": {
+    "zero_flags": "Actual native reduced matrices atclocks1,2 equal accepted MM rawcontrol A/AB density matrices",
+    "all_flags": "Actual finite cut spectra/readouts invariant under fullDF labels; not equality of all density laws",
+    "perturbed_gravity": "New Gram-neighborhood continuity gives the same vN coarse bins; perturbed spectra need not be flat and Renyi2 is not substituted for vN",
+    "host": "Same retained history and flags, actual atClock successor retains them; no new draw at the second observation"
+  },
+  "island_comparator": {
+    "actual_original_definition": "Classical pure-source referenceentropyq0, n3, nextclock2 indexmin(2,1)=1; original islandKernel point(2,1)",
+    "conditional_discrepancy": "Every supported selected/gravitational-instance row has exact TV1/2; weightedTV1/2",
+    "unconditioned_comparisons": "Strict positive certified lower bounds, not an uncomputed exact full-source row table"
+  },
+  "not_claimed": [
+    "largeN approximate JT/island refutation",
+    "generic Gamma_wedge falsity under unspecified extra premises",
+    "physical Lorentzian MM evaporation or absorbingbath",
+    "unconditioned all-word density-law equality with Gaussian gravity",
+    "closure source-independence witness A andX andnotGamma"
+  ],
+  "retained_physical_obligations": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "source_derivations": [
+    "review/work/P6_WEDGE_SOURCE/OriginalFiniteMatchRoute.md",
+    "review/work/P6_WEDGE_SOURCE/PositiveSupportAndDiscrepancy.md"
+  ],
+  "new_exact_model": "certificates/wedge_source_v1.json",
+  "model_receipt": "review/execution/P6_WEDGE_SOURCE_v01/WEDGE_SOURCE_TOY_a2.json",
+  "accepted_reviews_repeated": false,
+  "original_milestone_complete": true,
+  "independent_review": "review/P6_WEDGE_SOURCE_ACCEPTANCE_REVIEW_v01.md",
+  "independent_review_sha256": "25d47b0fa7c1af602d991a0614eab3c1c114277ffcdb32a78283eb5a6a77d3ef",
+  "scoped_component_check": "review/execution/P6_WEDGE_SOURCE_v01/SCOPED_COMPONENT_CHECK.json"
+}

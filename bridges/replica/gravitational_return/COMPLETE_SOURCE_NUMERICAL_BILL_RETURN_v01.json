@@ -1,0 +1,226 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+    "bridges/replica/gravitational_return/WEIGHTED_CAP_RESTORATION_AND_FIVE_B_RETURN_v01.json": "2319c27d84cd1b31c39098391d0611d24c232dbd1cb6069d29a949c7844d021e"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T13:07:43.617531+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_COMPLETE_NUMERICAL_BILL_REVIEW_v01.md": "2e80ae350c273f3a45eda9a2dbff1460d88179e09fe21fdfb44f16b0a3511379",
+    "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5456_NUMERICAL_BILL.json": "b81fca0e3d9bad49be2e523fb28e723cd7e0449bbe0d798bec698e87807464a8",
+    "review/work/P6_REPLICA/CanonicalJTCentralGaugeNumericalBill.md": "d22dd59c13722dcd942c8e85cadc9598114cabc6f72020e87583800f4b0b0e5a",
+    "review/work/P6_REPLICA/CanonicalJTFoldedInverseNumericalBill.md": "9822f430fc51361564e2fd68437182a9132bb90518b3283726c3e8541ca460a3",
+    "review/work/P6_REPLICA/CanonicalJTPlacedFoldedInverseBill.md": "8b9f12c58f7771b4d65a83a0323b9198f87c8f156f37783ee38fd7c3cf0d7154",
+    "review/work/P6_REPLICA/CanonicalJTSourceCoreNumericalBill.md": "191805228649469f3e7395322f63e7f90fb863fef163066480c2f41e4cd32dc0",
+    "review/work/P6_REPLICA/CentralGaugeNumericalBill.json": "6032bd7d3b6b43f55c862c89f149b567b40b3906303e44dadf865cbbbdc84872",
+    "review/work/P6_REPLICA/CompleteSourceNumericalBudget.json": "a5ee5119f6da1ac074ff5fd3853c72e5d314a3cfa78bad8e786640e96c3ba1ff",
+    "review/work/P6_REPLICA/FoldedInverseNumericalBillArithmetic.txt": "118252cc9df3f687bfb6123875d8441d38090a4809a41b68b217f66e278f5ff7",
+    "review/work/P6_REPLICA/PlacedFoldedInverseArithmetic.json": "8c501c3efe2b9d18549b7d1211f914b253824e0af1f1036a84c7b46407d60bda",
+    "review/work/P6_REPLICA/PlacedFoldedInverseArithmetic.py": "6f0ca136af44af3c4070c10df2f3b3b41e09ad41da200ddf758d098627005188",
+    "review/work/P6_REPLICA/SourceCoreNumericalBillArithmetic.json": "b709c973b115ebae8261d20ca40a4a20f4b1f50207157bb94bc709f3a84b4c8d",
+    "review/work/P6_REPLICA/SourceCoreNumericalBillArithmetic.py": "62e8d08e5e3b92b005181335f71f80cc36c3825125b1acf89cf75b81d4701b41",
+    "review/work/P6_REPLICA/calculate_central_gauge_bill.py": "082186ef3326192cbe25587b6ccfee61f2fb02c2d9bf4ccd5469cb9ef3c6b56f",
+    "review/work/P6_REPLICA/calculate_complete_source_budget.py": "40bc6694cf07fd49cb2ffc8e9198828be8456acae113ce15b6f86cdd1d1299b6",
+    "review/work/P6_REPLICA/calculate_folded_inverse_numerical_bill.py": "1a116fea4bd2b1c6d667c2477b560b56062fea391279b94c7eb6c320b35eba1b"
+  },
+  "complete_budget": {
+    "D0_upper": "20623845303585644331940787963/625000000000000000000000000",
+    "Gibbs_selection_asserted": false,
+    "P0_times_Dq_upper": "1.353588914834634914921307E+32",
+    "accepted_entrypoints_executed": 0,
+    "all_A0_factors_included": true,
+    "all_comparisons_exact": true,
+    "archived_calculations_replayed": 0,
+    "complete_A0_upper_exponent_base2": 11563,
+    "complete_tail_upper": "2.391984063462214084955535E-19",
+    "continuum_grade_evaluation_error_included": false,
+    "cutoff_minimal_only_for_this_upper_certificate": true,
+    "first_omitted_B_grade": 277,
+    "first_passing_omitted_index": 138,
+    "first_ratio_stage_index": 5,
+    "folded_inverse_B_upper_exponent_base2": 11456,
+    "full_physical_S_evaluated": false,
+    "full_physical_S_sign_asserted": false,
+    "high_grade_native_evaluations_launched": 0,
+    "physical_epsilon": "256/625",
+    "previous_index_tail_upper": "2.198128017211769510641734E+33",
+    "q": "4/5",
+    "requested_complete_omitted_grade_error": "1/1000",
+    "retained_B_grade": 275,
+    "retained_M": 137,
+    "schema": "complete-physical-source-numerical-budget-v1",
+    "source_pins_sha256": {
+      "CanonicalJTCentralGaugeNumericalBill.md": "d22dd59c13722dcd942c8e85cadc9598114cabc6f72020e87583800f4b0b0e5a",
+      "CanonicalJTFoldedInverseNumericalBill.md": "9822f430fc51361564e2fd68437182a9132bb90518b3283726c3e8541ca460a3",
+      "CanonicalJTPlacedFoldedInverseBill.md": "8b9f12c58f7771b4d65a83a0323b9198f87c8f156f37783ee38fd7c3cf0d7154",
+      "CanonicalJTSourceCoreNumericalBill.md": "191805228649469f3e7395322f63e7f90fb863fef163066480c2f41e4cd32dc0",
+      "CentralGaugeNumericalBill.json": "6032bd7d3b6b43f55c862c89f149b567b40b3906303e44dadf865cbbbdc84872",
+      "PlacedFoldedInverseArithmetic.json": "8c501c3efe2b9d18549b7d1211f914b253824e0af1f1036a84c7b46407d60bda",
+      "SourceCoreNumericalBillArithmetic.json": "b709c973b115ebae8261d20ca40a4a20f4b1f50207157bb94bc709f3a84b4c8d",
+      "WeightedEndpointCapControls.json": "819756eb8980f2288513cd139a59e3e9b56614d9851d09fc3514cb3ddd3b57a9",
+      "calculate_complete_source_budget.py": "40bc6694cf07fd49cb2ffc8e9198828be8456acae113ce15b6f86cdd1d1299b6"
+    },
+    "source_polynomial_exponent": 4,
+    "status": "PASS"
+  },
+  "construction_clarifications": {
+    "A62_normalization": "Explicit cancellation clarification added to source note, then consumed hash updated in inverse note; arithmetic unchanged and not rerun.",
+    "coarse_bounds": "Earlier construction upper bills were replaced before acceptance by the relative chart, periodic resolvents and exact placement. No accepted proof was reopened.",
+    "mathematical_repairs_required_by_independent_review": 0
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": {
+    "fresh_read_only_observations": 1,
+    "matching_C2_C4_delivered": false,
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_checkpoint": "P5456",
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5456_NUMERICAL_BILL.json",
+    "sha256": "b81fca0e3d9bad49be2e523fb28e723cd7e0449bbe0d798bec698e87807464a8",
+    "sibling_mutations": 0,
+    "verified_runtime_wait": false
+  },
+  "final_binding_check": {
+    "accepted_parent_review_replays": 0,
+    "accepted_parent_scientific_replays": 0,
+    "all_fixed_q_A0_factors_paid": true,
+    "checked_utc": "2026-11-06T13:08:48.149398+00:00",
+    "complete_physical_S_evaluated": false,
+    "distinct_new_combined_reviews": 1,
+    "finite_grade_continuum_errors_paid": false,
+    "full_goal_complete": false,
+    "immutable_pins_checked": 18,
+    "new_lean_theorem_credit": 0,
+    "new_original_row_credit": 0,
+    "original_continuum_atom": "unproved",
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "report_source_pins_checked": 12,
+    "status": "PASS"
+  },
+  "focused_checks": {
+    "central_gauge": {
+      "invocations": 1,
+      "report": "review/work/P6_REPLICA/CentralGaugeNumericalBill.json",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk": "58efa5"
+    },
+    "complete_budget": {
+      "invocations": 1,
+      "report": "review/work/P6_REPLICA/CompleteSourceNumericalBudget.json",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk": "402365"
+    },
+    "periodic_orientation_pilot": {
+      "scope": "New finite Artin actions k2..8 with wrong-period controls; not the all-k proof or a continuum norm certificate.",
+      "terminal_exit_code": 0,
+      "tool_chunk": "546b9e"
+    },
+    "placed_inverse": {
+      "archive_only_no_rerun": true,
+      "archive_tool_chunk": "d13be5",
+      "original_inline_chunk": "44ad1d",
+      "report": "review/work/P6_REPLICA/PlacedFoldedInverseArithmetic.json",
+      "terminal_exit_code": 0
+    },
+    "source_core": {
+      "archive_only_no_rerun": true,
+      "original_inline_chunk": "d21d65",
+      "report": "review/work/P6_REPLICA/SourceCoreNumericalBillArithmetic.json",
+      "terminal_exit_code": 0
+    },
+    "uniform_inverse": {
+      "archive_only_no_rerun": true,
+      "original_inline_chunk": "b9a13e",
+      "stdout": "review/work/P6_REPLICA/FoldedInverseNumericalBillArithmetic.txt",
+      "terminal_exit_code": 0
+    }
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "next_action_changed": "Target actual-source inverse rather than global arbitrary-input constants; no high-dimensional tensor run or repeated global-price pass.",
+    "previous_goal_turn": "Actual weighted cap/source tail proved with improved D0, but numerical A0 remained unpaid.",
+    "previous_goal_turn_classification": "progress",
+    "this_goal_turn": "Paid every A0 constant at q=.8 and established exact conservative complete omitted-grade cutoff; exposed that current three-sector evaluator is far short of this bound.",
+    "this_goal_turn_classification": "progress_with_strategy_changing_cost_evidence"
+  },
+  "goal_status": "active",
+  "independent_review": {
+    "count": 1,
+    "helper_or_build_or_review_replays": 0,
+    "path": "review/P6_REPLICA_COMPLETE_NUMERICAL_BILL_REVIEW_v01.md",
+    "scope": "All FOUR new numerical constructions and their exact arithmetic/source bindings, including actual norm directions and selector limits. Reviewer independent of all new authors; accepted source/fusion/closing/old intervals carried unchanged.",
+    "sha256": "2e80ae350c273f3a45eda9a2dbff1460d88179e09fe21fdfb44f16b0a3511379",
+    "verdict": "ACCEPT"
+  },
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Prove an ACTUAL-SOURCE-restricted inverse/nuclear estimate for Fold[P_N^-1 eta_N], or a same-source variational/coercivity result deciding the complete physical shear. The global cb-S1 numerical bill is now paid but selects138 sectors through Bgrade275 at q=.8 for this conservative certificate; do not launch direct high-dimensional tensor grids or spend another pass polishing global constants. A bare source-prefix cancellation/base improvement without addressing the dominant crossed inverse bill is not enough. Preserve actual cyclic leg, output-prefix incidence, full source return and certified finite-grade continuum/energy errors. Native positive Gibbs selection, original D/S0/genus/normalized UV and gravitational limits, physical source/clock/radiation/observer recognition, matched finite/island supported rows, independence/exposure and external C2/C4 remain explicit.",
+  "not_proved": [
+    "Complete physical S(q,q4) value/sign or source stability/instability.",
+    "An economical full computation; finite-grade continuum/energy errors and enough evaluated sectors.",
+    "Positive large-D Gibbs selection or the optimized conditional-pressure variance return.",
+    "Uniform q->1/UV, original D/S0/genus, normalized continuum mixed boundaries and saddle return.",
+    "Actual physical source/evaporation/clock/radiation/observer recognition, matched supported finite/island rows, independence/exposure.",
+    "Delivered C2/C4 and matching black-hole consumers."
+  ],
+  "novelty": {
+    "derived_here": "Actual-source explicit numerical constants and typed full-twist/periodic-resolvent application; exact complete omitted-grade cutoff.",
+    "known_inputs": "Accepted native MS source, normalized AW/fusion/braid and weighted cap identities; elementary Wiener/Fourier/Gram inequalities.",
+    "literature_originality": "unverified; no literature-first claim"
+  },
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": [
+    "Relative REAL-normalized complex AW Gram bound at retained-neighbor radius1/360, uniform in degree/growing matter dimension and including actual A62 normalization. This gives source-core Dq<=13693514755181492/625 and polynomial(m+1)^4, excluding both gauge and inverse bills.",
+    "Actual two-angle Wiener multiplier upper Jbar(q)=L4^-1/2 product_(n>=2)(2-sqrt(1-q^n))^4, with rational/dyadic infinite-product enclosure. At q=.8 Jbar<2199.47717518. Both distinct once-only covariance multipliers are paid.",
+    "One-opposite-neighbor operator Fourier expansion gives actual crossing-generator cb-S1 bound Ccross<2545. Controlled left-comb column decomposition gives genuine folded full-twist map bound Hk\u00b2; it does not infer trace-ideal control from a Hilbert norm.",
+    "Actual positive periodic braid b_k^(k-1)=Delta_k\u00b2 turns short interval resolvents into finite prefixes times full-twist resolvents, all on the original source. Uniform crossing bill is at most2^17748.",
+    "Actual placement of the TWO adjacent central crossing generators and retained infinite long-product tail sharpen the inverse bill to B<=2^11456. Noncrossing intervals retain scalarC(rho)^N.",
+    "At q=.8,rho=q4,fstar the complete prefactor A0<2^11563 is now numerical, with D0<33 and source polynomial4. Exact cutoff n138/M137 bounds ALL omitted odd-B grades by2.391984063462214084955535e-19. Finite-grade continuum/energy errors are separate and unproved."
+  ],
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "0ea433"
+  },
+  "schema": "bh-complete-source-numerical-bill-return-v1",
+  "scientific_replays_for_archival": 0,
+  "scope": "Fully numerical native omitted-grade source certificate at q=4/5, physical epsilon=q4. All A0 factors paid; complete S/sign, economical evaluation and original gravitational completion remain unproved.",
+  "status": "component_accepted",
+  "work_in_progress_not_credited": {
+    "acceptance": "not accepted; no result or completion credit in this component",
+    "agent": "/root/approx_acceptance",
+    "source_note": "review/work/P6_REPLICA/CanonicalJTSourceRestrictedInverse.md",
+    "target": "Actual-source-restricted inverse/nuclear return"
+  }
+}

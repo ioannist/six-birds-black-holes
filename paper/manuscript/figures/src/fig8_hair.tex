@@ -1,0 +1,30 @@
+% Source: lean/SixBirdsBH/AllSixFinite/SectorsT1T2T3.lean, t3_intervention_label, t3_intervention_radiation,
+% t3_orders (records 11 and 10 from formation 01) and t3_terminal_separates_orders. Labels are typed here.
+\PassOptionsToPackage{gray}{xcolor}
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,decorations.pathreplacing}
+\definecolor{cblue}{gray}{0.12}
+\definecolor{cverm}{gray}{0.22}
+\definecolor{cgrey}{gray}{0.55}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[op/.style={draw,thick,minimum width=0.9cm,minimum height=0.6cm,fill=white},
+  st/.style={draw,rounded corners=2pt,align=center,inner sep=3.5pt},
+  ar/.style={-{Stealth[length=5pt]},thick}]
+\node[st] (in) at (0,0) {formation $01$\\at cut 1};
+\node[op,draw=cblue,text=black] (a1) at (2.25,0.9) {$V_0$}; \node[op,draw=cblue,text=black] (a2) at (3.70,0.9) {$V_1$};
+\node[op,draw=cverm,text=black,densely dashed] (b1) at (2.25,-0.9) {$V_1$}; \node[op,draw=cverm,text=black,densely dashed] (b2) at (3.70,-0.9) {$V_0$};
+\node[st] (ra) at (8.1,0.9) {decoded record $11$};
+\node[st] (rb) at (8.1,-0.9) {decoded record $10$};
+\draw[ar,cblue] (in.east)--(a1.west); \draw[ar,cblue] (a1)--(a2); \draw[ar,cblue] (a2)--(ra) node[midway,above,font=\scriptsize,text=black!90] {suffix, emission};
+\draw[ar,cverm,densely dashed] (in.east)--(b1.west); \draw[ar,cverm,densely dashed] (b1)--(b2); \draw[ar,cverm,densely dashed] (b2)--(rb) node[midway,below,font=\scriptsize,text=black!90] {suffix, emission};
+\draw[decorate,decoration={brace,amplitude=4pt,mirror},thick,black!75] (1.75,-1.32)--(4.20,-1.32);
+\node[font=\scriptsize,align=center,text=black!90] at (2.75,-1.92) {each operation acts on $\mathsf L,\mathsf A$ inside the hole\\and leaves the radiation state at cut 1 unchanged};
+\draw[black!50,semithick] (6.05,-2.28)--(6.05,-1.52);
+\node[font=\scriptsize,align=center,text=black!90] at (8.85,-1.92) {the cut-1 radiation cannot show the order;\\the terminal radiation states differ};
+\end{tikzpicture}
+\end{document}

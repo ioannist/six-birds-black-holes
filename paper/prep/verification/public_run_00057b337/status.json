@@ -1,0 +1,45 @@
+{
+  "run_dir": "/mnt/8tb/six-birds-ml/tmp/bh-b2-cleanroom-00057b337-1798375747",
+  "revision": "00057b337c6dafbe6d422564db5d96ca593ad1b5",
+  "locked_public_candidate": "00057b337c6dafbe6d422564db5d96ca593ad1b5",
+  "public_file_count": 4890,
+  "public_manifest_sha256": "b6d6bb3bad11d54f39d1f5921aa0f3c9041d6814675e762074b13c07f671742c",
+  "tree_tar_sha256": "2827648621086991506d5bd499a9aa0b9a0e9b516993a19dcb976fc5d621eb9f",
+  "dependency_revisions": {
+    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+    "plausible": "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "importGraph": "85b59af46828c029a9168f2f9c35119bd0721e6e",
+    "proofwidgets": "be3b2e63b1bbf496c478cef98b86972a37c1417d",
+    "aesop": "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1",
+    "Qq": "b8f98e9087e02c8553945a2c5abf07cec8e798c3",
+    "batteries": "495c008c3e3f4fb4256ff5582ddb3abf3198026f",
+    "Cli": "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+  },
+  "prebuilt_project": false,
+  "isolated": true,
+  "lean_num_threads": 4,
+  "stages": {
+    "preflight": {
+      "exit": 0,
+      "seconds": 2.317,
+      "log_sha256": "c778f2e2b0cb87293dc75c12e8c4d5a45ed13baa2657788a160d858e84a48ab7"
+    },
+    "lean-default": {
+      "exit": 0,
+      "seconds": 2513.04,
+      "log_sha256": "2e74303027e186a77a5b9b28831ac437068f62c64983fd01ff12df89b5eaff6a"
+    },
+    "verify": {
+      "exit": 0,
+      "seconds": 29301.984,
+      "log_sha256": "a4c17cf0657584ff11808c825e1c26aeddce70634af0dc4bc8b1efb38dcc9ab8"
+    },
+    "pytest": {
+      "exit": 0,
+      "seconds": 553.232,
+      "log_sha256": "497a47dc37221345d961b720510bc91cd01505f5ed44bdc9df2920a296be8fe8"
+    }
+  },
+  "verification_json_sha256": "841a5bd8d89801b2336b075dbf01073be6fb278195f247b07901d02f0187fddd"
+}

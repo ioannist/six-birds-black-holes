@@ -1,0 +1,105 @@
+{
+  "canonical_smear": {
+    "original_and_transported_symplectic_integral": "1/645120",
+    "scope": "one exact compact polynomial control of the universal change-of-variables proof",
+    "test_interval": [
+      "-1",
+      "-1/2"
+    ],
+    "wrong_current_jacobian_rejected": true
+  },
+  "causal_and_clock": {
+    "canonical_source": {
+      "L": 128,
+      "R/M": "1/1000",
+      "mu": "1/10000",
+      "r/R": "exp(-256)"
+    },
+    "controls_rejected": [
+      "receiver C too large",
+      "station unit proper-clock rate",
+      "old 4M collector deadline",
+      "h' negative is timelike",
+      "C=0 is an outside static receiver"
+    ],
+    "exact_e_squared_enclosure": [
+      "691283/93555",
+      "134800213/18243225"
+    ],
+    "exact_null_event_returns": 27,
+    "inward_record_infaller_tau_over_M_bound": "19/1800",
+    "last_first_reflection_before_parking": true,
+    "parameter_proof_scope": "all 0<r<=R; exact e^2 bounds fix 28<V_H/M<32",
+    "parking_before_first_return_margin_over_M": "18003/10000000",
+    "roundtrip_Delta_v_over_M_upper": "1/2500",
+    "roundtrip_count_bound_v_window_M_over_6": 420,
+    "scope": "causal geometry; new physical control duration and stress still required",
+    "static_Cauchy_slice_margin_over_M": "7003/21000000",
+    "station_clock_bounds": "7*r/(256*M)<F_B<r/(8*M)",
+    "ten_roundtrips_plus_capture_Delta_v_over_M_upper": "4/875"
+  },
+  "chart_and_reflection": {
+    "actual_radial_metric": "-exp(-x)/(1+x) ds dV",
+    "after_two_reflections": "s'=-C/(H+q); g(s')=q",
+    "parking_timelike_numerator": "C_m+2*a*chi*V>0, V=H/2+a",
+    "physical_current_jacobian": "g'(s')=C/s'^2>0",
+    "scope": "coordinate and reflection algebra; not finite-wall scattering",
+    "source_coordinate_identity": "-s*V=16*M^2*x*exp(x)"
+  },
+  "checked_source_identities": {
+    "review/work/P9_SMOOTHNESS/ActualOutgoingCaptureReturn.md": "31ea1d51e9148987cee8c087d9d4df1e33f6e1d3e2872d355b47f2e2803cd2ea",
+    "review/work/P9_SMOOTHNESS/NativeProcessCompilationReturn.md": "717769d26a82766a0f47c50059f2abfacfcd35cf7f7e41478c361768280a1a0b",
+    "review/work/P9_SMOOTHNESS/PagePrefixClockReturn.md": "25a65a5e1c050285e9379dc91183f4ba6d402e441606b49a6269ddbdc5c54c48",
+    "review/work/P9_SMOOTHNESS/SmoothnessHostClockReturn.md": "67464fe20bbe8ff9040fedbf4397c550a2e9e83ffbf557283c92c9d23f361af1",
+    "scripts/check_smoothness_source_return.py": "dbac20290d74801fcc8ca54ba3b7fed4d0c9edef6995a31bd102de262fcfcf86"
+  },
+  "milestone": "P9.SMOOTHNESS",
+  "milestone_accepted": false,
+  "native_compiler_hinges": {
+    "HT_eigenvalue_integer_polynomial": "beta**8 + 8*beta**6 + 40*beta**4 + 128*beta**2 + 256",
+    "Toffoli_native_calls": 45,
+    "Toffoli_phase_rows": 8,
+    "actual_native_alphabet": [
+      "H",
+      "S",
+      "T",
+      "CX"
+    ],
+    "controlled_H_native_calls": 23,
+    "controlled_global_phase_shortcut_rejected": true,
+    "scope": "new compiler hinge identities only; not an executed enormous synthesis or field implementation"
+  },
+  "new_Lean_modules": 0,
+  "original_milestones_complete": 77,
+  "original_milestones_total": 85,
+  "process_and_Page_guards": {
+    "conditioned_quantum_identity_trajectory": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "first_maxima": [
+      1,
+      2
+    ],
+    "formation_EF_fresh_marginal_false_return_distance": "3/4",
+    "formation_averaged_identity_trajectory": [
+      0,
+      1,
+      2,
+      2
+    ],
+    "qubit_full_reference_completion_error_lower": "3/4 (minus actual encoder error)",
+    "replacer_Choi_dimensions": [
+      2,
+      3,
+      4
+    ],
+    "replacer_entanglement_fidelity": "1/d^2",
+    "rounded_endpoint_margin_cases": 6,
+    "scope": "finite algebra and constructor controls; physical global/Page match is not proved"
+  },
+  "schema": "six-birds-bh.smoothness-source-return.v1",
+  "unchanged_accepted_models_rerun": 0
+}

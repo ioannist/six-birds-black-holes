@@ -1,0 +1,29 @@
+{
+  "schema": "bh-bms-truncation-contract-v1",
+  "milestone": "P8.BMS",
+  "status": "frozen_protocol",
+  "original_acceptance": "Declared edge-mode count/group law, action adapter and limit proved; finite cyclic witness alone not identification.",
+  "physical_target": "Smooth real supertranslations f on actual S2, acting as u->u+f(omega) and vacuum C->C+f, with actual spherical half-turn R=diag(-1,-1,1) rotation subgroup. Use primary kinematic recognition; charges/scattering/dynamical geometry are separate duties.",
+  "finite_source": "At stage j, N=j+1, q=2*N^2+1. Actual compact S2 supplies a finite 1/N-net, closed under R and containing moved east/west anchors. Edge memory is full function group G_j=Edge_j->ZMod(q). Hard/current Bool sector is retained. Admitted monoid is exactly affine translations composed with R-pullback, a rotational BMS semidirect action, not all permutations.",
+  "group_payload": "Full G_j translation local group at actual minimum rank, cardinal q^(actual edge count), explicit faithful action/current-triviality and growth with declared edge count. Group law and inverses earned on the actual finite source.",
+  "action_limit": "Centered valMinAbs decoder with physical spacing1/N and integer-floor encoding. Explicit bounded-amplitude guards earn no-wrap scalar/additive/inverse return. Symmetrized nearest reconstruction on the actual sphere handles rotation ties, is sample-exact and exactly rotation compatible. Uniform C0 convergence for all continuous parameters, with genuine manifold-smooth subgroup included, returns actual retarded-time and vacuum actions, composition and inverse. Finite reconstructed fields need not be smooth; no derivative-topology limit is claimed.",
+  "protocol_payload": "SAME automaton: deterministic angular phase and symmetric plus/minus single-edge translation phase, fair autonomous phase-clock/state lift and actual uniform stationary law. Prove normalized stochastic kernels/detailed balance, commutator entry1/2 at moved edge, P3>0 and extended EPR/pathKL0 for every path horizon.",
+  "finite_evidence_scope": "Exact rational finite cyclic/edge source, original spherical anchors/half-turn, centered decoder/no-wrap/compose/inverse, same sparse reversible phase protocol and current/predictive split fixtures. Finite checks do not compute the noncomputable canonical compact sphere net or prove its all-resolution uniform limit; separate Lean construction/proofs do. Finite anchor models instantiate the generic automaton and window APIs, not an asserted explicit output of Classical.choose.",
+  "controls": [
+    "Finite-to-real exact additive homomorphism must be trivial; preserve proved finite_real_hom_zero.",
+    "Outside bounded no-wrap domain centered decoding can wrap; finite group law remains exact.",
+    "Supertranslations commute; rotation can make full affine phases noncommute.",
+    "Nearest selector alone need not be equivariant at ties; actual reconstruction symmetrizes and proves both-distance bound.",
+    "Stationary autonomous EPR0 is not the EPR of an externally scheduled nonreciprocal strobe.",
+    "Hard/current mass sector remains distinct from predictive retarded-time/vacuum readout."
+  ],
+  "retained_original_obligations": [
+    "P8.GREYBODY physical transmission/scattering and soft-mode action compatibility.",
+    "P9.TRANSLATION/P9.RESIDUE physical observer/operation/resources/J_D, gravitational source, charges/dynamical and global/evaporation recognition wherever needed.",
+    "P9.SMOOTHNESS actual infalling correlations; no infaller experience or entropy-area coefficient follows from this kinematic action."
+  ],
+  "primary_sources": "docs/sources/P8_BMS_SOURCES.json",
+  "primary_sources_sha256": "52b07b17f8840e0d20a7c5fa50c8f9f9bbbae03b713b517eb9870716741217a7",
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false
+}

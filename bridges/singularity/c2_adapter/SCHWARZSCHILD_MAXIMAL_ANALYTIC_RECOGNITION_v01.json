@@ -1,0 +1,56 @@
+{
+  "after": "The literal whole UV<1 times genuine S2 target is globally analytically isometric to Sbierski1507.00601v2 section4.1. Theorem4.9 transfers C0-inextendibility, hence analytic maximality, back to the actual target containing the matched original EF source.",
+  "artifacts_sha256": {
+    "bridges/singularity/c2_adapter/SCHWARZSCHILD_PHYSICAL_HORIZON_RETURN_v01.json": "89ec63521124045123546eeb93344fdd3634e9cf9e11b627bfca6586811077f2",
+    "bridges/singularity/c2_adapter/SCHWARZSCHILD_SOURCE_RETURN_v01.json": "e52b13585107fb78e374f44b26a5957433963b7a7a836c3e922368fb501cd6f6",
+    "lean/SixBirdsBH/Singularity/C2/SchwarzschildSource.lean": "d7dddab0e8da0d51ed6c269a28ba85fa9304b90c1d5c2f410be4e59bef7a4055",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/GlobalSphereKruskal.lean": "8ae7214f458be555d7de8d7b2c51a098911489e8589fd2156619cb3b90d46ba3",
+    "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTargets.lean": "cad6461e03d8a1e8cdfab7e895927c87b8c97c7c85e0e280d4dcdfb2885a95dd",
+    "review/work/P7_C2/MaximalSchwarzschildRecognition_20261110_v01.md": "a31f81ae97428901acfa1cfc253103e459132b903952f149add6c22953d40b80",
+    "review/work/P7_C2/maximality_sources_20261110/SOURCE_RECEIPTS.json": "fbb43085e769985696a1b02b629f6c1082ccd12e34508351d47b16ea787cba40"
+  },
+  "before": "Actual Schwarzschild source, genuine full-sphere target and physical conformal horizon readout were checked, but maximal analytic-extension recognition had no independently applied global inextendibility law.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "target_gain_on_original_Schwarzschild_Kruskal_maximal_analytic_recognition_child",
+  "independent_acceptance_review": false,
+  "independent_law": {
+    "arxiv": "1507.00601v2",
+    "author": "Jan Sbierski",
+    "extension_category": "Definition2.15, printed p11",
+    "model": "section4.1, printed pp16-17",
+    "pdf_sha256": "de279481e95ff374178d4658d6889e60e794c1d7e283b8602060605c1ba3846c",
+    "theorem": "4.9, printed p19"
+  },
+  "literature_novelty": "Not claimed; independently established classical result now has an explicit return to this experiment source.",
+  "mechanization_scope": "Written mathematical import, exact global adapter and extension argument. Existing native/source/horizon Lean proofs unchanged. No Lean proof or new axiom for the external inextendibility theorem or written global adapter is claimed.",
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 0,
+  "not_proved": [
+    "New mechanized inextendibility theorem.",
+    "Full original C2 discrete causal/cover/capacity convergence, Kerr maximal/global-event/Cauchy recognition, or genuine evaporation.",
+    "Quantum/Hawking/observer-resource matching, singularity repair, C4 or any broad replica atom."
+  ],
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "proof": {
+    "path": "review/work/P7_C2/MaximalSchwarzschildRecognition_20261110_v01.md",
+    "sha256": "a31f81ae97428901acfa1cfc253103e459132b903952f149add6c22953d40b80"
+  },
+  "recorded_utc": "2026-11-10T12:39:23.004273+00:00",
+  "review": "Author and root focused self-review of primary theorem/proof/category and actual metric/domain/topology/tangent/return applicability. No independent whole-milestone acceptance or parent review replay.",
+  "schema": "bh-schwarzschild-maximal-analytic-recognition-v1",
+  "scope": "Every positive mass, actual whole two-exterior simply connected UV<1 times S2 geometry; smooth-embedding continuous nondegenerate Lorentz extension category, hence analytic maximality. Not uniqueness/greatest-extension or geon classification.",
+  "six_birds_return": {
+    "actual_return": "Any proposed proper connected analytic extension composes with the inverse global isometry to contradict the independent C0 law; actual original EF source is an analytic open proper isometric embedding into this target.",
+    "constructed_applicability": "Global coordinate linear isometry times actual sphere identity; inverse exists everywhere, all poles/axes retained. Positive radius uniqueness handles opposite F signs. Exact full tensor and actual tangents agree with no conformal or normalization factor.",
+    "independent_law": "Published C0-inextendibility of that explicit whole Schwarzschild Lorentz manifold, without symmetry restrictions on extensions.",
+    "target": "Original maximal analytic Schwarzschild/Kruskal extension of the actual matched EF source."
+  },
+  "source_receipts": {
+    "path": "review/work/P7_C2/maximality_sources_20261110/SOURCE_RECEIPTS.json",
+    "sha256": "fbb43085e769985696a1b02b629f6c1082ccd12e34508351d47b16ea787cba40"
+  },
+  "status": "written_verified_classical_import_with_explicit_global_analytic_isometry_and_original_source_return"
+}

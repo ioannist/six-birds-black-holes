@@ -1,0 +1,321 @@
+{
+  "canonical_noncomputable_sphere_net_executed": false,
+  "continuum_limit_evidence": "separate_Lean_uniform_C0_return_not_finite_graph_enumeration",
+  "returns": [
+    {
+      "AB": "1/2",
+      "BA": "0",
+      "P3": "1/2",
+      "addition_guard": false,
+      "affine_action_card": 18,
+      "automaton_minimum_rank": 18,
+      "bound": "311/1001",
+      "bounded_stationary_window_mass": "1",
+      "codes": [
+        0,
+        2
+      ],
+      "composed_codes": [
+        0,
+        1
+      ],
+      "composition_error": [
+        "311/1001",
+        "1158/1001"
+      ],
+      "continuum_stationary_probability_or_EPR_limit_claimed": false,
+      "decoded": [
+        "0",
+        "-1"
+      ],
+      "decoded_composition": [
+        "0",
+        "1"
+      ],
+      "decoded_inverse": [
+        "0",
+        "1"
+      ],
+      "edge_count": 2,
+      "error": [
+        "1/7",
+        "6/7"
+      ],
+      "future_arrival_split": [
+        "0",
+        "1"
+      ],
+      "hard_current_split": [
+        0,
+        0
+      ],
+      "local_group_card": 9,
+      "no_wrap_guard": false,
+      "parameter": [
+        "1/7",
+        "-1/7"
+      ],
+      "period": 3,
+      "protocol": {
+        "current_changes": 0,
+        "detailed_balance_failures": 0,
+        "directed_edges": 90,
+        "finite_autonomous_EPR": "0",
+        "quarter_rows_sha256": "f2d50c10f9f5d1bac9c6e263929af5c56dadcb868e71c92906ac525bd393e289",
+        "row_mass": "1",
+        "states": 36,
+        "stationarity_failures": 0,
+        "uniform_mass": "1/36"
+      },
+      "rotated_decoded": [
+        "-1",
+        "0"
+      ],
+      "rotation": [
+        1,
+        0
+      ],
+      "scale": 1,
+      "sphere_anchors": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0"
+        ]
+      ],
+      "stage": 0,
+      "strobe_EPR": "positive_infinity",
+      "strobe_forward": "1/2",
+      "strobe_reverse": "0",
+      "vacuum": [
+        "24/143",
+        "-2/143"
+      ],
+      "vacuum_codes": [
+        0,
+        2
+      ],
+      "wrap_control": {
+        "decoded": "-1",
+        "exact_real_translation_return": false,
+        "input": "2"
+      }
+    },
+    {
+      "AB": "1/2",
+      "BA": "0",
+      "P3": "1/2",
+      "addition_guard": true,
+      "affine_action_card": 2178,
+      "automaton_minimum_rank": 2178,
+      "bound": "311/1001",
+      "bounded_stationary_window_mass": "3/11",
+      "codes": [
+        0,
+        32
+      ],
+      "composed_codes": [
+        0,
+        31
+      ],
+      "composition_error": [
+        "311/1001",
+        "687/2002"
+      ],
+      "continuum_stationary_probability_or_EPR_limit_claimed": false,
+      "decoded": [
+        "0",
+        "-1/4"
+      ],
+      "decoded_composition": [
+        "0",
+        "-1/2"
+      ],
+      "decoded_inverse": [
+        "0",
+        "1/4"
+      ],
+      "edge_count": 2,
+      "error": [
+        "1/7",
+        "3/28"
+      ],
+      "future_arrival_split": [
+        "0",
+        "1/4"
+      ],
+      "hard_current_split": [
+        0,
+        0
+      ],
+      "local_group_card": 1089,
+      "no_wrap_guard": true,
+      "parameter": [
+        "1/7",
+        "-1/7"
+      ],
+      "period": 33,
+      "protocol": {
+        "current_changes": 0,
+        "detailed_balance_failures": 0,
+        "directed_edges": 10890,
+        "finite_autonomous_EPR": "0",
+        "quarter_rows_sha256": "a3f1b8420b6a349f16a5c40c072b1ef6180f9b77e882d5ba203c31d9e9488247",
+        "row_mass": "1",
+        "states": 4356,
+        "stationarity_failures": 0,
+        "uniform_mass": "1/4356"
+      },
+      "rotated_decoded": [
+        "-1/4",
+        "0"
+      ],
+      "rotation": [
+        1,
+        0
+      ],
+      "scale": 4,
+      "sphere_anchors": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0"
+        ]
+      ],
+      "stage": 3,
+      "strobe_EPR": "positive_infinity",
+      "strobe_forward": "1/2",
+      "strobe_reverse": "0",
+      "vacuum": [
+        "24/143",
+        "-2/143"
+      ],
+      "vacuum_codes": [
+        0,
+        32
+      ],
+      "wrap_control": {
+        "decoded": "-13/4",
+        "exact_real_translation_return": false,
+        "input": "5"
+      }
+    },
+    {
+      "AB": "1/2",
+      "BA": "0",
+      "P3": "1/2",
+      "addition_guard": true,
+      "affine_action_card": 33282,
+      "automaton_minimum_rank": 33282,
+      "bound": "311/1001",
+      "bounded_stationary_window_mass": "17/129",
+      "codes": [
+        1,
+        127
+      ],
+      "composed_codes": [
+        2,
+        126
+      ],
+      "composition_error": [
+        "243/4004",
+        "1747/8008"
+      ],
+      "continuum_stationary_probability_or_EPR_limit_claimed": false,
+      "decoded": [
+        "1/8",
+        "-1/4"
+      ],
+      "decoded_composition": [
+        "1/4",
+        "-3/8"
+      ],
+      "decoded_inverse": [
+        "-1/8",
+        "1/4"
+      ],
+      "edge_count": 2,
+      "error": [
+        "1/56",
+        "3/28"
+      ],
+      "future_arrival_split": [
+        "0",
+        "1/8"
+      ],
+      "hard_current_split": [
+        0,
+        0
+      ],
+      "local_group_card": 16641,
+      "no_wrap_guard": true,
+      "parameter": [
+        "1/7",
+        "-1/7"
+      ],
+      "period": 129,
+      "protocol": {
+        "current_changes": 0,
+        "detailed_balance_failures": 0,
+        "directed_edges": 166410,
+        "finite_autonomous_EPR": "0",
+        "quarter_rows_sha256": "13ea35493081d7a09aad3706c3fe47098639948f1bf43ecdcdaef3b9c3a85df7",
+        "row_mass": "1",
+        "states": 66564,
+        "stationarity_failures": 0,
+        "uniform_mass": "1/66564"
+      },
+      "rotated_decoded": [
+        "-1/4",
+        "1/8"
+      ],
+      "rotation": [
+        1,
+        0
+      ],
+      "scale": 8,
+      "sphere_anchors": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0"
+        ]
+      ],
+      "stage": 7,
+      "strobe_EPR": "positive_infinity",
+      "strobe_forward": "1/2",
+      "strobe_reverse": "0",
+      "vacuum": [
+        "24/143",
+        "-2/143"
+      ],
+      "vacuum_codes": [
+        1,
+        128
+      ],
+      "wrap_control": {
+        "decoded": "-57/8",
+        "exact_real_translation_return": false,
+        "input": "9"
+      }
+    }
+  ],
+  "schema": "bh-bms-truncation-v1",
+  "scope": "paired_spherical_anchor_generic_automaton_and_window_instances",
+  "smooth_parameter": "ambient_first_coordinate/7; actual east/west restrictions"
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "six-birds-bh-accepted-selected-cone-state-obstruction-v1",
+  "id": "CURRENT_FLUX_CONE_AMBIENT_NONEXTENSION",
+  "status": "INDEPENDENTLY_ACCEPTED_SAME_AREAL_STATE_WHOLE_CONE_AMBIENT_HADAMARD_OBSTRUCTION",
+  "accepted_utc": "2026-11-17T04:01:38.735922+00:00",
+  "original_target": "Actual compatible full4D prepared source/state and constrained forming geometry, beyond a prescribed protected-interior quantum state.",
+  "statement": "The SAME actual smooth static ground, transported by the original areal/angular cone identification through the nonzero smooth forming pulse, induces its accepted protected-interior Hadamard state but admits NO ambient Hadamard extension across its WHOLE initial cone with the same bulk restriction and field equation. The actual forming characteristic-subtraction remainder is not continuous.",
+  "independent_law": "Local bulk Hadamard parametrix in the exact R^-2 conformal product, two-dimensional null affine Jacobi determinant, two-Green/spectral identity and low-energy regular-cap Goursat/Cauchy density.",
+  "actual_applicability": "Same-source local smoothness/Hadamard now pays the old static reference-expansion gap. The direct necessary angular-delta coefficient applies to EVERY ambient extension, not only a sufficient JV Ansatz. Both density Jacobians are retained; actual full completed covariance is faithfully recovered from bulk tests.",
+  "return": "The unchanged strict actual Schwarzian defect supplies a nonzero smooth radial coefficient times delta_S2, which cannot be canceled by angular-log or regular kernels. One marginal rules out a joint N4 Hadamard extension.",
+  "geometric_corollaries": [
+    "For the specified smooth mass-pulse ansatz on a connected regular outgoing cone, whole projective matching plus the actual matched static-past segment forces L=0 by Riccati uniqueness and hence H=0. This covers any nontrivial pulse without per-shape cases.",
+    "Ric(ell,ell)=2bprime/(bR), with ell(R)=1, identifies the actual null-curvature difference2L/R. No arbitrary null-source term from radial Born stress or angular quantum chain exists.",
+    "The strict named-point mismatch persists under sufficiently small outgoing-cone b C2 changes; actual weak-family limits give a common eventual dimensionless tolerance. No actual Einstein-metric closeness theorem or norm transfer is assumed."
+  ],
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/current_flux_cone_extension_20261117/DERIVATION.md",
+    "sha256": "627cdf51e90611ae57f4acd725dd48f850fb788966c9c5f0febe5e1359561a32"
+  },
+  "result": {
+    "path": "review/work/P9_SMOOTHNESS/current_flux_cone_extension_20261117/RESULT.md",
+    "sha256": "6646257d4ef9743ab3dacad251ebf3b54bdd3cd0b5f592bac066ed73b6c1025a"
+  },
+  "self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/current_flux_cone_extension_20261117/SELF_PASS.md",
+    "sha256": "54afe8a6bb71eb36745bcf7828fd6dcc7bca0c1f865725b8c216cea9199cc2e3"
+  },
+  "source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/current_flux_cone_extension_20261117/SOURCE_PINS.json",
+    "sha256": "fd41450659558ab57971e94a3dd869c010dfdc3d18f71fc7dee18c8fc520b837"
+  },
+  "root_geometric_law": {
+    "path": "review/work/P9_SMOOTHNESS/actual_moving_composition_return_20261117/ConeProjectiveRigidity_WORKING.md",
+    "sha256": "068164f6905158e52614350241ce99eae1a2fe204dca73abb91e51a99706e1af"
+  },
+  "root_exact_controls": {
+    "path": "review/work/P9_SMOOTHNESS/actual_moving_composition_return_20261117/CONE_RIGIDITY_EXACT_CONTROLS.json",
+    "sha256": "2a60b03ff13f7e130acd55ae5f870f7cc89cccd0ac0301d1b245fa94881b765c"
+  },
+  "root_control_code": {
+    "path": "review/work/P9_SMOOTHNESS/actual_moving_composition_return_20261117/check_cone_rigidity.py",
+    "sha256": "82329ea5116566acc7a667222a088f25c09d22acc3ccf61d191b40b13c9daf58"
+  },
+  "accepted_parent": {
+    "path": "closure/smoothness_adapter/CURRENT_FLUX_FORMING_STATE_RETURN_v01.json",
+    "sha256": "b1b01402eb21bdbbe0426546d002243936057500fe1e020fa1c450f506c9453d"
+  },
+  "independent_acceptance": {
+    "path": "review/P9_CURRENT_FLUX_CONE_NONEXTENSION_REVIEW_20261117_v01.md",
+    "sha256": "3e0226f20f09cfebb6936f82ac1ef4d641f8d3fd1f6d536c0ba93c7ea0a530a0"
+  },
+  "root_acceptance": "Root read full source proof/result/self-pass, primary JV necessity/Ansatz distinction and full independent report. All15 construction pins and10reviewed hashes matched before checkpoint changes.3new source controls+2root controls pass;10old controls and accepted parents reused. One substantive source-obstruction acceptance, no parent review rerun/build/suite/Fable.",
+  "scope_limits": [
+    "Protected OPEN-INTERIOR Hadamard/source/readout theorems and initial static solution remain accepted unchanged. No obstruction to an extension matching only an arbitrary protected KxK restriction is asserted.",
+    "No point-only local nonextension theorem without the stated recovery domain; no particular divergent RSET component or failure of all weaker boundary sources.",
+    "No impossibility of general coupled formation with another lawful state/geometry, no repaired incoming state or original loaded instrument.",
+    "No actual small-backreaction theorem, positive quantum source bound, whole-field/late/endpoint/full physical-duty or external C4 completion."
+  ],
+  "route_decision": "Do not continue coupling the SAME areal-pulled covariance by assuming regular initial stress or relabeling areal radius as quasi-conformal. Construct ONE genuinely compatible actual incoming preparation/state with original ground/reference/finite-instrument return, while keeping old-source duties. No cone-coefficient, local-reconstruction, angular, clock or jet helper queue.",
+  "classification": "DIRECT_SELECTED_ACTUAL_SOURCE_OBSTRUCTION_AND_STRATEGY_CHANGE; FULL_PHYSICAL_TARGET_UNRESOLVED",
+  "novelty": "Not checked against literature; source-specific composition accepted, no priority claim.",
+  "counts": {
+    "new_original85_rows": 0,
+    "new_accepted_core_physical_children": 0,
+    "new_accepted_model_families": 0,
+    "new_full_physical_duties": 0,
+    "new_Lean_exports": 0,
+    "new_accepted_mathematical_inputs": 1,
+    "new_independent_delta_reviews": 1,
+    "unchanged_reviews_repeated": 0
+  },
+  "full_goal_complete": false
+}

@@ -1,0 +1,145 @@
+{
+  "arithmetic": "integers and fractions.Fraction; exhaustive, no sampling",
+  "cases": [
+    {
+      "conditioned_rank_histories": 1,
+      "isotropic_subspace_counts": [
+        1,
+        3
+      ],
+      "joint_counts": [
+        {
+          "count": 3,
+          "recovery": 1,
+          "saturation": 0
+        }
+      ],
+      "lagrangians": 3,
+      "marked_geometries": 3,
+      "n": 1,
+      "strict_order_probability": "0"
+    },
+    {
+      "conditioned_rank_histories": 3,
+      "isotropic_subspace_counts": [
+        1,
+        15,
+        15
+      ],
+      "joint_counts": [
+        {
+          "count": 18,
+          "recovery": 1,
+          "saturation": 1
+        },
+        {
+          "count": 27,
+          "recovery": 2,
+          "saturation": 1
+        }
+      ],
+      "lagrangians": 15,
+      "marked_geometries": 45,
+      "n": 2,
+      "strict_order_probability": "0"
+    },
+    {
+      "conditioned_rank_histories": 7,
+      "isotropic_subspace_counts": [
+        1,
+        63,
+        315,
+        135
+      ],
+      "joint_counts": [
+        {
+          "count": 180,
+          "recovery": 1,
+          "saturation": 2
+        },
+        {
+          "count": 396,
+          "recovery": 2,
+          "saturation": 1
+        },
+        {
+          "count": 54,
+          "recovery": 2,
+          "saturation": 2
+        },
+        {
+          "count": 234,
+          "recovery": 3,
+          "saturation": 1
+        },
+        {
+          "count": 81,
+          "recovery": 3,
+          "saturation": 2
+        }
+      ],
+      "lagrangians": 135,
+      "marked_geometries": 945,
+      "n": 3,
+      "strict_order_probability": "4/21"
+    },
+    {
+      "conditioned_rank_histories": 17,
+      "isotropic_subspace_counts": [
+        1,
+        255,
+        5355,
+        11475,
+        2295
+      ],
+      "joint_counts": [
+        {
+          "count": 2160,
+          "recovery": 1,
+          "saturation": 2
+        },
+        {
+          "count": 1080,
+          "recovery": 1,
+          "saturation": 3
+        },
+        {
+          "count": 8640,
+          "recovery": 2,
+          "saturation": 2
+        },
+        {
+          "count": 1620,
+          "recovery": 2,
+          "saturation": 3
+        },
+        {
+          "count": 14580,
+          "recovery": 3,
+          "saturation": 2
+        },
+        {
+          "count": 270,
+          "recovery": 3,
+          "saturation": 3
+        },
+        {
+          "count": 5670,
+          "recovery": 4,
+          "saturation": 2
+        },
+        {
+          "count": 405,
+          "recovery": 4,
+          "saturation": 3
+        }
+      ],
+      "lagrangians": 2295,
+      "marked_geometries": 34425,
+      "n": 4,
+      "strict_order_probability": "12/85"
+    }
+  ],
+  "scope": "auxiliary exact GF(2) geometry; original circuit-law return separate",
+  "source_sha256": "4bfb98d133c81ca4c72f5a70235841f012ca81531fd538ea15037e1989f45a9e"
+}

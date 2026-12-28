@@ -1,0 +1,121 @@
+{
+  "schema": "six-birds-bh-potential-supported-actual-prepared-core-transition-v01",
+  "id": "POTENTIAL_SUPPORTED_ACTUAL_PREPARED_CORE_COMPLETE_TRANSITION",
+  "status": "INDEPENDENTLY_ACCEPTED_PREPARED_ENGINEERED_MEAN_SOURCE_FULL_4D_CORE_CRITICAL_TRANSITION",
+  "accepted_utc": "2026-11-18T12:50:14.028047+00:00",
+  "parent_obligations": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION"
+  ],
+  "accepted_attained_cut_parent": {
+    "path": "closure/smoothness_adapter/PROTECTED_CLOSED_CORE_ACTUAL_4D_PLANCK_CUT_RETURN_v01.json",
+    "sha256": "78357688af13ac6e8132e547b63453cd3afd82c7f1a13397914cfbfa3db41202"
+  },
+  "statement": "For one explicitly prepared source member with the same original initial/early past, sufficiently large admitted finite M give a fixed common action extending its complete attained Planck-curvature Cauchy cut through strictly supercritical angular curvature to a complete regular AF Cauchy cut containing an expanding, untrapped central ball. Full annular ordinary kinetic source positivity, actual field/material/clock/guide/potential reactions and all ten Einstein/four support Eulers hold on the whole joined domain. The original outer trapped shells and later full physical returns are not supplied.",
+  "grade": "Engineered classical coframe/material, finite quantum-internal-current and UNCONDITIONED semiclassical-mean source; written analytic construction, no new Lean/PDE mechanization, generic stability or microscopic/astrophysical recognition.",
+  "quantifiers": {
+    "source_family": "A NEW explicitly prepared constitutive member matching the original initial and early output past. Its future has finite affine current preparation and a bounded REAL coframe potential, potentially negative on the fast ramp and positive on the plateau. Not identity with the historical frozen zero-potential source.",
+    "state": "Actual inherited centered covariance on BOTH legs, all angular/mixed/reference/waste blocks. Finite real current-square displacement sets an actual negative coherent seed contribution; no vacuum reset, postselection, supplied negative fluid or state normalization change.",
+    "order": "Original profiles/early programme/preparation/current compensator/negative-seed bound, scaled d and uniform Ricci interval bounds fixed BEFORE final M; then positive eta_M bounded by the actual negative reserve and one large M pays real material loads. Action coefficients frozen before unknown input/reference densities/settings.",
+    "domain": "Complete old prepared Planck cut plus compact central future domain; end graph zeta=zeta_star+delta*d*chi(R/d), slope<=1/4, unchanged original outside R8d and complete AF exterior. Small open final collar, no continuation beyond it.",
+    "actual_invariant_readout": "Actual material U=w partial_zeta has divU=-3j W_T>0 at final center; continuity gives expanding central ball and spacelike areal gradient gives its untrapped character. Outer original trapped shells are unchanged."
+  },
+  "construction": {
+    "finite_preparation": "Compact derivative-current square on a fixed regular macro strip. Explicit zero-integral divergence primitive and real spacelike auxiliary source. Complete c²/mixed/mean/nonminimal/coframe reaction/source and positive Schur bill paid by old macro margin. New fixed t0 after prep; accepted attained-cut construction used with its new finite seed constant.",
+    "geometry": "Homogeneous source-valid entry from exact dust/Cauchy collar to q_p=1+eta_M>1; then exact radial HJ solution holding angular sectional curvature X=x_c q_p through strict central reversal. Entire time-label Jacobian>=1/2, axis evenness, open annular matching and complete tilted cut.",
+    "full_source_law": "Conformal flatness and constant X Codazzi give rank-one normal Schouten deviation, hence FULL TRH=2X Ric-3X²g. Not only radial-null or density/trace data.",
+    "potential": "Actual S_X includes -V(X), T_V=-Vg, TR=+Vg and coframe force -d_XV. Explicit V_bal on homogeneous ramp and matching V_p=3CX²+(1-q_p)3X/kappa on constant-X phase. Signed ramp is included as real finite source, not an R² renormalization change.",
+    "positive_margin": "Actual tau<=-s0 I on the whole shrinking seed domain. Uniform physical Ricci cap fixed over eta interval before eta=min(1/8,s0*hbar*cW^4*wstar^4/(4Jstar))>0. Full K>=(s0/2)hbar*cW^4*wstar^4 I after ALL mixed/angular state and material subtraction.",
+    "material": "Actual comoving clocks/relaxed strain, acceleration=-w_r=-j W_R, positive square guide with its finite force/quadratic coefficient and support reaction. Complete P<=Cd hbar exp(2Z)w³/M, relative cost exp(2Z)/(M wstar)->0. Charge and original field/affine currents genuinely absent throughout the changed ball.",
+    "equations": "Actual affine/free mean and centered field Eulers, actual guide/clock/material Eulers and full Einstein source subtraction. Same-action sourced Ward+Bianchi with invertible dX returns every support equation including potential force.",
+    "resources": "Absolute signed potential energy and integrated transfer bounded C(d)/(kappa sqrt(x_c)), with fixed compact proper volume. Kinetic-source and real guide/inventory costs retained; unchanged exterior/old stocks included. No external controller or reservoir inserted."
+  },
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/DERIVATION.md",
+      "sha256": "33c030eacdb2b37917a66c1fae11629100992549585d3561f28338d5d4b315b7"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/DERIVATION_AUTHOR_v01.md",
+      "sha256": "412700de892113287b7e54ce64bef29c6e9f8e2b5592432e71066161cec4f6d5"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/RESULT.md",
+      "sha256": "2e0c8fe19f5d0236974ac5190e45b1288ef82d500a43c754200e760f63331e74"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/SELF_PASS.md",
+      "sha256": "19ec96da044759e0475ba209c30a69e9359e5dad91647b92f1d0986c98e65870"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/SOURCE_PINS.json",
+      "sha256": "ef3a3916746a8c528f3ef63b3be3b3407d50ff0e42c59f8e6c40776f13fdc12a"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/ROOT_OVERLAP_REPAIR_v01.json",
+      "sha256": "77bbd620bed23cdc19e27caafeffdf9500487d470f2bc496239bff2c14e1740a"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/SpatialConformalCoreCriticalSource_WORKING.md",
+      "sha256": "554dd3796304785a3d7fd7017d62b12124787d588e7c28a1094246b5bf6afac4"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/actual_initial_constraints_20261116/SupportPotentialNullSourceReturn_WORKING.md",
+      "sha256": "8b36674f4bdbe57aee0e01969998f3ac3ef3d7f6300e328c997f090b1a1ee882"
+    }
+  ],
+  "independent_review": {
+    "path": "review/P9_POTENTIAL_SUPPORTED_CORE_TRANSITION_REVIEW_20261118_v01.md",
+    "sha256": "f6b2c24ee4a26410f2b968f36866128fe2a5b4230247665ea2e731a6c66138d4"
+  },
+  "review_pins": {
+    "path": "review/P9_POTENTIAL_SUPPORTED_CORE_TRANSITION_REVIEW_20261118_v01_SOURCE_PINS.json",
+    "sha256": "42dfa0586d93995d07e57a0b7ca9fc7489e462abeb51ac85a6799a332e435abe"
+  },
+  "reviewer": {
+    "owner": "/root/normal_flux_finite_programme_acceptance_20261118",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "scope": "ONE combined new preparation/potential/full-transition acceptance; unchanged accepted parent reviews carried."
+  },
+  "root_acceptance": "Full970word combined report read and all13input+1report pins current. Complete author derivation/result/distinct self-pass read; source receipts verified. Exact rank-one anomaly, characteristic derivatives, potential balancing/signs, coherent seed and mixed-source margins PASS. ONE overlap repair checked in SAME review; no repeat full review, suite/build/compiler/source lookup or Astra/Fable call.",
+  "sole_review_repair": {
+    "corrected_derivation": {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/DERIVATION.md",
+      "sha256": "33c030eacdb2b37917a66c1fae11629100992549585d3561f28338d5d4b315b7"
+    },
+    "preserved_author": {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/DERIVATION_AUTHOR_v01.md",
+      "sha256": "412700de892113287b7e54ce64bef29c6e9f8e2b5592432e71066161cec4f6d5"
+    },
+    "receipt": {
+      "path": "review/work/P9_SMOOTHNESS/potential_supported_core_transition_20261118/ROOT_OVERLAP_REPAIR_v01.json",
+      "sha256": "77bbd620bed23cdc19e27caafeffdf9500487d470f2bc496239bff2c14e1740a"
+    },
+    "change": "Only section4: actual splice T_g=d/3+d/128 inside open(d/3,d/3+d/64), so every shifted characteristic label stays d/4<a<d/2 on exact homogeneous plateau. Previous window starting d/4 could see the q ramp. Exact Fraction bounds passed; same reviewer checked this changed block only.",
+    "historical_author_pins": "Original SOURCE_PINS DERIVATION output maps exactly to preserved DERIVATION_AUTHOR_v01; no silent repinning."
+  },
+  "counts": {
+    "new_original85_rows": 0,
+    "new_full_physical_duties": 0,
+    "new_global_model_families": 0,
+    "new_original_radial_core_children": 0,
+    "new_partial4D_children": 1,
+    "new_accepted_mathematical_inputs": 1,
+    "new_independent_acceptances": 1,
+    "new_Lean_exports": 0,
+    "count_interpretation": "ONE combined actual finite core-passage result; partial4D12->13. Do not count its preparation, potential law and geometry as separate results. Original core12/globalmodel3/original85/threefullphysicalduties/C4 unchanged."
+  },
+  "not_paid": [
+    "untrapping original outer shells",
+    "late original A/flagA/F/D acquisition/delivery",
+    "global AF evaporation/endpoint or information release",
+    "whole physical radiation and bare/inserted entropy histories",
+    "microscopic/astrophysical or selected-source recognition",
+    "externalC4 black-hole shell matching",
+    "generic stability/semiclassical accuracy at Planck curvature/full quantum gravity"
+  ],
+  "novelty": "Actual joined source/geometry application in this campaign; no checked claim of literature novelty.",
+  "next_action": "FREEZE this ONE finite critical passage and its combined review. No core/overshoot/source-norm/guide/cut refinement or duplicate review. Original outer-shell/late/global/radiation/physical-recognition duties must use their actual consumers and source, not identify a central bounce as global evaporation.",
+  "full_goal_complete": false
+}

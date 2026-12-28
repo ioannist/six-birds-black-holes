@@ -1,0 +1,128 @@
+{
+  "actual_JT_two_point_calibration_cases": 3,
+  "actual_state_heat_freezing": {
+    "path": "review/work/P7_EVAPORATION/JTQuantumHeatFreezingObstruction_20261110_v01.md",
+    "sha256": "38b96fc5b985dd992847dd3e0bb09d98c38d328b41a3f35016d7ebcd67485171"
+  },
+  "after": "Entire actual fixed-a/delta quantum F22 now equals a source-normalized ordered JT disk/half-disk functional, with actual bath occupied/empty contractions, original nested SWAP and uniform interaction-order tail. Actual-state heat/trace suppression proves nonperturbative source freezing at fixed a as C grows, and a strictly nested physical F22 witness proves failure to match the earned point-source family. Next route must be joint heat/source/semiclassical, not another fixed-heat saddle or coefficient asset.",
+  "bath_and_replica_kernel": {
+    "path": "review/work/P7_EVAPORATION/JTQuantumDysonBathReplica_20261110_v01.md",
+    "sha256": "53e34f7fea7e1102f42ad5e6e2e864ab19f9c5fc9d16245be84ea1827e93de60"
+  },
+  "before": "Actual R-free quantum source and uniform heat bound existed; the full physical mixed readout lacked an earned actual JT disk/spectral/contour coefficient return and no controlled physical semiclassical limit was supplied.",
+  "broad_original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "control_source": {
+    "path": "review/work/P7_EVAPORATION/jt_quantum_gravitational_functional_controls_v01.py",
+    "sha256": "5e29f0379291b54a33a41688f11958805cc25718d997ca861f8e37897586b532"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_quantum_gravitational_functional_controls_v01.json",
+    "sha256": "53036ef4eadba33b71ef07a8db784ca7223aee86a09a2ac6be78ef91f0455f15"
+  },
+  "critical_scope_limits": {
+    "beta_and_observable_scope": "Freeze at fixed beta and a controls bounded detectors, not unbounded stress/ADM energies. Other beta(C) choices not excluded.",
+    "not_a_quantum_state_Gaussianization": "Only initial free bath and earned classical comparison use Wick/Gaussian purity. Whole interacting source stays non-Gaussian.",
+    "not_a_saddle_error": "Interaction-order remainder controls whole actual source functional, not gravitational steepest-descent/topology/analytic-continuation physical completion.",
+    "original_criteria": "No all-state point-Hamiltonian gate added; no original point/source duty removed. No original physical atom promoted.",
+    "quantitative_numerics": "Three known actual JT two-point primitives + one earned classical nested point-source witness; no full quantum-JT F22 numeric value. Analytic tails/bounds evaluated in floats, no interval quadrature/asymptotic threshold certificate.",
+    "source_matching": "Fixed a large-C order is now ruled out for specified actual source/point family. Joint a(C)/delta(C)/source scaling and physical work/phase/both-port return remain unpaid."
+  },
+  "discriminating_controls": 7,
+  "exact_identities": 9,
+  "finite_bath_Wick_cases": 3,
+  "finite_complete_two_copy_seam_cases": 1,
+  "finite_whole_function_cases": 5,
+  "fixed_heat_budget_rows": 7,
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "gravity_kernel": {
+    "path": "review/work/P7_EVAPORATION/JTQuantumDysonGravityKernel_20261110_v01.md",
+    "sha256": "fe4d651b9bde8f3705a0d7230ec871d3d829ea8d99f12196f037328d79151e33"
+  },
+  "impact_classification": [
+    "direct_target_gain_whole_actual_quantum_source_to_gravity_observable_return",
+    "strategy_changing_actual_semiclassical_source_mismatch_obstruction"
+  ],
+  "independent_reviews_started": 0,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_external_lookups": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Construct the ACTUAL physically matching JOINT heat/source/semiclassical return for the SAME R-free JT-Dirac/bath model and ORIGINAL nested receiver. Fixed positive a followed by large C is now PROVED to freeze the actual bounded readout and to miss an earned nonvacuum point-source F22 witness. Choose and justify a(C),delta(C),N(C),beta(C), controller/observation and normalization, then prove the actual finite-receiver/source/clock/work/phase return with a uniform error (both gravitational ports when used). The freezing budget is a diagnostic, not proof that aC->0 or another guessed scaling works. Use the now-paid WHOLE JT spectral/contour functional and actual source Ward/UV/semiclassical laws; earn any needed renormalized contact prescription, real-time cancellation or saddle estimate. Do not add more fixed-a coefficient examples, naive complex Brownian clocks, Wick of averaged gravity, arbitrary emitters/priors or repeated accepted reviews. Do not impose an all-state point-Hamiltonian limit as an extra gate if the unchanged finite-observable criterion has a faithful sufficient return; REQUIRED source/point limits remain tracked. Then pay the actual mixed gravitational saddle/continuation/uniform remainder, original topology/finite-island/source-independence/observer/Einstein/validity/C4 duties. No paperwriting.",
+  "novelty": "No priority claim for imported JT primitives or general laws; assembled full source return and scoped actual freezing/mismatch construction derived here.",
+  "old_scientific_producers_or_reviews_replayed": 0,
+  "original_classical_nested_witness_cases": 1,
+  "original_requirements_waived": false,
+  "parents": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_DIRAC_HEAT_BOUND_AND_AMPLITUDE_REMOVAL_RETURN_v01.json",
+      "sha256": "8822d19c52bf5accbbb2bdfd0618341e51a92daea682d370a71ed689ba8c2106"
+    },
+    {
+      "path": "review/execution/P6_JT_DIRAC_HEAT_R_REMOVAL_20261110_v01/INTEGRATION_CHECK.json",
+      "sha256": "e030f02cb397e222e8a945dd56dd59ae2fed2da22d584d8b26bb93edc8872884"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_REGULATED_QUANTUM_SOURCE_AND_MEASURE_APPLICABILITY_RETURN_v01.json",
+      "sha256": "6a97422bee3ef86668c2ed4a38965bb058b05fab1ce02c7134832e614e082ca0"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/JTQuantumCanonicalContact_20261110_v01.md",
+      "sha256": "586be912958ded2cc556c94642712730a78e59b370acb70227a5e3104c4e8450"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/JTQuantumGravityMeasureReturn_20261110_v01.md",
+      "sha256": "97a9f8fd3437e77eeae65a303f3d87f26cc265a971f0e2a9b8be054de05adbf8"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_FINITE_JUNCTION_AND_EVAPORATION_CLOCK_RETURN_v01.json",
+      "sha256": "765b7d9757dc2e95cbd2b50634072ec0dbe0393580b310581503943b9ca1df56"
+    }
+  ],
+  "primary_receipts": {
+    "path": "review/work/P7_EVAPORATION/jt_quantum_dyson_gravity_20261110/MANIFEST.json",
+    "sha256": "6b320c7880e2ec3710f36c7d150a7038f6d095804f4d155740e1333cfe7682eb"
+  },
+  "proved_returns": {
+    "actual_all_coupling_freezing": "||V0 U0 Psi0||\u00b2<=N r_delta\u00b2 B_C; full-left Duhamel gives state norm departure<=I_lambda sqrt(N)r_delta sqrt(B_C), without Gronwall or a truncation. Physical F22-vacuum difference<=8 times that departure. Fixed a,beta and polynomial scales freeze bounded detectors exponentially C.",
+    "actual_complex_arcs": "z_j=2a+i(u_j-u_(j+1)), closing z_k=beta+2a+i(u_k-u_1), sum beta+2ak; initial Z(beta) unchanged. Empty word1, singleton0, per-flavor charge selection.",
+    "actual_spectral_primitive_and_tail": "Known JT Gamma_half two-point integral calibrated at three actual parameter choices; positive min(s,t) bound gives analytic Gaussian spectral tail formula. Floating quadrature is sanity only, not a certified integration or full quantum F22 value.",
+    "actual_vertex_and_bath": "Original hopping becomes +i Gamma_G Q for either eventtype; even-k i/parity phases cancel before ordinary gravity trace. Backward order reversed, (+i)^m(-i)^n. Bath Wick uses BOTH P_B and I-P_B in original order; matrix-unit annihilator list reversed. No gravity Wick or supertrace.",
+    "earned_gravity_continuation": "Actual heated trace-Lp formula proves holomorphy on Re z_j>0; full PW/K real disk sewing and ordered Dirac data identify its unique continuation. Complete canonical half-disk overlap includes vacuum and ALL primary sectors and is absolutely convergent in that prescribed overlap form.",
+    "exact_source_field_conventions": "Q+=Ta charge-1, Q-=Ta* charge+1; bath partners b*,b; one actual (4pi C)^-1/2 unit-primary factor per gravity vertex.",
+    "fixed_heat_source_suppression": "nu_\u00b1<= [2/(pi a)]exp[a/(24C)][beta/(beta+2a)]^(3/2) exp[-4pi\u00b2aC/(beta(beta+2a))]. No charge-conjugation equality assumed.",
+    "no_insertion_and_baseline": "Identity insertion exactly1, all nonconstant commutators zero. Zero-vertex physical receiver is actual restricted sea-vacuum purity product, generally not1. No per-term shifted normalizer or overlap ratio.",
+    "original_nested_physical_receiver": "Banks may overlap and E_A subset E_B is explicit. Raw infinite spectator factor is removed ONLY by separate FULL-copy parity projection in actual source sandwich; even finite matrix units then give exact bath functional. Late-bank covariance retained.",
+    "strict_nested_original_mismatch": "For earned fixed-N point family E0/C->2pi\u00b2/beta\u00b2, normalized clock tends tanh(pi u/beta)/(pi/beta). Real disjoint early bumps give eta=(e-i l)/sqrt2 in occupied-ket convention and P_s=.5+2b_s\u00b2, P_vac>P_thermal. Later bank includes eta and a fixed finitely translated real zeta; its exact purity=.5P_s+2|c_s|\u00b2+4|c_s|^4. Thermal cross decay yields strictly positive nested F22_vac-F22_point gap. Fixed-heat quantum limit therefore fails this original readout.",
+    "whole_functional": "Exact complete physical four-copy F22 has Z(beta)^-4 and actual JT coefficients at all orders/couplings. Heisenberg latest-time commutator innermost; total-degree K tail <=(8Lambda)^(K+1)/(K+1)!, Lambda=N M_a r_delta integral|lambda|."
+  },
+  "recorded_utc": "2026-11-10T19:41:35.486104+00:00",
+  "review": "Distinct root/source/bath/freezing self-review. A proposed disjoint witness was rejected before freeze; original strictly nested two-mode covariance and occupied-ket sign retained. Latest-inner noncommuting contour, raw spectator scope and fixed Z checked. No accepted parent review or new independent milestone review repeated.",
+  "schema": "jt-full-mixed-gravitational-functional-heat-freezing-return-v1",
+  "scope": "Actual R-free canonical JT/free-Dirac/bath model, fixed a>0,delta>0, beta>0, finite N/T. ORIGINAL strictly nested receiving banks retained. Fixed-heat large-C no-go proved for stated family; joint source/UV/semiclassical/saddle returns unproved.",
+  "six_birds_certificate": {
+    "applicability": "Same H,C,beta,lambda,physical u and Ta; actual graded hats retained until cancellation. ORIGINAL E_A subset E_B retained; seam pairs are disjoint copies, banks need not be disjoint. Positive real arcs and full source sewing identify true JT kernels.",
+    "construction": "Full forward/back source words -> whole normalized gravity kernels G_k, correct complex arcs and ordered NS vertices; finite physical even matrix-unit seam with occupied/empty bath contractions; complete sum with uniform tail. Thermal ratio then controls actual free-source vector norm nonperturbatively.",
+    "exact_unpaid_input_before": "Actual source lacked full gravitational coefficient/seam/normalization return; smooth source formulas did not supply its physical limit.",
+    "independent_laws": "Actual canonical field/string JT disk sewing and complete half-disk spectrum, bounded actual T_a, trace-Lp holomorphy, initial free-bath CAR Wick, exact bounded-derivation Dyson and full-left Duhamel.",
+    "moves_before_construction": "P3 preserve contour/fermion order; P4 positive-real heat arcs before continuation and test actual limit order; P5 retain complete quantum gravity word and original nested receiver; P6 exact whole-function and actual-state budgets.",
+    "original_endpoint": "Original continuum same-source normalized mixed boundary observable with controlled gravitational saddle/limit and uniform remainder.",
+    "remaining_return": "Physically matching JOINT cutoff/source/semiclassical and actual gravitational saddle/continuation/uniform remainder; original topology/row/independence/observer/Einstein/C4.",
+    "return": "Full finite-cutoff gravitational readout with (8Lambda)^(K+1)/(K+1)! error, plus exact fixed-heat all-coupling state freezing and strict nested point-source mismatch."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_MIXED_GRAVITATIONAL_FUNCTIONAL_20261110_v01/SOURCE_PINS.json",
+    "sha256": "b616b8b54de1fe14375a08675cedf224c95fc074264209d2887e0245af288f13"
+  },
+  "status": "proved_actual_full_fixed_cutoff_gravitational_functional_and_semiclassical_limit_order_obstruction",
+  "whole_functional": {
+    "path": "review/work/P7_EVAPORATION/JTQuantumMixedGravitationalFunctional_20261110_v01.md",
+    "sha256": "6424fc552586564000f03c9baba8b0f1c8eea87cf6ef42483102678840b5fd4c"
+  }
+}

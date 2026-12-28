@@ -1,0 +1,33 @@
+{
+  "artifacts": {
+    "certificates/lifetime_exit_v1/models.json": "737d63dbcf30c170396cb30daefa10de83f4a44a69a319219e4e11081901542c"
+  },
+  "sources": {
+    "lean/SixBirdsBH/Singularity/Calibration.lean": "b118044624b51a43a79353ea1b603af207cbbc5b50ea474af3394dacad0a878a",
+    "lean/SixBirdsBH/Singularity/Controls.lean": "0c8431278d38fd58023eda153861952aa9c0e1b7357df57377bc6306b9aa923c",
+    "lean/SixBirdsBH/Singularity/Crowding.lean": "9889c0aad6164a375ca4371572e96134657b2f24f6691e2b01041f412d8f0c97",
+    "lean/SixBirdsBH/Singularity/CurvatureReturn.lean": "04ca3cccb672f288ce59374b37de37072a5e1cdd926bf5775963ae8c9b0b6980",
+    "lean/SixBirdsBH/Singularity/Finite.lean": "1d39f602d033d7ab1e7bfaadb9f4d00057617023adf8fc7b6ba749b3d38a61b2",
+    "lean/SixBirdsBH/Singularity/Imports.lean": "1974b655663be5dc4b8c2d814fccb5653d62a6646ba7de743aa75419c8cbdc47",
+    "lean/SixBirdsBH/Singularity/LastRound.lean": "3c98be7c46b56ce53c64649e8311e0e9071d6e939f38d449112093e6f3e357b9",
+    "lean/SixBirdsBH/Singularity/LifetimeExit.lean": "5e406f08e1c22ea83b6f7266552f219c148387e2ae1311a7d8baae3d7d1be675",
+    "lean/SixBirdsBH/Singularity/OperationalCalibration.lean": "811512c7165dcde886ce93212d2d9547e11c3d89d6ca13ec5756bc9b3adfb7ef",
+    "lean/SixBirdsBH/Singularity/OperationalCalibrationAudit.lean": "80c0441e1f6950466c0a1a9522a1970046ce2191961be47dbfc1881f117428bb",
+    "lean/SixBirdsBH/Singularity/Sustainable.lean": "b9a6d01b96818de1b8faca4227a11acf18a3a1d2588da364c6136bb238f123d4",
+    "lean/SixBirdsBH/Singularity/TheoryReturn.lean": "83dbcaa9ab6894104b879a555c3d0f619616e46b2778880c92681bc0757923f5",
+    "lean/vendor/selfcarried/EffectiveReceipts/Basic.lean": "05220db3c72f2de811ab8c40d40a170e8665af65095611080a5d5932d11892c3",
+    "lean/vendor/selfcarried/EffectiveReceipts/Closure.lean": "d63adfa9a0a9f21fbb242bc218bb1baa1858822c5b86143b01b6f18196ada2d0",
+    "lean/vendor/selfcarried/EffectiveReceipts/Derivation.lean": "a00bcf64d99aa7dcbdfde625fe8a6e2952b081c71f102675c8c5195e93c1b362",
+    "lean/vendor/selfcarried/EffectiveReceipts/FiniteSupport.lean": "fed2914a52217e9615e715f5e685b784991b614c3545578ca4830e9ccde14621",
+    "lean/vendor/selfcarried/EffectiveReceipts/Rules.lean": "74e9fd04c59e3dda1cd32025e3f8ee884978e1435bd032a6ea4d45e97a538e71",
+    "lean/vendor/selfcarried/EffectiveReceipts/Stages.lean": "0bc5491ad523f6db103166ffc71a3f307e5a2b005c113590728910fa9a5b164c",
+    "lean/vendor/selfcarried/SelfCarried/Operational.lean": "c86a9aec8fa5315b5d766195a563def31a2109c4e861f57518d4c846c7dfa481",
+    "lean/vendor/selfcarried/SelfCarried/Rules.lean": "c1bffe3fb170174c495a87b15113bf354ff4a0f496456dad58d8046358a61216",
+    "lean/vendor/selfcarried_manifest.json": "8d76d0de7b25e481d4917f3fd2f9ae52cfe35ddba5c304c7106bbbf4211edded",
+    "scripts/check_lifetime_exit_models.py": "ab6d4587523ad0e1fa49217c708139f0b0e4fecf2d9c8c239559e215a879eee7",
+    "scripts/run_lifetime_exit_models.py": "1ed7f6e0f47c41e78afba38fe1d9a52d05f6ee58f0452096beb546fe0825ba7c",
+    "src/six_birds_bh/__init__.py": "15b10be2e6920d1f086221fc93d3842b374e5df6743406720ed2eaa35afebf5a",
+    "src/six_birds_bh/lifetime_exit.py": "1026677b02370307de6a7e5107ac64e19b004f27f4b004d1120b40ac110127ce",
+    "tests/test_lifetime_exit.py": "cd772f190ddcac5466c49ba3fd752527a96c1b86326960d4bce3e5e142406409"
+  }
+}

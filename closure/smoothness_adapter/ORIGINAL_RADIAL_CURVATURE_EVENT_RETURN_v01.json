@@ -1,0 +1,83 @@
+{
+  "schema": "original_radial_curvature_event_return_v1",
+  "id": "ORIGINAL_RADIAL_EARLY_CURVATURE_EVENT",
+  "accepted_utc": "2026-11-13T10:18:15.846519+00:00",
+  "status": "PROVED_AT_ORIGINAL_REGULATED_RADIAL_NONLINEAR_EVENT_GRADE",
+  "parent_obligation": "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+  "parent_full_obligation_complete": false,
+  "statement": "Fix the original regulated semiclassical initial/source/formation-shell family, physical resources and total gamma>0. For all sufficiently small original eta satisfying the explicit known-data scalar tests, the actual source-compatible radial metric/dilaton/CFT development reaches eta²|R_g|>=1 at a core point by v0+2a log(1+(136/gamma)eta^(-7/4))<1/8, with a=eta^(3/4),v0=2sqrt(alpha),alpha=gamma eta². No unproved future flux, old-shell, clock or no-fold premise remains in this model theorem.",
+  "quantifiers": "Fixed original source/resources/total gamma>0 first; all sufficiently small original eta satisfying explicit known-data scalar tests. Actual DF/Ref/ORIGINAL_E_F inputs retained through their uniform source constants.",
+  "regularity": "Original positive thin formation/reflection shell; continuous metric/dilaton, finite one-sided null jets and bounded sector curvature, with event at a sector point or one-sided trace. No commonC2 value at shell is asserted.",
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/monotone_velocity_global_attempt/WholeCoreCurrentBudgetAndActualThreshold_v01.md",
+    "sha256": "733ae386b2d481d9e4de1b7a53e26e5502cacf1e8dd01a3f8496fb7a93bc456b"
+  },
+  "candidate": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/ORIGINAL_RADIAL_CURVATURE_EVENT_CANDIDATE_v01.json",
+    "sha256": "f09a96a304951288e1193011c6da7a49e7fdc7aaadc6ee40d8ce9adab9f19f54"
+  },
+  "evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/monotone_velocity_global_attempt/WholeCoreCurrentBudgetAndActualThreshold_v01.md",
+      "sha256": "733ae386b2d481d9e4de1b7a53e26e5502cacf1e8dd01a3f8496fb7a93bc456b"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/MonotoneNullVelocityChartReturn_v01.md",
+      "sha256": "4b9a2aa7d5cfd328bb0c393440f3d7a0ea436a29d0ce5b3a8edd4b7e5a26e5c4"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/FirstCurvatureEventContinuationReturn_v01.md",
+      "sha256": "9ebf2672ebb7babcd9ec343a7b0177f11bb29479820f01a0ceeb3dc23780e258"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/corner_birth_20261113/ActualSmallCornerBirthAndAnnulusAdmission_v01.md",
+      "sha256": "ff8e289577d1b98a026a62629418c2f3cc82b403b27fcd1353ff0063dc445542"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/ActualFreshInterfaceNativeBounds_v01.md",
+      "sha256": "84e76ec2e5c083328fc630bd0565f4ed69f1c2245a4cc3ae1355306f472478fa"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/weighted_core_return/FixedCoreRadiusInteriorThresholdReturn_v01.md",
+      "sha256": "9c33923becce60a1e06743882a4aca0a8567c7d9fc0f2c2e0aac906fc857b148"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/MonotoneNullVelocityChart_exact_checks_v01.json",
+      "sha256": "4fa0b3d3711686775adacf0e9d31cc31abe30863494d24e226503474dfde511c"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/global_continuation_20261113/WholeCoreBootstrap_exact_checks_v01.json",
+      "sha256": "33626fc958272b09a8a1a3122e77083a56f3d08c2fa95a8f3d925fc8842643d9"
+    }
+  ],
+  "independent_acceptance": {
+    "path": "review/P9_ORIGINAL_RADIAL_CURVATURE_EVENT_ACCEPTANCE_20261113_v01.md",
+    "sha256": "93132b977b4b25195893f2cbd3df8c29ea766dd15f3ce03b121a9af2663a6162"
+  },
+  "accepted_inputs": [
+    "Original action/cofinal core relation and actual early full-footprint free-state admission",
+    "Accepted complete source-functional metric/dilaton Ward relation and physical current laws",
+    "Actual prefront source/metric data and finite source bounds uniform over original DF/Ref/ORIGINAL_E_F",
+    "Accepted regular-centre/positive thin-shell local carrier at bounded-sector-curvature grade"
+  ],
+  "mechanism": [
+    "Physical y=r_v/Gamma is strictly monotone on the entire core even when radius folds.",
+    "Exact whole-y Q budget has an integrable physical-velocity majorant, including shell and axis.",
+    "First-event Riccati/velocity/radius bootstrap and original regular-centre/null continuation earn actual future current/geometry.",
+    "Actual reflected-side signs and proper-clock decay amplify the exact weighted shell mass to the invariant cap."
+  ],
+  "no_unpaid_future_Q_or_no_fold_premise": true,
+  "mechanization": "Written analytic theorem with independent acceptance and focused exact algebra/arithmetic checks; no new Lean export or PDE numerical trajectory.",
+  "not_claimed": [
+    "Post-threshold continuation, singularity, global evaporation or endpoint",
+    "Four-dimensional curvature/state identification",
+    "Late full-footprint apparatus/collector applicability",
+    "Whole-radiation identification or external positive C4",
+    "A new Lean theorem or original85 closure"
+  ],
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_models": 0,
+  "new_Fable_calls": 0,
+  "accepted_reviews_repeated": 0
+}

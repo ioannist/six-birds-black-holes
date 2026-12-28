@@ -1,0 +1,97 @@
+{
+  "accepted_inputs_carried": {
+    "bridges/replica/gravitational_return/MICRO_SOURCE_AND_EIGHT_POINT_RETURN_v01.json": "081a9b80509f74ab491446da1f437f2d05816ccc86b1bfd1ed0c993b07be8672",
+    "review/work/P6_REPLICA/CanonicalJTAnalyticMixedPotential.md": "512fecc90f3279cc07408318e1e9499fe032364ea9e1913fea29ca12c06c47da",
+    "review/work/P6_REPLICA/CanonicalJTMixedQSourceDisintegration.md": "84a9eed0d3ff701630459227a422f8a5fb5e3e46e750a92a75a89bfd68f30f06",
+    "review/work/P6_REPLICA/source_selection_global_obstruction_v01.md": "8f192220b5c69e44a06575dc81e94a9953113d170e799c76ac24fc01896e4b90"
+  },
+  "accepted_results": {
+    "exact_evaluated_cost": "L_T(G_n)=20+A_n/4-D_n ->20 with explicit O(n^-1/2) bounds, distinct native/compressed-root Mehler kernels, and no moving source.",
+    "exact_scope": "The full MS entire coefficient-norm series remains well defined after affine substitution. Its actual cost/sign and global selection remain unproved; stronger analytic A-packet norms are not excluded.",
+    "nonclosability": "No closable scalar affine-cost functional or A-degree-independent evaluation bound exists on this native grade2 L2 core.",
+    "true_native_null_sequence": "G_n=W2[(1-(u-v)^2/4)^n(1-(v-w)^2/4)^n] is even/selfadjoint, native grade2 with the actual conditional cap removed; ||G_n||2<=KW sqrt(2pi(1+q\u2074)/n)->0."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T04:56:46.470079+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_AFFINE_NATIVE_GRADE2_REVIEW_v01.md": "17c872d8b7b319a58ce807bf14c9b1c58b9d3b40b74a19b71657b9c1cb798471",
+    "review/execution/P6_AFFINE_NATIVE_GRADE2_ACCEPTANCE_INPUT_20261107_v01.json": "ca69039327cad9cf9e3177d88a22464fa92fefd4931b4ab362beed41e998eaac",
+    "review/work/P6_REPLICA/source_selection_affine_Bgrade_resummation_v01.md": "5172daf4d732e8eff6354acd14c882ca5a23a5fb79d1f8161510989ebdffb420",
+    "review/work/P6_REPLICA/source_selection_affine_grade2_controls_v01.json": "8df515e43084bf57cc0e2540376f56c7fa74db51fb3cba0b4a0b657acc9a65e1",
+    "review/work/P6_REPLICA/source_selection_affine_grade2_controls_v01.py": "9c1834f11813130031bf3a3cbc4181609bfb6a59cb354d2669a3d3df1323d163"
+  },
+  "before_after": {
+    "after": "Its Hilbert-only evaluation bridge is explicitly false at even grade2; any usable resummation must earn additional A/root regularity and actual-potential summability.",
+    "before": "B-count native resummation was a candidate replacement for the stopped raw-word action tail."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "cap_and_translation_ablations": true,
+    "command": "python3 review/work/P6_REPLICA/source_selection_affine_grade2_controls_v01.py",
+    "execution": "33d7cd",
+    "exit_code": 0,
+    "identity_cases": 3,
+    "status": "PASS",
+    "true_metric_cases": 2
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "strategy-changing evidence: blocks the proposed native B-grade L2 off-source evaluation route; no original positive physical atom is discharged",
+  "independent_review": {
+    "accepted_parent_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_AFFINE_NATIVE_GRADE2_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "17c872d8b7b319a58ce807bf14c9b1c58b9d3b40b74a19b71657b9c1cb798471",
+    "verdict": "ACCEPT"
+  },
+  "new_Lean_builds": 0,
+  "new_Lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Resolve the genuinely JOINT positive source and normalized mixed gravitational joining, retaining the SAME native mixed law, physical D/S0, clock and HH readouts. The current bounded analytic repair must establish summability/evaluation of the ACTUAL full MS potential and a usable affine cost, or stop; a new generic norm alone is not a target gain. Native B-grade L2 alone is now EXCLUDED as an off-source affine-action evaluation bridge, even in selfadjoint even grade2; do not retry grade-only inverse/triangular pricing. Do not polish paid scalar JT/fermion-family/full-S results or restart stopped raw-word heads. Preserve all-genus mixed JT/Einstein and uniform saddle, physical formation/evaporation/radiation/observer duties, matched finite/island rows, source independence/exposure and external C2/C4. No paper writing.",
+  "not_proved": [
+    "Full affine action cost sign",
+    "Native selection by original compact mixed-MS Gibbs candidate",
+    "Full mixed normalized JT/Einstein/UV and uniform saddle return",
+    "Physical formation/evaporation/clock/radiation/observer recognition",
+    "Matched supported finite and island rows",
+    "Source independence/exposure",
+    "External C2/C4 delivery/applicability",
+    "Full original goal"
+  ],
+  "novelty": "Unverified against the literature; nonclosability and Gaussian domination are standard tools, not claimed discoveries.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; accepted pure-H child only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "parameters": {
+    "Q": "(q,q\u00b2,q\u2074)",
+    "X": "A/(2sqrt5)",
+    "affine_tuple": "(A/2,B/2+2sqrt5 I)",
+    "potential": "SAME entire mixed MS potential, not evaluated here",
+    "q": "4/5"
+  },
+  "schema": "accepted-affine-native-grade2-evaluation-return-v1",
+  "scope": "Original q=4/5 mixed-Q source; nonclosability of the original affine-cost evaluation on even selfadjoint native B-grade2 L2",
+  "status": "accepted_component"
+}

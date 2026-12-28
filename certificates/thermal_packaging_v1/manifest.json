@@ -1,0 +1,22 @@
+{
+  "artifacts": {
+    "certificates/thermal_packaging_v1/models.json": "a41790fe3b9c8be2e53654be27f24cac52662635c00be1c00c1ce9d5445cff4a"
+  },
+  "sources": {
+    "docs/sources/P40_THERMAL_PROMOTION.json": "53a981bb95d705278c8860f0615534e2b9e6b2e402656d5f14f93bb6308313b5",
+    "docs/sources/P40_THERMAL_TOY_CONSTRUCTION.json": "58756838f3d188b59d9577f999520e81231d2a639eb49cc455c69636f92a73f5",
+    "lean/SixBirdsBH/Dictionary/NumberBoltzmann.lean": "e64f101dfd5278ac4750a9416633c289d49b165dedd3d2ebff3204cb02e010e9",
+    "lean/SixBirdsBH/Dictionary/NumberEnergy.lean": "34531f8c8f47907137c422759a9dacdd35b31b9b8f693099eaeb33fda8cac6d9",
+    "lean/SixBirdsBH/Dictionary/ThermalHost.lean": "820d451377ef77511c41a2020bf5e6ef46fa2935b0b750411a7b8b4d7e9ce263",
+    "lean/SixBirdsBH/Dictionary/ThermalNative.lean": "4416962a3aee4a4d6cf8cf2f4f5c9f1c5d2be89dcac1fb69a568b759725d011a",
+    "lean/SixBirdsBH/Dictionary/ThermalPackages.lean": "1c27a1bb35b4b9cc1121f3bd9e221145fc9d759fe99e7039d79dcc7ae2931e45",
+    "lean/SixBirdsBH/Dictionary/ThermalPackaging.lean": "84160587d72be97c03aa2c217cbe65118d8781b9f40f2825ac2057b2c22bd554",
+    "lean/SixBirdsBH/Dictionary/ThermalPreparation.lean": "de6aff17c1a42b245cb874c0cf053cfa29a2149785b0aedd78418f100691d8fe",
+    "lean/SixBirdsBH/Dictionary/ThermalReset.lean": "71ceda4e5e56ba2aa290feb976252e2608594b52424906abb1cd3f518cb527b2",
+    "review/exploration/P39_H4_SOURCE_SELECTION.json": "ef8f78d118f6c5d6756fcf65b9f4078d4c782dd25c55e865a76f5dd2587558e1",
+    "scripts/check_thermal_packaging_models.py": "e1ba0d6c4756c26e86ad23382cb4382710c3f6e64aa32d0226596c387011232b",
+    "scripts/run_thermal_packaging_models.py": "a1b1fbdfd494ad08cb58b3546f9689388b6015efc480c3b4a410263c2ff6e254",
+    "src/six_birds_bh/thermal_packaging.py": "b908030fbd665f0509ddbb9602d1a0e40ca806b642e29606c922e1be2cfd3046",
+    "tests/test_thermal_packaging.py": "5b116e8c106bd9fa736502ad32d5331738bbe6c365b927469a8d9242df2424ca"
+  }
+}

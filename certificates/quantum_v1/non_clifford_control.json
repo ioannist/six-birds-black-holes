@@ -1,0 +1,170 @@
+{
+  "catalog": [
+    {
+      "entropy_bits": 0,
+      "formation": 0,
+      "purity": "1",
+      "radiation_density": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "entropy_bits": 1,
+      "formation": 1,
+      "purity": "1/2",
+      "radiation_density": [
+        [
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "entropy_bits": 0,
+      "formation": 2,
+      "purity": "1",
+      "radiation_density": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    },
+    {
+      "entropy_bits": 1,
+      "formation": 3,
+      "purity": "1/2",
+      "radiation_density": [
+        [
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "1/2"
+        ]
+      ]
+    }
+  ],
+  "current_entropy_bits": 0,
+  "gate_word": [
+    {
+      "name": "sdg",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "h",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "tdg",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "h",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "s",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "h",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "cx",
+      "wires": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "h",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "sdg",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "h",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "t",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "h",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "s",
+      "wires": [
+        1
+      ]
+    },
+    {
+      "name": "cx",
+      "wires": [
+        1,
+        0
+      ]
+    }
+  ],
+  "intrinsic_deficit_nats": {
+    "log_prime_coefficients": {
+      "2": "1"
+    }
+  },
+  "radiation_wire": 0,
+  "registers": {
+    "k": 2,
+    "m": 0,
+    "n": 2
+  },
+  "schema_version": 1,
+  "scope": "Exact Python fixed Clifford+T word control. It refutes unitarity-only catalog spectral invariance; no generic Lean gate compiler or asymptotic statement is claimed.",
+  "uniform_next_entropy_probabilities": {
+    "0": "1/2",
+    "1": "1/2"
+  }
+}

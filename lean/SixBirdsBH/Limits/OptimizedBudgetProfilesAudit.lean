@@ -1,0 +1,62 @@
+import SixBirdsBH.Limits.OptimizedBudgetProfiles
+
+/-! Only the newly derived physical profile branches and their new proof
+components are queried; previously accepted public-root audits carry forward. -/
+
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volume_pos_of_positive_time
+#print axioms SixBirdsBH.Limits.OptimizedBudget.log_rate_of_succ_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.nonzero_label_log_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volumeMean_pos
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volumeMean_log_identity
+#print axioms SixBirdsBH.Limits.OptimizedBudget.blank_fraction_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.volumeMean_log_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.normalized_le_implies_le_floor
+#print axioms SixBirdsBH.Limits.OptimizedBudget.floor_lt_of_normalized_lt
+#print axioms SixBirdsBH.Limits.OptimizedBudget.budget_converges_from_floor_tails
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_blank_fraction_limit
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_mean_log_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_threshold_below
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_threshold_above
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_profile_in_probability
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_operational_profile_in_probability
+#print axioms SixBirdsBH.Limits.OptimizedBudget.mean_eventually_le_exp
+#print axioms SixBirdsBH.Limits.OptimizedBudget.mean_inv_eventually_le_exp
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_lower_exponential_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_upper_exponential_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.SupportConcentration.support_mean
+#print axioms SixBirdsBH.Limits.OptimizedBudget.SupportConcentration.support_centered_square
+#print axioms SixBirdsBH.Limits.OptimizedBudget.SupportConcentration.support_tail
+#print axioms SixBirdsBH.Limits.OptimizedBudget.SupportConcentration.pauli_support_moments
+#print axioms SixBirdsBH.Limits.OptimizedBudget.SupportConcentration.pair_support_moments
+#print axioms SixBirdsBH.Limits.OptimizedBudget.SupportConcentration.pauli_support_tail
+#print axioms SixBirdsBH.Limits.OptimizedBudget.SupportConcentration.pair_support_tail
+#print axioms SixBirdsBH.Limits.OptimizedBudget.OrbitSupportConcentration.single_orbit_support_tail
+#print axioms SixBirdsBH.Limits.OptimizedBudget.OrbitSupportConcentration.anti_orbit_support_tail
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_support_upper_tail
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_coherent_support_upper_tail
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_support_threshold_above
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_coherent_support_threshold_above
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_weighted_layer_entropy_bounds
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_truncated_entropy_bounds
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_volume_pos
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_volume_entropy_bounds
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_volume_log_sandwich
+#print axioms SixBirdsBH.Limits.OptimizedBudget.log_sixteen_eq_four_log_two
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_volume_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_half_cast
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pairVolumeMean_pos
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pairVolumeMean_log_identity
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_half_log_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pairVolumeMean_log_rate
+#print axioms SixBirdsBH.Limits.OptimizedBudget.qary_sixteen_peak
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_exponent_cap
+#print axioms SixBirdsBH.Limits.OptimizedBudget.pair_exponent_one_negative
+#print axioms SixBirdsBH.Limits.OptimizedBudget.classical_exponent_one_negative
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_highformation_below
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_coherent_highformation_below
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_classical_highformation_profile
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_operational_highformation_profile
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_coherent_highformation_profile
+#print axioms SixBirdsBH.Limits.OptimizedBudget.end_clock_uniform_budget_bound
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_end_clock_eventually_zero
+#print axioms SixBirdsBH.Limits.OptimizedBudget.original_end_clock_in_probability

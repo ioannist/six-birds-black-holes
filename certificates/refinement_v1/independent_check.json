@@ -1,0 +1,17 @@
+{
+  "artifact_sha256": "e4906bd420ccc3ec89dd5d095fa8bba56210ca17d553bdc40f2ee95ebbd3ec52",
+  "checker_sha256": "4454cfc3b20a9e51e6b00827a49a16bcfd453ed937607a42eaf36933aa85c708",
+  "counts": {
+    "fixtures": 3,
+    "full_access_matrices": 203,
+    "source_clock_returns": 70
+  },
+  "full_goal_complete": false,
+  "original_larger_random_ensemble_or_limit_identified": false,
+  "rejected_corruptions": [
+    "changed_source_word",
+    "reference_state_changed",
+    "changed_cut_readout"
+  ],
+  "status": "PASS_INDEPENDENT_EXACT_REFINEMENT_MODELS"
+}

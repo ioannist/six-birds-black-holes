@@ -1,0 +1,15 @@
+{
+  "artifacts": {
+    "certificates/horizon_receipts_v1/models.json": "4a392a392a4838905731c325158a22c970c06bd515fea7e9c8c45c6c6647feea"
+  },
+  "sources": {
+    "review/exploration/P38_RECEIPTS_STANDALONE/Acquisition.lean": "d41a80f4535bd502f2bfd081e5acdd1d866834369dd8b562ef7f0afbe4f142dc",
+    "review/exploration/P38_RECEIPTS_STANDALONE/Main.lean": "b8dda592d87bf680528b688f63baa4b82d40fbb075820df4363cc1d4e92447d3",
+    "review/exploration/P38_RECEIPTS_STANDALONE/Native.lean": "32373f311170ce6c63eb2e0ad77cf7e1c937286fcb3f78869ad6c680771af85d",
+    "review/exploration/P38_RECEIPTS_STANDALONE/Verified.lean": "1cbfd092c12223921905a1bcd8feb01b87e7fe0af8ab99f04125322739607ab6",
+    "scripts/check_horizon_receipt_models.py": "2a66b68c68db05a88f639c89c6e0d956c57869269b22dae9100cf16ac57b5fd0",
+    "scripts/run_horizon_receipt_models.py": "065c415dbc00626c6a1128752818005bc8e2f7349d890ada44ba2ba29ba5b2d3",
+    "src/six_birds_bh/horizon_receipts.py": "66b120bfaf2327fa442df009c7570dc6423d9725100fe615f164223e58da4f0d",
+    "tests/test_horizon_receipts.py": "49bfc0232b0ab25909c0388cb6f6c65ce831d226fad583cfe522678817eef7b3"
+  }
+}

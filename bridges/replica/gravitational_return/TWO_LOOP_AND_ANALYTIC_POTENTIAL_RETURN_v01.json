@@ -1,0 +1,162 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/MICRO_SOURCE_AND_EIGHT_POINT_RETURN_v01.json": "081a9b80509f74ab491446da1f437f2d05816ccc86b1bfd1ed0c993b07be8672",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T07:17:38.177486+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_COMPLETE_VERTEX_AND_ANALYTIC_POTENTIAL_REVIEW_v01.md": "a81a8bcaad0c44e59bf66beeaf2fbbf3274481bcaa3481d0d07422a062cbe116",
+    "review/P6_REPLICA_TWO_LOOP_AND_CUT_LAW_REVIEW_v01.md": "a4c4a1c835d2ef2b479eb00f36b3121cb27294c183b18511ec243f94f2d9f25b",
+    "review/work/P6_REPLICA/AnalyticMixedPotentialControls.json": "efcc9ea355a5025329814bcebfe28fb87a41d046cc04532b6c7793972b85eb09",
+    "review/work/P6_REPLICA/CanonicalJTAnalyticMixedPotential.md": "512fecc90f3279cc07408318e1e9499fe032364ea9e1913fea29ca12c06c47da",
+    "review/work/P6_REPLICA/CanonicalJTAnnularNormalForm.md": "32708ab0fd42eba1f574748e21563108f32c9f7df2665244311565ec76c0120e",
+    "review/work/P6_REPLICA/CanonicalJTCompleteWiringCutLaw.md": "3625f124eb6de7d873126c89e71fd5ab32c1dcefbabc915d2edd91015ee0bd9e",
+    "review/work/P6_REPLICA/CanonicalJTEightPointTwoLoop.md": "90f40a72232b13d85ac1b8a735ef1b10e4574083974e1917978270c2f73ee67f",
+    "review/work/P6_REPLICA/TwoLoopRibbonControls.json": "c4f120188f886017b85d998685017b00a69315f9656ede108a0d66d6112b5cb1",
+    "review/work/P6_REPLICA/check_analytic_mixed_potential.py": "1e8133cc5b1cbce145382eda986aeb2b61ba4ffc980638a21ae5bb0ed5bf2f62",
+    "review/work/P6_REPLICA/check_two_loop_ribbon.py": "6865a74c5794ed369e7bfcce27f3b53ca30af839006070fbf95bc2a23dfb4bfa"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": "Prior accepted external evidence carries unchanged. No new owner poll, import, build or sibling mutation was needed for this component.",
+  "final_binding_check": {
+    "accepted_parent_reviews_repeated": 0,
+    "accepted_parent_scientific_replays": 0,
+    "actual_E4": "O_formal(epsilon^6); all-order/physical remainder unproved",
+    "actual_potential": "Physical epsilon Taylor bound at each fixed q<1; no uniform UV bound",
+    "checked_utc": "2026-11-06T07:18:01.154224+00:00",
+    "full_goal_complete": false,
+    "helper_terminal_exit_codes": [
+      0,
+      0
+    ],
+    "immutable_pins_checked": 20,
+    "mathematical_repairs": 0,
+    "new_distinct_bounded_acceptances": 2,
+    "new_science_helper_invocations": 2,
+    "original_continuum_atom": "unproved",
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "positive_compact_integral": "Exists; native large-D source selection unproved",
+    "status": "PASS"
+  },
+  "focused_checks": [
+    {
+      "command": "python3 review/work/P6_REPLICA/check_two_loop_ribbon.py --output review/work/P6_REPLICA/TwoLoopRibbonControls.json",
+      "counts": {
+        "actual_RIII_edge_countermaps": 8,
+        "actual_quartic_ribbon_maps": 12,
+        "capped_native_kernels": 1,
+        "complete_all_port_profiles": 2048,
+        "complete_four_strand_arrangements": 8,
+        "diamond_all_port_profile_comparisons": 3072,
+        "diamond_source_pairings": 4,
+        "six_port_two_loop_profiles": 64,
+        "through_native_kernels": 3
+      },
+      "invocations": 1,
+      "limits": "Exact finite graph diagnostics; continuous kernel equalities are proved in the note, not certified by counts.",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk_id": "0f9809"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 review/work/P6_REPLICA/check_analytic_mixed_potential.py --output review/work/P6_REPLICA/AnalyticMixedPotentialControls.json",
+      "counts": {
+        "complex_Gram_cases": 36,
+        "packet_and_physical_majorants": 6,
+        "scalar_physical_Cauchy_cases": 36,
+        "unit_circle_false_extension": 1
+      },
+      "invocations": 1,
+      "limits": "Floating diagnostics, not certified continuum enclosures or native source-equilibrium evidence.",
+      "status": "PASS",
+      "terminal_exit_code": 0,
+      "tool_chunk_id": "380463"
+    }
+  ],
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "physical_boundary": "A fixed-q potential remainder is not a physical E4 remainder, native equilibrium, genus limit or actual black-hole recognition.",
+    "previous_goal_turn": "Closed the fixed-q original mixed-q/chord higher-word gap and supplied literal positive finite matrices/HH/full receiving, plus actual E4 through first loop. Those accepted results carry unchanged.",
+    "this_goal_turn": "Target gain: the actual next E4 coefficient vanishes, and the bare potential now has a controlled physical-epsilon truncation at fixed regulator. Local complete-core/profile laws and the compact positive integral are enabling inputs for the remaining global/source-selection task."
+  },
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_COMPLETE_VERTEX_AND_ANALYTIC_POTENTIAL_REVIEW_v01.md": "Candidate independently accepts the capture-authored normal form and root analytic sections 1-3; own two-loop construction and root sections 4-5/cut law excluded.",
+    "review/P6_REPLICA_TWO_LOOP_AND_CUT_LAW_REVIEW_v01.md": "Capture independently accepts candidate two-loop construction, root cut law and root analytic sections 4-5; own normal form and root analytic sections 1-3 excluded."
+  },
+  "mathematical_repairs": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_import": {
+    "authors": "Miyagawa and Speicher",
+    "load_bearing_sections": "Special dual drawings and Example 4.3; Theorem 4.6; mixed Remark 5.4; Wick Proposition 6.1 and section 6 cyclic primitive.",
+    "paperclip_first": "No Paperclip tool was exposed; one primary arXiv PDF fetch was shared with both agents.",
+    "status": "verified_primary_applicability_at_stated_scope",
+    "title": "A dual and conjugate system for q-Gaussians for all q",
+    "url": "https://arxiv.org/abs/2203.00547v3",
+    "version": "v3, 5 December 2022"
+  },
+  "next_construction": "Prove a global cut-tagged forest/amputation identity for the actual eight-point matrix shortcut sum, including overlapping cuts and cyclic multiplicities; use the accepted local marked-core/profile laws as inputs, without inferring the identity from untagged moments. Then control the physical joining remainder. Separately establish native source equilibrium, a positive annular/S0/genus map and its UV remainder; the accepted thermal obstruction remains applicable to its stated regular prescription.",
+  "not_proved": [
+    "Global cut-tagged forest/amputation identity and all-order E4=0.",
+    "Controlled physical E4/annular graph remainder, width sum or uniform q->1 return.",
+    "Native mixed-q source selection as the dominant large-D equilibrium of the compact positive Gibbs integral.",
+    "Actual positive gravitational annular/genus/S0 completion and normalized mixed-boundary saddle return.",
+    "Original physical source/evaporation/clock/radiation, matched island/finite rows and independence/exposure duties, and external C2/C4 delivery."
+  ],
+  "novelty": "The primary mixed-q conjugate/Wick machinery is credited. Campaign-specific native-kernel normal form, two-loop cut comparison and explicit analytic/finite-action return are derived here; no literature-wide novelty claim.",
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": {
+    "actual_E4_two_loop_coefficient": "[E4]_(epsilon^5)=0; with accepted lower coefficients E4=O_formal(epsilon^6). Actual Gamma kernels, proper blocks, 12 quartic ribbon maps minus 8 sextic countermaps and capped/through shortcut classes are retained.",
+    "complete_wiring_cut_law": "Edge-partitioned complete strand wiring has the star port-cut profile; equal profiles allow exact replacement in every grafted graph. Explicit hypotheses and six-port no-internal-bridge condition retained.",
+    "fixed_q_analytic_potential": "Actual mixed potential is entire in bounded field variables and holomorphic for complex |epsilon|<1, with explicit Gram/packet majorants and tail bounds. At epsilon=q^4, Taylor remainder <=M_V(R,q) q^[3(P+1)]/(1-q^3), for each fixed q<1.",
+    "local_bare_vertex_normal_form": "At every formal order, actual marked complete B cores survive true Gram duality, whole-strand Wick caps and native ASC/Gamma amputation; v_(2m)^(p)=0 for p<m(m-1)/2. This is a LOCAL vertex theorem, not a global decorated-forest identity.",
+    "positive_compact_matrix_integral": "The real potential defines a finite positive Hermitian-matrix Gibbs law on the declared compact norm contour, with nonnegative boundary energy. Potential error delta pays action cost kappa=D^2 delta and TV<=min(1,exp(2kappa)-1). This does not identify its large-D equilibrium with the native source."
+  },
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "3dee44"
+  },
+  "primary_pins_sha256": {
+    "docs/sources/external/bozejko_speicher_funct_an_9408002v1.pdf": "0b816bb108568810f3d0a0041a46dfaf77fa9e2fd15ece0bcc501f4952b555bf",
+    "docs/sources/external/bozejko_speicher_funct_an_9408002v1.txt": "0db742143774fefd343f3143fc9b923edae19c671dcf608667caccad46400825",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.pdf": "74f8f1819e214134c0a9463dda95a0b947a7db0edd343b38368caf33f71f541c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "docs/sources/external/miyagawa_speicher_2203_00547v3.pdf": "4224280662acc8844e7b108bd4b3b055776f8a35d10c2053e9e586b5bff78729",
+    "docs/sources/external/miyagawa_speicher_2203_00547v3.txt": "216d9846436d7adb6f29c2899c70f5085ca8171ca2f84d18629f533cea1f7237",
+    "docs/sources/external/van_der_heijden_verlinde_xu_2511_08743v2.pdf": "7984a36b414ddd9ae8b15e96638f1fe0526f28bc99bb43d111324e2bdfbea2c3",
+    "docs/sources/external/van_der_heijden_verlinde_xu_2511_08743v2.txt": "6b630a8efb00e447bc92ea1c2269309f0cc768b6548357de28a37eb37b0d0e7b"
+  },
+  "schema": "bh-two-loop-and-analytic-potential-return-v1",
+  "scope": "Actual native formal eight-point residual through two loops, all-order LOCAL marked bare-vertex normal form, fixed-q analytic potential with physical crossing-order truncation control, and a positive compact finite-matrix integral. Global cut-tagged sewing, native equilibrium and gravitational completion remain unproved.",
+  "status": "component_accepted"
+}

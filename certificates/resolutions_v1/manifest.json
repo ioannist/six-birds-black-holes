@@ -1,0 +1,14 @@
+{
+  "artifacts": {
+    "certificates/resolutions_v1/models.json": "bf36a948d1176a9899a8682ed71f9c9fb1b3e58c5dce152433082415fbba3cf7"
+  },
+  "sources": {
+    "certificates/ensemble_v1/manifest.json": "e5321f3401882b338f0fa48a7005d6d6c30c67fb6e7cfe63333cad06644ea00f",
+    "certificates/ensemble_v1/models.json": "e5aba2fcb5452ac66fddf71e5e615b0601f763fbb169f705dace94bf364b47a5",
+    "scripts/run_resolution_models.py": "199911665f23be3d02ddcfb30503adfa31b67d69c34d1d7bed2bfdbb1682a9e0",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/information.py": "835bba11a9a2012d8f6319f88126e46d7029f54c345648b2322dfa0fce12d77c",
+    "src/six_birds_bh/replacement.py": "27fd7c6efe87df60833d7836f065c7678dc0e332e427aeebe906cf42a79b92e0",
+    "src/six_birds_bh/resolutions.py": "7e051db0561b69974bf56c90d9f241b4e802bb744fb7b58977557df5b9603ca2"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "original_gibbs_reset_waste_spectrum_return_v1",
+  "id": "ORIGINAL_GIBBS_RESET_WASTE_EXTENSION_SPECTRUM_OBSTRUCTION",
+  "status": "PROVED_OBSTRUCTION_AT_REFINED_ORIGINAL_GIBBS_PRESCRIBED_MATERIAL_GRADE",
+  "accepted_utc": "2026-11-13T12:23:21.401379+00:00",
+  "parent_obligation": "SMOOTH_WHOLE_FIELD_RADIATION_MATCH",
+  "parent_full_obligation_complete": false,
+  "statement": "For the actual fixed faithful stationary bosonic Gibbs initialization and an allowed refined finite realization of the SAME original source, at prescribed regular1+1 finite-material late-port grade, the original four ticks/all-Z context has a compact owned original-field reset-waste mode E_w. Every specified larger normal/type-I radiation algebra containing R4 and E_w, with arbitrary additional physical radiation and excluding the mathematical Gibbs purifier, fails equality with the native inserted spectrum on all supported actual records. The average native-minus-larger purity gap exceeds29p_star/64>0.",
+  "quantifiers": "Fix original source graph, bosonic hot block and known stationary initial hull first. Choose finite reset/local-mode/control/read precision, early footprint placement and whole-horizon coherent waveforms before unknown input/outcome and final M. Conditioned Bell(D,Ref), fixed original formation word; original admitted four-tick all-Z Context. This is an allowed refined realization, not certification from the old coarse33/64000 receipt.",
+  "exact_gap": "p_star=exp(-beta L)/(4Z_max)>0; L>=2^15(C_init+1). Global e_w< p_star/2^16, native delta<=p_star/128; average purity difference>29p_star/64. No lower record probability is assumed.",
+  "native_repair": "Exact full-one-charge flavor H/CZ/CNOT using existing local hopping/onsite and central density-contact controls. Physical R4 are exact flavor tensor factors; all orbital factors remain among arbitrary rest. No input bound-code/source orbital leakage hypothesis or bosonic precision loop.",
+  "new_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/whole_radiation_original_return_20261113/reset_waste/ActualGibbsResetWasteModeSpectrumReturn_v01.md",
+      "sha256": "5facf14bef4d1f39379e61b10970240e36009b8e01d8413c0a2a7edb76a89833"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/whole_radiation_original_return_20261113/reset_waste/AllOrbitalFlavorReadRepair_v01.md",
+      "sha256": "eb086115e31177fd239e8611b94bbbe921e383c21d6591f2919adf94ab33e7c1"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/whole_radiation_original_return_20261113/reset_waste/root_checks/GibbsFilterControls_v01.json",
+      "sha256": "772c0d3fbdb8e7ec02b5576645e83d93d054dcf763031c9cb43e9e78df97cf80"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/whole_radiation_original_return_20261113/reset_waste/root_checks/GibbsFilterBudgetChecks_v01.json",
+      "sha256": "7a3d447ae36349ccd64a53d6f713ce763636c0a149424259ad5a8e373a236889"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/whole_radiation_original_return_20261113/reset_waste/root_checks/AllOrbitalReadExactControls_v01.json",
+      "sha256": "da7c66dab59322fa3c0d12f6fdc2ae97bf7cc337afc84669b3d0edd64ecd9a83"
+    }
+  ],
+  "reproduction_scripts": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/whole_radiation_original_return_20261113/reset_waste/root_checks/check_gibbs_filter_controls.py",
+      "sha256": "56f236b7b7036321d3c844f57818b2f3af4bf9cae44afd6feaa672b70fabca0b"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/whole_radiation_original_return_20261113/reset_waste/root_checks/check_all_orbital_read.py",
+      "sha256": "eb778595767ad76432060f5fb0011a330582ebbe3331c0170ae3b5d74470f9c2"
+    }
+  ],
+  "independent_acceptance": {
+    "path": "review/P9_ORIGINAL_GIBBS_RESET_WASTE_ACCEPTANCE_20261113_v01.md",
+    "sha256": "598eb66d1064f64f3e8bf9338226bf978d1f784a9d7fca9e9f3a9019b052b482"
+  },
+  "accepted_evidence_reused": [
+    {
+      "path": "closure/smoothness_adapter/MICROSCOPIC_HARDWARE_RETURN_v01.json",
+      "sha256": "522191272e302e8d8b1bf20cc16fada31b7913733942dffbecb7ba7e5eda98a9"
+    },
+    {
+      "path": "closure/smoothness_adapter/INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "24ca7b0d5b34fb9aec30496c09b52cf502bb61943ce97d32f05be42003495248"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/whole_radiation_original_return_20261113/FiniteOriginalBareInsertedSpectrumReturn_20261113_v01.md",
+      "sha256": "96f4f016e0fac4ca2c3684fa9800c48a8bd691bcd601bdc8cfe3a4748aa732ef"
+    }
+  ],
+  "proof_chain": [
+    "Actual faithful initial Gibbs state has a finite spectral-energy purification filter with known initial-data success mass; it is a mathematical witness, not a physical new field/state or E_F.",
+    "Accepted passive reset plus compact canonical-mode construction transfers that actual-state witness to an owned past outgoing field mode.",
+    "The complete later field-interaction footprint commutes with the compact mode in the nominal history; true positive-square/pump/retired-copy tails are paid globally before any trace.",
+    "The constructed all-orbital flavor read gives the complete rank-one native post-flavor instrument on arbitrary actual orbital/reference states.",
+    "Positive subnormalized witness blocks, pure-Bell projection and Cauchy-Schwarz yield the average native/larger purity gap without rare-record error division."
+  ],
+  "mechanization": "Written analytic proof, exact finite6-state circuit/finite-matrix/rational controls and ONE focused independent acceptance with one substantive native-read repair. No new Lean export or numerical evolution.",
+  "not_claimed": [
+    "Whole-field spectrum equality or Page-bin/integer-floor separation",
+    "Numerical improvement of an already frozen coarse33/64000 implementation",
+    "Actual coupled late-worldtube/global evaporation endpoint",
+    "4D/transverse recognition or externalC4",
+    "A universal continuum identity as a new finite-layer admission condition",
+    "A new physical purification resource or relabeling of ORIGINAL_E_F"
+  ],
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_Lean_exports": 0,
+  "new_numerical_models": 0,
+  "new_Fable_calls": 0,
+  "accepted_reviews_repeated": 0
+}

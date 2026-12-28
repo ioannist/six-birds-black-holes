@@ -1,0 +1,106 @@
+{
+  "Feynman_Kac_and_source_return": {
+    "path": "review/work/P7_EVAPORATION/JTDiracFeynmanKacBoundAndAmplitudeRemoval_20261110_v01.md",
+    "sha256": "d760a3a1ec0c92401c5910efe387c1ac98b7a91ba8a8f2dd00858c60792523a6"
+  },
+  "after": "Exact canonical gauge and positive full Dirac heat law give source-specific Feynman-Kac/Jensen/Schur bound M_a=exp(a/(24C))/sqrt(pi a) for the EXISTING canonical T_a. Closed-graph source identification is explicit. Actual amplitude cutoff R is removed in operator norm on the full coupled evolution and adjoints, with an explicit physical receiver error. Heat/bath-width and saddle returns remain unpaid.",
+  "before": "Actual source existed at a,R,delta>0. Trace-L2/HH-vector R-tail did not control coupled-evolved states; actual heat insertion operator bound was unpaid.",
+  "broad_original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "canonical_applicability": {
+    "path": "review/work/P7_EVAPORATION/JTDiracHeatBound_20261110_v01.md",
+    "sha256": "eca72358bb9fb1ea8df3a7ebab2ef4d8c11a90d7f850cdd75bb4eafd6ed5472d"
+  },
+  "control_scope": "Analytic CAS identities and realizable finite quantum controls; no physical JT numerical prediction or interval certificate.",
+  "control_source": {
+    "path": "review/work/P7_EVAPORATION/jt_dirac_heat_amplitude_controls_v01.py",
+    "sha256": "b6ca24de2f59409f4a3828a8ad1a857ee7ef0a0eb2b88f812c5747270de0d348"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_dirac_heat_amplitude_controls_v01.json",
+    "sha256": "3141b6fd41ac5954108f9ad68fae1c026f728f06015ff844f75d79b8ac5e2739"
+  },
+  "deterministic_Jensen_path_cases": 4,
+  "discriminating_controls": 3,
+  "exact_identities": 12,
+  "finite_quantum_R_removal_cases": 5,
+  "full_Dirac_heat_applicability": {
+    "path": "review/work/P7_EVAPORATION/JTDiracThermalMomentBound_20261110_v01.md",
+    "sha256": "de4edaefd8494e22fc4f271c395a17b1fbd61f45341b8b83ef0341539ff263e9"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "direct_target_gain_coupled_amplitude_cutoff_child",
+    "source_specific_quantitative_strengthening_of_imported_heat_law"
+  ],
+  "independent_reviews_started": 0,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_external_lookups": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Pay the ACTUAL R-free quantum source-to-gravitational mixed-observable/saddle return. Translate its source-fixed Dyson coefficients into ordered SAME canonical/JT disk or half-disk spectral correlators with the actual heat gaps, lambda, bath contractions, four-copy SWAP/spectator signs and Z(beta) normalization, retaining the proven norm tail. Use earned spectral/semigroup analytic continuation rather than evaluating rough Schwarzian histories at complex times or averaging Fock words. In parallel identify and prove the heat a/bath-width delta and semiclassical finite-receiver/source/work/phase estimates required by the UNCHANGED original criterion; do not impose a stronger all-state point-Hamiltonian limit as a prerequisite unless that criterion needs it. Required source/point returns remain tracked; a fixed-cutoff representation or boundedness alone does not close the original atom. No more cutoff examples, arbitrary emitters, clock priors or repeated accepted reviews. Preserve original finite/island/source-independence/observer/Einstein/validity/C4 duties; no paperwriting.",
+  "novelty": "No priority claim. Standard independent canonical/QFT/semigroup laws, source-specific quantitative construction; literature novelty unverified.",
+  "old_scientific_producers_or_reviews_replayed": 0,
+  "original_requirements_waived": false,
+  "parents": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_REGULATED_QUANTUM_SOURCE_AND_MEASURE_APPLICABILITY_RETURN_v01.json",
+      "sha256": "6a97422bee3ef86668c2ed4a38965bb058b05fab1ce02c7134832e614e082ca0"
+    },
+    {
+      "path": "review/execution/P6_JT_QUANTUM_SOURCE_20261110_v01/INTEGRATION_CHECK.json",
+      "sha256": "175a66d7f70af7ea22a5605cf63e698552bf874f9cc001ddaa2f5af08df11874"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_MATCHED_PROPER_CUTOFF_AND_COVARIANT_ACTION_RETURN_v01.json",
+      "sha256": "fb7c70bcc57ad94716bbe8c29082cb32f5ecac460070f06b5769a40bbc6f00a0"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/JTQuantumCanonicalContact_20261110_v01.md",
+      "sha256": "586be912958ded2cc556c94642712730a78e59b370acb70227a5e3104c4e8450"
+    }
+  ],
+  "primary_receipts": {
+    "path": "review/work/P7_EVAPORATION/jt_dirac_heat_bound_20261110/MANIFEST.json",
+    "sha256": "33eaec08e38276511af2e1042f1dc98ad75a0c00544591aac9b4dfa9b3d8063f"
+  },
+  "proved_returns": {
+    "R_free_Dyson_and_work": "Previous exact norm-Dyson/readout/work laws apply with Lambda=N M_a r_delta I_lambda and no auxiliary amplitude parameter.",
+    "actual_heat_bound": "||T_a||<=M_a=exp(a/(24C))/sqrt(pi a), all a,C>0, with no use of K qualitative boundedness assertion.",
+    "actual_readout": "Finite receiving density trace-norm difference <=2epsilon_R; actual physical four-copy F22 error<=8epsilon_R=4N r_delta I_lambda M_a\u00b3/R\u00b2.",
+    "amplitude_polar_tail": "||T_a-B_a,R||<=M_a\u00b3/(2R\u00b2).",
+    "coupled_unitaries": "||U_a,R,delta-U_a,delta|| and adjoint difference <=N r_delta I_lambda M_a\u00b3/(2R\u00b2), valid on ALL coupled-evolved states.",
+    "exact_canonical_gauge": "U* (pchi-J3) U=pchi; U*LU=e^chi L; U*psi_T0U=e^(chi/2)psi_T0; Hsharp and Asharp as certificate.",
+    "free_Dirac_heat": "||e^-sL psi_p(0)e^-tL|| <=(4pi s)^-1/2+(4pi t)^-1/2 on the full positive particle/hole Fock representation.",
+    "positive_kernel": "Exact q/sqrt(int q\u00b2) cancellation; bridge variance a/(48C) for its average and exponential factor exp(a/(96C)); tilted Gaussian mass exp(a/(32C)); row and column total M_a.",
+    "source_identification": "Full canonical matrix-element sewing on dense bounded-L2 thermal/field core, not just one-insertion norm. Bounded limit equals already-closed affiliated T_a by closed graph; undo exact unitary gauge before identification.",
+    "weighted_heat_generators": "||H^n T_a H^m||<=c_n(a)c_m(a) M_(a/2), c_n=(2n/(e a))^n (c0=1), from actual gluing; quantitative Dirac instance of K(5.1)."
+  },
+  "recorded_utc": "2026-11-10T18:52:59.988595+00:00",
+  "review": "Distinct root self-review of exact gauge, positive full carrier, FK/domain/bridge/Jensen/Schur constants, full-sewing closed-graph identification, original-frame return, actual coupled tail and four-copy factors. Complementary gauge/NS constructions separate; no original milestone acceptance or repeat parent review.",
+  "schema": "jt-dirac-heat-bound-amplitude-removal-return-v1",
+  "scope": "Exact canonical NS free-Dirac JT source, all C,a>0; amplitude R removed at fixed positive heat a and actual bath width delta, finite N/T. No a/delta removal or gravitational saddle proved.",
+  "six_birds_certificate": {
+    "applicability": "Exact Poincare coefficient1 and field sqrt2 verified; actual +1 coercivity retained. Auxiliary point approximants have positive-heat bounds; full canonical core/sewing and closedness identify their limit with the original affiliated T_a.",
+    "construction": "Uchi=e^(i chi J3), Hsharp=pchi\u00b2/(8C)+q\u00b2(L+1), Asharp=q psi_p(0), q=e^chi/sqrt(2C). Keep both particle/hole energies in positive L.",
+    "exact_unpaid_requirement": "Control R removal on ACTUAL co-evolved quantum source and receiver, beyond initial-L2 convergence.",
+    "independent_laws": "Actual canonical SL2/primary and full sewing laws; free-Dirac CAR heat law; positive-potential heat/Trotter/Feynman-Kac kernel, Gaussian bridge/Jensen/Schur, closed graph and bounded perturbation Duhamel.",
+    "original_endpoint": "Original continuum completion, actual normalized mixed quantum source observable and controlled gravitational saddle/limit with uniform remainder.",
+    "remaining_original_return": "Actual quantum source/gravity spectral representation and controlled required heat/bath/semiclassical/saddle/source limits; full original atoms unchanged.",
+    "return": "Global M_a bound -> operator-norm polar tail -> exact coupled unitary/adjoint convergence -> finite density/SWAP readout. No clock or source refit.",
+    "selected_moves": "P1 exact connection gauge exposes heat clock; P2 full positive particle/hole carrier and source field; P4 bridge conditional heat estimate; P6 positive kernel and uniform operator/readout budget."
+  },
+  "source_import_scope": "K(5.1) explicitly asserts qualitative heat boundedness at canonical-model scope but gives no quantitative/domain proof there. Reusable statement retained; new actual Dirac estimate is derived independently at that same source scope.",
+  "source_pins": {
+    "path": "review/execution/P6_JT_DIRAC_HEAT_R_REMOVAL_20261110_v01/SOURCE_PINS.json",
+    "sha256": "58693301cd18e7ed3f43fd3e1118ccbcf3e21b09b67d33fcd4d36e5ab7e87d7e"
+  },
+  "status": "proved_actual_quantitative_heat_bound_and_coupled_amplitude_cutoff_removal",
+  "uniformity": "Uniform in beta and all source states. Uniform for C>=Cmin>0 at fixed positive a/delta, bounded N/T. Displayed divergent a/delta/N/T prices retained; no all-UV/all-large-parameter claim."
+}

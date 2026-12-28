@@ -1,0 +1,1410 @@
+{
+  "schema": "p5-kill-inputs-expected-v02",
+  "utc": "2026-10-30T11:19:33.942103+00:00",
+  "owner": "root",
+  "task": "P5.KILL",
+  "original_acceptance": "Expected outcomes frozen per scope; clock clearing, lens ladder, catalog, coherence and non-unitary twins all checked.",
+  "scope": "Exact finite schematic controls,10physical experiments,n<=3,m1,k0/1; no heldout/N5/scoreboard/sourcefactory evaluation and no Haar/design/gravity claim.",
+  "pre_evaluation_declaration": "Source specifications and analytic expectations written before new panel producer/checker implementation or evaluation. Later executable freeze must bind this file unchanged and all implementation/checker sources before first run.",
+  "physics": {
+    "gate_alphabet": [
+      "h",
+      "s",
+      "sdg",
+      "x",
+      "z",
+      "t",
+      "tdg",
+      "cx"
+    ],
+    "wire_convention": "physical wire0least significant; diary0,formation1ifpresent,otherphysicalblank0; Ref inaccessible",
+    "noise_channels": {
+      "none": "unitary gates only",
+      "Z_dephase_diary_before_first_emission": "both Z projectors P0,P1; hidden Kraus outcome never accessible",
+      "reset_emitted_to_I2_after_step_gate_before_emission": "four local |a><b|/sqrt(2) Kraus operators; allprevious R unchanged; primitive discard1/prepare1 eachstep"
+    },
+    "recovery": "Enumerate alllegal interior subsets. Descriptive iff no cross-diary equal conditioned access densities. Operational classical iff averaged supports orthogonal; positive actualPOVM/negativeoverlap. Operational coherent: actualchannel Gram obstruction plus positive literaldecoder/refBell witness. No empty-minimum=0.",
+    "native_grade": {
+      "ancilla_cap": 0,
+      "gate_depth_budget": 0,
+      "classical": "full computational Z at nonempty R,all Boolean functions; M1/nativeD1; emptyR M0/D0",
+      "coherent": "all single-wire outputs,no gate/measurement/classical stage; nativeD0",
+      "semantic": {
+        "classical": "DescriptiveRecovery of diary through actual conditioned access-density labels; not formation-averaged perfect discrimination",
+        "coherent": "exact CPTP recovery of diary with full reference, including inaccessible formation/noise environment"
+      }
+    },
+    "positive_decoder": "same-source literal gate word,onlywhen its physical supports and output are in accessed set; verify fullclassical/Refreturn,never infer optimum from witness"
+  },
+  "cases": [
+    {
+      "id": "bell_spectator",
+      "n": 3,
+      "m": 1,
+      "k": 0,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [],
+      "blank_wires": [
+        1,
+        2
+      ],
+      "emission_order": [
+        0,
+        1,
+        2
+      ],
+      "initial_gate_word": [
+        {
+          "name": "h",
+          "wires": [
+            0
+          ]
+        },
+        {
+          "name": "cx",
+          "wires": [
+            0,
+            2
+          ]
+        }
+      ],
+      "formation_catalog": [
+        {
+          "label": "empty",
+          "weight": "1",
+          "preparation": []
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "none",
+      "positive_decoder": {
+        "word": [
+          {
+            "name": "cx",
+            "wires": [
+              0,
+              2
+            ]
+          },
+          {
+            "name": "h",
+            "wires": [
+              0
+            ]
+          }
+        ],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "idle",
+      "n": 3,
+      "m": 1,
+      "k": 0,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [],
+      "blank_wires": [
+        1,
+        2
+      ],
+      "emission_order": [
+        0,
+        1,
+        2
+      ],
+      "initial_gate_word": [],
+      "formation_catalog": [
+        {
+          "label": "empty",
+          "weight": "1",
+          "preparation": []
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "none",
+      "positive_decoder": {
+        "word": [],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "swap",
+      "n": 3,
+      "m": 1,
+      "k": 0,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [],
+      "blank_wires": [
+        1,
+        2
+      ],
+      "emission_order": [
+        0,
+        1,
+        2
+      ],
+      "initial_gate_word": [
+        {
+          "name": "cx",
+          "wires": [
+            0,
+            2
+          ]
+        },
+        {
+          "name": "cx",
+          "wires": [
+            2,
+            0
+          ]
+        },
+        {
+          "name": "cx",
+          "wires": [
+            0,
+            2
+          ]
+        }
+      ],
+      "formation_catalog": [
+        {
+          "label": "empty",
+          "weight": "1",
+          "preparation": []
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "none",
+      "positive_decoder": {
+        "word": [],
+        "output_wire": 2
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "phase_labels",
+      "n": 3,
+      "m": 1,
+      "k": 1,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [
+        1
+      ],
+      "blank_wires": [
+        2
+      ],
+      "emission_order": [
+        2,
+        0,
+        1
+      ],
+      "initial_gate_word": [
+        {
+          "name": "h",
+          "wires": [
+            2
+          ]
+        },
+        {
+          "name": "t",
+          "wires": [
+            0
+          ]
+        },
+        {
+          "name": "t",
+          "wires": [
+            2
+          ]
+        },
+        {
+          "name": "cx",
+          "wires": [
+            0,
+            2
+          ]
+        },
+        {
+          "name": "tdg",
+          "wires": [
+            2
+          ]
+        },
+        {
+          "name": "cx",
+          "wires": [
+            0,
+            2
+          ]
+        },
+        {
+          "name": "h",
+          "wires": [
+            2
+          ]
+        },
+        {
+          "name": "cx",
+          "wires": [
+            1,
+            2
+          ]
+        },
+        {
+          "name": "h",
+          "wires": [
+            2
+          ]
+        }
+      ],
+      "formation_catalog": [
+        {
+          "label": "z+",
+          "weight": "1/2",
+          "preparation": []
+        },
+        {
+          "label": "z-",
+          "weight": "1/2",
+          "preparation": [
+            {
+              "name": "x",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "none",
+      "positive_decoder": {
+        "word": [
+          {
+            "name": "cx",
+            "wires": [
+              0,
+              2
+            ]
+          },
+          {
+            "name": "t",
+            "wires": [
+              2
+            ]
+          },
+          {
+            "name": "cx",
+            "wires": [
+              0,
+              2
+            ]
+          },
+          {
+            "name": "tdg",
+            "wires": [
+              2
+            ]
+          },
+          {
+            "name": "tdg",
+            "wires": [
+              0
+            ]
+          }
+        ],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "catalog_basis",
+      "n": 2,
+      "m": 1,
+      "k": 1,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [
+        1
+      ],
+      "blank_wires": [],
+      "emission_order": [
+        0,
+        1
+      ],
+      "initial_gate_word": [
+        {
+          "name": "cx",
+          "wires": [
+            1,
+            0
+          ]
+        }
+      ],
+      "formation_catalog": [
+        {
+          "label": "z+",
+          "weight": "1/2",
+          "preparation": []
+        },
+        {
+          "label": "z-",
+          "weight": "1/2",
+          "preparation": [
+            {
+              "name": "x",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "none",
+      "positive_decoder": {
+        "word": [
+          {
+            "name": "cx",
+            "wires": [
+              1,
+              0
+            ]
+          }
+        ],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "catalog_stabilizer6",
+      "n": 2,
+      "m": 1,
+      "k": 1,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [
+        1
+      ],
+      "blank_wires": [],
+      "emission_order": [
+        0,
+        1
+      ],
+      "initial_gate_word": [
+        {
+          "name": "cx",
+          "wires": [
+            1,
+            0
+          ]
+        }
+      ],
+      "formation_catalog": [
+        {
+          "label": "z+",
+          "weight": "1/6",
+          "preparation": []
+        },
+        {
+          "label": "z-",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "x",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "x+",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "x-",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "x",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "y+",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "s",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "y-",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "sdg",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "none",
+      "positive_decoder": {
+        "word": [
+          {
+            "name": "cx",
+            "wires": [
+              1,
+              0
+            ]
+          }
+        ],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "catalog_rotated6",
+      "n": 2,
+      "m": 1,
+      "k": 1,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [
+        1
+      ],
+      "blank_wires": [],
+      "emission_order": [
+        0,
+        1
+      ],
+      "initial_gate_word": [
+        {
+          "name": "cx",
+          "wires": [
+            1,
+            0
+          ]
+        }
+      ],
+      "formation_catalog": [
+        {
+          "label": "rotated_z+",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "t",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "rotated_z-",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "x",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "t",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "rotated_x+",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "t",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "rotated_x-",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "x",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "t",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "rotated_y+",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "s",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "t",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "rotated_y-",
+          "weight": "1/6",
+          "preparation": [
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "sdg",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "t",
+              "wires": [
+                1
+              ]
+            },
+            {
+              "name": "h",
+              "wires": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "none",
+      "positive_decoder": {
+        "word": [
+          {
+            "name": "cx",
+            "wires": [
+              1,
+              0
+            ]
+          }
+        ],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "coherence_clear",
+      "n": 1,
+      "m": 1,
+      "k": 0,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [],
+      "blank_wires": [],
+      "emission_order": [
+        0
+      ],
+      "initial_gate_word": [],
+      "formation_catalog": [
+        {
+          "label": "empty",
+          "weight": "1",
+          "preparation": []
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "none",
+      "positive_decoder": {
+        "word": [],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "coherence_dephased",
+      "n": 1,
+      "m": 1,
+      "k": 0,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [],
+      "blank_wires": [],
+      "emission_order": [
+        0
+      ],
+      "initial_gate_word": [],
+      "formation_catalog": [
+        {
+          "label": "empty",
+          "weight": "1",
+          "preparation": []
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "Z_dephase_diary_before_first_emission",
+      "positive_decoder": {
+        "word": [],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    },
+    {
+      "id": "reset_bell",
+      "n": 3,
+      "m": 1,
+      "k": 0,
+      "diary_wires": [
+        0
+      ],
+      "formation_wires": [],
+      "blank_wires": [
+        1,
+        2
+      ],
+      "emission_order": [
+        0,
+        1,
+        2
+      ],
+      "initial_gate_word": [
+        {
+          "name": "h",
+          "wires": [
+            0
+          ]
+        },
+        {
+          "name": "cx",
+          "wires": [
+            0,
+            2
+          ]
+        }
+      ],
+      "formation_catalog": [
+        {
+          "label": "empty",
+          "weight": "1",
+          "preparation": []
+        }
+      ],
+      "diary_law": [
+        "1/2",
+        "1/2"
+      ],
+      "noise": "reset_emitted_to_I2_after_step_gate_before_emission",
+      "positive_decoder": {
+        "word": [],
+        "output_wire": 0
+      },
+      "clock_zero": "before gate word and noise",
+      "quantum_formation": "canonical I/2 purification when k=1; computed catalogue mean MUST equal I/2; no formation when k=0"
+    }
+  ],
+  "analysis": {
+    "canonical_view": "entropy_grid epsilon1 withclock",
+    "additional_views": [
+      {
+        "case": "bell_spectator",
+        "kind": "entropy_grid",
+        "epsilon": "1/2"
+      },
+      {
+        "case": "bell_spectator",
+        "kind": "entropy_grid",
+        "epsilon": "2"
+      },
+      {
+        "case": "phase_labels",
+        "kind": "density_exact"
+      },
+      {
+        "case": "phase_labels",
+        "kind": "constant"
+      },
+      {
+        "case": "phase_labels",
+        "kind": "pauli_local",
+        "ell": 0,
+        "base_epsilon": "1"
+      },
+      {
+        "case": "phase_labels",
+        "kind": "pauli_local",
+        "ell": 1,
+        "base_epsilon": "1"
+      },
+      {
+        "case": "phase_labels",
+        "kind": "pauli_local",
+        "ell": 2,
+        "base_epsilon": "1"
+      }
+    ],
+    "clock_probe": {
+      "case": "bell_spectator",
+      "clock_law": [
+        {
+          "time": 1,
+          "weight": "1/2"
+        },
+        {
+          "time": 2,
+          "weight": "1/2"
+        }
+      ],
+      "views": [
+        "entropy_without_clock",
+        "entropy_with_clock"
+      ]
+    },
+    "entropy": "Renyi2 bits=-log2(actual rational purity); quantization by rational powers,never floating; local refinement contains all Pauli expectations ofweight<=ell on actual R",
+    "information": "actual supported two-time law; deterministic current physical state+clock host; Kstar conditionalrows and full extended-real two-term KL; logs nats as exact prime-log coefficient maps",
+    "hawking": "only entropy-grid views: fine proposal purity p->p/2,coarse kernel conditional projection of this hypothesis using current source law,not actual next outcomes; unsupportedrows explicit; regularize by eta1/8 uniform all nextclock gridbins0..floor(n/epsilon)",
+    "saturation": "first t with actual baseline conditioned Renyi2>=n-t-1; use purity threshold; report perlabel when needed; do not substitute Page/maxmix",
+    "classifier": "one source-independent codepath for law terms, saturation,budget/status fields and rejection diagnostics. Reject hidden-clock alias,earlythermal mismatch,trivial/non-semiclassical lens,positive catalog hiddenness,actual coherence loss or changed substrate from computed features. A cleared twin removes named defect,not every unrelated residue. No black-hole/gravity verdict.",
+    "statuses": "Status.Core.Holds semantics: noSemantic iff semanticfalse; noCode iff semantictrue but NOunbounded perfectcode (prove via physical obstruction); overBudget iff actualsame-language witness exists and EVERYzero-gradecode fails; accessible iff zero-gradewitness. Unknown_at_grade is epistemic, not fifthmathematicalstatus. Classicalssemantic=descriptive,coherentsemantic=perfectchannelboundary."
+  },
+  "expected": {
+    "profiles": {
+      "bell_spectator": {
+        "conditioned_purities": [
+          "1",
+          "1/2",
+          "1/2",
+          "1"
+        ],
+        "saturation_time": 1,
+        "radiation_times": {
+          "descriptive": 3,
+          "operational_classical": 3,
+          "operational_coherent": 3
+        },
+        "terminal_zero_grade": {
+          "classical": false,
+          "coherent": false
+        },
+        "terminal_status": {
+          "classical": "overBudget",
+          "coherent": "overBudget"
+        },
+        "operational_classical_budget": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "idle": {
+        "conditioned_purities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "saturation_time": 2,
+        "radiation_times": {
+          "descriptive": 1,
+          "operational_classical": 1,
+          "operational_coherent": 1
+        },
+        "terminal_status": {
+          "classical": "accessible",
+          "coherent": "accessible"
+        },
+        "operational_classical_budget": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "swap": {
+        "conditioned_purities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "saturation_time": 2,
+        "radiation_times": {
+          "descriptive": 3,
+          "operational_classical": 3,
+          "operational_coherent": 3
+        },
+        "terminal_status": {
+          "classical": "accessible",
+          "coherent": "accessible"
+        },
+        "operational_classical_budget": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "phase_labels": {
+        "conditioned_purities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "saturation_time": 2,
+        "radiation_times": {
+          "descriptive": 1,
+          "operational_classical": 2,
+          "operational_coherent": 2
+        },
+        "terminal_status": {
+          "classical": "accessible",
+          "coherent": "overBudget"
+        },
+        "operational_classical_budget": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "first_emission_status": {
+          "classical": "noCode",
+          "coherent": "noSemantic"
+        },
+        "first_emission_classical_semantic": true,
+        "first_emission_perfect_classical_channel": false
+      },
+      "catalog_basis": {
+        "saturation_time": 1,
+        "radiation_times": {
+          "descriptive": 2,
+          "operational_classical": 2,
+          "operational_coherent": 2
+        },
+        "terminal_status": {
+          "classical": "accessible",
+          "coherent": "overBudget"
+        },
+        "operational_classical_budget": [
+          1,
+          1,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          1,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          1,
+          0
+        ]
+      },
+      "catalog_stabilizer6": {
+        "saturation_time": 1,
+        "radiation_times": {
+          "descriptive": 2,
+          "operational_classical": 2,
+          "operational_coherent": 2
+        },
+        "terminal_status": {
+          "classical": "accessible",
+          "coherent": "overBudget"
+        },
+        "operational_classical_budget": [
+          1,
+          1,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          1,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          1,
+          0
+        ]
+      },
+      "catalog_rotated6": {
+        "saturation_time": 1,
+        "radiation_times": {
+          "descriptive": 2,
+          "operational_classical": 2,
+          "operational_coherent": 2
+        },
+        "terminal_status": {
+          "classical": "accessible",
+          "coherent": "overBudget"
+        },
+        "operational_classical_budget": [
+          1,
+          1,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          1,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          1,
+          0
+        ]
+      },
+      "coherence_clear": {
+        "conditioned_purities": [
+          "1",
+          "1"
+        ],
+        "saturation_time": 0,
+        "radiation_times": {
+          "descriptive": 1,
+          "operational_classical": 1,
+          "operational_coherent": 1
+        },
+        "terminal_status": {
+          "classical": "accessible",
+          "coherent": "accessible"
+        },
+        "operational_classical_budget": [
+          1,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          0
+        ]
+      },
+      "coherence_dephased": {
+        "conditioned_purities": [
+          "1",
+          "1"
+        ],
+        "saturation_time": 0,
+        "radiation_times": {
+          "descriptive": 1,
+          "operational_classical": 1,
+          "operational_coherent": null
+        },
+        "terminal_status": {
+          "classical": "accessible",
+          "coherent": "noSemantic"
+        },
+        "operational_classical_budget": [
+          1,
+          0
+        ],
+        "descriptive_budget": [
+          1,
+          0
+        ],
+        "operational_coherent_budget": [
+          1,
+          null
+        ]
+      },
+      "reset_bell": {
+        "conditioned_purities": [
+          "1",
+          "1/2",
+          "1/4",
+          "1/8"
+        ],
+        "saturation_time": 1,
+        "radiation_times": {
+          "descriptive": null,
+          "operational_classical": null,
+          "operational_coherent": null
+        },
+        "terminal_status": {
+          "classical": "noSemantic",
+          "coherent": "noSemantic"
+        },
+        "operational_classical_budget": [
+          1,
+          null,
+          null,
+          null
+        ],
+        "descriptive_budget": [
+          1,
+          null,
+          null,
+          null
+        ],
+        "operational_coherent_budget": [
+          1,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "clock": {
+      "hidden_intrinsic_prime_logs": {
+        "2": "1"
+      },
+      "cleared_intrinsic_prime_logs": {},
+      "hawking_mismatch_cuts_survive": [
+        1,
+        2
+      ],
+      "same_physical_saturation_and_recovery": true
+    },
+    "nonscrambling": {
+      "all_identity_swap_first_emission_purity": "1",
+      "identity_swap_first_hawking_mismatch": 0,
+      "bell_first_emission_purity": "1/2",
+      "no_claim_quantum_purity_one": true
+    },
+    "lenses": {
+      "phase_exact_distinct_at_first_emission": 4,
+      "phase_exact_intrinsic_by_cut": [
+        {
+          "2": "2"
+        },
+        {},
+        {}
+      ],
+      "phase_constant_all_intrinsic_zero": true,
+      "phase_constant_unique_kernel_zero_loss": true,
+      "hawking_undefined_on_exact_constant": true,
+      "phase_local_ell1_ell2_intrinsic_by_cut": [
+        {
+          "2": "2"
+        },
+        {},
+        {}
+      ],
+      "phase_local_ell0_intrinsic_zero": true,
+      "bell_grid_epsilons": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "bell_grid_intrinsic_zero": true,
+      "bell_grid_hawking_mismatch_cuts": [
+        1,
+        2
+      ],
+      "exact_density_label_is_not_physical_decoder": true
+    },
+    "catalog": {
+      "basis_first_emitted_purity_distribution": {
+        "1": "1"
+      },
+      "stabilizer6_first_emitted_purity_distribution": {
+        "1": "1/3",
+        "1/2": "2/3"
+      },
+      "rotated6_first_emitted_purity_distribution": {
+        "3/4": "2/3",
+        "1/2": "1/3"
+      },
+      "basis_initial_intrinsic_prime_logs": {},
+      "other_initial_intrinsic_prime_logs": {
+        "2": "-2/3",
+        "3": "1"
+      },
+      "same_mean_formation": "I2/2",
+      "same_averaged_recovery_channels": true,
+      "overbroad_same_zero_intrinsic_typing": "rejected by explicit actual source; primary Pauli-catalog theorem preserved",
+      "sampling": "uniform finite declared six-state laws and a fixed HTH rotation; neither Haar nor generic random-state approximation"
+    },
+    "coherence": {
+      "classical_basis_responses_identical": true,
+      "clear_full_ref_output": "Bell",
+      "dephased_full_ref_output": "dephasedBell",
+      "clear_perfect_coherent": true,
+      "dephased_no_perfect_channel": true,
+      "environment_not_discarded_from_negative_test": true,
+      "dephased_quantum_mathematical_status": "noSemantic for perfect-channel semanticpremise; not noCode"
+    },
+    "nonunitary": {
+      "reset_hawking_unregularized_all_exact": true,
+      "reset_intrinsic_and_misspecification_zero": true,
+      "reset_regularized_eta": "1/8",
+      "reset_canonical_regularization_baseline_prime_logs": {
+        "2": "5",
+        "29": "-1"
+      },
+      "reset_regularization_excess_zero": true,
+      "actual_discard_prepare_bill_at_time": "(t,t)",
+      "reset_after_first_no_recovery_even_allphysical": true,
+      "unitary_cleared_raw_hawking_mismatches": [
+        1,
+        2
+      ],
+      "terminal_mathematical_status": "noSemantic bothbranches; actual identical classicalsource densities preclude even descriptivefactor; no perfectchannel remains a separatelyprovedphysicalobstruction"
+    }
+  },
+  "coverage": {
+    "physical_experiments": 10,
+    "clock_records": 33,
+    "conditioned_density_records": 140,
+    "all_access_cells": 102,
+    "information_records": 46
+  },
+  "nonclaims": [
+    "No fixed-n panel proves large-system limits or a Haar random catalogue statement",
+    "Null recovery minima mean no successful access subset,never zero budget",
+    "Quantum Ref/formationenvironment and hidden channel outcomes are inaccessible",
+    "Catalogue robustness hypothesis mayfail; report actual typed result instead of forcingprimary zero-intrinsic formula",
+    "No exact allsize depth optimum or full768native/heldout registry score",
+    "No source independence,formedgravitational layer or conditional fullgoal closure"
+  ],
+  "pre_evaluation_amendment": {
+    "previous": "experiments/kill_tests/P5_KILL_INPUTS_AND_EXPECTATIONS_v01.json",
+    "sha256": "2b8ec9ef570e7a0c34e59bcb40766d35fb1565fcae5717249d31ce945d74c5ec",
+    "reason": "Source review against Status.Core.Holds found no_code ambiguous when semantic premise false. Correct pre-evaluation amendment: classical semantic is set-theoretic conditioned density factorability; coherent semantic is exact CPTP channel recoverability. Preserve three budgets and use canonical mathematical status labels. No panel data evaluated; physical inputs/log/purity predictions unchanged."
+  }
+}

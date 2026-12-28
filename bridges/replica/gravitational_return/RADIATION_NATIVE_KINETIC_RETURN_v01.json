@@ -1,0 +1,137 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/PAIR_TRANSFER_JOINT_SOURCE_RETURN_v01.json": "248e0b1f6080a65d20a763604a0170ba7b7ab69b0946bc62a1f42661656db8ba",
+    "bridges/replica/gravitational_return/REAL_TIME_FOUR_MARK_RETURN_v01.json": "06330bf833fbce43f3af7dee1535aa28aac5e105e6387829eb49bc981ff0a782",
+    "review/P6_REPLICA_PAIR_TRANSFER_JOINT_SOURCE_REVIEW_v01.md": "ff8d20afc755103b775a1e83fe56521dc7623f3fa562571f5b852503a801ea6a",
+    "review/P6_REPLICA_REAL_TIME_FOUR_MARK_REVIEW_v01.md": "b29ebc7f23be135315728d8b97bfd2eb8b1317d3c86f5bae3cbd5ce33fa61db5",
+    "review/P6_REPLICA_REPAIRED_SOURCE_PAIR_TRANSFER_GAP_REVIEW_v01.md": "6de769764b289c3a23f5ea0fc7558c1de808f5ecdec3c0506c205cffa953548d",
+    "review/work/P6_REPLICA/CanonicalJTMixedQSourceDisintegration.md": "84a9eed0d3ff701630459227a422f8a5fb5e3e46e750a92a75a89bfd68f30f06",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_mixed_thermal_return_v01.md": "666c8852842044d2ddb6e29f458f14357596367bc35be9bdc37eff151d734a14",
+    "review/work/P6_REPLICA/source_selection_factorial_native_return_v01.md": "8cde3b985d6e4b8da681c11be7633261fb91d6945455a8416cabe07678077912",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_gaussian_kernel_v01.md": "13169e02b1182683a5eac4a39de015ac6e6ed630d52dbb6019323af647832522",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_regulated_two_B_mixed_covariance_v01.md": "25fb6efc1ae85d2478e6410d8ef9b1a87da56138d51029b62c6717288affa142",
+    "review/work/P6_REPLICA/source_selection_winding_repaired_two_B_covariance_v01.md": "b507f91ae2eaa114b3e8608e7c4c0734dc64257dec0d238b2589521ec4b9cec5"
+  },
+  "accepted_results": {
+    "actual_native_conditional_rows": "Accepted relative-grade2/native4B row theorem transfers to actual Ap,Bp by opnorm/all-Lp reference comparison and separated approximation. Actual averaged normalized-L2 generator/hazard rows converge to the native Mehler law. True row+column bounds and compact semigroup-orbit Duhamel prove finite-horizon expectation/continuous-mark history return, not onlyfirstmoment.",
+    "actual_quantum_interaction": "For SAME H_D=E(Ap), physical O_D=a_lambda Bp, D_N/Phi, select g,J and physical tick before inputs. Collective Bohr L_omega retain exact energy degeneracies/coincident frequencies and one radiation label per frequency. Functional calculus f_delta handles0; Kraus completeness yields actual CPTP/isometry and an energy-shellwise conserving unitary on SAME Hole and fresh radiation.",
+    "actual_retained_radiation_clock": "ONE source/U repeated with fresh vacuum packets retains every emitted register and original Ref coherently. Total free Hole+radiation energy is conserved exactly, unconditional Hole energy is monotone, and faithful-thermal emission occurs iff source[H,O]!=0. Original free-H phase is present in every branch. New bath/interaction data are explicit model choices.",
+    "degeneracy_is_paid": "Finite-D degenerate energy populations can be NON-Markov, including exact3/8 versus5/32 example. Actual indexed scalar rigidity and spatial monotonicity give only endpoint ties with rankO(D^1/12). Quantum density/first-bad-visit and stopped-law estimates make their effect vanish under declared thermal/positive-mass energy-conditioned priors. Source norm-good events avoid an exponential Gaussian moment assumption.",
+    "executable_model": "New exact SymPy module constructs collective Kraus operators, exact conserving shell completion and coherent retained evolution. Replay verifies a full unitary and two emission ticks with unchanged Ref, Hole/radiation energies and reduced-channel agreement, plus zero-coupling control. Fixture is synthetic, not a native-ensemble draw. Focused reproduction: make radiation-instrument.",
+    "nonzero_actual_source_applicability": "Native q\u00b2 mixed moment gives tr_D |[H,O]|\u00b2 ->2a_lambda\u00b2(c/a)\u00b2(1-q\u00b2)>0 atfixedq. Actual-source emission therefore occurs with probability tending1. Derived native and physical initial thermal hazard/energy flux are strictly positive and finite, with whole-energy Gaussian domination.",
+    "original_physical_rate_and_semigroup": "EXACT a_lambda\u00b2 mu K=rho_lambda Gamma_(2,lambda) leaves NO Bcal/time rescale in rates. The original UV generator is Gf(u)=g\u00b2 integral_0^u rho(v)Gamma_2(u,v)J((u\u00b2-v\u00b2)/(4Phi))[f(v)-f(u)]dv. Local row-L1/operator and semigroup errors are earned; downward energy prevents escape/nonexplosion. Original thermal cap and an explicit Gaussian/erfc tail remove the initial energy cutoff.",
+    "quantitative_finite_source_tick_limit": "Actual trace1/dual operator-norm local error is delta\u00b2(2h\u00b2+4hr+r\u00b2); finite-horizon telescope is n delta\u00b2(4h\u00b2+8hr+3r\u00b2) plus floor-time bound. It constructs a CPTP Lindblad semigroup. No delta-independent microscopic Hamiltonian or uniformUV claim.",
+    "quantum_and_classical_scopes": "The exact finite instrument handles arbitrary coherent input/Ref. Its Markov/native/UV theorem is ONLY the declared thermal/positive-mass conditioned population/Born-record sector. Unmeasured radiation/Ref is not declared classical. Clock limit is controlled atfiniteD,q, then nativeD limit, thenUV; no late/infinite-time/jointD-UV estimate.",
+    "scope_of_gravity": "After coupling the bath, dynamics is the selected instrument/Lindblad law. Accepted free-H cylinder correlators remain INPUT source evidence; their unchanged interpretation in the dissipative dynamics is not claimed. Physical Hawking/black-hole/bath/material observer recognition and original Clifford/island host match remain unpaid."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T10:33:32.868567+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_RADIATION_NATIVE_KINETIC_REVIEW_v01.md": "6431af557708d3d3f31a5304299cfef6db4fd6d27031ac6f554ad3436042b9c3",
+    "review/execution/P6_RADIATION_NATIVE_KINETIC_ACCEPTANCE_INPUT_20261107_v01.json": "46cc40a076bd60ec348ac88d71e027d75fd27f68d59637b2098192cd0198600c",
+    "review/work/P6_REPLICA/source_selection_emission_kinetic_controls_v01.json": "21979d7544fc0ecf4488e7973a51076012ed6e9bceabd44b73c1273f0d20858c",
+    "review/work/P6_REPLICA/source_selection_emission_kinetic_controls_v01.py": "b56a1fb8958fe1cbf7158c60a68afa9ee013a434f1039a34d9fbe62b5ac57ebd",
+    "review/work/P6_REPLICA/source_selection_energy_conserving_radiation_instrument_v01.md": "423010b47a9d377f11a9779e81cb06afe15810b69890fc560c485a5a882699a4",
+    "review/work/P6_REPLICA/source_selection_native_emission_kinetic_return_v01.md": "e01fe96b9143b9013c64354e85922fc3897881807161e475bad4f6f8557c23fd",
+    "review/work/P6_REPLICA/source_selection_radiation_instrument_controls_v01.json": "f47c6dfc739e24f6622b2b6135020b3452d1280b415b7f9ad8faece52905cce5",
+    "review/work/P6_REPLICA/source_selection_radiation_instrument_controls_v01.py": "38d343f8ba8c5e3cd6bdfb280347fe1bd9bbc30916e98d02c7558a157f8b31a6",
+    "review/work/P6_REPLICA/source_selection_radiation_instrument_model_v01.json": "6942205eb1b44442050db364b3df6f1c663d1f2639cdd9f26fda034ad55a9bcb",
+    "scripts/check_radiation_instrument_model.py": "00b78d917c48f0e4711ccd7fbca0ed7bed2de964af78d3363927b3ceb3d4d8ee",
+    "src/six_birds_bh/radiation_instrument.py": "9446a0b62205b4024894e8b0546c1235c30fc58d195154799b5a77711d7f6e9a"
+  },
+  "before_after": {
+    "after": "It has a concrete conserving quantum emission model and an actual native/physical kinetic return, with a replayable small model and explicit remaining physical applicability duties.",
+    "before": "The positive selected source had static/free-H correlation returns but no actual retained-radiation emission law at this interface."
+  },
+  "consumer_scope": "Selected-model emission/clock/radiation subreturn ONLY. Binding to WEDGE_SOURCE does not instantiate its unmatched original gravitational/finite/circuit/island source or waive any acceptance condition.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "Exact degenerate collective quantum instrument/unitary, energy/Ref preservation at one and two ticks, genuine energy-only non-Markov countercontrol3/8 vs5/32",
+      "execution": "dcb8dd",
+      "exit_code": 0,
+      "session": 21697,
+      "status": "PASS",
+      "terminal_poll": "4449a7"
+    },
+    {
+      "cases": "4 exact Born/native-physical rate and thermal cap/flux cases;32 finite-tick stochastic matrix/CTMC errors",
+      "execution": "efa0aa",
+      "exit_code": 0,
+      "session": 91582,
+      "status": "PASS",
+      "terminal_poll": "e8f261"
+    },
+    {
+      "cases": "NEW actual model replay: constructed exact conserving unitary, two coherent retained emissions, unchanged thermal-purification Ref, channel/reduced-state agreement and dark-coupling control",
+      "execution": "304a1f",
+      "exit_code": 0,
+      "session": 41998,
+      "status": "PASS",
+      "terminal_poll": "67fd77"
+    },
+    {
+      "execution": "f30a6e",
+      "scope": "make -n radiation-instrument resolves the focused replay target; wrapper only",
+      "status": "PASS"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "The SAME selected source now has a genuinely emitting, energy-conserving quantum interaction with all radiation/Ref retained and an earned ACTUAL native-to-physical population/Born-record kinetic return. Static evolution alone is no longer the selected-model clock limitation; physical black-hole applicability remains open.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_RADIATION_NATIVE_KINETIC_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "6431af557708d3d3f31a5304299cfef6db4fd6d27031ac6f554ad3436042b9c3",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Determine full-outgoing quantum information fate for the SAME selected emission instrument through an actual finite-source dark-space/recovery criterion and constructive radiation-only decoder, preserving arbitrary Ref. Then test what the landed fingerprint determines: explicit fixed-dimension before-input dark/recovering source completions must preserve original leading/centered covariance and fixed-horizon thermal kinetic returns while changing UNIVERSAL/worst-case quantum recovery. Keep a protected diary preparation distinct from the reference thermal prior; fixed-rank darkness need not obstruct average maximally-mixed-input fidelity as D grows. No opposite fate for all generic/thermal diaries or full original A-and-X_BH independence is assumed. Preserve fixed-D late-time versus D-first/UV order and actual source-known receiver cost limits. Original physical source/bath/observer recognition, exact Clifford/circuit/island row matches, source exposure/independence, full mixed/Einstein/genus and C2/C4 remain unfinished. No paper writing.",
+  "not_proved": [
+    "Physical Hawking/black-hole/material-clock/bath/observer identification or full evaporation atom",
+    "Original Clifford/circuit/island source/catalog/clock/bin matching",
+    "Full coherent quantum/Ref state or recovery limit from population convergence",
+    "Late/infinite-time quantum fate, source-known decoder cost or optimality (next construction)",
+    "Unchanged free-H cylinder amplitudes under interacting dynamics",
+    "Source independence/exposure, full mixed/genus/Einstein and C2/C4",
+    "New original-row or Lean credit"
+  ],
+  "novelty": "No literature novelty claim; new actual source applicability, quantum interaction and exact physical-limit scope recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; prior chosen-model regulated correlation returns retained as inputs, no bath/Einstein identification",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model actual emission/clock/radiation and native/physical kinetic subreturn now constructed; physical BH/bath/source applicability remains unfinished",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "reproduce_command": "make radiation-instrument",
+  "schema": "accepted-radiation-native-kinetic-return-v1",
+  "scope": "Actual selected collective-frequency quantum emission instrument for SAME H_D=E(Ap), physical O_D=a_lambda Bp, original Phi/D_N; energy-conserving unitary and retained Rad/Ref with quantitative tick limit; ACTUAL native averaged source-row, clipping-degeneracy, semigroup/history and original physical UV downward-kinetic returns under declared thermal/positive-mass energy-conditioned priors. Exact replayable finite quantum model supplied.",
+  "status": "accepted_component"
+}

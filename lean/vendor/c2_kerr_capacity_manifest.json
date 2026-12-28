@@ -1,0 +1,3702 @@
+{
+  "additional_external_project_import": {
+    "module": "Sbtq.QuantumChannel",
+    "path": "lean/vendor/quantum/Sbtq/QuantumChannel.lean",
+    "sha256": "27a81bda58b5f9738b2f77df556d8ed1435c791b086a2c4bf24e19284c5ecdc1",
+    "unchanged_prior_local_source": true
+  },
+  "copied_utc": "2026-11-10T11:23:38.085031+00:00",
+  "files": [
+    {
+      "imports": [
+        "Mathlib",
+        "Lean.Util.CollectAxioms"
+      ],
+      "module": "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/AnalyticBorelVolume.lean",
+      "sha256": "b6ebb3c64254151ea6457df5bb6afcc13212c173c4b764f785d743dc56f3f703",
+      "upstream_checked_object_sha256_historical": "2075273e70c6a5f088e7cbaff790fe3fc48cf44ed66e97be41ea8513e9965420",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p3989_c2_borel_parent_ROOT_20261101_002/sources/SixBirdsQGGR/Continuum/AnalyticBorelVolume.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "Lean.Util.CollectAxioms",
+        "SixBirdsQGGR.Continuum.AnalyticBorelVolume"
+      ],
+      "module": "SixBirdsQGGR.Continuum.LorentzianTargets",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/LorentzianTargets.lean",
+      "sha256": "b25fe0a2bb9c79eed9a462614788fabc819842121281f909de3f4abfedeafc3a",
+      "upstream_checked_object_sha256_historical": "3b06c3d2b8f93d44e38eadd4436413bafefb7bacf39fe1305123fa38f3bfa411",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p3996_c2_lorentzian_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/LorentzianTargets.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.LorentzianTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTargets",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTargets.lean",
+      "sha256": "cad6461e03d8a1e8cdfab7e895927c87b8c97c7c85e0e280d4dcdfb2885a95dd",
+      "upstream_checked_object_sha256_historical": "22f624f5d63cd96ff62138e8b82f2233df5816a74c024fddd4e482704d198e99",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4062_c2_kruskal_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/KruskalTargets.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "Mathlib.Geometry.Manifold.Instances.Sphere",
+        "SixBirdsQGGR.Continuum.KruskalTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.GlobalSphereKruskal",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/GlobalSphereKruskal.lean",
+      "sha256": "8ae7214f458be555d7de8d7b2c51a098911489e8589fd2156619cb3b90d46ba3",
+      "upstream_checked_object_sha256_historical": "ab81495aa6364832b88e476c1f6419d281486c82fbce06c7c5258c1a7c20bcbf",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4075_c2_full_sphere_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/GlobalSphereKruskal.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Function.Jacobian",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "SixBirdsQGGR.Continuum.GlobalSphereKruskal"
+      ],
+      "module": "SixBirdsQGGR.Continuum.GlobalSphereVolume",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/GlobalSphereVolume.lean",
+      "sha256": "b272fa1a4ca91303a31829f667e0a95bbde922025c5ab965b29f20dcd7f73641",
+      "upstream_checked_object_sha256_historical": "cd6fc231f783c0377aea25e0cbb0f2333900d917bec0b06688d3f1505f213872",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4088_c2_global_sphere_volume_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/GlobalSphereVolume.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.LorentzianTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrTargets",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrTargets.lean",
+      "sha256": "0fa7f301ad4249d7940e93e87b0eb923e09052ea132ef03596ddd1cdf04f6e3a",
+      "upstream_checked_object_sha256_historical": "09efbb416eb9c41dfd22fefd92e9583dfdeef14d3418a58b480be6521fd3f0f9",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5042_c2_kerr_target_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrTargets.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.GlobalSphereVolume",
+        "SixBirdsQGGR.Continuum.KerrTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2KerrVaidya",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2KerrVaidya.lean",
+      "sha256": "506cf6c570e558f55bb2b3fcf8ebeac1bd5be38fd52b3ce871b9bd9a98761173",
+      "upstream_checked_object_sha256_historical": "8a4af91483ac54a0428625beca65344cf05338234ca30a5bd772667f9f0148de",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5051_c2_geometry_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/C2KerrVaidya.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.C2KerrVaidya",
+        "Mathlib.Geometry.Manifold.Instances.Sphere",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrHorizonTransition",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrHorizonTransition.lean",
+      "sha256": "f3a16f219371d0a9d2ad7f574e2a40a7c22b07e4e034ae792203944b74f39bb4",
+      "upstream_checked_object_sha256_historical": "e6d55fcd88c6c57f8b5577f708ff4ae6935d3151b823dd34d5232572d8a545a2",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5063_c2_kerr_transition_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrHorizonTransition.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrHorizonTransition",
+        "Mathlib.Analysis.Calculus.InverseFunctionTheorem.Analytic",
+        "Mathlib.Analysis.SpecialFunctions.Complex.Analytic"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrOuterBifurcation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrOuterBifurcation.lean",
+      "sha256": "91a57276d9abae6e47155f6d24bc4b711aff67042fac5382227147d031974e73",
+      "upstream_checked_object_sha256_historical": "e89e4c906d9692949552dc8de0b0fb42ea41375bc43f41fa4c7bce7a146143e8",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5073_c2_outer_bifurcation_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrOuterBifurcation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrHorizonTransition"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrRegularEF",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrRegularEF.lean",
+      "sha256": "9150c2f317070aebcb0f07a2c7681edfaf74d92d6384b68387ce752b0915bb8f",
+      "upstream_checked_object_sha256_historical": "c047184726312b82029a07516c33a2b959508af6597cf489cae7b7ed5472b7c0",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5085_c2_carter_ef_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrRegularEF.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrOuterBifurcation",
+        "SixBirdsQGGR.Continuum.KerrRegularEF"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrOuterEFCharts",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrOuterEFCharts.lean",
+      "sha256": "1f26bfd5697a754b19bd2e62ca7c6ef7c4c5053b1ae4e1df8c6b5b8ede1cdf83",
+      "upstream_checked_object_sha256_historical": "0edd19a0fdb6144f72b7458c47e0845f297c759b00bfdaee1d9ae504bb99df2e",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5111_c2_collar_interface_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrOuterEFCharts.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrOuterBifurcation"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrInnerBifurcation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrInnerBifurcation.lean",
+      "sha256": "33dfb289db015840fddf4617ccd2eab7a617223604e41c6792674af3d0c44074",
+      "upstream_checked_object_sha256_historical": "bc5325043f133d9cee82e336522426df7d6386044d4807dc1091f1e990359492",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5102_c2_inner_bifurcation_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrInnerBifurcation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrInnerBifurcation",
+        "SixBirdsQGGR.Continuum.KerrRegularEF"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrInnerEFCharts",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrInnerEFCharts.lean",
+      "sha256": "38cbeeec24c03df504f172ad97928be2acf65ac3915ebb513fcc5d4ee8fb1306",
+      "upstream_checked_object_sha256_historical": "b0e7ce17b9cfe8f4e6bd7e7d40bdeea4718acf97e8af061b7476aed8815a94ef",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5111_c2_collar_interface_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrInnerEFCharts.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrRegularEF",
+        "Mathlib.Topology.Separation.Hausdorff",
+        "Mathlib.Topology.Maps.OpenQuotient"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrCarterQuotientTopology",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrCarterQuotientTopology.lean",
+      "sha256": "7ed79c5e7f4afe64d8f79e9168755dd694a3a1abde52581708802bf624ce7360",
+      "upstream_checked_object_sha256_historical": "c04ac6c73da6c5d3c79549b0f44a208b8428db1cd69ca9fecc93c20f1f50ec0e",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5111_c2_collar_interface_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrCarterQuotientTopology.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrOuterEFCharts",
+        "SixBirdsQGGR.Continuum.KerrInnerEFCharts",
+        "SixBirdsQGGR.Continuum.KerrCarterQuotientTopology"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrPuncturedCollarEmbeddings",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrPuncturedCollarEmbeddings.lean",
+      "sha256": "b95d500fde058b722f4e52a36625495b65197badbf1da93c7af020d6e67311ee",
+      "upstream_checked_object_sha256_historical": "7fd62e288605233b886dc82edd261d44d2bb961ac7184c5e34b616ecdca64e1b",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5119_c2_punctured_embeddings_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrPuncturedCollarEmbeddings.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrPuncturedCollarEmbeddings"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrCornerAttachment",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrCornerAttachment.lean",
+      "sha256": "ca0b75e21427cbbd88db8abd951d8daaf31327e0b9b4d7ff17e271b0bf5630dc",
+      "upstream_checked_object_sha256_historical": "5bdae2c3e929932cc82f4267a9384b5225c1ea1c4de396b267ff6e50ec18dc54",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5122_c2_corner_attachment_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrCornerAttachment.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrCornerAttachment"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAttachedHausdorff",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAttachedHausdorff.lean",
+      "sha256": "cb815055e041caa1fda460fb0c2ca3f2cb2a61b5a253ee9410415a07f7d51cd2",
+      "upstream_checked_object_sha256_historical": "b63c94fc555d9f9d2b7b5c8be23aa355685196c6ff94ce06a88c0d74c5553dbd",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5129_c2_attached_atlas_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAttachedHausdorff.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrRegularEF",
+        "SixBirdsQGGR.Continuum.KerrOuterEFCharts"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrRegularEFAnalytic",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrRegularEFAnalytic.lean",
+      "sha256": "db652d511e9362c68f0a9278994910a7ffc9e101f445524819b042576adf2b5c",
+      "upstream_checked_object_sha256_historical": "ac45c03204c2f951f41c43ec9c40271aa39ee0724a13539fc164c35626ac7527",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5129_c2_attached_atlas_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrRegularEFAnalytic.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedHausdorff",
+        "SixBirdsQGGR.Continuum.KerrRegularEFAnalytic",
+        "Mathlib.Geometry.Manifold.ContMDiff.Atlas",
+        "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace",
+        "Mathlib.Topology.Bases"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAttachedAnalyticAtlas",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAttachedAnalyticAtlas.lean",
+      "sha256": "a8bbfe7a4cb354fa479eaf13dcee7be051b4dbc583f21be9eef8866ecd89b6a1",
+      "upstream_checked_object_sha256_historical": "9ad24addaf4d8382bfcafccd6ed668ebad0142017e5b181b643d2e570d30e26a",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5137_c2_metric_orientation_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAttachedAnalyticAtlas.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedAnalyticAtlas",
+        "Mathlib.Geometry.Manifold.MFDeriv.Atlas"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAttachedMetric",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAttachedMetric.lean",
+      "sha256": "b803bc20d113c967c2072c4bcc888ad63ed777b769859bcd5fcc12407941fddd",
+      "upstream_checked_object_sha256_historical": "30122109161a09d429a5ff64f32d887a486fccfb919e3abbca3ad4726c7d919e",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5144_c2_global_geometry_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAttachedMetric.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedMetric",
+        "Mathlib.Topology.Algebra.Order.Field"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrRingCurvature",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrRingCurvature.lean",
+      "sha256": "8ce643dff0aecd40f994f765703f55a26076804ff4779c0ea94dcabaa41c4875",
+      "upstream_checked_object_sha256_historical": "ace9995f538c54e9deb1b56e5ebb9601d313769a2a63cffe47b3ee82a74e4a70",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5180_c2_ring_curvature_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrRingCurvature.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrRingCurvature",
+        "Mathlib.Analysis.Analytic.Constructions",
+        "Mathlib.Analysis.Calculus.Deriv.Pi",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrEquatorialDerivativeBridges",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrEquatorialDerivativeBridges.lean",
+      "sha256": "6c1672463f995995b4dbf9c54655a0cc2d8f44c7f420ba3b7448fb8b6f312984",
+      "upstream_checked_object_sha256_historical": "5308662503ea1949187f57687f55fd9f68c6cbf6b4d589843b263089a7ddb578",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5188_c2_native_connection_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrEquatorialDerivativeBridges.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrRingCurvature",
+        "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff",
+        "Mathlib.Geometry.Manifold.ContMDiff.Atlas",
+        "Mathlib.Geometry.Manifold.MFDeriv.Atlas"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeEulerCoordinates",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeEulerCoordinates.lean",
+      "sha256": "ef9aa73e10391b91eb09d3ad6dccd192afee1d11fa5bf50de7dc239de5136bde",
+      "upstream_checked_object_sha256_historical": "b823d09d7a43b6cc2a3e9f44b9d139eca256b47622ad6e2bcc210ac202022487",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5188_c2_native_connection_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeEulerCoordinates.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedMetric",
+        "SixBirdsQGGR.Continuum.KerrEquatorialDerivativeBridges",
+        "SixBirdsQGGR.Continuum.KerrNativeEulerCoordinates",
+        "Mathlib.LinearAlgebra.BilinearForm.Properties",
+        "Mathlib.Analysis.Calculus.Deriv.Pi"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeMusicalChristoffel",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeMusicalChristoffel.lean",
+      "sha256": "48ca8a605fbdffd87e159777aeeacd077833ee455be33401a7b7f1d53b3e2eec",
+      "upstream_checked_object_sha256_historical": "567247cd64dee414d0b5192c07ce9fe88ae121456a3300ef78109cefd43177ec",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5193_c2_native_musical_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeMusicalChristoffel.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeMusicalChristoffel",
+        "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul",
+        "Mathlib.Geometry.Manifold.MFDeriv.FDeriv"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeLocalConnection",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeLocalConnection.lean",
+      "sha256": "7c6edce4f5b903e7ef962f0bc7466ed845cd81eacc529ef5d2942a61150d66dd",
+      "upstream_checked_object_sha256_historical": "4dbd081dbd2a671b5850d73c45f43343c964153d30d845bc0d845bfa655a6be0",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5199_c2_native_local_connection_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeLocalConnection.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeLocalConnection",
+        "SixBirdsQGGR.Continuum.KerrEquatorialDerivativeBridges",
+        "Mathlib.Analysis.Calculus.ContDiff.Operations",
+        "Mathlib.Analysis.Calculus.ContDiff.Comp"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeConnectionVariation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeConnectionVariation.lean",
+      "sha256": "a575820416b4ebd1303f0a779e5f9efba6a841b9d64ac038ba7e8c5e4c401df2",
+      "upstream_checked_object_sha256_historical": "228ac4fabb1ee4031a012159bec2b89bd036fa551c44f29f79066df4498fefb3",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5207_c2_native_koszul_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeConnectionVariation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeLocalConnection",
+        "SixBirdsQGGR.Continuum.KerrEquatorialDerivativeBridges",
+        "Mathlib.Analysis.Calculus.Deriv.Comp",
+        "Mathlib.Analysis.Calculus.FDeriv.Pi",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeFieldMetricCompatibility",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeFieldMetricCompatibility.lean",
+      "sha256": "e9759cc47b4a194dc3c6d1c901f31e3efa4785466182d28d76eae525d3113e91",
+      "upstream_checked_object_sha256_historical": "0ac4de2fad092b624e81f8f9ce2be583f38d56ac63a832332814b8469957e413",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5207_c2_native_koszul_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeFieldMetricCompatibility.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeFieldMetricCompatibility",
+        "SixBirdsQGGR.Continuum.KerrNativeConnectionVariation"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeKoszulOverlap",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeKoszulOverlap.lean",
+      "sha256": "a1e9e7ecfa218fc1ab96f3ba4f795a6d31437ff1e5456611b08fbe07365f20f4",
+      "upstream_checked_object_sha256_historical": "265d8f5e50e1f6623202b8faf4f8ad344cd8ec55c883ed68b51a53971a39ab60",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5215_c2_native_koszul_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeKoszulOverlap.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeConnectionVariation",
+        "SixBirdsQGGR.Continuum.KerrNativeFieldMetricCompatibility",
+        "SixBirdsQGGR.Continuum.KerrNativeKoszulOverlap",
+        "Mathlib.Geometry.Manifold.ContMDiff.Atlas",
+        "Mathlib.Geometry.Manifold.MFDeriv.Atlas"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAllChartLocalConnection",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAllChartLocalConnection.lean",
+      "sha256": "39727a8bf4501f4200ef9018855f15114299ed19520d4967d32a0bc8e866176e",
+      "upstream_checked_object_sha256_historical": "af758a79c4f89a0550f25491aee6c32ac77ba4c8db153faa987c815cd59c34cf",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5225_c2_all_chart_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAllChartLocalConnection.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrOuterBifurcation"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrOuterLorentzNeighborhood",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrOuterLorentzNeighborhood.lean",
+      "sha256": "b9e948ad6b76e194edcf301184290a213d7d3b289512fe434bfa972d57be60f4",
+      "upstream_checked_object_sha256_historical": "83bf81219d19be9d83bd288c23823c5b22096d6c3dc70ea80465edb274dfd7ba",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5137_c2_metric_orientation_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrOuterLorentzNeighborhood.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrCornerAttachment",
+        "SixBirdsQGGR.Continuum.KerrOuterLorentzNeighborhood"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrActualTimeOrientation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrActualTimeOrientation.lean",
+      "sha256": "487e0bffcd34339ad18fc59b52f9dd8320ca454a08530800a41de86784ba980b",
+      "upstream_checked_object_sha256_historical": "fb0822289cc9442590dd4a67602a23758111e0d6bc491e39355bedc54c2f0d4e",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5144_c2_global_geometry_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrActualTimeOrientation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedMetric",
+        "SixBirdsQGGR.Continuum.KerrActualTimeOrientation",
+        "Mathlib.Geometry.Manifold.ContMDiffMFDeriv",
+        "Mathlib.Geometry.Manifold.VectorBundle.SmoothSection",
+        "Mathlib.Topology.PartitionOfUnity",
+        "Mathlib.Topology.Compactness.SigmaCompact"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAttachedGlobalOrientation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAttachedGlobalOrientation.lean",
+      "sha256": "cef2ad5f64471ce903308e4114f47cb5466fb896d2802af599169e66d32a63a0",
+      "upstream_checked_object_sha256_historical": "5826b45a07ce102f233c90964c9355416aa49bf9231256f24eb822fe1dc7c12d",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5161_c2_global_future_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAttachedGlobalOrientation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedMetric"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAttachedLorentzianSignature",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAttachedLorentzianSignature.lean",
+      "sha256": "9259532583d76a7a04dc13edccc57c78f3fa3300827db0c3d4388b3a81a8b832",
+      "upstream_checked_object_sha256_historical": "35a27e465fd417e24c89fe6edf536720c6ccb7eb49b5fc7aa41ef6137673f19d",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5161_c2_global_future_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAttachedLorentzianSignature.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrActualTimeOrientation",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrRadialCausalBarriers",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrRadialCausalBarriers.lean",
+      "sha256": "530ab4ba883afacf158151ead1f22afbade11bb589cf8a5dc5d5b07aba4c75ef",
+      "upstream_checked_object_sha256_historical": "3d8629eb2f3ca40ee5b940d84b4cc4139b14362366b02d651aab7313af9a1a85",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5161_c2_global_future_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrRadialCausalBarriers.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedMetric"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAttachedRadius",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAttachedRadius.lean",
+      "sha256": "16c0dbb7c0831c3bde64df0e31207cd5c8f9e19fd50d196826f6425edd8f748b",
+      "upstream_checked_object_sha256_historical": "04f1151032638b75e059976b74230a2efd7bc222faba5dd37429892124ae440b",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5161_c2_global_future_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAttachedRadius.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedGlobalOrientation",
+        "SixBirdsQGGR.Continuum.KerrAttachedLorentzianSignature",
+        "SixBirdsQGGR.Continuum.KerrRadialCausalBarriers",
+        "SixBirdsQGGR.Continuum.KerrAttachedRadius"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAttachedFutureCone",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAttachedFutureCone.lean",
+      "sha256": "451724ee50954a21d5b0cd894579c2e5a0fb22e7d8f6f0f15a7dfa6b8c99c70a",
+      "upstream_checked_object_sha256_historical": "90df845337571301714ba2609ef20ca2e85975427eefd9836564191a8854b97a",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5644_c2_kerr_future_cone_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAttachedFutureCone.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAllChartLocalConnection",
+        "SixBirdsQGGR.Continuum.KerrAttachedFutureCone",
+        "Mathlib.Order.Hom.Basic",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeLocalOrders",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeLocalOrders.lean",
+      "sha256": "e954b71e1753637db015844d86dfe41572d59795e3a2f1a4d46dc186e36565ba",
+      "upstream_checked_object_sha256_historical": "2010519dda7cc6b2b9f5fd904c2641f4595cdfa373438c631377b7bfe4a71675",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5650_c2_kerr_sampling_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeLocalOrders.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAllChartLocalConnection",
+        "Mathlib.MeasureTheory.Function.Jacobian",
+        "Mathlib.LinearAlgebra.Determinant",
+        "Mathlib.Topology.Instances.Matrix",
+        "Mathlib.Data.Real.Sqrt"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeDensityTransport",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeDensityTransport.lean",
+      "sha256": "dadfda3b914d91462098561ead56bb7c1856692926cd8773232d3b6ac95f1ece",
+      "upstream_checked_object_sha256_historical": "a7bbe2554173e9479e2cffd18d29de581163af4795654d063370b2aab14d5aa0",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5583_c2_kerr_measure_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeDensityTransport.lean"
+    },
+    {
+      "imports": [
+        "Mathlib.MeasureTheory.Measure.Restrict",
+        "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+        "Mathlib.Order.Disjointed"
+      ],
+      "module": "SixBirdsQGGR.Continuum.CountableLocalMeasureDescent",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/CountableLocalMeasureDescent.lean",
+      "sha256": "200a9d633aa57fd95de6a769102cfaff6121c996c7a901ede468518ad140b60d",
+      "upstream_checked_object_sha256_historical": "751eb2e60b2f4c6cd9487d492b60b7b2f7dc7ea9a3cf65c13bf171625d9eed46",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5583_c2_kerr_measure_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/CountableLocalMeasureDescent.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeDensityTransport",
+        "SixBirdsQGGR.Continuum.CountableLocalMeasureDescent",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+        "Mathlib.Logic.Encodable.Basic"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeGlobalMeasure",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeGlobalMeasure.lean",
+      "sha256": "78df117cf7ef28aeb4cfdb151b29dc1e0760e5119000f3991a7b0dc7c9d39be0",
+      "upstream_checked_object_sha256_historical": "73442175de991f2c8b0f099f1a9685c5845f3ab2303e6fc56d5b681ef763fca8",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5595_c2_mass_volume_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeGlobalMeasure.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeGlobalMeasure",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.Logic.Equiv.Fin.Basic"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeVolumeReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeVolumeReturn.lean",
+      "sha256": "6cb8fa3baafb5fe97695304ad732c2eba5c7cc7339dace2fe81c2a41935e0e61",
+      "upstream_checked_object_sha256_historical": "131343e4be1992fe1c2cc37b81a4b6f73ffda7d0cdf18cc6552ca2957c70d70b",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5650_c2_kerr_sampling_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeVolumeReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeLocalOrders",
+        "SixBirdsQGGR.Continuum.KerrNativeVolumeReturn",
+        "Mathlib.MeasureTheory.Integral.CompactlySupported",
+        "Mathlib.Topology.Metrizable.Urysohn",
+        "Mathlib.Topology.Metrizable.Uniformity",
+        "Mathlib.Topology.Compactness.SigmaCompact"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeSampling",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeSampling.lean",
+      "sha256": "55b8c281ef8bd568e70c89fa89147fc9ceb3b8ec0f7d07890471817bb22ad482",
+      "upstream_checked_object_sha256_historical": "1d27f5fb5c6ee640dbebae662c77ddb2e9643e94ddf449cd59ab90d5016ae623",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5657_c2_native_path_capacity_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeSampling.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeSampling",
+        "Mathlib.Data.Finset.Max",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativePathCapacity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativePathCapacity.lean",
+      "sha256": "ac870a723c5782327224aa64c76938845646613c836a71366b7a74d1857e6aab",
+      "upstream_checked_object_sha256_historical": "ddf084e84d538d5af58dd94eea00d6ef41f35c51f0ccee9697d4866356c518ed",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5669_c2_positive_native_capacity_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativePathCapacity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativePathCapacity",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "module": "SixBirdsQGGR.Continuum.NativeCutKernelStability",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/NativeCutKernelStability.lean",
+      "sha256": "4ee24cb1896f7558227161ad8a12177d3d25c7e2dd70f2e6cc4e3a8a7fbcf80b",
+      "upstream_checked_object_sha256_historical": "5797dd1be76d8fe2b338a7f3f1fd82f77c35ece1edaeb593ea2909c505ebd807",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5956_c2_full_minimum_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/NativeCutKernelStability.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeSampling",
+        "Mathlib.Topology.Compactness.Compact",
+        "Mathlib.Analysis.Calculus.Deriv.Mul"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeTimelikeSampling",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeTimelikeSampling.lean",
+      "sha256": "cd4e38d03a1e81db6ab11298d223b02e4842c8913d534291dd56926fd4bfe2be",
+      "upstream_checked_object_sha256_historical": "dcfaf8883dbc9756c3a0e5a9c28663430f4a8210c8487797ca808d02c3e0fb8c",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5669_c2_positive_native_capacity_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeTimelikeSampling.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativePathCapacity",
+        "SixBirdsQGGR.Continuum.KerrNativeTimelikeSampling",
+        "Mathlib.Topology.MetricSpace.Thickening",
+        "Mathlib.MeasureTheory.Measure.OpenPos"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrPositiveNativeCapacity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrPositiveNativeCapacity.lean",
+      "sha256": "bc88547ba1e069bab1dc3d6011f71d6ae2d71ff52da903e0e3790daef2df57b7",
+      "upstream_checked_object_sha256_historical": "920f32aa30a3d64a7470e8bb36612270190329498c7687cf791776b7dbed614b",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5678_c2_kerr_native_cell_quantum_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrPositiveNativeCapacity.lean"
+    },
+    {
+      "imports": [
+        "Mathlib"
+      ],
+      "module": "SixBirdsQGGR.Foundation.Quantum",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Quantum.lean",
+      "sha256": "8bb932fe8d2234c7b20337b99d45b8b2f47d388f86277bbf34c4f44acc50104f",
+      "upstream_checked_object_sha256_historical": "4fbb8abd00e6602dec75413f744543f4ba179c8056a8d2debc18dff1d1b2779d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Quantum.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Quantum"
+      ],
+      "module": "SixBirdsQGGR.Foundation.Negativity",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Negativity.lean",
+      "sha256": "84a2013c8f9a1230fa0f285ad676575517706bab10d55f826e26a17a91c84af2",
+      "upstream_checked_object_sha256_historical": "efb16d639cb8bcd3e4213aea7536a45545ee10686a48060138ec34e287f55e01",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Negativity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Negativity"
+      ],
+      "module": "SixBirdsQGGR.Entropy.VonNeumann",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/VonNeumann.lean",
+      "sha256": "0c220cab0c26b46df85677399a4b0657ab59911db2c5128c3ae77387fde7f3e2",
+      "upstream_checked_object_sha256_historical": "646eaa2f97ca43a521805659705fa5c7322bb926371fb25c574427ae2726a8b6",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/VonNeumann.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.VonNeumann"
+      ],
+      "module": "SixBirdsQGGR.Entropy.DiagonalCurve",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/DiagonalCurve.lean",
+      "sha256": "328cc9cc19c48e586eb2466cbe077c42ebd39c2f7030301755dc3cd80fcf2c14",
+      "upstream_checked_object_sha256_historical": "2f47df824bb62569b7e26099184c3ea5021c6d67df55407b5b244ecf6925e5c7",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/DiagonalCurve.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Quantum"
+      ],
+      "module": "SixBirdsQGGR.Foundation.States",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/States.lean",
+      "sha256": "13e50e8b44c6ce08e1eb9e09c637adf4308fb1e56ae76c1fb4ad33f0a5f842df",
+      "upstream_checked_object_sha256_historical": "808d14504e30b069630fae3c5da45342dff886bcdb0190cb5c018a18c1c98358",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/States.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.VonNeumann",
+        "SixBirdsQGGR.Foundation.States"
+      ],
+      "module": "SixBirdsQGGR.Entropy.Tensor",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/Tensor.lean",
+      "sha256": "54de5a126a061741d7656e22701f0766f4354e63952b2a0aa0ec3cd936383505",
+      "upstream_checked_object_sha256_historical": "378f6e841d334f6a5768cd16f1194f3f2aa177f6810db9e101007f4ccff902c0",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/Tensor.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.VonNeumann"
+      ],
+      "module": "SixBirdsQGGR.Entropy.Rectangular",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/Rectangular.lean",
+      "sha256": "dcfe882421f9ab896fcde94d95932627b7b23998964a1771d549fb776adbbf94",
+      "upstream_checked_object_sha256_historical": "4f2f20670368a5f808772e49ee6b0849878d45e4a467965ce9d059c485572a68",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/Rectangular.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.Rectangular"
+      ],
+      "module": "SixBirdsQGGR.Entropy.SupportedLog",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/SupportedLog.lean",
+      "sha256": "36b5a37b07e8eb834d168d92b59ab3b04289f2d293e344e6d31df5ddf33ea546",
+      "upstream_checked_object_sha256_historical": "a7ca6a85ebeb68eeb621c2a0e1547e473c1b4dc9b9f39a1e967c4a651a11f0e8",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/SupportedLog.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.SupportedLog",
+        "SixBirdsQGGR.Foundation.States"
+      ],
+      "module": "SixBirdsQGGR.Tensors.FiniteProduct",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Tensors/FiniteProduct.lean",
+      "sha256": "391befcd5ad06d2ede1e6c53234fbd6b59544a1289213566535d5906f1794329",
+      "upstream_checked_object_sha256_historical": "53ff16fed9bf7a5551c07c39ca2b51979cef84fb2ca4cacde61feb7861988880",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Tensors/FiniteProduct.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Quantum"
+      ],
+      "module": "SixBirdsQGGR.Foundation.PartialTrace",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/PartialTrace.lean",
+      "sha256": "ef7ea074077509e6f9cc302ed4d889d85fea1109bacef72dec9937fea67d2212",
+      "upstream_checked_object_sha256_historical": "c6f1e67b1c07989085f8950744405cc0b57e56d9f729c92053132802492fbd7f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/PartialTrace.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Tensors.FiniteProduct",
+        "SixBirdsQGGR.Foundation.PartialTrace"
+      ],
+      "module": "SixBirdsQGGR.Tensors.CutReduction",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Tensors/CutReduction.lean",
+      "sha256": "435dbb9aadfe2b18ec341e4371531f58bffe833af8558571e3a6571c6bf6f847",
+      "upstream_checked_object_sha256_historical": "09d01d89c93c0ec36bea7ee28584c5e1cf724ed3e18cc69c2c7626460fdcf0d3",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Tensors/CutReduction.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.SupportedLog"
+      ],
+      "module": "SixBirdsQGGR.Entropy.DiagonalCalculus",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/DiagonalCalculus.lean",
+      "sha256": "87db81706f377ebda0274c91e5df029c7fb5c853a9dcf872728812613a0e31aa",
+      "upstream_checked_object_sha256_historical": "656274333edbae3137089a2d2062425c1924cfa18181a7ba4e12dba3fea8627c",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/DiagonalCalculus.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Tensors.FiniteProduct",
+        "SixBirdsQGGR.Entropy.DiagonalCalculus"
+      ],
+      "module": "SixBirdsQGGR.Entropy.TensorLog",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/TensorLog.lean",
+      "sha256": "9b5b06f1ec97f5fe6a69d51128da1a65083a7d951e0536c509dc761a04097016",
+      "upstream_checked_object_sha256_historical": "4d31704dbac214b9984284324d26d9f083eb03722f7ee947f1eabbe2d81df29d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/TensorLog.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Tensors.FiniteProduct"
+      ],
+      "module": "SixBirdsQGGR.Entropy.Renyi",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/Renyi.lean",
+      "sha256": "4e2b7aa6868b3284878e45d1909c6219d6193bcbb63a1831093f380944c4da46",
+      "upstream_checked_object_sha256_historical": "2d96f864857d2bc911afbe9d7ccf5638afe9e7b08304eeb281ea2f0d122bbbf2",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/Renyi.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Tensors.CutReduction",
+        "SixBirdsQGGR.Entropy.TensorLog",
+        "SixBirdsQGGR.Entropy.Renyi"
+      ],
+      "module": "SixBirdsQGGR.Tensors.IsometrySpectrum",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Tensors/IsometrySpectrum.lean",
+      "sha256": "acc03e471cc8079c4d705d3b13db9c1fa1ad897e6d8394c378777a10e8004f08",
+      "upstream_checked_object_sha256_historical": "a4c77040829f9da32b4485f88493935c8b35dfe818f96e046eb3f20e08a20815",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Tensors/IsometrySpectrum.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.TensorLog"
+      ],
+      "module": "SixBirdsQGGR.Entropy.SupportedTensorLog",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/SupportedTensorLog.lean",
+      "sha256": "e24f8e850c97be98546bc5e1e468516e7476d58e58bd71d3cab6d0062f7beca9",
+      "upstream_checked_object_sha256_historical": "01af6b4c7820e77d3cb3540c05e526fec280cdea4dd228d8ca07b71619393442",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/SupportedTensorLog.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Tensors.IsometrySpectrum",
+        "SixBirdsQGGR.Entropy.SupportedTensorLog"
+      ],
+      "module": "SixBirdsQGGR.Tensors.SupportTransport",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Tensors/SupportTransport.lean",
+      "sha256": "02e59fbc00ec243e93803959069c625de5beb00ef050e04d2aa9dc33ee56480c",
+      "upstream_checked_object_sha256_historical": "2b8587a7c48b1af230737fdea164d56daabb03a759da30cedec01227eb54a0e9",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Tensors/SupportTransport.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.SupportedLog"
+      ],
+      "module": "SixBirdsQGGR.Entropy.Klein",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/Klein.lean",
+      "sha256": "897047b2f30faabc334678d7b993909e73315d8b4a21824eeda816ee48986b80",
+      "upstream_checked_object_sha256_historical": "df2c888a4ac0577559a628b00171342d41e96c9505148c66ef6049e2bc532660",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/Klein.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.SupportedLog"
+      ],
+      "module": "SixBirdsQGGR.Entropy.LogContinuity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/LogContinuity.lean",
+      "sha256": "0ee180a02e86d54a8e7bf6db2c596c0a8661805f143b9ea13d93cbfa29ebbdda",
+      "upstream_checked_object_sha256_historical": "e4b43d34f0959188e16136d4f8163d78243343f357b2c0bbd667895c6e9b5fe0",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/LogContinuity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.Klein",
+        "SixBirdsQGGR.Entropy.LogContinuity"
+      ],
+      "module": "SixBirdsQGGR.Entropy.FirstVariation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/FirstVariation.lean",
+      "sha256": "4f0a32c754aed2e0acacadd53444d210390fb895112eb3b96e2c09bea55c638d",
+      "upstream_checked_object_sha256_historical": "dd890538e57294e7c88723ff4faed941c5c15ea6761de928f127e9b35e5b5bc3",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/FirstVariation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.FirstVariation"
+      ],
+      "module": "SixBirdsQGGR.Entropy.RelativeEntropy",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/RelativeEntropy.lean",
+      "sha256": "98bf5a65d3446b32b93175c10fa23bac1ed66fea190f410d8f27408cab3ec213",
+      "upstream_checked_object_sha256_historical": "389a4bb70c8c98f976720dcc315bc9785b8f758a6dc970b27f2d56dcdce69a77",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/RelativeEntropy.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.RelativeEntropy"
+      ],
+      "module": "SixBirdsQGGR.Entropy.SupportedVariation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/SupportedVariation.lean",
+      "sha256": "10065b928f88b1dfa1709447d6a56f5ee1f7faff51006d8a97287ca069583857",
+      "upstream_checked_object_sha256_historical": "3b0c324bc08afcb7a9adc8d08566feb2b38416176c4962185b7a66f7292ce122",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/SupportedVariation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.SupportedVariation"
+      ],
+      "module": "SixBirdsQGGR.Entropy.MatrixCalculus",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/MatrixCalculus.lean",
+      "sha256": "e424da451f4df8fa8c834a46ce02b7f36a2511b4135bc1f712f7037d5b5d2e84",
+      "upstream_checked_object_sha256_historical": "14bba34f2b78c18d9fba02bb210bbd0ffcb163c9a1c4e78856b54c8a2be5896d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/MatrixCalculus.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.MatrixCalculus"
+      ],
+      "module": "SixBirdsQGGR.Entropy.MovingIsometry",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/MovingIsometry.lean",
+      "sha256": "b7f1c54020f9f636aeb379daa5f27836b853617299678b0bab7ee3f7d374b9e6",
+      "upstream_checked_object_sha256_historical": "3b761847c15d175b98c8a76a248918d4ce1191dbc7fb4fd2556a2eaa7ab04a1c",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/MovingIsometry.lean"
+    },
+    {
+      "imports": [
+        "Mathlib"
+      ],
+      "module": "SixBirdsQGGR.Cuts.Chambers",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Cuts/Chambers.lean",
+      "sha256": "4c31553a357f621d5d46b33746d064bb5d5c1871f56cd9e1fbbf8d369079462d",
+      "upstream_checked_object_sha256_historical": "21391c80e9a88c80b1618d56295f491e7f449672d21e4a689e591e0d7b3ed4c2",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Cuts/Chambers.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Cuts.Chambers"
+      ],
+      "module": "SixBirdsQGGR.Cuts.Graph",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Cuts/Graph.lean",
+      "sha256": "225f311824d52e2a58219dd4d4ea68cf7ef5e858839aaf3bcef70c53f95ca74d",
+      "upstream_checked_object_sha256_historical": "2e6adf9e368cbd3b8abb7d2a96b6942abd558553ae25d998a43192ecaf7aebdc",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Cuts/Graph.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Cuts.Graph"
+      ],
+      "module": "SixBirdsQGGR.Cuts.Edges",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Cuts/Edges.lean",
+      "sha256": "153201e82cbbfcb4d966d84990dbc67c66e504ff1e5fbd9e14ec149084c656a7",
+      "upstream_checked_object_sha256_historical": "e1f5ca99ef182fe35b02c6fda56e9acd4b9edac32c11a03fb641e4603792154d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Cuts/Edges.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Cuts.Graph"
+      ],
+      "module": "SixBirdsQGGR.Cuts.Derivative",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Cuts/Derivative.lean",
+      "sha256": "69baaa1ec98695edf9c2e5042dbfca03bc3fabf23e438c527eed4a4c26e7cc42",
+      "upstream_checked_object_sha256_historical": "f1598820bb4e4a511f0afb833d0f5ae3fff3146c27f725785e740b96befc2ec6",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Cuts/Derivative.lean"
+    },
+    {
+      "imports": [
+        "Mathlib"
+      ],
+      "module": "SixBirdsQGGR.Foundation.Hermitian",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Hermitian.lean",
+      "sha256": "bcba494b8d01f0b56578f80c71cab4d8ef084030258a3c2ea2d18ef98f7ddf17",
+      "upstream_checked_object_sha256_historical": "3ab16cea80049aa97851be94c82d4e4b17064f07f13828c66c25eba6ded3d076",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Hermitian.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Quantum",
+        "Sbtq.QuantumChannel"
+      ],
+      "module": "SixBirdsQGGR.Foundation.Pinching",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Pinching.lean",
+      "sha256": "0843725fcd039ff09ad062034e895fb88b9b4299a10cb246f56dcaf8641190ac",
+      "upstream_checked_object_sha256_historical": "ea3102ae5f69f7d6132c27c0df4149ac3f3481519446e50aa745c1d3911018d3",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Pinching.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Hermitian",
+        "SixBirdsQGGR.Foundation.Pinching"
+      ],
+      "module": "SixBirdsQGGR.Foundation.HilbertSchmidt",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/HilbertSchmidt.lean",
+      "sha256": "53119ef2aef9e491858997a8adc83c61c7ee9b49843d63c4c7bafd5fabba0398",
+      "upstream_checked_object_sha256_historical": "4ea1d03f8d8a6c8bda2d8ab4f156752fbeb536b57b4bfe11995b867d074cc49e",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/HilbertSchmidt.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.SupportedVariation",
+        "SixBirdsQGGR.Foundation.HilbertSchmidt"
+      ],
+      "module": "SixBirdsQGGR.Cuts.Response",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Cuts/Response.lean",
+      "sha256": "765a1d948edeab2eee3cc5a01fc8c7412edabec5fca1a3f887f17b47ac81554b",
+      "upstream_checked_object_sha256_historical": "0d71a8a161c564c6114387cb80e84c80e0ae1285bc33b8c09963e869c12ae20b",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Cuts/Response.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Tensors.SupportTransport",
+        "SixBirdsQGGR.Entropy.MovingIsometry",
+        "SixBirdsQGGR.Cuts.Edges",
+        "SixBirdsQGGR.Cuts.Derivative",
+        "SixBirdsQGGR.Cuts.Response"
+      ],
+      "module": "SixBirdsQGGR.Tensors.FirstLaw",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Tensors/FirstLaw.lean",
+      "sha256": "f35c38dd5a97de1a0635b30a2d01ad9d4c438f96595fb61f578c1c8811c3c2f3",
+      "upstream_checked_object_sha256_historical": "14c08073694a0ad97e301352038bf0a723870f830c72b9feaf9f80b1c95ec9ec",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Tensors/FirstLaw.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.PartialTrace",
+        "SixBirdsQGGR.Foundation.States",
+        "Mathlib.Data.Matrix.Block"
+      ],
+      "module": "SixBirdsQGGR.Codes.OAQECEncoding",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Codes/OAQECEncoding.lean",
+      "sha256": "be3df572b405aa784fb4c1e271fa6b19ef2d00eadc0f599dd44d9295cdf91d4e",
+      "upstream_checked_object_sha256_historical": "d798cff4943eee8ffb326474313feecefa35082df07595a0bf853b91da9d7ef4",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Codes/OAQECEncoding.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Codes.OAQECEncoding"
+      ],
+      "module": "SixBirdsQGGR.Codes.OAQECReduction",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Codes/OAQECReduction.lean",
+      "sha256": "4bd79bfb8f9f387583062bf7b0cd278990365a37285b664d52ce958d0031ffc9",
+      "upstream_checked_object_sha256_historical": "d8d13bd3c668bcaf36247c253fa0808168a498c2a342d42392b9369d89998eba",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Codes/OAQECReduction.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.Tensor",
+        "Mathlib.Data.Matrix.Block"
+      ],
+      "module": "SixBirdsQGGR.Entropy.BlockDiagonal",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/BlockDiagonal.lean",
+      "sha256": "6a67ff630a4ab8b1684ab92a1426150b6a1aefe21b44776e4d000b795f1a2f47",
+      "upstream_checked_object_sha256_historical": "31982441c12666f6a82859ee165a02314e9734b065b349e7d6e4267b3fe0e45b",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/BlockDiagonal.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Quantum"
+      ],
+      "module": "SixBirdsQGGR.Foundation.BasisEncoding",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/BasisEncoding.lean",
+      "sha256": "f43c0f4c3eb4cd8aec2f9d8736b1673c1e31bea01fae4a2c9d1df7cbf9c9fb00",
+      "upstream_checked_object_sha256_historical": "af128d7a389e0a5f4344e23cea43f82458d2e5d1cb04ca36815bb7b9d8837ca4",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/BasisEncoding.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Quantum"
+      ],
+      "module": "SixBirdsQGGR.Codes.Code8",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Codes/Code8.lean",
+      "sha256": "ce9a723a438d21d25be62fd5f4026bdc025ba90e265ea43ce944a255c83416be",
+      "upstream_checked_object_sha256_historical": "a9bacb510d12b46b3d6866269becd85c95aed9e1993d676d6b740d55d9ad4eee",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Codes/Code8.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.States",
+        "SixBirdsQGGR.Foundation.BasisEncoding",
+        "SixBirdsQGGR.Foundation.Pinching",
+        "SixBirdsQGGR.Codes.Code8"
+      ],
+      "module": "SixBirdsQGGR.Join.PhaseStates",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Join/PhaseStates.lean",
+      "sha256": "9d9b9c2204d5e39c287061c75ca4e18f3771106eb4fef502272247b7e51f7690",
+      "upstream_checked_object_sha256_historical": "6a6813923116363e7c86b780837775a2859f425a3a74db43c0831e21e7e3ac8b",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Join/PhaseStates.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Join.PhaseStates"
+      ],
+      "module": "SixBirdsQGGR.Join.Strictness",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Join/Strictness.lean",
+      "sha256": "e784ab3d76b6ffa9767932188b43ee615bf40be04ef7ded1ff5f01cdbfd70a49",
+      "upstream_checked_object_sha256_historical": "cd239b0b0ebf0125842ac2085f05460c103ac3c86aebc60e138690fb4b84b297",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Join/Strictness.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Join.Strictness"
+      ],
+      "module": "SixBirdsQGGR.OperatorAlgebra.BlockCenter",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/OperatorAlgebra/BlockCenter.lean",
+      "sha256": "a308e146001f1b0e4d10172661ebf9ddce6ea391f991e975cc61547ec09f6f7c",
+      "upstream_checked_object_sha256_historical": "c2b4e36f4097076a8702e049e0df1b93f1c4647ca6a3afbc35b0d8bf9c65d1be",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/OperatorAlgebra/BlockCenter.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.OperatorAlgebra.BlockCenter"
+      ],
+      "module": "SixBirdsQGGR.OperatorAlgebra.NormalForm",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/OperatorAlgebra/NormalForm.lean",
+      "sha256": "27ce281b2643a0dccd578475f52e97c324647da8e4b748112cb6292578ed62ca",
+      "upstream_checked_object_sha256_historical": "077f809c9724a797ef4cc266e4cceccc2458e0f78d78872dd35c7bdfc68d0681",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/OperatorAlgebra/NormalForm.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Quantum"
+      ],
+      "module": "SixBirdsQGGR.OperatorAlgebra.FactorCommutants",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/OperatorAlgebra/FactorCommutants.lean",
+      "sha256": "ad66f803dce4ccf40f57c48df30d7b7a216499db80d7526b665535f3288dd22f",
+      "upstream_checked_object_sha256_historical": "6254ee6c860cd5e4435d44d71123cd0e24b6f670d4b73167c881d42c45bd91ff",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/OperatorAlgebra/FactorCommutants.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.OperatorAlgebra.NormalForm",
+        "SixBirdsQGGR.OperatorAlgebra.FactorCommutants"
+      ],
+      "module": "SixBirdsQGGR.OperatorAlgebra.WedgeCommutants",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/OperatorAlgebra/WedgeCommutants.lean",
+      "sha256": "2eabc3b56007dda30636f8c2290538008670422ad696cee12195dd126be1b89f",
+      "upstream_checked_object_sha256_historical": "f10a9d02a8f23cc4e45e236dad835a8cfa91673cbb4706c6fe1c11bc21870f08",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/OperatorAlgebra/WedgeCommutants.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.OperatorAlgebra.NormalForm"
+      ],
+      "module": "SixBirdsQGGR.OperatorAlgebra.WedgeGeneration",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/OperatorAlgebra/WedgeGeneration.lean",
+      "sha256": "db9d8ff17d7dd12d6a50c42a9898f7f7c984a57ea66ed4992dc2b3b40b38419f",
+      "upstream_checked_object_sha256_historical": "9df23f2083a7e640f3f30a4024585a72794e0ba80e68b53d3b76476777bab23d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/OperatorAlgebra/WedgeGeneration.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.OperatorAlgebra.WedgeCommutants",
+        "SixBirdsQGGR.OperatorAlgebra.WedgeGeneration"
+      ],
+      "module": "SixBirdsQGGR.OperatorAlgebra.WedgeCenter",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/OperatorAlgebra/WedgeCenter.lean",
+      "sha256": "54397fbcd1b5259814134abf4adcb95140b438806e5f917ad3ffdd87b0a44ad7",
+      "upstream_checked_object_sha256_historical": "67d125888fb40a3e691a228464fde27f9bf2631e6915d1a8000c678d87551058",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/OperatorAlgebra/WedgeCenter.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.OperatorAlgebra.WedgeCenter"
+      ],
+      "module": "SixBirdsQGGR.OperatorAlgebra.SectorSections",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/OperatorAlgebra/SectorSections.lean",
+      "sha256": "eaed23afbc6ef8083716461ff63ab45ab3fcd73896a676f21ec9c80dfcc563f4",
+      "upstream_checked_object_sha256_historical": "0ea5f0955ee5712fa1117094c599cb6da0f20586d6aca62d3dbadaaae4039ad6",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/OperatorAlgebra/SectorSections.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.HilbertSchmidt"
+      ],
+      "module": "SixBirdsQGGR.Foundation.Heisenberg",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Heisenberg.lean",
+      "sha256": "095fc8b7582221d9014cb235378f79957d1151a97e791bc1518234047253fc89",
+      "upstream_checked_object_sha256_historical": "bb64817aa8fef5b65dde3fa9936f08ab5b0f58a4b6578d8c3a3d012518f72c6a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Heisenberg.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Heisenberg"
+      ],
+      "module": "SixBirdsQGGR.Foundation.Channel",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/Channel.lean",
+      "sha256": "e8a69326b007603d587f084f52f830da1614c1ae6351d8d3a940a582337f791e",
+      "upstream_checked_object_sha256_historical": "7cdef0d3faa9f2f5dd733a0f3500efe16c6b9dce9b32de05dde797bc4d85117a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/Channel.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Channel"
+      ],
+      "module": "SixBirdsQGGR.Foundation.KrausAmplification",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/KrausAmplification.lean",
+      "sha256": "17b90eb7d5e4088ac570d2b93b44b87a86f89ed5df54e4e11ca035d8b8ee736e",
+      "upstream_checked_object_sha256_historical": "47964a963842b2bcc1b46802d92773dafb497897613eda36fe5dac5220363eb0",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/KrausAmplification.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.OperatorAlgebra.SectorSections",
+        "SixBirdsQGGR.Foundation.KrausAmplification",
+        "SixBirdsQGGR.Foundation.BasisEncoding"
+      ],
+      "module": "SixBirdsQGGR.OperatorAlgebra.SectorKraus",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/OperatorAlgebra/SectorKraus.lean",
+      "sha256": "17de612367f25e71729fe342b2f42a387c40eea0ae1e23d291089e609b8afa3f",
+      "upstream_checked_object_sha256_historical": "c0192eb89bacaf79b9c2490486a7bbbe6393af2bbde8128e850ce32ae5d57dcd",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/OperatorAlgebra/SectorKraus.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Codes.OAQECReduction",
+        "SixBirdsQGGR.Entropy.BlockDiagonal",
+        "SixBirdsQGGR.OperatorAlgebra.SectorKraus"
+      ],
+      "module": "SixBirdsQGGR.Entropy.OAQEC",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/OAQEC.lean",
+      "sha256": "7c8203b4af0e6d8804eccd3300075245d0a84b8608909959affa52b9d273e74a",
+      "upstream_checked_object_sha256_historical": "0446f16878859da2caf52fa42a79df01a2004f4e63a5eb5505ab639fade00525",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/OAQEC.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.OAQEC"
+      ],
+      "module": "SixBirdsQGGR.Codes.OAQECAlgebra",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Codes/OAQECAlgebra.lean",
+      "sha256": "9b2d82c5fb484921c65f0aa6367de34955a473b0f8d2742f8e4e67f15625028b",
+      "upstream_checked_object_sha256_historical": "e7e60763e29c51d2df28d94e7a51bedaa2433a1c054bfa67aa7f83cb554a138c",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Codes/OAQECAlgebra.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Codes.OAQECAlgebra"
+      ],
+      "module": "SixBirdsQGGR.Codes.OAQECRecovery",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Codes/OAQECRecovery.lean",
+      "sha256": "e3ee50b1ab95ec48e9c7ed32a7a410fc509e38a4208d9f23d0a2383ca5a49603",
+      "upstream_checked_object_sha256_historical": "66d344d937774083d22669b6a17e7fbea76c11e714afc791edff2542b45bf439",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Codes/OAQECRecovery.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.OAQEC",
+        "SixBirdsQGGR.Entropy.MatrixCalculus",
+        "SixBirdsQGGR.Cuts.Response"
+      ],
+      "module": "SixBirdsQGGR.Entropy.OAQECVariation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/OAQECVariation.lean",
+      "sha256": "100d529f38951029e3c25eb8acf7541fe41efdf070558ddc19e99059cf75ed5d",
+      "upstream_checked_object_sha256_historical": "a31e6173774f34e1cdbf21b54681372378e8dbc5dec75695964158a1f20a76bd",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/OAQECVariation.lean"
+    },
+    {
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "SixBirdsQGGR.Entropy.DiagonalCurve",
+        "SixBirdsQGGR.Entropy.Tensor",
+        "SixBirdsQGGR.Tensors.FirstLaw",
+        "SixBirdsQGGR.Codes.OAQECEncoding",
+        "SixBirdsQGGR.Entropy.OAQEC",
+        "SixBirdsQGGR.Codes.OAQECRecovery",
+        "SixBirdsQGGR.Entropy.DiagonalCalculus",
+        "SixBirdsQGGR.Foundation.BasisEncoding",
+        "Mathlib.MeasureTheory.Measure.Dirac",
+        "SixBirdsQGGR.Entropy.OAQECVariation"
+      ],
+      "module": "SixBirdsQGGR.D3CountingMatter.ImportedDefinitionEquations",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/D3CountingMatter/ImportedDefinitionEquations.lean",
+      "sha256": "281f563b6e0befbe2102477d344fb2d4c889eb42530f29e66075f9671f37d496",
+      "upstream_checked_object_sha256_historical": "cfda50b15e001a26eb5ac05620d22ae57f6153f3abe4de0c218229b60a083379",
+      "upstream_path": "/home/repos/six-birds-qg-gr/.runtime_cache/p1794/runtime_state_d3_imported_equations/20261028T185013997437Z/SixBirdsQGGR/D3CountingMatter/ImportedDefinitionEquations.lean"
+    },
+    {
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "SixBirdsQGGR.Entropy.DiagonalCurve",
+        "SixBirdsQGGR.Entropy.Tensor",
+        "SixBirdsQGGR.Tensors.FirstLaw",
+        "SixBirdsQGGR.Codes.OAQECEncoding",
+        "SixBirdsQGGR.Entropy.OAQEC",
+        "SixBirdsQGGR.Codes.OAQECRecovery",
+        "SixBirdsQGGR.Entropy.DiagonalCalculus",
+        "SixBirdsQGGR.Foundation.BasisEncoding",
+        "Mathlib.MeasureTheory.Measure.Dirac",
+        "SixBirdsQGGR.Entropy.OAQECVariation",
+        "SixBirdsQGGR.D3CountingMatter.ImportedDefinitionEquations"
+      ],
+      "module": "SixBirdsQGGR.D3CountingMatter.ConstructedFiniteReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/D3CountingMatter/ConstructedFiniteReturn.lean",
+      "sha256": "4694c93dd22206c094d28f8f4de0d31c82bebfd9135d7e603340e75d472773f9",
+      "upstream_checked_object_sha256_historical": "ad395d5f7b8182acd6fc412e4446c12df3baf2c95ee158fe820e87d02de8f799",
+      "upstream_path": "/home/repos/six-birds-qg-gr/.runtime_cache/p1953/runtime_state_d3_namespace_version_4694/20261029T110108995683Z/SixBirdsQGGR/D3CountingMatter/ConstructedFiniteReturn.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "Lean.Util.CollectAxioms",
+        "SixBirdsQGGR.D3CountingMatter.ConstructedFiniteReturn",
+        "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+        "SixBirdsQGGR.Continuum.LorentzianTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.NativeCausalFamily",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/NativeCausalFamily.lean",
+      "sha256": "05e0c50fd152d359b39a01cc30f7ff2c83652edf2cd84ec6163d83ebb6ebc386",
+      "upstream_checked_object_sha256_historical": "06797a9cd2153a4c0c2ae0f3ed63df6f8ae54dd40dc79997c336782c558ff999",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4004_c2_native_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/NativeCausalFamily.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+        "Lean.Util.CollectAxioms",
+        "SixBirdsQGGR.Continuum.LorentzianTargets",
+        "SixBirdsQGGR.Continuum.NativeCausalFamily",
+        "SixBirdsQGGR.Foundation.States"
+      ],
+      "module": "SixBirdsQGGR.Continuum.NativeMassRefinement",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/NativeMassRefinement.lean",
+      "sha256": "aa644ab924e66d779e7999e450650efc847ec19c641720589f166c2b9fc5bf32",
+      "upstream_checked_object_sha256_historical": "4c36ce761acf30f0988358e9f853f77bc9f24a0187e2ab6d271dd23f30876683",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4013_c2_native_mass_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/NativeMassRefinement.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.PartialTrace",
+        "Lean.Util.CollectAxioms",
+        "SixBirdsQGGR.Foundation.States",
+        "SixBirdsQGGR.Tensors.FiniteProduct",
+        "SixBirdsQGGR.Foundation.BasisEncoding",
+        "SixBirdsQGGR.Continuum.NativeMassRefinement"
+      ],
+      "module": "SixBirdsQGGR.Continuum.NativeAntichainQuantum",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/NativeAntichainQuantum.lean",
+      "sha256": "74f6bb5656f9b073134aa12e85488ab9fd451469488f5a696d2450df72b7ea34",
+      "upstream_checked_object_sha256_historical": "a74f1e1b6b83e08948747088cc634ba7850a7014eda30d849705b7840ae954c2",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4029_c2_antichain_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/NativeAntichainQuantum.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.NativeMassRefinement",
+        "SixBirdsQGGR.Continuum.NativeAntichainQuantum"
+      ],
+      "module": "SixBirdsQGGR.Continuum.CommonHilbert",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/CommonHilbert.lean",
+      "sha256": "bba7373c72d79e6d2b980335b072828405cb302cb02a823177a3977a9e880087",
+      "upstream_checked_object_sha256_historical": "83403ac4ea7ad901764fd84eeeaedb709204def9707138b5338211030cc25931",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4043_c2_common_hilbert_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/CommonHilbert.lean"
+    },
+    {
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+        "Mathlib.Analysis.InnerProductSpace.Completion",
+        "Mathlib.Analysis.Normed.Operator.Extend",
+        "SixBirdsQGGR.Continuum.CommonHilbert"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2CompletedHilbertTensor",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2CompletedHilbertTensor.lean",
+      "sha256": "5cb07e6d2ec4163ac820e521ba35d51407ee120a490f82b94bfb66f2ad92f587",
+      "upstream_checked_object_sha256_historical": "6b82de7c0b6304fce0b3dabac2f00c9e86c46a1565219cc119ce548c9ce4a888",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4983_c2_native_quantum_tensor_first_parents_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2CompletedHilbertTensor.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.GlobalSphereKruskal"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+      "new_copy": false,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalCausalBridges.lean",
+      "sha256": "04b7f3b016052fd8941f46e890f8d3235059b8a3d62a2d31b858bdec08f9ea60",
+      "upstream_checked_object_sha256_historical": "6b6fd7aee9eaba8642e9805567674efd51c9a49af3ada60b2dcef032476cf81e",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4905_c2_native_order_first_parent_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/KruskalCausalBridges.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+        "SixBirdsQGGR.Continuum.GlobalSphereVolume"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2KruskalExhaustion",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2KruskalExhaustion.lean",
+      "sha256": "4ff76707e6c701cf4208204534ffef04bf42de87e25f69751203ebe0c40cc559",
+      "upstream_checked_object_sha256_historical": "bc095471ac9c673d216e51c1296a92e06f5d42a9fdb61f5ed12ebe71f9ad17e6",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4916_c2_exhaustion_first_parent_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2KruskalExhaustion.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.C2KruskalExhaustion",
+        "Mathlib.MeasureTheory.Integral.CompactlySupported"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2GlobalNativeSampling",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2GlobalNativeSampling.lean",
+      "sha256": "877e4163a103b7ba25da4702c8e2c548e31115131ae619eae65d319f84f8ba69",
+      "upstream_checked_object_sha256_historical": "75928a0450508a2e8e2c2f33f8f058f74d6cb95f3d9b237b97aca5ae75c4a768",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4924_c2_sampler_mass_first_parents_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2GlobalNativeSampling.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.C2GlobalNativeSampling",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.Topology.MetricSpace.Thickening"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2ContinuousTestReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2ContinuousTestReturn.lean",
+      "sha256": "fdc52fa92f42841592da435f453a6f4f3390ab063ca2492d6e6c1e0e3e1931bf",
+      "upstream_checked_object_sha256_historical": "c315e02a08588df9a96e53018f4a756d2aa9283cc73ad9cbe2e9f2f58a51cd63",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4950_c2_continuous_test_first_parent_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2ContinuousTestReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+        "SixBirdsQGGR.Continuum.GlobalSphereVolume"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalMassRecovery",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalMassRecovery.lean",
+      "sha256": "01d6c759a0584b2331d43b50638da3eb644bb54db73f30d797b480614eb5ecd4",
+      "upstream_checked_object_sha256_historical": "eb563bb388997ce530aa28ccfe4971e60fc32fb2de8a9fe5c2fdf61b0a7d4ea9",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4924_c2_sampler_mass_first_parents_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/KruskalMassRecovery.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.C2ContinuousTestReturn",
+        "SixBirdsQGGR.Continuum.KruskalMassRecovery",
+        "SixBirdsQGGR.Continuum.CommonHilbert"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2NativeLocalizedQuantum",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2NativeLocalizedQuantum.lean",
+      "sha256": "45fc2324237c4fe4e10e1069b0613e8e23504ba627121a80c67a5027a03c2c17",
+      "upstream_checked_object_sha256_historical": "11c0256809d1d501a4a2498cef91ebfa57296c4818f552d25b397cef8deba0d2",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4983_c2_native_quantum_tensor_first_parents_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2NativeLocalizedQuantum.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.C2NativeLocalizedQuantum"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2NativeAEBoundedQuantum",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2NativeAEBoundedQuantum.lean",
+      "sha256": "e9ba7a9ef65f4517a38ba151e8a032edbf08bdad3c32aaa6cf3971779ef440be",
+      "upstream_checked_object_sha256_historical": "f25995dd5797f5ad7289f58b9935565e55d2434befcaf3c64c4b521c7d6ea210",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5005_c2_region_mode_first_parents_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2NativeAEBoundedQuantum.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.C2ContinuousTestReturn",
+        "SixBirdsQGGR.Continuum.KruskalMassRecovery"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2NativeExteriorReservoir",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2NativeExteriorReservoir.lean",
+      "sha256": "e3cc37034236142f57de339b04990bb614bf6eaf8673f7c8590acd3fc47f2424",
+      "upstream_checked_object_sha256_historical": "4d3d2cfa22cc0f50689a67007fa6e88326f6bc06cb217696f67616cdec3336ba",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p4992_c2_mass_reservoir_first_parents_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2NativeExteriorReservoir.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.C2NativeExteriorReservoir",
+        "SixBirdsQGGR.D3CountingMatter.ConstructedFiniteReturn"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2D3MovingNativeRegions",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2D3MovingNativeRegions.lean",
+      "sha256": "1d21169d0571a5527012c8152965c078b6c4a11ec08c04920cc6bce9c6ccc02b",
+      "upstream_checked_object_sha256_historical": "521713479e32fdc84912cf150f5e0f438f597b06aaf13f56856cbed984b96c3a",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5005_c2_region_mode_first_parents_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2D3MovingNativeRegions.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.C2NativeAEBoundedQuantum",
+        "SixBirdsQGGR.Continuum.C2D3MovingNativeRegions"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2NativeDistributedRegionModes",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2NativeDistributedRegionModes.lean",
+      "sha256": "c0fadcda780d8df5e5533f503548e8bfae8d9aa7d79bc9e0b1f76127c6217a65",
+      "upstream_checked_object_sha256_historical": "92414d999ba491ac10033943652469070b2c75fac7f6f04f0d5852bc53616890",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5014_c2_region_mode_field_first_parent_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2NativeDistributedRegionModes.lean"
+    },
+    {
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.C2NativeDistributedRegionModes",
+        "SixBirdsQGGR.Continuum.NativeAntichainQuantum",
+        "SixBirdsQGGR.D3CountingMatter.ConstructedFiniteReturn"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2D3DistributedField",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2D3DistributedField.lean",
+      "sha256": "e217252be08db7b87cc071222476bf5cf3beb0962fdd226793b2606d28dce041",
+      "upstream_checked_object_sha256_historical": "b6c884f8121f79e544bebc75c36f5ac91c04ff62a3d55522dbae07e31427ec02",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5022_c2_distributed_field_first_parent_ROOT_20261104_001/sources/SixBirdsQGGR/Continuum/C2D3DistributedField.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.C2CompletedHilbertTensor",
+        "SixBirdsQGGR.Continuum.C2D3DistributedField"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2D3CompletedFieldReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2D3CompletedFieldReturn.lean",
+      "sha256": "989a0ccd084b6b894e733108d6ecdc5b473888f682d47482e3962352cf9e7d8b",
+      "upstream_checked_object_sha256_historical": "91efda80f422edb0ba13b9c0f2f4b75d7fe2094875c8c19c1b929e1eeb32de9f",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5028_c2_completed_field_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/C2D3CompletedFieldReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Quantum"
+      ],
+      "module": "SixBirdsQGGR.Process.Switch",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Switch.lean",
+      "sha256": "90aeb4ab968c7ab124a73f4bc1a3ed244437e927e669322ea7e8c4d9c9ac284a",
+      "upstream_checked_object_sha256_historical": "b4b536e8f72887620ae4eb9fa95ffa37102629b5a7c02c997d6b01ab00ea3458",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Switch.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Switch"
+      ],
+      "module": "SixBirdsQGGR.Process.Validity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Validity.lean",
+      "sha256": "9a91346ccae11f1314080d4884625ab89053f1e3a78154b95b53363c2091602e",
+      "upstream_checked_object_sha256_historical": "dd5ef75e1319e1d0b251394a1a287fc3d7de20909a8d5cefd1a092e56e708eef",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Validity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Validity"
+      ],
+      "module": "SixBirdsQGGR.Process.Branches",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Branches.lean",
+      "sha256": "eb79cf761089b085a2f0598e269863c4e6847a92c903c8fbc3e4d37d66269eb3",
+      "upstream_checked_object_sha256_historical": "c215d42ee4eecfb3fee38a2e35182cc2a2bf4967976eb1e8dbf1701a34f3c24a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Branches.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Branches"
+      ],
+      "module": "SixBirdsQGGR.Process.Replacement",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Replacement.lean",
+      "sha256": "3e74774b6b018b69bcc103d1628bd622ad842516fc85a920ae5be6cdc6729e22",
+      "upstream_checked_object_sha256_historical": "b5edd2094bf03754409d81172d53046d3be145b7d69f9017f237ffcd4355213c",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Replacement.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Replacement",
+        "SixBirdsQGGR.Foundation.PartialTrace"
+      ],
+      "module": "SixBirdsQGGR.Process.Born",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Born.lean",
+      "sha256": "26943b2b814d0dae2146217ae336270b8d2edf178dc26a0d4025c33989f8c1b2",
+      "upstream_checked_object_sha256_historical": "2e399769b2f2e03362cd8785e96fa5c2c3951536c8a559416ee8c36a8a437773",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Born.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Born"
+      ],
+      "module": "SixBirdsQGGR.Process.Choi",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Choi.lean",
+      "sha256": "6d6688601ca5ea8eb69748154ce6c0f7894f5c55490e5da1b70943278eb80ac9",
+      "upstream_checked_object_sha256_historical": "d7eb3806295e913b3911624cd5c91cc53a3aee122c4a3cbaf8457687131cd29a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Choi.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Choi"
+      ],
+      "module": "SixBirdsQGGR.Foundation.RectangularKraus",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/RectangularKraus.lean",
+      "sha256": "3ff0d2847891e3b85011bec2ee9e11b3bfa1f57a3d325da25be65b3d17135827",
+      "upstream_checked_object_sha256_historical": "c949afd92664b6831703d7f9fa2579e33c140f9f8f662668e9beed3cdbb2fe68",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/RectangularKraus.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Born"
+      ],
+      "module": "SixBirdsQGGR.Process.ScaledBorn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ScaledBorn.lean",
+      "sha256": "eb611831229eba77046e6aa472244eca702b7813c3d99280536e66fd067d51f4",
+      "upstream_checked_object_sha256_historical": "aafe5d4903155bce2226f90a027a98d0d89d62417a4efb219082c3e91b936700",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ScaledBorn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.ScaledBorn"
+      ],
+      "module": "SixBirdsQGGR.Process.Ancillary",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Ancillary.lean",
+      "sha256": "47d6de3ffc6e09651d398f5643806ca60bd41238b1ede40190031d893abf4c61",
+      "upstream_checked_object_sha256_historical": "f85f1af55899b0ce3460f294160a3003b95fe800f076dde9d528b5675e0f8820",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Ancillary.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.RectangularKraus",
+        "SixBirdsQGGR.Process.Ancillary"
+      ],
+      "module": "SixBirdsQGGR.Operational.LocalMemoryPrograms",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/LocalMemoryPrograms.lean",
+      "sha256": "7b8bafbc7165a0f08e4f1b3b243d98db05e9091eedd5b7d483bb2c96230acf0b",
+      "upstream_checked_object_sha256_historical": "e0a2cb7d5c4b803daba7f61ca7218b3225c9918d627145a60a5fc61f18b20e5c",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/LocalMemoryPrograms.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.LocalMemoryPrograms"
+      ],
+      "module": "SixBirdsQGGR.Operational.LocalMemoryChronology",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/LocalMemoryChronology.lean",
+      "sha256": "a60b2d2c60fd4c3998f4bb5df07f57ba0b48c13b61126fd99cca51a3423caa6f",
+      "upstream_checked_object_sha256_historical": "c3b5af368eaf3ee92b50b1272ccde404dbfaa5a6d4352a69bed6cebb2ab00a9f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/LocalMemoryChronology.lean"
+    },
+    {
+      "imports": [
+        "Mathlib"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryRules",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryRules.lean",
+      "sha256": "2e6ef81325a9b863abebbe4e160731fef2efef4e5d3d553c136ba31d86fb8c2b",
+      "upstream_checked_object_sha256_historical": "2d0197a443492b0646fea611d7dbcb2c9771cf32bee9c696abe97adfbe2914f8",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryRules.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryRules",
+        "SixBirdsQGGR.Process.Choi"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryWiring",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryWiring.lean",
+      "sha256": "209b848b873be1fb9b0582af5b2c8c913ae94ed997fca0a3fffbd6c62d50b325",
+      "upstream_checked_object_sha256_historical": "3f4f08d79a54a67456ef29642df8d7687676be28011921bbb68ed61cd5db2206",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryWiring.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryWiring"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryKrausRouting",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryKrausRouting.lean",
+      "sha256": "5a2c4668ca5f01d6b1fec5fafeb40cbc5282d76aa178584493e65675dfab8eed",
+      "upstream_checked_object_sha256_historical": "8e332fc8d23509626af618477052a626fbaa2d594dff2f4724c84fc337fc380d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryKrausRouting.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Born",
+        "SixBirdsQGGR.Process.Branches"
+      ],
+      "module": "SixBirdsQGGR.Process.SectorReadouts",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/SectorReadouts.lean",
+      "sha256": "c4f1b77bcbacc78502264233d76fc6cb46255ab7a03565f348247045cb8d8572",
+      "upstream_checked_object_sha256_historical": "f6867bb961d29e03ef115ae8ac693e767984359aab1325323a364e556e9e9147",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/SectorReadouts.lean"
+    },
+    {
+      "imports": [
+        "Mathlib.Data.Set.Function",
+        "Mathlib.Tactic"
+      ],
+      "module": "SixBirdsQGGR.Join.Siblings",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Join/Siblings.lean",
+      "sha256": "842379b413b215f98fc0089f060afc2dedceef2d5c6e804a2d1237198a5279a0",
+      "upstream_checked_object_sha256_historical": "256a3f6ea8caebaf689a9fd319926148b917a5a5032ae81885070e4b13e632b3",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Join/Siblings.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.SectorReadouts",
+        "SixBirdsQGGR.Foundation.States",
+        "SixBirdsQGGR.Join.Siblings"
+      ],
+      "module": "SixBirdsQGGR.Process.WitnessModel",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/WitnessModel.lean",
+      "sha256": "7ed4b74c639600c22fd412160b66d72ed664bf894792df4a3335816084fdde10",
+      "upstream_checked_object_sha256_historical": "b2da29279efae92790f62dd74c8facd9ffe9622fa60809772a7e98f1898f6d3f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/WitnessModel.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Choi",
+        "SixBirdsQGGR.Process.WitnessModel"
+      ],
+      "module": "SixBirdsQGGR.Process.FilterControl",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/FilterControl.lean",
+      "sha256": "e05393a9dbb5347595278f29c4bc41459dc6f56d027577d29436d93be3b76f4f",
+      "upstream_checked_object_sha256_historical": "8beea6ba3fab3e738376a94fd3e8d277d6fcab84aca4b21419054a529e012e7f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/FilterControl.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.FilterControl",
+        "SixBirdsQGGR.Foundation.KrausAmplification"
+      ],
+      "module": "SixBirdsQGGR.Process.SelectiveFilter",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/SelectiveFilter.lean",
+      "sha256": "68bc97edc41c601434463006f742c4c6449b19914deef1c96cade83bc0a3242e",
+      "upstream_checked_object_sha256_historical": "e2fbac2fed28569d2fe0141985102ebfde4f2b677d4e00a2ee75e25644cc36bb",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/SelectiveFilter.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.SelectiveFilter"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedFilterAlphabet",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedFilterAlphabet.lean",
+      "sha256": "e1bd944db682ca0e03c0a3e74b7916d1c07cf62b05af9e90e29c4135c7a13513",
+      "upstream_checked_object_sha256_historical": "4ce116ab8ce6d6eba43d0c023876225920236c7aaf339241a4fb869ba8b9f8b2",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedFilterAlphabet.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedFilterAlphabet"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedFilterWords",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedFilterWords.lean",
+      "sha256": "369e9475f2700ee7903bcd798cdba69294f155a0af223699f48b592b45223ac0",
+      "upstream_checked_object_sha256_historical": "54edd20a34c8ac259b5753876d33a2d5caaf5b7bf8f8445d02ae4d3347f37ab5",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedFilterWords.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryRules",
+        "SixBirdsQGGR.Operational.TrustedFilterWords"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryWords",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryWords.lean",
+      "sha256": "2563d67f1c07e5fdcf4de9ec4323d001ba7abb89dadc0e9eb9cdb35b98cf0fd0",
+      "upstream_checked_object_sha256_historical": "641cfb3aa8338ead555b0974675c90ae07ce8fc73ad3e710b63ac588c681f28a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryWords.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Born"
+      ],
+      "module": "SixBirdsQGGR.Process.ReplacementPairing",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ReplacementPairing.lean",
+      "sha256": "8feaaea9d7a09ecd5c7ad74acbb60c11acec19256ce99646bc68e4bf961bfcdc",
+      "upstream_checked_object_sha256_historical": "1a305d2611b330f202da14b337b2a56ca71379d450deb3606629bbdca6a58c72",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ReplacementPairing.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.SelectiveFilter",
+        "SixBirdsQGGR.Process.ReplacementPairing"
+      ],
+      "module": "SixBirdsQGGR.Process.SelectiveFilterCompression",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/SelectiveFilterCompression.lean",
+      "sha256": "9d861f52628b26eb26358a3db070669815a907304836ac30dbec2c033b06b386",
+      "upstream_checked_object_sha256_historical": "db0fb75ae9af64e70deb2b3bc58d1cb70e21b505f0a6ea0b7342920c65fca792",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/SelectiveFilterCompression.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.Rectangular"
+      ],
+      "module": "SixBirdsQGGR.Foundation.GramExtraction",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/GramExtraction.lean",
+      "sha256": "063e5dd60ae5dd0d056bd55f739016a85d74dcb6ad589489ae05e17212ecc169",
+      "upstream_checked_object_sha256_historical": "30642a3c198908a55ab60c9dcfff04906b536413d3a5548ab503ee4711bed2fb",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/GramExtraction.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.GramExtraction"
+      ],
+      "module": "SixBirdsQGGR.Foundation.PositiveGramFactor",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/PositiveGramFactor.lean",
+      "sha256": "6db735dd26add0bd9a261e1e0e94044b8c08dc81a2df283c7ffe6c34103b4b28",
+      "upstream_checked_object_sha256_historical": "8de0a1adb59b3f690f0bfeee2aadaa29836d53f5cef0f0ecc50a01d6a42e9075",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/PositiveGramFactor.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.PositiveGramFactor"
+      ],
+      "module": "SixBirdsQGGR.Process.TraceProbability",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/TraceProbability.lean",
+      "sha256": "2de42868f4515f9c4500ca7cc6410beb85fb23c453f87eeb075ab09aec0dc6fd",
+      "upstream_checked_object_sha256_historical": "1a3f36ca25817547e7ea70cd88cd77dc3b4953b71a610f25409f728578ac3a23",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/TraceProbability.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedFilterWords",
+        "SixBirdsQGGR.Process.SelectiveFilterCompression",
+        "SixBirdsQGGR.Process.TraceProbability"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedFilterEvents",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedFilterEvents.lean",
+      "sha256": "36addf8ed90da7bc6189d3456203167ffe459a2d4af5bcea1da8b3633e64ccaf",
+      "upstream_checked_object_sha256_historical": "b79670da36e5acdd91241aa8ee4776572f26648611eaeb744a6df17afbb37fda",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedFilterEvents.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.SelectiveFilterCompression"
+      ],
+      "module": "SixBirdsQGGR.Process.SelectiveFilterCone",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/SelectiveFilterCone.lean",
+      "sha256": "0ae35117e5cde8aada4010a6456368ebb703372fca1a1e925324c4aa494ea35a",
+      "upstream_checked_object_sha256_historical": "486c08ab01d6032b5fc12ecc2f2e3c1d4fc426d43b7dfba0b924bffc8828c9ec",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/SelectiveFilterCone.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedFilterEvents",
+        "SixBirdsQGGR.Process.SelectiveFilterCone"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedFilterRatios",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedFilterRatios.lean",
+      "sha256": "2599d4a39a69b8a04eb7b732839f8416abeb234ea635ebcfe47992e35386e639",
+      "upstream_checked_object_sha256_historical": "4bb1322eb47c7a01c83bc04f727365b14ede7acabeaa64c05234a5df5bb6d4cb",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedFilterRatios.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedFilterAlphabet",
+        "Mathlib.Topology.Instances.AddCircle.DenseSubgroup"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedFilterDensity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedFilterDensity.lean",
+      "sha256": "b45b679797c2860f616d8f0fb4c16e642cb155cdaedb245d95b62e48f738cfed",
+      "upstream_checked_object_sha256_historical": "ac882ae987f0a06b533c4c7452cfd1dd1f2d476052a4028a9bb60b8b751bb14e",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedFilterDensity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedFilterRatios",
+        "SixBirdsQGGR.Operational.TrustedFilterDensity",
+        "Mathlib.Analysis.SpecialFunctions.Complex.Circle"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedFilterRatioDensity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedFilterRatioDensity.lean",
+      "sha256": "20fdea0e7b3d1338603e6898f5ea486a2e43d024b6a3e8a435016560eef20a79",
+      "upstream_checked_object_sha256_historical": "5dbd3a1d37831168ece69435c3de870c08a2a42d9b5003aee006d6fb01607506",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedFilterRatioDensity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedFilterRatioDensity"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedFilterCone",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedFilterCone.lean",
+      "sha256": "42ffb9988aeab82e4739d8793da2edc3f28e83e6f48f0edf44de3748c36cf55c",
+      "upstream_checked_object_sha256_historical": "4dc66a42d5bb66863226d2a665e7a76109f074537169d3171d784c755fd51cdd",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedFilterCone.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryWords",
+        "SixBirdsQGGR.Operational.TrustedFilterCone"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryRecognition",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryRecognition.lean",
+      "sha256": "7a71a772c01f6caf8981be2e6512893a7bf851010f2d7bb32aef0079df06db6c",
+      "upstream_checked_object_sha256_historical": "443796af6e1a2c1fbc551fc772edc2968bf33afc5d448d1e269f4e9873c275b4",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryRecognition.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryWiring",
+        "SixBirdsQGGR.Operational.HistoryRecognition"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryWiringReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryWiringReturn.lean",
+      "sha256": "e8d6746292b2f40200e2da9e0e859a19784de95d518f31a646d717d97f764944",
+      "upstream_checked_object_sha256_historical": "0962548a75aa37e56cb10e425aedecb868cb1bbc2d64021383c0e1348d0cc081",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryWiringReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryWiringReturn",
+        "SixBirdsQGGR.Operational.TrustedFilterEvents"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryWiringProbability",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryWiringProbability.lean",
+      "sha256": "2514bf81939f92ce41d0d285f0e0dcb8345907ecfc14a9daf367d3d9e7739d51",
+      "upstream_checked_object_sha256_historical": "6aef1e6d2def18ed379cdeffc9fc83b57cde245b09d07ecbc19fcc330e89a7f9",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryWiringProbability.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryKrausRouting",
+        "SixBirdsQGGR.Operational.HistoryWiringProbability"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryCanonical",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryCanonical.lean",
+      "sha256": "576d2fa1558e9ff7394829e9750c6da213d204d87392f18aed1d8f5c78dc5e9d",
+      "upstream_checked_object_sha256_historical": "11284ad1e37c44067ff6389017b660fc86c15410d5c5e31f8fa7eecb9985393f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryCanonical.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Choi",
+        "SixBirdsQGGR.Process.SectorReadouts"
+      ],
+      "module": "SixBirdsQGGR.Process.LocalFrame",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/LocalFrame.lean",
+      "sha256": "5d29e639cdf124146e9f67f1a59cd0d1af2248bfc653296b5e1fbcbe54358456",
+      "upstream_checked_object_sha256_historical": "4bf208c8448d9a7f03ed7907e04380d0d4bcddb09a41b86616c6688ebb160755",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/LocalFrame.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.LocalFrame",
+        "SixBirdsQGGR.Foundation.KrausAmplification"
+      ],
+      "module": "SixBirdsQGGR.Process.LocalInstrument",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/LocalInstrument.lean",
+      "sha256": "88f37cc9ea3747b260fa314bcba08e0cfaddf59d4be09aed9bc39e77f923fa08",
+      "upstream_checked_object_sha256_historical": "b8636dca5f91590c5733e3896f83ed18337715371a0fd741a59a3098053b0d4e",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/LocalInstrument.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryCanonical",
+        "SixBirdsQGGR.Process.LocalInstrument",
+        "SixBirdsQGGR.Operational.TrustedFilterAlphabet"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedLabAlphabet",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedLabAlphabet.lean",
+      "sha256": "8f7832b0d039b4b5d10c0d3007c1863a6d6f4c955a2cc73e696ea17504b3b5c9",
+      "upstream_checked_object_sha256_historical": "62b5ee57bc663ce6757e32fa332e464ac82d4f368a0d9e0bee5f5984c60e485e",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedLabAlphabet.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedLabAlphabet",
+        "SixBirdsQGGR.Operational.TrustedFilterWords"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedLabWords",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedLabWords.lean",
+      "sha256": "6e5cc16712241a021df87ce04c645485d523007ef86297ba23f844e58d4891c9",
+      "upstream_checked_object_sha256_historical": "eb59227d51a2bcd78d2f6f9e6e98ab78285380938b681e4097e64a2954a2bc5f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedLabWords.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryWords",
+        "SixBirdsQGGR.Operational.TrustedFilterRatios"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistorySources",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistorySources.lean",
+      "sha256": "dcb0147e3903be73dcd788b516e26ecf031716eabb5f3dcaca16e8ba048a0ee6",
+      "upstream_checked_object_sha256_historical": "2af2e4362e722b0ea6f7842f5eb05de48bb9519b29d24b79f83c053afa4c434b",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistorySources.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistorySources"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryPreparations",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryPreparations.lean",
+      "sha256": "f96c0f92bfc5d7398e2758826b3ec465a7cf819a0418e819d88c5473910db853",
+      "upstream_checked_object_sha256_historical": "889c785c90e242f0bf2c17ead993297e22d8de09f42b71c9d40e9b7d37803e4d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryPreparations.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryPreparations"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryPreparationEndpoints",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryPreparationEndpoints.lean",
+      "sha256": "e11cbb2d59b938a4c3089bc807afc13973786a552da7dd0f87808489482f0cf1",
+      "upstream_checked_object_sha256_historical": "ea5169100953616deb6118bfd2eb0b0b5a0a204c5075cbc02a3c7c3cd6d8e57a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryPreparationEndpoints.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryPreparationEndpoints",
+        "SixBirdsQGGR.Operational.TrustedFilterRatioDensity"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryPreparationDensity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryPreparationDensity.lean",
+      "sha256": "efdaac96d043b1a5160927917d89c2cecabdcf3239bb03e7959aa92959f19451",
+      "upstream_checked_object_sha256_historical": "4ca4671f36aba266abcb76aa0a386fd918520b7cf2a621f0d83e9159aff2fc04",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryPreparationDensity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryPreparationDensity"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryPreparationLimits",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryPreparationLimits.lean",
+      "sha256": "57127c2bcd84649cd56a8aa1db79c10b6140b416b7acd507948033ede25d9c4b",
+      "upstream_checked_object_sha256_historical": "244f7bb3ccd13c46338f19ff4b557abb78b71ff9f708e78fbfdeb7f28dda18ac",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryPreparationLimits.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryPreparationLimits",
+        "SixBirdsQGGR.Operational.HistoryRecognition"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryPreparationSurjectivity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryPreparationSurjectivity.lean",
+      "sha256": "6ac05376b63c378a797a986a5fe13b29d1c3b2bfc87b3ee2dca8904a09982412",
+      "upstream_checked_object_sha256_historical": "16555519e9f18988094671a53f1124a9b565402db11262692d463d3cb5929617",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryPreparationSurjectivity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryPreparationSurjectivity"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryPreparedStates",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryPreparedStates.lean",
+      "sha256": "3656b2e940979195da0079bc65ef1b920a7dbadd830412da24debe603a348c07",
+      "upstream_checked_object_sha256_historical": "0789a1ce0399496e42df14366acdb698fa5fa1d10d91a56dc85a34e9ad5dd1dd",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryPreparedStates.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryPreparationLimits"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryPreparationUpdates",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryPreparationUpdates.lean",
+      "sha256": "c4be5a6b27176725ee39b59ae64183c226f6344df0f6f7cd16c1944dd3842288",
+      "upstream_checked_object_sha256_historical": "775314a14f764293d19efbbe94865c2c4dfcf250066ce66672a6b00a5d28ec09",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryPreparationUpdates.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedFilterEvents",
+        "SixBirdsQGGR.Operational.TrustedFilterDensity"
+      ],
+      "module": "SixBirdsQGGR.Operational.TrustedFilterControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/TrustedFilterControls.lean",
+      "sha256": "416b86d6e2a39dad52896bdb4ee49d1ab37632759a5b25a9ed1ebf8ebc55e1fe",
+      "upstream_checked_object_sha256_historical": "b5af1deacec079c02934db0a1c5683cff7cfad203b16ac3a46ac4c72476191e8",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/TrustedFilterControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryPreparedStates",
+        "SixBirdsQGGR.Operational.HistoryPreparationUpdates",
+        "SixBirdsQGGR.Operational.TrustedFilterControls"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryPreparationControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryPreparationControls.lean",
+      "sha256": "59176b5676b478a0cf1c9f519d8d08472fb45443c822a3b25e58cc35b644db42",
+      "upstream_checked_object_sha256_historical": "0cbca9a5dd11f36b156852e8e3ded6e6ffdb026817b0a9874e08e3a7da448502",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryPreparationControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryCanonical",
+        "SixBirdsQGGR.Operational.HistoryPreparationControls"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryTomography",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryTomography.lean",
+      "sha256": "92695e101f9b8eb0e13d283b0715c93a7923e51f03ec2cbf4916df22cf500ca7",
+      "upstream_checked_object_sha256_historical": "808a897c523e3388c159bb6fbcf6f1e7369e5859bcb71358fca9f9415efa609a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryTomography.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.LocalFrame"
+      ],
+      "module": "SixBirdsQGGR.Process.LocalFrameContract",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/LocalFrameContract.lean",
+      "sha256": "c0fcd24ae58c3c5e29325818ee10408dd8a0451398d0856c098a731a26ccbcaf",
+      "upstream_checked_object_sha256_historical": "a3d6f44e2d6738d544bb6149cd48e0628c558341dd4c6f633d307f5e6a302991",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/LocalFrameContract.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.TrustedLabWords",
+        "SixBirdsQGGR.Operational.HistoryTomography",
+        "SixBirdsQGGR.Process.LocalFrameContract"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryLabProtocols",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryLabProtocols.lean",
+      "sha256": "3d8c52231123288b4972ab73bc106e2b0ca5f5766703c230e9e105c5a0e23ca5",
+      "upstream_checked_object_sha256_historical": "51882919ad1ee9e1bc3461c89ac0fdbd6925df9ed6c94874ef4df4d3e560e8c4",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryLabProtocols.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryLabProtocols"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryCanonicalStates",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryCanonicalStates.lean",
+      "sha256": "85d5b306efbb313813235825c80e8fa249671b7c9106d91b3a62c60c1b499d6f",
+      "upstream_checked_object_sha256_historical": "ccf134676969a823e8fa1321b9bc78772c8bf9d06f816f39c99e25bc5d14d861",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryCanonicalStates.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Ancillary",
+        "SixBirdsQGGR.Process.TraceProbability"
+      ],
+      "module": "SixBirdsQGGR.Process.OutcomeProbability",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/OutcomeProbability.lean",
+      "sha256": "b237cdde5a3a03a72ebba7d949452fa0bb14d350214ed728bf9f8c1fd24812cb",
+      "upstream_checked_object_sha256_historical": "f7a0090e819e87ec0cd03c489a657e0a19d6669692b0734a6c1e989a485dab57",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/OutcomeProbability.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Replacement"
+      ],
+      "module": "SixBirdsQGGR.Process.Projectors",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Projectors.lean",
+      "sha256": "7ef1963663b6152ddbc909ceb73754fd6feae1f69fdf6d121d7874c9df151b7f",
+      "upstream_checked_object_sha256_historical": "f719f3d4dca615cdd25d9d2f4752828aab038f206750ea5c6be392e42403306c",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Projectors.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Projectors"
+      ],
+      "module": "SixBirdsQGGR.Process.CausalDecomposition",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/CausalDecomposition.lean",
+      "sha256": "e79d48597b553575c5fe257c4193b8c25eda7e08e0a46be4f63a585d14bfcac5",
+      "upstream_checked_object_sha256_historical": "0a19d9e34b7c2628e8bca5529629438239e9a353a5801788f43b0b4108aff39d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/CausalDecomposition.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.OutcomeProbability",
+        "SixBirdsQGGR.Process.CausalDecomposition"
+      ],
+      "module": "SixBirdsQGGR.Process.ProbabilityValidity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ProbabilityValidity.lean",
+      "sha256": "8a8fe88234aa0eaa41c4a0311ba27efa39c0c46fc843e98e1d68cb5cc6569ba3",
+      "upstream_checked_object_sha256_historical": "e05ddae671d6fb07d10bbc7f238171da3f1d0d762852fdd5d02bbe36e8797036",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ProbabilityValidity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.ProbabilityValidity"
+      ],
+      "module": "SixBirdsQGGR.Process.FinalReduction",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/FinalReduction.lean",
+      "sha256": "ef28d52d576a02c9f0333dc2b75e315218150c143a0c04bfe20ff72c129bc0f1",
+      "upstream_checked_object_sha256_historical": "fabc1165f74301f7aa8420351d73ef1053bffbbd77c13463ee14f9578ce6e860",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/FinalReduction.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.FinalReduction",
+        "SixBirdsQGGR.Foundation.KrausAmplification"
+      ],
+      "module": "SixBirdsQGGR.Process.FinalOperations",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/FinalOperations.lean",
+      "sha256": "2d7942bdccc5f35789bcc5aafad98b9263d158aa3cf150823a49907fdd525c52",
+      "upstream_checked_object_sha256_historical": "311ae1268d12891142af86f0168ca3508b9487033394972ad98ca53179a4e61f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/FinalOperations.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.FinalOperations"
+      ],
+      "module": "SixBirdsQGGR.Process.FinalInstruments",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/FinalInstruments.lean",
+      "sha256": "f1a092279296461f46d9bce2f139e64e86dbfec82f222c94dd914922c7f2db81",
+      "upstream_checked_object_sha256_historical": "3527fbc51b2cc20222ff98b2469090c673e09c08453792506f5b8490a07998c1",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/FinalInstruments.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.FinalInstruments"
+      ],
+      "module": "SixBirdsQGGR.Process.InstrumentTrees",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/InstrumentTrees.lean",
+      "sha256": "3c5d38278d36f854a6acc76b9b4ec3bfa34d5a559783cc60b0cf7c312e8a0ac0",
+      "upstream_checked_object_sha256_historical": "78e5c7c7e4e79fb2b7a67fe9fd57e0400794bc5b97a66dbfdfe3a92d111691cc",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/InstrumentTrees.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.FinalInstruments"
+      ],
+      "module": "SixBirdsQGGR.Process.Continuation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Continuation.lean",
+      "sha256": "0925e6efd19144b6c42da61cb70a718adb58bdfa353cc6153b3e5e01c9480bfe",
+      "upstream_checked_object_sha256_historical": "4bcd7ef503f09ccf93a3bc28d63dc149172b3776d6653b43fdd8448949aa028c",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Continuation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.InstrumentTrees",
+        "SixBirdsQGGR.Process.Continuation"
+      ],
+      "module": "SixBirdsQGGR.Process.InstrumentTreeLaws",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/InstrumentTreeLaws.lean",
+      "sha256": "47357e9a68c232a91c2d76cbc43c8d6133e291bbbc1145c5c0ab419265bf6acd",
+      "upstream_checked_object_sha256_historical": "efeaf26c9fa9f0ef7becd04bf3a507e9726a0eb3c4e00eed8273cc617927b652",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/InstrumentTreeLaws.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.InstrumentTreeLaws"
+      ],
+      "module": "SixBirdsQGGR.Process.InstrumentTreeGraft",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/InstrumentTreeGraft.lean",
+      "sha256": "08e9f5d5b52fd8f35f791488e4396eb0f473bb626b8ee1e6b024928d0a13f515",
+      "upstream_checked_object_sha256_historical": "99568c1d6d39f315510f1a89904b44aeb98957a5bb86b368596639f4766a3eb6",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/InstrumentTreeGraft.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryLabProtocols",
+        "SixBirdsQGGR.Process.FinalOperations"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryOutput",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryOutput.lean",
+      "sha256": "0a65e10cfacf56be9ecf69bb72e50612226afe0eb35d4f2dc06a61ffc658fc03",
+      "upstream_checked_object_sha256_historical": "1febe94cccc8f29f003e68fb590292a9872f58316dac6eb310892863b2815059",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryOutput.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryOutput",
+        "SixBirdsQGGR.Process.FinalInstruments"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryOutputReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryOutputReturn.lean",
+      "sha256": "5ab197583b1550139094949a564e9be658ffbe8abef120368b0f1a6ca8d951fc",
+      "upstream_checked_object_sha256_historical": "7b053c39f6b385305e1f1937ac93b5fd9f3ea75929f3ed1f19427a479b4475a1",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryOutputReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryOutputReturn",
+        "SixBirdsQGGR.Process.Continuation"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryOutputContinuation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryOutputContinuation.lean",
+      "sha256": "073ddf845d1ecf4dfb689ceb8dd2217cdcdb5c72a555b56c485ca96a35406004",
+      "upstream_checked_object_sha256_historical": "402045d2db06d926e13d526d346455adf92cd3a23e659d49284cb422b7382616",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryOutputContinuation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Entropy.VonNeumann"
+      ],
+      "module": "SixBirdsQGGR.Entropy.Scaling",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Entropy/Scaling.lean",
+      "sha256": "cb63ed2e2fa032478e30ce59c40b0b6b8c71c43f5a24e537f75440bf577031fc",
+      "upstream_checked_object_sha256_historical": "8ca977f2c606ea5c9de60ed94b803c5043a9cc1c790a11593cfae64e41b0e9b2",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Entropy/Scaling.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.InstrumentTreeLaws",
+        "SixBirdsQGGR.Operational.HistoryOutputContinuation",
+        "SixBirdsQGGR.Process.TraceProbability",
+        "SixBirdsQGGR.Entropy.Scaling"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryInstrumentTrees",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryInstrumentTrees.lean",
+      "sha256": "4268c91d59f966e1d59408542dcaf0c67bc9fd8c0d383f69ca9bc463fe958fc4",
+      "upstream_checked_object_sha256_historical": "1b1eae968cc8f991ab11e87bebd8dc3905daaa28ffb40bb8282ceb5152107b24",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryInstrumentTrees.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.InstrumentTreeGraft",
+        "SixBirdsQGGR.Operational.HistoryInstrumentTrees"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryInstrumentGraft",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryInstrumentGraft.lean",
+      "sha256": "c8002417000213d7959d939367147f15a59b8b69622e2ae665304d5ad4880e92",
+      "upstream_checked_object_sha256_historical": "9a9f2834d4eb427896b06a12f70fbd668a898dcc046c57511de5396fb1ff1d75",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryInstrumentGraft.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Continuation",
+        "SixBirdsQGGR.Operational.HistoryCanonical"
+      ],
+      "module": "SixBirdsQGGR.Process.Recombination",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Recombination.lean",
+      "sha256": "7dc39aa22b748b8ca2f33089b960127886414cda33e3aaf70217c95960fd9956",
+      "upstream_checked_object_sha256_historical": "e6dee014781618f38aa75557f3191b76547a1d62033e40d34dd5670b852fdc45",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Recombination.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryOutputContinuation"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryIdentityOutput",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryIdentityOutput.lean",
+      "sha256": "1a458cfa39a1d0b276df0b498dd32b6a0bd17e7ed2b92a3deeb89dc9c31813d3",
+      "upstream_checked_object_sha256_historical": "9b018f9821c10149cd64564055474b97fd50d13026270b4a0e957d0b64f6c838",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryIdentityOutput.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Recombination",
+        "SixBirdsQGGR.Operational.HistoryIdentityOutput"
+      ],
+      "module": "SixBirdsQGGR.Process.RecombinationReadout",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/RecombinationReadout.lean",
+      "sha256": "528c799f81e725633db3ee9e491fd8c92bd84b20b76d538fb5945d592769474f",
+      "upstream_checked_object_sha256_historical": "d4dfb7f3ae3d40f8424c29eb43633ddadab700546f58dc42810298f9ada3f8f2",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/RecombinationReadout.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Continuation",
+        "SixBirdsQGGR.Process.WitnessModel"
+      ],
+      "module": "SixBirdsQGGR.Process.FinalInstrumentControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/FinalInstrumentControls.lean",
+      "sha256": "e6d702667554c8f914c158d805b32cea40fe017bbbab8516ca30f4bc3d29a255",
+      "upstream_checked_object_sha256_historical": "2ab5ef3a0170f4e6969701371c6326573f4397eee1c1f39a1d235f60363affc4",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/FinalInstrumentControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryInstrumentTrees",
+        "SixBirdsQGGR.Process.RecombinationReadout",
+        "SixBirdsQGGR.Process.FinalInstrumentControls"
+      ],
+      "module": "SixBirdsQGGR.Process.InstrumentTreeControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/InstrumentTreeControls.lean",
+      "sha256": "e408771fab82c643f92df1ae04b191511cf1a1c2401fa54beb18115dc895719d",
+      "upstream_checked_object_sha256_historical": "17578855afe6a2b60d5ad7ad8270c1f529494db78cba4dcd2c25daa1665375e2",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/InstrumentTreeControls.lean"
+    },
+    {
+      "imports": [
+        "Mathlib"
+      ],
+      "module": "SixBirdsQGGR.Join.ObservableClosure",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Join/ObservableClosure.lean",
+      "sha256": "43371bfb94d4d754668fba927b0e3b553ba3918345e45ed268480963ece4ef8a",
+      "upstream_checked_object_sha256_historical": "562c41e5ca59a56708edcefd1b3999ee9f179603f564467bf3360c328d63d32b",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Join/ObservableClosure.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.HilbertSchmidt",
+        "SixBirdsQGGR.Join.ObservableClosure"
+      ],
+      "module": "SixBirdsQGGR.Join.PredictiveQuotient",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Join/PredictiveQuotient.lean",
+      "sha256": "8245f27bc5e4f3f21813557b6d858161d529d3749861e2930fd9fd7c0fa16ae2",
+      "upstream_checked_object_sha256_historical": "0338fa16d02e0512d8f979bc3f47078adf14651cbee86b36f8748b3199a035e1",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Join/PredictiveQuotient.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.Channel",
+        "SixBirdsQGGR.Join.PredictiveQuotient"
+      ],
+      "module": "SixBirdsQGGR.Join.QuantumProtocols",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Join/QuantumProtocols.lean",
+      "sha256": "7165b312c7bc9622d62da655eee36b6b0823c13a9af7ec6481aac8ce1f460f0f",
+      "upstream_checked_object_sha256_historical": "2b976896bc4babdff9ceaedc0b15436432bc3232ba1cc14f819e74dd30f72566",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Join/QuantumProtocols.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Join.QuantumProtocols"
+      ],
+      "module": "SixBirdsQGGR.Join.Invariant",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Join/Invariant.lean",
+      "sha256": "c5e1089c3f5d7058553c4404406dd7a3f1be37195c6beefe9f4a62060b54c931",
+      "upstream_checked_object_sha256_historical": "31c927b02363e4c9d50ea91d56bf0349d8dbda22c0d190fad9730ce8af7f39ea",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Join/Invariant.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Join.Invariant"
+      ],
+      "module": "SixBirdsQGGR.Foundation.BlockKraus",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/BlockKraus.lean",
+      "sha256": "4b355fad36ca25fe4525c63f3b1863815de6c747832990741b5d8a6b05dc483b",
+      "upstream_checked_object_sha256_historical": "d6fe37ca94248e36ba80a41a8f51f3727a14e7b0d3947c3c717763cd2268c840",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/BlockKraus.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Continuation",
+        "SixBirdsQGGR.Process.SectorReadouts",
+        "SixBirdsQGGR.Join.QuantumProtocols"
+      ],
+      "module": "SixBirdsQGGR.Process.ContinuationHS",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ContinuationHS.lean",
+      "sha256": "8644b3b7ea21f5514957ef86c48306ce2d3a7cb381a66d0e1b798ce03f6e7ebe",
+      "upstream_checked_object_sha256_historical": "4bdde64734fc4bf83113f2c118e7a0be8f1959e1fc0e87f14de66ce1469f56b7",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ContinuationHS.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.BlockKraus",
+        "SixBirdsQGGR.Process.ContinuationHS",
+        "SixBirdsQGGR.Process.FinalInstrumentControls"
+      ],
+      "module": "SixBirdsQGGR.Process.FinalBlockChannels",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/FinalBlockChannels.lean",
+      "sha256": "37dfd71f189111c8152d89d1ab9e789e669399d1ee03227492b66bed2ea0adf4",
+      "upstream_checked_object_sha256_historical": "17ceb81a39932241bafb33b2285b9681bde8f678d124a111211558ff22b8bc1d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/FinalBlockChannels.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.RecombinationReadout",
+        "SixBirdsQGGR.Process.FinalBlockChannels"
+      ],
+      "module": "SixBirdsQGGR.Process.HeisenbergClosure",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/HeisenbergClosure.lean",
+      "sha256": "2075975e4e1e6dd8441fe56c2e7cdf7d1306f2de81f873cc6c89cab4e857bb31",
+      "upstream_checked_object_sha256_historical": "bb5ce2d669c37966b40f55128ba4d621ec6a70da784c414e19bc39a870ec757d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/HeisenbergClosure.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.InstrumentTreeControls",
+        "SixBirdsQGGR.Process.HeisenbergClosure"
+      ],
+      "module": "SixBirdsQGGR.Process.InstrumentBranchObservability",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/InstrumentBranchObservability.lean",
+      "sha256": "84f80743942b1102b5d3de79f5e6c92470c0e378403351abe357027a33a781dc",
+      "upstream_checked_object_sha256_historical": "01d65be0d9687ba33061199816acd89406c551cc218f6b6690f57e2e318e7820",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/InstrumentBranchObservability.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryInstrumentGraft",
+        "SixBirdsQGGR.Process.InstrumentBranchObservability"
+      ],
+      "module": "SixBirdsQGGR.Process.InstrumentGraftControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/InstrumentGraftControls.lean",
+      "sha256": "2963a357532541ab5e1b55112db9a7a1608f79a0b5162268adba691358f9ea8a",
+      "upstream_checked_object_sha256_historical": "6eb393bbd303957210601826b773ed5133e683f9d91f27ea4eb3cf357a46bf35",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/InstrumentGraftControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryCanonicalStates",
+        "SixBirdsQGGR.Process.InstrumentGraftControls"
+      ],
+      "module": "SixBirdsQGGR.Operational.ExperimentCarrier",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/ExperimentCarrier.lean",
+      "sha256": "d5a9e7f9266c21f2e3f5ac72570c375f568464cf58cc6b88347ad32fb42706e2",
+      "upstream_checked_object_sha256_historical": "3158dfb97e14a2c4075104755d6d43c08402b4b83f64fcd08162d53e42af49ec",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/ExperimentCarrier.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.ExperimentCarrier"
+      ],
+      "module": "SixBirdsQGGR.Operational.ExperimentOutputs",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/ExperimentOutputs.lean",
+      "sha256": "df146d3e823ae24cbf2a40ce429ed17311777afe78911406088520008b81b1b5",
+      "upstream_checked_object_sha256_historical": "e77ddcd91e06f44e108b436767a93082ead514570f7f7f2b5eed53aa92cfae63",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/ExperimentOutputs.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.ExperimentCarrier",
+        "SixBirdsQGGR.Join.Siblings"
+      ],
+      "module": "SixBirdsQGGR.Operational.ExperimentSchedule",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/ExperimentSchedule.lean",
+      "sha256": "bf04df79251ba3465080201d3c9d9dff8266441cb1598c2dbcf8676b43b11f00",
+      "upstream_checked_object_sha256_historical": "b6fdee65630962ae4cb31b4dfa3ee310fd510a962dca7b8e9283505faf6f85d1",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/ExperimentSchedule.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.ExperimentOutputs",
+        "SixBirdsQGGR.Operational.ExperimentSchedule"
+      ],
+      "module": "SixBirdsQGGR.Operational.ExperimentFuture",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/ExperimentFuture.lean",
+      "sha256": "2b4ed031c1718a180c00dd35e0e63c1de71246a09226896fc0cd7d88ba2aafbb",
+      "upstream_checked_object_sha256_historical": "d40672003db9ddc9ab240a00e9551445e0edee758b3758dc01b4676cd40ba53b",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/ExperimentFuture.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.LocalInstrument",
+        "SixBirdsQGGR.Process.InstrumentTreeLaws",
+        "SixBirdsQGGR.Operational.HistoryInstrumentTrees"
+      ],
+      "module": "SixBirdsQGGR.Process.FinalTomographicInstrument",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/FinalTomographicInstrument.lean",
+      "sha256": "13c7e1e58ff695f6b8ce38e7e123af051e6c3edc8819dbfcf0256857fa5b84de",
+      "upstream_checked_object_sha256_historical": "e7cbd8a467a19cf0986f3ada61d35876284aa61fb57f9280fb8d61cf83f5cea8",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/FinalTomographicInstrument.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.LocalFrameContract",
+        "SixBirdsQGGR.Process.ReplacementPairing"
+      ],
+      "module": "SixBirdsQGGR.Process.ProductFrame",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ProductFrame.lean",
+      "sha256": "c7262f5f2e3fd5b484431581b5c677f10afe4a6a6ddbf3877749df824ad6650b",
+      "upstream_checked_object_sha256_historical": "e8b285358dc55d06a99fae1ad68b0bed412a67da546e8937e2fcc2e5ceff1f8b",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ProductFrame.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.ReplacementPairing",
+        "SixBirdsQGGR.Process.FinalReduction",
+        "SixBirdsQGGR.Process.TraceProbability"
+      ],
+      "module": "SixBirdsQGGR.Process.OrderedPairing",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/OrderedPairing.lean",
+      "sha256": "462883e8c42d8662ff6e5b406fb2f34058b2412d00d0f07d324e52fa86ef1d04",
+      "upstream_checked_object_sha256_historical": "e31810363eb0500c7fc31278f5513e47d5a5d8e9fd6429620268488a243e3d38",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/OrderedPairing.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.OrderedPairing",
+        "SixBirdsQGGR.Process.WitnessModel"
+      ],
+      "module": "SixBirdsQGGR.Process.RationalProcess",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/RationalProcess.lean",
+      "sha256": "2ef713afb2fef175314075c05ced09e16b8b6d8cc77c224f5be5606040397feb",
+      "upstream_checked_object_sha256_historical": "817fcce26fa781f2524c22aaf4d40a27dacad95f26a9cbdac3068c086ec144fe",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/RationalProcess.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.RationalProcess"
+      ],
+      "module": "SixBirdsQGGR.Process.WitnessBlockData",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/WitnessBlockData.lean",
+      "sha256": "c2bf7013993011f3e168f560eee680eda0469af9a7eb386374cc89bed88441af",
+      "upstream_checked_object_sha256_historical": "c0788e05783657b47c148b67c5c75582c4d612f1e8767f9888f1d4ce13933b1e",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/WitnessBlockData.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.PositiveGramFactor"
+      ],
+      "module": "SixBirdsQGGR.Process.BlockPositivity",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/BlockPositivity.lean",
+      "sha256": "3abde936e50807194c46947ccc5c6d0506d3c77dd14ec6c2a2b8e28b2dcba95e",
+      "upstream_checked_object_sha256_historical": "9908afd0253758125173a33924fa2fc9c4b52408d15f2eb93f1a3cc6cba4a6fa",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/BlockPositivity.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.WitnessBlockData",
+        "SixBirdsQGGR.Process.BlockPositivity"
+      ],
+      "module": "SixBirdsQGGR.Process.WitnessBlocks",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/WitnessBlocks.lean",
+      "sha256": "f9d41023ad2248606ac13aa207958e05bf679a9ef320840778dcdd092a8247ce",
+      "upstream_checked_object_sha256_historical": "352d42290c3447b730c34d8fd86b4bbef54d682e3446043e15225d823fbba0e8",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/WitnessBlocks.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.WitnessBlocks"
+      ],
+      "module": "SixBirdsQGGR.Process.WitnessBlockPositive",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/WitnessBlockPositive.lean",
+      "sha256": "0d77de8473174b388ead5df4aa517db8384d325413ad5afc9b2c4103605ac564",
+      "upstream_checked_object_sha256_historical": "b6464e92a988bcca7cb217b67b0df1bb6d1e554215dca2ab864551431327a2f6",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/WitnessBlockPositive.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.WitnessBlockData"
+      ],
+      "module": "SixBirdsQGGR.Process.WitnessIndices",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/WitnessIndices.lean",
+      "sha256": "35f86fc00c44f896b728455bba4dcdd554cbb1774ddb324843fe3efb504a23b4",
+      "upstream_checked_object_sha256_historical": "cae6fdb01b0ba604989e988bdc5944e1e1907c72df82d783b03c24073a706491",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/WitnessIndices.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.SectorReadouts",
+        "SixBirdsQGGR.Process.ProbabilityValidity",
+        "SixBirdsQGGR.Foundation.States",
+        "SixBirdsQGGR.Join.Siblings"
+      ],
+      "module": "SixBirdsQGGR.Process.Parents",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/Parents.lean",
+      "sha256": "f2f453517bde24483c9d303fafd246ab8b7a3a93d226f372f41ffeb738104a95",
+      "upstream_checked_object_sha256_historical": "40201e9b0351387a60079d5c5993ae7bde9476697d311bea4f5fbf5d495a0887",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/Parents.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.OrderedPairing",
+        "SixBirdsQGGR.Process.WitnessModel",
+        "SixBirdsQGGR.Process.Parents"
+      ],
+      "module": "SixBirdsQGGR.Process.WitnessControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/WitnessControls.lean",
+      "sha256": "2db7471c81b1a8a12bf657d1730616d701731d53366723261a0a44701fa9d5e0",
+      "upstream_checked_object_sha256_historical": "769fc9f9e08384bba798ecfb8256f4f1cc8244b2e827b8aa9095c9ddfb174927",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/WitnessControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.WitnessBlockPositive",
+        "SixBirdsQGGR.Process.WitnessIndices",
+        "SixBirdsQGGR.Process.WitnessControls"
+      ],
+      "module": "SixBirdsQGGR.Process.WitnessDualReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/WitnessDualReturn.lean",
+      "sha256": "12c83be70d12991b78cf89bbbcb33023aa5210489c68780a81dd368a4e15ebea",
+      "upstream_checked_object_sha256_historical": "fa7f7bf03c5e85550edf7ebf81f602ac1349bfed8b4485556e41f7fd9f57c18b",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/WitnessDualReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.ProductFrame",
+        "SixBirdsQGGR.Process.LocalInstrument",
+        "SixBirdsQGGR.Process.WitnessDualReturn"
+      ],
+      "module": "SixBirdsQGGR.Process.MeasurementReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/MeasurementReturn.lean",
+      "sha256": "40bcea4a45cc955018cee5353ec4fce8f65d32552474d6e3d601ff591a33a95f",
+      "upstream_checked_object_sha256_historical": "6da4630e567e2af4fba06796ebfabfb608fd532e93e1c5965444f4743c795567",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/MeasurementReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.MeasurementReturn"
+      ],
+      "module": "SixBirdsQGGR.Process.TomographyFaithful",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/TomographyFaithful.lean",
+      "sha256": "1cf935b31c2c9132e1ddb19d14b2c8a0a6c36adc6a55eaa7a9981dc2b0641839",
+      "upstream_checked_object_sha256_historical": "2a3dccb9891f67688f3ab5ea0d083a77782b079f8239cde8a9a3a4547adbec72",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/TomographyFaithful.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.ExperimentFuture",
+        "SixBirdsQGGR.Process.FinalTomographicInstrument",
+        "SixBirdsQGGR.Process.TomographyFaithful"
+      ],
+      "module": "SixBirdsQGGR.Operational.PhysicalContinuation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/PhysicalContinuation.lean",
+      "sha256": "da9ece181703cab3e01dc406a5c6538c9b154fccadf59d065b4edcd0e3ab9627",
+      "upstream_checked_object_sha256_historical": "84086c514f285af6a57fb80740ffdf4b099e2b8446e9bd32c04816c11806b683",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/PhysicalContinuation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.PhysicalContinuation"
+      ],
+      "module": "SixBirdsQGGR.Operational.PhysicalContinuationControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/PhysicalContinuationControls.lean",
+      "sha256": "c301f8e1b321a786550c3bc1168597db53de29535105b5b55479825f0a125961",
+      "upstream_checked_object_sha256_historical": "84c06b785548e9ad56458b15e2fafaa38726222639b2995e9f1fe41f141df4aa",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/PhysicalContinuationControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.SectorReadouts",
+        "SixBirdsQGGR.Process.Choi"
+      ],
+      "module": "SixBirdsQGGR.Process.ConditionalSlices",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ConditionalSlices.lean",
+      "sha256": "41ad46de457af170a98a7eeae46a9d38a019f2790cfc57465a22d41381351155",
+      "upstream_checked_object_sha256_historical": "c7550532086cf742cbda11d3e5883112b34c071c455f03e10b2a733f99388f8f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ConditionalSlices.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.ConditionalSlices"
+      ],
+      "module": "SixBirdsQGGR.Process.ConditionalBorn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ConditionalBorn.lean",
+      "sha256": "7cb5c630bb5af4d19e3d2efa44d3c100029db327061c18073d943f6bea1c16d7",
+      "upstream_checked_object_sha256_historical": "909e8f1b5cab87d31594b8b4f26f0ce92d8ba251d048083b6f4885d7f15c5b67",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ConditionalBorn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Parents",
+        "SixBirdsQGGR.Process.ConditionalBorn"
+      ],
+      "module": "SixBirdsQGGR.Process.ParentFormed",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ParentFormed.lean",
+      "sha256": "34d0e4e1f9a0ac61bf4a735d521a5e9ab7e67dcf382ae11a6e895e3776f6317e",
+      "upstream_checked_object_sha256_historical": "0496a5195457beff9dc93b6770bb40c75f2b7e4d7b08188f10d8dbdca3821f8a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ParentFormed.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.PhysicalContinuationControls",
+        "SixBirdsQGGR.Process.ParentFormed"
+      ],
+      "module": "SixBirdsQGGR.Operational.NominalPreparation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/NominalPreparation.lean",
+      "sha256": "4e890f9f8ac97455b28512acfd0526a0125fbab0a854a54a7df66b2a8f6adf20",
+      "upstream_checked_object_sha256_historical": "fa1c2f8898582e3bf515b456f0e7bdcc284c1173f6aad6a01db010d82e15dae6",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/NominalPreparation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.NominalPreparation"
+      ],
+      "module": "SixBirdsQGGR.Operational.NominalParentReadouts",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/NominalParentReadouts.lean",
+      "sha256": "2e513827766fefa0c7170a6305599f7cf5354442ea3424b1d894069ffbea3a59",
+      "upstream_checked_object_sha256_historical": "745daca2055fa02d5248509b4965ff1bf06f89bd39bbdd9ab4de5282d7c4fcea",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/NominalParentReadouts.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.NominalParentReadouts"
+      ],
+      "module": "SixBirdsQGGR.Operational.NominalParentRetention",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/NominalParentRetention.lean",
+      "sha256": "8759e0d1fe51d911e2e7f8a3998a2c9edb332530d4d2f7c2acf8f34aa6b75b3e",
+      "upstream_checked_object_sha256_historical": "ad0571a28855672d58fece0da6e15acfeffba6ef764786ac7acbede35174d338",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/NominalParentRetention.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.NominalParentRetention"
+      ],
+      "module": "SixBirdsQGGR.Operational.NominalControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/NominalControls.lean",
+      "sha256": "1ad8da38bd907b101881e405f261246060a74f324690cb39089ea587d390c035",
+      "upstream_checked_object_sha256_historical": "a15c0f2b3efac050a5dbfdc11b0f297c75cbfde9fb6e07728fe3c9c766fcc3a7",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/NominalControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.NominalControls"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryAncillaryTesters",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryAncillaryTesters.lean",
+      "sha256": "19aac138971070d0f1549e466851a1d23cade36f7ce4a4a2835ee3e19f663a04",
+      "upstream_checked_object_sha256_historical": "1a339c4dda991819c7b4bccb8ef0cddd989ba7bade0ee17341702aea4e64244c",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryAncillaryTesters.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.LocalMemoryChronology",
+        "SixBirdsQGGR.Operational.HistoryAncillaryTesters"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.ExportedMemory",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/ExportedMemory.lean",
+      "sha256": "7a8d306402b79e0ca04458462cbb156da781693072899d81ae45d48152eaaf5a",
+      "upstream_checked_object_sha256_historical": "1d7321ab754575cd6aa6f66d9c0ca0d15732e0242867d98ed5a424ed24e717f3",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/ExportedMemory.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.ExportedMemory"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.ExportedPositive",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/ExportedPositive.lean",
+      "sha256": "854ae5e470554545363c11c5b79303e05b842c84ef2750d7dfbbe142106a928c",
+      "upstream_checked_object_sha256_historical": "2a0147bdc9e47a9620887567a3a51ede271ad130dff86e806f2eab66cfa32378",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/ExportedPositive.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryAncillaryTesters"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryAncillaryProbability",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryAncillaryProbability.lean",
+      "sha256": "e529e5b2450573305186e4f8765f669be5fc44608d4f3a1d24eefbafd6f9173f",
+      "upstream_checked_object_sha256_historical": "27b9e564436ad91b9872ced800c91b53d089605c86ce6fd0baf56990af5ac3d6",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryAncillaryProbability.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryAncillaryProbability"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryAncillaryTrees",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryAncillaryTrees.lean",
+      "sha256": "85502c22c63afb8095145ea5317bb00c1a7cebfeda9ac97a3b95127e71c6dfc0",
+      "upstream_checked_object_sha256_historical": "b2a655c33277bfa12533586a7182e8e235a4998c9126d0e4ed2292e9246ef572",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryAncillaryTrees.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.Validity",
+        "SixBirdsQGGR.Foundation.States"
+      ],
+      "module": "SixBirdsQGGR.Process.SwitchControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/SwitchControls.lean",
+      "sha256": "29698a2f3d538c3691f01a4161ec3c83e7d639ddb9afc062a6439f38fa5ec209",
+      "upstream_checked_object_sha256_historical": "0ecb61885b6cdd0e70178d622b02b893160aa7cf4c2831c0c96a58a308e19863",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/SwitchControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.ProbabilityValidity",
+        "SixBirdsQGGR.Process.Choi",
+        "SixBirdsQGGR.Process.SwitchControls",
+        "SixBirdsQGGR.Foundation.States"
+      ],
+      "module": "SixBirdsQGGR.Process.AncillaryControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/AncillaryControls.lean",
+      "sha256": "ffe2de36c3087d46dfd5743def6051ed796b1d940a4445c504fcaf983eafd905",
+      "upstream_checked_object_sha256_historical": "9c858a70abf0099219ac1bf0234d70580560424c44829ad4f3571b0a12029c23",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/AncillaryControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.HistoryAncillaryTrees",
+        "SixBirdsQGGR.Process.AncillaryControls"
+      ],
+      "module": "SixBirdsQGGR.Operational.AncillaryOperationalReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/AncillaryOperationalReturn.lean",
+      "sha256": "42c2924cc26808fe7ac18128a018455c101c78dec3c57bc3a8d3c5bd224dd85e",
+      "upstream_checked_object_sha256_historical": "f3a12504617c69cbd260457b83c5a8f2bed7f9d6ff9afae7f55c77168c7a067a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/AncillaryOperationalReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.LocalMemoryPrograms",
+        "SixBirdsQGGR.Operational.AncillaryOperationalReturn"
+      ],
+      "module": "SixBirdsQGGR.Operational.LocalMemoryReturn",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/LocalMemoryReturn.lean",
+      "sha256": "9cf6225658c2fd5c71b06f1abdac948f9573bb88e170392ebde998ee6b54cf47",
+      "upstream_checked_object_sha256_historical": "0f3e3626fc003918361c882ed7144cb725d3d87294b8bbc5b3257a23a2d29bab",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/LocalMemoryReturn.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.LocalMemoryChronology",
+        "SixBirdsQGGR.Operational.LocalMemoryReturn"
+      ],
+      "module": "SixBirdsQGGR.Operational.LocalMemoryControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/LocalMemoryControls.lean",
+      "sha256": "6f355ef3412ebc615dc0948565eb40b8848f400916d2b3972055e6eee1a125e5",
+      "upstream_checked_object_sha256_historical": "929aa375acfa401e089f40f21acc7ca905784c10fa7ef105af5b430346cff934",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/LocalMemoryControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.LocalMemoryControls"
+      ],
+      "module": "SixBirdsQGGR.Operational.LocalMemoryMassControls",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/LocalMemoryMassControls.lean",
+      "sha256": "92176ee9c5f24d3cb5f3c07346f55f21046830a6b78aacd2cefe8a6e4862e724",
+      "upstream_checked_object_sha256_historical": "6868036cc49922880ae6d3b6981692e29fd3f43d60978090bba7a0f9ab13daf7",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/LocalMemoryMassControls.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.LocalMemoryMassControls"
+      ],
+      "module": "SixBirdsQGGR.Operational.HistoryOutputLimits",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/HistoryOutputLimits.lean",
+      "sha256": "2e9c5b32989ea4166abf5f5a028ce65196e4bba56133244c3033bd08af9ccd3a",
+      "upstream_checked_object_sha256_historical": "432aaac84a35a30cc1649efa12baa0b4b995d0d6d99ee89305cfd5d4643ec109",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/HistoryOutputLimits.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.ExportedMemory",
+        "SixBirdsQGGR.Operational.HistoryOutputLimits"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.ExportedPrograms",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/ExportedPrograms.lean",
+      "sha256": "0bed338a0b1f43ab8544190eb5df4508b2730133dd5fa8d569240051a28a479e",
+      "upstream_checked_object_sha256_historical": "06e703f1c52b205ed23b6ac40119343560d7739b1ffbe9520df597e3637f14c8",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/ExportedPrograms.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.ExportedMemory"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.IndexPermutation",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/IndexPermutation.lean",
+      "sha256": "0e70f796eb4d58a3c461b2c91fb2d665bbaff2ab95233d09aa355d03a61d1290",
+      "upstream_checked_object_sha256_historical": "b93e136b3a5201fafdc4011339a5e07cefb29c6bdaec56127c3146219b91f66a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/IndexPermutation.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.ExportedPositive",
+        "SixBirdsQGGR.Operational.L0.ExportedPrograms",
+        "SixBirdsQGGR.Operational.L0.IndexPermutation"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.ExportedNormalization",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/ExportedNormalization.lean",
+      "sha256": "961184d73191ad0f054d17fee4ef053a303898005d7eb6749bf3b893f993d595",
+      "upstream_checked_object_sha256_historical": "177b03d0c22f4db676471e415080e1e78b603e132396a14ff3500a84a07c5fb7",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/ExportedNormalization.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.ExportedPositive",
+        "SixBirdsQGGR.Operational.L0.ExportedPrograms"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.ExpandedRecognition",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/ExpandedRecognition.lean",
+      "sha256": "bbc9ea6bb0a23c93e916c503e68625ea1fe73109ea86df7e0e05f63340c188f7",
+      "upstream_checked_object_sha256_historical": "f70e5dbb1937e52b0e209de214191110705ddffb812a46c7680def29b7528af9",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/ExpandedRecognition.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.ExportedNormalization",
+        "SixBirdsQGGR.Operational.L0.ExpandedRecognition"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.ExportedTotals",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/ExportedTotals.lean",
+      "sha256": "6a670e07564c5891d88abed94bb1769763c65406455b64311e34e69e06807873",
+      "upstream_checked_object_sha256_historical": "6800420e6b372de56093d8a77127a1cffeb14b2fb00d1ca3b2f8a1a7b974b861",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/ExportedTotals.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.ExportedTotals"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.FutureSquare",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/FutureSquare.lean",
+      "sha256": "a133cf6a5359951280a904a38193c57bb3499f6583d463bc552a57f32e013a51",
+      "upstream_checked_object_sha256_historical": "51950bff53ddcb49a61b279c25204c70f1b2fe8b599d2370daaa5e29f9fcca6f",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/FutureSquare.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.FutureSquare"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.FutureProtocols",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/FutureProtocols.lean",
+      "sha256": "c86adbf20d4eac856fc6d41ebafd6780af23bd4ff744febdce5c3bb667f4caf7",
+      "upstream_checked_object_sha256_historical": "e93e390d8b55e5a53c328f64314db70f6e35bd2687bb809b086424fd600f9522",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/FutureProtocols.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.PositiveGramFactor",
+        "SixBirdsQGGR.Entropy.Scaling"
+      ],
+      "module": "SixBirdsQGGR.Foundation.GramDomination",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/GramDomination.lean",
+      "sha256": "cb22116d8a353e4d87ac51955ceb689e634ab57db980307f48129c4bfebd0ddd",
+      "upstream_checked_object_sha256_historical": "17aa53387b5309631cd6f544595b15a1262215415bab627439b6999d25ea649d",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/GramDomination.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.GramDomination",
+        "SixBirdsQGGR.Foundation.PartialTrace"
+      ],
+      "module": "SixBirdsQGGR.Foundation.PurificationBranch",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Foundation/PurificationBranch.lean",
+      "sha256": "1739ca370b241856f99ec6e18a5cab697b046fc2eda488baee88382e248046ed",
+      "upstream_checked_object_sha256_historical": "98f17ae493e45ddcf9648976bd92f54a23b9ead0564dac8e109918d65320a7b3",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Foundation/PurificationBranch.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Foundation.PurificationBranch",
+        "SixBirdsQGGR.Process.FinalInstruments"
+      ],
+      "module": "SixBirdsQGGR.Process.BranchCompletion",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/BranchCompletion.lean",
+      "sha256": "b21438ac3c709c902bfb78e9d3f9225b25c99b174746db7c434498959132d421",
+      "upstream_checked_object_sha256_historical": "a2da73fdfe90887a3ab7a3d0360681933bd53948e29e70aaca164f90c0a0ac1e",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/BranchCompletion.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.BranchCompletion",
+        "SixBirdsQGGR.Process.InstrumentGraftControls",
+        "SixBirdsQGGR.Foundation.States"
+      ],
+      "module": "SixBirdsQGGR.Process.ContinuationImage",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Process/ContinuationImage.lean",
+      "sha256": "38831b3b0823ef3c8c7617e12437b0519f06fa6853874568797afd218a299beb",
+      "upstream_checked_object_sha256_historical": "41c5a249e0560b6c74bacd046dbf324647b7ccf42381d7311c89f8858fd3d579",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Process/ContinuationImage.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Process.ContinuationImage",
+        "SixBirdsQGGR.Operational.NominalPreparation"
+      ],
+      "module": "SixBirdsQGGR.Operational.ContinuationRecognition",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/ContinuationRecognition.lean",
+      "sha256": "4102781725e5748e21ac3724e264e1a963dabb83c36ecb1b6884c28352456b59",
+      "upstream_checked_object_sha256_historical": "f977bc3336592db16c26e8daffa00c1a6ca618715d5c2a8055b47c43b030b93a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/ContinuationRecognition.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.FutureProtocols",
+        "SixBirdsQGGR.Operational.ContinuationRecognition"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.PhysicalReturns",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/PhysicalReturns.lean",
+      "sha256": "8e8f598d471e71b35aa6750349459bac8f37a164b031b9c76246a2e28dec6072",
+      "upstream_checked_object_sha256_historical": "49de25891c4ec8a246da00d189213d61cb0f7d2bb1b6ba04bcceaccce5ec77b8",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/PhysicalReturns.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.ExportedTotals"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.ScalarTests",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/ScalarTests.lean",
+      "sha256": "c002a88b90e359d82780e9a5ea66de0b9a12cace1aa15588058227f45a8b57a1",
+      "upstream_checked_object_sha256_historical": "cd765b604d2fc1fc9b96a296bd750417c1999fbf309aef6f186252e11af08417",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/ScalarTests.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Operational.L0.PhysicalReturns",
+        "SixBirdsQGGR.Operational.L0.ScalarTests"
+      ],
+      "module": "SixBirdsQGGR.Operational.L0.NativeProtocols",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Operational/L0/NativeProtocols.lean",
+      "sha256": "8f3488ae07b67e7ad5b2c741d729767a636804edd3c7533503d4c8ffa28ce679",
+      "upstream_checked_object_sha256_historical": "838e210dd3df6395d28ffa611d8f7a77cdcc91ffb6020e21ac8493bbee7971c4",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Operational/L0/NativeProtocols.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.C2D3CompletedFieldReturn",
+        "SixBirdsQGGR.Operational.L0.NativeProtocols"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2D3FiniteNativeProtocol",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2D3FiniteNativeProtocol.lean",
+      "sha256": "f5b61db891f546d3f46d143ed392984b1fc520b924b246f85382f5f86e1d741f",
+      "upstream_checked_object_sha256_historical": "5eed3bed3fa334a6eb3ff6f376698b1706bcedd7578742322dc015e0974a0d46",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5036_c2_finite_protocol_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/C2D3FiniteNativeProtocol.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.C2D3FiniteNativeProtocol",
+        "SixBirdsQGGR.Process.TraceProbability",
+        "SixBirdsQGGR.Foundation.KrausAmplification"
+      ],
+      "module": "SixBirdsQGGR.Continuum.C2D3OperationalTomography",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/C2D3OperationalTomography.lean",
+      "sha256": "beb0d0ce2e8f0487cddf60c9ad4a55b702b6cf15b88808e6d8973b53c57874a1",
+      "upstream_checked_object_sha256_historical": "d54a4c8b027ee4b09838df671d72e338c83f2c6747c80501cd3bb02931e33f28",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5678_c2_kerr_native_cell_quantum_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/C2D3OperationalTomography.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrPositiveNativeCapacity",
+        "SixBirdsQGGR.Continuum.C2D3OperationalTomography"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeCellQuantum",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeCellQuantum.lean",
+      "sha256": "4d78fea0bed07274978eea6716ce2c09eace73776fe1bd8fb119d7c1ad751f54",
+      "upstream_checked_object_sha256_historical": "1a55d203f4b69ea985335629119fb1fc82aac61fd310f0069c036d99f75de111",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5685_c2_native_triple_instrument_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeCellQuantum.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeCellQuantum",
+        "Mathlib.Tactic.Module",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeTripleInstrument",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeTripleInstrument.lean",
+      "sha256": "5327827636b9041dea402d16a146bd36ecf723d502f05853538d45271b328dd3",
+      "upstream_checked_object_sha256_historical": "02c9bd481036972d61c2fb2bbb123eb0b1f1ef50dfd85eb157c8a13a54ce00a0",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5697_c2_native_mixed_continuum_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeTripleInstrument.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeTripleInstrument",
+        "Mathlib.MeasureTheory.Function.LpSpace.Complete",
+        "Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence",
+        "Mathlib.Topology.Order.DenselyOrdered"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeMeasurementLimit",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeMeasurementLimit.lean",
+      "sha256": "cdbc3714c6ef3dd604227ddb4aae540526e1eaed94155860ddf7d98ec4172bad",
+      "upstream_checked_object_sha256_historical": "02d7dd01f28847336fd95909252066ebb7884e116af25980db78e27d7eae6ce9",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5716_c2_native_mixed_measurement_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeMeasurementLimit.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeSampling",
+        "Mathlib.MeasureTheory.Measure.Typeclasses.SFinite",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+        "Mathlib.MeasureTheory.Measure.Count",
+        "Mathlib.Topology.Algebra.Module.Cardinality",
+        "Mathlib.Topology.MetricSpace.Pseudo.Lemmas"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeNullFrontierBasis",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeNullFrontierBasis.lean",
+      "sha256": "b773406e5cc42934983325d3c805552a8782d87b6ffbbd806e4eecc843d7bf3a",
+      "upstream_checked_object_sha256_historical": "64882aa599ddf039c14e5b30f4c0a948ae934ba0e1d236f01dcf862764ea2e98",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5725_c2_native_region_mass_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeNullFrontierBasis.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeMeasurementLimit",
+        "SixBirdsQGGR.Continuum.KerrNativeNullFrontierBasis",
+        "SixBirdsQGGR.Continuum.KerrPositiveNativeCapacity",
+        "Mathlib.Topology.MetricSpace.Thickening",
+        "Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeRegionMass",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeRegionMass.lean",
+      "sha256": "999f84e1c268323631f9e7edc4fe1c6c16997abd26611c630075942490d69829",
+      "upstream_checked_object_sha256_historical": "0b73c1d67ed2f9620933fb8a9fd52b40b10b7eabcbe554b94dd7f56d58094211",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5732_c2_native_region_capacity_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeRegionMass.lean"
+    },
+    {
+      "imports": [
+        "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms",
+        "Mathlib.Topology.Compactness.Lindelof",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.Tactic.Choose"
+      ],
+      "module": "SixBirdsQGGR.Continuum.AffineLineNull",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/AffineLineNull.lean",
+      "sha256": "a494aff4f58ceb7439c8f1b5cf5efe8704b66c061018b48a124e1dc225d888db",
+      "upstream_checked_object_sha256_historical": "1de64ee17b2711544c06a7d1d4a1afd743ccc2b44bd677188c1c97cc88671c91",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5933_affine_line_null_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/AffineLineNull.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeTimelikeSampling",
+        "SixBirdsQGGR.Continuum.KerrNativeRegionMass",
+        "SixBirdsQGGR.Continuum.AffineLineNull",
+        "Mathlib.Analysis.Convex.Basic",
+        "Mathlib.Analysis.Normed.Module.Convex",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Group.Measure"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeCausalBoundary",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeCausalBoundary.lean",
+      "sha256": "bb79d5835f6decbbe4585beefa9b83208a9a794d44e35c81cd1d52a1c0ffcc5d",
+      "upstream_checked_object_sha256_historical": "1af6c1b25f2ffc7fbea0a001c5048dcfb3b56162d6c686ca422a6a2148f70936",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5946_c2_native_causal_boundary_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeCausalBoundary.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeCausalBoundary",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.Topology.MetricSpace.Thickening"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeWindowedKernel",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeWindowedKernel.lean",
+      "sha256": "ff7195a67d09fc265dffd0587a0e3eea9e5f1943b111f63000254c0e0493f016",
+      "upstream_checked_object_sha256_historical": "f0c6f4a3d0296bfbff62dd522f3e8c2c4fd5294fc1e54e11be39fe6fe1f25d7b",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5956_c2_full_minimum_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeWindowedKernel.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeRegionMass",
+        "Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms",
+        "Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence",
+        "Mathlib.MeasureTheory.Measure.Prod"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeQuantizerCollision",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeQuantizerCollision.lean",
+      "sha256": "9d1d4a2db438167949b348b5f22593976cd32bed63af53e1da17df52bd78b64a",
+      "upstream_checked_object_sha256_historical": "9c0c255ba187ec7f96a9c4d7ae95a196936ff7db0556f50de60671ba2b0edb45",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5956_c2_full_minimum_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeQuantizerCollision.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeTimelikeSampling",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension",
+        "Mathlib.Topology.Order.Compact",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeCausalSpeed",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeCausalSpeed.lean",
+      "sha256": "e13c279ddfd1348c12fb83c5744fd5223245fb6efccc2f1636be0c79e7ab2a31",
+      "upstream_checked_object_sha256_historical": "8a7f2cea02ea416497c14ced3e76a4c0738a6214e18ff821cf394521c3a32d7e",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5740_c2_native_first_exit_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeCausalSpeed.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeCausalSpeed",
+        "SixBirdsQGGR.Continuum.KerrNativePathCapacity",
+        "Mathlib.Topology.Order.IntermediateValue"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeFirstExit",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeFirstExit.lean",
+      "sha256": "05e00aaabe4e9e5cc1343e65a2719f7af4be74e9d33822ee34c72d07fc74ee31",
+      "upstream_checked_object_sha256_historical": "aacd3ae3b5bc58974a0dd9db72a3c2e286a6f871ceffd739b3a78575ffd236d3",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5748_c2_native_order_cone_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeFirstExit.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrNativeFirstExit",
+        "SixBirdsQGGR.Continuum.KerrNativeRegionMass",
+        "Mathlib.MeasureTheory.Measure.Count",
+        "Mathlib.Topology.Order.OrderClosed"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrNativeCausalWindows",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrNativeCausalWindows.lean",
+      "sha256": "2d2464b0c9b6c8b03bfedcbcb6943d2c17f6c63c7c387222443b381b0d62fb58",
+      "upstream_checked_object_sha256_historical": "f0b1ad36153f1794d375ee6349596c108b3ae93c3ff1c0841ebff68970786918",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5956_c2_full_minimum_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrNativeCausalWindows.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.NativeCutKernelStability",
+        "SixBirdsQGGR.Continuum.KerrNativeRegionMass",
+        "SixBirdsQGGR.Continuum.KerrNativeWindowedKernel",
+        "SixBirdsQGGR.Continuum.KerrNativeQuantizerCollision",
+        "SixBirdsQGGR.Continuum.KerrNativeCausalWindows",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Measure.Real",
+        "Mathlib.Order.ConditionallyCompleteLattice.Basic"
+      ],
+      "module": "SixBirdsQGGR.Continuum.NativeContinuumMinimum",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/NativeContinuumMinimum.lean",
+      "sha256": "67fc2cf83a4dc66b81019e4d98b6560402ed2b138f20a7063a83dd11b75fe62f",
+      "upstream_checked_object_sha256_historical": "349ca6b741caa2172d3865957d7c9654aac1670dcdff92c40bb6355bde8bf2ea",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5966_c2_stationary_evaporating_first_parents_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/NativeContinuumMinimum.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.KerrAttachedRadius"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrAttachedTimeFlow",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrAttachedTimeFlow.lean",
+      "sha256": "e51d1cd0bc5362c46fe8774073869e60da035513f2ef55d4edcfa870b310242c",
+      "upstream_checked_object_sha256_historical": "0437fe16b5071f8c8b2313825686bb78fe6ccb9f14027be624c846d531508963",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p5363_c2_attached_time_flow_first_parent_ROOT_20261105_001/sources/SixBirdsQGGR/Continuum/KerrAttachedTimeFlow.lean"
+    },
+    {
+      "imports": [
+        "SixBirdsQGGR.Continuum.NativeContinuumMinimum",
+        "SixBirdsQGGR.Continuum.KerrAttachedTimeFlow",
+        "Mathlib.Topology.Constructions"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KerrStationaryBHConsumer",
+      "new_copy": true,
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KerrStationaryBHConsumer.lean",
+      "sha256": "02a9f755b42a7696af36bf30d4f149c498db60e4528ebb282517697e80fb1292",
+      "upstream_checked_object_sha256_historical": "29495da4d86fc7de2fb37e8894ccf51610c1c78963f261bc80d83f15d87db734",
+      "upstream_path": "/mnt/8tb/six-birds-qg-gr/tmp/p6025_c2_consumer_required_parents_ROOT_20261110_001/sources/SixBirdsQGGR/Continuum/KerrStationaryBHConsumer.lean"
+    }
+  ],
+  "license": "Original QG-GR ownership/provenance preserved. No new license assertion. Authorized exact local research source copies; no upstream cache or source mutation.",
+  "new_copies": 259,
+  "new_original_task_credit": 0,
+  "no_existing_local_source_modified": true,
+  "no_foreign_objects_copied": true,
+  "provider_map": {
+    "path": "/mnt/8tb/six-birds-qg-gr/tmp/p6028_c2_consumption_original_owner_ROOT_20261110_003/module_providers.json",
+    "sha256": "8bb1d73d034889bcb9c00ca05ab3ecee93412bdf515a26697b7b83d90b20e7a3"
+  },
+  "root": "SixBirdsQGGR.Continuum.KerrStationaryBHConsumer",
+  "schema": "bh-native-kerr-capacity-source-closure-v1",
+  "scope": "Actual stationary rotating-Kerr native whole-path minimum profile, its real-product/native-volume-squared normalization and declared positive-radius three-context carrier. This is not full C2/global horizon identification, physical radiation, evaporation, quantum-record capacity or C4.",
+  "source_build_order": [
+    "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+    "SixBirdsQGGR.Continuum.LorentzianTargets",
+    "SixBirdsQGGR.Continuum.KruskalTargets",
+    "SixBirdsQGGR.Continuum.GlobalSphereKruskal",
+    "SixBirdsQGGR.Continuum.GlobalSphereVolume",
+    "SixBirdsQGGR.Continuum.KerrTargets",
+    "SixBirdsQGGR.Continuum.C2KerrVaidya",
+    "SixBirdsQGGR.Continuum.KerrHorizonTransition",
+    "SixBirdsQGGR.Continuum.KerrOuterBifurcation",
+    "SixBirdsQGGR.Continuum.KerrRegularEF",
+    "SixBirdsQGGR.Continuum.KerrOuterEFCharts",
+    "SixBirdsQGGR.Continuum.KerrInnerBifurcation",
+    "SixBirdsQGGR.Continuum.KerrInnerEFCharts",
+    "SixBirdsQGGR.Continuum.KerrCarterQuotientTopology",
+    "SixBirdsQGGR.Continuum.KerrPuncturedCollarEmbeddings",
+    "SixBirdsQGGR.Continuum.KerrCornerAttachment",
+    "SixBirdsQGGR.Continuum.KerrAttachedHausdorff",
+    "SixBirdsQGGR.Continuum.KerrRegularEFAnalytic",
+    "SixBirdsQGGR.Continuum.KerrAttachedAnalyticAtlas",
+    "SixBirdsQGGR.Continuum.KerrAttachedMetric",
+    "SixBirdsQGGR.Continuum.KerrRingCurvature",
+    "SixBirdsQGGR.Continuum.KerrEquatorialDerivativeBridges",
+    "SixBirdsQGGR.Continuum.KerrNativeEulerCoordinates",
+    "SixBirdsQGGR.Continuum.KerrNativeMusicalChristoffel",
+    "SixBirdsQGGR.Continuum.KerrNativeLocalConnection",
+    "SixBirdsQGGR.Continuum.KerrNativeConnectionVariation",
+    "SixBirdsQGGR.Continuum.KerrNativeFieldMetricCompatibility",
+    "SixBirdsQGGR.Continuum.KerrNativeKoszulOverlap",
+    "SixBirdsQGGR.Continuum.KerrAllChartLocalConnection",
+    "SixBirdsQGGR.Continuum.KerrOuterLorentzNeighborhood",
+    "SixBirdsQGGR.Continuum.KerrActualTimeOrientation",
+    "SixBirdsQGGR.Continuum.KerrAttachedGlobalOrientation",
+    "SixBirdsQGGR.Continuum.KerrAttachedLorentzianSignature",
+    "SixBirdsQGGR.Continuum.KerrRadialCausalBarriers",
+    "SixBirdsQGGR.Continuum.KerrAttachedRadius",
+    "SixBirdsQGGR.Continuum.KerrAttachedFutureCone",
+    "SixBirdsQGGR.Continuum.KerrNativeLocalOrders",
+    "SixBirdsQGGR.Continuum.KerrNativeDensityTransport",
+    "SixBirdsQGGR.Continuum.CountableLocalMeasureDescent",
+    "SixBirdsQGGR.Continuum.KerrNativeGlobalMeasure",
+    "SixBirdsQGGR.Continuum.KerrNativeVolumeReturn",
+    "SixBirdsQGGR.Continuum.KerrNativeSampling",
+    "SixBirdsQGGR.Continuum.KerrNativePathCapacity",
+    "SixBirdsQGGR.Continuum.NativeCutKernelStability",
+    "SixBirdsQGGR.Continuum.KerrNativeTimelikeSampling",
+    "SixBirdsQGGR.Continuum.KerrPositiveNativeCapacity",
+    "SixBirdsQGGR.Foundation.Quantum",
+    "SixBirdsQGGR.Foundation.Negativity",
+    "SixBirdsQGGR.Entropy.VonNeumann",
+    "SixBirdsQGGR.Entropy.DiagonalCurve",
+    "SixBirdsQGGR.Foundation.States",
+    "SixBirdsQGGR.Entropy.Tensor",
+    "SixBirdsQGGR.Entropy.Rectangular",
+    "SixBirdsQGGR.Entropy.SupportedLog",
+    "SixBirdsQGGR.Tensors.FiniteProduct",
+    "SixBirdsQGGR.Foundation.PartialTrace",
+    "SixBirdsQGGR.Tensors.CutReduction",
+    "SixBirdsQGGR.Entropy.DiagonalCalculus",
+    "SixBirdsQGGR.Entropy.TensorLog",
+    "SixBirdsQGGR.Entropy.Renyi",
+    "SixBirdsQGGR.Tensors.IsometrySpectrum",
+    "SixBirdsQGGR.Entropy.SupportedTensorLog",
+    "SixBirdsQGGR.Tensors.SupportTransport",
+    "SixBirdsQGGR.Entropy.Klein",
+    "SixBirdsQGGR.Entropy.LogContinuity",
+    "SixBirdsQGGR.Entropy.FirstVariation",
+    "SixBirdsQGGR.Entropy.RelativeEntropy",
+    "SixBirdsQGGR.Entropy.SupportedVariation",
+    "SixBirdsQGGR.Entropy.MatrixCalculus",
+    "SixBirdsQGGR.Entropy.MovingIsometry",
+    "SixBirdsQGGR.Cuts.Chambers",
+    "SixBirdsQGGR.Cuts.Graph",
+    "SixBirdsQGGR.Cuts.Edges",
+    "SixBirdsQGGR.Cuts.Derivative",
+    "SixBirdsQGGR.Foundation.Hermitian",
+    "SixBirdsQGGR.Foundation.Pinching",
+    "SixBirdsQGGR.Foundation.HilbertSchmidt",
+    "SixBirdsQGGR.Cuts.Response",
+    "SixBirdsQGGR.Tensors.FirstLaw",
+    "SixBirdsQGGR.Codes.OAQECEncoding",
+    "SixBirdsQGGR.Codes.OAQECReduction",
+    "SixBirdsQGGR.Entropy.BlockDiagonal",
+    "SixBirdsQGGR.Foundation.BasisEncoding",
+    "SixBirdsQGGR.Codes.Code8",
+    "SixBirdsQGGR.Join.PhaseStates",
+    "SixBirdsQGGR.Join.Strictness",
+    "SixBirdsQGGR.OperatorAlgebra.BlockCenter",
+    "SixBirdsQGGR.OperatorAlgebra.NormalForm",
+    "SixBirdsQGGR.OperatorAlgebra.FactorCommutants",
+    "SixBirdsQGGR.OperatorAlgebra.WedgeCommutants",
+    "SixBirdsQGGR.OperatorAlgebra.WedgeGeneration",
+    "SixBirdsQGGR.OperatorAlgebra.WedgeCenter",
+    "SixBirdsQGGR.OperatorAlgebra.SectorSections",
+    "SixBirdsQGGR.Foundation.Heisenberg",
+    "SixBirdsQGGR.Foundation.Channel",
+    "SixBirdsQGGR.Foundation.KrausAmplification",
+    "SixBirdsQGGR.OperatorAlgebra.SectorKraus",
+    "SixBirdsQGGR.Entropy.OAQEC",
+    "SixBirdsQGGR.Codes.OAQECAlgebra",
+    "SixBirdsQGGR.Codes.OAQECRecovery",
+    "SixBirdsQGGR.Entropy.OAQECVariation",
+    "SixBirdsQGGR.D3CountingMatter.ImportedDefinitionEquations",
+    "SixBirdsQGGR.D3CountingMatter.ConstructedFiniteReturn",
+    "SixBirdsQGGR.Continuum.NativeCausalFamily",
+    "SixBirdsQGGR.Continuum.NativeMassRefinement",
+    "SixBirdsQGGR.Continuum.NativeAntichainQuantum",
+    "SixBirdsQGGR.Continuum.CommonHilbert",
+    "SixBirdsQGGR.Continuum.C2CompletedHilbertTensor",
+    "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+    "SixBirdsQGGR.Continuum.C2KruskalExhaustion",
+    "SixBirdsQGGR.Continuum.C2GlobalNativeSampling",
+    "SixBirdsQGGR.Continuum.C2ContinuousTestReturn",
+    "SixBirdsQGGR.Continuum.KruskalMassRecovery",
+    "SixBirdsQGGR.Continuum.C2NativeLocalizedQuantum",
+    "SixBirdsQGGR.Continuum.C2NativeAEBoundedQuantum",
+    "SixBirdsQGGR.Continuum.C2NativeExteriorReservoir",
+    "SixBirdsQGGR.Continuum.C2D3MovingNativeRegions",
+    "SixBirdsQGGR.Continuum.C2NativeDistributedRegionModes",
+    "SixBirdsQGGR.Continuum.C2D3DistributedField",
+    "SixBirdsQGGR.Continuum.C2D3CompletedFieldReturn",
+    "SixBirdsQGGR.Process.Switch",
+    "SixBirdsQGGR.Process.Validity",
+    "SixBirdsQGGR.Process.Branches",
+    "SixBirdsQGGR.Process.Replacement",
+    "SixBirdsQGGR.Process.Born",
+    "SixBirdsQGGR.Process.Choi",
+    "SixBirdsQGGR.Foundation.RectangularKraus",
+    "SixBirdsQGGR.Process.ScaledBorn",
+    "SixBirdsQGGR.Process.Ancillary",
+    "SixBirdsQGGR.Operational.LocalMemoryPrograms",
+    "SixBirdsQGGR.Operational.LocalMemoryChronology",
+    "SixBirdsQGGR.Operational.HistoryRules",
+    "SixBirdsQGGR.Operational.HistoryWiring",
+    "SixBirdsQGGR.Operational.HistoryKrausRouting",
+    "SixBirdsQGGR.Process.SectorReadouts",
+    "SixBirdsQGGR.Join.Siblings",
+    "SixBirdsQGGR.Process.WitnessModel",
+    "SixBirdsQGGR.Process.FilterControl",
+    "SixBirdsQGGR.Process.SelectiveFilter",
+    "SixBirdsQGGR.Operational.TrustedFilterAlphabet",
+    "SixBirdsQGGR.Operational.TrustedFilterWords",
+    "SixBirdsQGGR.Operational.HistoryWords",
+    "SixBirdsQGGR.Process.ReplacementPairing",
+    "SixBirdsQGGR.Process.SelectiveFilterCompression",
+    "SixBirdsQGGR.Foundation.GramExtraction",
+    "SixBirdsQGGR.Foundation.PositiveGramFactor",
+    "SixBirdsQGGR.Process.TraceProbability",
+    "SixBirdsQGGR.Operational.TrustedFilterEvents",
+    "SixBirdsQGGR.Process.SelectiveFilterCone",
+    "SixBirdsQGGR.Operational.TrustedFilterRatios",
+    "SixBirdsQGGR.Operational.TrustedFilterDensity",
+    "SixBirdsQGGR.Operational.TrustedFilterRatioDensity",
+    "SixBirdsQGGR.Operational.TrustedFilterCone",
+    "SixBirdsQGGR.Operational.HistoryRecognition",
+    "SixBirdsQGGR.Operational.HistoryWiringReturn",
+    "SixBirdsQGGR.Operational.HistoryWiringProbability",
+    "SixBirdsQGGR.Operational.HistoryCanonical",
+    "SixBirdsQGGR.Process.LocalFrame",
+    "SixBirdsQGGR.Process.LocalInstrument",
+    "SixBirdsQGGR.Operational.TrustedLabAlphabet",
+    "SixBirdsQGGR.Operational.TrustedLabWords",
+    "SixBirdsQGGR.Operational.HistorySources",
+    "SixBirdsQGGR.Operational.HistoryPreparations",
+    "SixBirdsQGGR.Operational.HistoryPreparationEndpoints",
+    "SixBirdsQGGR.Operational.HistoryPreparationDensity",
+    "SixBirdsQGGR.Operational.HistoryPreparationLimits",
+    "SixBirdsQGGR.Operational.HistoryPreparationSurjectivity",
+    "SixBirdsQGGR.Operational.HistoryPreparedStates",
+    "SixBirdsQGGR.Operational.HistoryPreparationUpdates",
+    "SixBirdsQGGR.Operational.TrustedFilterControls",
+    "SixBirdsQGGR.Operational.HistoryPreparationControls",
+    "SixBirdsQGGR.Operational.HistoryTomography",
+    "SixBirdsQGGR.Process.LocalFrameContract",
+    "SixBirdsQGGR.Operational.HistoryLabProtocols",
+    "SixBirdsQGGR.Operational.HistoryCanonicalStates",
+    "SixBirdsQGGR.Process.OutcomeProbability",
+    "SixBirdsQGGR.Process.Projectors",
+    "SixBirdsQGGR.Process.CausalDecomposition",
+    "SixBirdsQGGR.Process.ProbabilityValidity",
+    "SixBirdsQGGR.Process.FinalReduction",
+    "SixBirdsQGGR.Process.FinalOperations",
+    "SixBirdsQGGR.Process.FinalInstruments",
+    "SixBirdsQGGR.Process.InstrumentTrees",
+    "SixBirdsQGGR.Process.Continuation",
+    "SixBirdsQGGR.Process.InstrumentTreeLaws",
+    "SixBirdsQGGR.Process.InstrumentTreeGraft",
+    "SixBirdsQGGR.Operational.HistoryOutput",
+    "SixBirdsQGGR.Operational.HistoryOutputReturn",
+    "SixBirdsQGGR.Operational.HistoryOutputContinuation",
+    "SixBirdsQGGR.Entropy.Scaling",
+    "SixBirdsQGGR.Operational.HistoryInstrumentTrees",
+    "SixBirdsQGGR.Operational.HistoryInstrumentGraft",
+    "SixBirdsQGGR.Process.Recombination",
+    "SixBirdsQGGR.Operational.HistoryIdentityOutput",
+    "SixBirdsQGGR.Process.RecombinationReadout",
+    "SixBirdsQGGR.Process.FinalInstrumentControls",
+    "SixBirdsQGGR.Process.InstrumentTreeControls",
+    "SixBirdsQGGR.Join.ObservableClosure",
+    "SixBirdsQGGR.Join.PredictiveQuotient",
+    "SixBirdsQGGR.Join.QuantumProtocols",
+    "SixBirdsQGGR.Join.Invariant",
+    "SixBirdsQGGR.Foundation.BlockKraus",
+    "SixBirdsQGGR.Process.ContinuationHS",
+    "SixBirdsQGGR.Process.FinalBlockChannels",
+    "SixBirdsQGGR.Process.HeisenbergClosure",
+    "SixBirdsQGGR.Process.InstrumentBranchObservability",
+    "SixBirdsQGGR.Process.InstrumentGraftControls",
+    "SixBirdsQGGR.Operational.ExperimentCarrier",
+    "SixBirdsQGGR.Operational.ExperimentOutputs",
+    "SixBirdsQGGR.Operational.ExperimentSchedule",
+    "SixBirdsQGGR.Operational.ExperimentFuture",
+    "SixBirdsQGGR.Process.FinalTomographicInstrument",
+    "SixBirdsQGGR.Process.ProductFrame",
+    "SixBirdsQGGR.Process.OrderedPairing",
+    "SixBirdsQGGR.Process.RationalProcess",
+    "SixBirdsQGGR.Process.WitnessBlockData",
+    "SixBirdsQGGR.Process.BlockPositivity",
+    "SixBirdsQGGR.Process.WitnessBlocks",
+    "SixBirdsQGGR.Process.WitnessBlockPositive",
+    "SixBirdsQGGR.Process.WitnessIndices",
+    "SixBirdsQGGR.Process.Parents",
+    "SixBirdsQGGR.Process.WitnessControls",
+    "SixBirdsQGGR.Process.WitnessDualReturn",
+    "SixBirdsQGGR.Process.MeasurementReturn",
+    "SixBirdsQGGR.Process.TomographyFaithful",
+    "SixBirdsQGGR.Operational.PhysicalContinuation",
+    "SixBirdsQGGR.Operational.PhysicalContinuationControls",
+    "SixBirdsQGGR.Process.ConditionalSlices",
+    "SixBirdsQGGR.Process.ConditionalBorn",
+    "SixBirdsQGGR.Process.ParentFormed",
+    "SixBirdsQGGR.Operational.NominalPreparation",
+    "SixBirdsQGGR.Operational.NominalParentReadouts",
+    "SixBirdsQGGR.Operational.NominalParentRetention",
+    "SixBirdsQGGR.Operational.NominalControls",
+    "SixBirdsQGGR.Operational.HistoryAncillaryTesters",
+    "SixBirdsQGGR.Operational.L0.ExportedMemory",
+    "SixBirdsQGGR.Operational.L0.ExportedPositive",
+    "SixBirdsQGGR.Operational.HistoryAncillaryProbability",
+    "SixBirdsQGGR.Operational.HistoryAncillaryTrees",
+    "SixBirdsQGGR.Process.SwitchControls",
+    "SixBirdsQGGR.Process.AncillaryControls",
+    "SixBirdsQGGR.Operational.AncillaryOperationalReturn",
+    "SixBirdsQGGR.Operational.LocalMemoryReturn",
+    "SixBirdsQGGR.Operational.LocalMemoryControls",
+    "SixBirdsQGGR.Operational.LocalMemoryMassControls",
+    "SixBirdsQGGR.Operational.HistoryOutputLimits",
+    "SixBirdsQGGR.Operational.L0.ExportedPrograms",
+    "SixBirdsQGGR.Operational.L0.IndexPermutation",
+    "SixBirdsQGGR.Operational.L0.ExportedNormalization",
+    "SixBirdsQGGR.Operational.L0.ExpandedRecognition",
+    "SixBirdsQGGR.Operational.L0.ExportedTotals",
+    "SixBirdsQGGR.Operational.L0.FutureSquare",
+    "SixBirdsQGGR.Operational.L0.FutureProtocols",
+    "SixBirdsQGGR.Foundation.GramDomination",
+    "SixBirdsQGGR.Foundation.PurificationBranch",
+    "SixBirdsQGGR.Process.BranchCompletion",
+    "SixBirdsQGGR.Process.ContinuationImage",
+    "SixBirdsQGGR.Operational.ContinuationRecognition",
+    "SixBirdsQGGR.Operational.L0.PhysicalReturns",
+    "SixBirdsQGGR.Operational.L0.ScalarTests",
+    "SixBirdsQGGR.Operational.L0.NativeProtocols",
+    "SixBirdsQGGR.Continuum.C2D3FiniteNativeProtocol",
+    "SixBirdsQGGR.Continuum.C2D3OperationalTomography",
+    "SixBirdsQGGR.Continuum.KerrNativeCellQuantum",
+    "SixBirdsQGGR.Continuum.KerrNativeTripleInstrument",
+    "SixBirdsQGGR.Continuum.KerrNativeMeasurementLimit",
+    "SixBirdsQGGR.Continuum.KerrNativeNullFrontierBasis",
+    "SixBirdsQGGR.Continuum.KerrNativeRegionMass",
+    "SixBirdsQGGR.Continuum.AffineLineNull",
+    "SixBirdsQGGR.Continuum.KerrNativeCausalBoundary",
+    "SixBirdsQGGR.Continuum.KerrNativeWindowedKernel",
+    "SixBirdsQGGR.Continuum.KerrNativeQuantizerCollision",
+    "SixBirdsQGGR.Continuum.KerrNativeCausalSpeed",
+    "SixBirdsQGGR.Continuum.KerrNativeFirstExit",
+    "SixBirdsQGGR.Continuum.KerrNativeCausalWindows",
+    "SixBirdsQGGR.Continuum.NativeContinuumMinimum",
+    "SixBirdsQGGR.Continuum.KerrAttachedTimeFlow",
+    "SixBirdsQGGR.Continuum.KerrStationaryBHConsumer"
+  ],
+  "status": "exact_sources_copied_local_checks_pending",
+  "unchanged_prior_local_sources_reused": 19
+}

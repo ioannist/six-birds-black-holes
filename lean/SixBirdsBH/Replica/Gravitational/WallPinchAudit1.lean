@@ -1,0 +1,98 @@
+import SixBirdsBH.Replica.Gravitational.WallPinchWords
+import SixBirdsBH.Replica.Gravitational.WallPinchCut
+import SixBirdsBH.Replica.Gravitational.WallPinchComparison
+import SixBirdsBH.Replica.Gravitational.WallPinchReturn
+
+/-!
+# Rejecting Axiom Audit — Connected Repeated-Middle Trace Comparison
+-/
+
+-- WallPinchWords.lean (17)
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.eff_card_joint_rpow_le_eventually
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.eff_goodAdmitted_chartEventE_pure12_compl_superpoly
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.eff_pureCellConcEventUpTo_compl_superpoly
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.factorySpace_pureCellConcEventUpTo_measurableSet
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchWordsBorelMat
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchWordsCompactU
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchWordsMeasMat
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchWordsMeasPerm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchWordsProbHaar
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchWordsSingPerm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pureCellConcEvent12
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pureCellConcEvent12.congr_simp
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pureCellConcEventUpTo
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pureCellConcEventUpTo.congr_simp
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pureCellConcEventUpTo.eq_1
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pureCellConcEventUpTo_compl_prob_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pureCellConcEventUpTo_mono
+
+-- WallPinchCut.lean (16)
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.cellProj_fourEdge_trace_expand
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.cellProj_twoEdge_trace_expand
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.cross_asBlocks_eq_cellProj_trace
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdgeFlatTriplePred
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdgeFlatTriplePred.congr_simp
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdgeFlatTriple_notOppCut02_eq_distinct
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdgeFlatTriple_oppCut02_factor
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdgeFlatTriple_oppCut02_factor.match_1_1
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdgeFlatTriple_split_oppCut02
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdgeFlatTriple_sub_prod_eq_distinct
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdgeFlatTriple_sub_prod_sub_distinct_norm_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.geodesicWordMeanFlatProb_cutZero_factor
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.mass_asBlocks_eq_cellProj_trace
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.trace_cellProj_mul2_simplify
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.trace_cellProj_mul4_simplify
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.twoEdgeFlatSum.congr_simp
+
+-- WallPinchComparison.lean (23)
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.cellProj_mul_mul_cellProj_opNorm_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.cellProj_opNorm_le_one
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.cellProj_pair_edge_diff_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.cellProj_pair_edge_opNorm_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.fourEdge_MY_sub_flat_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.gamma_permChartMatrix_sub_pinchConnected_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchCmpBorelMat
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchCmpCompactU
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchCmpMeasMat
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchCmpMeasPerm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchCmpProbHaar
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchCmpSingPerm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.norm_chartAlpha_chartBeta_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.norm_entry_le_l2_opNorm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.norm_trace_le_card_mul_opNorm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.norm_trace_mul2_sub_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.norm_trace_mul4_sub_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pinchConnectedGamma
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.realizedEdges
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.twoEdge_MY_sub_flat_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.twoEdge_MY_sub_flat_le.match_1_1
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.unblocks_chartBlocks_eq_add_detEdgeMat
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.wordTrace_sub_flatProb_emp_le
+
+-- WallPinchReturn.lean (25)
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.factorySpace_goodAdmitted_measurableSet
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.factorySpace_rateC_measurable
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchRetBorelMat
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchRetCompactU
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchRetMeasMat
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchRetMeasPerm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchRetProbHaar
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.instPinchRetSingPerm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.m4c1_avgTrace_sub_pinchConnected_tendsto_zero
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.m4c1_rateC_sub_pinchConnected_fast_tendsto_zero
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.m4c1_rateC_sub_pinchConnected_fast_tendsto_zero.match_1_12
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.m4c1_rateC_sub_pinchConnected_fast_tendsto_zero.match_1_9
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.m4c1_selected_physical_root_return
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.measurable_of_fixed_perm
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pinchConnectedRateC
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pinchConnectedRateC_measurable
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pinchGoodEvent
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pinchGoodEvent.congr_simp
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.pinchGoodEvent_measurableSet
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.realizedEdges.congr_simp
+#print axioms SixBirdsBH.Replica.Gravitational.WallChart.weightMean_chartTriple_abs_le
+#print axioms SixBirdsBH.Replica.Gravitational.WallFactory.factorySlot.congr_simp
+#print axioms SixBirdsBH.Replica.Gravitational.WallFactory.goodAdmitted.eq_1
+#print axioms SixBirdsBH.Replica.Gravitational.WallFactory.haarAdmitted.eq_1
+#print axioms SixBirdsBH.Replica.Gravitational.WallInverse.rateC.congr_simp
+

@@ -1,0 +1,122 @@
+{
+  "schema": "wedge-source-result-map-v1",
+  "milestone": "P6.WEDGE_SOURCE",
+  "status": "accepted_proved_finite_exact_discrepancy",
+  "original_criterion": "Conditional rows plus continuation/concentration and island agreement or exact discrepancy; restated source does not pay island identity.",
+  "original_milestone_complete": true,
+  "parent": "review/execution/P6_REPLICA_ACCEPTANCE_v01.json",
+  "new_proof_leaves": [
+    {
+      "receipt": "review/execution/P6_WEDGE_SOURCE_v01/Preparation_a2.json",
+      "module": "SixBirdsBH.Replica.Wedge.Preparation",
+      "source_sha256": "54da55aa66916c8da10bc65b1b05920ed80aba64af4a4c920e6fe4b603388749"
+    },
+    {
+      "receipt": "review/execution/P6_WEDGE_SOURCE_v01/Entropy_a2.json",
+      "module": "SixBirdsBH.Replica.Wedge.Entropy",
+      "source_sha256": "ea6919b6ca5dbcb9dd5108ed74ec3ccb3941ad91c2a1885628b78f92f74fe60f"
+    },
+    {
+      "receipt": "review/execution/P6_WEDGE_SOURCE_v01/Rows_a4.json",
+      "module": "SixBirdsBH.Replica.Wedge.Rows",
+      "source_sha256": "c1bc856acb69ae5918493ac4b1a10a093ce615dda38a8e764b19b537982b26a2"
+    },
+    {
+      "receipt": "review/execution/P6_WEDGE_SOURCE_v01/NativeMass_a3.json",
+      "module": "SixBirdsBH.Replica.Wedge.NativeMass",
+      "source_sha256": "1883d48202a0750a35250aaf5029a4d025131fe4ecc20b43c65ed7f59e50f342"
+    },
+    {
+      "receipt": "review/execution/P6_WEDGE_SOURCE_v01/GravitationalBins_a3.json",
+      "module": "SixBirdsBH.Replica.Wedge.GravitationalBins",
+      "source_sha256": "b853d85dc37ab8591b1531d8736d4d546cf4ab1d9b50bd9021877bed565813fa"
+    }
+  ],
+  "public_theorems": 84,
+  "ordered_axiom_roots": 133,
+  "new_exact_model": "certificates/wedge_source_v1.json",
+  "new_exact_model_sha256": "7d9e5f050ca4d0feab133b2ef261d1a375f4ed5cdb399ca8b0a0529b1aab273e",
+  "new_model_receipt": "review/execution/P6_WEDGE_SOURCE_v01/WEDGE_SOURCE_TOY_a2.json",
+  "claims": [
+    {
+      "id": "actual_original_source_return",
+      "result": "Four literal length-eight native histories on the original n3,m1,k1 classical source, full DF flags, actual emitted cuts A then AB, actual nearest-up j1 fullFin4. Prepared states and cut spectra derive all eight zero/one entropy readouts.",
+      "lean": [
+        "SixBirdsBH.Replica.Wedge.native_cut_return",
+        "SixBirdsBH.Replica.Wedge.radiation_charpoly_catalog",
+        "SixBirdsBH.Replica.Wedge.readout_one",
+        "SixBirdsBH.Replica.Wedge.readout_two"
+      ]
+    },
+    {
+      "id": "selected_conditional_rows",
+      "result": "Actual same-history/full-flag pushforward law has four two-time cells1/4, current masses1/2, both supported future rows fair0/1. Owned zero-support fallback carried separately. Original classical q0 island point1 has exact supported and weighted TV1/2.",
+      "lean": [
+        "SixBirdsBH.Replica.Wedge.selected_joint_mass",
+        "SixBirdsBH.Replica.Wedge.selected_row_supported",
+        "SixBirdsBH.Replica.Wedge.selected_unsupported_fallback",
+        "SixBirdsBH.Replica.Wedge.island_one",
+        "SixBirdsBH.Replica.Wedge.selected_weighted_island_discrepancy"
+      ]
+    },
+    {
+      "id": "unconditioned_original_native_discrepancy",
+      "result": "Under original iid nativeHistoryLaw times independent fullDF, every witness history has massq=15^-8 and selection event mass4q. Actual joint bad cells each>=q; both supported rows TV>=q; weightedTV>=2q>0. Symbolic cardinality/sum argument; no history-space enumeration.",
+      "lean": [
+        "SixBirdsBH.Replica.Wedge.iid_history_marginal",
+        "SixBirdsBH.Replica.Wedge.selected_product_probability",
+        "SixBirdsBH.Replica.Wedge.iid_row_TV_lower",
+        "SixBirdsBH.Replica.Wedge.iid_weighted_island_positive"
+      ]
+    },
+    {
+      "id": "positive_gravity_support_and_coarse_match",
+      "result": "Accepted fixedZ2 MM full physical Gram neighborhood radius1/1024 has original conditional probability>=exp(-8)/(32!*8192^64)>0. All normalized A/AB vN bins stay at the four center paths; every fixed alpha therein has exactly the selected coarse joint/rows and TV1/2. Ensemble rows have strict lower discrepancy>=P(U)/4.",
+      "mathematical_proof": "review/work/P6_WEDGE_SOURCE/PositiveSupportAndDiscrepancy.md",
+      "lean_scalar_return": [
+        "SixBirdsBH.Replica.Wedge.GravitationalBins.errorNats_lt_half",
+        "SixBirdsBH.Replica.Wedge.GravitationalBins.natsIndex_zero",
+        "SixBirdsBH.Replica.Wedge.GravitationalBins.natsIndex_one"
+      ],
+      "mechanization_boundary": "Gaussian measure, norm/trace/eigenvalue/entropy-continuity estimates and gravitational recognition are mathematical proof/import applications, not new kernel mechanizations. New kernel scalar return starts with explicit vN error bounds; those inputs are independently derived in the mathematical proof."
+    },
+    {
+      "id": "source_clock_bin_matching",
+      "result": "Actual original zero-flag reduced A/AB matrices match the accepted four raw MM blocks. Full original DF retains the coarse spectra, not the entire density law. Same retained label and observation clocks1to2.",
+      "mathematical_proof": "review/work/P6_WEDGE_SOURCE/OriginalFiniteMatchRoute.md",
+      "exact_model_returns": {
+        "source_clocks": 128,
+        "full_operator_columns": 256,
+        "later_tail_controls": 3,
+        "gate_ablation_controls": 2,
+        "corruption_rejections": 14
+      }
+    }
+  ],
+  "carried_without_reproof": [
+    "Accepted MM gravitational source/topology control",
+    "Accepted mixed-replica/vN continuation and annealed-quenched estimates",
+    "Accepted instance-row concentration",
+    "Accepted P6.HIDDENNESS and primitive finite cut/catalog mathematics"
+  ],
+  "retained_unproved": [
+    "Physical Lorentzian evaporation/absorbing-bath/clock identification",
+    "Literal full continuum JT/Einstein saddle and completion",
+    "Large-N approximate island law or typicality",
+    "Closure source-independence A and X and notGamma"
+  ],
+  "retained_physical_obligations": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "scope_guards": [
+    "Exact fair rows concern the declared four-word conditioned finite source and fixed-alpha Gram neighborhood; unconditioned native/Gaussian consequences are lower bounds, not globally identical row tables.",
+    "Perturbed MM uses intrinsic vN entropy, not a Renyi2 substitution.",
+    "ZeroDF matrix identity does not imply equality of allDF density laws.",
+    "This is an allowed exact finite discrepancy return, not island agreement or a physical evaporation theorem."
+  ],
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false,
+  "scoped_component_check": "review/execution/P6_WEDGE_SOURCE_v01/SCOPED_COMPONENT_CHECK.json",
+  "scoped_component_check_sha256": "dd64cfa173c87ca05f79701f33e8ab6c3841bce9100f74143361271637ebb494",
+  "independent_acceptance_review": "review/P6_WEDGE_SOURCE_ACCEPTANCE_REVIEW_v01.md",
+  "independent_acceptance_review_sha256": "25d47b0fa7c1af602d991a0614eab3c1c114277ffcdb32a78283eb5a6a77d3ef",
+  "acceptance_date": "2026-11-01T15:14:13.260355+00:00"
+}

@@ -1,0 +1,225 @@
+% Sources: the declared 1+1 model, global JT memory and ESU records; the normal-flux programme, future
+% source and outgoing carrier records with their two scoped returns; the retimed acceptance; the
+% fixed-background radiation-clock return.
+\section{Separate physical realizations and the fixed-background counterexample}\label{app:j}
+
+This appendix outlines the proofs of the written-analysis results on separate physical carriers, in
+the order of their statements: Proposition~\ref{prop:collapse} (Appendix~\ref{sec:s05-collapse}),
+Propositions~\ref{prop:normalflux}, \ref{prop:normalflux-cont} and~\ref{prop:retimed}
+(Appendix~\ref{sec:s07-histories}), and Proposition~\ref{prop:realizations}
+(Appendix~\ref{sec:s06-realizations}). Each subsection gives the structure of the
+argument and its key steps. The collapse in \ref{app:j-4} is short enough to give in full.
+
+Two pieces recur. The first is the \emph{monogamy bound} of Appendix~\ref{app:e-4}: for every density of three
+qubits, the Bell overlaps of a memory with a reference and of a decoder output with the same reference
+sum to at most \(3/2\). The decoder may be any normal unital completely positive readout. It produces
+such a density, and it leaves the reference marginal unchanged. The second is \emph{contractivity}: a
+complete channel does not increase trace distance, so an error paid once at preparation carries through
+every later step, references included.
+
+\subsection{The fixed-background conformal collapse}\label{app:j-4}
+
+This subsection proves Proposition~\ref{prop:collapse}. A null shell of mass \(M\) collapses on a fixed
+background. The carrier is a massless chiral conformal field in \(1+1\) dimensions, with central charge
+\(c\), specialized to \(c=1\) for the real scalar. The outgoing current is the pullback
+\(j_{\rm out}(u)=p'(u)\,\psi'(p(u))\) of the incoming current \(\psi'\), and the preparation is the past
+vacuum of the incoming field, with nothing inserted. Let \(p(u)\) be the incoming affine coordinate
+of the ray that reaches retarded time \(u\), and \(p_H=v_{\rm S}-4M\) its horizon value, where \(v_{\rm S}\) is the advanced time at which the
+shell falls in. The ray map is
+\[
+p(u)=p_H-4M\,x(u),\qquad x(u)=W\bigl(e^{(p_H-u)/(4M)}\bigr)>0,
+\]
+with \(W\) the Lambert function, so that \(u=p_H-4M(x+\ln x)\). Differentiating
+\(xe^x=e^{(p_H-u)/(4M)}\) gives
+\[
+p'=\frac{x}{1+x},\qquad p''=-\frac{x}{4M(1+x)^3},\qquad p'''=\frac{x(1-2x)}{16M^2(1+x)^5}.
+\]
+
+\emph{Entropy.} A sharp interval has no finite entropy, so the entropy is defined on a finite interval
+\([u_0,u]\) with endpoint gaps, minus the outgoing vacuum value with the same gaps, and the gaps are then
+taken to zero. The chiral formula gives
+\(S([u_0,u])=(c/12)\ln\bigl[(p(u)-p(u_0))^2/((u-u_0)^2p'(u_0)p'(u))\bigr]\). Taking the early endpoint
+\(u_0\) to the far past, where \(p'\to1\), gives the entropy of the radiation up to \(u\),
+\(S_{\rm rad}(u)=-(c/12)\ln p'(u)\). Hence
+\begin{equation}\label{eq:k1-entropy}
+S_{\rm rad}=\frac c{12}\ln\frac{1+x}{x},\qquad S_{\rm rad}'=\frac{c}{48M(1+x)^2}>0 .
+\end{equation}
+It starts at zero, increases at every finite cut and tends to infinity like \(c(u-p_H)/(48M)\), since
+\(x\sim e^{(p_H-u)/(4M)}\) at late times. There is no finite maximum.
+
+\emph{Energy.} The outgoing flux is \(F=-(c/24\pi)\{p,u\}\), with the Schwarzian
+\(\{p,u\}=p'''/p'-\tfrac32(p''/p')^2=-(1+4x)/(32M^2(1+x)^4)\), so
+\begin{equation}\label{eq:k1-flux}
+F=\frac{c(1+4x)}{768\pi M^2(1+x)^4}>0 .
+\end{equation}
+Integrating with \(du=-4M(1+x)\,dx/x\) gives
+\[
+E_{\rm out}(u)=\frac{c}{192\pi M}\Bigl[\ln\frac{1+x}{x}-\frac1{1+x}+\frac3{2(1+x)^2}\Bigr],
+\]
+which grows like \(c(u-p_H)/(768\pi M^2)\). The cumulative energy is unbounded, although the background
+mass is fixed.
+
+\emph{The missed algebra.} The map \(p\) sends the whole retarded line onto \((-\infty,p_H)\). A Weyl
+operator smeared in incoming affine coordinates above \(p_H\) therefore commutes with every outgoing
+observable at every retarded time. Applying such an operator to an input changes the input and leaves the whole radiation unchanged. So
+the map from field inputs to radiation is not injective. This is a test on inputs, separate from the
+uninserted past vacuum used for the entropy and flux. In that vacuum the incoming modes above \(p_H\) are
+entangled with the radiated ones, so the missed algebra is nontrivial. The radiation is therefore not a
+complete channel for the input. This concerns the fixed background, and says nothing
+about whether evaporation with backreaction purifies.
+
+\subsection{The normal-flux history}\label{app:j-2}
+
+This subsection outlines the proofs of Propositions~\ref{prop:normalflux}
+and~\ref{prop:normalflux-cont}. First, Proposition~\ref{prop:normalflux} combines a positive five-field
+coframe action with an input-independent heat-kernel quantum source to deliver the stopped Bell and
+prefix-purity bounds under one fixed geometry. Proposition~\ref{prop:normalflux-cont} then establishes
+four scoped continuations: weighted future energy decay~(i), held-memory monogamy at the post-capture
+cut~(ii), outgoing-news generation via a Cook construction and symplectic duality~(iii), and a
+field-OFF squeeze entropy separation~(iv).
+
+\paragraph*{Proposition~\ref{prop:normalflux}: classical action and quantum source.} The classical history
+comes from a local action whose radial primitive solves the complete driver Euler equation and whose
+five-field kinetic form is positive. Four coordinate-identified coframe scalars \(X\) supply the
+residual kinetic coefficients~\cite{nashed2024general}—the Einstein-frame Ricci tensor minus the
+driver, conformal, quantum-field, and apparatus stresses—with positivity proved after all
+subtractions. Because \(dX\) is invertible, the Noether (Ward) identity returns the sourced Euler
+equations of \(X\) from the Einstein equation and remaining Euler equations, while an outer sign
+condition yields a nondegenerate future outer trapping horizon.
+
+The quantum source is the renormalized stress tensor of a positive static ground state built without
+a mass gap by heat-kernel estimates. A small-centre potential gives a nonzero timelike bracket so two
+chronological single-control stages emit a stored oscillator, while the receiver loads an outgoing
+pair in one passage using two commuting controls. Compressing the source to fixed-number blocks with
+identical co-located dual-rail primitives (paired two-mode pulse templates) makes unconditioned means
+independent of the input, cross-bank coherences included. One fixed action, geometry and source rule
+therefore serves every input and context, and contractivity carries the stopped state to the strict
+Bell overlap (\(>7/10\)) and ordered prefix purities (\(>2/3-1/128\) early, \(<61/128\) late on the
+conditioned Choi diary).
+
+\paragraph*{Proposition~\ref{prop:normalflux-cont}: scoped continuations.}
+
+\emph{Part (i).} On the weakly radiating family, a weighted energy estimate propagates the programme
+minus the evolved baseline, with the same metric and subtraction, through the whole future after the
+cut. The onset gap and the slow release keep the weights controlled. The radiation trace gives the
+integrable outgoing null term.
+
+\emph{Part (ii).} The comparison is made on the fixed Bell-diary member, at the designated complete cut
+after every capture of \(F\) and \(D\) and before the first handoff of \(D\). There the held \(D\) memory is the
+completed local material memory, and the reference is untouched. Charging all errors into \(e=1/64000\) gives memory overlap at
+least \(1-e\). Every normal decoder of the simultaneous field, enlarged by anything commuting with the
+whole held \(D\) and the reference, gives a three-qubit density with them. The monogamy bound gives
+decoder overlap at most \(1/2+e\).
+
+\emph{Part (iii).} With the release chosen so that \(\delta_{\rm rel}e^{\delta_{\rm rel}}<1/2\), an energy
+multiplier gives uniform energy bounds on outgoing cones. Symplectic duality and interpolation turn
+these into bounds in the one-particle norm, with no mass gap. A Cook construction first builds, for each smooth compactly supported waveform \(G\), initial data whose
+field has news \(G'\), with a one-particle error of order \(R^{-2/3}\). Compact support is required of
+the waveform, not only of the news: a news profile with nonzero integral has no waveform of finite
+one-particle norm. The two-sided energy and news
+estimates show that the range is closed, and it is dense, so the map is onto the one-particle space.
+The physical symplectic identity carries this to the Weyl operators, which converge strongly, and a
+separate match fixes the affine phase of the sourced mean. The limiting news observables of all four
+species, over all retarded times, then generate the whole inherited field factor. The state is transported
+exactly, so its density spectrum is preserved.
+
+\emph{Part (iv).} The words end with the field switched off. The squeeze is chosen so that the field
+density obeys the operator bound \(\rho_{\rm field}\le I/N_{\rm sq}\) on the whole joint field, uniformly over
+any prior correlations of the field with the rest. That bound gives the complete outgoing field
+entropy at least \(\log_2N_{\rm sq}\); a squeeze alone would not. The finite native output has dimension \(d_{\rm out}\), so its entropy is at most
+\(\log_2d_{\rm out}\). With \(N_{\rm sq}>d_{\rm out}\) the inequalities follow.
+
+\subsection{The retimed construction}\label{app:j-3}
+
+This subsection outlines the proof of Proposition~\ref{prop:retimed} in three stages: constructing the
+late mass-loss geometry with zero limiting Bondi mass, establishing input-independent capture and
+inverse replay across the narrowed mask, and separating the terminal transport and apparatus error
+budgets.
+
+\emph{Stage 1: Late geometry and Bondi mass loss.} Profiles, pads and margins are fixed before choosing
+a cofinal wide member; a radial shield keeps the padded advanced apparatus below activation where it
+could act while preserving far outgoing comparisons. Beyond the saturation radius, the mass function is
+\begin{equation}\label{eq:k3-mass}
+m(u,r)\ =\ M_B(u)-\lambda(u)\int_r^\infty p(u,\rho)\,d\rho,
+\qquad
+p(u,\rho)\ :=\ \mathfrak s\bigl(q(u)A(\rho)\bigr)\,m_+'(\rho).
+\end{equation}
+Here \(\lambda(u)\) decreases smoothly from \(1\) to \(\lambda_*>\frac34\),
+\(q(u)\asymp u^{-\sigma}\to 0\) (\(\sigma>0\)) is the late decay profile, \(\mathfrak s\) is the
+saturation map, \(A(\rho)\) is the radial weight, and \(m_+'(\rho)\ge 0\) is the exterior radial mass
+density. Writing \(M_*>0\) for the asymptotic scale constant, the Bondi mass satisfies
+\begin{equation}\label{eq:k3-bondi}
+M_B(u)\ \sim\ \lambda_* M_* q(u)\ \to\ 0,
+\qquad
+-M_B'(u)\ \sim\ \lambda_* M_*\bigl[-q'(u)\bigr]\ >\ 0,
+\end{equation}
+so the loss is positive and integrable with zero limiting Bondi mass (whereas positivity and
+integrability alone would allow a positive remnant). Positive coframe closure and weak Euler matching
+hold across the \defterm{replay fronts} (propagated edges of the receiver's cubic-spline replay data,
+where installed source coefficients are only continuous).
+
+\emph{Stage 2: Capture, input-independent source, and replay.} The construction keeps the incoming
+affine waveform, protected prepared state, and loaded Planck-scalar event on one variational action
+covering every admitted word (empty and stopped words included). Fresh two-slot compression and
+matched active/idle profiles make the unconditioned stress tensor identical for every dictionary word.
+By chronological induction, every live operand is collected before each gate or measurement with
+reference and formation purifier kept. Through the narrowed mask (the shielded capture window) the
+station loads \(F\) and \(D\) into its memories, replays their ready state into delayed field modes,
+and releases each at its own tick with failure branches covered.
+
+\emph{Stage 3: Terminal transport and error accounting.} Linear-stage energy maps, symplectic duality,
+and bounded dilations preserve strong Weyl continuity, and from the last free cut the outgoing wave
+map is onto, carrying subnormalized blocks and complementary correlations intact. Three error budgets
+stay separate. The station exchange adds zero error at this grade, whereas later local apparatus
+operations (docks, copies, contacts and relays moving stored modes) add their own budgets. Preparation
+error is charged once, with zero further error after the last free cut. The late sourced region is
+future causally geodesically complete, and a partial pulse gives a nonzero spacelike Weyl response.
+
+\subsection{The three realizations of Section~\ref{sec:s06}}\label{app:j-1}
+
+This subsection outlines the proof of Proposition~\ref{prop:realizations}. Each part treats a separate physical carrier. Part~(i) dilates the six-wire protocol through private banks on a prescribed \(1+1\) mixed source and controls purities against an explicit comparison density. Part~(ii) applies the monogamy bound at strip time \(\tau_{\rm JT}=69/50\) on a global JT strip with permanent shutdown. Part~(iii) builds an exact five-field closed Einstein static universe whose periodic \(S^3\) modes carry the finite programme under a static reserve.
+
+\emph{Part (i), the prescribed \(1+1\) mixed source.} Six physical release channels implement the six
+logical ports with one formation qubit and one fresh native ancilla. Each early instrument record is
+dilated through a fresh, separately charged private bank (an auxiliary apparatus register outside
+both source radiation and the native ancilla cap), giving sixteen complete Kraus operators (each half
+a Pauli-parity projector, failure branches included).
+
+A chronological induction tracks every admitted word. Each completed move into a code cell acts as the
+identity on the logical input and separately on the evolving private complement (never traced out as
+an inactive bath), carrying the identity through every tick. Chronology places the early \(A/B\)
+record before proper time \(0.21M\); leading errors sum below \(3/250<4/250\), yielding Bell YES
+probability above \(1199/1620-4/250>7/10\).
+
+For the purities, an explicit positive comparison density keeps a coherence of \(8/27\) and a
+failure mass of \(1/81\), giving \(B\)-and-flag block purity \((72^2+8^2+1)/81^2=5249/6561\) and late
+Choi-diary purity \(5249/13122\). The trace-norm distance from the normalized stopped \(B\)-and-flag block to this
+comparison density is below \(31/250\), keeping every early \(B\) prefix above \(2/3\) and the late
+\(D\)-cut purity below \(15/32\) with room for apparatus errors.
+
+\emph{Part (ii), the global JT model.} On one refined member in the empty observer context (with
+original Bell-paired diary/reference and formation input or purifier retained), the interior dilaton
+stays positive and every native species shuts down permanently after the programme via slice and
+free-gradient bounds. Local fermionic factors and a two-mode qubit carry the held memory without
+occupation postselection or remote Majorana modes.
+
+The receiver delivers the selected memory by strip time \(34/25\) (failure and fallback included). At
+\(\tau_{\rm JT}=69/50\) the \(D\) packet lies beyond the memory aperture (the spatial capture window)
+and before right-end reflection. Charging all preparation, translation and tracking errors into
+\(e_m\le 1/64000\) gives held-memory Bell overlap \(\ge 1-e_m\ge 63999/64000\). Because distinct
+bosonic species and disjoint fermionic smearings commute with the memory's even algebra, the monogamy
+bound caps every simultaneous normal outgoing decoder at \(3/2-(1-e_m)=1/2+e_m\le 32001/64000\).
+
+\emph{Part (iii), the Einstein static universe.} A local five-field action uses coordinate-identified
+coframe scalars \(X=e^t\hat n\) (\(\hat n\in S^3\)) mapping \(\mathbb R\times S^3\) diffeomorphically
+onto the punctured target~\cite{nashed2024general}, with positive five-field kinetic matrix and Ward
+identity returning the four \(X\) Euler equations. A controlled pulse creates a trapped northern
+annulus with an untrapped collar (nondegenerate future outer trapping horizon), settling afterward to
+the exact Einstein static universe.
+
+On \(S^3\) the free field has integer frequencies \(n+1\), giving exact periodicity and antipodal
+parity. Three chronological shears (symplectic transport steps on one canonical plane) move the memory
+systems in order across stations under one unconditioned source for every admitted input and context,
+running the finite programme with its early Bell and Page comparisons. After shutdown, periodicity
+makes sphere flux integrate to zero over a period, and one static-reserve bound pays the stress for
+all time at large mass.

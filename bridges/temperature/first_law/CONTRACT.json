@@ -1,0 +1,107 @@
+{
+  "schema": "bh-charge-work-contract-v1",
+  "milestone": "P7.FIRST_LAW",
+  "status": "frozen_protocol",
+  "original_criterion": "Conjugate potentials and finite/continuum difference or derivative convention proved; distinct from entanglement-area law.",
+  "family": "The unchanged independently geometric stationary RN shell source, in G=c=kB=1. J=0; Q is the declared varying charge. a>0 stays free; lambda=log(2)/a and entropy is in nats. No rotating, moving-wall or evaporating family is inferred.",
+  "continuous_target": "Differentiate the original RN mass M=r/2+Q^2/(2r) and source-matching entropy S=4*pi*lambda*r^2+S0. Derive Phi=Q/r and T=(r^2-Q^2)/(16*pi*lambda*r^3), then dM=T*dS+Phi*dQ along arbitrary differentiable curves at nonzero r/lambda. Positive temperature and reciprocal beta require strict outer |Q|<r, r>0, lambda>0; extremality supplies T=0 only.",
+  "finite_convention": "Ordered rectangle: radial r0->r1 at Q0, then charge Q0->Q1 at r1. T_f=(1-Q0^2/(r0*r1))/(8*pi*lambda*(r0+r1)); Phi_f=(Q0+Q1)/(2*r1). Prove exact DeltaM=T_f*DeltaS+Phi_f*DeltaQ and actual source DeltaS=beta_original*(DeltaM-Phi_f*DeltaQ), earning beta_original=1/T_f from the original source mass/entropy difference.",
+  "reference_convention": "The constant0 entropy extension matches every original charge slot. A common constant changes no work term. A charge-dependent reference c(Q) instead requires Phi-T*c'(Q); finite affine c(Q)=kappa*Q requires Phi_f-T_f*kappa. Changed reference/source controls must be explicit.",
+  "actual_return": "Return to original shell entropies, independent M/Q, accepted native trace readouts and whole physical JointFiber entropy under h!=0 OR C=0. No division by h or DeltaQ; neutral h=0 is retained. The original global charge-range bound earns strict outer applicability.",
+  "frozen_exact_model_protocol": {
+    "arithmetic": "Exact Q(sqrt(2)) using canonical rational pairs and sqrt(2)>0, sqrt(2)^2=2. Entropy log(2) factors are retained symbolically and divided out only using established positivity; no floats, sampled circuits or approximate equality.",
+    "n": [
+      1,
+      2
+    ],
+    "families": [
+      {
+        "name": "neutral",
+        "gamma": "1",
+        "h": "0",
+        "C": 0
+      },
+      {
+        "name": "positive_charge",
+        "gamma": "1",
+        "h": "1/2",
+        "C": 1
+      },
+      {
+        "name": "negative_charge",
+        "gamma": "1",
+        "h": "-1/2",
+        "C": 1
+      },
+      {
+        "name": "near_extremal",
+        "gamma": "1",
+        "h": "9/10",
+        "C": 1
+      },
+      {
+        "name": "changed_area",
+        "gamma": "3/2",
+        "h": "1/2",
+        "C": 1
+      }
+    ],
+    "area": "a=4*pi*gamma^2 and r=gamma*sqrt(n); both are independently declared source geometry, not fitted to normalize temperature.",
+    "source_states": "Enumerate every original n-bit interior and its normalized uniform diagonal density at each declared n/charge slot. Carry the accepted full quantum code/central operator audit by hash; do not repeat full matrices.",
+    "finite_edges": "All ordered charge-slot pairs q0,q1 across the actual n1->n2 edge, including DeltaQ=0, both signs of h and the near-extremal strictly outer family.",
+    "curve_tangents": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "-1",
+        "2"
+      ]
+    ],
+    "controls": [
+      "Omitting charge work changes the actual energy balance.",
+      "Lower charge endpoint potential leaves the exact quadratic remainder (DeltaQ)^2/(2*r_upper).",
+      "Mixing radial-at-Q0 temperature with charge work evaluated at the lower radius fails.",
+      "Reverse ordered path is also exact with its own consistent coefficients; its finite coefficients differ.",
+      "A finite chord temperature differs from the lower-end continuum derivative.",
+      "Genuine changed source: extra q interior qubits, dimension2^(n+q), gives entropy(n+q)*log2. At h=1/2 it requires corrected Phi_f-Phi_shift with Phi_shift=T_f*log2/h; old potential fails.",
+      "Extremal continuum T=0 has no finite reciprocal; finite chord remains a separate convention.",
+      "A selected inner RN root can have negative T and fails the outer-horizon condition.",
+      "Distinct targeted source/field/work/reference/legality certificate corruptions must be rejected."
+    ]
+  },
+  "retained_original_obligations": [
+    "P7.C4_ADAPTER/E.C4: absolute coefficient delivery and actual physical entropy/area/unit/reference matching remain external and unpaid.",
+    "P9.TRANSLATION/P9.RESIDUE: actual global physical entropy/geometry and stationary-to-evaporating recognition remain unpaid.",
+    "The entanglement-area tangent law has a different state/variation convention and is not consumed as this thermodynamic charge-work law."
+  ],
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false,
+  "parent_evidence": [
+    {
+      "path": "review/execution/P7_TEMP_NORM_ACCEPTANCE_v01.json",
+      "sha256": "a187c59e49f27f95670bca6cfe418fa891361b1529ec574a5e1120cca30a7066"
+    },
+    {
+      "path": "review/execution/P7_SHELLS_ACCEPTANCE_v01.json",
+      "sha256": "94b336601be97628dc4ac53582c58d1a4c29443c7816d2a1fbbb54d319c0db0d"
+    },
+    {
+      "path": "certificates/independent_shells_v1.json",
+      "sha256": "058f174a4723b3c9eea374d928a446f05e3c9d873f9129f01a055b0fafbc90d0"
+    },
+    {
+      "path": "certificates/shell_joint_fibers_v2.json",
+      "sha256": "12259d0d94fb387b169299f17d370d137aa88f7e5dea89a4b6043b7dc575bc57"
+    }
+  ]
+}

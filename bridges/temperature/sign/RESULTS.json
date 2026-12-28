@@ -1,0 +1,73 @@
+{
+  "schema": "actual-shell-temperature-sign-claim-map-v1",
+  "milestone": "P7.TEMP_SIGN",
+  "original_criterion": "Sign proved for declared family or tested-family rejection with forced next route; enclosure and sector routes scoped.",
+  "actual_source": "Accepted P7.SHELLS code, actual normalized fixed-exterior interior catalog and same entropy/mass/charge/native readouts. Neutral physical whole-joint-shell interpretation uses C=0; charged whole-joint shells retain accepted global applicability/injective-slot conditions.",
+  "neutral_return": {
+    "finite": "Actual beta=DeltaS/DeltaM=(8*pi*ln2/a)(r_lower+r_upper)>0; strict beta increase across consecutive edges at fixed Q=J=0, and source mass increases.",
+    "continuum_extension": "S_a(M)=(16*pi*ln2/a)M^2 exactly matches original source entropy. Its derivative beta_inf=(32*pi*ln2/a)M has strictly positive slope for any a>0.",
+    "quantitative_return": "Original relative error beta_finite/beta_inf(M_lower)-1=(r_upper-r_lower)/(2*r_lower) lies in (0,1/(4n)], n=lower quanta. Actual canonical unbounded C=0 source-edge sequence has this error tending0.",
+    "coverage": "Kernel checked source quotient, whole-joint-shell entropy, matching extension, derivatives, strict signs, rate and Tendsto. Absolute normalization remains free."
+  },
+  "charged_return": {
+    "finite_threshold": "For actual three consecutive source radii with equal squared increments, tau=r0*r1*r2/(r0+r1+r2). Under |Q|<r0, both mass increments positive; later beta increases/equal/decreases iff Q^2<,=,>tau, respectively.",
+    "factorization": "Delta2 M=(r0-2*r1+r2)/2*(1-Q^2*(r0+r1+r2)/(r0*r1*r2)); first factor strictly negative.",
+    "sufficient_far_branch": "r0^2>=3Q^2 earns strict outer applicability and strictly increasing ORIGINAL finite beta.",
+    "quantitative_return": "r0^2/3<tau<r2^2/3. With original squared stepD=a/(4pi),0<tau-r0^2/3<2D/3 and (tau-r0^2/3)/r0^2<2/(3n). Relative to continuum threshold r0^2/3 the bill is2/n. Large n gives relative, not vanishing additive, error at fixedD.",
+    "counterexample": "Kernel actual full-catalog strict outer source a=4pi,h=9/10,C=1,n1,2,3 has decreasing consecutive beta; the accepted whole joint-fiber hypotheses hold. Being outer alone does not imply the thermal sign.",
+    "scope": "General local sign theorem consumes actual finer-sector entropy. Whole physical (M,Q) interpretation requires accepted joint-fiber premises. Fixed globally outer catalog has Q^2<D, hence n>=3 is far; no unsupported large-n near-critical scan.",
+    "continuum_calculus": "Written mathematical derivation from S(r)=(4pi ln2/a)r^2 and independent RN mass gives beta_cont proportional r^3/(r^2-Q^2), with slope sign r^2-3Q^2. Kernel uses actual finite classification/rates, not an imported continuum-sign assumption."
+  },
+  "cavity_comparison": {
+    "independent_input": "Primary Brown-York stationary neutral flat-reference wall energy E_R(M)=R(1-sqrt(1-2M/R)), proper-wall time, fixedR>0. Domain0<M<R/2; distinct energy/clock from ADM/asymptotic source.",
+    "derived_beta": "Same actual source entropy extension yields E_Rprime=1/sqrt(f) and beta_wall=Sprime/Eprime=kappa*M*sqrt(f), kappa=32pi ln2/a>0. Its derivative is kappa(1-3M/R)/sqrt(f).",
+    "branches": "Beta strictly increases on0<M<R/3 and strictly decreases onR/3<M<R/2. The differential heat expression is negative/small and positive/stable respectively; turning point is outside its physical nonzero-denominator interpretation.",
+    "finite_return": "DeltaE=2DeltaM/(sqrt(f_lower)+sqrt(f_upper))>0. Exact finite beta=(kappa/4)(M_lower+M_upper)(sqrt(f_lower)+sqrt(f_upper)), with source entropy matched. Cauchy-MVT gives ordered finite-cell signs when all three masses lie within one open branch.",
+    "code_return": "Actual Hermitian wall-energy operator, compression, catalog/microcanonical/native readouts on the accepted code.",
+    "coverage": "Kernel energy/beta derivatives, ratio, continuum monotonicity/heat signs, exact finite quotient and actual operator/source return. General finite-cell monotonicity via Cauchy-MVT is a written mathematical proof, not a new kernel Cauchy-MVT application. Exact new interval controls test actual wholly-small and wholly-stable source cells.",
+    "nonclaims": "No finite-cell turning point universally fixed atM=R/3; no charged enclosure, reflecting-wall dynamical stability, full canonical partition function, evaporation or first-law result."
+  },
+  "route_ladder_disposition": {
+    "primary_declared_family": "Positive original neutral branch proved; charged family has exact regime classification and actual counterexample to blanket positivity.",
+    "area_budget": "Accepted arbitrary positive area spacing used throughout; no fitted coefficient or new post-hoc entropy law.",
+    "enclosure": "Declared independent stable positive-heat comparison delivered at its proper-wall scope.",
+    "alternate_sector_fusion": "Not forced by the successful primary route; remains untested rather than universally excluded. No all-family thermodynamic foreclosure."
+  },
+  "mathematical_mechanization_boundary": "Three new leaves kernel-check the original neutral quotient/sign/extension/rate/limit; exact charged finite classification, original adapters/threshold rate/strict-outer counterexample; and cavity derivatives/signs/exact finite quotient/code readouts. Primary RN and stationary wall-energy geometry/time are explicit established inputs. Charged continuum derivative interpretation and cavity Cauchy-MVT finite-cell ordering are mathematical derivations, not new kernel statements. All original source/global joint-fiber and geometric-recognition hypotheses remain visible.",
+  "exact_model": {
+    "certificate": "certificates/temperature_sign_v1.json",
+    "sha256": "912f96e45f88f4691b9fe6944b140878df21da3d7f1a9e3cd1bd42e9314de149",
+    "receipt": "review/execution/P7_TEMP_SIGN_v01/TEMP_SIGN_TOY_a1.json",
+    "role": "Directed rational enclosures, exact Fraction verification of original source differences, fixed-count/geometry semantics, finite signs, rate bills and paired controls. No floating tolerance or repeat parent quantum matrix audit.",
+    "extra_spacing_control": "a=4pi,Q=7/10,n1,2,3 is strictly outer and finite beta increases while the lower-radius continuum slope is negative; deliberately discriminates finite from continuum sign."
+  },
+  "source_notes": [
+    "review/work/P7_TEMP_SIGN/NeutralFiniteAndLimit.md",
+    "review/work/P7_TEMP_SIGN/ChargedFiniteBranch.md",
+    "review/work/P7_TEMP_SIGN/CavityComparison.md"
+  ],
+  "primary_sources": "docs/sources/P7_TEMP_SIGN_SOURCES.json",
+  "primary_sources_sha256": "72acb069e12cc9365566bc61978a097fcb39a057c9c5526da23ce796b748135e",
+  "novelty": "Established Schwarzschild/RN/cavity thermodynamics is credited. The target gain is its original finite-code/quantum-shell applicability, exact finite charged classification, source/clock return and quantitative error control, not a new gravitational solution or a verified priority claim.",
+  "retained_original_obligations": [
+    {
+      "consumer": "P7.TEMP_NORM",
+      "obligation": "Relative coefficient and reference-entropy calibration, no fitted a."
+    },
+    {
+      "consumer": "P7.C4_ADAPTER",
+      "obligation": "Independent absolute area coefficient and exact entropy/area/units adapter."
+    },
+    {
+      "consumer": "P7.FIRST_LAW",
+      "obligation": "Actual conjugate charge/work potentials and consistent finite/continuum work-term law."
+    },
+    {
+      "consumer": "P9.TRANSLATION/P9.RESIDUE",
+      "obligation": "Physical code/geometry recognition and stationary-to-evaporating dynamics/clock return; final layer/closure not inferred."
+    }
+  ],
+  "old_model_or_canonical_build_repeated": false,
+  "accepted_parent_reviews_repeated": false,
+  "acceptance_record": "review/execution/P7_TEMP_SIGN_ACCEPTANCE_v01.json"
+}

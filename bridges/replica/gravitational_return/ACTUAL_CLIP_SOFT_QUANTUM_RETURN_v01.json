@@ -1,0 +1,123 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/QUANTUM_FATE_CRITERION_AND_FINGERPRINT_RETURN_v01.json": "ceceb752c1e42668063701c6e78c9fc3f0a4a162a58990a1c6ac52a0bf0a7fbc",
+    "bridges/replica/gravitational_return/RADIATION_NATIVE_KINETIC_RETURN_v01.json": "45350126dd8dbe0b6cbcbf7b3d26aee270fad90e112c7e7673e05f2f3ba9f800",
+    "review/P6_REPLICA_QUANTUM_FATE_COMPLETION_REVIEW_v01.md": "de9791649a88e1a33b2be76731e3c61df0efa350bba67fe3357b1334789e2a32",
+    "review/P6_REPLICA_RADIATION_NATIVE_KINETIC_REVIEW_v01.md": "6431af557708d3d3f31a5304299cfef6db4fd6d27031ac6f554ad3436042b9c3",
+    "review/work/P6_REPLICA/source_selection_energy_conserving_radiation_instrument_v01.md": "423010b47a9d377f11a9779e81cb06afe15810b69890fc560c485a5a882699a4",
+    "review/work/P6_REPLICA/source_selection_native_emission_kinetic_return_v01.md": "e01fe96b9143b9013c64354e85922fc3897881807161e475bad4f6f8557c23fd",
+    "review/work/P6_REPLICA/source_selection_outgoing_quantum_dark_recovery_dichotomy_v01.md": "8f56a5eb059f2110548dc252278840956f4f27ff713b9db41cbebf07c0477aaf",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bey13065728_primary.txt": "ad086023f32c93580ec6ec2c8c0083dd8b0785dc00c9be4567c5b9aa45002741",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5"
+  },
+  "accepted_results": {
+    "actual_kinetic_preservation": "Original g^2 a_lambda^2 rate row/column estimates, tick and semigroup bounds, thermal priors, original hard quantum-degeneracy residual and continuous-mark uniformization pay the same declared native/physical coarse thermal kinetic laws. No full coherent-channel diamond continuity under frequency splitting is claimed.",
+    "actual_original_hardclip_probability": "For each fixed q in (0,1), along original D_N, liminf P(rank ground H_hard >=2) >= c0=exp(-430)/9. Original raw scalar, transport, hardclip, B fields, means, primary and clock remain unchanged.",
+    "all_clock_fixed_code_ceiling": "Fixed zero-based slots D-2,D-1 are an unknown qubit code before all draws/inputs. On the proved ground event radiation is vacuum forever; every input-independent source-known radiation-only decoder has Bell overlap <=1/4. Therefore limsup E_source F_e <=1-exp(-430)/12 for any late clock/decoder family. Not a generic/thermal diary or full-D maximally mixed average claim.",
+    "explicit_positive_event": "Two disjoint sine test functions have SAO Rayleigh form below -1 on the finite Brownian tube. Stopped-square and finite Gaussian tilt give P(Lambda2 < -1) >= exp(-430)/9. Actual O(D^-7/8) transport is o(D^-2/3); monotonicity, Slutsky and open-margin Portmanteau transfer the event before hardclip.",
+    "ideal_quantum_recovery": "Soft law has one dark dimension; accepted arbitrary-Ref radiation-only polar decoder has diamond error <=3 exp(-kappa_D t), tending zero at each fixed source. Fixed-D source-averaged late recovery follows by bounded dominated convergence. No uniform large-D clock or efficient/source-unknown receiver is supplied.",
+    "new_edge_applicability": "Cached BEY Theorem2.1/Cor2.2 applies to the reflected/scaled accepted global regular one-cut law. Exact conditioning to the original slack wall has vanishing total-variation cost. The established positive Gaussian-to-SAO analysis normalizer is used only for sign and strict margin, not numerical physical calibration.",
+    "strict_soft_connected_law": "Use same latent raw energies and old B, epsilon_D=D^-3, d_D=E_star epsilon_D and h_d(s)=S_d(s)-S_d(s-C), S_d(s)=(s+sqrt(s*s+d*d))/2. One independent shared eta in [1,2] adds epsilon_D eta (11^T-I)/D to B before inputs. For sufficiently large finite D at fixed q, energies are simple, all offdiagonal entries nonzero almost surely and actual direct-ground kappa_D>0.",
+    "strong_mean_preservation": "Genuine operator perturbations O(D^-3) imply covered UNNORMALIZED regular-readout and actual-HH differences O_Lp(D^-2), uniformly on allowed fixed time compacts. Covered means and paid order-one biases, exact-centered covariance/moment/distribution and earlier returns are preserved. Literal finite-D factories, spectral-projector statements and unclaimed finer orders differ.",
+    "versioned_local_correction": "Soft v02 corrects inherited probability transcription to exp(-430)/9; v01 remains superseded and unaccepted. No other source/estimate change."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T11:32:18.783405+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/QUANTUM_FATE_CRITERION_AND_FINGERPRINT_RETURN_v01.json": "ceceb752c1e42668063701c6e78c9fc3f0a4a162a58990a1c6ac52a0bf0a7fbc",
+    "bridges/replica/gravitational_return/RADIATION_NATIVE_KINETIC_RETURN_v01.json": "45350126dd8dbe0b6cbcbf7b3d26aee270fad90e112c7e7673e05f2f3ba9f800",
+    "review/P6_REPLICA_ACTUAL_CLIP_SOFT_COMPLETION_REVIEW_v01.md": "200951fba338db2c36cf679d3db398965fc4e78ea9d885731c1199b188046729",
+    "review/P6_REPLICA_QUANTUM_FATE_COMPLETION_REVIEW_v01.md": "de9791649a88e1a33b2be76731e3c61df0efa350bba67fe3357b1334789e2a32",
+    "review/P6_REPLICA_RADIATION_NATIVE_KINETIC_REVIEW_v01.md": "6431af557708d3d3f31a5304299cfef6db4fd6d27031ac6f554ad3436042b9c3",
+    "review/execution/P6_ACTUAL_CLIP_SOFT_COMPLETION_ACCEPTANCE_INPUT_20261107_v01.json": "d4a15f2f17710f58f6946d2fc5ee4e076f42b2baa265c2385a1ad8d76f127a7d",
+    "review/work/P6_REPLICA/source_selection_actual_clip_soft_repair_controls_v01.json": "a39aa10664e508b495147ab59a4cb18ebe5212ea9d45f625b2c403987e42826a",
+    "review/work/P6_REPLICA/source_selection_actual_clip_soft_repair_controls_v01.py": "f18369e27b1f24ea544b016c6cdaf0bf06d7e0eb3ba8e3dfbc64716217c198c1",
+    "review/work/P6_REPLICA/source_selection_actual_clipping_dark_probability_v01.md": "b275f93287fad8f83aade8079d25a06c070ddb5fa4fed43ea0c1be10489b5a63",
+    "review/work/P6_REPLICA/source_selection_energy_conserving_radiation_instrument_v01.md": "423010b47a9d377f11a9779e81cb06afe15810b69890fc560c485a5a882699a4",
+    "review/work/P6_REPLICA/source_selection_native_emission_kinetic_return_v01.md": "e01fe96b9143b9013c64354e85922fc3897881807161e475bad4f6f8557c23fd",
+    "review/work/P6_REPLICA/source_selection_outgoing_quantum_dark_recovery_dichotomy_v01.md": "8f56a5eb059f2110548dc252278840956f4f27ff713b9db41cbebf07c0477aaf",
+    "review/work/P6_REPLICA/source_selection_pair_transfer_joint_source_return_v01.md": "864b62e0f126f787d561d10574bfd2305520e80bdc28e287912eeb32a8ad5673",
+    "review/work/P6_REPLICA/source_selection_q_loggas_bey13065728_primary.txt": "ad086023f32c93580ec6ec2c8c0083dd8b0785dc00c9be4567c5b9aa45002741",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874",
+    "review/work/P6_REPLICA/source_selection_regulated_EMPTY_scalar_source_v01.md": "bf7e8149fe61d02a3b9a2a61acd0337676d47ece8c24b9598cbd0676fdb0b262",
+    "review/work/P6_REPLICA/source_selection_regulated_joint_EMPTY_and_primary_return_v01.md": "76a7119e6ab21cb2d3cdd028ea00ca405bc4c084a6ae15a2d66d5d27d79eb04d",
+    "review/work/P6_REPLICA/source_selection_soft_connected_quantum_completion_v02.md": "c51da880433b8657fb4b5db369432c4c8e9623f316cde4b770877a056d9f06f7",
+    "review/work/P6_REPLICA/source_selection_winding_coupled_joint_source_return_v01.md": "26c768370867715b5410036ab87dd7ffdbf924fe8d6b580cd0c5ca58043d52a5"
+  },
+  "consumer_scope": "Actual selected-model original-source failure theorem and stronger mean-preserving soft completion only. Full original A-and-X_BH/WCE/source independence, physical applicability and original decoder/island obligations remain unfinished.",
+  "consumers": [
+    "P6.REPLICA",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.INDEPENDENCE",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "4 highprecision(80digit) strictsoft/connected-source/unnormalized-thermal-HH mean and rate-row/column cases; exact two-bumpSAO norms, rational negativeupper and Brownianstop/tiltconstants",
+      "execution": "0d6c0b",
+      "exit_code": 0,
+      "scope": "Synthetic finite sources and exact constants corroborate, not replace edge/native/fullsource applicability proofs",
+      "session": 86713,
+      "status": "PASS",
+      "terminal_poll": "f5eb73"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "The unchanged ORIGINAL hard source now has a proved nonvanishing protected-code quantum failure probability. ONE explicit soft-connected completion preserves covered asymptotic unnormalized means/order-one biases as well as covariance and coarse thermal kinetic returns, yet permits source-known ideal late recovery. This isolates missing source information without claiming full original physical/source independence.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_ACTUAL_CLIP_SOFT_COMPLETION_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "200951fba338db2c36cf679d3db398965fc4e78ea9d885731c1199b188046729",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Address the original recovery-cost consumer for the SAME selected radiation process: inspect the actual public finite decoder gate, ancilla, output and tolerance interfaces, then construct a same-language return or a precise obstruction. Quantify the mean-preserving soft completion recovery clock only where needed for this consumer; source-known ideal existence does not discharge budgeted recovery. Preserve original hard-source law, protected-code versus thermal/D-average scope, physical formation/bath/observer recognition, full mixed/genus/Einstein/UV and finite/island row comparison, full A-and-X_BH/WCE independence and C2/C4. Do not create further limited-fingerprint examples, repeat accepted reviews or write papers.",
+  "not_proved": [
+    "Typicalthermal diary or D-level maximallymixed average failure",
+    "No physical formation/infall interpretation of top2code",
+    "Full original A-and-X_BH/WCE/source independence",
+    "Literal finiteDfactory equivalence, exactfrequency quantumchannel diamondcontinuity",
+    "UniformN/UV/late recoverytime, source-unknown or efficient/budgeted decoder",
+    "Physical source/bath/Hawking/observer/Einstein/originalClifford-island/C2C4 or original-row/Lean credit",
+    "Full mixed/all-genus/Einstein and physical ultraviolet completion",
+    "Original hard-source recovering-branch probability or generic-diary fate"
+  ],
+  "novelty": "No literature novelty claim; exact selected-source applicability and preserved evidence are recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved; selected-model quantum clock/radiation and kinetic subreturn carried, physical applicability remains open",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved; covered asymptotic regular means/covariances/coarse kinetics do not imply full original A-and-X_BH/WCE independence"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "physical_premise_scope": "Unfinished internal derivations, limits, applicability maps and resource comparisons require mathematical work. Whether the chosen source, bath, clock and observer model apply to real black holes requires independent physical justification and empirical support; no such identification is proved here.",
+  "schema": "accepted-actual-clip-soft-quantum-return-v1",
+  "scope": "ACTUAL unchanged original-source nonvanishing ground-clip/fixed-code quantum failurefloor from primary edge universality; ONE explicit soft-connected before-input source completion preserving covered UNNORMALIZED means/order1biases as well as native/centered/coarse-kinetic limits and enabling source-known ideal late quantum recovery on each sufficiently large finiteD.",
+  "status": "accepted_component",
+  "superseded_unaccepted_artifacts_sha256": {
+    "review/work/P6_REPLICA/source_selection_soft_connected_quantum_completion_v01.md": "7f82970419dd26f120f8a459d722cb3469200fd8028bd78d830c92c9ef3f65ba"
+  }
+}

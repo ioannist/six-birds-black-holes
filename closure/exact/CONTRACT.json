@@ -1,0 +1,91 @@
+{
+  "schema": "bh-exact-conditional-closure-contract-v1",
+  "milestone": "P9.EXACT",
+  "status": "accepted_proved_original_finite_conditional_exact_criterion",
+  "original_milestone_complete": true,
+  "original_milestones_complete": 81,
+  "original_criterion": "Actual sufficient inputs and supported-row uniqueness; all optional physical certificates explicit; constructed nonempty finite instance; no conclusion as assumed field.",
+  "root": "lean/SixBirdsBH/Closure/Exact.lean",
+  "return": "review/work/P9_EXACT/ExactClosureReturn.md",
+  "exact_premise": {
+    "kernel": "Exact.Law.Gamma: actual Bayes rows of the original same-history statistical host equal the literal island kernel on positive current support",
+    "role": "Exact statistical row payload required from a matching Gamma_wedge recognition source; an explicit conditional premise in the general theorem",
+    "not_claimed": "Full gravitational Gamma_wedge exposure, actual geometric/source/clock identification, or an implication from Gamma_scr",
+    "independence_boundary": "Statistical row Gamma is equivalent to the exact law coordinate and is not an independent named source. Accepted independence concerns Gamma_scr only. A future full Gamma_wedge must separately earn its OWN source-independence, exposure and recognition/matching; finite raw-path inhabitation is not that witness. No full synthesis-TE/failed-self-audit classification asserted.",
+    "constructed_finite_input": "Raw original entropy path -> exact row payload, for the accepted original rainbow source; no CoreTargets/residual zero in A"
+  },
+  "conclusion": {
+    "law": "Actual hiddenness0 and island error0; true finite minimum attained; every minimizing stochastic kernel equals island on positive current support",
+    "null_rows": "Actual prior-successor fallback; any replacement probability row leaves minimum unchanged. No uniqueness of total kernels or microscopic unitaries.",
+    "terminal": "Actual supported terminal row absorbs; null terminal rows retain fallback",
+    "core": "Existing original CoreTargets and six-coordinate zero residual derived from exact row payload, actual recovery minima and actual full-reference Born Bell probability",
+    "resources": "Original actual coherent source, sufficient cap cardD<=cap; no semantic channel before collapse; literal attained native code/minimum afterwards; all smaller budgets excluded; exact over-budget/accessibility status equivalences",
+    "smaller_caps": "No generic completeness claim; actual n5 one-H cap0 witness retains its accepted stronger scope",
+    "Hawking_uniformity": "Accepted actual original saturation/persistence and regime/family margin certificates carried, not manufactured by exact row premise"
+  },
+  "nonempty_finite_instance": {
+    "source": "Original tagged n5,m1,k0 rainbow unitary: actual two Bell pairs and H on diary; original Ref; emissionB0,B1,D,A0,A1",
+    "prior": "Full-support uniform all-six-clock/catalog law on this fixed source; SAME catalog label retained at next clock",
+    "raw_classical": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      0
+    ],
+    "raw_quantum": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      1
+    ],
+    "pair": "Actual named original outgoing/interior Bell at clock1; Born probability1; prePage with actual finite-cell/proper-clock adapter carried",
+    "budgets_at1": [
+      1,
+      1,
+      1
+    ],
+    "radiation_channel_boundary": 3,
+    "native_minimum": "Actual one-H,0fresh, minimum1 on full variable-output language; generic original cap1 compiler also returns attained minimum",
+    "family": "Accepted allh>=2 rainbow regime/uniformity and same-class independence proofs carry unchanged",
+    "source_distinction": "Different dynamics prior from selected MM; not substituted for that actual pushforward or claimed to expose full gravitational Gamma_wedge"
+  },
+  "selected_MM_exact_obstruction": {
+    "return": "review/work/P9_EXACT/MMExactObstructionReturn.md",
+    "source": "UNCHANGED selected MM/frame/native-net nonuniform law, eta1/(16N),N2^n,oddn>=5; first emission original blankB0; original three input regimes",
+    "independent_input": "Accepted Haar/net coupling and positive operator-ball support around identity; no success-conditioned prior",
+    "qN": "(1+1024sqrtN)^(-2N^2)>0",
+    "actual_row": "Clock0 current(0,0) has mass1/(n+1); actual successor(1,0) has conditional probability>=qN while island asks(1,1)",
+    "exact_return": "Supported rowTV>=qN; full-clock actual joint/weightedTV>=qN/(n+1)>0; deterministic-island KL infinity",
+    "interpretation": "This selected source does NOT satisfy exact row Gamma, even on nearest-up. Its approximate closure remains accepted. No universal-design or gravitational no-go."
+  },
+  "optional_certificate_gates": {
+    "C5": "Actual source/class/readout/time and compatible classical-record or selected quantum-output recognition certificate; monogamy alone supplies none",
+    "temperature": "Matched independent shells/branch/energy and entropy units/geometry; sign, normalization, first law separate; external absoluteC4 retained",
+    "singularity": "Matched actual operational/H9/geometry/refinement/readout and affine clock; null affine boundary differs from infaller proper time; externalC2 retained",
+    "soft_hair": "Matched source/edge dynamics/observer/protocol and action units; finite EPR0 not continuum probability or evaporation recognition"
+  },
+  "unvalued_physical_obligations": [
+    "Full exact gravitational Gamma_wedge exposure/clock/source identification",
+    "Canonical Hawking modes",
+    "Lorentzian-MM evaporation",
+    "Whole-field4D/coupled formation/endpoint/total stress/backreaction",
+    "Material implementation calibration",
+    "Unknown-encoding uniform decoding",
+    "ExternalC2/C4"
+  ],
+  "mechanization": "New Lean exact law/supported minimizer, actual original source/core/resource assembly and finite nonempty instance. Selected-MM norm/support obstruction is written mathematics using accepted source/analytic boundary, not a new kernel measure/diamond/PDE proof.",
+  "new_model": "certificates/exact_closure_v1.json",
+  "model_scope": "Consumes accepted actual source cache, constructs four joint/conditional hosts and actual null/terminal/hard/soft controls; no old dense source/decoder replay, no enumeration of all stochastic kernels",
+  "accepted_parent_reviews_repeated": false,
+  "old_model_runs": 0,
+  "full_goal_complete": false,
+  "independent_review": "review/P9_EXACT_ORIGINAL_CRITERION_REVIEW_v01.md",
+  "independent_review_sha256": "1244917c6c99c11c18616610f4a1d3229eb764861cdeb36e14d5fa3fc8f059bc",
+  "root_acceptance": "review/execution/P9_EXACT_ACCEPTANCE_v01.json",
+  "accepted_scope": "Original finite conditional exact criterion: explicit statistical row payload -> actual supported uniqueness/core/resource return, constructed original n5 exact instance, and positive exact-law obstruction on unchanged selected MM. Statistical Gamma is law-coordinate-equivalent, not a full independent named wedge source. Full Gamma_wedge requires its OWN independence/exposure and actual recognition/matching; all optional physical gates remain explicit.",
+  "historical_candidate_metadata": "Frozen prereview candidate flags/count80 record their actual preacceptance state; root acceptance authoritative, no science rerun for metadata."
+}

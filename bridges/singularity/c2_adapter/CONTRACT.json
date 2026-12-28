@@ -1,0 +1,19 @@
+{
+  "schema": "bh-c2-adapter-contract-v1",
+  "milestone": "P7.C2_ADAPTER",
+  "external_node": "E.C2",
+  "owner": "six-birds-qg-gr",
+  "original_acceptance": "Match causal-patch cover, capacities, topology and evaporating/stationary regime; joint foreclosure needs marginal implication proof.",
+  "required_consuming_payload": [
+    "Exact source family/readouts and topology mapped to actual U_ext/U_infall/U_rad cover and original capacity profiles.",
+    "Stationary Schwarzschild/Kruskal/Kerr clauses matched separately from genuine evaporation; a local moving mass is not an evaporation or global event-horizon certificate.",
+    "Positive marginal implication only for geometric/causal/capacity clauses actually proved. Joint negative needs either an actual consumed-marginal obstruction or a proved lift of EVERY admissible geometric candidate.",
+    "Hash-pinned delivered source/transitive import closure copied without sibling mutation; standalone local kernel/axiom checks and actual BH applicability."
+  ],
+  "retained_consumers": [
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "scope": "Optional external matching adapter. Local accepted EF calibration/curvature is not the upstream native-to-global causal/capacity return.",
+  "completion_requires_actual_import_and_match": true
+}

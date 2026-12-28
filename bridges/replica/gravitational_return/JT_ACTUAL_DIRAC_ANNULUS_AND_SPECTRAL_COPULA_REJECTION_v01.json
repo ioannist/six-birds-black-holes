@@ -1,0 +1,90 @@
+{
+  "actual_Dirac_annulus_proof": {
+    "path": "review/work/P6_REPLICA/JTDiracEmptyAnnularSourceTest_20261111_v01.md",
+    "sha256": "06369a445023d8219a8153c3ba8af60c39aa15995175d7e3154d6bb476c9d2d0"
+  },
+  "after": "Actual reflecting Dirac oscillator transfer, finite Weyl/Casimir cancellation, empty boundary-shape factorization and unmarked twist measure now earn its canonical thermal annulus. A strict analytic discrepancy rejects the fixed source/cutoff pairing before marked F22 work.",
+  "before": "The positive actual Dirac spectral source had an explicit covariance, but the actual Dirac annular kernel and its compatibility had not been earned. Scalar matter/pure-JT substitutions were invalid.",
+  "controls": {
+    "discriminators": 3,
+    "exact_identities": 7,
+    "exit_code": 0,
+    "new_runs": 1,
+    "result": {
+      "path": "review/work/P6_REPLICA/jt_dirac_annular_source_mismatch_controls_20261111_v01.json",
+      "sha256": "c2770b67198eac098264ea270ffa25d68ab9eda0d514090c2d1512d514b6e537"
+    },
+    "scope": "New exact finite NS multiplicity/sign, Weyl/Gaussian/Fourier constants and strict elementary comparator. No JT simulation or substitute for the analytic actual-source theorem.",
+    "source": {
+      "path": "review/work/P6_REPLICA/jt_dirac_annular_source_mismatch_controls_20261111_v01.py",
+      "sha256": "e1e63d2f3bf9ab3218f937c7dbe372ce5f1d8c945b6369f2ef0676e36562d789"
+    }
+  },
+  "critical_scope_limits": [
+    "Canonical empty annular scope only; a different boundary-shape/cutoff law requires its own factorization.",
+    "Hard-neck annular cutoff is a candidate bulk rule, not a proved global topology/source completion.",
+    "Fixed copula rejected; no all-source impossibility or all normalized-observable mismatch claimed.",
+    "Actual marked Dirac kernels, coupled own-normalizer correlations, higher topology, physical S0 and full mixed saddle/remainder remain open.",
+    "Original finite/island/source-independence/observer/Einstein/C4 and all other retained obligations unchanged."
+  ],
+  "derived_geometric_laws": {
+    "Weyl_and_modular_check": "Closed reflected-state overlap exp(Ns/12)prod(1+exp[-2sr])^(2N), s=2pi\u00b2/b. Actual renormalized Weyl integral finite part -pi b contributes -Nb/24 and cancels modular +Nb/24.",
+    "actual_empty_factorization": "K AppendixA empty trace has no boundary marks/path/twist dependence; canonical boundary-particle law supplies the boundary-shape applicability. Both geometric wiggle factors cancel the raw 1/[2sinh(b/2)] factors; unmarked twist quotient[0,b) gives b db. No infinite marked-winding trace substituted.",
+    "actual_thermal_kernel": "T_C(beta,b)=sqrt(C/(2pi beta))exp[-Cb\u00b2/(2beta)] in actual ADM E=s\u00b2/(2C). A_N,b0(beta,gamma)=int(b>=b0)b db T_C(beta,b)T_C(gamma,b)Z_D,N(b).",
+    "finite_bulk_rule": "For b0>0, 1<=Z_D,N(b)<=Z_D,N(b0). Hence exp(-Cb0\u00b2/beta)/(4pi)<=A(beta,beta)<=Z_D,N(b0)exp(-Cb0\u00b2/beta)/(4pi). b0 is independent of ai and is NOT globally sewing-positive by assertion.",
+    "matter_transfer": "Z_D,N(b)=prod(n>=0)(1+exp[-b(n+1/2)])^(2N), SAME ordinary NS reflecting global-strip CAR; particle+hole2N, not closed thermal4N. Invariant compact vacuum0, absolute vacuum coefficient1.",
+    "unregulated_scope": "Within THIS canonical real unmarked annular functional and actual b db measure, b0=0 diverges for all beta,gamma>0,N>=1 from exp(Npi\u00b2/(6b)). This is not the old mixed-sphere conditional support argument, and it is not a no-go for every completed source or normalized F22."
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "target_gain_on_actual_Dirac_unmarked_annular_geometry_and_thermal_normalization",
+    "strategy_changing_explicit_discrepancy_in_predeclared_source_law_test",
+    "unchanged_original_mixed_replica_physical_criteria_and_unproved_status"
+  ],
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_independent_reviews": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Construct a NEW actual positive microscopic spectral law matched to the earned Dirac annular weight, with source parameters fixed before temperature/readout. Use W_m=1_(ell*m>=b0)Z_D,N(ell*m), ell=-log(q), and pay the slower exp(-ell*m/2) native derivative budget by an allowed hard-domain gap eta<ell/4. Reuse accepted positive Ward-mode source construction; do not re-prove it. Separately construct the ACTUAL canonical Dirac-factor implantation with moving q/energy window, correct q-to-JT physical scale, SAME bare marks/fixed contact and own interacting Z12, paying thermal tails and whole cap return. The former FIXED-(L,q) copula is rejected as the fixed-b0 canonical annular completion; no further marked work on that unchanged pairing. The new empty-kernel match will still not supply marked connected Dirac kernels, globally sewing-positive topology/UV, correlated OWN denominator, physical S0, mixed saddle/remainder or original finite/island/independence.",
+  "novelty": "No literature novelty claim. Known canonical matter/neck mechanism instantiated with exact Dirac normalization and a new source-specific quantitative comparison.",
+  "old_scientific_producers_replayed": 0,
+  "parent_positive_source": {
+    "path": "bridges/replica/gravitational_return/JT_GEOMETRIC_CAP_AND_ACTUAL_DIRAC_SPECTRAL_SOURCE_RETURN_v01.json",
+    "sha256": "8e21f9ecf5fef48868da922d062ed9016c5257dac1551d3853bafa6960f63bfa"
+  },
+  "recorded_utc": "2026-11-11T00:42:07.959597+00:00",
+  "repeated_accepted_reviews": 0,
+  "root_distinct_mathematical_check": "Root read the entire new geometry proof and actual K AppendixA,2.43,6.3-6.4 and SSS3.3-3.4 proofs. Checked reflecting/closed multiplicity, NS spin declared rather than contractible, true finite Weyl integral and modular signs, two geometric boundary factors and unmarked quotient, actual canonical boundary-shape scope, correct C/beta constants, fixed versus changing bulk cutoff. Independently derived and adversarially checked all Fourier/Parseval/threshold/log cases and analytic-interval scope. No old acceptance repeated; no new independent reviewer because no original milestone is being accepted.",
+  "root_quantitative_source_residual": {
+    "path": "review/work/P6_REPLICA/JTDiracAnnulusSpectralSourceMismatch_20261111_v01.md",
+    "sha256": "1afc5647685cf93e36e5b618379a5b020f025bdf0e43c3bd248f17d60b400acf"
+  },
+  "schema": "jt-actual-Dirac-annulus-and-spectral-copula-rejection-v1",
+  "scope": "Unmarked two-asymptotic-boundary reflecting NS Dirac cylinder at the accepted canonical asymptotic-boundary prescription. Fixed positive b0 is a separately declared bulk candidate cutoff, not boundary heat. Source test is the frozen fixed-window/fixed-q spectral covariance, not its unproved exact-mean covariance or a new joint limit.",
+  "scope_receipt": {
+    "path": "review/work/P6_REPLICA/jt_dirac_empty_annular_source_test_20261111/SCOPE.json",
+    "sha256": "bce0621e9149e17c62a3aa48095e489d826c09f0402299ad7b2026f851c8f869"
+  },
+  "six_birds_certificate": {
+    "endpoint": "Original same-source normalized continuum mixed replica/physical return, without changing original criteria.",
+    "independent_laws": "Actual NS CAR Fock trace and boundary-state/Weyl transformation; accepted canonical boundary-particle trace with empty marks; standard unmarked WP twist measure; Fourier seminorm and elementary Gaussian/exponential estimates.",
+    "next_positive_law": "Actual weighted Ward-mode positive source with the stricter native hard-domain gap and a separate physical Dirac-factor/thermal tail return.",
+    "return": "Earned actual Dirac annular kernel enters the frozen source verifier; a strictly positive quantitative discrepancy stops its unchanged fixed copula. Different positive law/staging is now required before marked source expansion.",
+    "unpaid_applicability_before": "Actual Dirac annular law and candidate equality22, not scalar or pure-JT analogies."
+  },
+  "source_discrepancy": {
+    "explicit_gap": "K0=Cb0\u00b2, W=Z_D,N(b0)/(4pi), H=128W/(exp(2)K0\u00b2c\u00b2), beta_star=min(c/(2d),K0/[2max(1,log H)]). For 0<beta<=beta_star: K(beta,beta)-A_N,b0(beta,beta)>=c\u00b2 beta\u00b2/8>0.",
+    "explicit_source_lower_bound": "K(beta,beta)>=c\u00b2 beta\u00b2/4 for 0<beta<=c/(2d), using C_q(f,f)<=a\u00b2||f_prime||\u221e\u00b2/4 and the exact derivative remainder.",
+    "fixed_source_coefficient": "K(beta,gamma)=C_q(exp(-beta theta),exp(-gamma theta)), theta is the actual finite-L canonical quantile transport. c=||theta||_C>0, d=(a/2)L||theta_prime||\u221e>0.",
+    "interval_scope": "Both diagonal kernels are analytic for positive beta. Equality on any nonempty open temperature interval would contradict the gap. No claim that equality at one preassigned isolated temperature is impossible.",
+    "original_return_limit": "Failure of the candidate complete thermal source-law identification does not by itself establish a mismatch of EVERY particular own-normalized F22 scalar. The fixed pairing is rejected; original source/geometry atom remains unproved.",
+    "repair_scope": "Temperature-independent trace factors or fixed energy-unit changes cannot change quadratic versus flat-exponential vanishing. Changing-window/q/bulk-rule limits need separate uniform estimates; the exact-mean variant cannot be assigned the fixed-transport covariance while its estimate27 is open."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_ACTUAL_DIRAC_ANNULUS_SOURCE_REJECTION_20261111_v01/SOURCE_PINS.json",
+    "sha256": "35af3c673ae2ea6166b84dc262e4dc210d2c00457f3f9c985fe3f2708dbd6946"
+  },
+  "status": "root_checked_actual_canonical_Dirac_empty_annulus_and_explicit_fixed_copula_discrepancy;original_replica_atom_open"
+}

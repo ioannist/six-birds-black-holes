@@ -1,0 +1,101 @@
+{
+  "Paperclip_first_new_supported_lookups": true,
+  "after": "Actual two-bank Dirac characteristics derive W=Ddagger S D. Its canonical closed implementation word is independent of individual phase sections and local outside extensions, with explicit HS/locality applicability and normalized source expectation. Source-derived normal-order scalar and diagonal phase Ward identity match actual energy transfer. Covariant metric/Weyl/contact matching and gravitational integration remain unpaid.",
+  "assembly": {
+    "path": "review/work/P7_EVAPORATION/JTOffDiagonalCARInfluence_20261110_v01.md",
+    "sha256": "6adb3bce3c3f5bf5ce477655ba19fb3a0fcb392ad213461f2186c928b2a56fb9"
+  },
+  "before": "Actual source covariance/finite receiver was constructed; off-diagonal propagation/complement, phase, normalizer and field influence still lacked a derived common-carrier return.",
+  "broad_original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved_at_declared_transparent_JT_semiclassical_scope",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "control_source": {
+    "path": "review/work/P7_EVAPORATION/jt_off_diagonal_controls_v01.py",
+    "sha256": "dd071e94cb338e41a10392d42606ae209e6706011171e782d1f01755536136c5"
+  },
+  "controls": {
+    "path": "review/work/P7_EVAPORATION/jt_off_diagonal_controls_v01.json",
+    "sha256": "79ba6691a41c69e4519e6ac0885d7f556457f3381bc43448bc1464cc9855b705"
+  },
+  "discriminating_controls": 4,
+  "exact_identities": 20,
+  "exact_next_unpaid_equation": "Earn the actual coupled gravity action/quantization/source return. A covariant route must match Lorentzian Dirac SK to canonical CAR sewing with independently derived Weyl/contact/measure terms; an independently established canonical JT quantization can instead supply the SAME source, physical receiver and required saddle/limit payload. Neither may assume a clock prior, unknown Hamiltonian or fitted Polyakov factor. Full equivalence of every representation is not an extra gate.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": {
+    "full_original_atom_discharged": false,
+    "novelty": "No universal new field law claimed; constructive applicability/composition return for the declared original source.",
+    "strategy_changing": "Projective endpoint phases cancel in the full actual word; they need not be chosen or assumed. The remaining debt is precise covariant action/measure matching, not another covariance or free phase.",
+    "target_gain_at_boundary_source_scope": "First actual common-carrier off-diagonal field influence and its phase-sensitive energy return for the accepted source."
+  },
+  "independent_reviews_started": 0,
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "numerical_sanity_cases": 3,
+  "old_scientific_producers_or_reviews_replayed": 0,
+  "original_consumers": [
+    "REPLICA_CONTINUUM_JT_EINSTEIN",
+    "P6.WEDGE_SOURCE",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "original_requirements_waived": false,
+  "parents": [
+    {
+      "path": "bridges/replica/gravitational_return/JT_FINITE_JUNCTION_AND_EVAPORATION_CLOCK_RETURN_v01.json",
+      "sha256": "765b7d9757dc2e95cbd2b50634072ec0dbe0393580b310581503943b9ca1df56"
+    },
+    {
+      "path": "bridges/replica/gravitational_return/JT_RADIATION_REPLICA_RECEIVER_DEFECT_AND_UV_RETURN_v01.json",
+      "sha256": "0428ea347cd2f27aa109518fb2db0785cca38b67d6d0e465aceb3fb1a8052963"
+    }
+  ],
+  "phase": {
+    "path": "review/work/P7_EVAPORATION/JTOffDiagonalPhase_20261110_v01.md",
+    "sha256": "72a2244f6fcb11c6ecdf1c1f03a30b859c19334a474177ff0db117c94da7eb0b"
+  },
+  "primary_receipts": {
+    "path": "review/work/P7_EVAPORATION/jt_off_diagonal_phase_20261110/SOURCE_RECEIPTS.json",
+    "sha256": "8c697ed94d28d46f3f84133c04e1b1d59dfb93e652661a3fe5ee4d54e8a1ac99"
+  },
+  "propagation": {
+    "path": "review/work/P7_EVAPORATION/JTOffDiagonalPropagation_20261110_v01.md",
+    "sha256": "bbb8f5a0acc724b32036797a3ea57581369dea61463c14964f4ca11a3364417a"
+  },
+  "proved_returns": {
+    "HS_and_locality": "Explicit line-diffeomorphism HS bound and carried pulse HS law prove implementation for compact smooth histories. Bounded even stress/current localization, not a formal unbounded commutator or charged-representation duality shortcut, supplies outside-extension/pulse cancellation.",
+    "actual_propagation": "Admissible common Cauchy ray strips and flux halfdensities at BOTH gravity banks derive Wf=Df\u2020 S Df; full complement and physical radiation packet pullback fixed.",
+    "canonical_phase": "Six-factor paired implementation word cancels arbitrary phases of Dminus,Dplus,S. No positive endpoint vacuum-overlap section, permanent individual sea implementer or assumed Uplus/Uminus used.",
+    "influence_and_normalizer": "Normalized source expectation of the relative word gives Fff=1, Hermitian bank reversal and |F|<=1. Actual physical finite replica insertion carries spectator/Klein factors; equal branches return exactly to accepted finite receiver.",
+    "no_overclaim": "Full covariant Lorentzian Dirac metric functional must still match this canonical generator, bulk Weyl/contact/cap scheme and source sewing. Real Euclidean magnitude does not supply that identity.",
+    "route_mismatch": "S Df has same diagonal radiation covariance but compares different final gravity coordinates; missing relative Q block is nontrivial on the SAME protocol.",
+    "scalar_and_Ward": "Occupied-ket h=+i(vpartial+vprime/2) fixes kappa=int v(Q-sin\u00b2theta F_A)=int v Eprime. Full generator expectation in propagated state is minus kappa. Diagonal plus-log phase variation=+i int (deltaf/fprime)Eprime, checked against accepted boundary energy/work source."
+  },
+  "recorded_utc": "2026-11-10T17:08:23.291886+00:00",
+  "retained": [
+    "Actual common coupled-gravity initial state and own normalizer, gauge/contour/topology/saddle/continuation/uniform remainder.",
+    "Old source/cut, original finite/gravitational/island row matching and source independence.",
+    "Unmatched observer/physical/validity/Einstein and C4 consumers."
+  ],
+  "review": "Distinct root/source/propagation adversarial self-review. One intermediate occupied-ket sign mix corrected before freeze; exact controls reject wrong sign/full-mean identification. No milestone completion claimed, accepted parent reviews carried.",
+  "schema": "bh-jt-off-diagonal-CAR-propagation-phase-Ward-return-v1",
+  "scope": "Same accepted driven transparent-JT/free-Dirac source, actual endpoint-matched finite common Cauchy chart and physical packet receiver. Actual one-particle propagation plus canonical boundary-CAR influence/phase at stated representation/locality hypotheses. No equality to full covariant metric SK determinant or quantum-JT measure.",
+  "six_birds_certificate": {
+    "composite_return": "Individual scalar sections do not descend, but the sewn operator word does. Its normalized same-source expectation has the correct diagonal receiving and energy Ward return.",
+    "independent_laws": "Actual massless Dirac characteristics/flux and fixed boundary S; positive-energy local stress/current and normal-order cocycles; Shale estimates/locality; normalized CAR state.",
+    "missing_input": "Diagonal source data discard output-bank transport and implementing phase; an arbitrary covariance realizer or positive overlap misses the actual relative source.",
+    "original_endpoint": "Original normalized same-source gravitational mixed replica observable with controlled saddle/limit return.",
+    "promoted_carrier": "Keep full two-port null/Cauchy transport, local projective implementers and physical finite receiver insertion.",
+    "remaining_original_return": "Actual JT gravity/source/action applicability and controlled original contour/saddle/continuation/limit, through an independently established covariant OR canonical route at its proved scope; no stronger representation-equivalence gate imposed."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_OFF_DIAGONAL_CAR_20261110_v01/SOURCE_PINS.json",
+    "sha256": "7604e84ab3264b1329e81f40e4bc6492bd86660f7822d5995893f180a166883e"
+  },
+  "status": "checked_boundary_CAR_influence_constructed_metric_action_return_unproved"
+}

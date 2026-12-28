@@ -1,0 +1,120 @@
+{
+  "accepted_results": {
+    "actual_full_energy_control": "Exact Skellam/Bessel density, g_lambda>=0 and<=u/(4piPhi), rho_lambda<=e\u00b2rho and E_lambda>=u\u00b2/(pi\u00b2Phi), Gamma_lambda<=1 yield global Gaussian dominators for all integrals.",
+    "actual_remainders": "Finite score J_v=Dnu(Xi_v)-nu\u00b2(d_v), with exact signs and1/D Ward factors. Actual BG fourth resolvent moments and bounded mixed variance pay O(1/D) quadratic remainder; hard-wall cutoff and scalar/derivative clip defects paid.",
+    "conditional_comparison": "For independently DEFINED density-cut rule K_cut, K_cut-K_frozen=Delta>0 for every positive clock choice. Analytic strict log-concavity of j=(1+x\u00b2)pi x/sinhpi x and endpoint-safe derivative bound pay sign and all-energy tails. Its use as a gravitational-sector mismatch is CONDITIONAL on consuming this prescription; full JT is not identified.",
+    "exact_Ward_and_inverse": "For covered real trace/actualHH quotients F and analytic pure f, full sequence Cov(F_D,Trf(Aclip))->A_F(v_f); Xi_v inverse is the whole-hard-K divided-difference/arcsine integral. Native response explicitly includes denominator derivative.",
+    "physical_full_energy_UV": "limlambda limD Cov(Bcal Q_D,Hgamma_D)=K_frozen=R/Z-NZprime/Z\u00b2, explicit full-energy Gamma2 integrals with ggamma(u)=u Daw(u sqrtgamma/(2sqrtPhi))/(2pi^(3/2)Phi). Original Cepsilon^-2 retained; no fitted scale.",
+    "same_source_mixed_kernel": "Every prescribed gamma>0 has actual Cov(Q_D,Hgamma_D)->nprime(vgamma)/z-n zprime(vgamma)/z\u00b2, with native Mehler integrals, frozen labels, both positive gaps beta0+2epsilon,2epsilon and exact finite-D centering."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T05:47:32.224303+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_QUENCHED_MIXED_THERMAL_UV_REVIEW_v01.md": "96e94c2c68dea7ea9a639cab8f4f0455e86226c83b26a8a1cdbe683ba74d0a6d",
+    "review/execution/P6_QUENCHED_MIXED_THERMAL_UV_ACCEPTANCE_INPUT_20261107_v01.json": "f4968f1ebe62821dac0468828490c0f9fe1538929d06267af51d8abd006c601f",
+    "review/work/P6_REPLICA/source_selection_quenched_density_cut_comparison_v01.md": "1cb4b1ef684419ffd198792480b77f976a817e96cb94f79da35894348c0d280a",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_mixed_thermal_covariance_v01.md": "48ffbfc87b0538c746f46f30f0700e470d6f26dd7564eebdce8762147eb7b8fd",
+    "review/work/P6_REPLICA/source_selection_quenched_orbital_ward_covariance_v01.md": "97e935795a9982666064f17c216521146d65eed3fed50f16469bcb155c8530c1",
+    "review/work/P6_REPLICA/source_selection_quenched_uv_response_controls_v01.json": "385c511416ecc35a91313acfc5a40034ca01920358d23aac17110a72c9b4d4da",
+    "review/work/P6_REPLICA/source_selection_quenched_uv_response_controls_v01.py": "85f7ec30d86cf91fa660fe89055de195364c3c713fcb40c516564437724fd644",
+    "review/work/P6_REPLICA/source_selection_quenched_ward_controls_v01.json": "079f4bc3743e93195efbd2f609f212570f432d2637a6586a342911cab88f529b",
+    "review/work/P6_REPLICA/source_selection_quenched_ward_controls_v01.py": "46f224a35ee99226165d794ef874be83438b8539f7636156836ca7c7236c37f4"
+  },
+  "carried_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/QUENCHED_ORBITAL_JOINT_FLUCTUATION_RETURN_v01.json": "ef5b66452262c7962f014655128067f58b0a6ce5d678a9bd30a61d5a5f6588bf",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "review/work/P6_REPLICA/CanonicalJTBraidedQSourceConstruction.md": "dcdf2ad654a414b3bce1b37c656fc8a62bda1275a1ef7b73ce0c6f76729bfdc7",
+    "review/work/P6_REPLICA/CanonicalJTHeatSourceClockDomain.md": "595b0b4fe4ee89cb5ac5ffe5bd18085416fef919287f78954ecf5c2561763e21",
+    "review/work/P6_REPLICA/source_selection_q_loggas_return_v01.md": "b8472795465a4047d4a2638c64b669c9381a7ffa0188dbcfcbcec5031b86f874"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": {
+    "Gamma_sign": {
+      "cases": 16,
+      "execution": "b05616",
+      "method": "45-digit direct/analytic Gamma2 partials and endpoint-safe bound; numerical checks only, strict sign theorem analytic",
+      "status": "PASS"
+    },
+    "exact_Ward_HH": {
+      "execution": "63d7ea",
+      "finite_D2_Ward_cases": 45,
+      "master_inverses": 6,
+      "nonzero_finite_remainder_cases": 8,
+      "positive_gap_HH_derivative_cases": 16,
+      "scalar_covariance_factor_cases": 36,
+      "status": "PASS"
+    },
+    "response_UV": {
+      "analytic_Skellam_tail": "N>=x/2+200 implies positive tail<2^-200",
+      "cases": 12,
+      "execution": "e82673",
+      "exit_code": 0,
+      "method": "70-digit Bessel/positive-Hilbert and Gaussian/Dawson comparisons; numerical controls only, analytic proof separate",
+      "session": 23050,
+      "status": "PASS"
+    }
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Target gain: actual mixed/pure covariance and controlled physical UV child, beyond boundedness. Strategy-changing conditional comparison identifies missing energy response of the frozen vertex; no full gravitational atom discharged.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_QUENCHED_MIXED_THERMAL_UV_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "96e94c2c68dea7ea9a639cab8f4f0455e86226c83b26a8a1cdbe683ba74d0a6d",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Finish the declared ENERGY-COVARIANT orbital source and its ACTUAL two-B/pure-thermal response: Bcov_ij=sqrt[k_r(h_i/a,h_j/a)/k_r(s_i/a,s_j/a)]Cij before all inputs. Earn analytic Schur operator-norm/all-native-word return, dimension-independent coordinate/HH derivative price and new coupled Ward applicability; then pay qGamma derivative FULL-energy UV domination and compare exactly with the separately defined density-cut K_cut. The frozen source has a PROVED strict Delta>0 relative to that prescription; do not present its finite UV covariance as a gravitational match. The density-cut physical identification remains CONDITIONAL: identify the actual same-boundary two-O JT kernel/regulator and account for winding/loop/saddle content before a full-gravity claim. Keep mixed/mixed, genus, finite-N mean bias, physical formation/evaporation/clock/radiation/observer, finite/island rows, source independence/exposure and external C2/C4 duties. No more stopped MS raw heads, scalar polish, variance-only assets or duplicate accepted reviews. No paper writing.",
+  "not_proved": [
+    "Corrected covariant matter source (new candidate live, not accepted here)",
+    "Full physical identification of density-cut prescription or same-placement JT cylinder",
+    "All winding/loop/replica saddle/continuation content",
+    "Mixed/mixed covariance, mixedCLT and higher-genus/S0 return",
+    "Native deterministic mean-bias rate or simultaneous finiteD/UV estimate",
+    "Original compact mixedMS selection or literal annealed fermion annular law",
+    "Physical formation/evaporation/clock/radiation/observer/operation returns",
+    "Matched finite/island rows",
+    "Source independence/exposure",
+    "External C2/C4",
+    "Full goal"
+  ],
+  "novelty": "Unverified against literature; Ward identities, Skellam/Gaussian laws and Dawson identities are standard tools, not claimed discoveries.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; actual mixed covariance/UV child and conditional comparison only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "parameters": {
+    "normalization": "Physical Bcal Q_D=(D Bcal)*(Q_D/D); original Cepsilon remains fixed lambda-independent.",
+    "observable": "Q_D positive two-B HH with beta0>0,epsilon>0, original cap; Hgamma_D=Trheatgamma,gamma>0",
+    "q": "Each fixed0<q<1, thenlambda=-logq tends0 after physicalD_N matrix limit",
+    "source": "SAME accepted BEFORE-input quenched orbital source, frozen B and fixed tie basis"
+  },
+  "physical_prescription_status": "Declared comparison rule motivated by primary section2.3 conjectural extension. Its use on matter-vertex tests is part of that prescription, NOT proved physical recognition or the full annular kernel. Strict K_cut-K_frozen>0 is proved for these explicitly defined functions.",
+  "schema": "accepted-quenched-mixed-thermal-UV-and-cut-comparison-v1",
+  "scope": "Actual full-sequence fixed-q mixed/pure thermal covariance with native per-draw HH gradient; physical Bcal-scaled full-energy UV limit; strict mathematical discrepancy against an EXPLICIT CONDITIONAL density-cut prescription, not a proved full JT target",
+  "status": "accepted_component"
+}

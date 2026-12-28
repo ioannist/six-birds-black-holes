@@ -1,0 +1,739 @@
+\section{The normal-flux history}\label{sup:nf}
+
+This section proves the continuum steps of Propositions~\ref{P-prop:normalflux} and~\ref{P-prop:normalflux-cont}. Sections~\ref{sup:nf-family}--\ref{sup:nf-entropy} treat items~(i), (iii), and~(iv) of Proposition~\ref{P-prop:normalflux-cont}; Section~\ref{sup:nf-prog} builds the finite programme proving Proposition~\ref{P-prop:normalflux}; and Section~\ref{sup:nf-held} proves item~(ii) of Proposition~\ref{P-prop:normalflux-cont} (placed after Section~\ref{sup:nf-prog} because the held-memory monogamy bound builds directly on the serial bank transfer of Proposition~\ref{sup:nf-banks}). Its history is separate from that of
+Sections~\ref{sup:geo}--\ref{sup:ent}, and \(m,B,C,a,W\) have new meanings here. Within this section, local letters are reset across subsections: in Sections~\ref{sup:nf-family}--\ref{sup:nf-stress} \(B\) is the metric factor, whereas in Section~\ref{sup:nf-prog} \(\mathsf B\) is the pulse profile, \(B\) is the exterior capture site in Lemma~\ref{sup:nf-early}, and \((A,B)\) denotes the smeared s-wave pair in Lemma~\ref{sup:nf-twoptr}.
+
+\subsection{The weakly radiating family}\label{sup:nf-family}
+
+We construct a weakly radiating post-pulse metric whose diffuse radial tail \(W(r)=(1+\log(2+r^2))/(1+r^2)^2\) supplies enough bare curvature to absorb the \(r^{-4}\log r\) renormalized quantum stress, and whose integrable Bondi mass-loss rate \(h'(u)\sim(1+s)^{-3/2}\) dominates the \(T^{-3/2}\) decay of the programme's late outgoing radiation flux.
+Lengths are in units of \(M\). Fix a smooth \(q_0\ge0\) supported in \((-1,1)\) with \(q_0=1\) on \([-\frac12,\frac12]\), and constants \(\mathsf A,\mathsf D>1\). For small \(\mu>0\) put
+\[
+ f=\mathsf A\,q_0\bigl(\mathsf A(r-1)/\mu\bigr)+\mathsf D\mu^2W,\qquad W(r)=\frac{1+\log(2+r^2)}{(1+r^2)^2},\qquad m_0(r)=\tfrac12\int_0^rf s^2ds .
+\]
+Let \(\chi\) be a smooth step from \(0\) at \(R_0\) to \(1\) at \(R_1\), with \(\chi'\ge0\), where \(R_0\ge2\) lies outside the apparatus. Let \(h\) be smooth and nondecreasing with \(h=0\) for \(u\le u_0\) and
+\[
+ h'(u)=\frac{c_h}{L}\,e^{-1/s}(1+s)^{-3/2},\qquad s=\frac{u-u_0}{L}>0,\qquad \int h'=1 .
+\]
+Here \(L\ge1\) is large. The metric is
+\begin{equation}\label{sup:nf-metric}
+ g=-B^2C\,du^2-2B\,du\,dr+r^2d\omega^2,\qquad m=m_0-Eh(u)\chi(r),
+\end{equation}
+with \(C=1-2m/r\), \(B_r/B=m_r/(rC)\) and \(B(u,\infty)=1\).
+Up to a constant conformal factor this is the metric after the pulse of the classical scalar. The constant \(E>0\) is so small that \(E\chi'\le\frac12m_0'\) and \(E<\frac12 m_0(R_0)\). The parameters are fixed in the order \(\mathsf A,\mathsf D\), then \(\mu\) small, then \(E\) small, then \(L\) large. In Lemma~\ref{sup:nf-coef} constants \(c\) do not depend on \(L\), and \(c_L\) may depend on it. Once \(L\) is fixed, by the smallness needed in Lemma~\ref{sup:nf-hier}, constants may depend on it. For \(r\le R_0\), \(B=b_0(u)B_0(r)\) with \(B_0\) the static function of \(m_0\), and \(C\) does not depend on \(u\).
+
+\begin{lemma}\label{sup:nf-coef}
+Let \(a=BC\), \(\mathsf b=B/r^2\). For \(P=r\phi\) the equation \((\Box_g-\frac16\mathcal R_g)\phi=0\) is
+\begin{equation}\label{sup:nf-wave}
+ -2P_{ur}+\partial_r(aP_r)+\mathsf b\,\Delta_\omega P-\mathcal VP=0,
+\end{equation}
+\[
+ \mathcal V=B\Bigl[\frac{2m}{r^3}-\frac{m_r(2r-3m)}{3r^2(r-2m)}\Bigr]-\frac{Eh'}3\Bigl[\frac{\chi'}{rC}+\frac{2m_r\chi}{r^2C^2}\Bigr].
+\]
+Moreover, with \(J_p(Z)=\int_0^\infty r^{p+2}Z^2dr\):
+\begin{enumerate}[label=(\roman*)]
+\item \(m/r<\frac1{10}\), \(a\) and \(B\) lie between positive constants, and \(\partial_r\log(B\sqrt C)=m/(r^2C)\);
+\item \(J_1(\mathcal V)\) and \(\int_0^\infty r|\mathcal V|dr\) are as small as wanted, and \(J_2(\mathcal V)\le c\);
+\item for \(j\ge1\), with a function \(\varepsilon_j(u)\le c_jE\,(h'+\dots+|h^{(j+1)}|)\) (and products of such terms),
+\[
+ \Bigl|\frac{\partial_u^ja}a\Bigr|+(1+r)\Bigl|\partial_r\frac{\partial_u^ja}a\Bigr|+\Bigl|\frac{\partial_u^j\mathsf b}{\mathsf b}\Bigr|\le\frac{\varepsilon_j}{1+r},\qquad
+ J_1(\partial_u^j\mathcal V)+J_2(\partial_u^j\mathcal V)+\Bigl(\int r|\partial_u^j\mathcal V|\Bigr)^2\le\varepsilon_j^2 ;
+\]
+\item for \(r\ge1\), \(|a_r|\le cr^{-2}\) and \(|a_{rr}|+|\mathcal V|+r|\mathcal V_r|\le cr^{-3}\).
+\end{enumerate}
+The functions \(\varepsilon_j\) are bounded by \(c_jL^{-1}\), with \(c_j\) independent of \(L\), and by \(c_{j,L}(1+u-u_0)^{-3/2}\) for \(u\ge u_0\).
+\end{lemma}
+\begin{proof}
+The wave equation, \(\mathcal V=a_r/r+\frac16B\mathcal R_g\) and its explicit form, and the last identity in (i) are direct computations from \eqref{sup:nf-metric}. The shell has height \(\mathsf A\) and width \(2\mu/\mathsf A\), and \(\int Ws^2ds<\infty\), so \(m\le c(\mu+\mathsf D\mu^2)\), and \(m\le c\,\mathsf D\mu^2r^3\) for \(r\le\frac12\). This gives (i).
+
+(ii) The first bracket is at most \(c(m/r^3+m_r/r^2)\). The integrals of \(m^2r^{-3}\) and \(m^2r^{-2}\) are \(O(\mu^2)\). By the choice of \(E\), \(0\le m_r\le m_0'=\frac12fr^2\), so \(\int m_r^2(1+r^{-1})dr\le c(\mathsf A\mu+\mathsf D^2\mu^4)\). Similarly \(\int r|\mathcal V|\le c\int(m r^{-2}+m_rr^{-1})\le c(\mu+\mathsf D\mu^2)\). The second bracket carries the factor \(Eh'\) and its weighted norms are finite.
+
+(iii) From \eqref{sup:nf-metric}, \(\partial_m\)-differentiation in the direction \(-E\chi\) gives
+\[
+ \partial_h\log B=E\int_r^\infty\Bigl[\frac{\chi'}{sC}+\frac{2m_s\chi}{s^2C^2}\Bigr]ds,\qquad \partial_hC=\frac{2E\chi}r .
+\]
+The integrand vanishes for \(s<R_0\) and is at most \(c(1+s)^{-2}\). So \(\partial_h\log a\) is at most \(cE(1+r)^{-1}\) and its radial derivative at most \(cE(1+r)^{-2}\). Each further derivative in \(h\) has the same bounds, and each \(\partial_u\) produces at least one derivative of \(h\) of positive order. The same differentiation of \(\mathcal V\), with the integrals in (ii), gives the rest. (iv) follows from the same formulas, since \(m_r\le c\,r^{-2}\log(2+r)\) for \(r\ge R_1\) and all functions are smooth on \([1,R_1]\).
+\end{proof}
+
+\subsection{Decay of a mode}\label{sup:nf-decay}
+
+Let \(P\) solve \eqref{sup:nf-wave}, regular at the centre, and let \(f=\partial_u^k\Omega^\alpha P\) with rotations \(\Omega_1,\Omega_2,\Omega_3\). Its order is \(k+|\alpha|\). Fix a number \(N\ge12\) of orders. The number \(L\) is chosen so large that the terms with \(\varepsilon_j\) can be absorbed for all orders up to \(N+2\). We also assume that the data have the regularity needed at these orders; Lemma~\ref{sup:nf-data} provides it. Sums over all fields of order at most \(N\) are written without indices. Put
+\[
+ E_p=\int ar^pf_r^2\,dr\,d\omega\quad(p=1,2),\qquad H(f)=\tfrac12\int(af_r^2+\mathsf b|\nabla_\omega f|^2+\mathcal Vf^2)\,dr\,d\omega .
+\]
+Since \(f(u,0)=0\), \(|f|^2\le r\int_0^r f_r^2\), and \(\int r|\mathcal V|\) is small. So \(H\) is comparable to \(\int(f_r^2+r^{-2}|\nabla_\omega f|^2)\). Hardy's inequality gives \(\int r^{-2}f^2\le4\int f_r^2\).
+
+\begin{lemma}\label{sup:nf-hier}
+Let \(T=1+u-u_0\). If \(E_1\) and \(E_2\) are finite at \(u=u_0\) for all fields of order at most \(N+2\), then for \(u\ge u_0\)
+\[
+ E_2\le c,\qquad E_1\le cT^{-1},\qquad H(f)\le cT^{-2}\ \text{ for order at most }N-1 .
+\]
+If \(E_1,E_2\) and \(H\) vanish as \(R\to\infty\) for the part \(r\ge R\) at \(u=u_0\), then \(F=\lim_{r\to\infty}f\) exists, and \(\int_u^\infty\!\int|\partial_uF|^2\le cT^{-2}\) for order at most \(N-1\).
+\end{lemma}
+\begin{proof}
+We proceed in four stages: first we close \(p=1,2\) \(r^p\)-weighted characteristic estimates by absorbing all time-commutator errors at large \(L\); second we combine the integrated \(H\)-decay with an energy identity averaged over \([u-T/2,u]\) to obtain \(H(f)\le cT^{-2}\); third we extract the null-infinity radiation field \(F\) and flux bound; and finally we assemble the monotone scalar combination \(\mathsf E'+\mathsf F_{\rm out}\le 0\) and check its \(u\)-regularity.
+
+\emph{Weighted estimates.} Commuting \eqref{sup:nf-wave} with \(\partial_u^k\Omega^\alpha\) gives the same equation for \(f\) with \(-\mathcal C_f\) on the right,
+\[
+ \mathcal C_f=\sum_{j=1}^k\binom kj\bigl[\partial_r(a_jg_r)+\mathsf b_j\Delta_\omega g-\mathcal V_jg\bigr],\qquad g=\partial_u^{k-j}\Omega^\alpha P,
+\]
+where the index \(j\) means \(\partial_u^j\). Multiply by \(ar^pf_r\) and integrate over the sphere. The result is
+\begin{multline}\label{sup:nf-rp}
+ \partial_u\int ar^pf_r^2-\partial_r\int\tfrac12\bigl(a^2r^pf_r^2-a\mathsf br^p|\nabla_\omega f|^2\bigr)
+ +\int\Bigl[\tfrac p2a^2r^{p-1}f_r^2-\tfrac12\partial_r(B^2C\,r^{p-2})|\nabla_\omega f|^2\Bigr]\\
+ =\int\bigl[a_ur^pf_r^2-ar^p\mathcal Vff_r+ar^pf_r\,\mathcal C_f\bigr].
+\end{multline}
+By Lemma~\ref{sup:nf-coef}(i), \(-\partial_r(B^2Cr^{-1})=B^2Cr^{-2}(1-2m/(rC))\ge cr^{-2}\) for \(p=1\), and \(0\le\partial_r(B^2C)\le cr^{-2}\) for \(p=2\). Integrate in \(r\) from the centre, where the flux vanishes, to a curve \(R(u)\) with \(R'\le-\frac12\sup a\). There the boundary term has the favourable sign. Let the curve recede to infinity.
+
+In \(\mathcal C_f\) write \(\partial_r(a_jg_r)=\frac{a_j}a\partial_r(ag_r)+a\,\partial_r(\frac{a_j}a)g_r\) and replace \(\partial_r(ag_r)\) by \(2\partial_ug_r-\mathsf b\Delta_\omega g+\mathcal Vg-\mathcal C_g\). Repeating this for the lower orders leaves radial derivatives of fields of time order at most \(k\) with coefficients \(c\varepsilon/(1+r)\), angular terms \(\Delta_\omega g\) with coefficients \(c\varepsilon/(r^2(1+r))\), and potential terms. Here \(\varepsilon\) is the sum of the \(\varepsilon_j\), which is small when \(L\) is large. Since \(\Delta_\omega=\sum\Omega_i^2\) and \(g\) has a lower time order, \(|\Delta_\omega g|\) is bounded by angular derivatives of fields \(\Omega_ig\) of order at most \(N\). So for \(p=1,2\) all these terms are at most \(c\varepsilon\int(r^{p-1}f_r^2+f_r^2+r^{-2}|\nabla_\omega f|^2)\), summed over the fields. For the potential,
+\[
+ \int r^p|Zgf_r|\le J_p(Z)^{1/2}\,\|g_r\|_2\,\|r^{(p-1)/2}f_r\|_2 .
+\]
+For \(p=1\) every term on the right of \eqref{sup:nf-rp} is absorbed by the bulk. For \(p=2\) the right side and the negative angular bulk cost a small part of \(\int rf_r^2\) and a multiple of \(\int H\). Hence for \(u_0\le s\le t\)
+\begin{equation}\label{sup:nf-two}
+ E_1(t)+c\int_s^tH\le E_1(s),\qquad E_2(t)+c\int_s^tE_1\le E_2(s)+c'\int_s^tH .
+\end{equation}
+So \(E_2\) is bounded, \(E_1\) is nonincreasing with a finite integral, and \(E_1\le cT^{-1}\). By \eqref{sup:nf-two} again,
+\begin{equation}\label{sup:nf-intH}
+ \int_{u}^\infty H\le cT^{-1}\qquad\text{for all orders at most }N .
+\end{equation}
+
+\emph{Energy.} Multiply the equation of \(f\) by \(f_u\):
+\begin{equation}\label{sup:nf-energy}
+ \partial_uH(f)+\partial_r\int(f_u^2-af_rf_u)=\tfrac12\int\bigl(a_uf_r^2+\mathsf b_u|\nabla_\omega f|^2+\mathcal V_uf^2\bigr)+\int f_u\,\mathcal C_f .
+\end{equation}
+The left side is understood after integration in \(r\) up to an outer curve \(R(u)\) with \(R'\le-\frac12\sup a\). The boundary contributes
+\[
+ f_u^2-af_rf_u-\tfrac12R'\bigl(af_r^2+\mathsf b|\nabla_\omega f|^2+\mathcal Vf^2\bigr)\ge-\tfrac12|R'||\mathcal V|f^2 ,
+\]
+because \(f_u^2-af_rf_u+\frac14a^2f_r^2\) is a square. By \(|\mathcal V|\le cR^{-3}\) and \(f^2\le cRH(f)\) the right side is at most \(cR^{-2}H(f)\) in absolute value, so on a bounded interval of \(u\) it disappears when the curve recedes to infinity. The first integral on the right is at most \(c\varepsilon H(f)\). In the second, \(f_u\) has one order more. By Hardy's inequality \(\|f_u/r\|_2\le2\|\partial_rf_u\|_2\), and after the replacement above every term of \(\mathcal C_f\), except the potential terms, is \(\varepsilon/(1+r)\) times a quantity bounded in \(L^2\) by \(H^{1/2}\) at order at most \(N\). The potential terms are bounded with \(\int r|\mathcal V_j|\le\varepsilon\). So for order at most \(N-1\) the right side is at most \(c\varepsilon(u)\,H_{\le N}\). For \(T\le2\) this bounds \(H(f)\) by a constant. For \(T\ge2\) average the integrated identity over the starting time in \([u-\frac T2,u]\), which lies after \(u_0\), and use \eqref{sup:nf-intH} and \(\varepsilon\le cT^{-3/2}\):
+\[
+ H(f)(u)\le\frac cT\int_{u-T/2}^uH+cT^{-3/2}\int_{u-T/2}^uH_{\le N}\le cT^{-2}.
+\]
+
+\emph{Radiation field.} For \(r_1<r_2\), \(|f(r_2)-f(r_1)|\le r_1^{-1/2}(\int r^2f_r^2)^{1/2}\) in \(L^2(\mathbb S^2)\), and with two more rotations uniformly. So \(F\) exists, uniformly on bounded sets of \(u\), and \(\partial_u\) of the limit is the limit of \(f_u\). By \eqref{sup:nf-two} there are radii tending to infinity along which \(\int|f_r|^2du\) tends to zero on a bounded interval. In the limit \eqref{sup:nf-energy} contains the flux \(\int|\partial_uF|^2\), and the same estimate bounds its integral over \([u,\infty)\).
+
+\emph{One scalar inequality.} Let \(\mathsf E=E_1+\varkappa\sum H(f)\), where \(E_1\) is summed over the orders up to \(N\), the second sum is over the orders up to \(N-1\), and \(\varkappa>0\) is small. Let \(\mathsf F_{\rm out}=\varkappa\sum\int|\partial_uF|^2d\omega\) for the same fields as in the second sum. In differential form \eqref{sup:nf-rp} for \(p=1\) gives \(\partial_uE_1\le-cH_{\le N}\), and \eqref{sup:nf-energy} gives
+\(\partial_u\sum H(f)+\varkappa^{-1}\mathsf F_{\rm out}\le c\varepsilon H_{\le N}\). For \(\varkappa\) small
+\begin{equation}\label{sup:nf-scalar}
+ \mathsf E'+\mathsf F_{\rm out}\le0 .
+\end{equation}
+\emph{Regularity in \(u\).} All estimates above hold with \(N+2\) in the place of \(N\), by the assumption and the choice of \(L\). So \(E_1\) and \(E_2\) are locally bounded in \(u\) for the fields of order at most \(N+2\). The derivative of the integrand of \(\mathsf E\) contains \(f_r\) and \(f_{ur}\) with \(f\) of order at most \(N\), and its second derivative the fields up to the order \(N+2\). By \(\int_{r\ge R}r|f_rg_r|\le R^{-1}(\int r^2f_r^2)^{1/2}(\int r^2g_r^2)^{1/2}\) the integrals of the first derivative converge
+uniformly on bounded intervals of \(u\), and they are Lipschitz there. So \(\mathsf E\) is continuously differentiable. The derivative of \(\mathsf F_{\rm out}\) involves \(\partial_uF\) and \(\partial_u^2F\) at the orders up to \(N\), which exist by the last paragraph, so \(\mathsf F_{\rm out}\) is continuous.
+\end{proof}
+
+\begin{lemma}[Pointwise bounds]\label{sup:nf-point}
+Suppose in addition that at \(u=u_0\) and for \(r\ge1\), \(|f_r|\le c\,L_r/r^2\) and \(|f_{rr}|\le c\,L_r/r^3\) for \emph{each} field \(f=\partial_u^k\Omega^\alpha P\) with \(k+|\alpha|\le N-5\), where \(L_r=1+\log(2+r)\). Then for \(u\ge u_0\) and \(r\ge1\)
+\begin{gather*}
+ |P|\le c\min(\sqrt r\,T^{-1},T^{-1/2}),\qquad |P_u|+|P_{uu}|\le cT^{-1},\\
+ |P_r|\le c\begin{cases}(\sqrt T+L_r)r^{-2}&(r\ge T)\\ T^{-1}r^{-1/2}&(r\le T)\end{cases},\qquad
+ |P_{rr}|+|P_{ru}|\le c\begin{cases}(\sqrt T+L_r)r^{-3}+T^{-1/2}r^{-2}&(r\ge T)\\ T^{-1}r^{-3/2}&(r\le T)\end{cases}
+\end{gather*}
+and the same bounds hold for \(\partial_u^k\Omega^\alpha P\) if \(k+|\alpha|\le N-8\). For \(r\le1\) all derivatives of \(\phi\) up to second order are at most \(cT^{-1}\).
+\end{lemma}
+\begin{proof}
+We first obtain the pointwise bound for \(P\) from \(H\le cT^{-2}\) and \(E_2\), then integrate the wave equation along ingoing radial rays to bound \(P_r\) and \(P_{rr}\) (propagating the bounds to time-commuted fields via Gr\"onwall's inequality), next integrate from infinity to bound \(P_u\) and \(P_{uu}\), and finally apply interior elliptic regularity in the static region \(r\le R_0\).
+
+The first bound for \(P\) follows from \(H\le cT^{-2}\) and rotations. For \(r\ge T\) add \(\int_T^rr'^{-1}|r'P_{r'}|\le T^{-1/2}E_2^{1/2}\).
+
+The function \(v=P_r\) satisfies, along ingoing rays,
+\begin{equation}\label{sup:nf-ray}
+ (\partial_u-\tfrac12a\partial_r)v=\tfrac12\bigl(a_rv+\mathsf b\Delta_\omega P-\mathcal VP\bigr).
+\end{equation}
+On the ray that ends at \((u,r)\) the radius at an earlier time \(u'\) is comparable to \(r+u-u'\). The integral of \(|a_r|\) along it is bounded, and \(|\mathsf b\Delta P|+|\mathcal VP|\le c\,r'^{-2}\min(\sqrt{r'}T'^{-1},T'^{-1/2})\). For \(r\ge T\), \(\int_0^TT'^{-1/2}dT'\,r^{-2}\) and the initial value give the bound. For \(r\le T\) the first half of the ray has radius at least \(cT\) and contributes \(cT^{-3/2}\), the second half contributes \(cT^{-1}\int(r+x)^{-3/2}dx\), and the initial value is \(cL_TT^{-2}\). Each is at most \(cT^{-1}r^{-1/2}\).
+
+The derivative \(w=v_r\) satisfies
+\[
+ (\partial_u-\tfrac12a\partial_r)w=a_rw+\tfrac12\bigl(a_{rr}v+\mathsf b_r\Delta_\omega P+\mathsf b\Delta_\omega v-\mathcal V_rP-\mathcal Vv\bigr).
+\]
+The right side, apart from \(a_rw\), is at most \(c\,r'^{-3}(|\Delta_\omega P|+r'^{-1}|P|)+c\,r'^{-2}(|v|+|\Delta_\omega v|)\). The same division of the ray gives the bound for \(w\). Equation \eqref{sup:nf-wave} expresses \(2P_{ru}\) by \(aw+a_rv+\mathsf b\Delta P-\mathcal VP\), which gives the bound for \(P_{ru}\).
+
+\emph{Fields commuted with \(\partial_u\).} For \(f=\partial_u^k\Omega^\alpha P\) the right side of \eqref{sup:nf-ray} has the additional term \(+\frac12\mathcal C_f\). We use induction on \(k\). By Lemma~\ref{sup:nf-coef}(iii) the terms of \(\mathcal C_f\) with \(g_r\), \(\Delta_\omega g\) and \(g\) have, besides the factor \(\varepsilon_j\le cT^{-3/2}\), the decay of the terms already treated. The term \(a_jg_{rr}\) is at most \(cT^{-3/2}r^{-1}|g_{rr}|\), with \(g\) of lower time order. In the equation of \(f_{rr}\) the derivative \(\partial_r\mathcal C_f\) contains \(a_jg_{rrr}\). By the \(r\)-derivative of the equation of \(g\), \(ag_{rrr}=2g_{urr}\) plus terms with at most two \(r\)-derivatives, where \(g_u\) has time order at most \(k\). Thus the functions \(w=f_{rr}\) of all fields with time order at most \(k\) satisfy a closed linear system along the ingoing rays, with additional coefficient \(cT'^{-3/2}r'^{-1}\) and known lower-order terms.
+
+To close the system by Gr\"onwall's inequality, let \(\mathsf b_2(T,r)\) be the bound claimed for \(P_{rr}\), and let \(\mathsf M(u)\) be the largest of the quotients \(|w|/\mathsf b_2\) up to \(u\). On the ray ending at \((T,r)\) one has \(r'^{-1}\mathsf b_2(T',r')\le c\,\mathsf b_2(T,r)\): for \(r\ge T\) this is clear from \(r'\ge r\); for \(r\le T\) and \(T'\ge\frac12T\) it follows from \(r'\ge r\); and for \(T'\le\frac12T\) it follows from \(r'\ge\frac14T\), since \(\mathsf b_2(T,r)\ge T^{-5/2}\). Hence \(\mathsf M(u)\le c+c\int T'^{-3/2}\mathsf M\,du'\), so \(\mathsf M\) is bounded by Gr\"onwall's inequality. The bound for \(f_r\) follows in the same way, without a system, using the assumed initial values of \(f_r\) and \(f_{rr}\) for the commuted fields.
+
+By Lemma~\ref{sup:nf-hier} and the Sobolev inequality on \([u,u+1]\times\mathbb S^2\), \(|\partial_uF|+|\partial_u^2F|\le cT^{-1}\). Integrate \eqref{sup:nf-wave} from \(r\) to infinity:
+\[
+ 2(\partial_uP-\partial_uF)(r)=aP_r(r)+\int_r^\infty(\mathcal VP-\mathsf b\Delta_\omega P)\,dr' .
+\]
+The integral is at most \(c\int_r^\infty r'^{-2}\min(\sqrt{r'}T^{-1},T^{-1/2})\le cT^{-1}\), so \(|P_u|\le cT^{-1}\). The equation of \(P_u\) gives \(P_{uu}\) in the same way.
+
+For \(r\le R_0\) use the time \(\tau_{\rm c}=\int^ub_0+\int_0^rdr/(B_0C)\). In the coordinates \((\tau_{\rm c},x)\), \(x=r\omega\in\mathbb R^3\), the metric is \(-(B_0^2C)d\tau_{\rm c}^2+C^{-1}dr^2+r^2d\omega^2\). It is static and smooth, and \(\partial_{\tau_{\rm c}}=b_0^{-1}\partial_u\) there. Since \(\phi=P/r\), Hardy's inequality gives
+\[
+ \int_{r\le R_0}\bigl(|\phi_r|^2+r^{-2}|\nabla_\omega\phi|^2+|\phi|^2+|\phi_u|^2\bigr)r^2dr\,d\omega\le c\,\bigl(H(P)+H(P_u)\bigr)
+\]
+on every cone, and the same for the commuted fields. Integrated over a bounded interval of \(u\), this bounds the functions \(\partial_{\tau_{\rm c}}^k\phi\) and their first derivatives in \(L^2\) of a cylinder \(\{|\tau_{\rm c}-\tau_0|\le1,\ r\le\frac32\}\) by \(cT^{-1}\). The wave equation is \(\mathsf A_{\rm c}\phi=-\partial_{\tau_{\rm c}}^2\phi\), with an elliptic operator
+\(\mathsf A_{\rm c}\) whose coefficients are smooth functions of \(x\). Interior elliptic regularity in \(x\), applied to \(\partial_{\tau_{\rm c}}^k\phi\) for several \(k\), and Sobolev's inequality give the last statement.
+\end{proof}
+
+\paragraph{The data of the programme.} The classical solutions that occur are of two kinds: retarded-minus-advanced solutions of smooth sources of compact support, and the solutions \(x\mapsto\omega(\Phi(x)\Phi(j))\) with \(j\) such a source and \(\omega\) the static ground state.
+\begin{lemma}\label{sup:nf-data}
+For both kinds of solutions, continued to the static region before \(u_0\), the assumptions of Lemmas~\ref{sup:nf-hier} and~\ref{sup:nf-point} hold at \(u=u_0\), for every number \(N\) of orders.
+\end{lemma}
+\begin{proof}
+Let \(t\) be the static time, \(S_0=\{t=t_0\}\) a slice in the static region, and \((\phi_0,\phi_1)\) smooth data of compact support. Let \(\mathsf A_0\) be the positive operator of the static equation \(\phi_{tt}+\mathsf A_0\phi=0\). The second kind of solution has the data \(\frac12(\phi_0+i\mathsf A_0^{-1/2}\phi_1)\) and \(\frac12(\phi_1-i\mathsf A_0^{1/2}\phi_0)\), up to normalization. The scalar curvature of the static metric is nonnegative, so \(\mathsf A_0\) is bounded below by a multiple of the Dirichlet form of \(\mathbb R^3\). By Nash's inequality and the weighted form of the energy argument its heat kernel satisfies \(|K_t(x,y)|\le ct^{-3/2}e^{-c|x-y|^2/t}\). For \(|x|=r\) large and \(y\) in a compact set,
+\[
+ \int_0^\infty t^{-1/2}|K_t|dt\le cr^{-2},\qquad \int_0^\infty t^{-3/2}|K_t|dt\le cr^{-4}.
+\]
+These represent \(\mathsf A_0^{-1/2}\phi_1\) and, since \(\phi_0(x)=0\), \(\mathsf A_0^{1/2}\phi_0\). Local parabolic estimates on the ball of radius \(r/4\) about \(x\) give one power more for each derivative. So on \(S_0\)
+\begin{equation}\label{sup:nf-tails}
+ P=O(r^{-1}),\quad \partial_rP|_t=O(r^{-2}),\quad P_t=O(r^{-3}),\quad \partial_r^2P|_t=O(r^{-3}),\quad \partial_rP_t=O(r^{-4}),
+\end{equation}
+with the same or better bounds after applying any number of derivatives \(\partial_t\) and \(\Omega_i\): \(\partial_t\) replaces \((\phi_0,\phi_1)\) by \((\phi_1,-\mathsf A_0\phi_0)\), again smooth and of compact support, and rotations commute with \(\mathsf A_0\). On \(u=u_0\) all derivatives of \(h\) vanish, so \(\partial_u^k\Omega^\alpha P\) is there the static solution with these data. Hence what follows applies to each commuted field by itself.
+
+In the static region apply \eqref{sup:nf-rp}, without commutators, to the region above \(S_0\) with retarded time at most \(u\), cut off by an outer ingoing ray that recedes to infinity. For early \(u\) this region is empty near the centre: its cones start on \(S_0\) at a radius \(r_0(u)\), with \(r_0(u)\to\infty\) as \(u\to-\infty\) and \(du=-dr_0/a\). On \(S_0\) the flux is
+\(\frac12\int(a r^pf_r^2+\mathsf br^p|\nabla_\omega f|^2)dr\) with \(f_r=\partial_rf|_t+a^{-1}f_t\). By \eqref{sup:nf-tails} the part beyond \(r_0\) is \(O(r_0^{-2})\) for \(p=1\) and \(O(r_0^{-1})\) for \(p=2\). On a truncated cone \(|f|\le|f(S_0,r_0)|+\sqrt r\|f_r\|_{L^2(r\ge r_0)}\). The first term adds to the potential term at most
+\(cJ_p(\mathcal V)|f(S_0,r_0)|^2/r_0=O(r_0^{-3})\), after a part of the bulk is used, and its integral in \(u\) is \(O(r_0^{-2})\).
+
+For \(p=1\) both bulk terms are positive, so with \(H_{r_0}\) the derivative part of \(H\) on \(r\ge r_0\)
+\[
+ E_1(u;r\ge r_0(u))+c\int_{-\infty}^uH_{r_0(u')}\,du'\le c\,r_0(u)^{-2}.
+\]
+For \(p=2\) the negative angular bulk is at most \(cH_{r_0}\), so its integral is \(O(r_0^{-2})\) by the case \(p=1\). Hence
+\[
+ E_2(u;r\ge r_0(u))\le c/r_0(u),\qquad |f|\le c/r_0(u)\quad\text{on }r\ge r_0(u)
+\]
+as long as \(r_0(u)\ge1\). In the remaining bounded interval of \(u\), up to \(u_0\), the same estimates give bounds by constants, because \(|f(S_0,r_0)|^2/r_0\) is bounded near the centre. So \(E_1\) and \(E_2\) are finite on \(u=u_0\). An ingoing ray that reaches \((u_0,r)\) starts on \(S_0\) at a radius between \(r\) and \(cr\) and takes a time \(O(r)\). Along it \(\int|f|du\le c\,L_r\), since \(r_0(u)\) is comparable to \(1+|u|\). Equation \eqref{sup:nf-ray} then gives \(|P_r|\le cL_rr^{-2}\), and its derivative gives \(|P_{rr}|\le cL_rr^{-3}\).
+\end{proof}
+
+\subsection{The stress of the programme relative to the baseline}\label{sup:nf-stress}
+
+Let all operations of the programme that act on the field be supported in \(u\ge u_P\), with \(u_P>u_0\): this is the onset gap. Each of them couples the field linearly, through a smooth smeared field, to a quadrature of an oscillator. The oscillators are the input systems, in any state with finite second moments, and private ones. Between the couplings the oscillators that will couple to the field again undergo linear canonical maps only. All other operations, in particular filters, measurements and logical gates, act on
+systems that do not couple to the field afterwards. This is how the captures of this history are arranged: every selection takes place after the last coupling of the systems it acts on. So the Heisenberg equations are linear, and at points to the future of the last coupling the field is \(\Phi(x)+\sum_i\psi_i(x)X_i\). Here \(\Phi\) is the free field, \(\psi_i\) is of the first kind above, and \(X_i\) is a linear combination of the initial quadratures and of smeared free fields.
+
+The initial oscillators are independent of the field, and the field is in the static ground state. So the two-point function of the programme minus that of the baseline is a finite sum
+\begin{equation}\label{sup:nf-diff}
+ \sum_{i,j}c_{ij}\,\psi_i(x)\psi_j(x'),
+\end{equation}
+with solutions \(\psi_i\) of the two kinds: those of the second kind come from the correlations of \(\Phi(x)\) with the smeared fields in \(X_i\). The coefficients are bounded by the second moments of the finite input systems. No Gaussian property of the input is used. The two-point functions here are the full ones, without subtraction of means. An oscillator with a nonzero mean gives the field a mean, and this is included in \eqref{sup:nf-diff}, whose coefficients are full second moments; the coupled species have mean zero in the baseline. Both states have the same metric and renormalization, so the local terms cancel and the difference of stresses is the classical stress of \eqref{sup:nf-diff}. The driver does not couple to the apparatus and is the same in both.
+
+\begin{proposition}\label{sup:nf-relstress}
+For every vector \(z\) with components \(z^0,z^1\) along the static and radial directions of the orthonormal frame,
+\[
+ \bigl|T_{\rm prog}(z,z)-T_{\rm base}(z,z)\bigr|\le c\,\frac{\hbar}{M^4}\Bigl[W(r)|z|^2+\frac{h'(u)}{r^2+1}(z^0-z^1)^2\Bigr]
+\]
+at all points to the future of a Cauchy surface after the last coupling. The constant \(c\) depends on the programme, on the chosen release profile, including \(L\), and on the onset gap \(u_P-u_0\); it does not depend on \(M\). The difference has trace zero, so the same bound holds for its trace-reversed form. The outgoing term is integrable: \(\int h'du=1\).
+\end{proposition}
+\begin{proof}
+At points with \(u<u_P\) the difference vanishes, because they are not in the future of any operation. For \(u\ge u_P\), \(h'\ge c^{-1}T^{-3/2}\), with \(c\) depending on \(L\) and on \(u_P-u_0>0\). Without the gap there is no such constant. For \(r\le1\), \(W\ge c\) and Lemma~\ref{sup:nf-point} suffices. Let \(r\ge1\). By polarization consider one solution \(\phi=P/r\). Its stress is
+\[
+ T_{ab}=\tfrac23\phi_a\phi_b-\tfrac13\phi\nabla_a\nabla_b\phi-\tfrac16g_{ab}|\nabla\phi|^2+\tfrac16\bigl(\operatorname{Ric}_{ab}-\tfrac16\mathcal R_gg_{ab}\bigr)\phi^2 .
+\]
+The curvature term satisfies the bound, since \(P\) is bounded and \(\operatorname{Ric}\) of \eqref{sup:nf-metric} is at most \(cr^2W\) plus an outgoing part \(ch'du^2\) for \(r\ge1\). For the other terms put \(U=P_u\), \(v=P_r\). A direct computation gives
+\begin{align*}
+ T_{ur}&=\frac{Uv-PP_{ur}}{3r^2}+\frac{Cv^2}{6r^2}B+\frac{|\nabla_\omega P|^2B}{6r^4}+O\Bigl(\frac{|Pv|}{r^3}+\frac{P^2}{r^4}\Bigr),\\
+ T_{\vartheta\vartheta}/r^2&=\frac{Uv}{3Br^2}-\frac{Cv^2}{6r^2}+\frac{CP^2}{6r^4}-\frac{P\,\nabla^2_{\vartheta\vartheta}P}{3r^4}+\frac{\text{quadratic in }\nabla_\omega P}{r^4},\\
+ T_{rr}&=\frac{2v^2-PP_{rr}}{3r^2}+O\Bigl(\frac{|Pv|}{r^3}+\frac{P^2}{r^5}\Bigr),\qquad
+ T_{r\vartheta}=\frac{2vP_\vartheta-PP_{r\vartheta}}{3r^2},\qquad
+ T_{u\vartheta}=\frac{2UP_\vartheta-PP_{u\vartheta}}{3r^2},\\
+ T_{uu}&=\frac{2U^2-PP_{uu}}{3r^2}+O\Bigl(\frac{|Uv|+v^2+h'|Pv|+h'|PU|}{r^2}+\frac{|PU|+|Pv|+h'P^2}{r^3}+\frac{P^2+|\nabla_\omega P|^2}{r^4}\Bigr).
+\end{align*}
+The terms \(PU/r^3\) of \(T_{ur}\) and \(T_{\vartheta\vartheta}\) cancel. Now insert Lemma~\ref{sup:nf-point}. In \(r\ge T\), \(|Uv|\), \(|PP_{ur}|\) and \(|PP_{rr}|\) are at most \(cL_rr^{-2}\). In \(1\le r\le T\) they are at most \(cT^{-2}r^{-1/2}\), \(cT^{-2}r^{-1}\) and \(cT^{-2}r^{-1}\), which are at most \(cr^{-3/2}\cdot r^{-1/2}\). The products \(v^2\) and \(Pv/r\) are smaller. So every component without an index \(u\) alone, and \(T_{ur}\), is at most \(cL_rr^{-4}\le cW\). In the orthonormal frame \(T_{r\vartheta}/r\) is at most \(cr^{-4}\). The leading part of \(T_{uu}\) is at most \(cT^{-3/2}r^{-2}\le ch'r^{-2}\), and so are the terms \(PU/r^3\) and those with the factor \(h'\); the rest is at most \(cW\). It multiplies \(du(z)^2=(z^0-z^1)^2/(B^2C)\). Finally \(|T_{u\vartheta}|/r\le cT^{-3/2}r^{-3}\le c\,(W\,h'r^{-2})^{1/2}\), and Young's inequality finishes the proof. The unit of the difference is \(\hbar/M^4\).
+\end{proof}
+
+Lean's scalar theorem takes \eqref{sup:nf-scalar} as its hypothesis, with \(w=s=0\).
+
+\subsection{The outgoing field}\label{sup:nf-news}
+
+Now all operations on the field are finished. Initial data are given on a slice \(S_0\) of the static region: the free evolution labels the data after the operations by data on \(S_0\). This is only a labelling, and says nothing about the state before the operations. Choose \(E\) so small that
+\begin{equation}\label{sup:nf-delta}
+ \delta e^\delta<\tfrac12,\qquad \delta=\int\gamma\,du,\qquad \gamma=cE\,(h'+|h''|+h'^2),
+\end{equation}
+where \(\gamma\) bounds the right side of \eqref{sup:nf-energy} for \(f=P\): it is at most \(\gamma H\) in absolute value by Lemma~\ref{sup:nf-coef}(iii). The notation \(X,Y,Z,\sigma,\sigma_\infty\) is that of Section~\ref{sup:ent-wave}, with the norms defined by the static operator \(\mathsf A_0\):
+\[
+ \|(\phi,\pi)\|_X^2=\|\mathsf A_0^{1/2}\phi\|^2+\|\pi\|^2,\quad \|(\phi,\pi)\|_Y^2=\|\phi\|^2+\|\mathsf A_0^{-1/2}\pi\|^2,\quad \|(\phi,\pi)\|_Z^2=\|\mathsf A_0^{1/4}\phi\|^2+\|\mathsf A_0^{-1/4}\pi\|^2 .
+\]
+The norm of \(Z\) is the one-particle norm of the static ground state. The energy on \(S_0\) is \(\mathcal E_0=\frac12\|\cdot\|_X^2\), and Lean's norm on the initial data is \(\mathcal E_0^{1/2}\).
+
+\begin{lemma}\label{sup:nf-uniform}
+Let \(\tau=\int^ub_0+\int^rdr/(B_0C_0)\), with \(C_0=1-2m_0/r\). Its levels are Cauchy surfaces. The evolution from \(S_0\) to every level, and its inverse, are bounded in \(X\), \(Y\) and \(Z\) uniformly in \(\tau\). For smooth data of compact support
+\begin{equation}\label{sup:nf-balance}
+ \int|\partial_uF|^2du\,d\omega=\mathcal E_0+\int\text{(right side of \eqref{sup:nf-energy})}\,du,\qquad (1-\delta e^\delta)\mathcal E_0\le\int|\partial_uF|^2\le(1+\delta e^\delta)\mathcal E_0,
+\end{equation}
+where \(\mathcal E_0\) is the energy on \(S_0\) and \(F\) is the radiation field.
+\end{lemma}
+\begin{proof}
+On a level of \(\tau\), \(du/dr=-s\) with \(s=1/(b_0B_0C_0)\). The induced radial coefficient is \(2Bs-B^2Cs^2\), positive since \(as\) is close to \(1\). In the interior \(\tau\) is the static time, so the levels are smooth. The slopes are bounded, so they are Cauchy surfaces. With \(P_r\) now taken along the level, the energy density of \eqref{sup:nf-energy} on it is
+\[
+ \tfrac12\bigl[(2s-as^2)P_u^2+aP_r^2+\mathsf b|\nabla_\omega P|^2+\mathcal VP^2\bigr],
+\]
+The canonical momentum of \(P\) on the level, per \(dr\,d\omega\), is
+\[
+ \mathsf p=(2s-as^2)P_u+(1-as)P_r ,
+\]
+as one reads off from the symplectic current of \eqref{sup:nf-wave}, whose density is \(P\mathsf p'-P'\mathsf p\). For the field \(\phi=P/r\) the momentum has the additional term \(-(1-as)P/r\), which does not change the form. Since \(2s-as^2\) lies between positive constants, the integral of the first three terms of the density is comparable to that of the squares of \(P_r\), \(r^{-1}\nabla_\omega P\) and \(\mathsf p\). By Hardy's inequality and the smallness of \(\int r|\mathcal V|dr\) the integral of \(\mathcal VP^2\) is at most a small part of it. The density itself need not be positive, because \(\mathcal V\) may be negative; only the integrals are compared. So the energy on the level is comparable to the square of the
+norm of \(X\) for the canonical data of the level. The half-densities of the levels are identified through \(dr\,d\omega\), so the constants are uniform.
+
+Integrate \eqref{sup:nf-energy} over the region \(u'\le u\) to the future of \(S_0\). The flux at infinity is nonnegative, so \(H(u)\le e^\delta\mathcal E_0\). On any part of a cone the integral of the \emph{absolute value} of the right side of \eqref{sup:nf-energy} is at most \(\gamma H(u)\) of the complete cone: \(|a_u|\) and \(|\mathsf b_u|\) are bounded by \(\gamma a\) and \(\gamma\mathsf b\), and
+\(\int|\mathcal V_u|P^2\le\int r|\mathcal V_u|dr\int P_r^2\). This is at most \(\gamma e^\delta\mathcal E_0\). Before \(u_0\), where cones start on \(S_0\), the coefficients are static and there is no work. Integrating between \(S_0\) and a level bounds the energy there between \((1\mp\delta e^\delta)\mathcal E_0\). This gives the uniform bounds in \(X\). The evolution preserves \(\sigma\), and \(Y\) is the dual of \(X\) under \(\sigma\), so they hold in \(Y\), and by interpolation in \(Z\).
+
+For data of compact support Lemmas~\ref{sup:nf-hier} and~\ref{sup:nf-data} give \(H(u)\to0\), and the flux at large radius converges to \(\int|\partial_uF|^2\). For \(u<u_0\) this includes the radiation of the static region. The region between \(S_0\) and null infinity gives \eqref{sup:nf-balance}.
+\end{proof}
+
+\begin{proposition}\label{sup:nf-wavemap}
+The map \(R:X\to L^2(\mathbb R\times\mathbb S^2)\), data \(\mapsto\partial_uF\), is an isomorphism. The map data \(\mapsto F\) extends to a symplectic isomorphism \(Z\to\dot H^{1/2}\).
+\end{proposition}
+\begin{proof}
+By \eqref{sup:nf-balance} \(R\) is injective with closed range. For \(G\in C_c^\infty(\mathbb R\times\mathbb S^2)\) let \(\phi_G=G(u,\omega)/r\). For large \(\tau\) it is supported in a shell of bounded width at radius comparable to \(\tau\), and by \eqref{sup:nf-wave}
+\[
+ (\Box_g-\tfrac16\mathcal R_g)\phi_G=\frac{\mathsf b\Delta_\omega G-\mathcal VG}{Br}=O(r^{-3}).
+\]
+Its norm in \(L^2\) of the slice is \(O(\tau^{-2})\) and in \(L^{6/5}\) it is \(O(\tau^{-4/3})\). A source \((0,j)\) has \(X\)-norm \(\|j\|_2\) and \(Y\)-norm \(\|\mathsf A_0^{-1/2}j\|\le c\|j\|_{6/5}\), by duality from Sobolev's inequality \(\|\phi\|_6\le c\|\mathsf A_0^{1/2}\phi\|_2\). Let \(z_\tau\) be the data on \(S_0\) whose evolution agrees with \(\phi_G\) on the level \(\tau\). By Lemma~\ref{sup:nf-uniform} \(z_\tau\) converges to a limit \(QG\), with errors
+\begin{equation}\label{sup:nf-cook}
+ \|z_\tau-QG\|_X\le c\tau^{-1},\qquad \|z_\tau-QG\|_Y\le c\tau^{-1/3},\qquad \|z_\tau-QG\|_Z\le c\tau^{-2/3}.
+\end{equation}
+For compact data \(q\) with radiation field \(F\), evaluate \(\sigma(q,z_\tau)\) on the shell at time \(\tau\). There \(P\to F\), \(P_u\to\partial_uF\) and \(P_r\to0\), so
+\[
+ \sigma(q,QG)=\int(F\,\partial_uG-G\,\partial_uF)=-2\int G\,\partial_uF .
+\]
+Both sides are continuous in \(q\in X\), as \(QG\in Y\). For two shells the same computation gives \(\sigma(QG',QG)=-2\int G\,\partial_uG'\), so \(\int G\,R(QG')=\int G\,\partial_uG'\) for all \(G\), that is \(R(QG')=\partial_uG'\). Derivatives of functions in \(C_c^\infty\) are dense in \(L^2\): a broad pulse of small norm removes the integral over \(u\). So the range of \(R\) is dense, and \(R\) is onto. Hence \(Q\) is an isomorphism from the completion of \(C_c^\infty\) in \(\|\partial_uG\|_2\) to \(X\). It preserves the symplectic forms, so its dual is an isomorphism from \(L^2\) to \(Y\), and by interpolation \(Q\) is one from \(\dot H^{1/2}\) to \(Z\).
+\end{proof}
+
+\paragraph{The outgoing algebra.} At a finite radius \(R\) the outgoing observable of a waveform \(G\in C_c^\infty\) is
+\[
+ N_R(G)=\int G\,(2\partial_u-a\partial_r)(r\Phi)\big|_{r=R}\,du\,d\omega .
+\]
+It exists because the conormal of the cylinder \(r=R\) is spacelike and so not in the wave front set of the field. For a solution \(P\) the flux of the symplectic current of \(P/r\) and \(\phi_G\) through the cylinder is \(\int(G\,P_u-P\,G_u-a\,G\,P_r)=\int G\,(2P_u-aP_r)\). So Green's identity on \(r\ge R\) gives exactly
+\[
+ N_R(G)=-\sigma(\Phi,Q_RG),
+\]
+where \(Q_RG-QG\) is the integral of the source above over \(r\ge R\), and \(\sigma(\Phi,z)\) is the field smeared with the data \(z\). In the limit this is \(2\int G\,\partial_uF\), in agreement with the pairing in the proof of Proposition~\ref{sup:nf-wavemap}. By \eqref{sup:nf-cook}, \(\|Q_RG-QG\|_Z\le cR^{-2/3}\).
+
+The state after the operations is normal in the representation of the static ground state, up to the mean of the fourth species, and has finite particle number, uniformly in the inputs. So the variance of the field smeared with data \(z\) is at most \(c\|z\|_Z^2\), the Weyl operators \(\exp(iN_R(G))\) converge strongly. Let \(\mathsf W(z)=\exp(i\sigma(\Phi,z))\). Then the limit is \(\mathsf W(-QG)\), up to the phase discussed next. The mean \(\Psi_0\) is constant after the pulse. It multiplies the Weyl operator of \(N_R(G)\) by the phase of \(-\Psi_0\int aG\), which tends to that of \(-\Psi_0\int G\). This functional is defined for \(G\in C_c^\infty\). It is not continuous in the norm of \(\dot H^{1/2}\), and we do not extend it. For the algebra it does not matter: a phase does not change the algebra that the Weyl operators generate. The space \(\{QG\}\), \(G\in C_c^\infty\), is
+dense in \(Z\), and in the ground state representation Weyl operators depend strongly continuously on the data in the norm of \(Z\). So the limits generate the whole field algebra of all four species, the algebra of bounded operators on the Fock space of the static ground state. The identification is the identity on this algebra. So it preserves the trace, the state and its density spectrum. No vacuum of the future is used.
+
+\subsection{Entropy after the last receiver}\label{sup:nf-entropy}
+
+\begin{lemma}\label{sup:nf-het}
+Let \(D(z)\), \(z\in\mathbb R^2\), be the Weyl displacements of one mode with \([q,p]=i\), let \(\rho\) be a normal density of this mode and of any further system, and let \(N\ge1\). The average of \(D(z)\rho D(z)^*\) over the centred Gaussian law of covariance \(N\) in both coordinates is
+\[
+ \int D(z)\,\tau_{N-1}\,D(z)^*\otimes\gamma(z)\,\frac{d^2z}{2\pi},\qquad \gamma(z)=\operatorname{Tr}_{\rm mode}\bigl[(|z\rangle\langle z|\otimes1)\rho\bigr]\ge0,\qquad \int\operatorname{Tr}\gamma\,\frac{d^2z}{2\pi}=1,
+\]
+where \(|z\rangle=D(z)|0\rangle\) and \(\tau_n\) is the thermal state with eigenvalues \(n^k/(n+1)^{k+1}\).
+\end{lemma}
+\begin{proof}
+For \(N=1\) compare the characteristic functions, tested with any bounded operator of the further system. The vacuum has the characteristic function \(e^{-|k|^2/4}\), and \(\int e^{ik\cdot z}|z\rangle\langle z|\frac{d^2z}{2\pi}=e^{-|k|^2/4}W(k)\), as one sees between coherent states by a Gaussian integral. So measuring \(|z\rangle\langle z|/2\pi\) and preparing \(|z\rangle\) multiplies the characteristic function of \(\rho\) by \(e^{-|k|^2/2}\), and this is also the effect of the Gaussian average with \(N=1\). Normal states with the same characteristic function agree. Averages compose by adding covariances, and the average of \(|0\rangle\langle0|\) with covariance \(n\) is \(\tau_n\): \(|z|^2/2\) is exponentially distributed with mean \(n\), and a coherent state has Poisson occupation.
+\end{proof}
+
+\paragraph{The receiver.} The last operation on the field is the reception of one rail. The receiver has \emph{two} independent oscillators, each prepared in a centred Gaussian state with equal variances \(v_l\ge\frac12\) of its quadratures, \(l=1,2\), and then squeezed. With target variance \(\nu\) and squeeze-area error \(t_l\) satisfying \(|t_l|\le\frac12\log2\), the amplified quadrature \(Q_l\) has variance \(v_{q,l}:=v_q(v_l,\nu,t_l)\) and the conjugate quadrature, which limits the accuracy of the memory, has variance \(v_{p,l}:=v_p(v_l,\nu,t_l)\) (matching the squeeze variance formulas in Table~\ref{tab:nf-lean1}). The controls \(Q_1\) and \(Q_2\) belong to different oscillators. So they commute and are independent, with a classical Gaussian law, and they are independent of the field and of everything that happened before.
+
+The controls are copied to localized probes, and the probes couple linearly to the field at the same time. Everything afterwards acts on the material systems only. The controls of the couplings are \(Z_a=X_a+g_aQ_{l(a)}\), \(l(a)\in\{1,2\}\), where \(X_a\) is the independent noise of the \(a\)-th probe. They all commute. So on the field the reception acts as a mixture of displacements \(\exp(-i\sum_aZ_aA_a)\), up to phases that cancel in the reduced state, where \(A_a\) is the field
+smeared over the \(a\)-th probe.
+
+Put \(A'_l=\sum_{l(a)=l}g_aA_a\) and \([A'_1,A'_2]=ic\). At the nominal values the profiles of the probes are the outgoing pair times a partition of unity, so \(A_1',A_2'\) are the outgoing pair, which is normalized to \(c=1\). The actual gains and profiles are finite in number and depend continuously on the settings in the norm of \(Z\). So the settings can be made accurate enough that both labels lie within the prescribed profile allowance of the nominal ones (Table~\ref{tab:nf-lean1}). This is done before the squeeze is fixed, because the allowance does not depend on \(\nu\).
+
+The operators \(q=A_1'/\sqrt c\), \(p=A_2'/\sqrt c\) are a canonical pair of the field. In the representation of the static ground state, let \(\mathsf K_{\rm f}\) be the finite-dimensional complex span of the one-particle vectors of all smeared fields of the programme, for the species that couple. By the linear form of the couplings (Section~\ref{sup:nf-stress}) all displacements act on the Fock space over \(\mathsf K_{\rm f}\), so the state of the field is a density on this space tensored with the vacuum of the orthogonal modes and of the
+other species. The space \(\mathsf K_{\rm f}\) contains the pair, and a symplectic basis that starts with \((q,p)\) factorizes its Fock space into the mode of \((q,p)\) and finitely many others.
+
+The central controls displace \((q,p)\) by \((\sqrt cQ_2,-\sqrt cQ_1)\), a Gaussian vector with independent components of variances \(\mathsf a=c\,v_{q,2}\) and \(\mathsf b=c\,v_{q,1}\). Let \(N\) be \emph{any} number with \(1<N\le\min(\mathsf a,\mathsf b)\). The vector is the sum of one with covariance \(N\) in both coordinates and an independent one with variances \(\mathsf a-N,\mathsf b-N\). Let \(y\) stand for the second vector, the noises \(X_a\) and the controls of the other rail, with their joint probability law. For fixed \(y\) the
+remaining displacement is a Weyl operator \(D(y_1)\otimes U_y\) of the field. It commutes with \(D(z)\) up to a phase, so the density after the reception is, by Lemma~\ref{sup:nf-het} applied to the density \(\rho\) before it,
+\begin{equation}\label{sup:nf-disint}
+ \int dP(y)\int\frac{d^2z}{2\pi}\;D(z+y_1)\,\tau_{N-1}\,D(z+y_1)^*\otimes U_y\gamma(z)U_y^* .
+\end{equation}
+For every \((y,z)\) the positive trace-class operator \(U_y\gamma(z)U_y^*\) has eigenvalues \(\mathsf r_j(y,z)\) and an orthonormal eigenbasis, which can be chosen measurably, and \(\int\!\int\sum_j\mathsf r_j=1\). Let \(\mathsf p_i\) be the eigenvalues of the density of the complete field, with eigenvectors \(\xi_i\). Taking the expectation of \eqref{sup:nf-disint} in \(\xi_i\),
+\[
+ \mathsf p_i=\int dP\int\frac{d^2z}{2\pi}\sum_{k,j}\frac{(N-1)^k}{N^{k+1}}\,\mathsf r_j(y,z)\,\bigl|\langle\xi_i,D(z+y_1)|k\rangle\otimes e_j(y,z)\rangle\bigr|^2 ,
+\]
+and for fixed \((y,z)\) the squares have the sum one. This supplies the Weyl-disintegration hypothesis of Table~\ref{tab:nf-lean1} for every permitted \(N\). It holds for any correlations of the field with the other systems before the reception. Taking \(N_{\rm sq}=c\min(v_{q,1},v_{q,2})\), Lean derives the bound \(1/N_{\rm sq}\) on every eigenvalue, the choice of \(\nu\) for a given \(d_{\rm out}\), and the inequalities of item (iv).
+
+The number \(d_{\rm out}\) is the dimension of the complete finite native output, with its records and ancillas. It is fixed before the squeeze is chosen.
+
+\subsection{The finite programme}\label{sup:nf-prog}
+
+This history has \(E=0\): the metric after the pulse is static, and the statements concern a finite part of the history that contains the whole programme and a neighbourhood of its last cut. For \(E=0\) Lemmas~\ref{sup:nf-coef}--\ref{sup:nf-uniform} and Proposition~\ref{sup:nf-wavemap} hold with all functions \(\varepsilon_j\) equal to zero.
+
+\paragraph{The classical fields.} There are four conformally coupled scalar species. Three have mean zero. The fourth, \(\psi\), is the driver. Let \(X^a\) be four further scalar fields, the labels, let \(\kappa\) be the gravitational coupling, and put \(\mathsf F=1-\frac\kappa6\psi^2\). The action is
+\begin{equation}\label{sup:nf-actionJ}
+ \int\sqrt{-g_J}\Bigl[\frac{\mathsf F R_J}{2\kappa}-\tfrac12\bigl|d\psi-c_a(X)dX^a\bigr|_J^2-\tfrac12\mathsf k_{ab}(X)\,dX^a\!\cdot dX^b\Bigr]+S_{\rm other},
+\end{equation}
+where \(c_a\) and \(\mathsf k_{ab}\) are smooth functions of the labels that are fixed before any input or setting, and \(S_{\rm other}\) contains the other three species, the quantum part of the fourth, and the apparatus. The apparatus couples to the first two species only. The labels are scalar fields of the known kind described in Section~\ref{sup:action}~\cite{nashed2024general}, here without a potential and together with the driver. The tensor \(T_{\rm other}\) of \(S_{\rm other}\) is always the one in the Einstein frame: with \(g_J=\mathsf F^{-1}g_E\),
+\begin{equation}\label{sup:nf-TE}
+ T_{\rm other}^{\mu\nu}=\frac2{\sqrt{-g_E}}\,\frac{\delta S_{\rm other}}{\delta g_{E\,\mu\nu}}\Big|_{\psi,X},\qquad (T_{\rm other})_{\mu\nu}=\mathsf F^{-1}T^J_{\mu\nu},
+\end{equation}
+where \(T^J_{\mu\nu}\) is the stress defined in the same way with \(g_J\). The second formula is the chain rule at fixed \(\psi\) and \(X\). We construct a solution with \(X^0=t\), \(X^i=x^i\).
+
+Let \(m_0\) and \(f\) be as in Section~\ref{sup:nf-family}, and
+\[
+ g_E=-\alpha^2dt^2+\beta^2dr^2+r^2d\omega^2,\qquad \beta=(1-2m_0/r)^{-1/2},\qquad \frac{\alpha'}\alpha=\frac{m_0}{r(r-2m_0)},\quad\alpha(\infty)=1 .
+\]
+In the orthonormal frame its Ricci tensor is diagonal with the entries
+\begin{equation}\label{sup:nf-ricci}
+ \frac{f(r-m_0)}{2(r-2m_0)},\qquad\frac{f(r-3m_0)}{2(r-2m_0)},\qquad\frac f2,\qquad\frac f2 ,
+\end{equation}
+so \(\operatorname{Ric}_E\ge\frac14f\) as a quadratic form in the Euclidean sense of the frame, since \(m_0/r<\frac1{10}\). Put \(\delta=\mu/\mathsf A\). Let \(H\) be a smooth function with support in \((-\frac12,\frac12)\) that is \(-s-\frac12s^2\) near zero, with \(|H|\le1\), and \(\mathsf B\) an even smooth function, supported in \((-\frac12,\frac12)\), decreasing on \([0,\frac12]\), with \(\mathsf B(0)=1\) and \(\mathsf B(y)=1-3y\) near \([\frac16,\frac{13}{40}]\). The driver and the physical metric are
+\[
+ \sqrt{\tfrac\kappa6}\,\psi=\mathsf b=\tfrac12+6\delta\,H(t/\delta)\,\mathsf B\bigl((r-1)/\delta\bigr),\qquad g_J=\Omega^2g_E,\qquad\Omega=(1-\mathsf b^2)^{-1/2}.
+\]
+For \(\delta\le\frac1{64}\), \(\frac38<\mathsf b<\frac58\) and \(\mathsf F=\Omega^{-2}>\frac{39}{64}\). Outside the \emph{pulse}, a compact set, \(\Omega\) is constant.
+
+\begin{proposition}\label{sup:nf-classical}
+For \(\mathsf A\) large, then \(\mathsf D\) large, then \(\mu\) small, there are \(c_a\) and \(\mathsf k_{ab}\) for which these fields solve all equations of \eqref{sup:nf-actionJ} with \(S_{\rm other}=0\). With \(L_\Omega=\log\Omega\), \(w=d\psi-c_adX^a\) and
+\begin{equation}\label{sup:nf-KE}
+ \mathsf K_E=\frac1\kappa\operatorname{Ric}_E-\mathsf F^{-1}w\otimes w-\frac6\kappa\,dL_\Omega\otimes dL_\Omega ,\qquad \mathsf k=\mathsf F\,\mathsf K_E,
+\end{equation}
+\(\mathsf K_E\ge f/(8\kappa)\). The kinetic form of the five fields in the Einstein frame is positive.
+\end{proposition}
+\begin{proof}
+\emph{The driver.} The equation of \(\psi\) is \(\operatorname{div}_Jw=\frac16R_J\psi\). Put \(w=-\psi\,dL_\Omega+v\), where \(v\) is radial and
+\[
+ \operatorname{div}_Jv=S:=\Omega^{-2}\bigl[\tfrac16R_E\psi+\psi|dL_\Omega|_E^2+d\psi\cdot_EdL_\Omega\bigr],\qquad
+ v^r_J=\frac1{\Omega^4\alpha\beta r^2}\int_0^r\Omega^4\alpha\beta s^2S\,ds .
+\]
+With \(R_J=\Omega^{-2}(R_E-6\,\Omega^{-1}\Box_E\Omega)\) a direct computation gives \(\operatorname{div}_J(-\psi\,dL_\Omega)+S=\frac16R_J\psi\). So the equation holds, and \(c_adX^a=d\psi-w\) defines the functions \(c_a\). They are smooth, also at the centre, where \(v^r=O(r)\). The derivatives of second order of \(\Omega\) do not enter \(S\).
+
+\emph{The Einstein equation.} In the metric \(g_E\) the action \eqref{sup:nf-actionJ} without \(S_{\rm other}\) is that of gravity with scalar fields whose kinetic form is
+\[
+ \mathsf F^{-1}(d\psi-c_adX^a)^2+\frac3{2\kappa}(d\log\mathsf F)^2+\mathsf F^{-1}\mathsf k_{ab}dX^adX^b ,
+\]
+and \(d\log\mathsf F=-2\,dL_\Omega\). For such fields the Einstein equation says that \(\operatorname{Ric}_E/\kappa\) is this form evaluated on the solution. This is \eqref{sup:nf-KE}. If \(\mathsf K_E>0\), the form is positive: the first two terms are squares, the last is positive for \(dX\ne0\), and for \(dX=0\) the first is positive.
+
+\emph{Positivity.} Constants \(c\) here do not depend on \(\mathsf A,\mathsf D,\mu\) once \(\mathsf D\mu\le1\) and \(m_0/r<\frac1{10}\). On the pulse \(\sqrt\kappa|d\psi|+|dL_\Omega|\le c\), and \(f\ge\mathsf A\) there. So \(|S|\le cf/\sqrt\kappa\) everywhere, and \(|v|_E\le c\,m_0/(\sqrt\kappa r^2)\). For \(r\ge\frac12\), \(m_0\le c\mu\) and \(\kappa|v|^2\le c\mu^2(1+r^2)^{-2}\le(c/\mathsf D)f\). For \(r\le\frac12\), \(m_0\le c\,\mathsf D\mu^2r^3\) and \(\kappa|v|^2\le c\,\mathsf D\mu^2f\). The subtracted terms in \eqref{sup:nf-KE} are at most \(c\kappa^{-1}1_{\rm pulse}+c|v|^2\). Each part is at most \(f/(32\kappa)\) if \(\mathsf A\), then \(\mathsf D\) are large, and
+then \(\mu\) is small. With \eqref{sup:nf-ricci} this gives the bound.
+
+\emph{The labels.} The action is invariant under diffeomorphisms. So by Noether's identity, if the equations of the metric and of \(\psi\) hold, the four expressions \(\mathsf E_a\) of the label equations satisfy \(\mathsf E_a\,dX^a=0\). Since \(dX\) is invertible, \(\mathsf E_a=0\).
+\end{proof}
+
+\paragraph{The trapping horizon.} Let \(l_\pm=\alpha^{-1}\partial_t\pm\beta^{-1}\partial_r\), and let \(\Omega r\) be the physical areal radius. At \(t=0\), \(\partial_tL_\Omega=-4\mathsf B\) and \(\partial_rL_\Omega=0\), so
+\[
+ l_+\log(\Omega r)=-\frac{4\mathsf B}\alpha+\frac1{\beta r},\qquad l_-\log(\Omega r)=-\frac{4\mathsf B}\alpha-\frac1{\beta r}<0 .
+\]
+The first expression is negative at \(y=(r-1)/\delta=\frac16\) and positive at \(y=\frac{13}{40}\). At a zero \(r_*\) between them \(\mathsf B=\alpha/(4\beta r)\). The radial derivative there contains \(12/(\alpha\delta)\), and
+\[
+ l_-l_+\log(\Omega r)=-\frac{4\mathsf B}{\alpha^2\delta}+O(1)=-\frac1{\alpha\beta r\,\delta}+O(1),
+\]
+where \(O(1)\) is bounded in terms of \(\mathsf A,\mathsf D\); the terms with \(\mathsf B'\) cancel. So for \(\mu\) small the marginal sphere at \(r_*\) belongs to a nondegenerate future outer trapping horizon, with trapped spheres just inside. After the pulse the metric is static with \(\alpha\) bounded below, and every outgoing radial light ray reaches arbitrarily large radii.
+
+\paragraph{The quantum state.} In the metric \(g_E\) all four species are in the ground state of the static operator \(\mathsf A_0\) of Lemma~\ref{sup:nf-data}. In \(g_J\) they are in the conformally transported state, to which \(\psi\) is added as the mean of the fourth species. This is a Hadamard state for \(g_J\), and \(\psi\) solves the affine equation of its mean.
+
+\begin{lemma}\label{sup:nf-static}
+In the static metric the trace-reversed renormalized stress of each species is bounded in the orthonormal frame by \(c\,\hbar\,W(r)\) in units \(M=1\), where \(c\) depends on the metric and on the finite renormalization constants.
+\end{lemma}
+\begin{proof}
+On bounded sets it is smooth. Let \(|x|=\mathsf R\) be large, and compare the heat kernel \(K_t\) of \(\mathsf A_0\) with the kernel \(K_t^{\rm D}\) for Dirichlet conditions on the ball \(\mathsf U\) of radius \(\mathsf R/4\) about \(x\). The Gaussian bound of Lemma~\ref{sup:nf-data} and local parabolic estimates give for up to two derivatives at \((x,x)\)
+\[
+ |\nabla^j(K_t-K_t^{\rm D})|\le c\,t^{-(3+j)/2}e^{-c\mathsf R^2/t}\quad(t\le\mathsf R^2),\qquad |\nabla^jK_t|\le c\,\mathsf R^{-j}t^{-3/2}\quad(t\ge\mathsf R^2),
+\]
+and \(K^{\rm D}_t\) decays exponentially for \(t\ge\mathsf R^2\). The two-point function at equal times is \(\frac12\mathsf A_0^{-1/2}\), and the one of the momenta is \(\frac12\mathsf A_0^{1/2}\), up to smooth densities. Integrating against \(t^{-1/2}\) and \(t^{-3/2}\), the two ground states differ in the quantities that enter the stress by at most \(c\,\mathsf R^{-4}\).
+
+Now scale \(\mathsf U\) to the unit size. The metrics obtained in this way are bounded in every \(C^k\) and tend to the flat one, so the stress of the ground state on \(\mathsf U\), with the subtraction at the length \(\mathsf R\), is at the centre at most a constant times \(\mathsf R^{-4}\). The change of the subtraction length adds \(\log\mathsf R\) times a local tensor, which is quadratic in the curvature or linear in its second derivatives, and is \(O(\mathsf R^{-5})\). The finite local terms are of the same kind. So the stress is at most \(c\,\mathsf R^{-4}(1+\log\mathsf R)\).
+\end{proof}
+
+\paragraph{The early event.} Fix the dimensionless reference metric \(g_{\rm ref}\) of Section~\ref{sup:nf-prog} before choosing the mass scale \(M>0\). Under physical rescaling \(g_M=M^2g_{\rm ref}\), the conformally transported static ground state of each massless field has two-point function \(W_M=(\hbar/M^2)W_{\rm ref}\) with one fixed centred quasifree Hadamard two-point function \(W_{\rm ref}\) independent of \(M\). Thus all dimensionless tolerances for the early event are chosen once on \((g_{\rm ref},W_{\rm ref})\), before \(M\) is enlarged.
+
+We first record the standalone one-dimensional chiral cubic B-spline profiles reused both in Lemma~\ref{sup:nf-early} below and in Section~\ref{sup:real-one} (Lemma~\ref{sup:real-ports}).
+
+\begin{lemma}[Log-frequency cubic B-spline port profiles]\label{sup:nf-spline}
+On the real line equipped with the scale-invariant chiral Wightman kernel \(K_{\rm ch}(\hat q,\hat q')=-[4\pi(\hat q-\hat q'-i0)^2]^{-1}\) and canonical pairing \([J(f),J(g)]=\frac i2\int f\,g'\,d\hat q\), let \(\mathsf h_0(y)\) be the even cubic B-spline equal to \(\frac23-4y^2+4y^3\) on \([0,\frac12]\), \(\frac43(1-y)^3\) on \([\frac12,1]\), and \(0\) for \(|y|\ge1\). Set \(\omega=\pi^{-1}\log 3\), \(\mathsf L=128\), \(\mathsf h(y)=\mathsf h_0(y/\mathsf L)\), \(I=\frac{151}{630}\mathsf L\), \(\mathsf N^2=4/(\omega I)\), and \(y=\log(|\hat q|/\hat q_0)\) for any \(\hat q_0>0\). Taking
+\[
+\begin{aligned}
+ f_1,f_2 &= \mathsf N\mathsf h(y)\cos(\omega y),\;\mathsf N\mathsf h(y)\sin(\omega y) && (\hat q>0),\\
+ f_3,f_4 &= \mathsf N\mathsf h(y)\cos(\omega y),\;-\mathsf N\mathsf h(y)\sin(\omega y) && (\hat q<0)
+\end{aligned}
+\]
+produces two commuting canonical pairs \((q_A,p_A)=(J(f_1),J(f_2))\) and \((q_B,p_B)=(J(f_3),J(f_4))\) supported in \(|\hat q|\in[\hat q_0 e^{-128},\hat q_0 e^{128}]\) whose \(4\times 4\) symmetrized covariance matrix \(V_0\) obeys
+\[
+ E_0(V_0):=\tfrac58\operatorname{tr}V_0+\tfrac34\bigl(V_{0,02}-V_{0,13}\bigr)-1<\frac5{2048}<\frac1{400}.
+\]
+\end{lemma}
+\begin{proof}
+Direct integration gives \(\int\mathsf h_0^2=\frac{151}{630}\) and \(\int\mathsf h_0'^2=\frac43\). Since \(\int\mathsf h\cos\omega y\,(\mathsf h\sin\omega y)'\,dy=\frac12\omega I\) and \(y\) increases with \(\hat q\) on \(\hat q>0\) and decreases on \(\hat q<0\), the canonical pairing yields \([q_A,p_A]=[q_B,p_B]=\frac i4\mathsf N^2\omega I=i\), while disjoint support gives exact cross-commutation. In the logarithmic variable \(y\), the symmetric part of \(K_{\rm ch}\) has Fourier transform \(\frac14\nu\coth\pi\nu\) on the same side (from \(-\int_{-\infty}^\infty e^{-i\nu w}[4\pi(2\sinh\frac w2-i0)^2]^{-1}\,dw\)) and \(-\frac14\nu/\sinh\pi\nu\) between opposite sides (from \(-\int_{-\infty}^\infty e^{-i\nu w}[4\pi(2\cosh\frac w2)^2]^{-1}\,dw\)). Let \(\mu\) be the pushforward of \(|\hat{\mathsf h}(\nu-\omega)|^2\,d\nu/(2\pi I)\) under \(t=\pi\nu\). Because \(\mathsf h\) is real and even, Parseval's identity yields \(\int t\,d\mu=\log 3\) and \(\int(t-\log 3)^2\,d\mu=\pi^2\frac{840}{151}\mathsf L^{-2}\). Inserting both multipliers gives
+\[
+ E_0(V_0)=\frac1{\log 3}\int\frac{t\,(5\cosh t-3)}{4\sinh t}\,d\mu(t)-1,
+\]
+including the negative-\(t\) part of \(\mu\), which obeys \(E_0(V_0)<\frac5{2048}<\frac1{400}\) (proved in \eqref{sup:early-E0flat} and in Lean's \lean{StoppedPacket.lean}).
+\end{proof}
+
+\begin{lemma}[Local Hadamard tangent-vacuum instrument]\label{sup:nf-early}
+Let \(p\) lie on the nondegenerate future outer marginal sphere \(r=r_*\) at \(t=0\), where \(\theta_+=0\), \(\theta_-<0\), and \(l_-\theta_+<0\), and let the early event couple to the first species \(\phi_1\) in its state \(W_{\rm ref}\). For every bounded catalogue of inside and native instructions there exists a small causally convex normal neighbourhood of \(p\), shrinking to \(p\) as a tangent scale \(\sigma\to 0\), carrying spacelike sites \(A\) (strictly trapped, \(\theta_+<0\), \(\theta_-<0\)) and \(B\) (strictly untrapped, \(\theta_+>0\)), finite local capture receivers, period-\(q\) selective filters with faithful blanks, predeployed private Bell pairs for fine calls, and an inside handler \(C\) remaining spacelike to \(B\), such that:
+\begin{enumerate}[label=(\alph*)]
+\item the extracted canonical pairs \((q_A,p_A)\) and \((q_B,p_B)\) satisfy \([q_A,p_A]=[q_B,p_B]=i\), \([q_A,q_B]=[q_A,p_B]=[p_A,q_B]=[p_A,p_B]=0\), and covariance energy
+\[
+ E_0(V):=\tfrac58\operatorname{tr}V+\tfrac34\bigl(V_{q_Aq_B}-V_{p_Ap_B}\bigr)-1<\frac1{400},
+\]
+so the ideal completed YES probability exceeds \(\frac{1199}{1620}\) and the Gaussian purification of the two modes (on their Fock space plus symplectic complement) has \(\operatorname{tr}(V)\)-controlled finite occupation moments and ideal-filter half trace distance \(<\frac1{20}\) from the nominal two-qubit-plus-flag state;
+\item all early operations, receivers, filters, and the inside handler fit inside the neighbourhood on a finite logarithmic clock schedule with bounded classical and quantum memory.
+\end{enumerate}
+\end{lemma}
+\noindent\emph{Lean correspondence note:} In Table~\ref{tab:nf-lean2}, the Gaussian purification and covariance energy of part~(a) discharge \lean{NormalProgrammeStop.Resource}.
+\begin{proof}
+\emph{Strategy roadmap.} We first build flat chiral canonical pairs with \(E_0(V)<\frac1{400}\) from the cubic B-spline profiles of Lemma~\ref{sup:nf-spline}, then lay out the flat collecting bays and logarithmic clock schedule, and finally apply a Lorentz boost and isotropic exponential pushforward \(E_\sigma\) into the curved normal neighbourhood so that strict trapping/untrappedness and microcausality persist as \(\sigma\to 0\).
+
+\emph{Flat transverse-plane currents.} In Minkowski coordinates \((u,v,z)\in\mathbb R\times\mathbb R\times\mathbb R^2\) with \(\eta=-2\,du\,dv+|dz|^2\) and Wightman kernel
+\[
+ W_\eta(x,x')=\frac1{4\pi^2\bigl(|z-z'|^2-2(u-u')(v-v')+i0(t-t')\bigr)},
+\]
+choose compactly supported smooth profiles \(f_1,f_2\) on \(u>0\), \(f_3,f_4\) on \(u<0\), normalized transverse profile \(h\in C_c^\infty(\mathbb R^2)\) with \(\int h^2\,dz=1\), and \(\zeta_A\in C_c^\infty((-c,-a))\), \(\zeta_B\in C_c^\infty((a,c))\) (\(0<a<c\)) with \(\int\zeta_{\rm side}=1\). Define
+\[
+ H_i(u,v,z)=(\lambda\mu)^{-1}f_i'(u/\lambda)\,\zeta_{\rm side}(v/\mu)\,h(z),
+\]
+so the supports of \(A\) (\(u>0\), \(v\in(-\mu c,-\mu a)\)) and \(B\) (\(u<0\), \(v\in(\mu a,\mu c)\)) are strictly spacelike. Integrating over the transverse plane via \(2\pi\int_0^d r\,dr/(r^2+s)=-\pi\log s+\pi\log(d^2+s)\) and integrating by parts in \(u,u'\) yields the one-dimensional chiral limit
+\[
+ \lim_{\lambda\to0}W_\eta(H_i,H_j)=-\frac1{4\pi}\int\frac{f_i(u)\,f_j(u')}{(u-u'-i0)^2}\,du\,du',
+\]
+with exact symplectic pairings \([J(f_1),J(f_2)]=[J(f_3),J(f_4)]=i\) once we choose the log-frequency cubic B-spline profiles of Lemma~\ref{sup:nf-spline} smoothed in \(H^1\). Fixing first \(\mu>0\) small and then \(\lambda>0\) small, and dividing each side locally by \(\sqrt{c_{\rm side}}\) where \(c_{\rm side}=-i[H_{\rm odd},H_{\rm even}]\) is close to \(1\), gives flat canonical pairs with \(E_0(V)<\frac1{400}\), two-mode-squeezed fidelity above \(\frac{399}{400}\), and ideal completed YES probability above \(\frac{1199}{1620}\).
+
+\emph{Flat local blueprint.} Let \(d>0\), \(D>d\), \(R>0\), and \(V_0>0\) denote respectively the inner null clearance, outer \(u\)-extent, transverse radius, and latest \(v\)-coordinate of the flat capture supports, with \(p_A,p_B\) the future focal points of the two capture rays. Choose collecting bays \(q_A=(2D,V_{\rm bay},0)\) and \(q_B=(-d/2,V_{\rm bay},0)\) with \(V_{\rm bay}>V_0+1+4R^2/d\), excluding \(p_A,p_B\) from the operating domain, and order local steps on a logarithmic schedule \(s_j=s_0\vartheta^j\) (\(t_{\rm log}=-\log(s/s_0)\), initial scale \(s_0>0\), ratio \(\vartheta\in(0,1)\)). Partitioning each side's support across local coordinate charts of edge lengths \(L_{{\rm chart},\mu}\) into cubes of side \(\rho_{{\rm chart},\mu}\) yields \(N_{\rm cells}\le\sum_{\rm charts}\prod_\mu\bigl(2+\lceil L_{{\rm chart},\mu}/\rho_{{\rm chart},\mu}\rceil\bigr)\) cubes and \(M\le2N_{\rm cells}\) worldtube pieces per side, extracted by the one-pass two-pointer receiver described below. Predeployed private Bell pairs support up to \(J_{\rm fine}\) fine calls, period-\(q\) selective filters use faithful diagonal blanks \(\sigma_\delta=(1-\delta)|0\rangle\langle0|+\delta|1\rangle\langle1|\), and the inside handler \(C\) sits between the latest early-send date \(v_{{\rm out},\max}\) and the outer \(v\)-boundary \(V_f\) (\(v_{{\rm out},\max}<v_C<V_f\), \(u_{A,{\rm out}}<u_C<u(p_A)\)) so \(B\) remains strictly spacelike to \(C\). With ancilla cap \(\mathrm{cap}\) and catalogue bound \(N_{\rm meas}\) on native measurements, the classical/quantum memory budget is at most \((\mathrm{cap}+2)N_{\rm meas}+2J_{\rm fine}+1\) bits.
+
+\emph{Comparison boost and Hadamard convergence.} At \(p\) let \(F=\theta_+\); because \(p\) lies on a spacelike marginal sphere, \(dF_p=A\,du+B\,dv\) with \(A<0\) and possibly \(B\neq0\). Let \(V_*, d_*, R_*\) bound respectively the maximum \(|v|\)-coordinate, minimum \(|u|\)-clearance, and Euclidean radius of the flat blueprint tubes, and let \(C_F\) bound the Hessian of \(F\circ\exp_p\) on the unit ball. Applying the finite boost \(L_b:(u,v,z)\mapsto(bu,v/b,z)\) with \(b^2>2|B|V_*/(|A|d_*)\) ensures \(dF_p(L_by)\le-\frac12|A|bd_*\) on the \(A\) tubes and \(dF_p(L_by)\ge\frac12|A|bd_*\) on the \(B\) tubes. Push the boosted blueprint into the curved spacetime via the isotropic exponential map \(E_\sigma(y)=\exp_p(\sigma y)\) with volume-normalized test functions \(f_\sigma(E_\sigma y)=\sigma^{-3}J_\sigma(y)^{-1}f(y)\), so
+\[
+ W_{\rm ref}(f_\sigma,g_\sigma)=\int f(y)\,g(y')\,\sigma^2W_{\rm ref}\bigl(E_\sigma y,E_\sigma y'\bigr)\,dy\,dy'.
+\]
+Using the exact pair diffeomorphism \(\xi_\sigma(y,y')=\sigma^{-1}[\exp_{x'}^{-1}(E_\sigma y)]_{{\rm frame}(x')}\), the Synge world function satisfies \(\sigma_{\rm geo}(E_\sigma y,E_\sigma y')=\sigma^2Q(\xi_\sigma)\), and the Hadamard parametrix gives \(\sigma^2W_{\rm ref}(E_\sigma y,E_\sigma y')=W_\eta(y,y')+O(\sigma^2(1+|\log\sigma|))\) as \(\sigma\to0\).
+
+\emph{Sign preservation, microcausality, and pointer squeeze.} Taylor expansion \(F(E_\sigma y)=\sigma\,dF_p(y)+O(C_F\sigma^2R_*^2)\) preserves strict trapping on \(A\), strict untrappedness on \(B\), and strict spacelike separation; curved microcausality on the causally convex normal neighbourhood ensures exact cross commutativity. Renormalizing each side by a factor \(1+O(\sigma^2(1+|\log\sigma|))\) preserves \(E_0(V)<\frac1{400}\), and choosing the receiver pointer squeezes from the finite partition Gram bounds yields the stated Gaussian purification and ideal-filter bounds.
+\end{proof}
+
+After the pulse the spacetime is static and untrapped. The same material holder carrying \(A\) and its flag moves outwards along a smooth timelike curve; no equivalent state is prepared again.
+
+\paragraph{Writing, propagation and capture of the banks.} The formation qubits and the diary are stored in \(N\) \emph{banks}. Each bank is a pair of oscillators (the \emph{rails}) in the one-excitation subspace: \(|0\rangle\mapsto|1,0\rangle\), \(|1\rangle\mapsto|0,1\rangle\). After the pulse the banks are processed serially, one after another, through the first two species \(\phi_1,\phi_2\) (rail \(0\) on \(\phi_1\), rail \(1\) on \(\phi_2\)) using identical co-located couplings.
+
+\begin{lemma}[Curved s-wave writer, radial tail decay, and one-pass two-pointer receiver]\label{sup:nf-twoptr}
+In the static post-pulse metric \(g_J\) with \(E=0\), each bank rail can be written into an outgoing s-wave mode of its species, propagated to a compact outgoing shell, and captured in one pass by two central pointers, with the following explicit structure and bounds.
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Curved s-wave timelike bracket.} In the optical radial coordinate \(x\) defined by \(x(0)=0\), \(dx/dr=\beta/\alpha\), the normalized s-wave variable \(u(t,x)=r\,\phi(t,r)\) obeys \(u_{tt}-u_{xx}+V(x)u=0\) with \(u(t,0)=0\) and
+\[
+ V(x)=\alpha^2\Bigl[\frac{2m}{r^3}+\frac{f\,(-2r+3m)}{6(r-2m)}\Bigr].
+\]
+Near the centre \(f(r)=f_0+f_2r^2+O(r^4)\) with \(f_0=\mathsf D\mu^2(1+\log 2)\) and \(f_2=\mathsf D\mu^2(-2(1+\log 2)+\frac12)\), so \(V(x)=v_2x^2+O(x^4)\) with \(v_2=\alpha(0)^2(-2f_2/15-f_0^2/36)(\alpha(0)/\beta(0))^2>0\) for small \(\mu\), while \(d_V:=\int_0^\infty x|V(x)|\,dx\le C'(\mu+\mathsf D\mu^2)<\frac12\). Consequently the curved retarded sine kernel \(K(t;x,y)\) on the timelike box \(x,y\in[s,2s]\), \(t\in[11s,13s]\) has vanishing free part \(K_0(t;x,y)=\frac12\mathbf 1_{|x-y|<t<x+y}=0\), negative first Duhamel term
+\[
+ K_1(t;x,y)=-\int_0^t du\int_0^\infty dz\,K_0(t-u;x,z)\,V(z)\,K_0(u;z,y)\le -c's^4<0,
+\]
+and higher Duhamel iterates \(O(s^8)\). Smooth nonnegative radial smearings supported in \((t_0,t_0+s)\) and \((t_0+12s,t_0+13s)\) therefore yield smeared field operators \(A,B\) with \([A,B]=ic\), \(c\neq0\).
+\item \emph{Two chronological quantum nondemolition (QND) shear gates.} Setting \(a=A/(\epsilon c)\) and \(b=\epsilon B\) (\([a,b]=i\)), applying \(U_1=e^{-iQa}\) in the earlier slab and \(U_2=e^{-iPb}\) in the later slab (leaving \(11s>5s\) between slabs for bay-to-tube trips below \(3s\) and local phase cancellation) gives the exact Heisenberg map of \(U=U_2U_1\):
+\begin{equation}\label{sup:nf-write}
+ U^*a\,U=P,\qquad U^*b\,U=b-Q,\qquad U^*Q\,U=b,\qquad U^*P\,U=P-a.
+\end{equation}
+Thus the emitted field pair \((a_{\rm out},b_{\rm out})=(P,b-Q)\) equals the ideal rotated rail pair \((P,-Q)\) shifted only by the displacement \(e^{ibP}\), with vector error \(\|(e^{ibP}-I)\Psi\|\le\|bP\Psi\|=\epsilon\langle B^2P^2\rangle^{1/2}\). Each gate \(U_1,U_2\) is implemented locally by finite worldtube fanout \(F_{\rm fan}=\prod_a e^{-iQ_{l(a)}Y_a}\), local linear couplers \(X_aA_a(t)\), delayed retarded quadratic phase cancellation \(\Phi_{\rm cap}(X)\), inverse fanout, and Baker--Campbell--Hausdorff (BCH) cross-phase cancellation.
+\item \emph{Radial Duhamel tail decay and outgoing shell.} Writing the emitted solution as \(u=u_{\rm free}+u_F\) with \(F=-Vu\), the bound \(d_V<\frac12\) gives \(\sup_{x\ge0}\|u(\cdot,x)\|_{L^2(0,\infty)}\le C_0/(1-d_V)\) and hence
+\[
+ B_T:=\int_0^\infty(1+y)\bigl\|\mathbf 1_{s>T}F(s,y)\bigr\|_{L^2_s}\,dy\longrightarrow0\qquad(T\to\infty).
+\]
+Using the odd extension \(F_{\rm odd}\) and primitive \(G(s,y)=\int_{-\infty}^y F_{\rm odd}(s,z)\,dz\) in d'Alembert's formula bounds \(\|u_F(t)\|_2+\|\partial_x u_F(t)\|_2+\|p_F(t)\|_2+\|p_F(t)\|_{\dot H^{-1}}\le CB_T\) uniformly for \(t\ge T\). Form comparison \((1-d_V)A_0\le A_{\rm actual}\le(1+d_V)A_0\) and fractional interpolation transfer this to the static-ground one-particle norm \(\|(u,p)\|_1^2=\frac12(\langle u,A_{\rm actual}^{1/2}u\rangle+\langle p,A_{\rm actual}^{-1/2}p\rangle)\). Waiting \(t>T+R_T\) localizes the free evolution of time-\(T\) compact data to the outgoing shell \(|x-(t-T)|\le R_T\) with \(p=-\partial_x u\); rescaling by the reciprocal symplectic pairing yields compactly supported outgoing receiver smearings \((q,p)\) approximating the emitted pair arbitrarily closely in one-particle norm.
+\item \emph{One-pass two-pointer receiver.} For each rail, two central pointers \((Q_1,P_1),(Q_2,P_2)\) are prepared with \(\operatorname{Var}P_l=\nu\) and \(\operatorname{Var}Q_l=1/(4\nu)\). Partitioning the shell support into \(M\le2N_{\rm cells}\) worldtube pieces \(A_a=\Phi(\chi_jF_l)\) with private local probes \((X_a,Y_a)\) of variance \(\operatorname{Var}X_a=\tau_a\), executing fanout \(F_{\rm fan}=\prod_{a=1}^M e^{-iQ_{l(a)}Y_a}\), local capture \(U_{\rm cap}=e^{-i\sum_a X_aA_a}e^{-i\Phi_{\rm cap}(X)}\), delayed local bay cancellation of \(\Phi_{\rm cap}(X)\) and of the BCH cross-phase \(C_{\rm BCH}=\sum_{l,a}Q_lX_aS_{la}\) where \(S_{la}:=\sigma(A_l,A_a)\), and inverse fanout yields \(U_{\rm final}=e^{-i(Q_1q+Q_2p)}U_r\). Applying the four-step Gaussian decoder (Fourier transform on pointer \(1\), gain-\(2\) squeeze on pointer \(2\), balanced beam-splitter difference, and \(\sqrt2\) squeeze) outputs
+\begin{equation}\label{sup:nf-recv}
+ q_{\rm out}=q+\sum_{a=1}^M S_{1a}X_a-P_1,\qquad p_{\rm out}=p+\sum_{a=1}^M S_{2a}X_a-P_2,
+\end{equation}
+with exact additive noise covariance \(N=\nu I_2+S\operatorname{diag}(\tau_a)S^T\) and purified state distance at most \(\sqrt{\|N\|_{\rm op}\,S_{\rm src}}\), where \(S_{\rm src}=\sum_{\rm rails}\langle q^2+p^2\rangle\) is the pre-capture rail moment.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) In the static log-tail core \(m(r)=\frac16 f_0r^3+\frac1{10}f_2r^5+O(r^7)\), so \(\frac{2m}{r^3}=\frac13 f_0+\frac15 f_2r^2+O(r^4)\) and \(\frac{f(-2r+3m)}{6(r-2m)}=-\frac13 f_0-\frac13 f_2r^2-\frac1{36}f_0^2r^2+O(r^4)\). The constant terms cancel identically, leaving \(V(x)=\alpha(0)^2(-\frac2{15}f_2-\frac1{36}f_0^2)r^2+O(r^4)=v_2x^2+O(x^4)\) with \(v_2>0\) because \(f_2<0\) and \(f_0^2=O(\mathsf D^2\mu^4)\ll|f_2|\) for small \(\mu\). On \(x,y\in[s,2s]\), \(t\in[11s,13s]\) we have \(x+y\le4s<t\), so \(K_0(t;x,y)=0\). In the first Duhamel integral every contributing \((u,z)\) lies in \(z\le15s\) (where \(V(z)\ge0\)), and on the cube \(|u-t/2|<s/8\), \(|z-t/2|<s/8\) both factors of \(K_0\) equal \(\frac12\) while \(V(z)\ge cs^2\), giving \(K_1\le-c's^4\); subsequent iterates carry additional factors \(O(s^4)\).
+
+(b) Direct conjugation using \([Q,P]=[a,b]=i\) gives \(U_2^*(Q,P,a,b)U_2=(Q+b,P,a+P,b)\) and \(U_1^*(Q,P,a,b)U_1=(Q,P-a,a,b-Q)\), whose composition is \eqref{sup:nf-write}. The shift \((P,-Q)\mapsto(P,b-Q)\) is implemented by \(e^{ibP}\), so \(\|(e^{ibP}-I)\Psi\|\le\|bP\Psi\|\). For each single-control gate, writing the smeared field as a sum of local pieces \(A_a\) and applying the fanout \(F_{\rm fan}\) transfers \(Q\) into \(\sum_a X_a\) on the local couplers; cancelling \(\Phi_{\rm cap}(X)\) and \(C_{\rm BCH}\) in the bay leaves only the commuting probe noise controlled by \(\operatorname{Var}X_a\).
+
+(c) Young's inequality on the Dirichlet Duhamel integral yields \(\|u(\cdot,x)\|_{L^2_t}\le\|u_{\rm free}(\cdot,x)\|_{L^2_t}+d_V\sup_y\|u(\cdot,y)\|_{L^2_t}\), so \(\sup_x\|u(\cdot,x)\|_{L^2_t}\le C_0/(1-d_V)\) and \(\int_0^\infty(1+y)\|F(\cdot,y)\|_{L^2_t}\,dy<\infty\), forcing \(B_T\to0\). Differentiating d'Alembert's representation of \(u_F\) and integrating by parts with \(G(s,y)\) bounds all four Sobolev terms by \(CB_T\). Since \(0\le\langle u,A_{\rm actual}u\rangle-\langle u,A_0u\rangle=\int V u^2\,dx\le d_V\|u'\|_2^2\) by Hardy's inequality, \((1-d_V)A_0\le A_{\rm actual}\le(1+d_V)A_0\); L\"owner--Heinz monotonicity bounds \(A_{\rm actual}^{\pm1/2}\) by \(A_0^{\pm1/2}\), controlling the actual ground-state norm.
+
+(d) The exact BCH identities for \(F_{\rm fan}^{-1}U_{\rm cap}F_{\rm fan}\) with delayed bay cancellation of \(\Phi_{\rm cap}(X)\) and \(C_{\rm BCH}\) give \(U_{\rm final}=e^{-i(Q_1q+Q_2p)}U_r\), where \(U_r\) shifts \(q\) by \(\sum_a S_{1a}X_a\) and \(p\) by \(\sum_a S_{2a}X_a\) while commuting with \((Q_l,P_l)\). The four-step Gaussian decoder maps \((q,p;P_1,P_2)\) to \eqref{sup:nf-recv}. Since \((P_1,P_2,X_a)\) are independent centred Gaussians independent of the incoming field, the additive displacement noise has covariance \(N=\nu I_2+S\operatorname{diag}(\tau_a)S^T\), and the unitary displacement estimate yields purified distance at most \(\sqrt{\|N\|_{\rm op}\,S_{\rm src}}\).
+\end{proof}
+
+\begin{lemma}\label{sup:nf-moments}
+Let \(0<d\le\frac1{32}\). Choose the physical calibration data in causal order---the fanout control gains, finite writer profile bounds, outgoing-shell approximation bounds, worldtube piece count \(M\), actual symplectic response matrix \((S_{la})\), local piece second-moment sum \(V_{\rm sum}=\sum_a\langle A_a^2\rangle\), and receiver/storage gains---independently of the state of the banks and of any reference. Then for each bank the eight chronological replacements change the state vector in a common purification by at most:
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Replacement & Change of the vector \\
+\midrule
+initial field displacement by \(b\) in the writer & \(\epsilon\sum_r\langle B_r^2P_r^2\rangle^{1/2}\le d\) \\
+fanout pointer noise in stage 1 and stage 2 of the writer & \(\frac12d\) each \\
+finite profile and phase precision of the writer & \(\frac13d\) \\
+emitted s-wave pair replaced by compact outgoing shell pair & \(\frac13d\) \\
+additive pointer and probe noise of the one-pass receiver & \((\frac15 d^2 S_{\rm src})^{1/2}\le d\) \\
+finite precision of the receiver and Gaussian decoder & \(\frac12d\) \\
+storage and transport until the occupied-cell exchange & \(\frac12d\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+Along the first four stages the quadrature norm changes by at most \(\frac1{16}\), \(\frac1{32}\), \(\frac1{32}\), and \(\frac1{16}\) respectively, so \(2\le S_{\rm src}\le\bigl(2+\frac3{16}\bigr)^2=\frac{1225}{256}<5\).
+\end{lemma}
+\noindent\emph{Lean correspondence note:} The calibration parameters fixed in Lemma~\ref{sup:nf-moments} populate \lean{HeldFiltered.\allowbreak Stage.\allowbreak Fields} in Table~\ref{tab:nf-lean2}.
+\begin{proof}
+On the one-excitation two-rail code \(\sum_r(Q_r^2+P_r^2)=2\sum_r a_r^\dagger a_r+2=4\), so the initial quadrature vector has norm \(2\). Because all field-active couplings are linear and quadratic and the initial state is a finite-particle bank state tensored with the static ground state and Gaussian probes, all finite-order moments are uniformly bounded across all bank inputs and references by finite ceilings.
+
+\emph{Writer displacement.} Each \(B_r\) acts on the field and commutes with \(P_r\), while on the one-excitation sector \(P_r^2\) has expectation \(\frac32\) on the occupied rail and \(\frac12\) on the empty rail, so \(\sum_r\langle B_r^2P_r^2\rangle\le\frac32\sum_r\langle B_r^2\rangle\). By Cauchy--Schwarz, \(\epsilon\sum_r\langle B_r^2P_r^2\rangle^{1/2}\le\sqrt{3\epsilon^2\sum_r\langle B_r^2\rangle}\). Choosing \(\epsilon\) small enough relative to the ceiling \(\mathsf c_B\) for \(\sum_r\langle B_r^2\rangle\) makes the vector displacement at most \(d\) and the quadrature shift at most \(\frac1{16}\).
+
+\emph{Fanout, writer precision, and outgoing shell.} With the positive control gains from Lemma~\ref{sup:nf-twoptr}(b), shrinking the writer fanout probe variances bounds each stage's state shift by \(\frac12d\) and quadrature shift by \(\frac1{32}\). Shrinking the writer envelope and phase tolerances bounds the finite-precision shift by \(\frac13d\) (quadrature shift \(\le\frac1{32}\)). Choosing \(T\) large in Lemma~\ref{sup:nf-twoptr}(c) shrinks \(B_T\) and replaces the emitted s-wave pair by the compact outgoing shell pair with vector shift \(\le\frac13d\) and quadrature shift \(\le\frac1{16}\). Adding these four shifts yields \(S_{\rm src}\le(2+\frac3{16})^2=\frac{1225}{256}<5\), while the canonical uncertainty relation gives \(S_{\rm src}\ge2\).
+
+\emph{One-pass receiver, decoder, and storage.} Choose the central pointer variance \(\nu=d^2/10\) and choose the local probe variance ceiling \(\tau_{\max}>0\) from \(d\), the Frobenius norm \(\|S\|_F^2\) of the response matrix, and the finite ceiling \(V_{\rm sum}\), so that \(\tau_{\max}\|S\|_F^2\le d^2/10\) and \(\tau_{\max}V_{\rm sum}\le d^2/2\). Then for \(S_{\rm src}\le5\),
+\[
+ \|N\|_{\rm op}\,S_{\rm src}\le\Bigl(\frac{d^2}{10}+\frac{d^2}{10}\Bigr)S_{\rm src}=\frac15d^2S_{\rm src}\le d^2,
+\]
+giving \(\sqrt{\|N\|_{\rm op}\,S_{\rm src}}\le d\). Finally, finite receiver-profile accuracy and storage/transport tolerances bound the last two steps by \(\frac12d\) each.
+\end{proof}
+
+After all \(N\) banks have been captured serially and all field couplings have turned off permanently, each stored bank undergoes a local occupied-cell exchange: on the one-excitation subspace \(|1,0\rangle,|0,1\rangle\) it coherently swaps the logical qubit into an empty qubit cell with common phase, while on all other occupations (\(0\) or \(\ge2\) excitations) it leaves the rail occupation undisturbed, sets a failure flag, and initializes the cell to a fixed fallback state. This completed map is a unitary on rails, cell, and flag (hence a channel on the full Fock space).
+
+\begin{proposition}\label{sup:nf-banks}
+For every normal state of the \(N\) banks and any reference system, the joint state of the qubit cells and reference after the serial bank transfer and the four final storage guards differs from the initial state in trace norm by at most \(16Nd+d\) (and on a Bell observable of operator norm at most \(8\), the four guards contribute at most \(8d\), giving total overlap loss at most \(16Nd+8d\)).
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{sup:nf-moments}, each bank undergoes eight chronological replacements whose purified vector shifts sum to at most \((1+\frac12+\frac12+\frac13+\frac13+1+\frac12+\frac12)d=\frac{14}{3}d<8d\), giving a per-bank trace-norm error of at most \(16d\) and hence at most \(16Nd\) across \(N\) serial banks. Cutting off the bank Fock space at total occupation \(n\) defines finite-rank projections \(P_n\to I\) strongly; because the occupied-cell exchange and fallback map act identically on every cutoff sector, all matrix elements converge to the normal-state output. Each of the four final storage guards (transfer pulse area, cell placement, route, and waiting time) carries a purified vector shift of at most \(\frac18 d\) at its actual gain \(a_i\), yielding \(4\cdot2(\frac18 d)=d\) in trace norm and hence at most \(8d\) on any Bell observable of operator norm at most \(8\).
+\end{proof}
+
+\paragraph{The material and its action.} The apparatus consists of finitely many covariant elastic \emph{bodies}. Each body has compact material domain \(\Omega_{\rm b}\subset\mathbb R^3\) with smooth mass density \(\mathsf a(y)\ge0\), a regular target flow \(Y_0(t,y)=(t,\Phi_t(y))\) with \(\det D\Phi_t>0\) and target proper-time clock \(dq_0=\mathsf N_0\,dt\), and dynamical worldlines \(Y(\lambda,y)\), proper-time clocks \(\mathsf q(\lambda,y)\), and energy stores (\emph{fuel}) \(\mathsf p(\lambda,y)\). Let \(\mathsf N=(-g_J(\dot Y,\dot Y))^{1/2}\) and \(u^\mu=\dot Y^\mu/\mathsf N\). Define the actual rest metric on \(\Omega_{\rm b}\) by
+\[
+ C_{AB}:=\bigl(g_{J,\mu\nu}+u_\mu u_\nu\bigr)\,Y^\mu_{,A}\,Y^\nu_{,B},
+\]
+and freeze the target rest metric \(C_0(\mathsf q,y):=C[Y_0](t(\mathsf q,y),y)\). Let \(W(C,\mathsf q,y)\ge0\) be a smooth autonomous elastic potential strictly minimized at \(C=C_0\) (with \(W=W_C=W_{\mathsf q}=0\) on the target, positive subluminal acoustic wave speeds, and Lam\'e moduli small relative to the rest mass \(m_0(y)>0\)). To guide each material element along \(z_0^a(\mathsf q,y):=X^a(Y_0(t(\mathsf q,y),y))\) using the smooth spacetime label fields \(X^a\), introduce the \emph{positive square guide potential}
+\begin{equation}\label{sup:nf-guide}
+ U_{\rm g}\bigl(\mathsf q,X,y\bigr):=\left[\sqrt{b(y)}+\frac{\kappa_a(\mathsf q,y)\,\Delta^a}{2\sqrt{b(y)}}\right]^2,\qquad \Delta^a:=X^a(Y)-z_0^a(\mathsf q,y),
+\end{equation}
+where \(b(y)>0\) is fixed smoothly on \(\Omega_{\rm b}\) and \(\kappa_a(\mathsf q,y)\) is a prescribed smooth covector determined below.
+
+The action of each body is
+\begin{equation}\label{sup:nf-body}
+ I_{\rm body}=\int_{\Omega_{\rm b}}\mathsf a(y)\,d^3y\int d\lambda\,\Bigl[\mathsf p\,\dot{\mathsf q}-\mathsf N\Bigl(m_0(y)+h(\mathsf p)+W(C,\mathsf q,y)+U_{\rm g}\bigl(\mathsf q,X(Y),y\bigr)+\langle\mathsf H_y\rangle\Bigr)\Bigr],
+\end{equation}
+where \(h(\mathsf p)>0\) is smooth and globally positive and satisfies \(h(\mathsf p)=\mathsf p\) on the protected branch \(\mathsf p\ge\mathsf p_{\min}>0\). The quantum systems evolve in coordinate time \(X^0=t\) under the sum over particles of \(\mathsf N\mathsf H_y\), where \(\mathsf H_y\) consists of three smooth commuting-per-stage coupling types:
+\begin{enumerate}[label=(\arabic*),itemsep=1pt]
+\item \(\mathsf c(\mathsf q,y)\,\mathsf X\,\Phi(Y)\), linear field coupling to a single quadrature or commuting fanout control \(\mathsf X\);
+\item \(\mathsf c(\mathsf q,y)\,\mathsf X\mathsf X'\,\mathsf n'(Y)\), local contact between bodies passing through the same spacetime event with proper number density \(\mathsf n'(Y)\);
+\item \(\mathsf g(\mathsf q)\,\mathsf A\), a field-off internal operation on one body with a fixed bounded Hermitian matrix \(\mathsf A\) independent of position.
+\end{enumerate}
+Crucially, the two rails of each bank and their paired pointers are co-located on the same body and carry identical spatial/clock profiles \(\mathsf c(\mathsf q,y)\) for the two species \(\phi_1,\phi_2\).
+
+\begin{lemma}\label{sup:nf-work}
+Along the target motion \(Y=Y_0\) with \(\mathsf p\ge\mathsf p_{\min}\), the Euler equations of \(\mathsf p,\mathsf q\) give \(d\mathsf q=\mathsf N\,d\lambda\) and \(d\mathsf p/d\mathsf q=-\langle\partial_{\mathsf q}\mathsf H_y\rangle-\partial_{\mathsf q}U_{\rm g}\). For each particle,
+\begin{equation}\label{sup:nf-force}
+ \nabla_u\bigl(\mathsf M_y\,u_\nu\bigr)+\kappa_a\,\partial_\nu X^a=\mathsf f_\nu,\qquad \mathsf M_y=m_0(y)+b(y)+\mathsf p+\langle\mathsf H_y\rangle,
+\end{equation}
+where \(\mathsf f_\nu=-\mathsf f_\nu^0\) is the smooth field-and-contact force (with any transverse density-variation force on the second contact partner included), \(W=W_C=W_{\mathsf q}=0\) vanishes on target, and \(\frac{d}{d\mathsf q}\langle\mathsf H_y\rangle=\langle\partial_{\mathsf q}\mathsf H_y\rangle+u^\nu\mathsf f_\nu^0\). Choosing the fuel evolution \(d\mathsf p/d\mathsf q=-\langle\partial_{\mathsf q}\mathsf H_y\rangle\) and guide covector \(\kappa_a:=-F_\mu(dX)^{-1,\mu}_a|_{Y_0}\), where \(F_\mu:=\nabla_u(\mathsf M_yu_\mu)-\mathsf f_\mu\) satisfies \(F_\mu u_0^\mu=0\) identically, we have on target \(U_{\rm g}=b(y)\), \(\partial_{X^a}U_{\rm g}=\kappa_a\), and \(\partial_{\mathsf q}U_{\rm g}=-\kappa_a\partial_{\mathsf q}z_0^a=F_\mu u_0^\mu=0\). Hence the target flow \(Y_0\) solves the coupled elastic-body equations exactly, and the guide contributes the smooth support reaction \(J_a=-\sum_{\rm bodies}\int\mathsf a\,\mathsf N\,\kappa_a\,\delta_g(\cdot,Y_0)\,d\lambda\,d^3y\) to the sourced label equations.
+\end{lemma}
+\begin{proof}
+Since \(h'(\mathsf p)=1\) on the protected branch, varying \(\mathsf p\) yields \(\dot{\mathsf q}=\mathsf N\), and varying \(\mathsf q\) yields \(d\mathsf p/d\mathsf q=-\partial_{\mathsf q}W-\partial_{\mathsf q}U_{\rm g}-\langle\partial_{\mathsf q}\mathsf H_y\rangle\). Within each stage the operators on shared systems commute and \(\Phi\) appears without its normal derivative, so \([\mathsf H_{\rm tot},\mathsf H_y]=0\) at equal times and \(\frac{d}{d\mathsf q}\langle\mathsf H_y\rangle=\langle\partial_{\mathsf q}\mathsf H_y\rangle+u^\nu\mathsf f_\nu^0\), where \(\mathsf f_\nu^0=\mathsf c\langle\mathsf X\partial_\nu\Phi\rangle+\mathsf c\langle\mathsf X\mathsf X'\rangle\partial_\nu\mathsf n'\) and \(\mathsf f=-\mathsf f^0\) (with the second contact partner picking up the transverse density-variation force orthogonal to \(u'\)). On the target flow \(C=C_0\), so \(W=W_C=W_{\mathsf q}=0\) and the elastic stress vanishes identically; likewise \(\Delta^a=0\) gives \(U_{\rm g}=b(y)\) and \(\partial_{X^a}U_{\rm g}=\kappa_a\). Contracting \eqref{sup:nf-force} with \(u^\nu\) gives \(-\frac{d}{d\mathsf q}(\mathsf p+\langle\mathsf H_y\rangle)-u^\nu\mathsf f_\nu^0=0\), which holds identically whenever \(\partial_{\mathsf q}U_{\rm g}=0\). Since \(\partial_{\mathsf q}z_0^a=u_0^\mu\partial_\mu X^a|_{Y_0}\) and \(F_\mu u_0^\mu=0\), setting \(\kappa_a=-F_\mu(dX)^{-1,\mu}_a|_{Y_0}\) gives \(\partial_{\mathsf q}U_{\rm g}=-\kappa_a\partial_{\mathsf q}z_0^a=F_\mu u_0^\mu=0\) and solves \eqref{sup:nf-force} identically. Varying \(I_{\rm body}\) with respect to \(X^a\) produces the smooth reaction density \(J_a\) supported on the body tubes.
+\end{proof}
+
+\paragraph{One source for all inputs and contexts.}
+\begin{lemma}\label{sup:nf-common}
+Without conditioning on any measurement outcome, the expectation value of the renormalized quantum stress, the total body mass density \(\mathsf M_y\), the guide covector \(\kappa_a\), and the body stress tensor are completely independent of the input state of the banks and references and of the chosen context.
+\end{lemma}
+\begin{proof}
+\emph{Co-located dual-rail compression while the field is coupled.} During the entire field-active part of the programme, all oscillator couplings are linear or quadratic and identical across the two co-located rails of each bank. Thus at every point and for every material label \(y\), each of the renormalized field stress, \(\langle\mathsf H_y\rangle\), \(\langle\partial_{\mathsf q}\mathsf H_y\rangle\), \(\mathsf f_\nu\), and \(\mathsf p\) is a constant plus a linear form plus a rail-symmetric quadratic sum in the initial rail operators \(a_{rn},a_{rn}^\dagger\). On the joint one-excitation code subspace \(P\) of the \(N\) banks,
+\[
+ Pa_{rn}P=0,\qquad \sum_r Pa_{rn}^\dagger a_{rm}P=\delta_{nm}P,\qquad \sum_r Pa_{rn}a_{rm}^\dagger P=3\delta_{nm}P,\qquad Pa_{rn}a_{rm}P=0,
+\]
+because off-sector products change the occupation of at least one bank. Consequently every unconditioned expectation is independent of the bank state and of any reference correlated with it. The early event on \(\phi_1\) is independent of the banks and changes only the input-independent constants; early trace-preserving operations on \(A,B\) and their flags leave the reduced state of the field and banks invariant.
+
+\emph{Field-off internal stages and fuel-clock compensation.} After all field couplings end, every internal operation (occupied-cell exchange, fallback, gates, context-selected blocks, and local readings) is of type (3) with one fixed bounded Hermitian matrix \(\mathsf A_j\) and smooth profile \(\mathsf g_j(\mathsf q)\) acting on one body at a time, with context dependence carried inside block-diagonal entries of \(\mathsf A_j\) selected by degenerate classical control registers. Because \(\mathsf A_j\) commutes with the generator during stage \(j\), \(\frac{d}{d\mathsf q}\langle\mathsf A_j\rangle=0\), Lemma~\ref{sup:nf-work} gives \(\frac{d\mathsf p}{d\mathsf q}=-\mathsf g_j'(\mathsf q)\langle\mathsf A_j\rangle\), and therefore
+\[
+ \mathsf p(\mathsf q,y)+\mathsf g_j(\mathsf q)\langle\mathsf A_j\rangle=\mathrm{const}
+\]
+label-by-label throughout stage \(j\). Any input or context dependence in \(\langle\mathsf A_j\rangle\) cancels identically between \(\mathsf p\) and \(\langle\mathsf H_y\rangle\) inside \(\mathsf M_y\), while \(\mathsf A_j\) has no position dependence and contributes zero force. Choosing the initial fuel above the common field-active work plus \(\sum_j\sup|\mathsf g_j|\,\|\mathsf A_j\|\) keeps \(\mathsf p\ge\mathsf p_{\min}\) everywhere.
+
+\emph{Cross-body classical copies.} A classical bit copy between bodies uses a contact \(\mathsf c\,\mathsf n'\,P_{1,{\rm ctrl}}\otimes X_{\rm fresh}\) whose fresh target starts in an independent faithful diagonal state \(\sigma_\delta=(1-\delta)|0\rangle\langle0|+\delta|1\rangle\langle1|\). Since \(\operatorname{tr}(\sigma_\delta X_{\rm fresh})=0\) and the coupling commutes with the generator, \(\langle P_{1,{\rm ctrl}}\otimes X_{\rm fresh}\rangle\equiv0\) throughout the pulse, so all metric, position, and profile variations of the copy contact vanish identically.
+\end{proof}
+
+\paragraph{The loaded equations.} Having fixed the target body flows \(Y_0\) and evolved the quantum state, clocks, and fuel in \(g_J\), Lemma~\ref{sup:nf-common} guarantees that \(\mathsf M_y\), \(\mathsf f_\nu\), the guide covector \(\kappa_a\), and the total renormalized stress are common to all inputs and contexts. The stress of each body is the smooth compactly supported tensor obtained by varying \eqref{sup:nf-body}: the transported mass density \(\mathsf a\,\mathsf M_y\,u\otimes u\) (since \(W=W_C=0\) and \(U_{\rm g}=b\) on target) plus the smooth contact-density variation.
+
+Restore the physical length scale \(M\) while keeping the dimensionless programme \(P\) fixed. The renormalized stress \(T_{\rm other}\) in \eqref{sup:nf-TE} consists of the quantum field stresses (scaling as \(\hbar M^{-4}\) plus a \(\log M\) local renormalization term) and the smooth body stresses (masses chosen as fixed multiples of \(\hbar/M\)). Up to the final slice and in a collar around it, the programme modifies the field state only in a bounded spatial region where \(W(r)\) is bounded below; outside that region Lemma~\ref{sup:nf-static} applies, and \(\mathsf F^{-1}\le\frac{64}{39}\). Thus in the \(g_E\)-orthonormal frame (with trace reversal \(\operatorname{TR}\) as in Section~\ref{sup:action})
+\begin{equation}\label{sup:nf-load}
+ \bigl|\operatorname{TR}(T_{{\rm other},E})\bigr|\le c(P)\,\hbar\,\frac{1+|\log M|}{M^4}\,W(r),
+\end{equation}
+with \(c(P)\) depending on the fixed dimensionless programme but not on \(M\), the bank input, or the context. Replacing \(\mathsf K_E\) in \eqref{sup:nf-KE} by \(\mathsf K_E-\operatorname{TR}(T_{{\rm other},E})\), the bare reserve \(\mathsf K_E\ge f/(8\kappa M^2)\ge\mathsf D\mu^2W/(8\kappa M^2)\) absorbs \eqref{sup:nf-load} for one sufficiently large \(M\), leaving \(\mathsf K_E-\operatorname{TR}(T_{{\rm other},E})\ge f/(16\kappa M^2)>0\). The driver equation for \(\psi\) is untouched by \(\phi_1,\phi_2,\phi_3\) and the apparatus, so the full coupled Einstein equation holds with one positive five-field kinetic form; diffeomorphism invariance of the total matter action gives \(\nabla^\mu T_{{\rm known},\mu\nu}=J_a\partial_\nu X^a\), and the contracted Bianchi identity together with invertible \(dX\) yields all four sourced label equations \(\mathsf K_{ab}E_X^b+J_a=0\).
+
+\paragraph{The readings.} Lean bounds all observable tables on chronological finite schedules decomposed into six elementary step kinds (reads, moves, field couplings, profile variations, blank resets, and internal gates; Table~\ref{tab:nf-lean2}). The explicit integer step counts below are conservative certificate constants chosen for Lean's finite arithmetic bounds rather than sharp physical thresholds: \(196\) steps from the field to the stopped ports, \(9069\) steps for the early Bell test, \(141=3\cdot47\) steps for releasing the \(B\)-data wire, \(282=2\cdot141\) steps for releasing \((B,\mathrm{flag}_B)\), \(423+141\mathsf f=(3+\mathsf f)\cdot141\) steps for the late Page mark with \(\mathsf f\) formation qubits, and context budget \(\mathrm{cap}+520\,L_{\rm cat}+141n\) (where \(\mathrm{cap}\) is the ancilla cap, \(L_{\rm cat}\) is the catalogue bound on fine-call word length, charging \(141\) per occupied-cell exchange, \(2\) per local instruction, and \(8+6\cdot7+10\cdot47=520\) per fine Bell call), with common cap \(\mathrm{cap}_{\rm tot}=9069+141\,\mathrm{slots}+\mathrm{padding}\) (where \(\mathrm{slots}\) is the total number of wire-release slots). Given the total step count \(\mathsf N_{\rm st}\) and per-step accuracy \(\epsilon_{\rm step}\le\frac1{6\cdot4096(\mathsf N_{\rm st}+1)}\), each chronological error route charges \(6\epsilon_{\rm step}\) per physical step---combining sequential steps, warm-blank and gate issues, and purified vector passes within \(3\epsilon_{\rm step}\) at the actual step gain \(a\)---and pads only from the actual physical step count \(n\) up to the common cap.
+
+\begin{lemma}[Chronological multi-step route]\label{sup:nf-route}
+For each finite schedule in the programme---early capture, early Bell test, early and late purity marks, and every admitted context \(c\)---there exists an explicit chronological sequence of finite-reference cutoffs converging entrywise to the normal-state tables and a multi-step error route built step-by-step from the physical elementary operations whose per-step purified error is at most \(3\epsilon_{\rm step}\) at the actual physical gain \(a\), padded only from the schedule's actual step count \(n\) to the common cap.
+\end{lemma}
+\begin{proof}
+Each physical schedule executes its field couplings, warm-pointer captures, fanout exchanges, faithful-blank resets, and field-off internal gates in strict chronological order, matching the exact step list of Table~\ref{tab:nf-lean2}. On a sequence of finite occupation cutoffs \(P_m\to I\) of the field and oscillator modes (converging entrywise in the normal state), each elementary physical step replaces one continuum or finite-precision device (writer shear, fanout probe, outgoing shell, one-pass receiver, period-\(q\) filter, faithful blank, or finite-precision internal gate) by its ideal counterpart while leaving all earlier and later operations unchanged. Because all later operations form a common trace-preserving contraction and every field-active moment is uniformly bounded by Lemma~\ref{sup:nf-moments}, each single step satisfies either the purified vector-distance bound \(3\epsilon_{\rm step}\) at its actual step gain \(a\) (for linear/Duhamel steps) or the Kraus/trace-norm comparison (for warm blanks and finite-spectrum gates). Concatenating the \(n\) physical steps produces a chronological sequence of length \(n\), and empty steps are appended only for the remaining cap slack from \(n\) to \(\mathrm{cap}_{\rm tot}\).
+\end{proof}
+
+Each schedule therefore pays at most \(\frac1{4096}\) total error. The holders of \(B\) and \(\mathrm{flag}_B\) are released first, then the formation qubits and diary \(D\) in order after all \(N\) banks have been captured and exchanged into qubit cells, and finally \(A\) and \(\mathrm{flag}_A\) last. All readings belong to one causal history:
+\begin{itemize}[itemsep=1pt]
+\item the completed Bell test uses the stopped state of \(A,B\) and both flags, counting every trial, giving YES probability \(>\frac7{10}\);
+\item the early purity marks are the unconditioned marginals of \(B\) and of \((B,\mathrm{flag}_B)\) at release, both \(>\frac23-\frac1{128}\);
+\item the late purity mark is the unconditioned marginal of \((B,\mathrm{flag}_B,F,D)\) with \(F\) in a fixed pure word and \(D\) half of a Bell pair with \(\mathrm{Ref}\), giving purity \(<\frac{61}{128}\) via Proposition~\ref{sup:nf-banks} and the guarded joint bound in Table~\ref{tab:nf-lean2}.
+\end{itemize}
+
+\emph{General contexts.} For any admitted context \(c\) of the bounded catalogue and any joint input \(\mathsf X_{\rm in}\) on the formation qubits, diary, ports, and references, combining the serial bank transit and four storage guards of Proposition~\ref{sup:nf-banks} with the context's finite-precision instrument family indexed by the initial blank-register pattern (matching the exact context instrument on the faithful-blank pattern; Table~\ref{tab:nf-lean2}) sums the chronological route cost \(\le\frac1{4096}\), the bank-and-guard half trace error \(\le\frac12\cdot\frac1{64000}\), and the finite context-device tolerance to a total half trace distance strictly below \(\frac1{256}\) for every word and input.
+
+\subsection{The held memory and assembly}\label{sup:nf-held}
+
+This subsection proves item~(ii) of Proposition~\ref{P-prop:normalflux-cont} and assembles Propositions~\ref{P-prop:normalflux} and~\ref{P-prop:normalflux-cont}.
+
+\begin{proposition}[Held-memory monogamy gap]\label{sup:nf-monogamy}
+Run the programme of Section~\ref{sup:nf-prog} with the empty context, a fixed formation word (or its separately held purification), and the diary \(D\) maximally entangled with an untouched reference qubit \(\mathrm{Ref}\), setting \(d=\frac1{64000}\cdot\frac1{32(N+1)}\) for \(N\) banks. Let \(\Sigma_*=\{t=t_*\}\) be a static Cauchy slice lying strictly inside the positive idle guard after the last occupied-cell exchange and before the first delivery of any formation or diary qubit (so all field couplings lie strictly in the past of \(\Sigma_*\)), let \(\mathcal A_D\) be the type-I von Neumann algebra of all material systems holding the diary at \(\Sigma_*\), and let \(\mathcal R_*\) be the algebra generated by all four quantum fields on \(\Sigma_*\) together with any already-delivered exterior cells and other bodies. Then the unconditioned diary-cell readout \(M_D^*:M_2\to\mathcal A_D\) attains Bell overlap
+\[
+ F_{\rm mem}\ge 1-(16Nd+8d)\ge\frac{63999}{64000},
+\]
+whereas every normal unital completely positive decoder \(\Lambda^*:M_2\to\mathcal R_*\) obeys
+\[
+ F_{\rm field}(\Lambda)\le\frac32-F_{\rm mem}\le\frac{32001}{64000},\qquad F_{\rm mem}-F_{\rm field}(\Lambda)\ge\frac{15999}{32000}.
+\]
+\end{proposition}
+\begin{proof}
+\emph{The held material memory.} At \(\Sigma_*\), \(\mathcal A_D\) comprises the diary qubit cell, its failure flag, and its residual rail occupation, and the unconditioned readout \(M_D^*:M_2\to\mathcal A_D\) is defined across all outcomes without postselection. Applying Proposition~\ref{sup:nf-banks} to the maximally entangled \((D,\mathrm{Ref})\) state tensored with the actual state of the stopped ports (whose deviation \(<\frac1{20}\) from an ideal squeezed vacuum cancels identically because the comparison state carries the actual ports) gives \(F_{\rm mem}\ge 1-(16Nd+8d)\ge 1-\frac1{64000}=\frac{63999}{64000}\).
+
+\emph{Commuting field decoders and monogamy gap.} On \(\Sigma_*\), all field couplings are off, so \(\mathcal R_*\) (even though the continuum field algebra is type~III; shifting \(\phi_4\) by its classical mean \(\psi\) leaves \(\mathcal R_*\) unchanged) commutes with both \(\mathcal A_D\) and the untouched reference algebra \(\mathcal A_{\mathrm{Ref}}\cong M_2\). For any normal unital completely positive decoder \(\Lambda^*:M_2\to\mathcal R_*\), the map
+\[
+ \mathsf x\otimes\mathsf y\otimes\mathsf z\longmapsto\omega_*\bigl(M_D^*(\mathsf x)\,\mathsf y\,\Lambda^*(\mathsf z)\bigr)
+\]
+defines a bona fide three-qubit density state via its matrix units \(\omega_*(M_D^*(E_{ij})\,E^{\mathrm{Ref}}_{kl}\,\Lambda^*(E_{mn}))\), requiring no density matrix for \(\mathcal R_*\) itself. By quantum monogamy (Table~\ref{tab:nf-lean2}), the sum of the two Bell overlaps is at most \(\frac32\), yielding \(F_{\rm field}(\Lambda)\le\frac32-F_{\rm mem}\le\frac{32001}{64000}\) and \(F_{\rm mem}-F_{\rm field}(\Lambda)\ge\frac{15999}{32000}\) uniformly over all normal decoders into \(\mathcal R_*\).
+\end{proof}
+(Independently, any unconditioned native prefix ending strictly before \(D\)'s delivery has Bell overlap at most \(\frac14+e\); because both \(\frac14+e\) and \(\frac{32001}{64000}\) are upper bounds, no strict field-versus-native separation is claimed here, only the strict held-memory-versus-field gap of Proposition~\ref{sup:nf-monogamy}.)
+
+\begin{proposition}[Assembly of Propositions~\ref{P-prop:normalflux} and~\ref{P-prop:normalflux-cont}]\label{sup:nf-assembly}
+The continuum constructions of Sections~\ref{sup:nf-family}--\ref{sup:nf-held} discharge every continuum hypothesis of Propositions~\ref{P-prop:normalflux} and~\ref{P-prop:normalflux-cont} (indexed in Tables~\ref{tab:nf-lean1}--\ref{tab:nf-lean2}):
+\begin{enumerate}[label=(\roman*),itemsep=1pt]
+\item Proposition~\ref{P-prop:normalflux} follows from Proposition~\ref{sup:nf-classical} (positive five-field kinetic form and nondegenerate trapping horizon), Lemma~\ref{sup:nf-static} and~\eqref{sup:nf-load} (loaded Einstein and sourced label equations), Lemmas~\ref{sup:nf-spline}--\ref{sup:nf-moments} and Proposition~\ref{sup:nf-banks} (local tangent-vacuum early capture and serial bank transfer), Lemmas~\ref{sup:nf-work}--\ref{sup:nf-common} (word- and input-independent elastic-body source), and Lemma~\ref{sup:nf-route} (chronological multi-step routes for the Bell, purity, and general-context tables).
+\item In Proposition~\ref{P-prop:normalflux-cont}, item~(i) is proved by Lemmas~\ref{sup:nf-coef}--\ref{sup:nf-data} and Proposition~\ref{sup:nf-relstress}, item~(ii) by Proposition~\ref{sup:nf-monogamy}, item~(iii) by Lemma~\ref{sup:nf-uniform} and Proposition~\ref{sup:nf-wavemap} (outgoing algebra identification), and item~(iv) by Lemma~\ref{sup:nf-het} and the receiver Weyl disintegration~\eqref{sup:nf-disint}.
+\end{enumerate}
+\end{proposition}
+
+\subsection{Correspondence with Lean}\label{sup:nf-lean}
+
+The files are in \lean{Closure/Smoothness}. Table~\ref{tab:nf-lean1} covers items (i), (iii) and (iv) of Proposition~\ref{P-prop:normalflux-cont}, and Table~\ref{tab:nf-lean2} covers Proposition~\ref{P-prop:normalflux} and item (ii).
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.38\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}@{}}
+\caption{Correspondence with Lean for Proposition~\ref{P-prop:normalflux-cont}(i), (iii), and (iv) (Section~\ref{sup:nf}).}\label{tab:nf-lean1}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{normalflux\_cont\_i\_future\_\allowbreak weighted\_energy\_and\_null\_flux} in \lean{NormalFluxProgramme.lean} & \lean{E}, \lean{F\_out}, \lean{hineq}: \(\mathsf E\), \(\mathsf F_{\rm out}\) and \eqref{sup:nf-scalar}, with the regularity stated there. \lean{w}, \lean{s} and their integrals \lean{$\Lambda$}, \lean{S\_int}: zero, because the coefficient variation is absorbed. \lean{\_hgap} is a guard on the starting cone; the onset gap \(u_0<u_P\) is used in Proposition~\ref{sup:nf-relstress}. \\
+The tensor estimate of item (i) & Proposition~\ref{sup:nf-relstress}. It is not part of the scalar Lean theorem. \\
+\lean{news\_bounds} in \lean{NormalFluxNews.lean} & \lean{hs}: \eqref{sup:nf-delta}. \lean{q}, \lean{R}: compact data, dense in \(X\) with the norm \(\mathcal E_0^{1/2}\), and the map \(R\). \lean{$\gamma$}, \lean{hH}, \lean{hwork}, \lean{hbal}: Lemma~\ref{sup:nf-uniform}. \\
+\lean{cook\_return} & \lean{z}, \lean{hz}: \(z_\tau\) and its convergence in \(X\). \lean{dual}, \lean{hdual}: \(\sigma(\cdot,z_\tau)\) and convergence in \(Y\). \lean{htrace}, \lean{hshell}: the two pairings in the proof of Proposition~\ref{sup:nf-wavemap}. \lean{test}, \lean{deriv}: \(G\) and \(\partial_uG\). \\
+\lean{\_hCCR}, \lean{\_h0}, \lean{\_hstar}, \lean{\_h$\sigma$} & \(\mathsf W(-QG)\), with \(\mathsf W(z)=\exp(i\sigma(\Phi,z))\), and Proposition~\ref{sup:nf-wavemap}. The map \(G\mapsto-QG\) is symplectic, as \(Q\) is; the affine phase is \(-\Psi_0\int G\). \\
+\lean{HalfPrimitive} in \lean{NormalFluxNewsDomain.lean} & A condition on the news \(\partial_uG\), which the derivative of a waveform \(G\in C_c^\infty\) satisfies. \\
+\lean{terminal\_entropy}, \lean{qVar}, \lean{pVar}, \lean{allowance}, \lean{WeylDisintegration} in \lean{NormalFluxSqueeze.lean} & \lean{hn}, \lean{hu}, \lean{hw}: outgoing pair normalization (\(c=1\)) and installed profile allowance; \lean{qVar}/\lean{pVar}: quadrature variances \(v_{q,l}, v_{p,l}\); \lean{h$_1$}, \lean{h$_2$}, \lean{ht$_1$}, \lean{ht$_2$}: the two oscillators and their squeezes; \lean{hp}, \lean{hprob}, \lean{hfield}: Weyl disintegration \eqref{sup:nf-disint}; \lean{$\rho$}, \lean{hd}: native output and \(d_{\rm out}\). \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.38\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}@{}}
+\caption{Correspondence with Lean for Proposition~\ref{P-prop:normalflux} and Proposition~\ref{P-prop:normalflux-cont}(ii) (Section~\ref{sup:nf}).}\label{tab:nf-lean2}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{Annulus}, \lean{crossing} in \lean{NormalCollarRoot}; \lean{Trapping} in \lean{NormalCollarTrapping} & The bounds on \(\alpha,\beta\) and their first derivatives on \([1,\frac54]\) independent of \(\delta\), and the nondegenerate marginal sphere at \(r_*\). \\
+\lean{residual}, \lean{one\_scale}, \lean{budget} in \lean{NormalCollarKinetic} & \lean{z} \(=m_0/r\), the two losses \lean{h}, \lean{hs}, \lean{ht} of Proposition~\ref{sup:nf-classical} with their choice order, and \lean{htensor}: \eqref{sup:nf-load}. \\
+\lean{einstein}, \lean{positive\_five}, \lean{sourced} in \lean{NormalCollarFiveFields} & \eqref{sup:nf-KE} with the load, positivity of the five-field kinetic form, and the sourced label equations via Noether's identity, matter/body equations, and Bianchi (\lean{ward}, \lean{other}, \lean{bianchi}). \\
+\lean{NormalProgrammeDriven}, \lean{NormalProgrammeCompression} & Co-located dual-rail compression of linear and quadratic expectations on the one-excitation bank code (Lemma~\ref{sup:nf-common}). \\
+\lean{NormalProgrammeClock} (\lean{Powered.internal}, \lean{work}, \lean{protected\_mass}), \lean{NormalProgrammeCopy} (\lean{Powered.copy\_mean}) & Field-off single-Hermitian-generator fuel-clock compensation and zero-mean diagonal-target copies (Lemma~\ref{sup:nf-common}); elastic rest-metric and positive square guide dynamics are in Lemma~\ref{sup:nf-work}. \\
+\lean{Resource} (\lean{x}, \lean{V}, \lean{V$_0$}, \lean{p}, \lean{localScale}, \lean{distribution}, \lean{moment}, \lean{vacuum}) in \lean{NormalProgrammeStop} & Lemma~\ref{sup:nf-early}: local Hadamard tangent-vacuum instrument at \(r_*\) on \(\phi_1\). \\
+\lean{Chain} (\lean{read}, \lean{move}, \lean{field}, \lean{vary}, \lean{blank}, \lean{gate}) in \lean{NormalProgrammeChain}; \lean{Execution}/\lean{Sequence}/\lean{Change} in \lean{NormalProgrammeScript} & Chronological multi-step physical schedules and finite-reference cutoff sequences (Lemma~\ref{sup:nf-route}). \\
+\lean{Route.seq}/\lean{issue}/\lean{pass}/\lean{pad}, \lean{Runs} in \lean{NormalProgrammeBill}; \lean{normal} in \lean{NormalProgrammeSight}; \lean{Restricted.finite}/\lean{warm}/\lean{gate} in \lean{NormalProgrammeChannel} & Multi-step chronological error accounting with actual step gains \(a\), entrywise normal-state convergence, and padding only from actual step count \(n\) to the common cap (Lemma~\ref{sup:nf-route}). \\
+\lean{programme}, \lean{padding}, \lean{price} in \lean{NormalProgrammeContexts}; \lean{Guarded.joint} in \lean{NormalProgrammeGuarded} & Exact schedule lengths (\(196\), \(9069\), \(141\), \(282\), \(423+141\mathsf f\), context budget \(520\,L_{\rm cat}+141n\) with \lean{lim.length} \(=L_{\rm cat}\)) and joint early/late bounds via Proposition~\ref{sup:nf-banks}. \\
+\lean{Console.original} (\lean{Transit}, \lean{Guard}, \lean{B j}) in \lean{NormalProgrammeJointInput} & General context return on \(\mathsf X_{\rm in}\) combining serial bank transit, four storage guards, and faithful-blank context instruments. \\
+\lean{Stage} (\lean{kick}, \lean{inputScale})/\lean{Rows} in \lean{HeldStage}; \lean{Stage.Fields} (\lean{qGain}, \lean{pGain}, \lean{rowGain}, \lean{profile}, \lean{profileRow}, \lean{outgoing}, \lean{outgoingRow}, \lean{pieces}, \lean{response}, \lean{localMoment}, \lean{receiver}, \lean{travel}, \lean{force\_eq}) in \lean{HeldFiltered}; \lean{emitted}/\lean{bracket} in \lean{HeldCalibration} & Curved s-wave timelike bracket, two QND shear gates \eqref{sup:nf-write}, radial tail decay, and nontrivial fanout, profile, outgoing-shell, piece-count \(M\), response-matrix \((S_{la})\), and local-moment \(V_{\rm sum}\) calibration fields (Lemmas~\ref{sup:nf-twoptr}--\ref{sup:nf-moments}). \\
+\lean{pointer}/\lean{fan}/\lean{fan\_cost}/\lean{noise}/\lean{receive} in \lean{HeldNoise}; \lean{Passage}/\lean{Price}/\lean{one\_bank}/\lean{serial} in \lean{HeldSerial} & One-pass two-pointer receiver noise \eqref{sup:nf-recv} and eight chronological replacements per bank (purified vector shift \(<8d\) per bank, Lemmas~\ref{sup:nf-twoptr}--\ref{sup:nf-moments} and Proposition~\ref{sup:nf-banks}). \\
+\lean{Exhaust}/\lean{kept} in \lean{HeldNormal}; \lean{Guard}/\lean{dial}/\lean{test\_bound}/\lean{final\_error} in \lean{HeldStorage} & Normal-state Fock-cutoff limit for occupied-cell exchange and four final storage guards (Proposition~\ref{sup:nf-banks}). \\
+\lean{before\_release} in \lean{HeldReturn} & Section~\ref{sup:nf-held}: type-I material readout \(M_D^*\) vs.\ arbitrary normal field decoder \(\Lambda^*\) into \(\mathcal R_*\) on the idle static slice \(\Sigma_*\). \\
+\bottomrule
+\end{longtable}
+\end{center}

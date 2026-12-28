@@ -1,0 +1,153 @@
+{
+  "schema": "bh-bms-truncation-results-v1",
+  "milestone": "P8.BMS",
+  "criterion": "Declared edge-mode count/group law, action adapter and limit proved; finite cyclic witness alone not identification.",
+  "scientific_status": "Actual spherical edge-function finite automaton, full minimum-rank translation local group, growing-window uniform return to smooth BMS supertranslation actions, and SAME finite-source P3>0/EPR0 protocol. Kinematic action/limit and finite stationary entropy are distinct proved payloads.",
+  "domain": "Actual unit sphere in Euclidean R3, concrete smooth half-turn, finite invariant1/(j+1)-nets with moved anchors; full edge-function ZMod(2*(j+1)^2+1) memory and hard Bool sector; exact affine translation/rotation monoid. Every genuine manifold-smooth real parameter, with uniform C0 action limit via continuous completion.",
+  "claims": [
+    {
+      "id": "actual_sphere_and_smooth_parameters",
+      "roots": [
+        "SixBirdsBH.SoftHair.BMS.ambientHalfTurn_norm",
+        "SixBirdsBH.SoftHair.BMS.sphereHalfTurn_smooth",
+        "SixBirdsBH.SoftHair.BMS.sphereHalfTurn_isometry",
+        "SixBirdsBH.SoftHair.BMS.edgeSamples_cover",
+        "SixBirdsBH.SoftHair.BMS.sigma_apply",
+        "SixBirdsBH.SoftHair.BMS.sigma_moved",
+        "SixBirdsBH.SoftHair.BMS.smoothToContinuous_injective",
+        "SixBirdsBH.SoftHair.BMS.nonrigidParameter_nonconstant",
+        "SixBirdsBH.SoftHair.BMS.nonrigidParameter_rotation"
+      ],
+      "return": "The sample geometry is the actual compact S2. Its finite permutation is the restricted physical half-turn with moved east/west points. The smooth manifold parameter subgroup is explicit and injects into its continuous completion. A constructed smooth coordinate function is nonconstant and changes sign under rotation."
+    },
+    {
+      "id": "full_minimum_rank_memory_group",
+      "roots": [
+        "SixBirdsBH.SoftHair.BMS.affine_comp",
+        "SixBirdsBH.SoftHair.BMS.affine_bijective",
+        "SixBirdsBH.SoftHair.BMS.minimumData",
+        "SixBirdsBH.SoftHair.BMS.translationGroup_at_minimum",
+        "SixBirdsBH.SoftHair.BMS.translationGroup_card",
+        "SixBirdsBH.SoftHair.BMS.truncation_kernel_coherent",
+        "SixBirdsBH.SoftHair.BMS.truncationGroup_card",
+        "SixBirdsBH.SoftHair.BMS.group_size_strictly_grows",
+        "SixBirdsBH.SoftHair.BMS.truncationGroup_size_limit"
+      ],
+      "return": "The admitted monoid is exactly affine translations/half-turn pullbacks. The ENTIRE edge function translation group is an explicit local group at actual minimum rank, cardinal q^(edge count), strictly growing in the declared count. Actual stage group sizes diverge. This is not identification from one finite cyclic witness or an arbitrary all-permutation monoid."
+    },
+    {
+      "id": "earned_scalar_window_and_no_global_hom",
+      "roots": [
+        "SixBirdsBH.SoftHair.BMS.Window.centered_of_bound",
+        "SixBirdsBH.SoftHair.BMS.Window.encode_error",
+        "SixBirdsBH.SoftHair.BMS.Window.add_encode_exact",
+        "SixBirdsBH.SoftHair.BMS.Window.neg_encode_exact",
+        "SixBirdsBH.SoftHair.BMS.Window.eventual_uniform_error",
+        "SixBirdsBH.SoftHair.BMS.Window.finite_real_hom_zero"
+      ],
+      "return": "Independent N=j+1 and q=2N^2+1 fix the window. Centered ZMod decoding with spacing1/N has error<=1/N under explicit amplitude guards. Finite addition/inverse return to real ones only on an earned no-wrap domain; every fixed bounded field eventually qualifies. Every exact finite additive-group-to-real homomorphism is zero, blocking the global relabeling shortcut."
+    },
+    {
+      "id": "actual_spherical_uniform_action_return",
+      "roots": [
+        "SixBirdsBH.SoftHair.BMS.reconstruct_sample",
+        "SixBirdsBH.SoftHair.BMS.reconstruct_rotation",
+        "SixBirdsBH.SoftHair.BMS.reconstruct_error",
+        "SixBirdsBH.SoftHair.BMS.quantized_uniform_return",
+        "SixBirdsBH.SoftHair.BMS.smooth_supertranslation_return",
+        "SixBirdsBH.SoftHair.BMS.decoded_add_uniform_return",
+        "SixBirdsBH.SoftHair.BMS.decoded_neg_uniform_return",
+        "SixBirdsBH.SoftHair.BMS.decoded_action_uniform_return",
+        "SixBirdsBH.SoftHair.BMS.decoded_composition_action_return",
+        "SixBirdsBH.SoftHair.BMS.decoded_inverse_action_return"
+      ],
+      "return": "Symmetrized actual nearest-sample reconstruction is sample-exact, real-additive and exactly half-turn compatible, with both angular distances proved. It returns all continuous parameters uniformly and hence every explicit smooth physical parameter. Actual finite composition and inverse return the real retarded-time action uniformly over angle and all starting u. The declared topology is C0; finite reconstructed fields need not be smooth."
+    },
+    {
+      "id": "same_memory_vacuum_action_and_predictive_split",
+      "roots": [
+        "SixBirdsBH.SoftHair.BMS.finite_memory_vacuum_return",
+        "SixBirdsBH.SoftHair.BMS.finite_memory_rotation_return",
+        "SixBirdsBH.SoftHair.BMS.actual_current_predictive_split"
+      ],
+      "return": "The actual finite automaton translation on encoded C, followed by its actual sphere decoder, converges uniformly to the physical C->C+f action. An actual current-equal pair has future arrival0 versus1/N>0 at the same spherical anchor. Group nontriviality alone is not substituted for predictive distinction."
+    },
+    {
+      "id": "same_source_protocol_and_zero_finite_entropy",
+      "roots": [
+        "SixBirdsBH.SoftHair.BMS.Protocol.phaseKernel_mechanism",
+        "SixBirdsBH.SoftHair.BMS.Protocol.phaseMove_admitted",
+        "SixBirdsBH.SoftHair.BMS.Protocol.phaseMove_current_trivial",
+        "SixBirdsBH.SoftHair.BMS.Protocol.autonomous_reversible_stationary",
+        "SixBirdsBH.SoftHair.BMS.Protocol.commutator_entry",
+        "SixBirdsBH.SoftHair.BMS.Protocol.exact_protocol_separation",
+        "SixBirdsBH.SoftHair.BMS.stage_protocol_return"
+      ],
+      "return": "Actual angular and symmetric plus/minus single-edge kernels are stochastic, current-trivial admitted actions with constructed uniform detailed balance. The SAME autonomous fair clock/state lift has commutator P3=1/2>0, zero extended EPR and zero path-reversal KL for every horizon, at every finite stage. The old independent four-state P3 witness is not used."
+    },
+    {
+      "id": "original_consuming_root",
+      "roots": [
+        "SixBirdsBH.SoftHair.BMS.actual_BMS_truncation_return"
+      ],
+      "return": "The root joins actual full minimum-rank group/current data, stage growth, every physical smooth parameter return, actual same-memory vacuum action, and SAME-source finite P3/EPR/path-KL results. The classical group/action recognition is primary-sourced; no greybody, charge, dynamical Einstein or normalized continuum-stationary-law conclusion is inserted."
+    }
+  ],
+  "mechanization": {
+    "new_modules": 6,
+    "new_public_theorems": 145,
+    "new_explicit_roots": 214,
+    "main_endpoint": "SixBirdsBH.SoftHair.BMS.actual_BMS_truncation_return",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "boundary": "New actual sphere/smooth group/net, minimum-rank finite group, scalar no-wrap, true uniform limits, same source protocol and consuming instantiation are kernel checked. Accepted memory/protocol generic proofs carry as imports. General JSON/Python semantics and external gravitational charge/scattering recognition are not newly kernel formalized."
+  },
+  "finite_evidence": {
+    "certificate": "certificates/bms_truncation_v1.json",
+    "receipt": "review/execution/P8_BMS_v01/BMS_RETURN_a1.json",
+    "producer": "src/six_birds_bh/bms_truncation.py",
+    "checker": "scripts/check_bms_truncation.py",
+    "counts": {
+      "scales": 3,
+      "exhaustive_protocol_states": 70956,
+      "exhaustive_protocol_directed_edges": 177390,
+      "same_source_P3_EPR_returns": 3,
+      "scalar_action_returns": 6,
+      "wrap_controls": 3,
+      "corruptions_rejected": 18,
+      "checker_graph_enumerations": 3,
+      "old_model_runs": 0
+    },
+    "scope": "Exact q3/33/129 paired actual east/west sphere orbit instances of the generic automaton/window. Producer sparse quarter-weights and independent checker four-coin mechanism exhaust the new finite sources; checker caches each graph once for mutations. They do not execute the canonical noncomputable compact sphere net or prove its infinite uniform limit. That role is separately supplied by Lean. Actual commutator/strobe/current/predictive/quantization/rotation/inverse/wrap and finite-stationary-window roles are checked."
+  },
+  "primary_sources": "docs/sources/P8_BMS_SOURCES.json",
+  "proof_note": "review/work/P8_BMS/Return.md",
+  "retained_original_obligations": [
+    {
+      "consumer": "P8.GREYBODY",
+      "status": "planned",
+      "obligation": "Physical greybody transmission/scattering matrices and compatible soft-mode action; neither follows from the group classification or kinematic action."
+    },
+    {
+      "consumer": "P9.TRANSLATION/P9.RESIDUE",
+      "status": "unproved",
+      "obligation": "Actual physical observer/operation/resources/J_D and charge/scattering/Einstein/Bondi/global/evaporation recognition where needed. The hard-sector and vacuum-field action is the declared kinematic source; actual physical news/dynamics is not derived."
+    },
+    {
+      "consumer": "P9.TRANSLATION/P9.RESIDUE",
+      "status": "not_delivered_by_this_payload",
+      "obligation": "No normalized infinite-window continuum stationary probability or continuum entropy-production limit is supplied. Zero EPR/path-KL is proved for every finite constructed stationary protocol; the separately proved limit is the uniform action limit."
+    },
+    {
+      "consumer": "scope_boundary",
+      "status": "not_claimed",
+      "obligation": "No Fr\u00e9chet/smooth-derivative, charge, greybody spectrum, Planck/area edge count, information-paradox solution or infalling experience follows from this kinematic finite-to-continuum group/action result."
+    }
+  ],
+  "novelty": "unverified; standard kinematic BMS definitions are primary-source recognition, not a new theory of asymptotic gravity. New local contribution is the explicit constructed bridge and checked consuming return.",
+  "accepted_reviews_repeated": false,
+  "old_models_or_canonical_build_repeated": false
+}

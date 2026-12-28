@@ -1,0 +1,156 @@
+{
+  "bytes": 287860,
+  "copied_utc": "2026-11-10T10:55:07.118861+00:00",
+  "file_count": 8,
+  "files": [
+    {
+      "accepted_source_bindings": [
+        "/mnt/8tb/six-birds-qg-gr/tmp/p3989_c2_borel_parent_ROOT_20261101_002/sources/SixBirdsQGGR/Continuum/AnalyticBorelVolume.lean"
+      ],
+      "imports": [
+        "Mathlib",
+        "Lean.Util.CollectAxioms"
+      ],
+      "module": "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/AnalyticBorelVolume.lean",
+      "sha256": "b6ebb3c64254151ea6457df5bb6afcc13212c173c4b764f785d743dc56f3f703",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/AnalyticBorelVolume.lean"
+    },
+    {
+      "accepted_source_bindings": [
+        "/mnt/8tb/six-birds-qg-gr/tmp/p3996_c2_lorentzian_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/LorentzianTargets.lean"
+      ],
+      "imports": [
+        "Mathlib",
+        "Lean.Util.CollectAxioms",
+        "SixBirdsQGGR.Continuum.AnalyticBorelVolume"
+      ],
+      "module": "SixBirdsQGGR.Continuum.LorentzianTargets",
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/LorentzianTargets.lean",
+      "sha256": "b25fe0a2bb9c79eed9a462614788fabc819842121281f909de3f4abfedeafc3a",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/LorentzianTargets.lean"
+    },
+    {
+      "accepted_source_bindings": [
+        "/mnt/8tb/six-birds-qg-gr/tmp/p4062_c2_kruskal_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/KruskalTargets.lean"
+      ],
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.LorentzianTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalTargets",
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalTargets.lean",
+      "sha256": "cad6461e03d8a1e8cdfab7e895927c87b8c97c7c85e0e280d4dcdfb2885a95dd",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalTargets.lean"
+    },
+    {
+      "accepted_source_bindings": [
+        "/mnt/8tb/six-birds-qg-gr/tmp/p4075_c2_full_sphere_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/GlobalSphereKruskal.lean"
+      ],
+      "imports": [
+        "Mathlib",
+        "Mathlib.Geometry.Manifold.Instances.Sphere",
+        "SixBirdsQGGR.Continuum.KruskalTargets"
+      ],
+      "module": "SixBirdsQGGR.Continuum.GlobalSphereKruskal",
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/GlobalSphereKruskal.lean",
+      "sha256": "8ae7214f458be555d7de8d7b2c51a098911489e8589fd2156619cb3b90d46ba3",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/GlobalSphereKruskal.lean"
+    },
+    {
+      "accepted_source_bindings": [
+        "/mnt/8tb/six-birds-qg-gr/tmp/p4088_c2_global_sphere_volume_parent_ROOT_20261101_001/sources/SixBirdsQGGR/Continuum/GlobalSphereVolume.lean"
+      ],
+      "imports": [
+        "Mathlib",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Function.Jacobian",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "SixBirdsQGGR.Continuum.GlobalSphereKruskal"
+      ],
+      "module": "SixBirdsQGGR.Continuum.GlobalSphereVolume",
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/GlobalSphereVolume.lean",
+      "sha256": "b272fa1a4ca91303a31829f667e0a95bbde922025c5ab965b29f20dcd7f73641",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/GlobalSphereVolume.lean"
+    },
+    {
+      "accepted_source_bindings": [
+        "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/EFGlobalVolume.lean"
+      ],
+      "imports": [
+        "Mathlib",
+        "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+        "SixBirdsQGGR.Continuum.GlobalSphereKruskal",
+        "SixBirdsQGGR.Continuum.GlobalSphereVolume"
+      ],
+      "module": "SixBirdsQGGR.Continuum.EFGlobalVolume",
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/EFGlobalVolume.lean",
+      "sha256": "daf6822bc6ff2efe85aee0a24adfd9dae44c582937645f0b3d91c64979274760",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/EFGlobalVolume.lean"
+    },
+    {
+      "accepted_source_bindings": [
+        "/home/repos/six-birds-qg-gr/review_2026/execution/p4860_c2_native_order_owner/KruskalCausalBridges.lean"
+      ],
+      "imports": [
+        "SixBirdsQGGR.Continuum.GlobalSphereKruskal"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalCausalBridges.lean",
+      "sha256": "04b7f3b016052fd8941f46e890f8d3235059b8a3d62a2d31b858bdec08f9ea60",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalCausalBridges.lean"
+    },
+    {
+      "accepted_source_bindings": [],
+      "imports": [
+        "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+        "SixBirdsQGGR.Continuum.GlobalSphereVolume"
+      ],
+      "module": "SixBirdsQGGR.Continuum.KruskalNativePatches",
+      "path": "lean/vendor/qggr/SixBirdsQGGR/Continuum/KruskalNativePatches.lean",
+      "sha256": "f0c1cce9c484ab0b1cd4fbcd0fba3f7bdd80b2f870bec102751260ab637a75a2",
+      "upstream_path": "/home/repos/six-birds-qg-gr/lean/SixBirdsQGGR/Continuum/KruskalNativePatches.lean"
+    }
+  ],
+  "license": "Source root has no LICENSE file; retain original Six Birds QG-GR ownership and source text. No new license assertion. Local research copies authorized by the repository task.",
+  "local_config_sha256": {
+    "lean/lake-manifest.json": "d260b0201469b0220144ac0eab1902b9702e8cbd75fe765cce1d3ed2ce90dfbe",
+    "lean/lakefile.toml": "ef46978daf354df978b928ba1db508418614b49e83171eb13130f6e33c8d21df",
+    "lean/lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+  },
+  "new_original_task_credit": 0,
+  "old_vendored_files_modified": false,
+  "roots": [
+    "SixBirdsQGGR.Continuum.EFGlobalVolume",
+    "SixBirdsQGGR.Continuum.KruskalNativePatches"
+  ],
+  "schema": "bh-vendored-c2-schwarzschild-source-v1",
+  "scope": "Exact Schwarzschild/Kruskal native target metric, EF/S2/measure transition and declared native patch cover; not Kerr, evaporation, physical Hawking, area entropy or capacity budget identification.",
+  "sibling_mutated": false,
+  "source_receipts": [
+    {
+      "path": "/home/repos/six-birds-qg-gr/review_2026/execution/p4094_c2_ef_global_volume_completion/ROOT_C2_ACTUAL_EF_GLOBAL_VOLUME_PROOF_RECEIPT.json",
+      "sha256": "5c2e4a31b2d0f72aa14562d27237261e461ae7efea9ba15811d3800694280085"
+    },
+    {
+      "path": "/home/repos/six-birds-qg-gr/review_2026/execution/p4920_c2_native_patch_owner/ROOT_C2_NATIVE_PATCH_COVER_PROOF_RECEIPT.json",
+      "sha256": "05b10ed6ba64b09e14c101401d54ace86c1df044838ff6a4fb18ee56b6e6b0e9"
+    }
+  ],
+  "status": "exact_source_copied_local_kernel_check_pending",
+  "topological_order": [
+    "SixBirdsQGGR.Continuum.AnalyticBorelVolume",
+    "SixBirdsQGGR.Continuum.LorentzianTargets",
+    "SixBirdsQGGR.Continuum.KruskalTargets",
+    "SixBirdsQGGR.Continuum.GlobalSphereKruskal",
+    "SixBirdsQGGR.Continuum.GlobalSphereVolume",
+    "SixBirdsQGGR.Continuum.EFGlobalVolume",
+    "SixBirdsQGGR.Continuum.KruskalCausalBridges",
+    "SixBirdsQGGR.Continuum.KruskalNativePatches"
+  ],
+  "upstream_config_sha256": {
+    "lake-manifest.json": "173bf6e8c45e3c92d19e99ff4dad912afd5c50c3526fd365dc5c02f7f1e71355",
+    "lakefile.toml": "b737215e7a223fc0e50f68edb3de4e5f27bca3074d5aaf45a4c9124946d1f658",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+  }
+}

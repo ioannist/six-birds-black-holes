@@ -1,0 +1,316 @@
+% Sources: CLAIMS C-31-C-34, C-03, C-05; OUTLINE U10.0-U10.4.
+\section{The singularity}\label{sec:s10}
+
+% --- U10.0: the question, the circuit and history recalled, the plan. Rows: --.
+Classical general relativity predicts that some geodesics end, and the singularity puzzle asks what
+happens there and whether quantum effects or evaporation change the prediction. A finite answer
+cannot reach the singularity itself. It can bound how long specified objects stay present in a model,
+how strongly states concentrate in a cell, and how closely calibrated samples approach an excluded
+endpoint. Alongside these, the section gives stationary inextendibility results and an obstruction on
+a high-curvature source.
+
+In the terms of the opening question of Section~\ref{sec:s01}, the five-qubit circuit's finite results
+assign the singularity to none of the three sources of failure. This section follows a three-step arc.
+Section~\ref{sec:s10-lifetime} proves finite lifetime and anti-localization limits on token and
+growing-cell carriers, and Section~\ref{sec:s10-sampling} uses calibrated Schwarzschild sampling to
+show that vanishing capacity does not prevent diverging Born-weighted curvature.
+Section~\ref{sec:s10-stationary} establishes global Kruskal and Kerr inextendibility, complemented by
+a Type-A anomaly obstruction on an earlier high-curvature branch (Appendix~\ref{sec:s10-typea}).
+
+The five-qubit circuit has two restricted singularity readouts (Theorem~\ref{thm:one},
+Table~\ref{tab:readouts}), testing finite operational analogs of an endpoint. First, from cut~4, when
+\(\wire{B}\) leaves and \(\wire{A}\) stays, \(\wire{A}\) and \(\wire{B}\) no longer share the hole;
+this wire readout is not an instance of the token models of Section~\ref{sec:s10-lifetime}.
+
+Second, at cut~1 on classical inputs with formation label \(00\), the marginal of
+\(\wire{L},\wire{A},\wire{D}\) is read across four cells. Its localization index is \(1/4\) and both
+capacities are \(1/2<1\), so no nonzero vector in the declared rank-two span is a one-cell needle. We
+call this the circuit's \defterm{anti-localization bound}. Neither readout is a singularity;
+Section~\ref{sec:s10-sampling} contrasts anti-localization directly with Schwarzschild curvature
+sampling.
+
+The four-dimensional history has a high-curvature event (Theorem~\ref{thm:history};
+Section~\ref{sec:s04-geometry}), on each sufficiently small member of the selected family (Lean-focused, with continuum steps in the proof supplement), with an engineered
+source and prescribed late mass loss. The reference infaller meets scalar curvature of one in Planck units and radial tidal stretching.
+From the specified outward-displaced data, at zero initial radial Fermi velocity, a radial
+geodesic reaches the outer edge of the strip when the padded plateau is long enough for those data. Yet
+the history is future causally geodesically complete with no permanent event horizon;
+Section~\ref{sec:s04-geometry} explains how this sits with Penrose's theorem.
+
+The section's results live on four kinds of carrier. Section~\ref{sec:s10-lifetime} gives lifetime
+and localization tests on finite token models and growing carriers. Section~\ref{sec:s10-sampling}
+samples a calibrated Schwarzschild source up to an excluded endpoint. Section~\ref{sec:s10-stationary}
+places that source, and separately the Kerr geometry, in their full stationary spacetimes and proves
+them inextendible. Appendix~\ref{sec:s10-typea} gives the Type-A anomaly obstruction on an earlier
+high-curvature branch.
+
+% --- U10.1: finite lifetime and localization tests. Rows: C-31.
+\subsection{Finite lifetime and localization tests}\label{sec:s10-lifetime}
+
+In black-hole evaporation, an interior capability whose production or renewal consumes a finite area
+supply cannot be renewed once that area expires, persisting for at most its own remaining lifetime.
+Can a capability survive forever in a finite model once what it depends on has expired? In finite token
+models the answer is no, under stated conditions.
+
+\begin{definition*}[Terms of Proposition~\ref{prop:lifetime}]\leavevmode
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item A \defterm{producer} is a rule that outputs a token; its \defterm{realized premises} are its
+declared premises together with its designated realizer, a token that must be present alongside them.
+\item An empty \defterm{external contract} supplies no tokens at any round.
+\item The \defterm{area token} is the designated area capability, and its \defterm{seed lifetime} is
+its initial remaining lifetime, zero if absent at the start.
+\item A \defterm{target} is a designated capability whose presence is tested, and its
+\defterm{lifetime} is the number of rounds it stays present once produced.
+\item An \defterm{admissible policy} chooses enabled rules subject to the \defterm{firing bound}, the
+largest number of rules that may fire in one round.
+\end{itemize}
+\end{definition*}
+
+\begin{proposition}[Finite capability lifetime]\label{prop:lifetime}
+\grade{Lean-core, with exact code control}
+Assume an empty external contract, no producer of the area token, and that token a realized premise of
+every target producer. Let \(s\) be the area token's seed lifetime and \(\ell\) the lifetime of a
+target. Then from round \(s+\ell\) on the target is absent, permanently, under every admissible finite
+policy and firing bound.
+\end{proposition}
+
+Once the area seed expires, no rule that produces a target can fire, and any target still present runs
+out within its own lifetime. Exact code rechecks the attained control where the target is last present
+at round~2 and absent from round~3 (Figure~\ref{fig:lifetime}(a)). If a target could be supplied from
+outside, or produced without the live area token, the proof would give no cutoff. Angeli, De Leenheer
+and Sontag show that an empty siphon stays empty in a Petri net~\cite{angeli2007petri}, and in the
+P-time nets of Boucheneb and Barkaoui expired tokens die~\cite{boucheneb2010interleaving}.
+
+A second operational proxy asks whether an interior state concentrates into one cell (a finite analog
+of pointwise blow-up) or whether a directional contrast survives in a limit. On the growing carrier,
+unit-norm state vectors converge coordinatewise to zero; on the fixed-size carrier, the two unnormalized
+fields converge to the all-ones vector. Localization is tested on these separate growing and fixed-size cell carriers.
+
+\begin{definition*}[Terms of Proposition~\ref{prop:localization}]\leavevmode
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item The \defterm{localization index} is the largest fraction of squared norm that a nonzero vector
+of the route span can put in one cell, and a \defterm{needle} is a nonzero vector supported wholly in
+one cell.
+\item The \defterm{signed contrast} of part~(iii) reads one vector at a time across the two sites
+\(\sigma_1,\sigma_2\) of cell~\(0\). In the fixed-size eight-site example, \(x_{0,\sigma_1},x_{0,\sigma_2}\) are the two first-cell
+amplitudes of the perturbed vector sequence at step \(j\), with \(\delta_j=1/(j+1)\). On the growing
+\(2K\)-site carrier, \(z_{0,\sigma_1},z_{0,\sigma_2}\) are the two first-cell amplitudes of the
+normalized route vector, with \(\delta=1/K\) and \(c_K=(K+\delta^2)/(2\delta)\). Their contrasts are
+\begin{equation}
+\frac{x_{0,\sigma_1}-x_{0,\sigma_2}}{2\delta_j},
+\qquad
+c_K\bigl(|z_{0,\sigma_1}|^2-|z_{0,\sigma_2}|^2\bigr),
+\end{equation}
+an amplitude difference and an observable expectation, each taking values \(+1\) and \(-1\) on the
+two perturbed histories.
+\end{itemize}
+\end{definition*}
+
+\begin{proposition}[Anti-localization, coherent needles and limit contrast]\label{prop:localization}
+\grade{Lean-core; Lean-focused for the fixed-size example in (iii)}
+\begin{enumerate}
+\item[(i)] For the stated cells of equal size, symmetric capacity below one rules out a needle. In
+the rank-two family with \(K\) cells of two sites each, the localization index is \(1/K\) and both the
+cell-trace and the symmetric capacity are \(2/K\).
+\item[(ii)] In a separate family, two routes each have localization index and symmetric capacity
+tending to zero, and the squared norm of the difference of their normalized vectors also tends to
+zero. Yet their coherent span contains a needle at every level.
+\item[(iii)] In a fixed-size example, two sequences of vectors converge to the vector of all ones while
+a signed quantity computed from them, their signed contrast, differs. On the separate growing carrier,
+the normalized vectors, padded with zeros, converge to zero in every fixed coordinate and still have
+different signed readings. The limit alone therefore does not determine the signed quantity; recording
+the limit and that quantity together determines it exactly.
+\end{enumerate}
+\end{proposition}
+
+These are separate mechanisms, each on its finite or growing carrier; Appendix~\ref{app:i} proves
+Propositions~\ref{prop:lifetime} and~\ref{prop:localization}. Part~(i) contrasts with item~(iv) of
+Proposition~\ref{prop:companions} (Appendix~\ref{sec:s02-morelimits}): at fixed \(n\) that item gives
+the floor \(2^{-n}\), whereas the rank-two family reaches \(1/K\to 0\) as cells are added
+(Figure~\ref{fig:lifetime}(b)). Part~(ii) shows that two routes can each be diffuse while a coherent
+combination of them is completely localized, and part~(iii) shows that a limit can lose a signed
+quantity unless that quantity is recorded alongside it.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig9_lifetime.pdf}
+\caption{\textbf{Expired area tokens force target extinction; adding cells dilutes every vector of the
+rank-two family.} (a) Proposition~\ref{prop:lifetime}: under an empty external contract with no area
+producer and with that token a realized premise of every target producer, no target rule fires from
+round~\(s\) on, so targets are absent from round \(s+\ell\) on. (b) Proposition~\ref{prop:localization}(i):
+in the \(K\)-cell rank-two family, the localization index \(1/K\) already excludes needles at \(K=2\)
+(where both capacities equal \(1\)), and from \(K\ge 3\) the capacities \(2/K\) fall strictly below
+\(1\). Lean-core.}
+\label{fig:lifetime}
+\end{figure}
+
+% --- U10.2: calibrated Schwarzschild sampling and the excluded endpoint. Rows: C-32.
+\subsection{Calibrated Schwarzschild sampling and the excluded endpoint}\label{sec:s10-sampling}
+
+How close can a finite sampler get to the singularity of a classical Schwarzschild null ray? The fixed
+policy of \defterm{calibrated Schwarzschild sampling} records point, metric, tangent and frame along
+one ingoing radial null geodesic, in a regular angular chart, at fixed angular coordinates away from
+the poles. Let \(M\) be the Schwarzschild mass and \(r_{\rm init}\) the starting interior areal radius, with
+\(0<r_{\rm init}<2M\) (distinct from the Schwarzschild radius \(2M\)). The Killing energy
+\(E_{\rm K}>0\) of the ray fixes the normalization of its affine parameter \(\lambda\) so that the
+areal radius is \(r_{\rm init}-E_{\rm K}\lambda\). For radial spacing \(\delta_{\rm s}>0\), the
+policy keeps exactly the mesh samples of positive radius, spaced \(\delta_{\rm s}/E_{\rm K}\) in
+affine parameter.
+
+The \defterm{excluded endpoint} is \(r=0\), at
+\(\lambda=r_{\rm init}/E_{\rm K}\). We write \(\lambda_{\rm last}\) for the affine parameter of the last
+retained sample. For the curvature readout, the samples are grouped into radial cells, one per geometric sample, each with two internal model
+sites. A
+\defterm{route} is a specified normalized vector over the sample sites, and its density is the pure
+state of that vector. The Born probability of a cell is the squared norm the vector puts there. Two such
+routes are specified. The smooth comparison density sits at one site of the second radial cell, the
+starting sample counting as the first.
+
+\begin{proposition}[Calibrated Schwarzschild sampling]\label{prop:sampling}
+\grade{Lean-core on the calibrated Schwarzschild source, with exact code}
+\begin{enumerate}
+\item[(i)] The operational last event is the actual last retained full geometric sample on the
+original null clock and cutoff, and
+\begin{equation}
+0<r_{\rm init}/E_{\rm K}-\lambda_{\rm last}\le\delta_{\rm s}/E_{\rm K}.
+\end{equation}
+With
+geometry, starting point, normalization and policy fixed, \(\lambda_{\rm last}\to r_{\rm init}/E_{\rm K}\) along every sequence of positive spacings tending to zero.
+\item[(ii)] For the curvature family at refinement level \(j\), put \(K_{\rm s}=2^{j+2}\) and
+\(\delta_{\rm s}=r_{\rm init}/K_{\rm s}\), so that exactly \(K_{\rm s}\) samples are kept. The
+angular-plane sectional curvature is \(2M/r^3\). On either stated route density, the last cell has
+Born probability \(1/(K_{\rm s}+K_{\rm s}^{-2})\) and curvature \(A_{\rm s}K_{\rm s}^3\) (with
+\(A_{\rm s}=2M/r_{\rm init}^3\)), yielding Born-weighted mean and symmetric capacity
+\begin{equation}
+\mu_{\rm s}\ge(A_{\rm s}/2)K_{\rm s}^2,\qquad
+\text{symmetric capacity}\le 4/K_{\rm s}.
+\end{equation}
+\item[(iii)] On that route the symmetric capacity tends to zero and the mean to \(+\infty\). The
+bounded code \(q_{\rm s}=(1+\mu_{\rm s})^{-1}\) tends to zero and decodes there to \(+\infty\). The
+separate smooth comparison density has mean tending to \(A_{\rm s}\) for the same curvature
+observable.
+\end{enumerate}
+\end{proposition}
+
+The point of (ii) and (iii) is that a vanishing capacity does not bound the curvature a route sees: as
+the mesh refines (\(K_{\rm s}=2^{j+2}\to\infty\)),
+\begin{equation}
+\text{symmetric capacity}\ \le\ \frac{4}{K_{\rm s}}\ \to\ 0,
+\qquad
+\mu_{\rm s}\ \ge\ \frac{A_{\rm s}}{2}\,K_{\rm s}^2\ \to\ +\infty,
+\end{equation}
+because the last cell's small weight \(1/(K_{\rm s}+K_{\rm s}^{-2})\) is outweighed by its
+\(A_{\rm s}K_{\rm s}^3\) curvature. The bounded code \(q_{\rm s}\) keeps that divergence visible in a quantity that stays
+finite. Part (i) is the elementary half: the sampler gets as close to the endpoint as its mesh allows,
+and no closer. Its last full readout, the last actual acquisition of point, metric, tangent and frame
+at positive radius, lies within one step of the endpoint. A later round may still carry a
+\defterm{screen receipt}, a one-round record of the preceding acquisition, but no geometric sample of
+its own.
+
+Exact code checks the index of the last sample, its time and radius, and the absence of a full
+sample at the next index. It also checks the mesh, the
+angular-plane curvature, the terminal Born contribution and the capacity in the recorded finite cases.
+The calibrated source is the classical stationary Schwarzschild geometry. Appendix~\ref{app:i} gives the proofs.
+
+% --- U10.3: stationary Schwarzschild and Kerr identifications and inextendibility. Rows: C-33.
+\subsection{Stationary Schwarzschild and Kerr identifications and inextendibility}\label{sec:s10-stationary}
+
+Is the sampled window part of a spacetime that could be continued past its singularity? Under the two
+programmes' division of work, the general Lorentzian case belongs to the companion
+programme~\cite{tsiokos2026qggr}, and we cite no general result from it here. On the stationary
+Schwarzschild and Kerr geometries below, Proposition~\ref{prop:stationary} proves global
+\(C^0\)-inextendibility for matched Schwarzschild--Kruskal (via Sbierski's theorem) and direct global
+\(C^2\)-inextendibility for the full signed-radius Kerr extension, alongside conformal null-generator
+and causal-cut limits.
+
+\begin{definition*}[Terms of Proposition~\ref{prop:stationary}]\leavevmode
+\emph{Extensions and stationary carriers.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item A \defterm{\(C^k\) Lorentzian extension} of a spacetime is a smooth isometric embedding onto a
+proper open subset of a connected Lorentzian manifold of the same dimension with a \(C^k\) metric;
+\(C^0\) means continuous and \(C^2\) twice continuously differentiable.
+\item The \defterm{stationary adapter}, this programme's construction, is an isometric match of the
+sampled Eddington--Finkelstein window with part of the full positive-mass Schwarzschild--Kruskal
+spacetime, identifying the whole domain to which Sbierski's theorem applies.
+\item Write \(a\) for the Kerr spin. The regular \defterm{signed-radius} Kerr carrier is the
+programme's full regular analytic extension (no canonical isometry to every other presentation is
+claimed). It includes positive and negative radius, regular points at radius zero away from the ring,
+both families of horizon-root charts (each with its bifurcation sphere), every integer copy, and both
+poles.
+\item The specified two-ended slice joins two exterior slices at time zero across their outer
+bifurcation sphere. Inside the analytic Kerr carrier, its future domain of dependence extends smoothly
+across the future inner Cauchy horizon into negative radius, and its time-reversed past domain extends
+across the corresponding past inner Cauchy horizon. Both domains are therefore extendible; the
+inextendibility theorem below concerns the full signed-radius carrier containing both extensions.
+\end{itemize}
+\emph{Causal boundary and cut capacities.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item The \defterm{chosen end} is the asymptotic end defining the event horizon and future null
+infinity. A boundary defining function vanishes there with nonzero differential (its defining
+covector).
+\item Source and sink regions are declared disjoint measurable regions, with null frontiers in the
+window, labelling stationary causal queries (exterior, infall, receiver). A lawful measurable cut
+separates source from sink; its continuum cut cost integrates the \defterm{directed causal kernel}
+across the cut against product volume measure. That kernel equals one when both points \((p,p')\) lie
+in the window and \(p'\) lies in the causal future of \(p\), and zero otherwise (restricted to the
+declared base patch for Kerr).
+\item On a finite mesh of a window, the \defterm{sampled cut capacity} of a source--sink query is the
+minimum step-kernel cut cost over lawful cuts separating the sampled source from the sampled sink,
+weighted by products of cell volumes. It is distinct from the route-space capacities of
+Sections~\ref{sec:s10-lifetime}--\ref{sec:s10-sampling}.
+\end{itemize}
+\end{definition*}
+
+\begin{proposition}[Stationary Schwarzschild and Kerr identifications and inextendibility]\label{prop:stationary}
+\grade{Lean-theory and Lean-focused, with a published input in (i); continuum steps in the proof supplement}
+\begin{enumerate}
+\item[(i)] The stationary adapter embeds the sampled Eddington--Finkelstein window of
+Section~\ref{sec:s10-sampling}, including its actual last retained full geometric sample, in the full
+positive-mass Schwarzschild--Kruskal spacetime. That spacetime contains the bifurcation sphere, which
+the window's chart misses, and the whole horizon, of which the chart covers only part. Sbierski's theorem applies to the whole matched manifold and gives
+\(C^0\)-inextendibility.
+\item[(ii)] For every admitted spin \(0<|a|<M\), the full signed-radius Kerr construction gives the
+full regular signed-radius carrier, the event horizon of the chosen end, and the two future Cauchy
+branches with their bifurcation sphere for the stated two-ended slice. The full carrier is
+\(C^2\)-inextendible.
+\item[(iii)] For the causal boundary of the chosen Kerr end: in its conformal metric, the metric dual of the boundary defining
+covector is the future-directed null generator tangent to future null infinity.
+\item[(iv)] On the cofinal windows of both stationary carriers, the sampled cut capacities converge to
+the infima of the continuum cut costs for the stated source and sink queries, in units of a product of
+two spacetime volumes.
+\end{enumerate}
+\end{proposition}
+
+All four parts concern stationary sources only: the whole matched Schwarzschild manifold has no proper
+continuous Lorentzian isometric extension, and the full signed-radius Kerr carrier has no proper
+\(C^2\) one (for Kerr, continuous extensions are left undecided). Part (iii) fixes the actual future
+null generator at the chosen Kerr end, which the readout of the causal boundary needs. Part (iv)
+identifies the limit of the sampled cut capacities with the infimum of the continuum cut costs, under
+the stated window and query conditions; these cut capacities carry no quantum or entropy
+normalization.
+
+Sbierski proved the \(C^0\)-inextendibility of the whole Schwarzschild
+manifold~\cite{sbierski2018inextendibility}; our analysis checks that his theorem applies to the matched
+manifold, and the adapter supplies the embedding. Chruściel, Maliborski and Yunes proved a curvature
+obstruction at the Kerr ring that does not depend on direction, and concluded \(C^2\)-inextendibility
+there~\cite{chrusciel2020structure}, so inextendibility at the ring is not new. What is new here is global: inextendibility of the whole signed-radius carrier, not only near the
+ring. The proof uses control of two curvature invariants, as in their ring estimate, as the curvature
+input to an analysis of where curves first leave the controlled regions.
+
+On the conformal boundary of Kerr, the event horizon of the chosen end, the Cauchy branches, and the
+conformal end are established on the same carrier. Husa identifies the raised defining covector as
+tangent to the null generators in his conformal setting~\cite{husa2003numerical}, and Pham constructs
+smooth Kerr future null infinity in the compactified radius \(1/r\)~\cite{pham2022conformal}.
+
+The proof splits cleanly between Lean and the proof supplement. In Lean, the Schwarzschild case
+transports any extension to Sbierski's setting (a published input) and proves convergence of the
+causal kernel. For Kerr, Lean proves that any finite-parameter curve with bounded curvature invariants
+and Carter's radial identity stays away from the ring, has bounded radius, and visits finitely many
+copies (leaving the time coordinate free). Lean then derives inextendibility once a geodesic endpoint
+and a first-exit geodesic are supplied. Those geodesic steps and the global causal results are written
+analysis in the proof supplement; Appendix~\ref{app:i} gives the proofs.
+
+\paragraph*{Where this section leads.}
+Table~\ref{tab:s10-further} in Appendix~\ref{app:o} lists this section's further high-curvature
+results. Part~III next turns to one constructed four-dimensional history carrying three physical
+readouts together, including its own high-curvature passage and future completeness.

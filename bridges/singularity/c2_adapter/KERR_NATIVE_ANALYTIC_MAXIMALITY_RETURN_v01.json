@@ -1,0 +1,68 @@
+{
+  "after": "Applied exact classical local separated geodesic and full curvature laws on actual native charts; constructed global conserved quantities and quotient-continuous height; controlled radial/index infinity, all constant-root and nonconstant regular affine ends, and uniform ring approach. A hypothetical proper extension yields a first-exit contradiction.",
+  "artifacts_sha256": {
+    "bridges/singularity/c2_adapter/FULL_NATIVE_KERR_CAPACITY_PROFILE_RETURN_v01.json": "787579eb5cf5c2e0ec1ae0b508f60e6983804db5d3d639655a22ea4e06e59e9b",
+    "review/execution/P7_C2_KERR_NATIVE_MAXIMALITY_20261110_v01/RING_INVARIANT_CONTROL.json": "5160299d39b40aa8d034faa7316a8d6e9bb485c36e1b8d50ef5e863ed876f1b6",
+    "review/execution/P7_C2_KERR_NATIVE_MAXIMALITY_20261110_v01/SOURCE_PINS.json": "f99f7d470960ebc4498c1ed0b3b1fbc6855ff4703e325d215308a5231c227bf2",
+    "review/work/P7_C2/KerrGlobalClassicalLaw_20261110_v01.md": "163422be74bc3075b1593c8f7593c4945c1bea42e799fe6653cb0dc8aea8e83b",
+    "review/work/P7_C2/KerrGlobalNativeRecognition_20261110_v01.md": "734b0daeb360f041585667d2eb8cbb17be0c063657a7bd5cb9fab2b05410e89d"
+  },
+  "before": "Native Kerr charts/metric/corners/profile checked, but neither local naming/coverage nor equatorial curvature proved actual global analytic maximality. Printed classical index data had not supplied a verified global source isometry.",
+  "canonical_index_isometry_required_by_direct_route": false,
+  "canonical_index_isometry_scope": "An unproved alternative source-identification route, not an added prerequisite for the direct native maximality or direct global causal-readout proof. No uniqueness/equivalence to all Kerr extensions is claimed.",
+  "classical_law_and_final_proof": {
+    "path": "review/work/P7_C2/KerrGlobalClassicalLaw_20261110_v01.md",
+    "sha256": "163422be74bc3075b1593c8f7593c4945c1bea42e799fe6653cb0dc8aea8e83b"
+  },
+  "countercontrols": [
+    "Critical inner-corner label change at fixed height disproves the too-strong full-root-gap-per-index argument; actual H handles it.",
+    "Constant-root horizon generators with E=L=K=sigma=0 use undivided full-axis linear equations, not dr/sqrtR.",
+    "Real Kretschmann vanishes on actual regular r=a*z examples while the two-contraction norm is positive.",
+    "Finite-position arguments alone are not promoted to general Lorentzian completeness; exact phase bounds and actual first-exit return are stated."
+  ],
+  "exact_ring_control": {
+    "path": "review/execution/P7_C2_KERR_NATIVE_MAXIMALITY_20261110_v01/RING_INVARIANT_CONTROL.json",
+    "sha256": "5160299d39b40aa8d034faa7316a8d6e9bb485c36e1b8d50ef5e863ed876f1b6"
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "target_gain_on_actual_native_Kerr_analytic_maximality; exact_global_horizon_readouts_remain_unpaid",
+  "independent_acceptance_review": false,
+  "literature_novelty": "No new general classical Kerr theorem claimed; actual native-family applicability/return is the original-target gain.",
+  "mechanization_scope": "Ordinary written proof and verified classical imports with exact current native source adapters. Existing Lean geometry/capacity proofs carry. No new Lean geodesic/maximality theorem or external Lean axiom.",
+  "native_applicability_and_height_proof": {
+    "path": "review/work/P7_C2/KerrGlobalNativeRecognition_20261110_v01.md",
+    "sha256": "734b0daeb360f041585667d2eb8cbb17be0c063657a7bd5cb9fab2b05410e89d"
+  },
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 0,
+  "not_proved": [
+    "Canonical all-point isometry to a separately consistently indexed Carter extension; unused alternative route, not an added completion gate.",
+    "Global event-past/frontier for the specified single future asymptotic end.",
+    "Full two-ended initial-slice/domain-of-dependence equality and Cauchy horizon readout.",
+    "Complete original C2, genuine evaporation, physical Hawking/quantum/observer/area returns, C4 or broad replica atoms."
+  ],
+  "old_scientific_models_or_reviews_replayed": 0,
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "recorded_utc": "2026-11-10T13:42:13.782621+00:00",
+  "review": "Complementary substantive classical-law/native-applicability constructions plus root focused self-review of actual new proof, primary scans, metric maps, missing constant-horizon case and exact two-invariant control. Accepted parents carry; no independent whole-C2 milestone review.",
+  "schema": "bh-actual-native-kerr-analytic-maximality-written-return-v1",
+  "scope": "Every M>0, a nonzero, a^2<M^2, actual whole Attached native analytic metric with regular negative/offring-zero radius, both root families, every integer and sphere point. Standard same-dimension connected regular isometric-extension category. Excludes proper C2/analytic extension; no C0 or uniqueness/greatest-extension assertion.",
+  "six_birds_return": {
+    "actual_return": "A proper C2 extension gives a finite-affine first-exit geodesic with bounded curvature. Ring obstruction forces Sigma bounded below; the constructed native estimates give a native position limit whose embedded image must equal the supposed outside first-exit point. Contradiction. Analytic extensions are included.",
+    "constructed_applicability": "Exact native signed-radius genuine-sphere EF/corner metric matches; globally regular T/Phi/K; H=k+bit*f(r) invariant under all actual native pairings and continuous at root axes; finite-affine height/radial bounds; actual full-axis linear ODE for constant-root geodesics; finite position/tangent bounds for all remaining cases.",
+    "forbidden_inputs_not_used": "No desired maximality/horizon predicate as a field, no unproved global Carter index isometry, no equatorial-only ring test, no inference of continuation merely from bounded coordinates or compact Lorentzian position.",
+    "independent_laws": [
+      "Carter1968 local metric/root maps, separation constants and regular/critical affine continuation cases, actually inspected pp1560-64/1567-69.",
+      "Chrusciel-Maliborski-Yunes1912.06020v2 III.18/III.20 approach-uniform two-curvature-contraction identity."
+    ],
+    "target": "Actual native rotating-Kerr analytic maximality, a required child of original global C2 recognition."
+  },
+  "source_pins": {
+    "path": "review/execution/P7_C2_KERR_NATIVE_MAXIMALITY_20261110_v01/SOURCE_PINS.json",
+    "sha256": "f99f7d470960ebc4498c1ed0b3b1fbc6855ff4703e325d215308a5231c227bf2"
+  },
+  "status": "written_proved_actual_native_Attached_has_no_proper_C2_or_analytic_Lorentz_extension",
+  "strategy_changing_evidence": "Carter printed1563 has inconsistent index prescriptions; literal canonical atlas recognition is not inferred. Direct local-law/native-geodesic continuation plus actual H is the constructed route."
+}

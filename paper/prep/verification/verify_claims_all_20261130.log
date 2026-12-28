@@ -1,0 +1,138 @@
+FAIL all (72 checks, 1078.415s)
+  PASS plan DAG and backlog counts (0.190s)
+    obligations = 85
+    complete_or_accounted = 84
+    external = ["P7.C4_ADAPTER"]
+    status_counts = {"implemented": 7, "verified_import": 2, "proved": 75, "waiting_external": 1}
+  PASS Finish Line A frozen pins and acceptance (0.008s)
+    files = 12
+    accepted_leaves = ["SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION", "SMOOTH_COUPLED_FORMATION_ENDPOINT", "SMOOTH_WHOLE_FIELD_RADIATION_MATCH"]
+  PASS Finish Line A verbatim excerpts (0.011s)
+    excerpts = 17
+  PASS Finish Line A exact margins (0.000s)
+    raw F/D clearance = 14843/20000
+    completed YES margin = 2407/207360
+    early Page-purity margin = 61187/25920000
+    late Page-purity margin = 76963/25920000
+    source exponent = 659/300
+    entropy exponent = -1/1000
+  PASS Finish Line A conformal, symplectic and Ward algebra (0.339s)
+    wave_coefficients = 4
+    symplectic_pairing = True
+    composition = True
+    ward_components = 4
+    tied_mass_scaling = 2*sqrt(2)*sqrt(pi)/(a_train**(4/3)*sqrt(c_epsilon))
+  PASS Finish Line A stock operator and Ricci component (0.094s)
+    operator = H_stock
+    ricci_rr = 2*B_r/(r*B)
+    ricci_rr_eventual_sign = positive
+  PASS Finish Line A Rank 7b and overlap calculations (1.418s)
+    ancient_integral = 4*epsilon/U
+    amplitude_envelope = 8*epsilon/U + epsilon*(t+U/8)/U^2
+    c1_coefficients = [64, 1024, "504*C_phi"]
+    sharp_rates = ["epsilon/(4*U^2)", "epsilon/(2*U+delta_u)^2"]
+    retirement_q_bounds_over_q = ["sigma/L", "(C_phi*sigma + sigma*(sigma + 1))/L**2", "sigma**2/L**2", "epsilon*sigma/(L*U**2)"]
+    retirement_lambda_bound = C_phi*epsilon/U**2 + epsilon/U**2 + epsilon**2/U**4
+    retirement_variation = 2*(1-lambda_star) + 1 - q(u_d)
+    open_overlap_margin = 5/4
+    gap_finite_strip_condition = 7*R_I**alpha/4 > 2*U_0
+    gap_finite_strip_equality_rejected = True
+  PASS Finish Line A predecessor DAG and cycle controls (0.001s)
+    ranks = 11
+    edges = 31
+    order = ["1", "2", "3", "4", "5", "6", "7a", "7b", "7c", "8", "9"]
+    backward_edge_controls = 4
+  PASS scripts/check_small_models.py (5.558s)
+  PASS scripts/check_information_models.py (0.458s)
+  PASS scripts/check_quantum_models.py (1.328s)
+  PASS scripts/check_physical_models.py (0.716s)
+  PASS scripts/check_kernel_models.py (0.701s)
+  PASS scripts/check_ensemble_models.py (15.686s)
+  PASS scripts/check_resolution_models.py (15.200s)
+  PASS scripts/check_page_cut_models.py (0.685s)
+  PASS scripts/check_recovery_models.py (1.368s)
+  PASS scripts/check_coherent_models.py (4.898s)
+  PASS scripts/check_budget_profiles.py (81.156s)
+  PASS scripts/check_rank_laws.py (20.064s)
+  PASS scripts/check_adequacy_models.py (5.633s)
+  PASS scripts/check_classical_adequacy_models.py (9.672s)
+  PASS scripts/check_primary_converse_models.py (8.620s)
+  PASS scripts/check_classical_converse_models.py (1.344s)
+  PASS scripts/check_two_coordinate_models.py (2.476s)
+  PASS scripts/check_decoder_models.py (2.049s)
+  PASS scripts/check_decoder_coverage.py (33.076s)
+  PASS scripts/check_counting_models.py (2.867s)
+  PASS scripts/check_status_models.py (1.669s)
+  PASS scripts/check_synthesis_oracle_models.py (1.962s)
+  PASS scripts/check_partial_cut_decoder_models.py (31.399s)
+  PASS scripts/check_recorded_instrument_models.py (3.199s)
+  PASS scripts/check_multiwire_program_models.py (37.066s)
+  PASS scripts/check_quantum_code_models.py (33.547s)
+  PASS scripts/check_monogamy_models.py (0.419s)
+  PASS scripts/check_history_models.py (3.763s)
+  PASS scripts/check_partner_shortcut_models.py (5.812s)
+  PASS scripts/check_channel_partner_models.py (17.851s)
+  PASS review/final_theory/checks/frozen_kill_v01.py check (11.400s)
+  PASS scripts/check_kill_expected.py (0.321s)
+  PASS scripts/check_horizon_dictionary_models.py (1.539s)
+  PASS scripts/check_thermodynamics_models.py (0.333s)
+  PASS scripts/check_horizon_memory_models.py (0.448s)
+  PASS scripts/check_horizon_protocol_models.py (8.441s)
+  PASS scripts/check_horizon_receipt_models.py (0.465s)
+  PASS scripts/check_thermal_packaging_models.py (0.601s)
+  PASS scripts/check_interior_models.py (0.060s)
+  PASS scripts/check_singularity_models.py (1.791s)
+  PASS scripts/check_lifetime_exit_models.py (0.040s)
+  PASS scripts/check_cech_models.py (0.391s)
+  PASS scripts/check_island_growth_models.py (0.140s)
+  PASS scripts/check_t8_sweep_models.py (1.753s)
+  PASS scripts/check_tomography_models.py (13.812s)
+  PASS scripts/check_predictive_models.py (29.212s)
+  PASS scripts/check_exterior_models.py (1.005s)
+  PASS scripts/check_process_models.py (4.261s)
+  PASS review/exploration/P42_CECH_POSITIVITY_AUDIT.py (0.065s)
+  PASS 2.2 Uniformity terminal record and result bindings (0.006s)
+    terminal_targets = 7
+    bound_evidence_files = 12
+    scope = terminal outcomes and documentary SHA-256 bindings
+  PASS 2.1 Temperature scripts/check_temperature_sign.py certificates/temperature_sign_v1.json (0.080s)
+  PASS 2.1 Temperature scripts/check_temperature_normalization.py certificates/temperature_normalization_v1.json (0.081s)
+  PASS 2.2 Uniformity scripts/check_native_depth.py --check certificates/native_depth_v1.json (25.230s)
+  PASS 2.2 Uniformity scripts/check_native_hiddenness.py --check certificates/native_hiddenness_v1.json (9.501s)
+  PASS 2.3 Singularity scripts/check_singularity_models.py (1.736s)
+  PASS 2.3 Singularity scripts/check_lifetime_exit_models.py (0.038s)
+  PASS 2.4 Replica scripts/check_replica_gravity.py --check certificates/replica_gravity_v2.json (0.374s)
+  PASS 2.5 Soft Hair scripts/check_softhair_sources.py (0.085s)
+  PASS 2.4 Replica v1 archived pin and payload equality with v2 (0.001s)
+    certificate = certificates/replica_gravity_v1.json
+    scope = archived SHA-256 and scientific payload equality with v2
+  PASS lake build SixBirdsBH +SixBirdsBH.Theory (101.594s)
+  PASS AxiomAudit.lean (25.457s)
+    declaration_count = 31558
+    owned_declaration_count = 21016
+    imported_declaration_count = 10542
+    axioms = ["Classical.choice", "Quot.sound", "propext"]
+    sorryAx = 0
+    custom_axioms = 0
+  PASS AxiomAuditTheory.lean (32.437s)
+    declaration_count = 50328
+    owned_declaration_count = 24691
+    imported_declaration_count = 25637
+    axioms = ["Classical.choice", "Quot.sound", "propext"]
+    sorryAx = 0
+    custom_axioms = 0
+  FAIL portable governance (1.098s)
+    /usr/bin/python3 -B scripts/audit_proof_tree.py --strict exited 1
+    audit_proof_tree [FAIL] (strict=True, errors=7)
+      active_work_hours_since_last_review: 1.84h (limit 6.50h)
+      [1] Historical process review PROC-20261130-1222 with protocol violations ('REPRO dispatch bypass, missing Phase 0A/0B rule, pre-compaction receipt reused') missing verified resolved_by_evidence_path under review/.
+      [2] Historical process review PROC-20261130-1250 with protocol violations ('Incomplete REPRO receipt range, process-review registry and schedule out of sync') missing verified resolved_by_evidence_path under review/.
+      [3] Historical process review PROC-20261130-1307 with protocol violations ('completed process reviews omitted from cadence records, live harness edits before approval') missing verified resolved_by_evidence_path under review/.
+      [4] Historical process review PROC-20261130-1413 with protocol violations ('completed process reviews omitted from cadence records, incomplete REPRO Phase 0B, v30 review launched while forced-read receipt failed') missing verified resolved_by_evidence_path under review/.
+      [5] Historical process review PROC-20261130-1418 with protocol violations ('Incomplete schedule history and stale cadence metadata, follow-up review launched outside the standing red-gate exception') missing verified resolved_by_evidence_path under review/.
+      [6] Historical process review PROC-20261130-1423 with protocol violations ('PROC-20261130-0626 launch timestamp mismatch, PROC-20261130-1418 audit cutoff timestamp mismatch') missing verified resolved_by_evidence_path under review/.
+      [7] Latest process review report review/PROCESS_REVIEW_20261130_1429.md does not attest operative 'PROTOCOL_VIOLATIONS: NONE' (found 'PROC-20261130-1423 completion recorder bypass and recording timestamp mismatch'); resolve recorded violations and complete a clean follow-up audit.
+  PASS pytest -q (447.158s)
+    2861 passed in 445.59s (0:07:25)
+FAIL (72 checks, 1078.415s total)
+exit=1

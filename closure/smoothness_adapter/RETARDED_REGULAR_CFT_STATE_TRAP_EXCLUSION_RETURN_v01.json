@@ -1,0 +1,86 @@
+{
+  "schema": "six-birds-bh-scoped-model-return-v01",
+  "id": "RETARDED_REGULAR_CFT_STATE_TRAP_EXCLUSION",
+  "status": "INDEPENDENTLY_ACCEPTED_AT_BARE_DELAYED_REGULAR_NORMAL_CHIRAL_CFT_STATE_ORIGINAL_AFFINE_AF_EXCLUSION_GRADE",
+  "accepted_utc": "2026-11-16T14:15:19.137634+00:00",
+  "statement": "In the original bare reflecting radial theory, every delayed normal positive-energy chiral CFT state in the declared stress-regular bounded-source class leaves the accepted early trap without regular original-affine AF causal escape. The source gauge may vanish or grow without bound at infinity and its barred coordinate need not be onto.",
+  "quantifiers": {
+    "forming_profile": "The unchanged admitted fixed narrow smooth nonnegative original mass-one H; sufficiently small fixed eta under the accepted principal margin, alpha=gamma eta^2, C=eta^(3/2).",
+    "states": "Normal states in the specified positive-energy chiral CFT representation, including mixed/non-Gaussian/reference-entangled states with finite compact local stress forms; same already-counted total anomaly.",
+    "source": "Additional real regular stress t vanishes for s<=a>v0, is globally bounded and has bounded primitive. No compact future support or fixed tail decay rate. Same reflected chiral source in p and v; no mixed/radius/nonchiral apparatus source.",
+    "domain": "Every attained regular original-affine causal-future segment in the actual original bare development with its constructed incoming end.",
+    "optional_global_carrier": "For t in L1 intersect H3, actual bare continuation through all finite original T, using its constructed exterior tail as background. No L2 claim about M_in(v)-M_in(infinity).",
+    "escape": "r tends to infinity and rho=o(I(r)), I=r^2/2-C/r+constant, in the physical original incoming-affine normalization."
+  },
+  "independent_law": "Fewster--Hollands Theorem4.1 operator QEI, SAME alpha normalization: integral(gprime^2+(t/alpha)g^2)>=0. This supplies positivity of the retarded solution fsecond=(t/alpha)f and bounded logarithmic derivative.",
+  "actual_applicability": "Delay preserves the actual early sign chi_v<=-413/128000 by retarded uniqueness. The original exact null constraint and optical monotonicity apply after a local source gauge; the nonunit incoming lapse is retained.",
+  "return": {
+    "causal_comparison": "Y/Y0>=f(p)f(v)(1+c integral_(v0)^v f^-2), c=-chi_v0/alpha>0, Y=exp(-chi/alpha).",
+    "uniform_bound": "Y>=Y0 min(1/4,c/(8 kappa))>0, |fprime/f|<=kappa; the constant is for each fixed admitted source.",
+    "AF_contradiction": "The uniform chi ceiling contradicts chi tending to infinity at the declared regular original-affine AF end.",
+    "ray_affine_corollary": "Integral_(v0)^V Y(p0,v)^-2 dv<=1/(cY0^2); physical null affine length is finite if the earliest ray eventually has r>=r_min>0."
+  },
+  "proof": {
+    "path": "review/work/P9_SMOOTHNESS/physical_target_structural_construction_20261116/DERIVATION.md",
+    "sha256": "4cf6c5c9ada89c3b58a799eab1c9fe518ed6b869bab70f270e1deb79e34568b4"
+  },
+  "constructor_result": {
+    "path": "review/work/P9_SMOOTHNESS/physical_target_structural_construction_20261116/RESULT.md",
+    "sha256": "898f9bf22e0b67354555c73817e770e65edd9d0b0090d4f81b8a643074e64331"
+  },
+  "constructor_self_pass": {
+    "path": "review/work/P9_SMOOTHNESS/physical_target_structural_construction_20261116/SELF_PASS.md",
+    "sha256": "a6d66994ff807beb140c36705e0d50119d9b2cab46edd02a6eb176a5974e6de8"
+  },
+  "source_pins": {
+    "path": "review/work/P9_SMOOTHNESS/physical_target_structural_construction_20261116/SOURCE_PINS.json",
+    "sha256": "8ce8d3275dff07f5e949164984317b4ec2af2e678d23ef6169d2846537ed5127"
+  },
+  "exact_controls": {
+    "record": {
+      "path": "review/work/P9_SMOOTHNESS/physical_target_structural_construction_20261116/CONTROL_RESULTS.json",
+      "sha256": "c40a6fec63c4ff309a94abdf31c94a4c021141749df78a756a9a6eae8f4160f5"
+    },
+    "implementation": {
+      "path": "review/work/P9_SMOOTHNESS/physical_target_structural_construction_20261116/check_controls.py",
+      "sha256": "1780cc09f6b19b81104d775c3684409725ad47aba4ccbbd881ccbd83f4c948b5"
+    },
+    "reported_pass": 18,
+    "scope": "Exact algebra and discriminating boundary controls; not PDE or state verification. Root inspected code and existing result; unchanged controls not rerun."
+  },
+  "independent_acceptance": {
+    "path": "review/P9_GENERAL_CFT_STATE_EXCLUSION_REVIEW_20261116_v01.md",
+    "sha256": "d8488b8522c4f3b10d30f64a2a99a9031618fcb6ee7b06b6318387b17ef82cb6"
+  },
+  "review_lifecycle": {
+    "owner": "/root",
+    "constructor": "/root/physical_target_structural_construction_20261116",
+    "constructor_model": "gpt-6.1-sol",
+    "constructor_reasoning_effort": "xhigh",
+    "status": "COMPLETE_ACCEPT_INTEGRATED",
+    "scope": "New QEI/source-class/positive-solution/minimum-bound and original-coordinate return only. Independent root review of the separate constructor; accepted parent proofs and reviews reused.",
+    "source_hashes_checked": 8,
+    "unchanged_reviews_repeated": 0,
+    "no_further_review_for_unchanged_result": true
+  },
+  "classification": "STRATEGY_CHANGING_ACTUAL_SOURCE_CLASS_EXCLUSION; NO_FULL_PHYSICAL_DUTY_CLOSURE",
+  "literature_novelty": "UNVERIFIED; primary QEI is established literature.",
+  "not_claimed": [
+    "Full inserted nonchiral apparatus no-go",
+    "Actual original complete source formation/evaporation or endpoint",
+    "Whole-field radiation entropy/purity identification",
+    "Four-dimensional/transverse state/source recognition or external C4",
+    "Uniformity over unbounded-stress states or arbitrary algebraic representations",
+    "A new model family, original backlog closure or Lean mechanization"
+  ],
+  "next_action": "Stop the delayed regular free-chiral-state-only AF rescue branch, including pulse/tail/gauge helper extensions. A further physical construction must actually change the early trap, nonchiral/mixed/radius dynamics, gravity law or physical end and earn its unchanged original consumer return.",
+  "new_original85_rows": 0,
+  "new_full_retained_duties": 0,
+  "new_accepted_physical_children": 0,
+  "new_accepted_model_families": 0,
+  "new_accepted_analytical_source_class_extensions": 1,
+  "new_Lean_exports": 0,
+  "new_independent_acceptance_reviews": 1,
+  "new_Fable_calls": 0,
+  "full_goal_complete": false
+}

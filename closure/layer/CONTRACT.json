@@ -1,0 +1,30 @@
+{
+  "schema": "bh-formed-exterior-layer-contract-v1",
+  "milestone": "P9.LAYER",
+  "status": "frozen_construction_target_not_acceptance",
+  "original_acceptance": "Admissibility, saturation and strictness established independently of source/target; nonempty instances and discriminating fixtures.",
+  "original_references": ["Proposal3.2(1,4,5)", "ExecutionPlanP9", "P36_FORMED_LAYER_SOURCE_GATE"],
+  "description_sort": "The SAME original radiation cuts, tagged by finite evaporation clock. At clock t the only description input is faithful full characteristic-polynomial key plus bounded-precision k-body local-law bins. A single clock-dispatched branch/return code receives that profile alone. All and only functions constant on the reached profile fibers are uniformly realizable. Exact probability/statistical law coordinates are not a simultaneous sampled record or a one-shot oracle.",
+  "kernel_sort": "All well-typed total finite stochastic tables on each declared description codomain are candidate predictors. Actual supported conditional rows are CONSTRUCTED from the physical source/history law with the existing original-prior fallback on null rows. Neither island rows, zero deficit, Markov autonomy nor predictive closure is an admission condition. Multi-time returns use history-conditioned rows and the actual full chronological law, not iteration of one current Bayes table without its missing Markov hypothesis.",
+  "record_sort": "Fix temporal horizon, native ancilla/gate/instruction/measurement bounds and finite infaller primitive alphabet before naming a source/target. Admit every syntactically legal chronological program: actual known-S evolution segments, supported native operations on radiation available at their actual times, fresh-zero ancillas, declared infaller instruments, and every free whole-record handler. The hidden Kraus index is distinct from the visible complete chronology. No success, desired law, nonaccess or fidelity conclusion is an admission field.",
+  "physical_join": "Construct each whole chronology as an actual complete instrument on the original source, retaining its full subnormalized quantum branches and untouched Ref/E_F. A source-independent full-support setting law tags ONE entire chronology. The actual tagged instrument has branch pi(c)*M_c.branch(r), context marginal pi and supported conditioning equal to the actual original-context Born law. Tagged contexts are not jointly measured incompatible outcomes. The class's actual original schedule/native/infaller embeddings must be constructed, not carried as proof-assuming record fields.",
+  "source_scope": "Known legal finite evaporation schedule and arbitrary original correlated quantum inputs, uniformly in declared finite syntax/resources. The source index remains hidden. Families of current descriptions and chronological record laws share that actual source, while retaining distinct interfaces. Gravitational observer/continuum recognition and final target/access/smoothness clauses remain original P9 consumers.",
+  "strictness_and_controls": [
+    "Actual Theorem A saturation/mismatch structure against Hawking's carrier, with nonempty finite source and no installed island law.",
+    "Accepted emitted-diary same-spectrum/different positive-resolution local profile and zero-resolution control.",
+    "Accepted original same-current/different-future witness: current description saturation is not predictive autonomy.",
+    "Accepted P285 same clock/full spectrum/all one-body bins but different bounded native record law: not every record factors through the lower profile.",
+    "Accepted inserted-measurement backaction/control: complete actual chronology is not an uninserted passive history.",
+    "New actual common-source/temporal/tagged controls must instantiate the constructed join rather than an unrelated carrier product."
+  ],
+  "forbidden_shortcuts": [
+    "No replacement of the full original layer by a current-density quotient.",
+    "No structure with admissibility/saturation/source independence or the desired conclusion merely assumed as fields.",
+    "No requirement that every native or infalling record factor through spectrum/local bins.",
+    "No Markov/product-of-current-row reconstruction of a non-Markov history.",
+    "No simultaneous acquisition of incompatible law coordinates or unknown-diary preparation oracle.",
+    "No formal schema invoked as if it supplied the actual construction or target proof."
+  ],
+  "retained_original_consumers": ["P9.TRANSLATION", "P9.SMOOTHNESS", "P9.INDEPENDENCE", "P9.EXACT", "P9.APPROX", "P9.RESIDUE", "P9.AUDIT", "P7.C2_ADAPTER", "P7.C4_ADAPTER"],
+  "review_policy": "One independent acceptance review after the relevant checks; unchanged accepted component proofs/reviews and finite artifacts carry forward. Root handles routine Lean repairs and focused compiler checks."
+}

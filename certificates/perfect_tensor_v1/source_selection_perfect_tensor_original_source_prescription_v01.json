@@ -1,0 +1,92 @@
+{
+  "acceptance_targets_not_definitions": {
+    "classical_conditioned_entropy": [
+      0,
+      1,
+      2,
+      1,
+      0
+    ],
+    "continuation_and_concentration": "Derive any analytic Renyi continuation/annealed-quenched equality and catalogue concentration from actual represented finite spectra/source.",
+    "quantum_conditioned_entropy": [
+      0,
+      1,
+      2,
+      2,
+      1
+    ],
+    "quantum_formation_purified_entropy": [
+      0,
+      1,
+      2,
+      3,
+      2
+    ],
+    "recovery": "Any claimed recovery uses a single physical channel uniform over unknown DF with Ref/E_F retained; source/geometry labels do not substitute for decoders.",
+    "two_time": "Derive actual same-catalog joint replica/purity laws and full supported rows at all t including absorbing terminal. Do not infer joint law just from a one-time curve."
+  },
+  "frozen_false_target_controls": {
+    "changed_emission_order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "formation_convention": "Compute formation-conditioned versus averaged/purified spectra separately; never use one for the other original lens.",
+    "purpose": "Change the actual selected radiation cut while keeping tensor/graph fixed; test whether the classical t2 mincut target still holds. A failure is scoped to that clock/cut, not all holographic codes."
+  },
+  "full_goal_complete": false,
+  "geometry": {
+    "candidate_QES": "Min over empty/full central island: min(t,4-t+S2(bulk)); prove only for declared states and selected radiation cuts. No all-bulk-state/all-cut theorem is assumed.",
+    "capacity": "Each edge contributes1 bit; no absolute G_N/area calibration claimed.",
+    "graph": "One central bulk vertex,4 boundary edges"
+  },
+  "goal_status": "active",
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "old_work": "Previous accepted full-conditioned source/non-descent/diagonal UV and all original physics duties remain intact. Frozen JKMS finite-action obstructions are separate tested-route evidence, not a global no-go.",
+  "original_finite_host": {
+    "catalogues": "Classical(d,f) uniform on{0,1}\u00b2; quantum diary entangled with Ref,formation f uniform and conditioned for entropy; formation-purified operational variants retain inaccessible E_F.",
+    "encoding": "Find literal Clifford U with U|d,f,0,0>=W|d,f> up to ONE common phase, preserving arbitrary unknown DF/Ref/E_F correlations.",
+    "input_wires": {
+      "D": 0,
+      "F": 1,
+      "Z": [
+        2,
+        3
+      ]
+    },
+    "k": 1,
+    "lens": "S2 radiation bits on SAME fixed alphabet t in0..4, entropy grid epsilon1. All unsupported rows totalized explicitly; uniqueness only on supported rows.",
+    "m": 1,
+    "n": 4,
+    "schedule": "At first step apply U on all4 hole wires then emitwire0. Subsequent body gates are identity and emit1,2,3. Terminal clock4 absorbs."
+  },
+  "original_requirements_waived": false,
+  "original_target": "Proposal2.4 explicitly permits a holographic code with geometric bulk. Construct actual same-source two-time replica/entropy rows and compare them with the ORIGINAL finite evaporation K* and island rule, with exact state/catalog/clock/bin matches. This is an alternative finite code model; JT/Einstein/physical evaporation/temperature duties are not replaced or waived.",
+  "recorded_utc": "2026-11-08T02:41:44.847114+00:00",
+  "schema": "perfect-tensor-original-finite-source-prescription-v1",
+  "source_selection": "Tensor,source states,clock,geometry and controls fixed before executable evaluation; no fitting of entropy rows or earlier photon-record targets.",
+  "source_tensor": {
+    "basis_convention": "Leg0 least significant; Pauli string character j acts on legj. Unique simultaneous +1 state, first nonzero computational amplitude positive real.",
+    "boundary": "Four output legs1..4 are physical wires0..3.",
+    "bulk": "Bulk inputs leg0=D,leg5=F; two qubits on one central geometric vertex.",
+    "isometry": "W[row=(leg1,leg2,leg3,leg4) low-to-high, column=(leg0,leg5) low-to-high]=2 psi[leg0..leg5]. Derive isometry/perfectness; neither entropy values nor rows are source fields.",
+    "legs": 6,
+    "stabilizers": [
+      "IXZZXI",
+      "IIXZZX",
+      "IXIXZZ",
+      "IZXIXZ",
+      "XXXXXX",
+      "ZZZZZZ"
+    ]
+  },
+  "status": "FROZEN_source_tensor_clock_and_controls_before_first_executable_evaluation",
+  "work_ownership": {
+    "actual_Clifford_original_source_return": "/root/full_s_variational",
+    "exact_controls_and_routine_Lean_repairs": "/root",
+    "independent_review": "after new relevant checks pass; reuse accepted sources, one bounded first acceptance",
+    "tensor_geometry_replicas": "/root/source_specific_tail"
+  }
+}

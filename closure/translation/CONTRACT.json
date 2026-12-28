@@ -1,0 +1,90 @@
+{
+  "accepted_layer": "review/execution/P9_LAYER_ACCEPTANCE_v01.json",
+  "all_time_and_boundary_rules": [
+    "Terminal absorption only where earned; null rows keep their stated fallback.",
+    "At-time code predicates require the same physical output selector before trace, including zero ancillas.",
+    "A diagnostic insertion is an extra physical experiment until source/nondisturbance recognition proves equality with the uninserted law.",
+    "Do not infer native intermediate-time recovery from a terminal inverse theorem.",
+    "Unavailable/unmatched physical components receive no zero or numerical error value."
+  ],
+  "components": [
+    {
+      "id": "hiddenness",
+      "required_match": "Original statistical entropy/clock future and physically sampled measurement future are distinct. Their source/readout adapters must be earned separately.",
+      "residual": "Actual extended-real intrinsicDeficit; zero iff supported micro-future constancy.",
+      "target": "The actual source micro-future law descends through the declared current observation outside the independently certified window.",
+      "units": "KL/conditional Shannon entropy in nats; primary radiation RenyiTwoBits and its grid use bits."
+    },
+    {
+      "id": "law",
+      "required_match": "Original entropy-grid observations must factor through the accepted spectrum/current grammar and return from admitted original evolution. Actual successor comes from the absorbing original clock/dynamics, never an installed island trajectory.",
+      "residual": "Actual source-conditioned misspecification, or finite weighted TV/declared regularized residual with baseline.",
+      "target": "Exact candidate island rows equal constructed actual rows on positive current support; approximate form is a declared finite-TV/regularized inequality.",
+      "zero": "Positive deterministic successor mismatch gives infinite unregularized KL. Unsupported rows are uncharged; original-prior null fallback and supported terminal absorption are separate conventions."
+    },
+    {
+      "id": "recovery",
+      "non_substitution": "A finite-code maximum is not unrestricted-channel optimal fidelity; no attainment or iff witness claim without its proof.",
+      "required_match": "Formation-averaged uniform success needs its converse, not only the original-conditioned forward return. Exact no-channel before the coherent boundary differs from budgeted synthesis after it.",
+      "residual": "Actual at-most-budget/minimum predicates and their independently established collapse boundaries; tolerance branch uses actual optimal recovery fidelity.",
+      "target": "Descriptive, actual classical POVM and coherent CPTP recovery at a declared interior budget, with original formation regimes and inaccessible E_F matched."
+    },
+    {
+      "id": "resources_and_access",
+      "required_match": "Match cap, clock, gates/layers/measurement/T bills, free whole handlers and output selection. Quantum outputs may live on fresh wires and must survive the declared end selector.",
+      "residual": "Typed semantic/no-code/over-budget status and finite joint-record defect, with named support and tolerance conventions.",
+      "target": "Same-language coherent witness/exclusion and separately the absence of successful JOINT classical or quantum access in the declared class.",
+      "zero": "Classical defect=0 iff no admitted context/handler succeeds jointly in the actual declared diagnostic experiment. Full original C5 interpretation additionally requires actual original source/time/diagnostic compatibility match; no G0-to-full-class or marginal-to-joint promotion."
+    },
+    {
+      "id": "smoothness",
+      "non_substitution": "The unconditional3/2 monogamy bound does not imply this correlation threshold.",
+      "required_match": "Construct the extraction/infaller channel and actual source match. Physical infalling/horizon recognition remains P9.SMOOTHNESS.",
+      "residual": "Actual extracted pair-fidelity threshold deficit with explicit zero/threshold convention.",
+      "target": "Actual outgoing/interior-partner correlation or fidelity meets its declared threshold at the claimed clock."
+    },
+    {
+      "id": "temperature_soft_hair_singularity",
+      "required_match": "Relative entropy/area calibration is not absolute C4; stationary RN/EF is not an evaporating/global return; null affine time is not proper time; retained infinite curvature is not metric repair; BMS C0/action and scalar preparation return are not full spectrum/dynamics claims.",
+      "residual": "Typed certificate-dependent components with physical open atoms left unvalued.",
+      "target": "Only the actual matched Stage2 certificate payloads and their exact source, units, time and readout scopes."
+    }
+  ],
+  "criterion": "Both directions where equivalence claimed; support, units, exceptions and component zero conventions fixed; open components absent from numerical claims.",
+  "distinct_original_consumers": [
+    "P9.SMOOTHNESS",
+    "P9.INDEPENDENCE",
+    "P9.EXACT",
+    "P9.APPROX",
+    "P9.RESIDUE",
+    "P9.AUDIT",
+    "P7.C2_ADAPTER",
+    "P7.C4_ADAPTER"
+  ],
+  "full_goal_complete": false,
+  "milestone": "P9.TRANSLATION",
+  "milestones_accepted": 76,
+  "previous_goal_turn_classification": "progress: ORIGINAL P9.LAYER accepted75->76 with169 public theorems/293 roots and actual source/chronology joins.",
+  "references": [
+    "PROPOSAL_BLACK_HOLES_SIX_BIRDS.md3.2(2)",
+    "docs/plans/THEORY_EXECUTION_PLAN.md:P9",
+    "docs/plans/THEORY_BACKLOG.json:P9.TRANSLATION"
+  ],
+  "retained_physical_atoms": [
+    "REPLICA_CONTINUUM_JT_EINSTEIN",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK",
+    "SCR_PHYSICAL_DYNAMICS_RECOGNITION",
+    "SCR_PRIOR_UNIFORMITY_MATCHING",
+    "SCR_HARDNESS_INPUT",
+    "SCR_SMOOTHNESS_INPUT",
+    "TEMPERATURE_ABSOLUTE_C4_MATCH",
+    "actual Hawking/gravitational thermal-package identification",
+    "physical observer/operation/resource/J_D and global/evaporation recognition",
+    "original full-class/time C5 classical or quantum diagnostic/source compatibility"
+  ],
+  "review_policy": "Root owns routine proof repair and focused compiler checks. One independent original-criterion acceptance review after all relevant checks; accepted unchanged reviews/evidence carry forward.",
+  "schema": "bh-componentwise-translation-contract-v1",
+  "status": "frozen_construction_target_not_acceptance",
+  "target_rule": "Define each target independently through actual source, record, channel/code or correlation predicates. Construct residuals from the same data, and prove the stated equivalences. Do not define X_BH as residual=0 or carry the desired conclusion as an input field.",
+  "total_original_milestones": 85
+}

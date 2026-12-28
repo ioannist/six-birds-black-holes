@@ -1,0 +1,831 @@
+{
+  "acceptance": "review/execution/P9_SMOOTHNESS_ACCEPTANCE_v01.json",
+  "accepted_raw224_page_precision": {
+    "component": {
+      "path": "closure/smoothness_adapter/RAW224_PAGE_APERTURE_PRECISION_RETURN_v01.json",
+      "sha256": "df57edb37f669154816db5715c82f08d6eefbbe612c7cf745ac85a5d66643790"
+    },
+    "review": {
+      "path": "review/P9_RAW224_PAGE_PRECISION_ACCEPTANCE_20261113_v02.md",
+      "sha256": "74fe37d18d75469978d07a6f33a7e3edeb0b4fd1ec56c8b4933eda868d44dafa"
+    },
+    "scope": "Actual normalized full-reference raw Page-aperture prefix/history return has direct error<2^-108<epsilon_Page2^-104, for originalm1/f1 and arbitraryDF/Ref/ORIGINAL_E_F, fixed occupation digits with true overflow/flags and physical release ownership. Prescribed regular onto1+1 source/collector worldtubes and regulated finite material/source model; actual collector clock r_O retained. No actual coupled Einstein/dilaton endpoint, whole continuum or4D claim."
+  },
+  "actual_bare_gravity_applicability_test": {
+    "earned": "Mixed equations force m=r(r^2-alpha)R2/4 and bulk P normalization. Universal positive thin-shell jump Delta r_v=-M/sqrt(r^2-alpha) obstructs regular complete bare junction, even with regular smooth DF stress.",
+    "evidence": "review/work/P9_SMOOTHNESS/BondiGravityApplicabilityReturn.md",
+    "next": "Independently smooth/change formation or actual mixed/dilaton matter; solve constrained system and derive P.",
+    "scope": "Specific action/shell/bounded one-sided regularity; local far-from-critical and prescribed boundary source remain. Not universal evaporation no-go."
+  },
+  "actual_bounded_aperture_Page_clock": {
+    "earned": "Actual unfiltered compact B,A,F,D source, original fixed quantum m1: purity path1,pB,g,g(F),g/2(D); .7<pB<.9,.9<g<1. Real tube/outgoing support events place all early proper.21M protocol before later maximum. Every actual number-basis B-bit prefix has robust purity bound.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/PhysicalPagePrefixReturn.md"
+    ],
+    "native_signature": "Original raw criteria eearly+elate<.1 and floor elate<(1-g)/4 unchanged. Existing RAW224 actual capture/storage/digit-release precision child now ACCEPTED at explicit off-early raw acquisition, prescribed-worldtube regulated grade; direct error<2^-108<2^-104. No old filtered/originalwholehost or simultaneous early-AB history identification.",
+    "scope": "Finite intrinsic aperture only. Conditioned classical maximum at B, averaged F adds2^-f. Not original whole native radiation or conformal-excess entropy."
+  },
+  "actual_coherent_occupation_export": {
+    "earned": "Number-to-binary phase convention, low-sector oscillator erasure, all matrix units, high-sector rejection with actual dirty-bus repair by3CX clean-probe exchange, finite full-Rabi/source/resource errors. Direct already-qubit handoff needs no number export.",
+    "evidence": "review/work/P9_SMOOTHNESS/NativeOccupationExportReturn.md",
+    "receipt": "review/execution/P9_SMOOTHNESS_v01/NATIVE_OCCUPATION_EXPORT_a2.json",
+    "unpaid": "Raw224 retuned actual capture/material/calibration is PAID by RAW224_PAGE_APERTURE_PRECISION_RETURN at its declared raw acquisition/prescribed-worldtube grade. Full whole-field/global/observer/native-host identification and stronger consumers remain separately unpaid."
+  },
+  "actual_common_delayed_formation_source": {
+    "earned": "Original D,F,Ref,E_F and real resets; retarded three-visit guide, recomputed complement/common t_code and uniform full matrix-unit channel. Both inner characteristics share actual affine delay.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FormationFieldSourceReturn.md",
+      "review/work/P9_SMOOTHNESS/FormationBondiJoin.md",
+      "review/work/P9_SMOOTHNESS/CausalFormationEncoderReturn.md",
+      "review/work/P9_SMOOTHNESS/CommonSourceReceiverJoin.md"
+    ],
+    "unpaid": "Finite-speed microscopic sensor/router/material/calibration and inserted conserved stress; no fresh AB purifier or EF rename."
+  },
+  "actual_curved_material_equilibrium": {
+    "canonical_parameters": "Ks2^300000,N4,M=ell_p exp(2^200) unchanged; macro Wick scaling retains fixed finite RV contact and does not reset stress scale.",
+    "earned": "Actual fixed-g curved material/NEW-ground equilibrium on the source-defined candidate, proper-radius covariant action, positive redshifted rest energy, forced natural free collars, real restored Wick/bubble/all-strength force/Hessian, H2 self-map/H1 contraction, total Ward and finite material/relative-field energy.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/CurvedMaterialEquilibriumReturn.md"
+    ],
+    "unpaid": "Updated high-source jets and matching joint graph, nonlinear Einstein solution/outer mass-clock matching, quantum material/noise and original physical formation/dynamics."
+  },
+  "actual_curved_material_region_source": {
+    "earned": "Actual coincident C0 density/trace/force and first metric/shape response on real weak AF backgrounds, all angular modes and arbitrary strong compact positive U. Exact joint heat cancellation, fixed finite scheme/Weyl/measure, regular full spherical pressures, curved bubble/profile Hessian and r^-5 relative tail/weighted L2.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/CurvedMaterialRegionReturn.md"
+    ],
+    "unpaid": "Higher matched source output graph/second metric response not supplied by C0. Full joint metric/material/source and original physical return remain."
+  },
+  "actual_filtered_port_Page_clock": {
+    "earned": "Current producer e_model<4/250 and separate TMS1/20 give ALL early B/flag prefix purity>2/3, later original fixed Choi-D prefix<15/32. Additional actual normalized prefix error<=1/256 preserves raw/floor Page separation.",
+    "evidence": "review/work/P9_SMOOTHNESS/FilteredPortPageReturn.md",
+    "scope": "Bare original finite-port source; fixed m1 quantum regime, no extra diary or raw224-bit retuning. Averaged formation, fixed classical and inserted histories remain distinct."
+  },
+  "actual_finite_comparison_source_lean": {
+    "earned": "Genuine positive normalized80/81 success+1/81 real-failure density; retained8/27 coherences; literal named selectors; Bell64/81, Bpurity5249/6561, data65/81, flag6401/6561, original Choi-D late5249/13122.",
+    "evidence": "lean/SixBirdsBH/Closure/Smoothness/FilteredPortSource.lean",
+    "mechanization_scope": "Exact finite comparison source and named traces, not equality of physical field and TMS comparison.",
+    "public_theorems": 22,
+    "queried_roots": 39,
+    "receipt": "review/execution/P9_SMOOTHNESS_v01/FilteredPortSource_a1.json"
+  },
+  "actual_finite_port_source_return": {
+    "boundary": "Prescribed conformal detector/guide model. Collector E^-1 composed P and code extraction change field flux; no coupled inserted gravity or whole-field identification.",
+    "earned": "Actual mixed rho_stop with original DFRefEF; direct genuine qubit/flag handoffs, all real future F/D/A/flagA releases, all original Context reference branches and source-independent fixed setting. Private EPR banks and pointer resources charged; fresh banks per call. Explicit six-wire finite-Hamiltonian model and every-source-error ledger.",
+    "evidence": "review/work/P9_SMOOTHNESS/OriginalLayerPortReturn.md"
+  },
+  "actual_first_order_preparation_gravity": {
+    "earned": "Physical3+1 mass/lapse quadratures and regular center, all-mode-derived inner metric/C1 bounds, station/center proper-clock optical correction, nonzero physical radial potential/Born phase. For canonical four shells and r<=M, B<2^4098*hbar/M^4 and epsilon_inner<2^4107*a2; old very-strong mass condition makes this first variation<2^-1000.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/RegularPreparationGravityReturn.md",
+      "review/work/P9_SMOOTHNESS/CONSTRUCTION_INTEGRATION_a11.md",
+      "certificates/spherical_prepared_source_v1.json"
+    ],
+    "not_earned": "No nonlinear self-consistent state/geometry existence, O(G²) source remainder, wall/exterior/ADM matching, quantum receiver or full formation/Page return."
+  },
+  "actual_flagged_quantum_consumer": {
+    "earned": "Literal complete filter plus causal fine instrument, or direct finite flag-bearing density, retains full reference/history branches. Actual unconditional both-success+YES<=post-fine AB Bell overlap, derived from actual Kraus effects and positive failure/NO terms.",
+    "evidence": [
+      "lean/SixBirdsBH/Closure/Smoothness/FlaggedQuantumConsumer.lean",
+      "review/work/P9_SMOOTHNESS/FlaggedQuantumConsumer.md",
+      "certificates/flagged_quantum_consumer_v1.json"
+    ],
+    "guards": "Physical source/clock/class and separate BC access need matching returns. Total1/25 implementation bound is not fully paid. No old I4/4 or binary full-output equivalence is asserted.",
+    "quantum_return": "No joint output with the SAME B and BC Bell overlap>=4/5 if completedYES>5671/8100. Even marginal/coarsened AB return is excluded. Matched Bell-probability errors must sum to>1/8100, by accepted T6."
+  },
+  "actual_flat_material_region_tensor": {
+    "earned": "Covariantly restored first/second Born contacts, finite all-strength profile derivative polynomials, actual trace/forced Ward and regular spherical pressures, integrable weighted exterior density tail; complete mixed flat metric/Wick-square vertex has a proved and priced output-threshold logarithm.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/ConformalMaterialRegionResponse.md"
+    ],
+    "unpaid": "Actual nonzero-background coincident mixed/potential tensor and its variations; positive off-diagonal kernels are not a coincident finite-part bound."
+  },
+  "actual_free_vacuum_spatial_return": {
+    "earned": "Actual noncompact diagonal bulk/UV optical nonlinear W11 range on a small AF C5,half complex domain, quadratic/two-metric bounds, coarse integrable density r^-4log/gradient r^-5log, actual heat-Kato/Gaussian/local-gradient/exit/local-UV estimate and fixed curvature-scale completion. Optical inverse consumes A0-intersection-W11; true mass and logged subleading return retained. Free Killing energy finite/quadratic at candidate. Physical Weyl/trace returns W11/energy.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/DressedVacuumSourceReturn.md",
+      "review/work/P9_SMOOTHNESS/BulkVacuumSpatialReturn.md",
+      "certificates/curved_source_return_v1.json"
+    ],
+    "unpaid": "a16 closes the matching static AF/log source graph and actual joint existence; actual infalling source/formation/covariance/fullRef/native/proper-prePage/finite-emission/Page/endpoint/UV returns remain. Static ground and compact-current regularity do not prove those. No sharp full bulk r^-6 or unnecessary first moment claim."
+  },
+  "actual_new_receiver_preparation_and_width": {
+    "earned": "B lambdaM2^16384 NEW smooth ground w/M2^-131072 gives total field<2^-1080. A NOW lambdaM2^8192,w/M2^-131072 on same actual Sigma gives width/process<2^-30000 and total A<2^-849, nonstationary CCR/actual counterdrive with existing carrier. Joint field<2^-848. Both distinct preparations and full references/histories retained.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/OutgoingCaptureFieldBudget.md",
+      "review/work/P9_SMOOTHNESS/OutgoingPreparedCovarianceReturn.md",
+      "review/work/P9_SMOOTHNESS/OutgoingFirstReflectionReturn.md",
+      "review/work/P9_SMOOTHNESS/InfallingPreparedWallReturn.md",
+      "review/work/P9_SMOOTHNESS/OutgoingFiniteWidthReturn.md",
+      "review/work/P9_SMOOTHNESS/OutgoingMovingJetReturn.md",
+      "review/work/P9_SMOOTHNESS/InfallingFiniteWidthReturn.md"
+    ],
+    "scope": "Written finite-history source-class theorem; both fields now smooth. Actual material/preparation production/stress/calibration remain; no kernel/PDE/global source proof."
+  },
+  "actual_outgoing_packet_acquisition": {
+    "artifact": "review/work/P9_SMOOTHNESS/ActualOutgoingCaptureReturn.md",
+    "clock": "d_sigma=sqrt(F_B)dv, roundtrip< M/2500",
+    "full_reference": "actual A and untouched Ref retained; actual formation E_F is not manufactured",
+    "operator_return": "J_cav(f_B composed_with g)=J_B(f_B), g=-C/sprime-H, C=rVH/16",
+    "status": "constructed at ideal1+1 selective-wall/local-rotation scope",
+    "unpaid": "a18 constructs finite-delta and smooth B receiver; actual material/preparation/calibration/stress and global radiation/Page remain."
+  },
+  "actual_prepared_source_metric_applicability": {
+    "earned": "Actual conserved flat material/NEW-ground source defines the linear free-vacuum-dressed optical metric; source layer/weighted tensor, positive ground, regular AF2, actual mass/clock, and explicit higher-profile/material/source jets return to weighted AF C5,half<2^-1000<1/128. Same candidate earns dressed B0 INPUT in fixed mu_N units.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/ActualPreparedSourceMetricReturn.md",
+      "review/work/P9_SMOOTHNESS/FlatPreparedSourceJetReturn.md",
+      "certificates/prepared_source_jets_v1.json"
+    ],
+    "frozen_parameters": "N4; M=ell_p exp(2^200); lambda M=2^4096; w/M=2^-20000; Ks=2^300000; fixed explicit mollifier and smooth free-edge reference body.",
+    "scope": "Frozen-source vacuum-dressed LINEAR candidate, exponentiated to a positive metric. Not the complete source Jacobian, nonlinear Einstein solution or curved material equilibrium."
+  },
+  "actual_repeated_fine_chronology_check": {
+    "earned": "256 two-call recorded operator/reference returns and16 T-after-fine returns; normalization1, B-only within-site-order and spent-bank controls.",
+    "receipt": "review/execution/P9_SMOOTHNESS_v01/PORT_CHRONOLOGY_a3.json",
+    "scope": "New finite local-order model, not all-word interpreter or field PDE proof."
+  },
+  "actual_reset_spectrum_and_emission": {
+    "earned_repair": "REAL reset-to-late-packet SWAP, occupation<256/K^4, p<256R/K^4, actual K0 dagger K0=(1-p)I_DF, uninserted field half-diamond<=p and terminal purity error<=2p. Actual stress, positive guide delay and changed reserve-split boundary law.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FiniteSourceHistoryHostReturn.md",
+      "review/work/P9_SMOOTHNESS/PhysicalPagePrefixReturn.md"
+    ],
+    "guards": "Original DFRefEF and old correlations retained. Inserted detector/pointer purifiers are not automatically field outputs; total autonomous apparatus conservation unpaid.",
+    "old_obstruction": "Whole terminal field purity is coded purity times det(2V_code)^-1/2; rank-d host match error>=1-Theta if real resets remain external."
+  },
+  "actual_source_fock_native_aperture_return": {
+    "earned": "Actual field S+JS and real resets, derived conditional Gaussian background, Fock box tail B_b/(N+1), fixed number basis and explicit native preparation preserve all DFRefEF matrix units; finite-aperture histories under actual one-way port/storage diagram.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FiniteSourceHistoryHostReturn.md"
+    ],
+    "unpaid": "Raw224 actual physical digit/capture/storage precision child is now paid at its own explicit setting/grade. Original whole-host/source/wire/prefix identity and unrestricted continuum/inserted/global claims still need their actual consuming maps; optional comparison preparer is not a literal actual source. Noncompact/private partners are not Hole or originalEF; early inside A is not radiation."
+  },
+  "apparatus_join": {
+    "clock": "Extended actual cavity/body intervaltau<=M/3, access<.210M, localreadout<=.060M, inwardclassicalmessage<M/45, centralrecord<263M/900<.293M<M/3.",
+    "common_parameters": "chi=100000pi/M, SAMEomega_c=2^1110chi forcaptureandreadout, gd=2^27chi,Delta=2^55chi,gswap=chi/2000; explicit smooth formfactor norms boundcapture stability. No carrierreset.",
+    "evidence": "review/work/P9_SMOOTHNESS/ApparatusJoin.md",
+    "source_bound": "CompletedsourceYES>1199/1620; usedsourcecompression+access+4controlcategories<6/250 yieldsYES>1199/1620-6/250 with margin653/40500 above7/10.",
+    "unpaid_allowance": "4/250 remainswithin originaltotal1/25. It doesnotpayfinite mirrors, actuator/fieldcounterdrive approximation, signalerrors, originalnative/sourceclock or newphysicalcorrections."
+  },
+  "buffered_diary_encoder": {
+    "earned": "Literal unknown-input SWAP with fullRef/formation and original b-complement correlations in reset. Affine delay101M/250 maps input[vS+149M/250,vS+87M/125] to original output[vS+M,vS+11M/10]. Uniform delay Schwarzian zero; same finalt_D, integral_abs<2560hbar/M. Finite intermediate free/interaction stress and switching-work bounds.",
+    "evidence": "review/work/P9_SMOOTHNESS/BufferedDiaryEncoderReturn.md",
+    "prescribed_model": "Permanent stationary direction-selective folded open guide for same two fields, same packet at three visits to one finite-radius oscillator station; phase-matched scans and actual quadratic Magnus counterdrives.",
+    "scope": "Exact prescribed guide/effective-detector model; not fully local microscopic hardware or a coupled inserted Einstein source.",
+    "unpaid": "Finite direction selection/confinement/dispersion/material boundaries, effective detector accuracy, physical affine/proper-clock mapping, complete medium/pump/support metric tensor and its backreaction."
+  },
+  "canonical_source": {
+    "actual_observables": "[XA,PA]=[XB,PB]=i, crosscommute; compactC2 mirrored logarithmic smears, exact CCR normalization, actual 4x4 covariance from past characteristic map.",
+    "evidence": "review/work/P9_SMOOTHNESS/CanonicalCaptureSource.md",
+    "finite_entanglement": "omega3/10,L32,R=M/1000 gives all16entry errors and Duan<69/35. Proper-time acquisition locations earned on E1 infaller.",
+    "spectral_scope": "Full negative-frequency and localization tails retained; no compact/exact-positive-frequency substitution."
+  },
+  "causal_completed_filter_resource_bill": {
+    "bill": "H12,S10,CX6;28calls,six Z reads,eight fresh zero qubits. Four analog selectors,two conditional exchanges and two oscillator discards separate. Outside parity alone H2,CX2; three classical bits inward; common-past EPR deployment charged.",
+    "clock_guard": "Predeploy A-side halves at actual A station x=a; its collector encounter v_E+a<vS+7.03M. This is availability, not finite handoff accuracy or full distributed readout timing.",
+    "conditional_fixed_background_timing": {
+      "A_counts": "H4,S3,CX2; replacing each CX by H,CZ,H costs9.5pi/eta+2pi/J. With selectors/exchange/allowance: time<=M*(1/50+1/100+19/2800+1/100+3/200)<.062M.",
+      "B_counts": "H6,S7,CX2; corresponding control13.5pi/eta+2pi/J gives total<.065M, fitting the earlier conservative.08M outside deadline.",
+      "central_record": "Reference-background A access<.210M, local readout<.062M and inward signal<M/45 give central record<.295M<M/3. EPR deployment/memory and read/feedforward conditions remain supplied, not physical guarantees.",
+      "new_metric_guard": "Proper-clock/carrier/trajectory transport into the dynamical metric remains unproved; old Lemaitre equal-clock identities are not inherited.",
+      "primitive_conditions": "chiM>=100000pi,gM>=50pi,etaM>=1400pi,JM>=200pi; per-side preparation/measurement/feedforward<=3M/200, deployment complete before its local parity operations."
+    },
+    "conditional_subtotal": "At existing supplied calibration1/6500, native/read/preparation sum42/6500. The five other existing categories plus repaired A/B mirror entries satisfy5/250+42/6500+2^-88+2^-1240<7/250.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FineQuantumConsumerJoin.md",
+      "certificates/fine_bell_quantum_return_v1.json"
+    ],
+    "unpaid_allowance": "3/250 remains within1/25; not an error certificate for moving A,memory,EPR deployment,communication,material/energy or original native/source/clock return."
+  },
+  "causal_diary_encoder_test": {
+    "earned": "Actual retarded-kernel contradiction and affine delay>=M/10; switched current rotation CCR defect and generic scalar Ti commutator. Concrete smooth causal current mixer has derived stress/work but fails exact swap and adds two fields.",
+    "evidence": "review/work/P9_SMOOTHNESS/CausalDiaryEncoderReturn.md",
+    "next": "Construct actual buffered material-diary-to-field unitary or changed source/complement map, including covariant medium and controller tensor."
+  },
+  "causal_quantum_field_transfer": {
+    "actual_law": "Local quadratic hyperbolic action gives actual retarded propagator. Coupling plateau on full backward output domain and integratedangle-pi/2 imply apparatusWeyl(F) maps to SAME sourceWeyl(S0*F).",
+    "apparatus_input": "Independent distinguishable second scalar field with identical local free dynamics, driven by compact internalSO2 connection; finite-energy classical displacement control makes its initial canonical ports separable.",
+    "evidence": "review/work/P9_SMOOTHNESS/CausalFieldCapture.md",
+    "limit": "Output remains propagating apparatus field, not a trapped oscillator or old named qubit. Second-species/control/energy/UV/global-implementation and storage/finite readout duties stay explicit.",
+    "mechanization": "FieldRotation.lean checks real-field component matrix normalization/ODE, free commutation and endpoint. Hyperbolic support and Weyl/state returns are written mathematical derivations.",
+    "return": "Exact arbitrary untouched external-Ref state/branch transfer on finite canonical-mode algebra, zero buffer error. Source field is backacted; its within-body complement is not silently declared spectator."
+  },
+  "causal_terminal_bell_return": {
+    "constructed": "Two pre-sharedBellancillas and actual localparitygates give fineBell measurement, with6H6CXincludingprep,4freshqubits4reads, outside-to-inside two-bitcommunication.",
+    "earned_return": "AfterABdiscard, weightedterminalBool+arbitraryRefbranches equaloriginalbinarybranches. Visibleoutsideauxbitsareindependentuniformcoins, preservingexactsemanticfactorization underfreeclassicalhandlers.",
+    "evidence": [
+      "lean/SixBirdsBH/Closure/Smoothness/TerminalBellReturn.lean",
+      "certificates/causal_bell_boundary_v1.json"
+    ],
+    "guard": "No laterABquantumuse; insidefineparitieshiddenifreturningonlyBool; actualoutsidequantumcosts mustbe charged. NOTfullCompiledContexts orunchangedquantumC5 theorem."
+  },
+  "claimed_quantitative_return": "Actual prescribed1+1 stopped source gives completedYES>1199/1620-4/250>.7; same named AB overlap is at least that YES effect. Full original finite Context/source-port return and filtered bare Page margins are now constructed. Exact finite native/cell/guide laws have explicit generators; physical calibration/material/fully inserted source remain separate. Acceptance pending;77/85 unchanged.",
+  "common_source_receiver_application": {
+    "earned": "Both actual smooth A/B preparations compose: joint field<2^-848, declared subtotal<4/250 and completedYES>1199/1620-4/250>.7. Earlier root a18 hybrid theorem carries as historical narrower instance.",
+    "evidence": "review/work/P9_SMOOTHNESS/CommonSourceReceiverJoin.md",
+    "guards": "Exact declared controls and independent incoming vacuum/auxiliary preparations. Source balance before interventions. No raw pre-filter Bell fidelity or old binary-history equivalence.",
+    "latest_evidence": "review/work/P9_SMOOTHNESS/SourceResetPageAndSmoothJoin.md",
+    "remaining_allowance": "6/250 within1/25 is only allowance for actual unpaid corrections."
+  },
+  "compatibility": "Full reference-bearing branch composition for disjoint retained early-radiation apparatus factors, or proved spacelike separation. Conditioning can steer; same-field interventions require their actual sequential experiment. No compatibility with every intervention.",
+  "completed_oscillator_control": {
+    "bill": "NativeH7,S10,CX1;4reads,4freshqubits;4analogselectorpulses,2conditionalexchange pulses,2oscillator discards and classicalfeedforward separately priced.",
+    "control_bound": "Intrinsicselectivity, fullRabi/calibration, exchange/calibration and nativegate/read/preparation categories each<=1/250; total<4/250 under specified enlarged-sector full-action calibration bounds.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FiniteReadoutControl.md",
+      "review/work/P9_SMOOTHNESS/PeriodMatchedReadout.md",
+      "review/work/P9_SMOOTHNESS/DrivenDispersiveReturn.md",
+      "review/work/P9_SMOOTHNESS/FullRabiReturn.md"
+    ],
+    "limit": "Analog Hamiltonians are not automatically words in the original finiteG alphabet, fundamental matter hardware, zero-work apparatus or a negligible-backreaction theorem.",
+    "microscopic_return": "Reference-sector driven dressing plus finite-band integration by parts controls actual full-Rabi Hamiltonian; no actual occupation-confinement or RWA premise. Explicit detuning2^55chi, coupling2^27chi, common integer carrier>=2^128chi.",
+    "protocol": "Two exact-period Rabi selectors j0,1 withq1000, coherentlow-level phase, measuredfailure flags, conditional exchange+S, BphaseZ, nativeCX/H and bothflags gatedYES. AllfailuresNO."
+  },
+  "conformal_AF_relative_stress": {
+    "earned": "Global weighted Yukawa inverse including1/r coefficients and massless endpoint; exact Newton/arctan control, C5alpha physical legs, real potential measure and positive middle-factor variations, continuous factorial spectral integral yields actual conformal AF free-region Lipschitz and quadratic remainder.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/ConformalAFPreparedStressReturn.md"
+    ],
+    "unpaid": "Separated free-region law and actual canonical candidate AF5 norm carry. a15 separately constructs actual coincident through-layer C0/first response and curved material equilibrium, but stronger matched output graph, joint Einstein/outer source matching remain. Universal local free-region output constants stay explicit."
+  },
+  "conserved_material_preparation": {
+    "earned": "Covariant finite smooth-edge Biot elastic body; actual deformed-potential Gaussian grounds in nonlinear static flat equilibrium via derived force/Hessian and natural-traction inverse; local solid tensor and exact potential-force Ward cancellation. Canonical kappa=2^300000*hbar/M^4,rho_ref=1024kappa,total flat energy<2^300032*hbar/M, causal acoustic margin.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/ConservedMaterialPreparationReturn.md"
+    ],
+    "scope": "Classical solid/quantum field mean equilibrium on known flat comparison, not a quantized-solid/noise/curved Einstein theorem. Fields are NEW deformed grounds; no old covariance equality. Curved material/field/source response and later dynamics remain."
+  },
+  "current_original_obligation_statuses": {
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT": "unproved",
+    "SMOOTH_INSERTED_TOTAL_STRESS": "proved_at_selected_smooth_regulated_semiclassical_full_source_family_grade",
+    "SMOOTH_MATERIAL_HARDWARE_RETURN": "proved_at_regulated_finite_observer_prescribed_worldtube_grade",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH": "unproved",
+    "SMOOTH_ORIGINAL_BINARY_QUANTUM_HISTORY": "proved_obstruction_at_stated_ownership_times",
+    "SMOOTH_PHYSICAL_OBSERVER_RESOURCE_MATCH": "proved_at_selected_complete_class_physical_resource_grade",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION": "unproved",
+    "SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH": "proved_at_selected_canonical_prescribed_material_grade"
+  },
+  "current_unpaid_original_obligations": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION"
+  ],
+  "dynamical_apparatus_control_join": {
+    "clock_bound": "L_clock*M<2^1150 and geometric event error<2^200*M*D_M give action<2^-633; half timing reservation for hardware plus geometry meets old tolerances.",
+    "conditional_probability": "YES>1199/1620-7/250, margin491/40500 above7/10; further actual total3/250 channel error would leave1/8100, but is not earned by its allowance.",
+    "conditional_subtotal": "5/250+42/6500+2^-88+2^-1240<7/250; all full-Ref branches, failures and source-compression comparison counted once.",
+    "earned": "Existing local full-Rabi/control laws depend on actual proper-time Hamiltonian parameters, not stationary curvature. Returned source/receiver and clocks satisfy their mathematical applicability, retaining actual enlarged-sector calibration premises.",
+    "evidence": "review/work/P9_SMOOTHNESS/DynamicalApparatusControlJoin.md",
+    "not_earned": "Hardware action/phase/timing calibration, imperfect memory/deployment/communication, complete inserted material/extra-species stress, original native formation/source/emission/Page and UV returns."
+  },
+  "dynamical_barrier_receiver": {
+    "changed_programs": "Switching waveforms, continuous transition matching and Dirichlet counterdrives are new numerical functions of the derived actual geometry. No fixed-old-program drift conclusion.",
+    "earned": "Actual sourced geometry spatial derivatives and continuous wall matching; proper/affine rates2^-14..2^4, causal depth64, positive stored energy and exact Ti state commutation. Raw exponent2249<2300. Actual recent dual Eell<2^1510/(lambda*M_squared), RMS<2^-143.",
+    "evidence": "review/work/P9_SMOOTHNESS/DynamicalBarrierReceiverReturn.md",
+    "fullRef_errors": "MovingA mirror<2^-88; exteriorB mirror<2^-1240; separately actual finite-radius source access<2^-16.",
+    "same_parameters": "lambdaM2^4096 and same flat-past auxiliary ground states; no design-strength repair.",
+    "scope": "Bare c=2 source with specified test apparatus; auxiliary/control/material stress not inserted, calibration and implementation not established."
+  },
+  "dynamical_gravity_source": {
+    "after_formation_extension": "The c=1 vacuum parent is extended by the actual c=2 unknown-diary state and derived incoming mass. Whole-body metric/clock comparison is now earned; see whole_body_metric_return. Original bare source scope and unpriced apparatus/global duties remain.",
+    "earned": "Actual coupled equations/constraints, quantum shell jump, closed nonlocal characteristic flow and central-observer local comparison. Under the displayed extremely large-M condition, actual integrated proper-time pulse modes retain E0<1/400.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/DynamicalGravitySourceReturn.md",
+      "certificates/dynamical_shell_source_v1.json"
+    ],
+    "model": "Bare spherical reduced Einstein gravity plus c=1 conformal past-affine in-vacuum, alpha=c*hbar*G/(12pi); not full4D radial matter or apparatus stress.",
+    "scope": "Written mathematical analysis on central characteristic rectangle, not kernel/PDE simulation or full evaporation. Apparent shell horizon is not event/Page time.",
+    "unpaid": "Physical encoder and inserted apparatus/extra-species/material stress, quantum mirror/control transport, independent causal endpoint continuation and full emitted/remaining finite formation/source/history and Page clock."
+  },
+  "endpoint_field_budget": {
+    "earned": "Actual disjoint compact-current two-rail code has E_occ,j*L_j>=2hbar and E_occ,total*T>=2hbar*N_squared, uniformly over logical/reference inputs. Same-reset global positivity and late sampled QEI repair are distinct.",
+    "evidence": "review/work/P9_SMOOTHNESS/EndpointFieldBudgetReturn.md",
+    "import": "Fewster-Hollands arXiv:math-ph/0412028v2,Theorem4.1 and operator-form remark, pinned PDF.",
+    "sampled_return": "E_occ<=E_out[w]+(2hbar/(12pi))*integral(s_prime_squared),w=s_squared; sampling collars charged.",
+    "unpaid": "Actual field encoder/source, affine clock and upper conserved energy budget. Microscopic epsilon*N is not a remaining gravitational mass."
+  },
+  "exterior_precursor_acquisition": {
+    "backaction": "The future phi_B packet is replaced. Impacted field complement is not silently identity Ref/E_F. This is an inserted early proxy, not unchanged ordinary Hawking radiation.",
+    "earned": "Separate auxiliary species/cavity at4M captures actual free outgoing-B incoming precursor with both canonical quadratures, preserving interior-A algebra and genuinely untouched Ref; explicit protected support, pre-shell access, storage and inward handoff clocks.",
+    "evidence": "review/work/P9_SMOOTHNESS/ExteriorSourceAcquisition.md",
+    "unpaid": "Same original formation/catalog/native quantum source and radiation/emission/Page history, finite storage/deployment/communication errors, energy/material and 4D returns."
+  },
+  "failed_fast_capture_certificate": {
+    "constraint": "For this specific long-log packet and one coherent effective body, the drift smallness bound conflicts with the additional causal body-control timing requirement. This is not a true-error lower bound or general no-capture theorem.",
+    "constructed": "Actual free-profile retarded leakage map and a full-reference Gaussian source-class Duhamel bound.",
+    "decision": "Do not use fast frozen global shears as physicalcapture. The causal multimode field interaction is the replacement route.",
+    "evidence": "review/work/P9_SMOOTHNESS/QuadratureCapture.md"
+  },
+  "fine_quantum_source_consumer": {
+    "boundary": "Actual later BC decoder distinguishes5/8 versus1/4. ORIGINAL formation purifier yields full-record Ref+AB distance>=1/2. Neither arbitrary Ref nor original full histories return.",
+    "earned": "Constructed fine Bell instrument has same complete CQAB as original binary on actual original I4/4 AB marginal, both diary inputs; accepted shared-SAME-B/pure-BC incompatibility transfers.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FineQuantumConsumerJoin.md",
+      "lean/SixBirdsBH/Closure/Smoothness/FineBellQuantumReturn.lean",
+      "certificates/fine_bell_quantum_return_v1.json"
+    ],
+    "physical_source_guard": "This original marginal source is not the new field-derived filtered pair; no physical source/clock identification is inferred."
+  },
+  "finite_actual_process_and_native_return": {
+    "artifacts": [
+      "review/work/P9_SMOOTHNESS/SmoothnessHostClockReturn.md",
+      "review/work/P9_SMOOTHNESS/NativeProcessCompilationReturn.md"
+    ],
+    "guards": [
+      "full Ref/E_F and visible histories retained",
+      "private environment not a physical Hole/public port",
+      "diary independence does not erase AB-E_F formation correlations",
+      "fine full quantum instrument differs from old binary",
+      "source-sensitive binary obstruction requires no-history-input guard",
+      "forward simulation does not implement word on continuum field or old budget/class"
+    ],
+    "status": "exact finite-port Choi/comb; uniform budgeted native-host simulation"
+  },
+  "finite_barrier_construction": {
+    "earned": "Finitepositiveworldlinedeltabarrier has exactcausal retardedlaw c_prime+(lambda/2)c=f_prime+g_prime, reflectionphase/transmissionandonepassvacuumnoise.",
+    "evidence": "review/work/P9_SMOOTHNESS/FiniteMirrorReturn.md",
+    "next": "Carry the earned joint preparation and uniform fixed-background receiver bounds atlambdaM4096. Next transport to dynamical geometry and resolve actual material/self-energy/finite thickness, actuator/isolation and stress/backreaction; do not repeat the old standalone covariance or parent static proof.",
+    "obstruction": "Forfinite lambda, exteriorcoherent orcenteredGaussianpulses canleavecapturedsourceunchangedbutarbitrarilydisplacereceiver; selectedsource dataalone cannotboundmirrorerror uniformly.",
+    "paid_probability_allowance": "At the new specified preparations, A<2^-88 and B<2^-1240 fit inside the conditional distributed subtotal<7/250; no material/global-source accuracy is inferred."
+  },
+  "finite_endpoint_candidate": {
+    "earned": "Twelve new checked theorem roots cover finite algebra and arbitrary-reference complex-block return; written Hamiltonian exponential/global original native source induction. Exact toy three histories/nine cuts/eight fullRefEF cuts and11corruptions reproduces twice.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/DualRailEndpointReturn.md",
+      "lean/SixBirdsBH/Closure/Smoothness/DualRailEndpoint.lean",
+      "certificates/dual_rail_endpoint_v1.json"
+    ],
+    "law": "Actual one/two-qutrit occupied native Hamiltonians and Hermitian exchangeQ; Q_squared=P_one,Q_cubed=Q,U=I-P_one-iQ. Empty outgoing ports required; actual memory vacuum at completed transfer.",
+    "scope": "Enabling finite microlaw on accessible ports, not a gravitational endpoint or field/energy/Page identification."
+  },
+  "finite_gyroscopic_router": {
+    "earned": "Positive second-order string/boundary-mass/stiffness/gyro Hamiltonian, fixed five-cycle with retained extra lead and all feedback; positive-real Poisson spectral windows control internal resonant tails. Computable finite parameters give actual complete-scan material/ref/reset/all-port channel error<2^-104 for stationary independent external vacuum input.",
+    "evidence": "review/work/P9_SMOOTHNESS/FiniteGyroscopicRouterReturn.md",
+    "scope": "Enabling finite router microlaw. Actual radial-center return edge and initial correlations, earlier non-vacuum apparatus prefix, physical proper clock and finite-width renormalized medium source still need matching.",
+    "source_bill": "Finite excitation energy does not remove coupled boundary kinetic vacuum tail (pi*m²)^-1 integral dω/ω; local renormalization or finite-size source completion is unpaid. No uncoupled zero-point energy substitution."
+  },
+  "finite_lifetime_characteristic_source": {
+    "artifact": "review/work/P9_SMOOTHNESS/FiniteLifetimeSourceReturn.md",
+    "return": "same incoming diary/fullRef identity on affine late outgoing interval; exact early data on regular compact domain; finite conformal flux",
+    "scope_boundary": "NOglobal eventhorizon; no coupledEinstein/ADM/material/finitehost/originalPage return",
+    "status": "written prescribed1+1 source/metric construction, rootnewmathselfreview"
+  },
+  "finite_material_field_energy": {
+    "earned": "Actual finite smooth4D positive-potential ground energy with restored fixed renormalized low Born terms, exact all-higher-insertion trace bound, profile force and Hessian. Explicit canonical compact profile has |Efield|<2^68230*hbar/M and |dEfield/dR|<2^88240*hbar/M² at a stated finite mass; same integrated flat costs for conformal stress.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FiniteMaterialVacuumEnergyReturn.md",
+      "scripts/check_static_source_response.py",
+      "certificates/static_source_response_v1.json",
+      "review/execution/P9_SMOOTHNESS_v01/STATIC_SOURCE_RESPONSE_REPRODUCE_a1.json"
+    ],
+    "unpaid": "Local full tensor, curved RV/curvature terms, actual material/support equilibrium/deformation, force noise, switched state and complete backreaction. No delta self-energy or nonlinear existence claim."
+  },
+  "finite_radius_local_receiver": {
+    "actual_protocol": "Three retarded right-wall visits of the SAME captured selected modes. Finite inside-wall radiusrho=r*2^-160/60, temporal smoothingepsilon=r*2^-160/4; two colocated ground-state receiver oscillators.",
+    "evidence": "review/work/P9_SMOOTHNESS/LocalModeAccess.md",
+    "phase": "Finite positive-radius current commutator gives an explicit local quadratic Magnus counterdrive during each SUM. No point-limit global-phase substitution.",
+    "return": "Six compensated Gaussian passes plus local rotation give full-external-Ref source-class error<12*17^12*2^-80<2^-16<1/250, including actual prior backaction.",
+    "scope": "Specified finite-radius oscillator detector with ideal species-selective mirrors. Microscopic material/isolation/calibration, energy/backreaction and original source/clock returns remain explicit.",
+    "time": "Access<.210M; synchronous comoving station proper time equals tau. Distinct central observer receives final classical record by actual inward signal, no quantum/exterior-ownership relabel."
+  },
+  "finite_source_filter_return": {
+    "comparison_distance": "Marginal two-mode trace distance to comparison TMS<1/20 from actual number expectation; no full-Ref product-state approximation is inferred.",
+    "completed_effect": "Both local n<2 success flags AND binary BellYES, with local B-qubit Z correction. All failures countedNO, no postselection. Comparison unconditionalmass64/81, actualmass>1199/1620>7/10.",
+    "earned_number": "Sharper elementary0<=f_second<=2/3 on the entire real line gives0<=E0<5/2048+1/125000<1/400 for the SAME physical modes.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FiniteParitySourceReturn.md",
+      "review/work/P9_SMOOTHNESS/TighterFiniteParityBound.md"
+    ],
+    "implementation_debt": "Fixed-background source-defined finite delta mirrors and local controls are constructed with explicit error/bill scopes. Full material/isolation/deployment/communication, dynamical-geometry apparatus transport and original named-source/native/emission-prePage return remain unpaid.",
+    "implementation_error_allowance": "13/324 margin above7/10; independently earned additional probability error<=1/25 still leaves strictmargin1/8100. The allowance does not supply an implementation bound.",
+    "parameters": "omega=log3/pi,lambda1/3,L128,R=M/1000,inneredge=M exp(-256)/1000"
+  },
+  "finite_width_material_barrier": {
+    "earned": "Relative quadratic-form error eta<=2^-7950, multiplicative comparison/coercivity for NEW clamped-profile auxiliary grounds, direct trace bound, full Green source beta*delta-Vw*uD and recent shifted energy estimate, explicit material mean-force/shape response and counterterm prescription.",
+    "evidence": "review/work/P9_SMOOTHNESS/FiniteWidthMaterialBarrierReturn.md",
+    "law": "Positive covariant sigma kink action coupled throughg²(sigma²-v²)²chi²; nominal sech4 potential with integratedlambda and classical kink restenergy4v²/(3w).",
+    "not_earned": "Coupled material stationary/prepared state, actual renormalized tadpole/force fluctuations and profile/trajectory deformation, supports, full moving preparation/Magnus/Ref channel and fully inserted geometry. Form closeness is not full vacuum trace distance or a3/250 payment.",
+    "parameters": "lambdaM2^4096,w/M2^-20000,v²/hbar2^1024; lambda*w2^-15904."
+  },
+  "fixed_mass_global_source_boundary": {
+    "earned": "For x=W(exp((pH-u)/(4M))), p_prime=x/(1+x), S_ren=(1/12)log((1+x)/x), S_prime=1/[48M(1+x)^2]>0; actual positive flux tends1/(768piM^2). S_ren and accumulated radiation energy diverge. No finite Page maximum or finite-energy complete evaporation. Horizon map leaves input algebra above pH out of radiation forever.",
+    "entropy_guard": "Continuum vacuum-subtracted chiral von Neumann excess in nats; not finite Renyi2/sample entropy in bits. A bounded-error global comparison to bounded finite-vN entropy is impossible; finite-window/selected-mode matches are not excluded.",
+    "evidence": "review/work/P9_SMOOTHNESS/ActualRadiationClockReturn.md",
+    "next": "Construct actual dynamical gravitational past-vacuum source and independently specified microscopic endpoint return; derive actual emission/Bondi mass, regulator/finite-host source and proper-to-Page clock returns. Positive-peeling mass-loss ansatz alone does not give purification.",
+    "not_claimed": "General impossibility of unitary black holes, 4D flux law or literature novelty.",
+    "status": "proved scoped mismatch of selected unchanged global source"
+  },
+  "forbidden_substitutions": [
+    "Assuming the future local freely falling vacuum to prove it is smooth",
+    "A chosen Bell state, thermal marginal, design law or unconditional monogamy inequality as the physical source adapter",
+    "Retarded/null affine time as a person's proper clock",
+    "One covariance as a canonical partner, Bell fidelity or all-observable smoothness",
+    "A bounded point-worldline error as a numerical positive-radius apparatus error",
+    "Pointer frequencies or an arbitrary basis chart as a full finite-host capture/reference/locality/clock/resource return",
+    "Finite process memory or native compiler work as an extra physical Hole/public port",
+    "Diary factorization as fresh AB preparation retaining an original formation E_F",
+    "A finite-lifetime conformal excess-entropy turnover as original conditioned finite-host Page time",
+    "Old permanent event-horizon ownership after replacing its map by an onto finite-lifetime source"
+  ],
+  "forced_apparatus_gravity_response": {
+    "earned": "Actual covariant source/force Ward law, forced mixed/constraints, corrected initial pp Volterra response and relative shell matching. Derivative-free flow includes RU+aJ and explicitrho-force tails. Evaluated tensor/preparation-to-metric/observer criteria, withc>=4, not a desired-metric-closeness premise.",
+    "evidence": "review/work/P9_SMOOTHNESS/ApparatusStressGravityReturn.md",
+    "not_earned": "Actual coupled prepared state/background, its mass/past-reflection/inner-center data and complete material/control tensor norms/functionals. Static Casimir is initial-source data, not integrated forever as incoming flux."
+  },
+  "full_dressed_optical_vacuum": {
+    "earned": "Constructed quadratic/two-metric Lipschitz actual optical density remainder in A_s on explicit B_s input, s integer>=0, with covariant Euclidean U4, exact bridge frequencies, Fourier-Coulomb IR majorant and fourth-Dini UV subtraction. Actual canonical candidate earns B0 input.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/DressedOpticalVacuumReturn.md",
+      "review/work/P9_SMOOTHNESS/FlatPreparedSourceJetReturn.md"
+    ],
+    "unpaid": "a16 constructs actual l1 logarithmic endpoint, E/H weighted inverse and full static joint graph, with physical trace/Weyl/source products retained. Original dynamic formation/covariance/history/Ref/native/clock and physical readout errors remain; no static-to-dynamical stability inference."
+  },
+  "full_goal_complete": false,
+  "full_positive_physical_recognition_complete": false,
+  "global_finite_barrier_preparation": {
+    "earned": "Independent global auxiliary A_lambda ground state fixed by positive two-delta halfline Hamiltonian, actual wall continuation/scattering kernel and retarded evolution; cumulative spectral measure bound includes resonances.",
+    "evidence": "review/work/P9_SMOOTHNESS/FiniteBarrierPreparation.md",
+    "quantitative_return": "Moving-device remote preparation component RMS<2^-822 for lambdaM>=2^16.",
+    "unpaid": "Old-lambda standalone(P) is not proved or needed. SAME-experiment receiver goal is earned by the later joint preparation atlambdaM4096. Material/finite thickness/self-energy and transport to dynamical geometry remain open."
+  },
+  "gravitational_endpoint_constraints": {
+    "earned": "Direct action/trace/mass-flux and anomalous non-null junction equations. Regular bare r_squared=alpha crossing requiresF->1 and mass->0; nonzero-mass unit-lapse Vaidya violates trace. Single fixed flat core at2sqrt(alpha) is spacelike on unchanged large-M shell.",
+    "evidence": "review/work/P9_SMOOTHNESS/GravitationalEndpointPortReturn.md",
+    "scope": "Strategy-changing constraints on this source/one trial; no universal UV no-go and no causal endpoint constructed."
+  },
+  "ideal_cavity_storage": {
+    "body": "Actual E1 Lemaitre comoving idealchi-selective mirrors x=+-M/50, timelike/geodesic, store throughcentralproperτ=M/20, far beforecenter.",
+    "capture": "T=M/1000 on[-T/2,T/2]; actualsource support|x|<=21M/2000, fullbackwardslab|x|<=M/80, mixingplateau13M/1000/taperzero17M/1000, mirrors20M/1000. Protected coretransfer remains exact despite differing globalboundaryconditions.",
+    "derived_cutoff": "The static-reference spectral tail remains conditional on E_ref. Independently, actual protected local hat interpolation plus CCR correction gives an explicit finite source-mode cutoff, with no mirror-vacuum premise.",
+    "evidence": "review/work/P9_SMOOTHNESS/CavityStorage.md",
+    "first_open_energy": "Global E_ref still has no upper enclosure. The localized protected-mode construction now bypasses it for the selected finite-input/readout carrier only. Mirror stress/work/backreaction and physical mode/control/filter energy remain unpaid.",
+    "idealization": "Original ideal reference construction. Later joint finite-positive-delta return supplies the selected receiver error atlambdaM4096; full material/energy/backreaction realization remains open. No old ideal-vacuum state is substituted for a finite-barrier state.",
+    "return": "Actual Dirichlet cavity retarded symplectic evolution retains all modes/reflections; inverse-dual transported canonical algebra has zero additional full-external-Ref state error through the stated storage interval."
+  },
+  "joint_actual_outgoing_infalling_receivers": {
+    "earned": "Simultaneous disjoint HALF-delta A/B capture; actual clocks, finite-radius six-SUM return, asynchronous fine four-bit histories and inward records before central proper.21M. Exact-control subtotal<3/250.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/JointOutgoingInfallingReceiverReturn.md"
+    ],
+    "unpaid": "Actual material/preparation/calibration/processor/communications and source/native/Page; not old binary NO histories."
+  },
+  "joint_static_prepared_source": {
+    "earned": "Actual static metric/body/positive Gaussian-ground fixed point at unchanged canonical parameters, in complete mass-separated weighted l1 Besov/log graph. Exact source E/H/relative norms, actual body high norm, compact weaker topology and source continuity supply Schauder existence. Full total Ward and actual component-pressure tail return all spherical Einstein equations, finite positive ADM mass and lapse-one poles.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/OpticalLogGraphReturn.md",
+      "review/work/P9_SMOOTHNESS/CurvedLayerHigherReturn.md",
+      "review/work/P9_SMOOTHNESS/JointPreparedEinsteinReturn.md"
+    ],
+    "parameters": "N4,Ks2^300000,M=ell_p exp(2^200), fixed curvature/potential/RV scheme. Invariant radius exp(-2^198); actual norm x<=2epsilon*Ceff, x²/epsilon<exp(-2^200).",
+    "scope": "Pre-collapse weak untrapped STATIC semiclassical mean-source construction at finite C5,half regularity. No metric uniqueness, smooth eta dependence, causal dynamical stability, formed-hole covariance or finite evaporation follows."
+  },
+  "local_protected_mode_cutoff": {
+    "construction": "Actual protected piecewise-linear current hat basis, explicit nondegenerate symplectic coordinates and independently earned canonical correction. Exact sufficient odd cell count2^386+1; no huge mesh enumeration.",
+    "earned_return": "Allfour corrected source quadratures have mean-square error<10^-16; all16covariance entry errors<73/10^8. Corrected-mode E0<1961861/800000000<1/400 gives completedYES>1199/1620 directly for its own effect.",
+    "evidence": "review/work/P9_SMOOTHNESS/StoredModeTailBound.md",
+    "limit": "Localized finite canonical expansion is not a physical sorter, static cavity eigenmode truncation or equality of old/new discontinuous effects."
+  },
+  "mass_balanced_boundary_source": {
+    "actual_gravity_obstruction": "review/work/P9_SMOOTHNESS/BondiGravityApplicabilityReturn.md",
+    "earned": "Explicit onto P with common DF stress, finite absolute flux, positive reserve and nonnegative boundary mass to zero. Actual translated input preserves Schwarzian/coded flux.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/FiniteLifetimeBondiReturn.md",
+      "review/work/P9_SMOOTHNESS/FormationBondiJoin.md",
+      "review/work/P9_SMOOTHNESS/CommonSourceReceiverJoin.md"
+    ],
+    "scope": "Prescribed1+1 conformal source and boundary normalization only, no Einstein/ADM or global event horizon."
+  },
+  "mechanization": {
+    "checked": "Actual EF surface gravity/rays, radial proper-time geodesic and horizon return, algebraic kernel cancellation, packet analytic bounds, balanced finite occupation parity instrument, exact scalar Ramsey inversion/probability error. CanonicalGeometry.lean earns actual past-ray derivative bounds and eta_s M^2<1 with a coarser independently sufficient second-derivative constant. FieldRotation.lean checks real-field internal rotation, not a two-level quantum state. SelectiveReadout.lean checks actual centered spin generator, integer BOTH-sign detuning, exact rationalized gap, uniform period-matched angle and four-pulse allowance. FineBellQuantumReturn constructs actual fine instrument and original-source CQAB identity, then consumes accepted shared-B obstruction; arbitrary Ref/history equality is explicitly excluded.",
+    "computation": "smoothness_pulse, canonical_packet and finite_parity_return are exact rational/enclosed source-bound witnesses. Last two check16covariance/finite-comparison entries respectively, retaining spectrum, failures and phase. They do not numerically solve the field or equate comparison with actualsource. fine_bell_quantum_return checks actual original preparation/decoder matrices, original-purifier distinction, distributed call bills and remote-tail arithmetic; not a field/flux/PDE simulation.",
+    "written_math": "Free conformal characteristic state, inverse-ray source derivatives and bounds, reflected cross-horizon covariance, trapezoidal applicability and local-frame selection, localized regulated Weyl instrument and spatial error. Exact compact canonical current algebra, Fourier covariance and finite unsqueezed-number/Born return; actual local two-species hyperbolic quantum-field transfer. Retarded finite-radius three-SUM receiver, non-global quadratic-phase compensation, finite common carrier stability, driven/full-Rabi reference-sector and finite-band error returns, completed oscillator readout and central-record chronology."
+  },
+  "microscopic_hardware_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/MICROSCOPIC_HARDWARE_RETURN_v01.json",
+      "sha256": "522191272e302e8d8b1bf20cc16fada31b7913733942dffbecb7ba7e5eda98a9"
+    },
+    "reviews": [
+      {
+        "path": "review/P9_MICROSCOPIC_JOINT_HARDWARE_ACCEPTANCE_20261111_v01.md",
+        "sha256": "e85565206333ccce8202410a0e3f190672d240b18782537c2bd76a6084e1b17e"
+      },
+      {
+        "path": "review/P9_MICROSCOPIC_FULL_NETWORK_SOURCE_ACCEPTANCE_20261111_v01.md",
+        "sha256": "9c1a0f5a6eaa3af6c130630868005f5d508db2440065bcc7a968e2946a848ad6"
+      }
+    ],
+    "scope": "Original full f1/n6/cap1/length16 regulated material/source/worldtube instance, all original contexts, arbitrary DF/Ref/ORIGINAL_E_F, every source tick, actual complete-record/postqubit channel and global cap+n errors. Finite-body reset has its proved weak finite-observer causal grade, not onsite non-QND locality. This does not derive coupled gravity/total stress, whole-field radiation identity, atomic/COM/localJT/4D recognition, stronger all-hardware observer ceilings or positive external C4."
+  },
+  "milestone": "P9.SMOOTHNESS",
+  "modified_dilaton_source_test": {
+    "earned": "Independent action/classical signed-dust solution, explicit static relative-center counterterm, fixed-c2 positive-radius determinant gap and derived TEST map/early matching.",
+    "evidence": "review/work/P9_SMOOTHNESS/RegularDilatonSourceCandidate.md",
+    "failure": "Exact one-function ansatz violates actual conformal rr constraint; late negative incoming removal cannot be same c2 fields by QEI and needs actual center source. Its zero Bondi coefficient cannot retain nonzero test-field flux unchanged.",
+    "scope": "One candidate programme stopped, not every modified gravity/source. Independent coupled two-function/physical source not supplied; no extra UV gate."
+  },
+  "moving_interior_finite_barrier": {
+    "earned": "Actual moving broken-ray derivatives and positive forced-barrier dual energy plus actual capture give Eell(error at Ti)<2^-538/M. Unchanged programmed Magnus coefficient error<2^-951 and phase contribution<2^-888. Remote tail carries without double counting.",
+    "evidence": "review/work/P9_SMOOTHNESS/MovingInteriorFiniteBarrierReturn.md",
+    "guard": "Classical dual-energy and phase formulas remain uniform in lambda. The new actual postcapture state includes early B capture and both auxiliaries; no instantaneous ground at Ti.",
+    "open_estimate": "Old standalone(P) is not proved or used. The required joint receiver estimate is supplied by MovingPreparationCovarianceReturn at the explicitly repaired lambda and SAME early-capture preparation; transport/material/global consumers remain open."
+  },
+  "moving_joint_preparation_return": {
+    "earned": "Hybrid inner segment T_pre=vS-10M,r<=5M plus actual recent incoming data retains resonant memory/cross correlations. Proper-clock passive wall energy, depth64 and coherent merges earn Var_joint<=2^2300 M Eell.",
+    "evidence": "review/work/P9_SMOOTHNESS/MovingPreparationCovarianceReturn.md",
+    "fixed_background": "Reference fixed-M collapse geometry; not yet the new dynamical metric.",
+    "norm_returns": "Moving-A Var(e)<2^-286,RMS<2^-143,fullRef receiver error<2^-88 including changed Magnus phase. Static exterior-B new-state error<2^-1240.",
+    "not_used": "Earlier standalone2^378 covariance proposal at old lambda is not proved or assumed. A wall-ODE tail is not treated as a recent incoming-memory cutoff.",
+    "parameter_repair": "lambdaM=2^4096 for BOTH new auxiliary preparations; old2^2048 states are not identified with them. Prior mirror formulas are uniform in positive lambda.",
+    "state": "SAME experiment: phi plus independent chi_I and chi_E A_lambda ground preparations, before early exterior-B capture; the actual early SO2 capture is included. Later B-only CP maps are handled by commuting/reordering the comparison, not by conditioned Gaussian assumptions.",
+    "unpaid": "Material/finite thickness/self-energy, actuator/isolation, deployment/storage/communication, backreaction and transport to the dynamical metric."
+  },
+  "next_executable_attempt": "Use the independently accepted SMOOTH complete source to construct actual constrained physical initial/handover data and a coupled smooth formation/evaporation history with original late A/flagA and F/D availability. Retain exact original source/state/proper-clock/units and full-footprint return; the old sharp radial/core/pause applications require their actual sharp-source or matching smooth formation/event bridge. Do not treat source acceptance as an Einstein solution or resume a qualified old pause slice without matching. Close the whole actual history/endpoint requirement, not another arbitrary finite prefix, future norm, clock/work/hull criterion or device/helper variant. Accepted model/conditional mathematics carries; no repeated review, Fable or paper writing.",
+  "observables": [
+    "Local outgoing field derivative k.phi with k=(u+n_inward)/2, regular and normalized by u.k=-1/2. It selects outgoing field dependence by differentiation, retaining the actual reflected source.",
+    "Full proper-time derivative current, including incoming and radial-center image terms.",
+    "Exact gapless Gaussian Ramsey pointer with H=(g/2)*sigma_z*chi*j, two signed outside/inside pulses, final X readout, full quantum backaction."
+  ],
+  "original_binary_exterior_history_boundary": {
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/OriginalSourceClockJoin.md",
+      "review/work/P9_SMOOTHNESS/CausalBoundaryReturn.md",
+      "lean/SixBirdsBH/Closure/Smoothness/CausalBellBoundary.lean"
+    ],
+    "failure_return": "Keeporiginalfullquantumoutside-historyconsumer as tested obstructed obligation; do not silently substitute fineBell or change B ownership.",
+    "scope": "Physical causal inference requires A inside/B output outside at the operation time. Original cut2 B is next-to-emitted and still in formal Hole; that label alone assigns no geometry. Finite CPTP/co-located and source-point proofs remain valid. Source-family>1/10 bound retains its controlled-family assumption.",
+    "statement": "OriginalbinaryBellLuders oninsideA/exteriorB changesBoutputfromI/2to|0><0| forinputs|00>and|10> withsameinitialBmarginal; no exterior marginal factor exists. Uniformcausalapproximationerror>=1/4 onthisfamily.",
+    "status": "proved_obstruction_under_causal_ownership_and_operation_time"
+  },
+  "original_criterion": "Actual infalling correlations/fidelity and instrument compatibility; monogamy inequality alone not smoothness.",
+  "original_criterion_complete": true,
+  "original_milestones_complete": 78,
+  "physical_four_dimensional_prepared_vacuum": {
+    "earned": "Actual global -Delta_3+V ground relative to SAME Minkowski vacuum: full angular tensor, finite I0/I1 center, l=2 stress jets, finite-strength and compact-width negative center-energy bounds, all-mode separated-resolvent envelope. Canonical old strengths included by exact spectral toy.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/SphericalPreparedVacuumReturn.md",
+      "src/six_birds_bh/spherical_prepared_source.py",
+      "scripts/check_spherical_prepared_source.py",
+      "certificates/spherical_prepared_source_v1.json",
+      "review/execution/P9_SMOOTHNESS_v01/SPHERICAL_PREPARED_SOURCE_REPRODUCE_a1.json"
+    ],
+    "scope": "Flat-comparison bulk source with free inner ball; exact-flat coupled preparation still fails. Bare conformal regular-center no-go cannot transfer across action change. Noncompact kink tails/local counterterms, self-energy, material force and curved state remain open."
+  },
+  "physical_model": "Massless 1+1 conformal scalar on actual collapsing-null-shell radial geometry, with the field state fixed as the past Minkowski in-vacuum and regular-center reflection.",
+  "physical_observer": "Earned radial E=1 unit-timelike geodesic; tau=0 at r=2M, advanced time vH. Actual proper clock is distinct from retarded, past-null and finite emission clocks.",
+  "physical_optical_source_return": {
+    "earned": "Exact regular AF isotropic coordinates a,b, physical trace and optical equations, full Einstein Ward/center return, conformal field/ground/potential/anomaly transport and scalar P_k with actual endpoints. Uniform Hardy/coercive class and a genuine weak AF witness.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/ConformalOpticalScalarReturn.md",
+      "scripts/check_conformal_optical_source.py",
+      "certificates/conformal_optical_source_v1.json"
+    ],
+    "unpaid": "a16 supplies actual conserved joint static source and full scalar-to-Einstein return at finite regularity. Original formation/covariance/fullRef/native/clock and finite evaporation consumers remain."
+  },
+  "preferred_conformal_preparation_candidate": {
+    "earned": "Exact global linear static inverse: D2=1+zlogz/(120pi)>=1-1/(120pi e),D0=1, weight equivalence with norm<2; actual mixed-order source/metric domain. Quadratic scalar trace in zero-BoxR convention and optical Hardy positivity criterion. Conformal first-order center differs from minimal: R4 and cubic optical correction zero.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/PreparedSourceBranchInversion.md",
+      "review/work/P9_SMOOTHNESS/CONSTRUCTION_INTEGRATION_a12.md"
+    ],
+    "physical_choice": "Every included massless scalar xi=1/6, at leastN=4; mu_N=(N*G*hbar)^(-1/2), fixed local curvature-response a2=a0=0. This chooses a definite4D source/theory permitted by original criterion, without deleting any original physical duties.",
+    "unpaid": "Static joint finite-order preparation now constructed at a16. Original formation/collapse, field-to-host/covariance/fullRef/native/resources/proper-prePage/finite-emission/Page/UV and external returns remain. Additional quantum principal parts must still be counted; no causal dynamical stability claim."
+  },
+  "prepared_apparatus_gravitational_source": {
+    "earned": "Actual flat-past two-positive-barrier ground: Ttt=Trr=-(hbar/pi)*integral k*q/(1-q),q=R_eff exp(-2kR1),R_eff>=lambda/(lambda+2k). Both auxiliary fields give Ttt<-hbar/(4096M²) in common inner region; exact-flat full Einstein past fails.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/PreparedApparatusCasimirReturn.md",
+      "certificates/prepared_casimir_source_v1.json"
+    ],
+    "scope": "Does not refute bare/test-field results or every preparation/UV theory. Wall-local counterterms do not cancel bulk stress; global self-energy/ADM energy and corrected preparation remain unproved.",
+    "stronger_scoped_obstruction": "Globally static untrapped bare four-conformal-field Killing grounds, smooth spherical regular center, positive potentials outside a free inner region and no extra inner trace/force/state/boundary source cannot coexist. Regularity and trace/dilaton identity forceR2(0)=rho_second(0)=0, while vv constraint requires zero negative Casimir state function."
+  },
+  "prepared_solution_finite_consumer": {
+    "earned": "Actual physical Hamiltonian n(-Delta+Q+U)n, Hardy lower bound(-Delta)/4 without a gap, compact-test ground covariance, causal H4xH3 propagation and finite-radius compact-current fixed-sigma_z Weyl/Kraus instrument with full normal Ref/E_F branches. Same heat-renormalized source/force finite jets and Ward limit.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/PreparedSolutionRegularityReturn.md"
+    ],
+    "regularity_scope": "Finite C5,half jets suffice for this consumer. C-infinity/all-order Hadamard/point limits are additional consumers only if used. No old1+1to3+1covariance, threshold, source-host/formation/native/clock identity is inferred."
+  },
+  "quadratic_optical_vacuum": {
+    "earned": "Actual low/high flat scalar projection obstruction, complete optical kernel/cubic determinant including seagull/tadpole/local/measure terms, finite loop basis and soft parameter bounds yield genuine nonlocal quadratic A_(s,4log)->A_s estimate for s>=0.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/ConformalNonlinearVacuumReturn.md"
+    ],
+    "unpaid": "Uniform dressed nonlinear third-variation/remainder estimate (15) remains open. Physical trace/optical return removes the false flat-projection domain; neither quadratic coefficient nor form inverse supplies all orders."
+  },
+  "readout_source_identification_boundary": "The stored >1199/1620 field test and old infaller clocks concern their declared1+1past-Minkowski-in-vacuum collapse source. The a16static3+1actual ground is a distinct pre-collapse construction; no covariance/fidelity/native/history/clock transport is inferred by relabeling.",
+  "relative_wall_metric_response": {
+    "earned": "Derived minimal C4,half compact-metric to C3,half actual relative-stress Lipschitz and quadratic remainder, physical Hilbert map/potential measure and massless uniform positive-middle-factor bounds. Retained finite universal constants are not numerically certified.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/PreparedStressMetricVariation.md"
+    ],
+    "unpaid": "Actual source has AF1/r metric tails; exact weighted curved wall-leg/second-insertion return remains. Preferred conformal source needs R/6, ground coercivity and fifth-endpoint/C5,half adaptation; minimal compact law is not applied across this domain change."
+  },
+  "remaining_original_obligations": [
+    "SMOOTH_COUPLED_FORMATION_ENDPOINT: Actual constrained coupled gravitational formation and evaporation/endpoint with derived ray map, source state and claimed global geometry.",
+    "SMOOTH_INSERTED_TOTAL_STRESS: Conserved full source including auxiliary species, walls, guides, receivers, control pumps, measurement branches and actual extraction energy, with matching mass/clock law.",
+    "SMOOTH_MATERIAL_HARDWARE_RETURN: Microscopic finite-speed material/sensor/router realization, preparation, storage, native/readout/deployment/launch calibration with actual errors in the global cap+n ledger.",
+    "SMOOTH_WHOLE_FIELD_RADIATION_MATCH: Any claimed identification of original native emitted ports with a specified larger physical radiation algebra and its actual bare/inserted entropy prefixes.",
+    "SMOOTH_ORIGINAL_BINARY_QUANTUM_HISTORY: An old binary-Lueders full-quantum-history corollary needs an actually compatible implementation or a proved matching class/ownership/time adapter.",
+    "SMOOTH_PHYSICAL_OBSERVER_RESOURCE_MATCH: A claimed physical observer/cap/depth/communication class must include private macro apparatus costs, actual port access and the relevant analysis event.",
+    "SMOOTH_4D_STATE_TRANSVERSE_RECOGNITION: Actual four-dimensional/radial-transverse formation state and propagation matched to any asserted physical source/readout and evaporating/global regime.",
+    "SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH: Actual common source/prior/dynamics/readout applicability when the accepted smoothness fixture is consumed by a selected wedge/design/physical closure source."
+  ],
+  "remaining_original_obligations_scope": "Original statement inventory retained verbatim; current statuses are authoritative in RETAINED_OBLIGATIONS.json. The NEW selected smooth full-source FAMILY is independently accepted at unchanged source criterion; the old sharp-hull/source/formation applications remain qualified. Three full duties remain open: actual coupled formation/endpoint, whole-field radiation,4D. Physical handover/sharp event/source/clock matching remains explicit within formation consumers; externalC4 remains open. No solved global spacetime is inferred.",
+  "results": "closure/smoothness_adapter/RESULTS.json",
+  "retained_obligations": "closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+  "review": "Accepted by one independent original-criterion review after checks; bounded cap+n/global-read and early-deadline repair checked in the same pass. Accepted parents/reviews carry unchanged.",
+  "review_evidence": "review/P9_SMOOTHNESS_DECLARED_MODEL_ACCEPTANCE_REVIEW_v01.md",
+  "same_source_Page_and_terminal_boundary": {
+    "artifact": "review/work/P9_SMOOTHNESS/PagePrefixClockReturn.md",
+    "old_source_terminal_error": "atleast1-1/d^2 minusactualencodererror (qubit3/4)",
+    "source_convention": "TheoremA conditioned quantum terminalpurity2^-m; formation-averaged B is2^-(m+f)",
+    "status": "actual global source mismatch, not a finite-prefix failure"
+  },
+  "schema": "bh-smoothness-construction-contract-v1",
+  "selected_canonical_source_match": {
+    "accepted_parent": {
+      "path": "bridges/replica/gravitational_return/JT_CANONICAL_WCE_SOURCE_INDEPENDENCE_RETURN_v01.json",
+      "sha256": "5e1c72e61ebc1c0ce0f2fae5222d5e6949f4ac220a2005a253a14b4e95a9d87b"
+    },
+    "component": {
+      "path": "closure/smoothness_adapter/SELECTED_CANONICAL_SOURCE_RETURN_v01.json",
+      "sha256": "bc46de67492179b75660ce2621e95e42afb8a5f8e931d364f41177c7ce2232c5"
+    },
+    "reused_review": {
+      "path": "review/P6_JT_CANONICAL_SOURCE_INDEPENDENCE_REVIEW_20261111_v01.md",
+      "sha256": "85736c7b6e23a08ea683c334d3a53c0cf6c2f97d80f33d9e78191f71d10d5c55"
+    },
+    "scope": "Original source/prior/dynamics/readout matching requirement for the SELECTED controlled canonical-boundary/prescribed-material design source. This does not identify material A0 with a local canonical JT or4D horizon field, supply microscopic hardware, total stress or coupled formation, or settle external C4. Those are DIFFERENT retained requirements."
+  },
+  "selected_mode_occupation_compression": {
+    "consumer": "Completed n<2 filter factors exactly through analytical compression with extra flags hidden. New actual receiver/readout model consumes the finite carrier with its explicit fullRef error ledger; original physical/native/source-clock matching is still required.",
+    "earned_return": "Actual covariance positivity implies total selected-mode occupation<201/200. Levels0..65535 each give jointtail<201/13107200 and full-untouched-Ref completed comparison error<1/250.",
+    "evidence": "review/work/P9_SMOOTHNESS/OccupationCompression.md",
+    "finite_carrier": "32occupation qubits plus2failure flags; a carrier count, not actual hardware/resource optimality.",
+    "mechanization": "OccupationCutoff.lean checks covariance algebra, countable Born-tail integral and exact numerical margin. Infinite-dimensional compression/trace-norm proof is written mathematics.",
+    "remaining_probability_allowance": "At the compression-only stage9/250 remained. Current distributed source/access/control/mirror subtotal is<7/250, leaving3/250 within1/25 for still-unpaid physical errors."
+  },
+  "source_clock_nonidentification": {
+    "evidence": "review/work/P9_SMOOTHNESS/OriginalSourceClockJoin.md",
+    "remaining": "Actual global radiation/formation/emission source and proper-to-native/Page-clock calibration.",
+    "witness": "SAME actualAB/Ref source, order andidentityschedule; independentClifford spectatorpairings change radiationRenyi2maximum fromtickN+1 totick2. Localinfallingdataalonecannotfixemission/prePage relation."
+  },
+  "spherical_radial_matter_source": {
+    "earned": "Exact spherical action, transformed surface/metric/gravity momentum terms, physical D_a psi stress and radius/spurion force/Ward law. Same radial ground gives O(r²) reduced stress and positive finite l=0 center contribution. Intrinsic radial anomaly and matched4D subtraction remain distinct.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/SphericalRadialMatterReturn.md"
+    ],
+    "not_earned": "No single-s-wave full4D tensor, full quantum coupled preparation, changed-collapse covariance or original finite-source return."
+  },
+  "static_exterior_B_finite_barrier": {
+    "earned": "Boundary Green identity/dual energy, full resonant covariance, actual protected capture growth and unchanged programmed Magnus compensation give full untouched Ref+receiver D<2^-215.",
+    "evidence": "review/work/P9_SMOOTHNESS/ExteriorFiniteBarrierReturn.md",
+    "model": "Actual STATIC FLAT pre-shell exterior cavity4M+-M/50, lambdaM=2^2048, separate independent positive-barrier ground state.",
+    "new_parameter_return": "Reapply its uniform proof to NEW lambdaM2^4096 chi_E ground state: fullRef error<2^-1240. No old/new state equality. See MovingPreparationCovarianceReturn.",
+    "status": "written mathematical construction and root self-review; not kernel/PDE simulation or milestone acceptance",
+    "unpaid": "Different moving-A receiver and source/global clocks; finite material/isolation/deployment/work/backreaction."
+  },
+  "status": "accepted_original_declared_model_criterion",
+  "tested_capture": {
+    "evidence": "review/work/P9_SMOOTHNESS/FiniteCaptureJoin.md",
+    "obstruction": "The two separated outgoing-current smearings commute. Their captured pair is a mixture of product phase rotations, hence separable, with every maximally entangled overlap<=1/2. Its literal Phi+ overlap is (1+z_plus)/4. This capture cannot pay a near-Bell threshold theta<1/2.",
+    "ownership": "Carrying the outside memory inside changes its exterior-radiation ownership; leaving it outside prevents a local post-crossing joint Bell readout. Finite wire names and Gram compression do not remove this causal distinction.",
+    "positive_return": "Actual local two-memory capture CPTP channel, full Ref-bearing matrix blocks and complete later memory-instrument branches; source-class radius-to-point trace-distance bound, plus exact finite vacuum-orbit purification for a separately constructed finite source.",
+    "scope": "A proved failure of this one capture for the Bell/old-source return, not a failure of smoothness of the field or a general impossibility of quantum capture. No source-independent unrestricted diamond error, old formation catalog, native preparation or physical evaporation-clock match."
+  },
+  "total_original_milestones": 85,
+  "translation_scope": "The actual finite flag-bearing source returns the SAME named AB Bell-effect probability to component(e), with theta3/10. Fine four-bit full histories are retained; old binary NO quantum dynamics is not identified with them. Separate primary recovery regimes use the same S and their actual preparation/access maps.",
+  "unknown_diary_source": {
+    "earned": "Fixed-one-excitation code makes total mean stress scalar, including coherences. Actual state function integral absolute value<2560hbar/M; after-formation support gives local outgoing state function zero and actual affine constraint mu_prime=G*t_D. Finite-n price scales n_squared.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/DiaryStressSourceReturn.md",
+      "review/work/P9_SMOOTHNESS/AfterFormationDiarySourceReturn.md",
+      "review/work/P9_SMOOTHNESS/WholeApparatusMetricReturn.md"
+    ],
+    "not_claimed": "No stress-fluctuation/quantum metric equality, no full-source original-catalog identity, no prepared source hidden in an auxiliary input.",
+    "physical_encoder_boundary": "Undelayed exact map remains excluded. BufferedDiaryEncoderReturn now realizes the same state/reset channel with101M/250 latency in a prescribed stationary guide/finite-radius detector model; physical routing/detector/clock accuracy and full apparatus stress remain unpaid.",
+    "source": "Two identical conformal scalar rails; deterministic compact-canonical-mode algebraic SWAP, actual old-mode/complement reset and arbitrary original diary/reference input. Not the old finite formation identity."
+  },
+  "unprepared_vacuum_response": {
+    "earned": "Actual renormalized spin2/spin0 static symbols and fixed counterterms; regular static spherical Schwartz C2 counterexample rules out unrestricted C2 Banach estimate. Minimal massless scalar has one real positive static scalar zero for every finite fixed scalar counterterm.",
+    "evidence": [
+      "review/work/P9_SMOOTHNESS/UnpreparedVacuumResponse.md"
+    ],
+    "scope": "Static response, not retarded dynamic stability/no-go for all theories. Curved vacuum T[g,0] is not discarded; derivative-loss/IR domains retained."
+  },
+  "whole_body_metric_return": {
+    "bounds": "D_M<2^-1983; t body margin1/1536,z margin1/2000; OmegaM<2^1129 and event factor2^200 give geometric carrier phase<2^-571; integrated-modeE0<1/400.",
+    "earned": "Actual sourced characteristic flow on0<=t<=101/12,z>=191/100, weak mass-tail weights, spatial jets/curvature, geodesic/Jacobi return for whole|x|<=M/2,-M/20<=tau<=M/3, exterior proper clock/storage/handoff and causal buffers.",
+    "evidence": "review/work/P9_SMOOTHNESS/WholeApparatusMetricReturn.md",
+    "mass_condition": "alpha_2/M_squared <=2^-3000 exp[-9*2^90-2^30-2^170], divided by n_squared for n>=1 diary qubits.",
+    "model": "Bare reduced Einstein gravity plus c=2 after-formation conformal diary source; physical encoder/acquisition/auxiliary/material stress not inserted.",
+    "quantum_receiver_extension": "DynamicalBarrierReceiverReturn earns the new geometry finite-barrier receiver and finite-radius norm; DynamicalApparatusControlJoin composes existing local readout laws under explicit hardware calibrations. Neither inserts apparatus stress.",
+    "unpaid": "Actual material/control/guide/receiver calibration and errors, added species/stress and fully coupled backreaction, original source/native/Page and UV continuation."
+  },
+  "current_retained_obligations": {
+    "path": "closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+    "sha256": "514f867fd5e3fde9a7996be434817e09cbc577baa69f00b13d6aefd562760f43"
+  },
+  "inserted_total_stress_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/SMOOTH_INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "c7c2e6e6850cfad35b85cc019326c01ee57559f886678a99daae137f30110a99"
+    },
+    "review": {
+      "path": "review/P9_SMOOTH_COMPLETE_SOURCE_ACCEPTANCE_20261113_v01.md",
+      "sha256": "0c7f99a6c775fca43d9e2fdbd0ed991873aa6d60ac79f8a803cb87288fd667e3"
+    },
+    "scope": "Selected finite smooth prescribed-geometry/source FAMILY at regulated PER-STATE semiclassical grade, with actual complete loaded original ratio-reference/body/medium solution, SAME original quantum/input/canonical active Cauchy data, full-footprint complete-output/proper-clock return within original u=1/64000 and actual named allocations, complete same-action metric/dilaton Ward source and matching mass/null/clock equations. No actual global Einstein history, old sharp-hull/source restoration, zero-reference physical handover, automatic distinct raw-Page-source identification, autonomous quantum-gravity channel or4D claim."
+  },
+  "latest_physical_observer_resource_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/ORIGINAL_OBSERVER_RESOURCE_RETURN_v01.json",
+      "sha256": "b16fb999fe560cfd2f9c92752b87829971c71fbc037a95b1ad3e0987e1fabfe9"
+    },
+    "review": {
+      "path": "review/P9_ORIGINAL_OBSERVER_RESOURCE_ACCEPTANCE_20261113_v01.md",
+      "sha256": "bbe2a16b3777ca1e007445b02ad62b6156587756c330766b9b273ac0fd918a5e"
+    },
+    "scope": "Selected complete original Context class; accepted prescribed1+1/regulated finite-material source/port/hardware model."
+  },
+  "accepted_original_radial_curvature_event_return": {
+    "path": "closure/smoothness_adapter/ORIGINAL_RADIAL_CURVATURE_EVENT_RETURN_v01.json",
+    "sha256": "22454560fded16644ce609b4347a17267d429ab8e1bd1690db04dcbc7749a851"
+  },
+  "accepted_original_radial_post_threshold_return": {
+    "path": "closure/smoothness_adapter/ORIGINAL_RADIAL_POST_THRESHOLD_CONTINUATION_v01.json",
+    "sha256": "4fca8c3717b98bcb4c7d005bfbbcbcc735411b9ff368136155fe40e74c7424cf"
+  },
+  "accepted_original_gibbs_reset_waste_spectrum_return": {
+    "path": "closure/smoothness_adapter/ORIGINAL_GIBBS_RESET_WASTE_SPECTRUM_RETURN_v01.json",
+    "sha256": "076cfe1c65f27fef3ac76d3da90249710eb75f36d12cc6e85d98577e070b2049"
+  },
+  "uniform_full_apparatus_hull_strategy_return": {
+    "path": "review/work/P9_SMOOTHNESS/global_density_endpoint_20261112/uniform_apparatus_hull_20261113/UNIFORM_APPARATUS_HULL_ANNULUS_RETURN_v01.json",
+    "sha256": "c63bf3e7d63d459ae1bcd798400bb4b02830fdf14ec59b1b609eaa1bf701f2e4"
+  },
+  "latest_dormant_variant_pause_slice_return": {
+    "path": "closure/smoothness_adapter/DORMANT_VARIANT_PAUSE_SLICE_RETURN_v01.json",
+    "sha256": "b0fabc9a83486c0624bfde9a3405107bea5cd907ca804b23d76e2b3024866d58"
+  },
+  "latest_actual_coupled_early_r2_waste_spectrum_return": {
+    "path": "closure/smoothness_adapter/DORMANT_VARIANT_EARLY_R2_WASTE_SPECTRUM_RETURN_v01.json",
+    "sha256": "805d8fd6907781e5a873af7d03825736fa7039ff9c8bb6aa40b9499414619ec8"
+  },
+  "latest_conformal_precap_quantum_propagation_return": {
+    "path": "closure/smoothness_adapter/CONFORMAL_PRECAP_QUANTUM_PROPAGATION_RETURN_v01.json",
+    "sha256": "bbf134d46c84b1e0f1ef2fe9e29e43e6b071ed0d01495afcfb4a0aacc142691d"
+  },
+  "current_selected_source_covariance_qualification": {
+    "path": "closure/smoothness_adapter/SOURCE_FINITE_DENSITY_COVARIANCE_QUALIFICATION_v01.json",
+    "sha256": "a69c75d100b4ae258b255d88aac3efaa61ffbbf496e630f9cce9236a3ba6b737"
+  },
+  "historical_sharp_inserted_total_stress_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "24ca7b0d5b34fb9aec30496c09b52cf502bb61943ce97d32f05be42003495248"
+    },
+    "review": {
+      "path": "review/P9_INSERTED_TOTAL_STRESS_ACCEPTANCE_20261113_v01.md",
+      "sha256": "8b107862a5b288a9b3aadfbe825a210e680c6bf14a6fc4353c889f76ec1a6bc6"
+    },
+    "scope": "Selected regulated finite-material semiclassical SOURCE-FUNCTIONAL/RELATION on a fixed admissible regular geometry/path hull with complete full-footprint global-time prefix. Fixed physical IDs, programme, states and uniform gains precede arbitrary original DF/Ref/ORIGINAL_E_F inputs. Complete metric/dilaton Ward source and matching mass/null/clock/shell laws; no solved global geometry, late-worldtube coverage, autonomous quantum-feedback or4D/quantized-support identification."
+  },
+  "current_selected_source_covariance_qualification_scope": "Legacy SHARP source/application qualification only. New accepted smooth-family source is separately pinned; no automatic rehabilitation of old coupled-geometry applications.",
+  "current_smooth_complete_source_return": {
+    "component": {
+      "path": "closure/smoothness_adapter/SMOOTH_INSERTED_TOTAL_STRESS_RETURN_v01.json",
+      "sha256": "c7c2e6e6850cfad35b85cc019326c01ee57559f886678a99daae137f30110a99"
+    },
+    "review": {
+      "path": "review/P9_SMOOTH_COMPLETE_SOURCE_ACCEPTANCE_20261113_v01.md",
+      "sha256": "0c7f99a6c775fca43d9e2fdbd0ed991873aa6d60ac79f8a803cb87288fd667e3"
+    },
+    "scope": "Selected finite smooth prescribed-geometry/source FAMILY at regulated PER-STATE semiclassical grade, with actual complete loaded original ratio-reference/body/medium solution, SAME original quantum/input/canonical active Cauchy data, full-footprint complete-output/proper-clock return within original u=1/64000 and actual named allocations, complete same-action metric/dilaton Ward source and matching mass/null/clock equations. No actual global Einstein history, old sharp-hull/source restoration, zero-reference physical handover, automatic distinct raw-Page-source identification, autonomous quantum-gravity channel or4D claim."
+  },
+  "required_sharp_source_application_bridge": {
+    "id": "ORIGINAL_SHARP_SOURCE_APPLICATION_OR_MATCHED_SMOOTH_FORMATION_RETURN",
+    "status": "unproved",
+    "required_payload": "Actual source/state/initial-clock/domain matching for old sharp-shell/core/pause/R2 physical applications, or a constructed matched smooth gravitational realization carrying their asserted physical event/readout.",
+    "not_paid_by": "Accepted new smooth given-geometry source, finite instrument closeness, null-dust weak measure convergence or a generic smooth-background existence theorem alone.",
+    "qualification": {
+      "path": "closure/smoothness_adapter/SOURCE_FINITE_DENSITY_COVARIANCE_QUALIFICATION_v01.json",
+      "sha256": "a69c75d100b4ae258b255d88aac3efaa61ffbbf496e630f9cce9236a3ba6b737"
+    },
+    "new_smooth_source": {
+      "component": {
+        "path": "closure/smoothness_adapter/SMOOTH_INSERTED_TOTAL_STRESS_RETURN_v01.json",
+        "sha256": "c7c2e6e6850cfad35b85cc019326c01ee57559f886678a99daae137f30110a99"
+      },
+      "review": {
+        "path": "review/P9_SMOOTH_COMPLETE_SOURCE_ACCEPTANCE_20261113_v01.md",
+        "sha256": "0c7f99a6c775fca43d9e2fdbd0ed991873aa6d60ac79f8a803cb87288fd667e3"
+      },
+      "scope": "Selected finite smooth prescribed-geometry/source FAMILY at regulated PER-STATE semiclassical grade, with actual complete loaded original ratio-reference/body/medium solution, SAME original quantum/input/canonical active Cauchy data, full-footprint complete-output/proper-clock return within original u=1/64000 and actual named allocations, complete same-action metric/dilaton Ward source and matching mass/null/clock equations. No actual global Einstein history, old sharp-hull/source restoration, zero-reference physical handover, automatic distinct raw-Page-source identification, autonomous quantum-gravity channel or4D claim."
+    },
+    "next_construction": "Use the independently accepted SMOOTH complete source to construct actual constrained physical initial/handover data and a coupled smooth formation/evaporation history with original late A/flagA and F/D availability. Retain exact original source/state/proper-clock/units and full-footprint return; the old sharp radial/core/pause applications require their actual sharp-source or matching smooth formation/event bridge. Do not treat source acceptance as an Einstein solution or resume a qualified old pause slice without matching. Close the whole actual history/endpoint requirement, not another arbitrary finite prefix, future norm, clock/work/hull criterion or device/helper variant. Accepted model/conditional mathematics carries; no repeated review, Fable or paper writing."
+  }
+}

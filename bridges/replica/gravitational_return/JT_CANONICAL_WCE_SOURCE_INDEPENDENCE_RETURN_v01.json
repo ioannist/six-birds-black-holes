@@ -1,0 +1,142 @@
+{
+  "schema": "six-birds-canonical-WCE-source-independence-and-positive-consumers-return-v1",
+  "recorded_utc": "2026-11-11T15:44:54.190879+00:00",
+  "status": "ACCEPTED_ORIGINAL_SELECTED_SOURCE_OBLIGATION_AT_DECLARED_CONTROLLED_GRADE",
+  "scope": "Original selected Gamma_scr source obligation at the declared controlled canonical-boundary/prescribed-material conditional grade: actual nativewall DPP finite-N packet source and explicit E_star formation, full unitary current exposure, uniform finite-precision SAME-pool native realizer, actual full-reference canonical/material join, common source-independent A, negative A/X/notGamma witness and matched positive-prior recovery/resource/uniformity/paid-receiver return. Separate local JT-field/horizon, coupled-stress/hardware, 4D and external/optional certificates retain their original scopes.",
+  "acceptance_input": {
+    "path": "review/execution/P6_JT_CANONICAL_SOURCE_INDEPENDENCE_ACCEPTANCE_INPUT_20261111_v01.json",
+    "sha256": "ddac5a81eea17962f0be1ac939af60d23cedc0da88d14b158b7b1c5d0dd8992d"
+  },
+  "independent_review": {
+    "path": "review/P6_JT_CANONICAL_SOURCE_INDEPENDENCE_REVIEW_20261111_v01.md",
+    "sha256": "85736c7b6e23a08ea683c334d3a53c0cf6c2f97d80f33d9e78191f71d10d5c55"
+  },
+  "accepted_continuum_component": {
+    "path": "bridges/replica/gravitational_return/JT_ACTUAL_FIRST_EULER_OWN_CONTINUUM_RETURN_v01.json",
+    "sha256": "fab2d96402b7bf0311751ff66ec4fa2935538c7dfcf16c301996cc08e1ea9db3"
+  },
+  "immutable_continuum_review": {
+    "path": "review/P6_JT_ACTUAL_FIRST_EULER_OWN_ORIGINAL_CONTINUUM_REVIEW_20261111_v01.md",
+    "sha256": "e1690320dd868a8b0763c35efb32287131af55724440a9ef2ed03047f322e7e8"
+  },
+  "accepted_finite_independence_review": {
+    "path": "review/P9_INDEPENDENCE_ORIGINAL_CRITERION_REVIEW_v01.md",
+    "sha256": "62d9b0dc9ca6cd30e5c78b0f06d8c0817fdf9a4824a24b86588c52ee82e31816"
+  },
+  "historical_criterion_snapshot": {
+    "original_mutable_path": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+    "snapshot": {
+      "path": "review/execution/P6_JT_CANONICAL_SOURCE_INDEPENDENCE_20261111_v01/RETAINED_INPUT_SNAPSHOT.json",
+      "sha256": "939d179089572e7fa14bbd8399cc8c6c204111828bc3603d75bf77730aa614a6"
+    },
+    "required_payloads_not_changed": true
+  },
+  "original85_criteria_snapshot": {
+    "path": "review/execution/P6_JT_CANONICAL_SOURCE_INDEPENDENCE_20261111_v01/ORIGINAL_85_CRITERIA_SNAPSHOT.json",
+    "sha256": "2d7d554a200979537707814457b20523fe500f4a909ca3e3828da24021ca3560"
+  },
+  "new_proofs": [
+    {
+      "path": "review/work/P6_REPLICA/JTCanonicalSourceFullDesignExposure_20261111_v01.md",
+      "sha256": "8c89dcdfc01faf1a0daa46a52d44bbf1ad4e7b64e427afec8008e24c580d022c"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCanonicalSourceMaterialPortJoin_20261111_v01.md",
+      "sha256": "fc434523386dfb4e387142d2614df8b86f29584e1a0927d17858c8fbe3f23b94"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCanonicalSourceIndependenceNegativeLift_20261111_v01.md",
+      "sha256": "ffd2539b9654d738dcd7e3fe15f25f33b9cd43c904641074a2e46babc5876df9"
+    }
+  ],
+  "new_interfaces": [
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_full_design_exposure_20261111/FULL_DESIGN_EXPOSURE_INTERFACE_v01.json",
+      "sha256": "a62a6e2e355d8a13a4d9b35e118958a64e58f14a154c4f76cf95d01a8321747d"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_source_material_port_join_20261111/MATERIAL_PORT_JOIN_INTERFACE_v01.json",
+      "sha256": "50d2ee32258a9408d2f5d0b7ee85bfe91b7e5ef3ff46cce3d7f426f5b3387d1d"
+    },
+    {
+      "path": "review/work/P6_REPLICA/jt_canonical_independence_negative_lift_20261111/CANONICAL_NEGATIVE_LIFT_INTERFACE_v01.json",
+      "sha256": "9b22c34906ae97537c03624775781c2bf6c3ef01ef7b2c1a6cb26524dac25386"
+    }
+  ],
+  "root_common_A_alignment": {
+    "common_domain": "Each fixed h>=2,n=2h+1,N=2^n; underlying actual canonical nativewall DPP, fixed finite-N compact packets and common raw Gaussian B,C. Shared formed frame O=F R^-1/2. Both recipes use EXPLICIT CHANGED before-input E_star=physicalGramCut intersect r in[1/2,3/2]^N and new OWN Z_star; no claim of unchanged old formed prior.",
+    "formed_layer_and_admission": "Reuse accepted generic full finite chronological/native Context compiler/saturation with fixed source-independent setting and all whole-record handlers. Shared O/material port and actual original n-wire/native word carrier. Source preparation includes fixed structural packet/cap/label couplers and finite bins of actual current Grams, not tests of desired X, Gamma or source labels. Preparation ceiling may depend on N,eta,g,Tcut,context ceiling; all constants fixed before unknown input. Observer language remains original H/S/T/CX/fresh-zero/output convention; body join is not a free observer primitive.",
+    "unitarity_and_references": "Explicit whole-carrier W+W* pulse and actual occupied-cell gates produce full logical input channel, including off prepared blanks and arbitrary Ref/E_F blocks. Traced gravity reset and calibration/source records are independent of unknown input after exact join. k0 family has genuinely empty original E_F, not a discarded nontrivial purifier.",
+    "uniformity": "Negative full-input word is pointwise the accepted rainbow on every formed sample; its EXACT all-h regime-specific Page/recovery/hiddenness/native-depth certificates therefore transfer under the new source weighting. This is not a generic iid profile or an N-uniform RH constant. Positive law is its own Haar/current native pushforward; do not import negative uniformity or all old MM-selector exact-profile claims into it.",
+    "smoothness_and_instruments": "Root actual canonical→material transfer feeds the accepted common-past cell/worldline/owner/positive-lapse apparatus. Named B0/A0 are genuine material outgoing/retained ports, complete fine EPR instrument retains actual records/private resources. It pays the stated prescribed-material pair predicate. It does NOT identify that partner/background with local canonical JT horizon/vacuum fields or 4D/coupled stress. Determine which original consumers actually require that extra recognition.",
+    "clocks_and_costs": "New join occupies a real common-past preparation slot; explicit declared canonical-control/laboratory proper-time synchronization, then accepted positive-time cell separation/storage/releases. Bare work, action, peak/duration, N cap-label transitions, native padding and private banks charged; no autonomous Hawking/area, efficient/tomography/hardware or zero-error lab claim.",
+    "negative_Gamma": "Full logical source prior delta_Uh after ANY formed H/B/C weighting, with actual word defined on all N inputs; accepted raw T gap and diamond/HS bridge give NOT frozen full Gamma, without replacing it by its necessary HS test.",
+    "positive_Gamma": "Exact completed-U theorem retains original two-column injection, but operational positive experiment EXPLICITLY uses U0=QB*O, active encoder OJ, C unused formation background. Exact (Xi,C,U0)=(Xi,C,U) law; raw-B correlation/pointwise old encoder NOT returned. Actual bounded current-bin primitive plus uniform inverse-gap arithmetic and SAME strict eta-cover certified slack supply an actual full finite native word law with e2<1/(4N). No arbitrary-real oracle or unitary-design claim on leaking port channel.",
+    "optional_and_stronger_consumers": "C5 nonjoint access, thermo, singularity, BMS and stronger local observer/hardware/coupled geometry certificates remain gated at their actual scopes. Unavailable certificates are unassigned, not zero. Source selection does not pay them from Gaussian symmetry. Full goal remains incomplete regardless of this review.",
+    "positive_closure_scope": "Current new proofs establish positive exposure and negative A/X witness. Existing exact/approximate closure theorems carry at their actual matching scopes. The new robust SAME-POOL selector has a changed probability law; do NOT infer old selector weights/exact all-subset or complete positive A from Gamma2 alone. Generic design decoupling/fluctuation laws may be applied with their actual input and error parameters; identify any still-unpaid consuming same-prior adapter."
+  },
+  "before": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "proved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "after": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "proved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "proved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "proved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "proved"
+  },
+  "original_atom_closed": "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE",
+  "new_original_atom_credit": 1,
+  "new_original85_row_credit": 0,
+  "original_replica_proved": 4,
+  "original_replica_total": 4,
+  "key_results": {
+    "actual_common_source": "Fixed finite N=2^(2h+1),h>=2, actual nativewall DPP and raw independent Gaussian background. Shared O=F R^-1/2, explicit NEW E_star=physicalGramCut intersect r∈[1/2,3/2]^N with OWN Z_star>=d_N/2; eighth-moment exclusion O_N(kappa^-8), finite uniform prep constants at fixed N. No uniform-in-N RH theorem.",
+    "full_exposure": "Completed-U theorem retains literal diary J using actual cap/packet-label self/cross overlaps; B right symmetry gives full conditional Haar after formation. Operational U0=QB*O changes active encoder to OJ with C unused background, retaining exact (Xi,C,U) law but not raw-B correlations/pointwise old C encoder.",
+    "bounded_precision": "Explicit finite bin instrument on actual commuting current overlaps, <=3N^2+N scalar queries and finite bit/arithmetic costs. Uniform inverse-root gap bound, SAME finite eta-pool certified cover slack rho<eta=1/(16N), phase-quotient finite quantizer gives d_ph(D_x,U0)<=rho+(eta-rho)/4=:eta_hat<eta and full e2<=4eta_hat<1/(4N). No arbitrary-real U oracle or nonunitary design sample.",
+    "actual_material_join": "W=sum |V0><Vj| tensor |j_occ><vac|, h=W+W* norm1, genuine whole-carrier selfadjoint pulse and full-H tracking. All logical/reference operators transfer exactly to actual material cells. N addressed vertices, duration/peak/action/work/formation/calibration and error bills explicit. Prescribed source preparation coupler is not a free observer gate.",
+    "negative_independence": "Literal original full-input rainbow word on shared actual cells has exact Dirac logical prior under every formed source sample, preserving original finite A/X, all-h regime terminals, full references, actual material named pair and complete private-bank instrument. Independent raw gap rejects FULL frozen Gamma, not just a necessary-test surrogate.",
+    "positive_consumers": "New Haar pair (U0,D_x) has pointwise phase-quotient distance eta_hat<eta. Accepted exact-test, all-subset, resource, terminal and six-event union arguments use that actual coupling, not old selector masses; instantiate directly with unchanged conservative bounds (n127 joint failure<1/100). Generic moment/receiver estimates use actual e2. Review section4 gives precise applicability; no positive A from Gamma2 alone.",
+    "actual_paid_receiver": "Early Choi x=||rho_Ref,B0-I4/4||1: failure<=min(1,7*2^12/N). Same header/polar material receiver, accuracy1/1024 and physical error<=1/1024, gives Bell score>=383/512>7/10 on good event; negative rainbow score>=511/512. Actual source clocks/ports/instruments and all costs retained.",
+    "limits": "Written mathematics, not new Lean probability/operator mechanization. Exact declared controlled boundary/cell/finite-bin model, no efficient/hardware/tomography guarantee, autonomous Hawking, local JT horizon field, coupled stress/4D recognition or optional C5/thermo/singularity/BMS certificate inferred."
+  },
+  "reused_positive_adapter_proofs": [
+    {
+      "path": "review/work/P9_APPROX/CommonAuxiliaryReturn.md",
+      "sha256": "038718a7afcf176782860bd5005bd9c6834761cd8aec64af1206c7427ce65fdf"
+    },
+    {
+      "path": "review/work/P9_APPROX/RecoveryAndResourceReturn.md",
+      "sha256": "5aa44eb73f62078bd5c0c4b9ab3a0f7b5c4574d6fe357b7425333ba4604d4d50"
+    },
+    {
+      "path": "review/work/P9_APPROX/InteriorReceiverReturn.md",
+      "sha256": "d4e3b13193cbb27a9e65d297029c916f2b6fab2ab3606a5f9e96d5e5e8f19359"
+    },
+    {
+      "path": "review/work/P9_APPROX/ApproximateClosureReturn.md",
+      "sha256": "4c0b4945487359c2549460586013ccb6fc8d69c05a5892f76959478863218410"
+    }
+  ],
+  "six_birds_certificate": {
+    "endpoint": "Original matching selected WCE exposure/independence and all mandatory consuming auxiliary adapters in the declared controlled conditional model.",
+    "unpaid_before": "Finite countermodel and MM boundary exposure lacked an actual common canonical gravity/material carrier, actual preparation/clock/resource return and full current finite-precision source map.",
+    "intervention": "Mode C/P2/P3 explicit canonical-to-occupied material unitary join plus independently fixed finite witness; P5 retain packet-label overlaps to expose FULL U; P6 finite source/precision/action/OWN budgets.",
+    "independent_laws": "Actual positive DPP/cap source, Gaussian right invariance, partial-isometry full-H evolution, fixed algebraic native-cover soundness, accepted source-independent Context/receiver laws and Haar-coupled recovery/fluctuation proofs.",
+    "applicability": "Actual finite-N formation/inverse gaps; input-independent source selection and bounded current instrument; full original input/reference carrier, same calendar and actual private material instrument. Positive actual Haar-word coupling, not old prior identity.",
+    "return": "Current full design witness and actual source-native unitary law; negative same-domain A/X/notGamma; common-A positive regime/resource/receiver/joint instance. Remaining stronger physical maps stay separate and unclaimed."
+  },
+  "impact_classification": "TARGET GAIN: closes ONE original retained replica source obligation; original replica3/4 ->4/4 at accepted controlled-model grade. No unrelated main85 status or whole-goal credit.",
+  "novelty": "No literature-priority claim; new exact model/application and quantitative source return.",
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_controls": 0,
+  "old_producers_replayed": 0,
+  "new_independent_reviews": 1,
+  "repeated_accepted_reviews": 0,
+  "next_substantive_action": "The four original replica obligations are complete at their accepted controlled-model grades; do not extend their RH/genus/source/selector/receiver proofs. Advance the next retained PHYSICAL consumer: SMOOTH_SELECTED_CLOSURE_SOURCE_MATCH and its actual local actuator/field/causal interface, using the accepted source/current readout, canonical local observer laws and real material-port error budget. Recover the exact requested physical readout and first unpaid map from closure/smoothness_adapter/RETAINED_OBLIGATIONS.json and existing source proofs BEFORE selecting the next Six Birds route. Construct a source-matched local/covariant realization or a precise scoped obstruction; a bounded global cap/label/bin operator is not a local implementation. Keep coupled formation/stress, material hardware, 4D/transverse, observer-resource and optional thermo/singularity/BMS consumers explicit. Positive external C4 is still OPEN; do not import a negative interface as its coefficient.",
+  "full_goal_complete": false,
+  "goal_status": "active"
+}

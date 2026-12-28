@@ -1,0 +1,349 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/EXACT_POLYNOMIAL_THREE_B_SECTOR_RETURN_v01.json": "2943eb8d959e1111cfbaf4b065945297d54780c869fe43d24c1b1e01b6dc1481",
+    "bridges/replica/gravitational_return/FSTAR_POLYNOMIAL_FIBER_INVERSE_RETURN_v01.json": "6cfa52a0245f81f7c6edb0885ace0b313cb86d56fec69a6344fcff290bd89e63",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T17:05:15.531335+00:00",
+  "artifacts_sha256": {
+    "bridges/replica/gravitational_return/EXACT_POLYNOMIAL_THREE_B_SECTOR_RETURN_v01.json": "2943eb8d959e1111cfbaf4b065945297d54780c869fe43d24c1b1e01b6dc1481",
+    "bridges/replica/gravitational_return/FSTAR_POLYNOMIAL_FIBER_INVERSE_RETURN_v01.json": "6cfa52a0245f81f7c6edb0885ace0b313cb86d56fec69a6344fcff290bd89e63",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+    "review/P6_REPLICA_FSTAR_POLYNOMIAL_FIBER_RETURN_REVIEW_v01.md": "b56230f912982e422cd79495e0eacd789ec8bc3ff9b06d359b67c351a3a0c40c",
+    "review/P6_REPLICA_ORIGINAL_FSTAR_THREE_B_SECTOR_REVIEW_v01.md": "344de880f0e22f88abf92352d986116db81e12fe2b2e8080362865109949db0f",
+    "review/execution/P6_ORIGINAL_FSTAR_REPARTITION_20261106.json": "738efee6cb7b5ec351cc344027c35cb07311599baa24e9e5da434cbe42266a4a",
+    "review/work/P6_REPLICA/CanonicalJTCertifiedOriginalFstarSector.md": "c0e7902b6c363ad892489acf31cfced2ea4e437b3b1c44078ad82f67711523c1",
+    "review/work/P6_REPLICA/CanonicalJTOriginalFstarJointMoments.md": "028203b791261796270f9d38335c18174c3635b1a3eb19a68265b3b86da62571",
+    "review/work/P6_REPLICA/CanonicalJTOriginalFstarPolynomialBounds.md": "bfd0e0c520a94035b4f7ac042c28ab4966679ef0d0483e74f5a7b2fd920cead7",
+    "review/work/P6_REPLICA/CanonicalJTPolynomialFusionShear.md": "da41b72087fc5d8f9663e4cc89dd86a9abce84779e6c42ee8e41e2b179cbd1c0",
+    "review/work/P6_REPLICA/CanonicalJTSourceRestrictedBudgets.md": "3cc05bb0f776fdefb6cc1b16a7c7742a111153766738c844b944846922643394",
+    "review/work/P6_REPLICA/CanonicalJTWeightedMehlerOuterCertificate.md": "032c9b08e27cc6ec7aa659b7c9c57a0d95ac7c6173f41bf1b1582dd74f08302c",
+    "review/work/P6_REPLICA/CompleteOriginalFstarThreeBSector.json": "9f57dad480d4f44c8ce695910028b6cd521b24cf217fe070712eb6bc4f56c369",
+    "review/work/P6_REPLICA/OriginalFstarChebyshevBoundPilot.json": "2ab22080c8c549ca27160899b03048438957c7e23efc1d3bbe958c0c6ed90fb7",
+    "review/work/P6_REPLICA/OriginalFstarFLINTControls.json": "0471b8ea003535a464a7e657c61fbf69fd3d43f70c90d50afd6b3bb322617952",
+    "review/work/P6_REPLICA/OriginalFstarJointMomentControls.json": "66c543182b473d42397fc85e0898d3bf1ecb39c0ba8002e055e340855f5954a1",
+    "review/work/P6_REPLICA/OriginalFstarJointMomentReferenceValues.json": "351321bbb0eb8ed6caee24e04e066144cc2c93f328fe09af433f5e5ec3b4a90f",
+    "review/work/P6_REPLICA/OriginalFstarSupBoundControls.json": "2ae74cc775f1117ea0a3b104ac01baf0f4f5cc29aac5e36dbfc63aa14f422322",
+    "review/work/P6_REPLICA/SourceRestrictedNumericalBudgets.json": "44d8e89e7e755184b3eaaf8d2cdd6f95fec3fce53409b2c3b31a162dfa6b54c1",
+    "review/work/P6_REPLICA/WeightedMehlerOuterControls.json": "7029e34c6304675afeece6c34cbedafefd6a9eef81ea51bf5bc726c3d22867ea",
+    "review/work/P6_REPLICA/aggregate_original_fstar_C3.py": "f85081b79cc63d4428415cda2be98ede8d3cc1685b1c136a5dd08b968b75c9d7",
+    "review/work/P6_REPLICA/check_diagonal_mehler_moments.py": "c62680d5fd9b9fa84d02c76f087fbdd9f788cba6c314e185529889cfdab765ba",
+    "review/work/P6_REPLICA/check_original_fstar_three_b.py": "9136aae27b02b6dc51d801eccc228105218463746a5e50a318f36f8e3b05aeb7",
+    "review/work/P6_REPLICA/check_weighted_mehler_outer.py": "a12efc27fbd1d95d8d116b28ee078630a92bd0590d912822292927f7dcd331c4",
+    "review/work/P6_REPLICA/compute_original_fstar_C3.py": "3d2ebafb23be055db8a353811085d984d3a7e4a8310b871df9b4c7870539b386",
+    "review/work/P6_REPLICA/compute_original_fstar_C3_exact_norm_v01.py": "9601323dc0496980d6f55124de558ecdcf86a3306bd96eb4432f3ae08127dafc",
+    "review/work/P6_REPLICA/exact_C3_original_Fstar/J000.json": "b9591ad0cfe0399dfb8ad10365a3edf9ada50f6ce5570437e7cfd0d271990c9e",
+    "review/work/P6_REPLICA/exact_C3_original_Fstar/J028.json": "405dab037d5347d8c042a67fa099769343a4607a162b3dd4f8446803550c4621",
+    "review/work/P6_REPLICA/exact_C3_original_Fstar/J029.json": "7e6761edca2250aed254f1b6bfb540419618e76762b9d76187ff3aefc5f295ab",
+    "review/work/P6_REPLICA/exact_C3_original_Fstar/J031.json": "e0437e51b34852ed73f50d6a97091b16c1021d0a00dc9ffd44575aa113f12a4c",
+    "review/work/P6_REPLICA/exact_C3_original_Fstar/J065.json": "d60d5ee9835d7a25fc5193da913b587b389042cc5514efa180f6a79d39594a37",
+    "review/work/P6_REPLICA/exact_C3_original_Fstar/J066.json": "4b80dc6afd5db142328691e5fe0c95efce1475705e8352f771092223846b2401",
+    "review/work/P6_REPLICA/exact_C3_original_Fstar/J074.json": "eb589d27ee39860ea8448156f4b6cc6ee6ac2c3f2534a4da806ef664da8fe9ed",
+    "review/work/P6_REPLICA/exact_fstar_joint_moments.py": "03d43b65ef0f5ec6490ca58a4b3be15a2d7f63174cd055a5a51301cfcfa03a9e",
+    "review/work/P6_REPLICA/exact_paired_aw.py": "f98640b40a7cd6e005649cad34b99ccbbb0047af889bebe94e3337dda760e339",
+    "review/work/P6_REPLICA/flint_polynomial_C3.py": "da10a7d79eae5b8414fd6b438c1a5221398b4a62cb7fd27e9fdbecc3269dd59b",
+    "review/work/P6_REPLICA/fstar_polynomial_sup_bounds.py": "e1373714965f37b9675640bce5d637938b6e4610b39316a909555b2d07166f22",
+    "review/work/P6_REPLICA/original_fstar_three_b.py": "b3c688eb59f71ed774a35e123226c4484157fa251d22e132b3b9b19e9024deda"
+  },
+  "block_disposition": {
+    "all75_hashes_checked_by_first_completed_aggregate": true,
+    "computed_actual_finite_centers": 23,
+    "covered_blocks": 75,
+    "manifest_path": "review/work/P6_REPLICA/CompleteOriginalFstarThreeBSector.json",
+    "manifest_sha256": "9f57dad480d4f44c8ce695910028b6cd521b24cf217fe070712eb6bc4f56c369",
+    "no_scientific_block_recomputed_for_final_binding": true,
+    "root_and_reviewer_selected_transition_spot_bindings_carried": true,
+    "whole_block_enclosures_without_finite_center": 52,
+    "whole_bound_is_zero_value_claim": false
+  },
+  "certified_values": {
+    "COMPLETE_S3_original_Fstar_interval": [
+      "21.1364176763313594522513433497",
+      "21.1364646786234134807246341088"
+    ],
+    "F": "ORIGINAL_sqrt_1_minus_r_times_k_r_diagonal",
+    "Gibbs_selection_asserted": false,
+    "S0_plus_COMPLETE_S3_original_Fstar_interval": [
+      "22.1364176763313594522513433497",
+      "22.1364646786234134807246341088"
+    ],
+    "aggregation_endpoint_error_upper_exact": "75/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "aggregation_outward_rounding_bits": 256,
+    "complete_error_allocation_below_1e_minus_4": true,
+    "complete_original_Fstar_three_B_sector_certified": true,
+    "complete_outer_errors_sum_upper": "0.0000192489757741422913068230524486",
+    "completed_full_fusion_blocks": 75,
+    "conditional_infinite_Mehler_series_truncations": 0,
+    "energy_grids_used": 0,
+    "full_S_sign_asserted": false,
+    "higher_B_grades_included": false,
+    "norm_methods": {
+      "Chebyshev_coefficient_sup_bound": 2,
+      "exact_joint_expectation": 29,
+      "monomial_coefficient_sup_bound": 44
+    },
+    "omitted_full_fusion_tail_upper": "85043405057438906771129/20000000000000000000000000000",
+    "original_Fstar_kept_exact": true,
+    "original_S0_exact": "1",
+    "physical_epsilon": "256/625",
+    "q": "4/5",
+    "required_K": 74,
+    "retained_sum_interval": [
+      "21.1364219285016123241966819062",
+      "21.1364604264531606087792955524"
+    ]
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "current_grade_budget": {
+    "accepted_component": "bridges/replica/gravitational_return/FSTAR_POLYNOMIAL_FIBER_INVERSE_RETURN_v01.json",
+    "certified_original_Fstar_sectors_after_this_component": 2,
+    "complete_omitted_grade_upper": "5.936293547437690031378799440E-7",
+    "current_partial_total_does_not_determine_full_S_sign": true,
+    "remaining_retained_sectors_under_current_budget": 14,
+    "retained_B_grade": 31,
+    "retained_total_odd_B_sectors": 16
+  },
+  "external_observation": {
+    "fresh_read_only_observations": 0,
+    "matching_C2_C4_delivered": false,
+    "mode": "carry_P5456_accepted_observation_unchanged",
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_checkpoint": "P5456",
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5456_NUMERICAL_BILL.json",
+    "sha256": "b81fca0e3d9bad49be2e523fb28e723cd7e0449bbe0d798bec698e87807464a8",
+    "sibling_mutations": 0,
+    "verified_runtime_wait": false
+  },
+  "final_binding_check": {
+    "all_four_original_atoms_unproved": true,
+    "checked_utc": "2026-11-06T17:05:15.531335+00:00",
+    "complete75data_manifest_checked_by_accepted_aggregate": true,
+    "full_goal_complete": false,
+    "new_report_source_pins_checked": 28,
+    "old_review_or_model_replays": 0,
+    "original_statuses_unchanged": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "review_table_pins_checked": 32,
+    "status": "PASS"
+  },
+  "focused_checks": {
+    "actual_FLINT_backend": {
+      "saved_reference_values_consumed_without_reference_replay": true,
+      "terminal_exit_code": 0,
+      "tool_chunk": "b7b548"
+    },
+    "actual_sup_bound": {
+      "initial_chunk": "d9a679",
+      "saved_sources_or_exact_norms_recomputed": false,
+      "terminal_chunk": "9f00c6",
+      "terminal_exit_code": 0
+    },
+    "complete_aggregate": {
+      "command": "python3 review/work/P6_REPLICA/aggregate_original_fstar_C3.py --input-dir review/work/P6_REPLICA/exact_C3_original_Fstar --output review/work/P6_REPLICA/CompleteOriginalFstarThreeBSector.json",
+      "initial_chunk": "810dfb",
+      "invocations": 1,
+      "session_id": 26504,
+      "terminal_chunk": "f3b487",
+      "terminal_exit_code": 0
+    },
+    "reference_moments": {
+      "main_invocations": 1,
+      "terminal_exit_code": 0,
+      "tool_chunk": "d30191"
+    },
+    "separate_reference_data_export": {
+      "reference_main_or_controls_replayed": false,
+      "terminal_exit_code": 0,
+      "tool_chunk": "a6c6ed"
+    },
+    "weighted_outer": {
+      "main_invocations": 1,
+      "terminal_exit_code": 0,
+      "tool_chunk": "6c12e4"
+    }
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "next_action_changed": "Move directly to actualfive-B controlledsource/inverse/closing construction; do not recomputeacceptedC3 or sourcegradebound.",
+    "previous_state": "Onlyconstant-test wholeC3 wasaccepted; originalFstar diagnostics haduncertifiedfloatingenergyquadrature.",
+    "target_gain": "CompleteactualoriginalFstar three-B correction with all infinitefusion/outer errors; sourcefiber theorem separatelyreducesretainedgradebudget26to16. No substitute polynomial source.",
+    "this_goal_turn_classification": "progress"
+  },
+  "goal_status": "active",
+  "independent_review": {
+    "mathematical_repairs_required": 0,
+    "new_bounded_reviews": 1,
+    "path": "review/P6_REPLICA_ORIGINAL_FSTAR_THREE_B_SECTOR_REVIEW_v01.md",
+    "scientific_or_accepted_review_replays": 0,
+    "scope": "New originalFstar joint/weighted primitives and source/consumer/normalizer/norm-method/cache/entire-sector error/data return only; acceptedsourcefiber/F1/native source/P3/fusion/oldreviews carry unchanged. OptionalN5/fastRacah/G_P/positivity-counterexample work excluded.",
+    "sha256": "344de880f0e22f88abf92352d986116db81e12fe2b2e8080362865109949db0f",
+    "verdict": "ACCEPT"
+  },
+  "new_lean_builds": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Construct the actual next five-B/Fstar sector from a correctly normalized half-bankDelta3 polynomial/Euler source, true matrix-free Q5 inverse with a-posteriori residual, and ALL seven original-Fstar closing terms with controlled Mehler moments. New tiny Q5/source pilots are enabling work only; closing/error/cost remains to be paid before a large run. Use the accepted16sector/B31 grade budget or a valid direct variational fullS return. Do not add polynomial control families, polish genericconstants, rerun these75blocks/acceptedchecks, or repeat accepted reviews. Remaining14 retainedgrades and fullS/sign/Gibbs/UV/gravity/physicalrecognition/rowmatch/independence/externalC2C4 duties remain open.",
+  "not_proved": [
+    "The remaining14retainedodd-B source sectors, completephysicalS/sign, source stability/selection or positiveGibbs existence.",
+    "UniformqUV/genus/originalnormalizedJT/Einsteinmixedboundaryandgravitationalreturn.",
+    "Physicalsource/evaporation/clock/radiation/observerrecognition, supportedoriginalfinite/islandrowmatch, sourceindependence/exposure andexternalC2/C4 delivery."
+  ],
+  "novelty": {
+    "derived_here": "Exactprobability-law/finite-polynomial originalFstar evaluator and its controlled full-sector numerical return.",
+    "known_inputs": "Accepted nativeMS/A62/qRacah/source/P3 factorization; q-Hermite/Mehler/conditionalASC/Rogers and finiteq-binomial identities.",
+    "literature_first_claim": false
+  },
+  "operational_status": {
+    "all_output_interval_records_PASS": true,
+    "all_worker_handles_terminal_and_reaped": true,
+    "all_worker_processes_exited_zero": false,
+    "completed_block_records_replayed": 0,
+    "intentional_repartition_after_preserved_data": true
+  },
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "not_a_percentage_of_physical_science_complete": true,
+    "statuses": {
+      "implemented": 7,
+      "proved": 75,
+      "verified_import": 1,
+      "waiting_external": 2
+    },
+    "total": 85
+  },
+  "paid_subobligations": [
+    "OriginalFstar source/through/cap return to actual orderedMehlerjoint pi and Rogersnu, with both c\u00b2 factors and finite shifted normalizers paid.",
+    "Independent reference and exact monic-Hermite/FLINT joint moments, finite positive-product outer tail, and actual signed block intervals.",
+    "Actual high-block monomial/Chebyshev sup bounds legitimately enclose the entireblock; boundnorm entries are not mislabelled exactexpectations.",
+    "Every required J0..74 continuous-energy block is covered; complete originalFstar full-fusionK74tail is included, not inferred from observed decay.",
+    "Exactone-B normalizationS0=1 and positivecompleteS3/two-sectorpartialtotal at this prescribed point, without fullS/Gibbs or physicalatom claim."
+  ],
+  "plan_check": {
+    "command": "make plan-check",
+    "external_nodes": 4,
+    "invocations": 1,
+    "obligations": 85,
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk": "a826dd"
+  },
+  "schema": "bh-complete-original-fstar-three-B-sector-return-v1",
+  "scientific_replays_for_archival": 0,
+  "scope": "Complete ORIGINAL non-polynomial Fstar three-B source contribution at prescribedq=4/5,epsilon=q4, with actual continuous-energy moments, exact source/matrix arithmetic, all75fusionblock enclosures, all outer errors and entire omitted fusion tail; exactS0=1 gives only a two-sector partial total.",
+  "status": "component_accepted",
+  "work_in_progress_not_credited": {
+    "next_Q5_inverse": "review/work/P6_REPLICA/CanonicalJTFiveBPolynomialInverse.md",
+    "next_five_B_source": "review/work/P6_REPLICA/CanonicalJTFiveBPolynomialSource.md",
+    "next_physical_closing": "review/work/P6_REPLICA/CanonicalJTFiveBPolynomialClosing.md; construction in progress, not reviewed.",
+    "tiny_inverse_control": "NewfirstPASS797ff2 exit0; degree<=3, no highdegreecostclaim.",
+    "tiny_source_control": "NewfirstPASS a10d46 exit0;Jcut/H<=2 only, no certifiedsectorerror."
+  },
+  "worker_terminals": [
+    {
+      "exit_code": 0,
+      "range": [
+        0,
+        12
+      ],
+      "session_id": 5096,
+      "terminal_chunk": "38dd81"
+    },
+    {
+      "cost_gate_after_saved_block": 27,
+      "exit_code": 0,
+      "range": [
+        13,
+        27
+      ],
+      "session_id": 54295,
+      "terminal_chunk": "061aa9"
+    },
+    {
+      "exit_code": 0,
+      "range": [
+        28,
+        40
+      ],
+      "session_id": 89461,
+      "terminal_chunk": "06a66a"
+    },
+    {
+      "exit_code": 0,
+      "range": [
+        41,
+        57
+      ],
+      "session_id": 39829,
+      "terminal_chunk": "d35a58"
+    },
+    {
+      "exit_code": 143,
+      "intentional_stop_after_durable_PASS_for_load_balancing": true,
+      "not_observation_timeout_or_scientific_failure": true,
+      "range_completed": [
+        58,
+        65
+      ],
+      "receipt": "review/execution/P6_ORIGINAL_FSTAR_REPARTITION_20261106.json",
+      "session_id": 42488,
+      "terminal_chunk": "f5a6bb"
+    },
+    {
+      "exit_code": 0,
+      "range": [
+        74,
+        74
+      ],
+      "same_producer_far_end_prefill_before_old_lane_reached_it": true,
+      "session_id": 28990,
+      "terminal_chunk": "c74c0a"
+    },
+    {
+      "exit_code": 0,
+      "range": [
+        66,
+        68
+      ],
+      "session_id": 93483,
+      "terminal_chunk": "86503a"
+    },
+    {
+      "exit_code": 0,
+      "range": [
+        69,
+        71
+      ],
+      "session_id": 96757,
+      "terminal_chunk": "6e2fa3"
+    },
+    {
+      "exit_code": 0,
+      "range": [
+        72,
+        73
+      ],
+      "session_id": 70911,
+      "terminal_chunk": "c6d0fe"
+    }
+  ]
+}

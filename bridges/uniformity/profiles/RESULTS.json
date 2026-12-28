@@ -1,0 +1,60 @@
+{
+  "boundaries": {
+    "actual_clock_zero": "all3budgets=m",
+    "empty_diary": "all3budgets/collapse times0",
+    "positive_actual_clock_normalized_zero": "included, distinct from actualclock0"
+  },
+  "date": "2026-11-01",
+  "fixed_parameters": [
+    "diary size m",
+    "grid precision j>=1"
+  ],
+  "milestone": "P6.PROFILES",
+  "native": {
+    "catalogue": "full actual uniform diary/formation/history prior; uniform formation recovery; catalogue-law saturation, no worst-case exponential-catalogue entropy claim",
+    "entry_point": "SixBirdsBH.Limits.NativeProfiles",
+    "evidence": "review/execution/P6_PROFILES_v01/NATIVE_FINITE_SOURCE_CHECK.json",
+    "finite_good_event": "simultaneously every positive-clock minimum budget=(0,N-t,N-t); actual collapse=(1,N,N)",
+    "finite_joint_bill": "exp(-N)+2*C_j*(4^-w+2^-3N), radius=(m+3+2w)/(2N)",
+    "grid": "literal floor(j*s+1/2)/j; tiesup; typedFin(N*j+1)",
+    "initial_length": "max(nativeMixingDepth W,ceil[(N(N+2)/c_(2D))*(log B_N+5N)])",
+    "kernel_boundary": "native escape/joint exports retain universal QuarticEscapeInput explicitly; BB is not newly kernel-formalized",
+    "math_import": "BBThm1.3+Boykin universality+relative SU degree applicability independently accepted",
+    "normalized_joint": "both rounded saturation ->1/2; collapse ->(0,1,1); positive-clock budgets ->(0,1-tau,1-tau)",
+    "ordering": "P(descriptive before both saturations)->1; P(classical/coherent before either)->0",
+    "source": "actual iid uniform H/S/T/CX words on every shrinking hole; one retained product history",
+    "suffix_lengths": "arbitrary declared finite lengths, independent from initial word; includes independently sampled native words at every current hole"
+  },
+  "nonclaims": [
+    "No native8N^2 estimate or practical sufficient gate count",
+    "No growing diary or worst-case catalogue saturation",
+    "No hiddenness-window/design-implies-hardness/gravity/replica result",
+    "No fresh whole-canonical audit or old model/control rerun",
+    "No paper writing"
+  ],
+  "original_criterion": "Modes/rates/failure probabilities per regime; t=0 isolated; exact time-order failure retained; no sampling-only limit theorem.",
+  "primary": {
+    "budgets": "q=4^ell entropy-root profile; ell=m for descriptive/operational-classical and ell=2m coherent; kappa=1 and tau=1 branches retained",
+    "evidence": [
+      "review/execution/P6_PROFILES_v01/GENERAL_FIXED_DIARY_PROFILE_CHECK.json",
+      "review/execution/P6_PROFILES_v01/ORDERING_NORMALIZED_LAW_CHECK.json",
+      "review/execution/P6_PROFILES_v01/REGIME_JOINT_TIMES_CHECK.json"
+    ],
+    "exact_m1_k0_ordering": "parity-resolved normalized centered PMF onZxZ; P(HP<star)->(13-(-1)^delta15C/B)/64; even.1747365137493952, odd.2315134862506048; no common all-size scalar limit",
+    "high_formation": "(1-4^-m)(1-tau) descriptive/classical; (1-16^-m)(1-tau)coherent",
+    "normalized_joint_times": "all3collapse ->(1+kappa)/2; both conditioned saturation ->1/2, same actual schedule",
+    "profile_equation": "ell*(2tau-1-kappa)*log2+(1-tau)*h_(4^ell)(beta/(1-tau))=0 below critical line; beta=0 when2tau>=1+kappa",
+    "source": "original retained uniform-Clifford schedule"
+  },
+  "review": {
+    "accepted_primary_evidence_carried": true,
+    "count": 1,
+    "path": "review/P6_PROFILES_NATIVE_ACCEPTANCE_REVIEW_v01.md",
+    "sha256": "f698a1fbc9c9cda85e387455482b2f631a11d966e1242e83a96644473f13ee54"
+  },
+  "status": "accepted",
+  "toys": [
+    "review/execution/P6_PROFILES_v01/NATIVE_TOY_CHECK.json",
+    "review/execution/P6_PROFILES_v01/NATIVE_GRID_TOY_CHECK.json"
+  ]
+}

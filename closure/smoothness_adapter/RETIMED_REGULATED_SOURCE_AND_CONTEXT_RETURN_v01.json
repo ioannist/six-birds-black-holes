@@ -1,0 +1,88 @@
+{
+  "schema": "bh-retimed-regulated-source-and-context-return-v1",
+  "id": "RETIMED_REGULATED_SOURCE_AND_CONTEXT_RETURN",
+  "accepted_utc": "2026-11-22T23:12:52Z",
+  "status": "independently_accepted_at_cofinal_regulated_semiclassical_mean_grade",
+  "full_goal_complete": false,
+  "grade": "Wide asymptotically flat prescribed-source, semiclassical-mean construction with regulated finite-form-factor control. Fix the normalized profiles, pads and margins before taking the permitted cofinal family. Individual instances and spectral conclusions retain their original strict tolerance conditions.",
+  "common_history": "The original incoming affine waveform and protected two-slot prepared state carry through the sourced loaded Planck-scalar curvature event and release, the exact narrowed-mask capture and replay, and one finite-to-late source and compatible action with the same clocks and source subtraction.",
+  "radiation_return": "One installed member on the admitted family supports the entire original bounded n=6, f=m=1, a<=1, length-16 native Context catalogue. The specified enlarged physical raw reader retains Ref, ORIGINAL_E_F and failure weights at each actual eligible mark. The actual normal terminal outgoing map preserves complementary correlations and adds zero spectral error.",
+  "endpoint": "Future causal geodesic completeness of the sourced late region, finite integrated positive Bondi loss, and zero limiting Bondi mass.",
+  "proof_evidence": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/annular_spline_transport_20261122/RETIMED_RECEIVER_COMPLETE_MEAN_SOURCE.md",
+      "sha256": "37c253d384c9f6f41a36fe0d9798b6167290605e56a085dbf10d982bbdb23be3"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/annular_spline_transport_20261122/RETIMED_RECEIVER_SOURCED_LATE_END.md",
+      "sha256": "a2f59442fd63bc188570a7a94755c933719de77a606966b0c5cc103819f432ba"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/annular_spline_transport_20261122/RETIMED_RECEIVER_POSITIVE_RATE_OVERLAP.md",
+      "sha256": "23303f15641a4686352f90b57c509b16b285689344d6bee977143519a2a68521"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/annular_spline_transport_20261122/INSTALLED_RECEIVER_OUTGOING_PHASE_RETURN.md",
+      "sha256": "c02944e094c7a6fbe56cfaed10eddd4c43cbc6c15fa83074201197ec2a2930f7"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/annular_spline_transport_20261122/INSTALLED_RECEIVER_COVARIANT_ACTION_RETURN.md",
+      "sha256": "30fc53e559aceb44cd199170160fac093fe2b8968d87e1c5a9c6f8557612a9e5"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/annular_spline_transport_20261122/RELEASED_B_FREE_EXTERIOR_SCALE.md",
+      "sha256": "606183700f6ed37b0118d6e7618258d845e530834eba581880dce0061a2cc2ba"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/persistent_coupled_endpoint_proof_20261120/CENTERED_CAP_ABSOLUTE_EXTERIOR_ASSEMBLY.md",
+      "sha256": "96ce53e6643293bbb92ea7c067a8c9678f02f4358fedbe7fb5a2955144730628"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/persistent_coupled_endpoint_proof_20261120/RETIMED_FINITE_CALENDAR_ABSOLUTE_EXTERIOR.md",
+      "sha256": "b0910509131c76e8b4def7f8e22b7890a90c3a513cbe8ffcecbe714fb4aaf601"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/persistent_state_4d_proof_20261120/LONG_RECEIVER_MASKED_BYPASS_RELATIVE_SOURCE.md",
+      "sha256": "d913550855ab2bcbbc27a243e6c06f217b750b6686e2c25f335639581cbd7af3"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/persistent_state_4d_proof_20261120/LONG_RECEIVER_CONTROLLER_LOCALITY_SCOPE.md",
+      "sha256": "a66461dc1a9aee6f423eb558691e6eac636eb66535842e7fe48cc488075f2dab"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/persistent_state_4d_proof_20261120/WIDE_LOADED_CONFORMAL_CURVATURE_EVENT_AND_RELEASE.md",
+      "sha256": "f0f9424355f31086c3ba2479efd318b6cd97c5c043c8b551ff6ae7b1be807451"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/persistent_radiation_proof_20261120/LONG_FD_UNIFORM_CONTEXT_RADIATION_RETURN.md",
+      "sha256": "23c3f92d2cbabcbc511c2f3265e67f47551d7be96ccfe05c66b0e6a4387d7d73"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/persistent_radiation_proof_20261120/LONG_FD_SMOOTH_COLLECTOR_RELATIVE_SOURCE.md",
+      "sha256": "b93d133e2c6bbd22b7a2697624eaa137589f7420fd28375910f5130d198d61e6"
+    }
+  ],
+  "independent_review": {
+    "path": "review/P9_RETIMED_REGULATED_SOURCE_AND_CONTEXT_ACCEPTANCE_20261122.md",
+    "sha256": "e5b247196ab2ed05257effbe03c0f36b096051f48017195b711e0312357da19c"
+  },
+  "reviewer": {
+    "owner": "/root/retimed_regulated_milestone_acceptance_20261122",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "unchanged_accepted_dependencies_reused": true
+  },
+  "counts": {
+    "new_accepted_scoped_model_result": 1,
+    "new_original_backlog_rows": 0,
+    "new_end_to_end_stronger_physical_duties": 0,
+    "new_lean_theorems": 0
+  },
+  "retained_requirements": [
+    "Historical strong radial fold, owner identification and named source/application match, or a smooth realization with the required matching payload.",
+    "Source- and state-matched whole-field radiation and entropy on the stronger history, with the correct actual readout cuts.",
+    "Four-dimensional formation-state and transverse propagation recognition on the stronger history. Needed microscopic hardware requires an exact finite-speed local controller or a separately sourced causal replacement preserving completed endpoints and the complementary field.",
+    "Matching external C4 area-coefficient adapter."
+  ]
+}

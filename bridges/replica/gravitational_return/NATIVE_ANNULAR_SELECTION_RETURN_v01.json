@@ -1,0 +1,127 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/BRAIDED_Q_NATIVE_SEWING_RETURN_v01.json": "212186707387ab25d31fe6c57f68c2ad7b3146103ab356023f8e6e08abfe45c3",
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+    "review/execution/P6_REPLICA_BRAIDED_Q_CANONICAL_UV_SOURCE_RETURN_v01.json": "8bcd0a613088bec1364bfa6c8494f181fb307229b7432258bff4ba2a660ced6f"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T05:48:30.082149+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_NATIVE_CUT_AND_SELECTION_REVIEW_v01.md": "f4b119d2dfc765eeacef85edaa05bd2d6d1b53d2ebabaa4ae4fc079cf0ce96a9",
+    "review/P6_REPLICA_NATIVE_FUSION_AND_THERMAL_REVIEW_v01.md": "c90e70490e24d81815a4101952299fe643d44ee88c3179a14526fa2fac90350c",
+    "review/work/P6_REPLICA/CanonicalJTFourLineConnectedSewing.md": "a1c3b974fa5037c50c0d870d4e2ad4a03ac506a6d0efe393169498e0072ce497",
+    "review/work/P6_REPLICA/CanonicalJTFourLineFusionTrace.md": "2f8e3b417d722a891a3d216d4ed778c26ef2dc8c7d868ca522db37b8e656c0ca",
+    "review/work/P6_REPLICA/CanonicalJTNativeAnnularSelection.md": "0c38b1e0010e9f7000a0f088664e31363fe14cd12bb80c63b52495563e9da9c1",
+    "review/work/P6_REPLICA/NativeAnnularReturnControls.json": "1d13e35830a510e03045d986eb4ff8ef0e8b955533fd18b8491e51f1cd2c0310",
+    "review/work/P6_REPLICA/check_native_annular_return.py": "41a4501f6c010a43b47d37c7ad68e4480b47ba6242808d492820018d3b1fe8c1"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": {
+    "fresh_read_only_observations": 1,
+    "new_builds": 0,
+    "new_imports": 0,
+    "owner_current_header": "P5376;109/139,main23/28; named four modules absent",
+    "owner_process_polls": 0,
+    "path": "review/execution/P7_EXTERNAL_OBSERVATION_20261106_054412_NATIVE_ANNULAR.json",
+    "sha256": "a6944e69664bbd329f76df80cf2879ce4a40e961f7893d2b3dc4fa43b37d5d6c",
+    "sibling_mutations": 0
+  },
+  "final_binding_check": {
+    "accepted_parent_scientific_replays": 0,
+    "actual_cap_bridge_E4": "unproved",
+    "checked_utc": "2026-11-06T05:48:53.978848+00:00",
+    "full_goal_complete": false,
+    "helper_terminal_exit_codes": [
+      0
+    ],
+    "immutable_pins_checked": 15,
+    "mathematical_repairs": 0,
+    "new_distinct_bounded_acceptances": 2,
+    "new_science_helper_invocations": 1,
+    "original_continuum_atom": "unproved",
+    "original_row_statuses_unchanged": true,
+    "physical_annular_completion": "unproved",
+    "status": "PASS"
+  },
+  "focused_check": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 review/work/P6_REPLICA/check_native_annular_return.py --output review/work/P6_REPLICA/NativeAnnularReturnControls.json",
+    "counts": {
+      "exact_braid_widths": 5,
+      "exact_positive_matrix_variances": 8,
+      "exact_raw_chord_widths": 4,
+      "fixed_beta_two_sided_poles": 8,
+      "native_fusion_majorants": 16
+    },
+    "invocations": 1,
+    "limits": "Exact rational braid/finite matrix and raw-pairing checks; floating analytic fusion-majorant/Bessel diagnostics. Not evaluation of physical q6j kernels, E4, a full cylinder or certified continuum enclosures.",
+    "status": "PASS",
+    "terminal_exit_codes": [
+      0
+    ],
+    "tool_chunk_id": "75c2f5"
+  },
+  "full_goal_complete": false,
+  "gain_assessment": {
+    "fusion_and_cut_algebra": "enabling assets only until actual E4/cutoff/annular matching; real new estimate supplied, no physical-cylinder closure",
+    "positive_selection": "strategy-changing evidence: full disk-source matching cannot select its annular extension",
+    "previous_goal_turn": "progress: accepted same-q two-line Fredholm/ring and actual odd-state trace boundary changed the subsequent sewing attempt",
+    "thermal_test": "strategy-changing evidence conditional on a precisely stipulated regular-annular prescription; no global gravitational no-go",
+    "this_goal_turn": "progress: actual fixed-width fusion/trace estimates, explicit E4 interface and positive-annular selection/remainder tests; original continuum atom remains unpaid"
+  },
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_NATIVE_CUT_AND_SELECTION_REVIEW_v01.md": "capture reviewed other-author cut note and root selection sections1-2; own fusion and root thermal excluded",
+    "review/P6_REPLICA_NATIVE_FUSION_AND_THERMAL_REVIEW_v01.md": "candidate reviewed other-author fusion note and root thermal sections3-5; own cut and root selection excluded"
+  },
+  "mathematical_repairs": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "next_construction": "Compute the actual eight-point A4-F4 shortcut/amputation kernel for a specified positive same-source annular completion: prove E4=A4-F4+Dprop-P4=0 or exhibit its nonzero defect, and match the physical cutoff to the source fusion-relative limit. A regular K_m/Hessian choice must additionally correct its fixed-beta negative thermal poles before any uniform near-UV small-remainder claim.",
+  "not_proved": [
+    "The actual matrix cap/shortcut equality E4=0, or its higher-width analogues.",
+    "A physical annular regulator selecting the reducing-fusion prescription, ordinary trace-class K_m, width summation or uniform UV return.",
+    "A scalar finite-N realization of the declared source, a positive full-genus/S0 gravitational completion, or a small saddle remainder.",
+    "A compact matter/collar generator, physical evaporation/formation/proper-clock/temperature/material observers or real-GR identification.",
+    "Source selection/independence, supported gravitational/finite/island row return or the waiting external C2/C4 adapters."
+  ],
+  "novelty": "Known primary qCG identities and formal stability coefficients are used at exact scopes; Gaussian shared-source mechanism is elementary. No claim of literature-level novelty for the general mechanism or a solved physical conjecture.",
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": true,
+    "total": 85
+  },
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "11c847"
+  },
+  "primary_pins_sha256": {
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.pdf": "74f8f1819e214134c0a9463dda95a0b947a7db0edd343b38368caf33f71f541c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9",
+    "docs/sources/external/kumar_wirth_2406_06179v2.pdf": "64c5db4e3e0dd513d58572d75c5e7bad6bde7ad72845e763b273c971b9a041fd",
+    "docs/sources/external/kumar_wirth_2406_06179v2.txt": "b42247105c11b329e69e8c7d6fa740b9aeda7527fddf9d1b5635ad5254e0fbab"
+  },
+  "proved_components": {
+    "conditional_thermal_test": "ONLY for explicitly stipulated K_m regular-annular/Hessian prescription, same original beta has negative thermal-cylinder poles from the right at q_n=q_*^(1/n). A sequence tending to q=1 has variance mismatch>=1 for every positive finite ensemble, excluding a vanishing UNIFORM near-UV remainder for that prescription.",
+    "cut": "Within the explicit maximal-cut/cyclic grammar, the proper transfer requires +x1x3. Derived D4cut uses actual R4=A4-F4+Dprop. E4=R4-P4 remains unpaid; 27 raw pairings minus14 raw caps does not establish matrix shortcut amputation.",
+    "fusion": "Actual gamma-weighted energy chart and normalized qCG recouplings at every fixed m. Fusion multiplicity binom(N+m-2,m-2), endpoint-independent finite matrices, genuine positive trace-class full twist with scalar q^[N^2+(4m-1)N+4m(m-1)]. No compact collar energy is assigned.",
+    "positive_selection": "Independent Gaussian O_N -> (1+zeta/N)O_N preserves ALL leading native mixed disk words and the unchanged clock/HH cap, but changes a degree-two heat-primary cylinder variance by4s^2m^2. Ordinary matrix version assumes one realization; actual native-algebra amplification version is inhabited without that assumption. Genus power pattern carries if the base expansion exists, not a single-trace potential.",
+    "relative_trace": "For SPECIFIED K_m=logP_m-logP_left-logP_right+logP_mid, exact finite determinant identity and A_m^m=B_m^(m-1)=fulltwist give absolutely convergent reducing-fusion BLOCK traces and explicit Gaussian fusion tails. This is not ordinary trace-class K_m or arbitrary cutoff independence."
+  },
+  "schema": "bh-native-annular-selection-return-v1",
+  "scope": "Actual fixed-width native fusion and relative traces; conditional four-line cut grammar with explicit unpaid residual; positive-extension selection theorem; fixed-beta positivity obstruction only for a specified regular annular prescription. Written mathematics, not a completed physical cylinder.",
+  "status": "component_accepted"
+}

@@ -1,0 +1,115 @@
+{
+  "accepted_input_interfaces_sha256": {
+    "bridges/replica/gravitational_return/ANNULAR_DIAGONAL_MATTER_IDENTITY_RETURN_v01.json": "1aec5705c7d03109c9fbab6013ac43518de7ab4130acb831a3203713afc218aa",
+    "bridges/replica/gravitational_return/COVARIANT_ORBITAL_DENSITY_CUT_RETURN_v01.json": "1c3f829f5093e8caa8107ac26de736237fd8dd447f522d5e28c78c252d1bc1ef",
+    "bridges/replica/gravitational_return/REGULATED_MATTER_CYLINDER_TARGET_AND_UV_OBSTRUCTION_RETURN_v01.json": "89f901752cce6f9b13ee5fdcc063b9b9922365668a303214ddc8d31febe5b7ba",
+    "review/P6_REPLICA_ANNULAR_DIAGONAL_MATTER_IDENTITY_REVIEW_v01.md": "1f508ed2d44e0bc1e79780da4bffd4b6c2d007ef004eee848a9c806d033e9f64",
+    "review/P6_REPLICA_REGULATED_MATTER_CYLINDER_TARGET_REVIEW_v01.md": "c1c5fcb148c4069e885480ed2d0b940943c854e743f0bdf313b6064ba575ed53",
+    "review/work/P6_REPLICA/source_selection_annular_matter_field_controls_v01.py": "b4d7724569fe9eb1ab6df5e7ddb830eed3f07908e9cdac81e06f11a1afe7d7b1",
+    "review/work/P6_REPLICA/source_selection_complete_one_primary_target_v01.md": "1ab947730c596a560b09d664f33836f6eed7ab2389e7329c959629931403bf9c",
+    "review/work/P6_REPLICA/source_selection_covariant_orbital_mixed_thermal_return_v01.md": "666c8852842044d2ddb6e29f458f14357596367bc35be9bdc37eff151d734a14"
+  },
+  "accepted_results": {
+    "actual_HH_caps": "Same-draw z_D caps remain in the finite law; their positive fixedq limit gives actual HH covariance. Physical edge-HH multiplies Bcal per boundary, yielding the canonical Z_lambda caps. Original Cepsilon and energy clock are retained, with no filter shift in the cap.",
+    "actual_complete_one_primary_covariance": "Exact conditional Gaussian covariance equals <f_D,Q_lambda g_D>/(Cepsilon Cepsilon_prime). Uniform deterministic cell mesh/reference/scalar quantile alignment gives actual full-sequence fixedq return <f,Q_lambda g> with no residual mean covariance. The finite one-primary families have a joint Gaussian limit; other mixed readouts are not claimed Gaussian.",
+    "actual_native_measure_adapter": "R_lambda from L2(mu_prob) to L2(rho du) is an exact isometry by mu_prob=Bcal rho_lambda du. Q_lambda=a_lambda\u00b2 M_sigma R* T_complete,b0 R M_sigma is real positive bounded, with original sigma\u00b2=Kdiag. This explicitly chosen geometric insertion is NEW annular source data, not independently derived native selection.",
+    "all_native_leading_returns": "Gaussian marginal tails plus the actual covariance-operator bound imply diagonal noise opnorm->0 almost surely/all finite Lp along D_N, retaining every fixed native mixed/heat/HH leading readout and original clock/crossing. No false finite Gaussian hard contour is asserted.",
+    "before_input_positive_finite_source": "At each ORIGINAL physical D_N, deterministic equal-mu cells give orthonormal e_i and real PSD Sigma_D=<e_i,Q_lambda e_j>/a_lambda\u00b2, uniformly bounded by Ksup Zsc(b0). ONE Gaussian eta_D with that covariance is independent of scalar energies and shared by every input/boundary/replica. Positive Hermitian-pair law uses the paid offdiagonal source plus diag[eta_i sigma(h_i)/(sqrtD sigma(s_i))].",
+    "correlated_mixed_variance_bill": "Correlated Gaussian Poincare uses Sigma_D, bounded by Lambda_q I, and all amplitude/max-moment derivatives are included. Scalar association applies to E_eta F for the unchanged energy law. All fixed finite-B-degree mixed polynomial/positive-gap thermal/actual-HH variances are O1 at fixed q,b0.",
+    "full_energy_physical_UV": "Exact conversion a_lambda R(sigma heat)=sqrt(rho_lambda Gamma_(2,lambda)/rho) heat gives full-energy L2 convergence to sqrt(Gamma2) heat. Global rho_lambda<=e\u00b2rho, Gamma_lambda<=1 and original Gaussian energy bound pay the whole contour. Bounded T_complete,b0 proves the literal COMPLETE b>=b0 one-primary target, including all determinant channels/windings, with all original factors/caps.",
+    "physical_source_limit": "The H marginal still has pure/probe JT covariance and does not reproduce the full scalar EMPTY cylinder. This construction realizes the one-primary target mathematically; it does not establish full JT, microscopic/native selection or physical applicability.",
+    "regulator_and_identity_scope": "The new field REPLACES the earlier uncut identity field. Vacuum-only Zsc=1 then b0->0 recovers the accepted identity covariance strongly; no full determinant cutoff removal is inferred. It does not silently substitute the identity-plus-regulated-loops prescription.",
+    "reproducible_finite_covariance_entries": "Identity-minus-small-b-vacuum-plus-loop decomposition evaluates every finite covariance entry. Cutting only the loop tail after B gives operator error <=Ksup[exp U(B)-1], uniformly D. Certified symmetric entry errors zeta/D plus zeta I yield a PSD approximation with total operator error at most tail+2zeta. This is not an entrywise-only error claim.",
+    "two_B_pure_retention": "Offdiagonal/diagonal cross traces vanish EXACTLY. New square term has conditional variance 2kappa\u00b2 Tr[(Sigma^.5 W Sigma^.5)\u00b2]/(D\u00b2 z_D\u00b2)=O1/D because Tr Sigma\u00b2<=D Lambda\u00b2; its conditional mean has coordinate Lip O1/D and scalar variance O1/D\u00b2. Only the CENTERED square disappears in L2; its possible O1 mean remains. The accepted offsource/generic coupled-Ward theorem therefore retains the old two-B/pure covariance and physical UV."
+  },
+  "accepted_reviews_repeated": 0,
+  "accepted_utc": "2026-11-07T07:03:51.737282+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_REGULATED_ONE_PRIMARY_JOINT_SOURCE_REVIEW_v01.md": "7887afcdc3025f01b0e8af61930ef928919ccc4e16b7a940f2769897b32fc996",
+    "review/execution/P6_REGULATED_ONE_PRIMARY_JOINT_SOURCE_ACCEPTANCE_INPUT_20261107_v01.json": "f997b3bfa5e6afa5cf1bd35d5fba1992be256ca86ef8d28d6f6e391e30cd457d",
+    "review/work/P6_REPLICA/source_selection_correlated_matter_field_controls_v01.json": "d4758ae51bbff69f672cd196fd0dc0ccccd4ab4d916a81393084b02bd8d9e4e2",
+    "review/work/P6_REPLICA/source_selection_correlated_matter_field_controls_v01.py": "3dfa514760ef57a90ec2bd040e131873c18dedf0ad0d9f347f8c0a2244fd27ee",
+    "review/work/P6_REPLICA/source_selection_regulated_one_primary_joint_source_v01.md": "65ee81c50c71154ec7db1e74674001e84e628251e9dfc4ec853650b45b73c0ed"
+  },
+  "before_after": {
+    "after": "An actual before-input positive chosen source realizes the literal complete cutoff covariance with full-energy physical return, while preserving native leading laws and old two-B/pure readouts. The full EMPTY source and physical selection still require new constructions.",
+    "before": "The complete regulated geometric one-primary target and field-addition obstruction were established, but a positive native finite-q source adapter supplying it remained unproved."
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "focused_checks": [
+    {
+      "cases": "3 exact correlated Gaussian/matrix/actual-HH cases, 12 conditional Poincare cases, 4 correlated D scalings",
+      "execution": "1fef47",
+      "exit_code": 0,
+      "negative_controls": [
+        "discarding correlations loses quadratic variance",
+        "bounded marginals alone permit covariance norm D and nonvanishing square variance"
+      ],
+      "prior_terminal_failure": "e5b561 unpinned script syntax error before any scientific output; fixed locally before successful first producer run",
+      "reuse": "accepted Wick helper functions only; old producer main not run",
+      "status": "PASS"
+    }
+  ],
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact": "Actual positive finite-q source/target applicability gain for the complete regulated one-primary covariance, beyond a geometric kernel record. No independent physical source selection or original physical atom is discharged.",
+  "independent_review": {
+    "accepted_reviews_repeated": 0,
+    "agent": "/root/source_selection_fisher_acceptance",
+    "model": "gpt-6.1-sol",
+    "new_acceptance_reviews": 1,
+    "path": "review/P6_REPLICA_REGULATED_ONE_PRIMARY_JOINT_SOURCE_REVIEW_v01.md",
+    "reasoning": "high",
+    "repairs_required": 0,
+    "sha256": "7887afcdc3025f01b0e8af61930ef928919ccc4e16b7a940f2769897b32fc996",
+    "verdict": "ACCEPT"
+  },
+  "large_jobs": 0,
+  "new_Lean_credit": 0,
+  "new_original_row_credit": 0,
+  "new_primary_fetches": 0,
+  "next_construction": "Construct/prove an ACTUAL before-input positive scalar source whose full thermal covariance returns the COMPLETE EMPTY matter cylinder with fixed literal b>=b0. The current unchanged pure-H probe source demonstrably cannot match that full target at all temperatures. Use actual native Ward/Chebyshev mode transport and an earned weighted-Bessel/geometric return, not a proposed covariance record. Preserve original leading native measure/dimension/clock and pay clipping, infinite mode/tail, exact centering and moment-return costs. Changing scalar fluctuations also changes mixed annular returns; do not silently preserve the old two-B/pure kernel. Then establish compatibility with the accepted one-primary source. The new geometric annular data remain an explicit source choice; native/physical selection, regulator justification/removal, mixed/all-genus/Einstein/evaporation/observer/island rows/independence and external C2/C4 stay unfinished. No paper writing.",
+  "not_proved": [
+    "native q6j/Jacobi identity",
+    "independent microscopic or physical source selection",
+    "full EMPTY matter target",
+    "full mixed/all-genus JT",
+    "full determinant cutoff removal",
+    "physical evaporation/observer/island/independence/external C2/C4",
+    "any original physical atom or new Lean/original-row credit",
+    "Same-source full EMPTY scalar covariance",
+    "Compatibility with a changed full-matter scalar fluctuation law",
+    "Simultaneous D/lambda limit and uniform finite-D UV",
+    "General mixed CLT or mean-bias/genus expansion"
+  ],
+  "novelty": "No literature novelty claim; the mathematical chosen-source applicability and exact scope are recorded.",
+  "old_producers_replayed": 0,
+  "original_atom_statuses": {
+    "REPLICA_CONTINUUM_JT_EINSTEIN": "unproved; complete positive-cutoff one-primary chosen-source child only",
+    "REPLICA_FINITE_AND_ISLAND_ROW_COMPARISON": "unproved",
+    "REPLICA_PHYSICAL_EVAPORATION_CLOCK": "unproved",
+    "REPLICA_SOURCE_SELECTION_AND_INDEPENDENCE": "unproved"
+  },
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "implemented": 7,
+    "proved": 75,
+    "total": 85,
+    "verified_import": 1,
+    "waiting_external": 2
+  },
+  "schema": "accepted-regulated-one-primary-joint-source-return-v1",
+  "scope": "Actual before-input positive finite-q joint source with correlated Gaussian quantile compression, literal complete geometric hard-cutoff one-primary covariance and full-energy physical iterated UV; all native leading readouts/mixed variances/HH and old two-B/pure covariance retained. This is explicitly chosen new annular data, not native/physical selection. Pure H remains probe JT, not the full EMPTY matter target.",
+  "source": {
+    "dimension": "SAME physical D_N=2^(N/2)",
+    "fixed_parameters": "Original q,q\u00b2,q\u2074, a_lambda,Bcal,Cepsilon,Phi clock and prescribed HH caps; fixed positive geometric b0, no per-readout fit.",
+    "law": "Accepted positive scalar q-loggas plus frozen native covariant offdiagonal baseline and ONE before-input correlated Gaussian vector with geometric quantile-compression covariance; reference amplitude ratio depends only on actual energies/native kernel.",
+    "new_data": "The entire geometric Q_lambda choice is explicit new annular source data. It is not inferred from leading disk moments or the original fermion/MS source."
+  },
+  "status": "accepted_component"
+}

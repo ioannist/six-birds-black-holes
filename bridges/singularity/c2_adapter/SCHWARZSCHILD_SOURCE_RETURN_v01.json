@@ -1,0 +1,116 @@
+{
+  "after": "The actual original source, full mixed metric, derivative/tangent, areal radius, Killing-normalized clock, optional-last H9 payload and native radius-escape readout now have a proved same-mass return to the imported target. Exact native box measure and named-cover applicability are carried with explicit image/domain restrictions.",
+  "artifacts_sha256": {
+    "certificates/c2_schwarzschild_source_v1.json": "d8f861ec018f02a0b111a5d4a462b20ae406fc84cebef55c42279c1e2e1592e3",
+    "lean/SixBirdsBH/Singularity/C2/SchwarzschildSource.lean": "d7dddab0e8da0d51ed6c269a28ba85fa9304b90c1d5c2f410be4e59bef7a4055",
+    "lean/SixBirdsBH/Theory.lean": "0b4dbd2c54da86dd023679ca49781168e3ed4d7dd71b7e5a15b95e46ed2cf642",
+    "lean/vendor/README.md": "7cc6c7d3a8efe04b1c096a50f6b894e34234086b8bd59f4f902f5bb05ad458ae",
+    "lean/vendor/c2_schwarzschild_manifest.json": "0313efd8c72a941ac6ae24451fce0e8b0c4b23d530e6067cb24da88a2121857b",
+    "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/AXIOM_CHECK.log": "ccd77b3fdddbe4da6e58345cf0a6977461c39e77c830f0c678cb7a90d259e50e",
+    "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/CONTROLS_CHECK.json": "37db03ba830b245a79c4748ffc80395dc302f2c41878061bde87a0d40e667788",
+    "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/IMPORT_CHECK.json": "f34657ca80980cdb964221bf16db6927854f9f55861ecb2742365f0a612970d2",
+    "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/SOURCE_AND_AXIOM_CHECK.json": "b4bb8d82b3b151fb3c0e2b235fcad64939222797b49b02e64e864328ea03bb6d",
+    "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/SourceAxioms.lean": "e6faf994b40852ec2d1f58a77854dacffde3808dab3ea3ba6c4e8e6380ab7a23",
+    "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/UMBRELLA_JOIN.json": "c7adcbe1ccc97d997fb7aad41e028944c62fef5b03bc177ef128f2b62106fa31",
+    "review/work/P7_C2/SchwarzschildSourceReturn_20261110_v01.md": "d4d9b1c765835923942c57908f643000f9fb779e999fb10e903ee3f1d2a65ff4",
+    "scripts/check_c2_schwarzschild_source.py": "673d393004bd6a222f1aece13040cae159404385702b6e1aa0e0cd77f518a57c"
+  },
+  "axiom_audit": {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "dependencies": 52476,
+    "roots": 1359
+  },
+  "axiom_audit_scope": "All declarations under the new owned module and imported Continuum C2 namespaces, including generated/private declarations.1359is a declaration audit count, not new mathematical theorems.",
+  "before": "Original BH EF/H9 source and the upstream native full-sphere Kruskal target were separately constructed, with no local compiled actual-source adapter.",
+  "constructed_nonempty_instance": "Original Calibration.Exit.rationalWitness returns its actual last sample in the native target with radius3/8 and no native radius escape.",
+  "current_umbrella_join": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/UMBRELLA_JOIN.json",
+    "sha256": "c7adcbe1ccc97d997fb7aad41e028944c62fef5b03bc177ef128f2b62106fa31"
+  },
+  "exact_copied_source_modules": 8,
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": "target_gain_on_original_Schwarzschild_source_metric_clock_and_causal_readout_matching_child",
+  "literature_novelty": "Not claimed; established coordinate mathematics is returned to the actual original experiment.",
+  "mechanization_scope": "Actual source/metric equality, derivative-defined tangent, full metric pullback, injective source window, radius/Killing scale, explicit bifurcation exclusion, same-target cover, native escape/exterior equivalence, source clock, native box measure, actual last-H9 point/rate/non-escape and nonempty original instance.",
+  "new_controls": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/CONTROLS_CHECK.json",
+    "sha256": "37db03ba830b245a79c4748ffc80395dc302f2c41878061bde87a0d40e667788"
+  },
+  "new_original_task_credit": 0,
+  "new_public_Lean_theorems": 16,
+  "next_original_action": "Select the exact native capacity/readout consumer required by the original BH bridge; establish its source/units/topology/clock applicability before copying the much larger Kerr profile closure. Full waiting external C2/C4 and physical replica/source duties remain intact.",
+  "not_proved": [
+    "Whole P7.C2_ADAPTER or full external C2.",
+    "Equality of native causal volume-squared capacity profiles with P43 quantum record/information budgets.",
+    "Kerr, genuine physical evaporation, or global/maximal event/Cauchy/conformal-null-infinity horizon recognition.",
+    "Actual Hawking radiation/source/observer/resource matching or C4 physical area/entropy coefficient.",
+    "A new physical simulation, generic Lean/Python interpreter theorem, new Einstein derivation, or independent mechanization of global connection transport."
+  ],
+  "original_acceptance_unchanged": "Match causal-patch cover, capacities, topology and evaporating/stationary regime; joint foreclosure needs marginal implication proof.",
+  "original_consumer": "P7.C2_ADAPTER",
+  "original_requirements_waived": false,
+  "proof": {
+    "path": "review/work/P7_C2/SchwarzschildSourceReturn_20261110_v01.md",
+    "sha256": "d4d9b1c765835923942c57908f643000f9fb779e999fb10e903ee3f1d2a65ff4"
+  },
+  "public_theorem_names": [
+    "source_regular",
+    "source_metric_equal",
+    "toGlobal_in_domain",
+    "actual_tangent",
+    "full_metric_return",
+    "areal_radius_return",
+    "original_killing_normalization",
+    "chart_injective",
+    "positive_V",
+    "excludes_bifurcation",
+    "named_cover_return",
+    "native_escape_iff_original_exterior",
+    "radius_at_original_clock",
+    "native_box_measure_return",
+    "last_H9_source_return",
+    "rational_original_instance"
+  ],
+  "recorded_utc": "2026-11-10T11:13:39.976696+00:00",
+  "review": {
+    "accepted_parent_reviews_repeated": 0,
+    "derivation": {
+      "path": "review/work/P7_C2/SchwarzschildSourceReturn_20261110_v01.md",
+      "sha256": "d4d9b1c765835923942c57908f643000f9fb779e999fb10e903ee3f1d2a65ff4"
+    },
+    "mode": "focused mathematical self-review of the new application",
+    "new_independent_review": false,
+    "scope": "Existing original calibration, exit and upstream proofs carry. No full milestone acceptance or new independent review is claimed."
+  },
+  "same_source_controls": {
+    "actual_original_last_events": 3,
+    "old_models_replayed": 0,
+    "rejected_false_returns": 4,
+    "returned_original_points": 10,
+    "symbolic_identities": 6
+  },
+  "schema": "bh-c2-original-schwarzschild-source-return-v1",
+  "source": {
+    "path": "lean/SixBirdsBH/Singularity/C2/SchwarzschildSource.lean",
+    "sha256": "d7dddab0e8da0d51ed6c269a28ba85fa9304b90c1d5c2f410be4e59bef7a4055"
+  },
+  "source_and_axioms": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/SOURCE_AND_AXIOM_CHECK.json",
+    "sha256": "b4bb8d82b3b151fb3c0e2b235fcad64939222797b49b02e64e864328ea03bb6d"
+  },
+  "standalone_local_imports": {
+    "path": "review/execution/P7_C2_SCHWARZSCHILD_20261110_v01/IMPORT_CHECK.json",
+    "sha256": "f34657ca80980cdb964221bf16db6927854f9f55861ecb2742365f0a612970d2"
+  },
+  "status": "kernel_checked_original_source_geometry_clock_and_native_escape_return",
+  "target_scope": "Stationary Schwarzschild source in its explicit injective Euler/ingoing-EF window, positive mass. Native escape uses the independently declared actual finite-piece future-curve class.",
+  "vendor_manifest": {
+    "path": "lean/vendor/c2_schwarzschild_manifest.json",
+    "sha256": "0313efd8c72a941ac6ae24451fce0e8b0c4b23d530e6067cb24da88a2121857b"
+  }
+}

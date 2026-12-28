@@ -1,0 +1,400 @@
+% Section 2: The five-qubit circuit.
+\paperpart{I}{The five-qubit circuit and finite closure framework}{One explicit five-qubit, nine-gate circuit supplies scoped finite readouts for all six puzzles (Section~\ref{sec:s02}). An abstract finite layer then turns three premises into six closure targets without assuming scrambling (Section~\ref{sec:s03}).}
+\section{The five-qubit circuit}\label{sec:s02}
+
+A single schedule of nine gates on five qubits carries a proved finite readout for each of the six
+puzzles; no puzzle gets a model of its own. This section first lays out the circuit, its
+preparations and its entropy paths. It then states the theorem that collects the six readouts
+(Theorem~\ref{thm:one}) and lists every readout with its scope in Table~\ref{tab:readouts}. It ends
+with two limits around the circuit—the same-cut obstruction and two class-specific wire minima;
+Appendix~\ref{app:o} states the one-bit rank deficit and the companion results.
+
+\subsection{The circuit}\label{sec:s02-circuit}
+
+Five wires, written \(\wire{C},\wire{L},\wire{D},\wire{B},\wire{A}\), leave the hole one per clock in
+that order. At cut \(t\) the first \(t\) of them form the radiation and the others form the hole. The
+roles are fixed. \(\wire{D}\) is the one-qubit diary, whose input value the recovery
+questions ask about, so \(m=1\). \(\wire{L}\) and \(\wire{A}\) form the formation register,
+\(k=2\) qubits whose four basis values, the \defterm{formation labels}, index a specified finite set
+of inputs. The labels are inputs of the model; nothing identifies them with a physical formation
+history. \(\wire{C}\) and \(\wire{B}\) start in \(|0\rangle\) and serve as auxiliary wires.
+
+The nine gates are as follows (Figure~\ref{fig:circuit}(a)). Before cut 1: \(H\) on \(\wire{C}\), CX
+from \(\wire{C}\) to \(\wire{B}\), \(H\) on \(\wire{L}\), CX from \(\wire{L}\) to \(\wire{A}\), and
+\(H\) on \(\wire{D}\). Between cuts 1 and 2: CX from \(\wire{B}\) to \(\wire{L}\), then \(H\) on
+\(\wire{B}\). Between cuts 3 and 4: \(H\) and then the phase gate \(S=\operatorname{diag}(1,i)\) on
+\(\wire{A}\). Nothing acts between cuts 2 and 3 or after cut 4. Every gate touches only wires still in
+the hole, and no wire returns once emitted; that is what makes the schedule legal.
+
+The circuit is written in two ways: by role, as above, and by placed wire position. The two
+presentations are the same schedule. An exact reindexing between the role-indexed and placed
+schedules carries the
+compiled gate words, the states with their references, and the entropy at every cut from one to the
+other. Every result proved in either presentation therefore holds for this one circuit
+(Appendix~\ref{app:a} gives the relabelling).
+
+Fifteen preparations, in four families, enter the readouts.
+\begin{itemize}
+\item \(P_1\): eight conditioned classical preparations, each fixing a basis value of the diary and of
+the formation register.
+\item \(P_2\): four conditioned quantum preparations, each fixing a formation basis value and pairing
+the diary maximally with an outside reference qubit.
+\item \(P_3\): two classical preparations, each fixing the diary and pairing the formation register
+maximally with an outside purifier.
+\item \(P_4\): the single fully purified preparation, with both pairings: the diary with its reference
+and the formation register with its purifier.
+\end{itemize}
+Within a conditioned family, the members differ by specified Pauli frame changes. Write the formation
+bits as \(f_{\wire{L}},f_{\wire{A}}\). The member of \(P_1\) with diary \(d\) applies
+\(X_{\wire{D}}^{d}X_{\wire{L}}^{f_{\wire{L}}}X_{\wire{A}}^{f_{\wire{A}}}\) to the all-zero baseline,
+and the member of \(P_2\) applies \(X_{\wire{L}}^{f_{\wire{L}}}X_{\wire{A}}^{f_{\wire{A}}}\), with the
+identity on the Bell pair of \(\wire{D}\) and its reference; \(\wire{C}\) and \(\wire{B}\) are blank in
+both. A reference or purifier always stays outside the radiation.
+
+Across cuts \(t=0,\dots,5\), the radiation Rényi-2 entropy on every member of each family is
+\begin{equation}
+P_1:\ 0,1,2,2,1,0=\min\{t,5-t\},\qquad P_2:\ 0,1,2,3,2,1=\min\{t,6-t\}
+\end{equation}
+(Figure~\ref{fig:circuit}(b)). The extra bit in the quantum branch is the diary's
+entanglement with its reference, so the two paths carry entropy shifts \(\meff=0\) and \(\meff=1\).
+These are the circuit's two Page paths.
+
+These paths establish the statistical premise of the conditional closure theorem of
+Section~\ref{sec:s03}; Section~\ref{sec:s03-instances} shows that the circuit meets all three of
+its premises on both conditioned families.
+
+\subsection{The theorem}\label{sec:s02-theorem}
+
+The theorem uses the following terms.
+
+\begin{definition*}[Terms of Theorem~\ref{thm:one}]\leavevmode
+\begin{itemize}
+\item A readout is source-linked when it is proved on the circuit's own preparation and
+dynamics, or reaches them through an identification stated with it.
+\item Three recovery criteria are tested at each cut. In \emph{descriptive recovery}, the diary label
+is determined by the accessible reduced state. \emph{Classical operational recovery} uses one fixed
+measurement across preparations, and \emph{coherent recovery} uses one channel that preserves
+entanglement with the outside reference.
+\item On a uniform catalogue, the \defterm{within-class entropy} of a class of inputs that share one
+exterior description is \(\log_2\) of the class size (in bits here; Section~\ref{sec:s08} uses \(\ln\)
+in nats). It is the entropy of the label the class hides.
+\item The \defterm{Bell overlap} of a pair is the expectation of the \(\Phi^+\) projector.
+\item The \defterm{flag} is the YES or NO outcome of the bare \(\Phi^+\) Bell instrument on
+\(\wire{A}\wire{B}\) (that is, without prior partner-projector insertion). Its two subnormalized output
+blocks, one per outcome, fix both outcome probabilities and the conditional state of
+\(\wire{A}\wire{B}\) after each.
+\item A \defterm{completion} is a joint state with separate YES and NO branches, each positive, whose
+\(\wire{A}\wire{B}\) part on each branch is that outcome's fixed full subnormalized block.
+\item A \defterm{native} code or decoder is built from the declared gate language on the wires and
+ancillas available at each clock.
+% gloss: native
+\item The \defterm{decoded partner} \(\wCdec\) is the \(\wire{C}\) output after a CX from \(\wire{C}\)
+onto \(\wire{L}\) and then \(H\) on \(\wire{C}\). This decoder acts on old radiation only.
+\item The \defterm{first-cut route space} is the rank-two span of the isometry \(J\) on
+\(\wire{L},\wire{A},\wire{D}\) at cut~1 for formation label~\(00\) across four measurement cells. Its
+\defterm{localization index} is the largest squared-norm fraction placed in one cell. Its
+\defterm{cell-trace capacity} and \defterm{symmetric capacity} bound that fraction from the diagonal of
+\(\Pi=JJ^\dagger\) (formulas in Section~\ref{sec:s02-readouts}).
+\end{itemize}
+\end{definition*}
+
+\begin{theorem}[Six readouts on one circuit]\label{thm:one}
+\grade{Standalone Lean}
+The legal nine-gate schedule on five qubits gives a source-linked finite readout for each of the six
+puzzles, on its specified preparations, cuts, interventions and comparisons.
+\begin{enumerate}
+\item \emph{Page and islands.} The radiation Rényi-2 entropy is exactly \(\min\{t,5-t\}\) on the
+classical branch \(P_1\) and \(\min\{t,6-t\}\) on the quantum branch \(P_2\). On every row of positive
+probability, these paths agree with the finite island law (shift zero on \(P_1\) and shift one on
+\(P_2\)). Together with the early Bell readout and a unit ancilla cap, they yield the exact island
+transitions on those rows.
+\item \emph{Recovery versus decoding cost.} On \(P_1\) (descriptive and classical operational) and
+\(P_4\) (coherent), the least number of hole wires needed for descriptive, classical operational and
+coherent recovery is \(1,1,1,0,0,0\) at cuts \(0,\dots,5\). Exact coherent recovery from radiation
+alone, by a native decoder, is impossible before cut 3. At cuts 3--5 its least depth is one gate layer
+at every ancilla cap, attained by \(H\) on \(\wire{D}\) with no fresh ancilla.
+\item \emph{Entropy and thermodynamics} (restricted). On the uniform classical catalogue, all eight
+inputs of \(P_1\) give the same radiation state at cut 1, so the within-class entropy is three bits;
+the terminal inverse still tells the eight apart. With formation cost zero for label \(00\) and one
+for the others, the Gibbs weights at mean cost \(0<b<3/4\) are \(1-b\) and \(b/3\).
+\item \emph{Hair} (restricted). Two reversible operations \(V_0,V_1\) on \(\wire{L},\wire{A}\) at cut 1
+(noncommuting conjugations of SWAP and CX, defined in Section~\ref{sec:s02-readouts}) leave the
+radiation state unchanged. Yet on formation \(01\), with either diary value, the two orders end in
+different decoded records, matching the formation-label action of a separate eight-state stationary
+scan.
+\item \emph{The AMPS firewall} (restricted). At cut 1, \(\wire{C}\) and \(\wire{B}\) have Bell overlap
+one on every preparation. On \(P_4\), apply the bare Bell instrument to \(\wire{A}\wire{B}\) just before
+\(\wire{B}\) leaves at cut 4. The Bell overlap of \(\wire{B}\) with \(\wCdec\), summed over both
+outcomes, is then \(5/8\). No completion that fixes both full subnormalized \(\wire{A}\wire{B}\)
+blocks exceeds \(5/8\).
+\item \emph{The singularity} (restricted). From cut 4 on, \(\wire{A}\) and \(\wire{B}\) are never both
+in the hole. Separately, at cut 1, on the four-cell first-cut route space of
+\(\wire{L},\wire{A},\wire{D}\) (formation \(00\)), the localization index is \(1/4\), and the
+cell-trace and symmetric capacities are both \(1/2\), below one.
+\end{enumerate}
+\end{theorem}
+
+Items 1 and 2 are of the same kind as the general finite results of the programme, while items 3--6
+are restricted to the scopes listed in Table~\ref{tab:readouts}. Plainly, each item isolates a
+different finite question:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Page and islands (item 1).} Supplies the exact row-agreement premise of
+Theorem~\ref{thm:closure} (Section~\ref{sec:s03}), which with the early Bell test and ancilla cap one
+returns all six closure targets.
+\item \emph{Recovery versus decoding cost (item 2).} Separates whether the diary can be recovered from
+what recovering it costs. Cut~3 is also where the quantum Page path turns; these are separate results
+on different preparations, with no implication proved.
+\item \emph{Entropy and hair (items 3--4).} Cut-1 radiation hides the formation label (item~3), and
+the hole retains a memory of operation order invisible to cut-1 radiation (item~4, linked to
+Section~\ref{sec:s09-taxonomy}'s stationary scan).
+\item \emph{Firewall and singularity (items 5--6).} Starting from \(\wire{B}\) and \(\wCdec\) at Bell
+overlap one, a Bell test on \(\wire{A}\wire{B}\) lowers that overlap to \(5/8\) once both full flag
+blocks are fixed (item~5). Item~6 tests two finite operational analogs of an endpoint: finite interior
+lifetime once \(\wire{B}\) leaves, and anti-localization across cells (Section~\ref{sec:s10}).
+\end{itemize}
+
+Item 5 needs one more remark. For its own four-qubit experiment and target, Section~\ref{sec:s06}
+shows that fixing only the unflagged state and the flag frequencies allows overlap one. On this
+circuit the same conclusion follows from the exact reduced state at the test, which has a perfect
+target Bell pair and a maximally mixed \(\wire{A}\wire{B}\) state, together with that control. No
+separate implementation of the instrument on this circuit is verified.
+
+The circuit is a finite model, not a black hole, and its readouts do not settle the puzzles. Each is
+a proved law, bound or attained construction about this circuit. Its hole memory is not
+gravitational soft hair (Section~\ref{sec:s11}).
+
+% --- Table 1, its terms, the links and the results stated with it. Rows: C-03.
+\subsection{The readouts}\label{sec:s02-readouts}
+
+Table~\ref{tab:readouts} gives each readout with its preparation and retained references, its cut and
+the intervention or test, the quantity measured, and any proved link to an object treated in another
+section. Its rows use the following terms.
+
+\begin{definition*}[Terms of Table~\ref{tab:readouts}]\leavevmode
+\emph{Recovery rows.}
+\begin{itemize}
+\item The ordinary \defterm{supported Petz map} is the recovery map built from the formation-averaged
+access channel, with the maximally mixed diary as reference.
+\item The \defterm{physical Schur residual} measures the diary directions that the access probe cannot
+see; Appendix~\ref{sec:s07-exact} gives its formula.
+\item Classical operational recovery is measured here on \(P_1\). Section~\ref{sec:s03} tests the same
+criterion on the formation-purified \(P_3\), where the formation purifier is out of reach; on this
+circuit the two give the same least interior-access budgets.
+\end{itemize}
+\emph{Firewall rows.}
+\begin{itemize}
+\item A \defterm{partner-projector insertion} first measures the \(X\)-parity of the old radiation
+wires \(\wire{C},\wire{L}\), which is the partner bit.
+\item A \defterm{partner-first outcome} records that bit, then the bare Bell flag and the
+old-radiation \(Z\) bits. A readout is \defterm{uninserted} when the partner bit is not measured.
+\item For non-joint access, the admitted record is the bare flag and the old-radiation \(Z\) bits,
+together with any permitted fresh-zero bits; the partner bit is not part of it and appears only in a
+separate diagnostic history. The admitted class allows, at each cap, no quantum gate layer before the
+raw \(Z\) round, fresh zeros up to the cap, and any deterministic processing of the admitted record.
+\item A \defterm{witness} of non-joint access is a pair of positive-probability histories with the same
+admitted record and different partner bits.
+\item In the \defterm{three-edge compatibility test} on triangle \(\wire{A},\wire{B},\wCdec\)
+(Selected-YES row below), pairwise Pauli-\(Y\) sign statistics admit a consistent affine assignment on
+any two edges at a time. Around the full three-edge cycle, however, those signs sum to one modulo
+two, ruling out any global affine assignment across all three edges (Appendix~\ref{sec:s06-cech}).
+\end{itemize}
+
+\needspace{6\baselineskip}
+\emph{Hair rows.}
+\begin{itemize}
+\item On the ordered wires \(\wire{L},\wire{A}\), the two \defterm{reversible interventions} are
+\begin{equation}
+B_{\rm enc}=\mathrm{CX}_{\wire{L}\to\wire{A}}(H_{\wire{L}}\otimes I_{\wire{A}}),\qquad
+V_0=B_{\rm enc}\,\mathrm{SWAP}_{\wire{L}\wire{A}}\,B_{\rm enc}^\dagger,\qquad
+V_1=B_{\rm enc}\,\mathrm{CX}_{\wire{L}\to\wire{A}}\,B_{\rm enc}^\dagger,
+\end{equation}
+with the right factor acting first in \(B_{\rm enc}\); each acts as the identity on the other wires,
+and the swap is built from three CX gates.
+\end{itemize}
+
+\emph{Singularity rows.}
+\begin{itemize}
+\item The first-cut \defterm{route space} is the span of the two columns of the isometry \(J\) that the
+first cut carries on \(\wire{L},\wire{A},\wire{D}\) for formation label \(00\), one column per diary
+input \(d\). Its rows are indexed by the outcomes \(x\), \(z\) and \(s\) of measuring these wires in the
+\(X,Z,Z\) bases, and
+\begin{equation}
+J_{(x,z,s),d}=\tfrac12(-1)^{xz}H_{sd},
+\end{equation}
+with \(H\) the Hadamard matrix.
+Grouping by \(x\) and \(z\) gives four cells.
+\item The \defterm{localization index} is the largest probability that a normalized superposition of
+the two columns can place in one cell.
+\item Let \(\Pi=JJ^\dagger\) be the route-space projector. The \defterm{cell-trace capacity} is the
+largest cell sum of its diagonal,
+\begin{equation}
+\max\Bigl(0,\ \max_C\sum_{\sigma\in C}\Pi_{\sigma\sigma}\Bigr).
+\end{equation}
+For \(K\) equal cells
+of \(N\) sites in all and a route space of rank \(r\), the \defterm{symmetric capacity} is
+\begin{equation}\label{eq:symcap}
+\frac rK+\sqrt{\frac NK}\,\bigl\lVert\operatorname{diag}\Pi-\tfrac rN\mathbf 1\bigr\rVert_2 .
+\end{equation}
+Here every diagonal entry of
+\(\Pi\) is \(1/4\), with \(N=8\), \(r=2\) and \(K=4\), so both capacities are \(1/2\).
+\end{itemize}
+\end{definition*}
+
+% Table 3 as one longtable (breaks across pages).
+\begin{landscape}
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.11\linewidth}@{}}
+\caption{The readouts of the five-qubit circuit. \(P_1\)--\(P_4\) are the preparation families of
+Section~\ref{sec:s02}; ``ref.'' is the outside diary reference. A retained reference or purifier
+belongs to its preparation and is never part of the radiation. Each row holds only on its own
+preparation, cut and test. Rows follow the order of Theorem~\ref{thm:one}, then two further readouts
+on the same circuit. Every row and every proved link has the Standalone Lean grade. The four-qubit comparison of Section~\ref{sec:s06} and the inherited datum of Appendix~\ref{sec:s06-cech} keep their own grades. Proofs are in Appendix~\ref{app:a}.}
+\label{tab:readouts}\\
+\toprule
+Readout & Preparation; retained reference & Cut; intervention or test & Quantity and result & Link \\
+\midrule
+\endfirsthead
+\multicolumn{5}{@{}l}{\emph{Table~\ref{tab:readouts}, continued.}}\\
+\midrule
+Readout & Preparation; retained reference & Cut; intervention or test & Quantity and result & Link \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r@{}}{\emph{Continued on the next page.}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{5}{@{}l}{\emph{Information loss and the Page curve}}\\*
+Page and island laws & \(P_1\); \(P_2\) with ref. & all cuts; none & Radiation Rényi-2 entropy \(\min\{t,5-t\}\) on \(P_1\) and \(\min\{t,6-t\}\) on \(P_2\). With the other two premises, exact island transitions on rows of positive probability. & Row-agreement premise of Theorem~\ref{thm:closure} (Section~\ref{sec:s03}). \\
+\midrule\addlinespace[2pt]
+\multicolumn{5}{@{}l}{\emph{Recovery versus decoding cost}}\\*
+Recovery budgets and decoding depth & Descriptive and classical operational budgets: \(P_1\), all diary and formation values. Coherent recovery and decoding: \(P_4\), diary ref.\ and formation purifier untouched. & Cuts \(0,\ldots,5\). Interior-access minima allow radiation plus chosen hole wires; native decoding uses radiation only. & Each minimum is \((1,1,1,0,0,0)\) hole wires. Exact coherent recovery by a native radiation-only decoder is impossible before cut 3. At cuts 3--5 the least depth is one gate layer at every ancilla cap, attained by \(H\) on \(\wire{D}\) with no fresh ancilla. & Separate theorems on same circuit (Section~\ref{sec:s07}) \\
+\addlinespace[3pt]
+Diary recovery & Any complex diary matrix at each fixed formation label. & Cuts 3--5; radiation only. & The ordinary supported Petz map is a left inverse of each fixed-formation forward channel. & --- \\
+\addlinespace[3pt]
+Diary residual & \(P_4\); diary ref.\ and formation purifier stay in source. & Cuts \(0,\ldots,5\); probe receives radiation only. & Physical Schur residual \(4I\) on the traceless diary space at cuts 0--2; zero at cuts 3--5. & --- \\
+\midrule\addlinespace[2pt]
+\multicolumn{5}{@{}l}{\emph{Entropy and thermodynamics}}\\*
+Within-class entropy & \(P_1\), uniform catalogue & cut 1 & All eight inputs give one radiation state; three bits. & --- \\
+\addlinespace[3pt]
+Energy-matched transport & \(P_1\), classical catalogue & cut 5; inverse of scheduled unitary on all five emitted wires & The inverse returns every classical input and maps the evolved formation-cost observable back to its input form. Formation cost is \(0\) for label \(00\) and \(1\) otherwise; at mean cost \(0<b<3/4\), the Gibbs prior puts \(1-b\) on \(00\) and \(b/3\) on each other label. & Gibbs weights as prior on formation catalogue (Section~\ref{sec:s08}) \\
+\midrule\addlinespace[2pt]
+\multicolumn{5}{@{}l}{\emph{Hair}}\\*
+Reversible hole memory & \(P_1\), either diary value; formation \(01\) for order test. & Cut 1: two reversible interventions \(V_0,V_1\) on \(\wire{L},\wire{A}\) in both orders, then scheduled suffix and terminal inverse. & Each intervention leaves the radiation state unchanged. The two orders end with decoded formation labels \(11\) and \(10\). & Stationary scan via formation-label action (Section~\ref{sec:s09}) \\
+\midrule\addlinespace[2pt]
+\multicolumn{5}{@{}l}{\emph{The AMPS firewall}}\\*
+Early Bell pair & \(P_1\)--\(P_4\), each with its own references kept. & cut 1; Bell projection on \(\wire{C},\wire{B}\) & YES with probability one. & Bell premise of Theorem~\ref{thm:closure} \\
+\addlinespace[3pt]
+Late Born tables & all 15 preparations & Just before \(\wire{B}\) leaves at cut 4, after the two gates on \(\wire{A}\). Read the bare Bell flag on \(\wire{A}\wire{B}\) and the three old-radiation \(Z\) bits, with and without partner-projector insertion first. & For each of the eight old-radiation strings, the bare YES probability is \(1/32\) and the NO probability \(3/32\). Each partner-first outcome has half the matching bare probability. & --- \\
+\addlinespace[3pt]
+Non-joint access & \(P_4\) for the witnesses. & Same pre-release state, under admitted class defined in text. & Both partner-bit values occur with positive probability at every raw flag and old-radiation string, so pairs of histories share an admitted record and differ in the partner bit. Flag and partner bit are each readable separately; no admitted record gives both. & --- \\
+\addlinespace[3pt]
+Flagged test and shared-\(\wire{B}\) result & \(P_4\); diary ref.\ and formation purifier & Same pre-release state. Apply bare \(\wire{A}\wire{B}\) Bell instrument; score Bell overlap of \(\wire{B}\) with \(\wCdec\) over both outcomes. & YES has probability \(1/4\) and conditional overlap \(1/4\), contributing \(1/16\); NO contributes \(9/16\); the total is \(5/8\). No completion fixing both full \(\wire{A}\wire{B}\) blocks exceeds it. On a shared \(\wire{B}\), the flagged output is incompatible with the uninserted decoded Bell pair (overlap one). & Same form as shared-qubit test (Section~\ref{sec:s06}) \\
+\addlinespace[3pt]
+Selected-YES comparison & \(P_4\), diary ref.\ and formation purifier kept in source. & Same pre-release state. Pauli-\(Y\) statistics on triangle \(\wire{A},\wire{B},\wCdec\) (Appendix~\ref{sec:s02-rownotes}). & YES probability \(1/4\). Equal-sign outcomes have zero probability on edges \(\wire{A}\wire{B}\) and \(\wire{B}\wCdec\). On edge \(\wire{A}\wCdec\) the \((-,+)\) outcome has probability \(1/4\). The three-edge datum pairs to one with the cycle (nonzero class; no global affine lift covers all three edges). & Inherited three-edge Čech datum (Appendix~\ref{sec:s06-cech}) \\
+\midrule\addlinespace[2pt]
+\multicolumn{5}{@{}l}{\emph{The singularity}}\\*
+Wire lifetime & the schedule & cut 4, when \(\wire{B}\) leaves & For \(t\ge4\), \(\wire{A}\) and \(\wire{B}\) are not both in the hole. & Section~\ref{sec:s10} \\
+\addlinespace[3pt]
+Anti-localization bound & classical inputs, formation label \(00\) & cut 1; four cells defined in text & Localization index \(1/4\). Cell-trace and symmetric capacities both \(1/2<1\). & Section~\ref{sec:s10} \\
+\midrule\addlinespace[2pt]
+\multicolumn{5}{@{}l}{\emph{Two further readouts on the same circuit}}\\*
+Interior map & \(P_1\), either diary value. & Cut 1: decode \(\wire{L},\wire{A}\) and apply specified non-isometric map (\(00\) with \(11\), \(01\) with \(10\)). & On the \(00,11\) collision the input's \(00\)-projector takes values one and zero; attained deterministic minimax absolute error is \(1/2\). & Non-isometric interior map \\
+\addlinespace[3pt]
+Diary marker & \(P_1\), both diary values, every formation label. & Cut 3: decode \(\wire{D}\) and store exact \(Z\) outcome; cut 4 certifies same value. & An exact deterministic later reader of the stored marker needs two storage states, and two suffice. & Separate from two-operation sweep calculation (Section~\ref{sec:s07-controls}) \\
+\end{longtable}
+}
+\end{landscape}
+
+Appendix~\ref{sec:s02-rownotes} discusses the rows of Table~\ref{tab:readouts} one by one, including the
+identifications that remain outside the standalone build.
+
+\subsection{Limits around the circuit}\label{sec:s02-limits}
+
+Three kinds of limit hold around the circuit, followed by five companion results.
+\begin{enumerate}
+\item A same-cut obstruction, valid at any wire count for pure closed inputs at exact conditioned
+classical Rényi-2 saturation.
+\item A bound that a certain sharp test places on the entropy.
+\item A pair of wire minima, each holding in its own class of circuits and each met by the circuit.
+\end{enumerate} Write \(n\) for the wire count and
+\begin{equation}
+d_{\min}=2^{\min\{t,n-t\}}
+\end{equation}
+for the dimension of the smaller side at cut \(t\). A pure input
+\defterm{saturates} at cut \(t\) when its conditioned classical radiation Rényi-2 entropy there
+reaches \(\min\{t,n-t\}\), the most the smaller side allows. The question is whether, at such a cut,
+both the radiation and the hole can read the same varying input label without error.
+
+\begin{proposition}[The same-cut obstruction]\label{prop:samecut}
+\grade{Standalone Lean}
+Take any wire count and any legal schedule on the closed physical carrier. At a cut of exact
+conditioned classical Rényi-2 Page saturation, every pure saturated input has a maximally mixed
+smaller marginal. No label that differs between such inputs can then be read perfectly by both the
+radiation and the interior at that cut.
+\end{proposition}
+
+At such a cut all the saturated inputs look identical from the smaller side. Whatever a fixed reader
+on that side sees, it sees for every one of them, so it cannot tell two labels apart. Drop the
+saturation premise, or let an outside environment share the state, and the smaller marginals need no
+longer coincide. On the circuit, take cut 2 of the classical branch, where the radiation is the smaller side and its
+entropy is \(2=\min\{2,3\}\) (Figure~\ref{fig:circuit}(b)). Every input of \(P_1\) then leaves the
+two emitted wires maximally mixed, so the radiation alone cannot tell the eight inputs apart at that
+cut. The proof in fact shows more: no reader on the smaller side alone can read such a label, and that is
+why no pair of readers, one on each side, can read it together.
+
+\begin{proof}
+Fix a cut \(t\) and a pure closed input saturated there, with smaller marginal \(\rho\). Purity gives the radiation and hole marginals the same nonzero spectrum, so both have Rényi-2 entropy
+\(\log_2 d_{\min}\), that is \(\operatorname{tr}\rho^2=1/d_{\min}\). By the Cauchy--Schwarz inequality
+on the eigenvalues, on \(d_{\min}\) dimensions
+\begin{equation}
+\operatorname{tr}\rho^2\ \ge\ \frac{1}{d_{\min}},\qquad\text{with equality only at }\rho=\frac{I}{d_{\min}}.
+\end{equation} All saturated inputs therefore share the marginal \(I/d_{\min}\) and give
+every measurement on the smaller side the same statistics. A label read without error on that side is
+therefore constant on them, and a label read without error on both sides must be too.
+\end{proof}
+
+The mathematics is elementary: a pure state at maximal Rényi-2 entropy has a maximally mixed smaller
+marginal. The content lies in the two premises, purity of the closed input and exact saturation at
+the cut. This is why the result is neither a monogamy nor a no-broadcasting theorem. Bell monogamy
+limits overlaps on a shared system, and no-cloning forbids copying unknown states. The obstruction is
+not a general AMPS argument either~\cite{almheiri2013black}; the circuit's firewall readouts are the
+separate rows of Table~\ref{tab:readouts}.
+
+The nearest comparison is spectrum broadcast structure, a general account of redundant classical
+records~\cite{horodecki2015quantum}. Le and Olaya-Castro~\cite{le2019strong}
+illustrate redundant classical records in separate fragments with a reduced GHZ state. Their example
+establishes redundancy under its own hypotheses. It does not test exact conditioned classical Rényi-2
+saturation on a pure closed carrier, so it neither supports nor contradicts the obstruction, whose
+sufficient premises are purity and that saturation.
+
+A second limit counts wires. A \defterm{class-specific wire minimum} is the fewest wires on which all
+premises of a given catalogue class can hold. As before, \(m\) counts diary qubits and \(k\) formation
+qubits.
+
+\begin{proposition}[The class-specific wire minima]\label{prop:wireminima}
+\grade{Standalone Lean}
+\begin{enumerate}[label=(\roman*)]
+\item Let \(n\ge2\) and \(m\ge1\). Suppose an orthonormal catalogue of \(2^{m+k}\) pure inputs
+carries two noncommuting permutations of the \(2^k\) formation labels. Suppose also that one fixed
+pair has Bell overlap above \(1/2\) on every entry. Then \(k\ge2\) and \(n\ge m+k+2\ge5\).
+\item Let \(p\) old radiation wires, the wires already emitted, satisfy \(p+2\le n\). Suppose a fixed
+isometric decoder on the old radiation makes a pure Bell pair with the next outgoing wire on the state
+just before its release. Suppose also that the radiation Rényi-2 entropy at the next cut is exactly
+\(\min\{p+1,n-p-1+m\}\) with \(m\ge1\). Then \(n+m\le2p\) and \(n\ge m+4\ge5\).
+\item The five-qubit circuit belongs to both classes and meets both bounds.
+\end{enumerate}
+\end{proposition}
+
+Five wires is therefore the least either class allows, and the five-qubit circuit meets both bounds.
+Each bound belongs to its own class: class~(i) joins hair with the early Bell pair, and class~(ii)
+joins pre-release Bell pairing with exact post-release quantum Page entropy. Neither claims that the
+six readouts of Theorem~\ref{thm:one} individually require five qubits. Appendix~\ref{app:a} proves both
+bounds, and Appendix~\ref{sec:s02-morelimits} states the one-bit rank deficit, the pre-release rank
+identity, and the companion obstructions.
+
+\paragraph*{Where this section leads.}
+Section~\ref{sec:s03} abstracts the five-qubit circuit's one-way emission into a general finite
+unitary framework and proves that three explicit premises assemble all six finite closure targets
+without assuming two-copy scrambling.

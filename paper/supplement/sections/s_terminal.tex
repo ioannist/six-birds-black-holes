@@ -1,0 +1,290 @@
+\section{The terminal outgoing field}\label{sup:term}
+
+This section proves the continuum steps of Proposition~\ref{P-prop:terminal-field}.
+History~\(0\) is the comparison history of Section~\ref{sup:ent-rel}, with the Einstein-sourced metric~\(g_0\) and the four species of the conformally coupled massless scalar field.
+The original protocols are executed on history~\(0\) using the devices of Section~\ref{sup:early}, protected by the causal guards (A1)--(A4) of Section~\ref{sup:ent-rel}.
+
+\subsection{Einstein-sourced, Planck-calibrated histories on \texorpdfstring{\(H_{\rm ax}\)}{Hax}}\label{sup:term-core}
+
+In contrast to any naive causal-clearance placement disjoint from all future operations, the three changed-core families live inside the quiet regular-axis hull~\eqref{sup:ent-hax} of~\(g_0\) (whose raw clearance from early cuts \(j_b\in\{0,1,2\}\) and pre-replay arrival ahead of the \(+800\) replay and late marks \(s_{\rm col}\ge 830\) are proved in \eqref{sup:geo-clearance} and Section~\ref{sup:ent-rel}).
+Let \(\gamma_{\rm main}\) denote the incoming radial null geodesic passing through the infaller's axis-crossing point \(o_{\rm ax}\in\gamma_{\rm inf}\) along spatial direction \(\omega_0\in S^2\), and let \(v_{\rm inf}\) be the spatial velocity direction of \(\gamma_{\rm inf}\) at \(o_{\rm ax}\).
+Within~\(H_{\rm ax}\), the off-axis core perturbation balls \(U_{a,j}\) (Family~I, anchored at \(o_{\rm q}=\gamma_{\rm main}(-4\rho_a)\)) and \(U_0\) (Families~II--III, centred at \(o_{\rm q}=\gamma_{\rm main}(-4r_0)\)) are kept globally disjoint from~\(\gamma_{\rm inf}\) by choosing \(\omega_0\in S^2\) to satisfy \(\omega_0\cdot v_{\rm inf}\le 0\).
+Every family carries a compact conformal Planck shell \(\mathcal P_{\rm Pl}^{\rm opt}\subset H_{\rm ax}\) (Section~\ref{sup:geo-shell}) disjoint from the core perturbations and from all active device collars:
+\begin{equation}\label{sup:term-planck}
+ g_1 = F_{\rm opt}^{-2}\,M^2\,\bar g_1 ,
+ \qquad
+ \ell_{\rm P}^2 R_4[g_1]\big|_{\gamma_{\rm inf}\cap\{u_*=1\}} = 1 ,
+ \qquad
+ \ell_{\rm P}^2 R_4[g_1]\big|_{\mathcal O_{\rm Pl}} > \tfrac12 ,
+\end{equation}
+where \(F_{\rm opt}>0\) is smooth, equals~\(1\) with \(dF_{\rm opt}\equiv 0\) outside~\(\mathcal P_{\rm Pl}^{\rm opt}\), and leaves the conformally coupled massless scalar wave operator invariant up to the exact factor~\(F_{\rm opt}^3\).
+
+\begin{definition}\label{sup:term-def}
+An \emph{Einstein-sourced, Planck-calibrated history with changed core} on~\(H_{\rm ax}\) consists of a smooth Lorentzian metric~\(g_1\) of the form~\eqref{sup:term-planck} (preserving the global time function~\(t\) of Lemma~\ref{sup:geo-time} and slab global hyperbolicity on bounded finite-speed open temporal slabs strictly enclosing~\(H_{\rm ax}\) and on the settled future half-space \(D^+(S_{\rm off})\)) and smooth real scalar potentials \(\mathcal V_1,\dots,\mathcal V_4\) such that:
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item \(g_1=g_0\) and \(\mathcal V_\alpha=0\) identically outside a compact subset \(\mathsf K_{\rm c}\Subset H_{\rm ax}\) (together with the disjoint shell \(\mathcal P_{\rm Pl}^{\rm opt}\));
+\item the four scalar species obey \((\Box_{g_1}-\frac16\mathcal R_{g_1}-\mathcal V_\alpha)\phi_\alpha=0\) wherever no apparatus acts, with the same pre-\(H_{\rm ax}\) state, apparatus, materials, and references as history~\(0\);
+\item the global Einstein-source coframe closure conditions hold everywhere on the spacetime---namely smoothness of~\(g_1\) with slab global hyperbolicity on every bounded finite-speed open temporal slab strictly enclosing~\(H_{\rm ax}\) and on \(D^+(S_{\rm off})\) (without asserting global hyperbolicity of the full post-formation spacetime, consistent with Section~\ref{sup:penrose}), the pointwise Einstein equation \(G[g_1]=\kappa(T_{\rm known}+T_X)\), strict positivity of the shifted kinetic form
+\begin{equation}\label{sup:term-al}
+ K := \operatorname{Ric}[g_1] - \operatorname{TR}\bigl(\kappa T_{\rm known}\bigr) + P\,g_1 \succ 0 ,
+\end{equation}
+including the local Moretti curvature-counterterm parameter \(\eta_4=\frac13\), the once-counted zero-\(\Box R\) curvature counterterm \((\alpha_0/9)B_{\mu\nu}+c_W C^{\rm Bach}_{\mu\nu}\) of \eqref{sup:src-curct}, and quiet private acoustic branches \(a_j[g_1,X]=X^*a_{j,*}\), together with the weak label Euler and Ward equations of Section~\ref{sup:action};
+\item the metric~\(g_1\) and potentials~\(\mathcal V_\alpha\) do not depend on the protocol.
+\end{enumerate}
+\end{definition}
+
+\begin{lemma}[Slab global hyperbolicity and \(S_{\rm off}\) coincidence]\label{sup:term-hyp}
+Let \(\mathsf K_{\rm c}\Subset H_{\rm ax}\) be compact, and fix a compact neighbourhood \(\mathsf K'\Subset H_{\rm ax}\) with \(\mathsf K_{\rm c}\subset\operatorname{int}(\mathsf K')\).
+There exists \(\epsilon_0>0\), depending only on \(\mathsf K_{\rm c}\), \(\mathsf K'\), and~\(g_0\), such that for every smooth symmetric tensor~\(h\) and smooth potentials \(\mathcal V_\alpha\) supported in~\(\mathsf K_{\rm c}\) with auxiliary Riemannian norm \(|h|\le\epsilon_0\) and every smooth \(F>0\) equal to~\(1\) outside~\(\mathcal P_{\rm Pl}\subset H_{\rm ax}\):
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item the metric \(g_1=F^{-2}(g_0+h)\) preserves the global time function~\(t\) of Lemma~\ref{sup:geo-time} as a smooth time function with timelike gradient everywhere;
+\item on every bounded open temporal slab \(\mathcal S=\{T_1<t<T_2\}\) (\(-\infty<T_1<T_2<+\infty\)) containing~\(\mathsf K'\) that is globally hyperbolic for~\(g_0\) with Cauchy time function \(t\in(T_1,T_2)\) (in particular on every bounded finite-speed open temporal slab strictly enclosing~\(H_{\rm ax}\)), the metric~\(g_1\) remains globally hyperbolic on~\(\mathcal S\), and every level slice \(\Sigma_T=\{t=T\}\) with interior time \(T\in(T_1,T_2)\) is a Cauchy surface of~\((\mathcal S,g_1)\);
+\item on the settled future half-space \(D^+(S_{\rm off})=\{t\ge T_{\rm off}\}\) of the final field-off spacelike slice \(S_{\rm off}=\{t=T_{\rm off}\}\) strictly to the future of~\(H_{\rm ax}\) and of all protocol operations, \(J^+_{g_1}(S_{\rm off})=J^+_{g_0}(S_{\rm off})=D^+(S_{\rm off})\), with \(g_1\equiv g_0\) and \(\mathcal V_\alpha\equiv 0\) identically on~\(D^+(S_{\rm off})\) (so global hyperbolicity of~\(D^+(S_{\rm off})\) is preserved), and the outgoing wave map~\(W_{\rm n}:Z(S_{\rm off})\xrightarrow{\simeq}\dot H^{1/2}_u(\mathbb R;L^2(S^2))\) of Proposition~\ref{sup:ent-map} is identical for both histories.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Let \(t\) be the global time function of~\(g_0\) from Lemma~\ref{sup:geo-time} (with smooth timelike gradient~\(dt\) everywhere).
+Because \(\mathsf K'\) is compact and \(h=0\) outside~\(\mathsf K_{\rm c}\subset\operatorname{int}(\mathsf K')\), choosing \(\epsilon_0>0\) small enough ensures that \(g_0+h\) is Lorentzian, \(dt\) remains uniformly \((g_0+h)\)-timelike on~\(\mathsf K'\) (and unchanged outside~\(\mathsf K_{\rm c}\)), and the auxiliary Riemannian length of any \((g_0+h)\)-causal curve segment contained in~\(\mathsf K'\) is bounded by a fixed constant~\(c>0\) times the variation of~\(t\) along it.
+Because the conformal factor \(F^{-2}>0\) preserves causal cones and causal curves identically, this gives~(i).
+
+For~(ii), let \(\mathcal S=\{T_1<t<T_2\}\) be a bounded open temporal slab containing~\(\mathsf K'\) that is globally hyperbolic for~\(g_0\) with Cauchy time function \(t\in(T_1,T_2)\), and fix any interior time \(T\in(T_1,T_2)\).
+Let \(\gamma:(a,b)\to\mathcal S\) be any inextendible future-directed \((g_0+h)\)-causal curve in~\(\mathcal S\).
+Since \(dt>0\) on future \((g_0+h)\)-causal vectors, \(t\circ\gamma\) is strictly increasing, so \(\gamma\) meets \(\Sigma_T=\{t=T\}\) at most once.
+Suppose toward a contradiction that \(\gamma\) misses~\(\Sigma_T\); by connectedness, either \(\gamma((a,b))\subset\{T_1<t<T\}\) or \(\gamma((a,b))\subset\{T<t<T_2\}\).
+
+\emph{Case~1: \(\gamma((a,b))\subset\{T_1<t<T\}\).} Pick \(s_0\in(a,b)\): on \([s_0,b)\) the coordinate~\(t\circ\gamma\) increases inside \([t(\gamma(s_0)),T)\), so its variation is bounded by \(T-T_1<\infty\), and hence the total auxiliary length of \(\gamma|_{[s_0,b)}\) inside~\(\mathsf K'\) is at most \(c\,(T-T_1)<\infty\).
+Because \(\mathsf K_{\rm c}\subset\operatorname{int}(\mathsf K')\) and \(\mathsf K'\subset\mathcal S\), every crossing of \(\gamma|_{[s_0,b)}\) between~\(\mathsf K_{\rm c}\) and \(\mathcal S\setminus\mathsf K'\) consumes at least a fixed positive auxiliary distance inside~\(\mathsf K'\), so there are only finitely many crossings.
+Thus there exists \(s_1\in[s_0,b)\) such that \(\gamma|_{[s_1,b)}\) either remains inside the compact set \(\mathsf K'\subset\mathcal S\) (acquiring finite auxiliary length and hence a future endpoint in \(\mathsf K'\subset\mathcal S\), contradicting future-inextendibility in~\(\mathcal S\)) or never enters~\(\mathsf K_{\rm c}\) on \([s_1,b)\).
+In the latter event \(\gamma|_{[s_1,b)}\) is a future-inextendible \(g_0\)-causal curve in~\(\mathcal S\) staying in \(\{T_1<t<T\}\).
+Extending it backward inside \((\mathcal S,g_0)\) to a full inextendible \(g_0\)-causal curve~\(\tilde\gamma\) in~\(\mathcal S\) keeps \(t\circ\tilde\gamma<t(\gamma(s_1))<T\) along the past extension as well, so~\(\tilde\gamma\) never meets the \(g_0\)-Cauchy surface \(\Sigma_T=\{t=T\}\), a contradiction.
+
+\emph{Case~2: \(\gamma((a,b))\subset\{T<t<T_2\}\).} The exact time-reversed argument on \((a,s_0]\) (with \(t\)-variation bounded by \(T_2-T<\infty\)) yields the same contradiction.
+Because \(F^{-2}>0\) preserves causal curves, every interior slice~\(\Sigma_T\) (\(T\in(T_1,T_2)\)) is a Cauchy surface of~\((\mathcal S,g_1)\) and~\((\mathcal S,g_1)\) is globally hyperbolic (without asserting a global noncompact Cauchy surface for the full post-formation history, consistent with Section~\ref{sup:penrose}).
+
+For~(iii), because \(\operatorname{supp}(g_1-g_0)\cup\operatorname{supp}(\mathcal V_\alpha)\subset H_{\rm ax}\subset\{t<T_{\rm off}\}\) and \(t\) increases strictly along future causal curves of both \(g_0\) and~\(g_1\), no future causal curve starting on \(S_{\rm off}=\{t=T_{\rm off}\}\) can enter \(\{t<T_{\rm off}\}\) or meet~\(H_{\rm ax}\).
+Hence \(J^+_{g_1}(S_{\rm off})=J^+_{g_0}(S_{\rm off})=D^+(S_{\rm off})\), with \(g_1\equiv g_0\) and \(\mathcal V_\alpha\equiv 0\) identically on~\(D^+(S_{\rm off})\), preserving global hyperbolicity of~\(D^+(S_{\rm off})\) and giving identical free evolution and Cook wave map~\eqref{sup:ent-Wiso} from~\(S_{\rm off}\) to~\(\Scri\) in both histories.
+\end{proof}
+
+\paragraph{The three Einstein-sourced families on~\(H_{\rm ax}\).}
+The three families below witness three distinct geometric and physical contrasts compatible with identical guarded operational records in Proposition~\ref{P-prop:terminal-field}: Family~(I) varies only the scalar potential on a fixed metric to test shrinking-core potential-driven radiation changes; Family~(II) deforms the local light cone at fixed radius~\(r_0\) to test causal-structure changes with bounded curvature; and Family~(III) installs a transverse-traceless curved-eikonal Weyl wave to test unbounded Weyl curvature separation~\eqref{sup:term-weyl} at fixed positive Ricci coframe margin.
+Lengths below are in units of~\(M\), \(X\) are normal coordinates of \(\bar g_0:=g_0/M^2\) centred at the core inside~\(H_{\rm ax}\), \(\chi_0\ge 0\) is a smooth radial bump supported in the unit ball with \(\chi_0(0)=1\), and \(\mathcal P_{\rm Pl}^{\rm opt}\subset H_{\rm ax}\) is the fixed disjoint Planck conformal shell carrying~\(F_{\rm opt}\) of~\eqref{sup:term-planck}.
+Write \(\mathsf M:=M/\ell_{\rm P}\) and \(\varepsilon:=\kappa\hbar/M^2=8\pi\mathsf M^{-2}\).
+\begin{enumerate}[label=(\Roman*), itemsep=3pt]
+\item \emph{Shrinking multi-core potential family.}
+Here \(g_1=F_{\rm opt}^{-2}M^2\bar g_0\) (with the same metric outside~\(\mathcal P_{\rm Pl}^{\rm opt}\)), and all four species carry the shrinking multi-core potential action \(I_{\rm pot}^{(a,K)}[\phi,g_1,X]=-\frac12\sum_{\alpha=1}^4\int_M V_{\rm phys}^{(a,K)}(X)\phi_\alpha^2\sqrt{-g_1}\,d^4x\) with physical potential \(\mathcal V_\alpha=V_{\rm phys}^{(a,K)}\) (normalized potential \(V_{\rm norm}^{(a,K)}=M^2 V_{\rm phys}^{(a,K)}\)):
+\begin{equation}\label{sup:term-fam1}
+ \mathcal V_\alpha = V_{\rm phys}^{(a,K)}(X)
+ := \sum_{j=1}^{K(a)}\frac{\zeta_*}{(M\rho_a)^2}\,\chi_0\!\Bigl(\frac{X-o_j}{\rho_a}\Bigr),
+ \qquad
+ \rho_a = c_0 a^{\alpha_{\rm c}},
+ \quad 0<\alpha_{\rm c}<\tfrac23,
+ \quad \zeta_*>0 ,
+\end{equation}
+with \(K(a)=\lfloor c_K a^{-\delta_K}\rfloor\) disjoint balls of radius~\(\rho_a\) inside~\(H_{\rm ax}\) and tied scale \(\varepsilon=c_\varepsilon a^{8/3}\).
+Writing \(V_0\) for the potential's time-integrated profile along the radial null cone and \(D=F_{\rm opt}\dot V_0\) for the associated double-null escape factor, pairing \(D\) with the \(T\)-multiplier energy bound controls the field evolution through the post-exit regular-axis zone inside~\(H_{\rm ax}\) at regularity \(H^{3/2+\delta}\) and from a \(C^{28}\) smooth launch datum, keeping the renormalized quantum stress strictly dominated by the positive comparison coframe floor~\(c_{\rm box}>0\) and closing the positive-coframe Einstein and weak label Euler equations of Definition~\ref{sup:term-def}(iii) for all sufficiently small~\(a>0\).
+
+\item \emph{Cone-changing metric family at fixed radius \(r_0>0\).}
+Here \(V_{\rm phys}\equiv 0\) (\(\mathcal V_\alpha=0\)) and \(g_1=F_{\rm opt}^{-2}M^2(\bar g_0+h_{\rm cc})\), where for fixed small \(r_0>0\) and fixed small \(\lambda_0\ne 0\),
+\begin{equation}\label{sup:term-fam2}
+ h_{{\rm cc},ij} = 2\lambda_0\,\chi_0(X/r_0)\,(x_i-x_{{\rm q},i})(x_j-x_{{\rm q},j}),
+ \qquad
+ h_{{\rm cc},0\mu}=0 .
+\end{equation}
+Here \(|h_{\rm cc}|\le C|\lambda_0|r_0^2\) is small enough for Lemma~\ref{sup:term-hyp} and preserves the strict comparison positive-coframe floor~\eqref{sup:term-al} on~\(H_{\rm ax}\).
+Because the metric perturbation is fixed independently of~\(\mathsf M\), its classical curvature and Bach tensor are uniformly bounded, so taking the cofinal scale \(\mathsf M\ge\mathsf M_0(\lambda_0,r_0)\) drives all quantum stress and anomaly contributions below a small fixed fraction of~\(c_{\rm box}\) and closes the Einstein-source and weak label Euler equations of Definition~\ref{sup:term-def}(iii) on the whole spacetime.
+
+\item \emph{Curved-eikonal travelling Weyl-wave family at fixed radius \(r_0>0\).}
+Here \(V_{\rm phys}\equiv 0\) (\(\mathcal V_\alpha=0\)) and \(g_1=F_{\rm opt}^{-2}M^2(\bar g_0+h_{\rm WKB}^{(r_0,N)})\), where for fixed small \(r_0>0\), fixed small \(b>0\), and integer \(N\ge 1\),
+\begin{equation}\label{sup:term-fam3}
+ h_{\rm WKB}^{(r_0,N)}
+ := \frac{b\,r_0^2}{N}\,\chi_0(\hat X)\,\mathsf A(\hat X)\cos\!\bigl(N\hat S(\hat X)\bigr),
+ \qquad \hat X := \frac{X-o_{\rm q}}{r_0} .
+\end{equation}
+Here \(\hat S\) solves the curved eikonal equation \(\bar g_0^{\mu\nu}\partial_\mu\hat S\,\partial_\nu\hat S=0\) with \(d\hat S\ne 0\) on \(\operatorname{supp}\chi_0\), and \(\mathsf A=e_2\otimes e_2-e_3\otimes e_3\) is a smooth transverse-traceless polarization built from orthonormal spacelike covectors \(e_2,e_3\) orthogonal to \(k:=d\hat S\).
+The metric perturbation satisfies \(|h_{\rm WKB}^{(r_0,N)}|\le C b r_0^2/N\) uniformly in~\(N\), and the transverse-traceless condition eliminates the \(O(N)\) Ricci terms so that the positive-coframe floor~\eqref{sup:term-al} holds uniformly for all \(N\ge 1\).
+On the other hand, the \(O(N)\) Riemann curvature term is a nonzero multiple of \(bN\cos(N\hat S)\bigl(k_\mu k_\rho\mathsf A_{\nu\sigma}-k_\nu k_\rho\mathsf A_{\mu\sigma}-k_\mu k_\sigma\mathsf A_{\nu\rho}+k_\nu k_\sigma\mathsf A_{\mu\rho}\bigr)\), which is completely trace-free (since \(k\) is null and \(\mathsf A\) is trace-free and orthogonal to~\(k\)) and conformally invariant in magnitude, giving the unbounded Weyl separation
+\begin{equation}\label{sup:term-weyl}
+ \bigl\|C[\bar g_1]-C[\bar g_0]\bigr\|_{C^0(H_{\rm ax})}
+ \ge \frac14\,b\,N \;\xrightarrow[N\to\infty]{}\; \infty .
+\end{equation}
+For each fixed \((b,r_0,N)\), the finite-cover cofinal choice \(\mathsf M\ge\mathsf M_0(b,r_0,N)\) absorbs the \(O(\varepsilon N^2)\) fourth-order anomaly and quantum stress errors into the uniform positive-coframe floor and closes the Einstein-source and weak label Euler equations of Definition~\ref{sup:term-def}(iii).
+\end{enumerate}
+
+\subsection{Guards (A1)--(A4), pre-core versus post-core transition, and the outgoing algebra}\label{sup:term-out}
+
+For every Einstein-sourced history~\(g_1\) in Families~(I)--(III), the causal hull~\(H_{\rm ax}\) lies in the past of the late marks \(j_b\in\{3,4,5,6\}\) and of the exterior collar~\(\mathcal O_1\Subset S_{\rm off}\).
+Let \(\mathcal L_b:=J^+_{g_0}(\Sigma_b)\cap J^-_{g_0}(\overline{\mathcal O_1})\) denote the causal influence diamond from cut~\(\Sigma_b\) to the exterior collar~\(\mathcal O_1\).
+Comparing the causal location~\eqref{sup:ent-hax} against the protocol calendar produces a sharp pre-core versus post-core transition:
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+\item For every early cut \(b\in\mathcal B_{\rm early}\) (\(j_b\in\{0,1,2\}\)), \(H_{\rm ax}\cap J^-_{g_0}(\mathcal O_b)=\varnothing\), so history~\(1\) and history~\(0\) agree identically on the early-cut algebra (zero core shift, \(S_{\rm rel}=0\)).
+\item For every late mark \(j_b\in\{3,4,5,6\}\) and at~\(\Scri\), outgoing signals from~\(H_{\rm ax}\) have already arrived at~\(\mathcal O_1\), so the unrestricted field algebra carries a strictly positive (and in the scaling limits, diverging) core entropy signature.
+\end{itemize}
+
+\begin{lemma}[Guarded output invariance across all cuts]\label{sup:term-same}
+Let history~\(1\) be any Einstein-sourced, Planck-calibrated history from Families~(I)--(III) on~\(H_{\rm ax}\) obeying the four causal guards (A1)--(A4) of Section~\ref{sup:ent-rel}.
+Then for every protocol in the original catalogue \(\mathcal C_{\rm orig}\), every input with its references, and every designated cut~\(b\) (including the late marks \(j_b\in\{3,4,5,6\}\) and the final emission of the live outputs after clock six), the joint classical--quantum state of the records, material systems, references, mark-emitted modes, and circular spectators agrees identically in history~\(1\) and history~\(0\):
+\begin{equation}\label{sup:term-cqeq}
+ \rho_{b,c;\,\mathfrak L_b^{(m)}\mathcal R}^{\gamma,(1)}
+ = \rho_{b,c;\,\mathfrak L_b^{(m)}\mathcal R}^{\gamma,(0)} .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Because every member \(g_1\) of Families~(I)--(III) differs from \(g_0\) strictly inside \(H_{\rm ax}\) (together with the transparent conformal shell \(\mathcal P_{\rm Pl}^{\rm opt}\)) and shares the identical pre-\(H_{\rm ax}\) state, apparatus, and causal guards (A1)--(A4), the guarded Heisenberg pullback proof of Lemma~\ref{sup:ent-early}(i)--(ii) applies verbatim across both early cuts \(j_b\in\{0,1,2\}\) (where \(H_{\rm ax}\cap J^-_{g_0}(\mathcal O_b)=\varnothing\)) and late marks \(j_b\in\{3,4,5,6\}\) at \(s_{\rm col}\ge 830\) (where Guards~(A1)--(A4) pull every delayed \(+800\) replay row into \(M_-\) and every late outward/reciprocal test onto protected fresh acoustic stock before any logical projection).
+Hence every observable in \(\mathfrak L_b^{(m)}\mathcal R\) pulls back identically in history~\(1\) and history~\(0\), establishing~\eqref{sup:term-cqeq} and discharging Lean's \lean{hguard} condition.
+\end{proof}
+
+\paragraph{Circular spectators and terminal algebra identification.}
+Choosing the far bent-end spectator radius \(s_*\) by \eqref{sup:ent-sstar} non-circularly from \(g_0\) and \(\mathcal K_{\rm op}\cup H_{\rm ax}\) before fixing the frequency parameter~\(L\), the \(m_{\rm s}\) infrared-safe circular spectator modes \((g_{q,i},g_{p,i})\) of~\eqref{sup:ent-circspect} on \(s\ge s_*\) satisfy Lemma~\ref{sup:ent-spect} (\(\langle a_i^\dagger a_i\rangle\le C_i L^{-1}\le\delta_{\rm s}\), \(m_{\rm s}\delta_{\rm s}\le 2^{-22}\), \(a_{m_{\rm s},\delta_{\rm s}}<\frac{1}{1024}\)) identically in both histories.
+
+\begin{lemma}[Phase continuity and terminal commutative triangle]\label{sup:term-cont}
+For every Einstein-sourced history~\(g_1\) in Families~(I)--(III), the continuity bound of Lemma~\ref{sup:ent-cont} holds on~\(Z(S_{\rm off})\) (with a constant that may depend on the family member).
+The Weyl operators extend uniquely to all of~\(Z(S_{\rm off})\), and the wave map~\(W_{\rm n}\) of Proposition~\ref{sup:ent-map} yields the terminal commutative triangle identifying the field algebra on~\(S_{\rm off}\) with the terminal outgoing algebra \(\mathfrak A_{\rm out}(\Scri)\) in the same normal GNS representation:
+\begin{equation}\label{sup:term-tri}
+ \mathcal W_{\rm phys}^{(1)}\bigl(W z\bigr) \;\longleftrightarrow\; \mathcal W_{\rm out}(z)
+ \qquad \bigl(z\in \dot H^{1/2}_u(\mathbb R;L^2(S^2))\bigr) .
+\end{equation}
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{sup:term-hyp}(iii), \(g_1\) and~\(g_0\) agree identically on \(J^+_{g_0}(S_{\rm off})=D^+(S_{\rm off})\) and share the same wave map~\(W_{\rm n}\).
+Fix a bounded finite-speed open temporal slab \(\mathcal S=\{T_1<t<T_2\}\) strictly enclosing the pre-core slice \(\Sigma_0=\{t=T_0\}\), the compact hull~\(H_{\rm ax}\) (hence~\(\mathsf K'\) of Lemma~\ref{sup:term-hyp}), and the field-off slice \(S_{\rm off}=\{t=T_{\rm off}\}\), so \(\Sigma_0\) and~\(S_{\rm off}\) are Cauchy surfaces of~\((\mathcal S,g_1)\) by Lemma~\ref{sup:term-hyp}(ii).
+Choose~\(R\) large enough that the \(g_0\)-causal past of \(\{r\ge R\}\cap S_{\rm off}\) and the \(g_0\)-causal future of \(\{r\ge R\}\cap\Sigma_0\) miss~\(H_{\rm ax}\) (and hence the same holds for~\(g_1\), since any first-hit \(g_1\)-causal segment to~\(\mathsf K_{\rm c}\) is \(g_0\)-causal outside~\(\mathsf K_{\rm c}\)).
+Splitting Cauchy data by a smooth spatial cutoff at~\(R\), the exterior part evolves identically in both histories, while by finite propagation speed the interior part remains in a compact subset of \(\{T_0\le t\le T_{\rm off}\}\subset\mathcal S\) and evolves between \(\Sigma_0\) and~\(S_{\rm off}\) under the smooth metric~\(g_1\) and smooth potentials~\(\mathcal V_\alpha\), where standard \(H^1\oplus L^2\) energy estimates hold in both time directions.
+Symplectic duality and complex interpolation yield uniform two-way equivalence on~\(Z\).
+The finite-rank Heisenberg shifts from the active operations are identical in both histories by Lemma~\ref{sup:term-same}.
+Thus the two-point covariance on~\(S_{\rm off}\) is continuous in~\(Z(S_{\rm off})\), giving strong Weyl continuity and~\eqref{sup:term-tri}.
+\end{proof}
+
+In particular, every canonical pair \((\Phi(\mathsf h_1),\Phi(\mathsf h_2))\) emitted after clock six belongs to \(\mathfrak A_{\rm out}(\Scri)\) via its compactly supported data \((z_1,z_2)\) on~\(S_{\rm off}\) (the profiles \((z_1,z_2)\) may pass through~\(H_{\rm ax}\) after emission and depend on~\(g_1\), yet the joint algebraic expectations with all references and records remain unchanged by Lemma~\ref{sup:term-same}).
+
+\begin{lemma}[Detached private-copy commutation]\label{sup:term-private}
+At the field-off cut~\(S_{\rm off}\), every operator in \(\mathfrak A_{\rm out}(\Scri)\), in the public record algebras, and in the reference algebras commutes with every operator on any register that holds a private copy of a clock-six outcome.
+\end{lemma}
+\begin{proof}
+At~\(S_{\rm off}\) all interaction couplings are off, so the complete Hilbert space is a tensor product of the field, material, private-register, public-register, and reference factors.
+The two private outcome registers written at clock six are held uncoupled thereafter, while public copies occupy distinct registers and the final emission acts on the stored \(F\) and~\(D\) qubits after the clock-six measurement.
+Thus the Heisenberg-evolved projections \(P_{s_1}\otimes P_{s_2}\) (\(s_1,s_2\in\{+,-\}\)) remain commuting projections summing to~\(1\) on their private factor and commute identically with \(\mathfrak A_{\rm out}(\Scri)\), public records, and references.
+\end{proof}
+
+\subsection{Covariant proper-clock fuel compensation and the fresh total-six encoder}\label{sup:term-idle}
+
+To execute the compensated-idle comparison of Proposition~\ref{P-prop:terminal-field} without introducing auxiliary replacement qubits or altering the unconditioned variational source \((T_{\rm known},J_{\rm known})\), we keep the exact same physical qubits \(F,D\) and the exact same local apparatus, and compensate the idle word strictly through the covariant proper-clock fuel equation and a zero-mean messenger copy coupled to a fresh total-six emission encoder.
+
+Let the local clock-six apparatus Hamiltonian carry a classical setting bit \(s\in\{0,1\}_{\rm setting}\) selecting between the measured word (\(s=1\)) and the compensated-idle word (\(s=0\)):
+\begin{equation}\label{sup:term-asetting}
+ A_j = |0\rangle\langle 0|_{\rm setting}\otimes A_{j,0}
+     + |1\rangle\langle 1|_{\rm setting}\otimes A_{j,1} ,
+\end{equation}
+where \(A_j\) is Hermitian and acts locally inside the clock-six cell.
+Let \((q,p_s)\) be the canonical coordinate and momentum of the cell's proper-time fuel clock with worldline lapse equation \(\dot q = N\), and let \(g_j(q,y)\) be the smooth compactly supported pulse envelope of interaction~\(j\) (vanishing strictly before and after the round).
+Given the eigenvalue \(a_{j,s}\) of the local interaction operator on branch~\(s\), impose the covariant proper-clock fuel equation
+\begin{equation}\label{sup:term-fuel}
+ \frac{dp_s}{dq} = -a_{j,s}\,\partial_q g_j(q,y) ,
+ \qquad
+ p_s(q,y) = p_{\rm in}(y) - g_j(q,y)\,a_{j,s} ,
+\end{equation}
+where \(p_{\rm in}(y)\) is prepared identically and independently of the input state before the round begins.
+Then on shell, the total clock-plus-interaction energy density obeys
+\begin{equation}\label{sup:term-fuelinv}
+ p_s(q,y) + g_j(q,y)\,a_{j,s} \equiv p_{\rm in}(y)
+\end{equation}
+identically at every point along both the active measured pulse and the idle pulse.
+
+To record the branch without creating a linear field-source difference, attach an independent zero-mean messenger copy \(A_{\rm msg}:=P_1\otimes X\) acting on an auxiliary diagonal state~\(\sigma_\delta\) (with \(\operatorname{Tr}(\sigma_\delta X)=0\)), and emit the resulting post-clock-six state using the fresh exact total-six bosonic encoder on a two-rail pair:
+\begin{equation}\label{sup:term-six}
+ |0_L\rangle := \frac{|6,0\rangle+|0,6\rangle}{\sqrt 2},
+ \qquad
+ |1_L\rangle := |3,3\rangle ,
+\end{equation}
+with logical code projection~\(P\) satisfying the exact vanishing linear/pair and diagonal number identities
+\begin{equation}\label{sup:term-sixid}
+ P c_\ell P = 0,
+ \qquad
+ P c_\ell c_k P = 0,
+ \qquad
+ P c_\ell^* c_k P = 3\,\delta_{\ell k}\,P
+ \qquad (\ell,k\in\{1,2\}) .
+\end{equation}
+
+\begin{lemma}[Exact covariant idle source match and Bell transport]\label{sup:term-idlematch}
+Under the covariant proper-clock fuel compensation~\eqref{sup:term-fuel}--\eqref{sup:term-fuelinv}, zero-mean messenger copy~\(A_{\rm msg}\), and total-six encoder~\eqref{sup:term-six}--\eqref{sup:term-sixid}:
+\begin{enumerate}[label=(\roman*), itemsep=1pt]
+\item The unconditioned variational stress and weak label force agree identically between the compensated-idle word and the measured word:
+\begin{equation}\label{sup:term-sourcematch}
+ \bigl(T_{\rm known}^{\rm idle},\,J_{\rm known}^{\rm idle}\bigr)
+ = \bigl(T_{\rm known}^{\rm meas},\,J_{\rm known}^{\rm meas}\bigr) .
+\end{equation}
+\item No private copy of~\(F\) or~\(D\) is created in the idle word; the stored \(F:E_F\) and \(D:\mathrm{Ref}\) Bell pairs remain intact through clock six and are transferred by the final emission into \(\mathfrak A_{\rm out}(\Scri)\) with joint Bell-plus-spectator-vacuum overlap at least \(1-2e_{\rm tot}\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\emph{(i)} On shell,~\eqref{sup:term-fuelinv} ensures that the Hamiltonian density driving the worldline metric variation equals the input-independent quantity~\(p_{\rm in}(y)\) at every point of both words, eliminating the branch-dependent fuel backreaction without introducing auxiliary replacement qubits or altering the physical qubits \(F,D\).
+Because \(\sigma_\delta\) is diagonal with \(\operatorname{Tr}(\sigma_\delta X)=0\), every first-order coupling to~\(A_{\rm msg}\) vanishes identically in expectation, while the total-six identities~\eqref{sup:term-sixid} make all linear and anomalous quadratic emission expectations vanish and fix every normal quadratic expectation to the state-independent constant~\(3\delta_{\ell k}\), independent of the encoded logical state and of all correlations with~\(E_F\) and~\(\mathrm{Ref}\).
+Varying the common action with respect to the metric and labels therefore yields~\eqref{sup:term-sourcematch} identically.
+
+\emph{(ii)} In the idle word the interaction leaves the logical \(F\) and~\(D\) wires in their Bell states with \(E_F\) and~\(\mathrm{Ref}\) (up to the schedule error~\(e_{\rm tot}\) of~\eqref{sup:ent-etot}).
+The final emission maps them via the total-six encoder~\eqref{sup:term-six} into the mark frame inside \(\mathfrak A_{\rm out}(\Scri)\) while leaving the circular spectators in their vacuum up to~\(a_{m_{\rm s},\delta_{\rm s}}\).
+Applying the final-mark bound from part~(i) of the proof below to each Bell projection \(\mathsf P_F,\mathsf P_D\) (tensored with the spectator vacuum projection~\(\mathsf P_0\)) gives \(\langle\mathsf P_F\rangle\ge 1-e_{\rm tot}\) and \(\langle\mathsf P_D\rangle\ge 1-e_{\rm tot}\), whence \(\langle\mathsf P_F\mathsf P_D\rangle\ge 1-2e_{\rm tot}\) on~\(S_{\rm off}\) and hence on \(\mathfrak A_{\rm out}(\Scri)\) by~\eqref{sup:term-tri}.
+\end{proof}
+
+\subsection{Proof of Proposition~\ref{P-prop:terminal-field}}\label{sup:term-proof}
+
+\paragraph{Part~(i): Two-stage paired entropy prefix telescope and the five witnesses.}
+By Lemma~\ref{sup:term-same}, for every Einstein-sourced history~\(g_1\) in Families~(I)--(III), every cut-indexed reader table of mark-emitted modes, circular spectators~\eqref{sup:ent-sstar}, records (including all failure blocks), and references agrees identically with history~\(0\).
+By the two-stage paired bare/inserted entropy prefix telescope of Section~\ref{sup:ent-rel} (comparing bare versus inserted schedules across the ordered cuts using \lean{GuardedIssuedFull.paid\_full}, \lean{GuardedIssuedStop.paid\_list}, and \lean{GuardedNormal.full}), the complete table of finite-level truncated densities obeys Lean's comparison hypotheses with
+\[
+ m_{\rm s}\delta_{\rm s} \le 2^{-22} < \bigl(\tfrac{1}{1025}\bigr)^2,
+ \qquad
+ e_{\rm base} = \mathsf d + 2\mathsf u + \mathsf d_{\rm cal},
+\]
+passing to the normal physical state as the occupation cutoffs tend to infinity, with the gentle spectator vacuum bound~\eqref{sup:ent-gentle} holding in infinite dimension.
+All five operational witnesses---(1) zero-mark spectator entropy, (2) exact rational bare Page rise/fall margins~\eqref{sup:early-purity}, (3) \(j=2\) \(X_B\) purity jump, (4) \(j=3\) \(\mathrm{CX}_{BF}\) GHZ witness above~\(\tfrac12\), and (5) \(j=6\) \(X_D\) Bell separation---follow verbatim from Section~\ref{sup:ent-rel} and transport identically to \(\mathfrak A_{\rm out}(\Scri)\) via Lemma~\ref{sup:term-cont}.
+
+\paragraph{Parts~(ii) and~(iii): Private-copy decoder floors and sharp \(d\)-dimensional bounds.}
+Take the protocol with Bell inputs \(F:E_F\) and \(D:\mathrm{Ref}\) measuring \(X\) on~\(F\) and~\(D\) at clock six.
+Let \(\Lambda:M_d(\mathbb C)\to\mathfrak A_{\rm out}(\Scri)\otimes\mathfrak R_{\rm pub}\) be any normal unital completely positive decoder from the \(d\)-dimensional target algebra (\(d=2\) for \(F\) or~\(D\); \(d=4\) for the pair) into the terminal outgoing field tensored with the public records.
+In Lean's \lean{TerminalDecoderOperator.lean}, set \lean{D}\(:=\Lambda\otimes\mathrm{id}_{\mathrm{ref}}\), let \lean{$\omega$} be the unconditioned terminal physical state on the full bounded-operator algebra at~\(S_{\rm off}\), let \lean{P} be the private clock-six register projections (marginalized over the unused index for \(d=2\)), and let \lean{R} be the \(X\)-basis projections on the reference.
+Then \lean{D} is positive and unital, \lean{href} holds because \(\Lambda\) acts trivially on the reference, and \lean{hcommute} is Lemma~\ref{sup:term-private}.
+
+To map the physical two-mode output state to a qubit density \lean{early}, let \(\mathsf F\) be the trace-preserving channel inverting the mark frame on its two-dimensional range and sending its orthogonal complement to a fixed state of the qubit (using \(\mathsf F\otimes\mathsf F\) for \(d=4\)).
+Any decoder outputting a state on the field modes composes with~\(\mathsf F\) (or \(\mathsf F\otimes\mathsf F\)) without increasing the half trace distance, so the qubit-level floor bounds all physical decoders as well.
+By Lemma~\ref{sup:term-same}, the early overlaps (at cut three for~\(F\), and both overlaps jointly at cut four for~\(F,D\)) and the clock-six disagreement masses agree identically in both histories.
+For the pair, \(1-\mathsf P_F\mathsf P_D\le (1-\mathsf P_F)+(1-\mathsf P_D)\) yields calibration error at most \(\frac{2}{64}\) from the individual \(\frac{1}{64}\) bounds.
+
+Applying the sharp \(d\)-dimensional private-copy bound \lean{terminal\_private\_copy\_bound\_sharp} in \lean{Access/TerminalFieldPreservation.lean} yields for \(d=2\) (single wire \(F\) or~\(D\)) and \(d=4\) (the pair \((F,D)\)):
+\begin{equation}\label{sup:term-floors}
+ \text{error}(d=2) \ge \frac{31-\sqrt{63}}{64} > \frac{1}{3},
+ \qquad
+ \text{error}(d=4) \ge \frac{45-\sqrt{93}}{64} > \frac{1}{2} .
+\end{equation}
+Finally, Lemma~\ref{sup:term-idlematch} discharges the compensated-idle control with identical unconditioned variational source \((T_{\rm known}^{\rm idle},J_{\rm known}^{\rm idle})=(T_{\rm known}^{\rm meas},J_{\rm known}^{\rm meas})\) and terminal Bell-plus-vacuum overlap at least \(1-2e_{\rm tot}\) on \(\mathfrak A_{\rm out}(\Scri)\). \qed
+
+\subsection{Correspondence with Lean}\label{sup:term-lean}
+
+All four Lean modules below live in \lean{Access/}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.42\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:term}.}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{chronPullback}, \lean{terminal\_guarded\_\allowbreak pullback\_\allowbreak invariance} (\lean{hguard}) in \lean{TerminalFieldPreservation.lean} & Guarded Heisenberg pullback across~\(H_{\rm ax}\) via (A1)--(A4) (Lemma~\ref{sup:term-same}). \\
+\lean{terminal\_gentle\_\allowbreak spectator\_\allowbreak projection\_\allowbreak cq\_bound}, \lean{vacProj}, \lean{partialTraceSpec} in \lean{TerminalFieldPreservation.lean} & Circular spectators~\eqref{sup:ent-sstar} and gentle vacuum projection bound~\eqref{sup:ent-gentle}. \\
+\lean{terminal\_full\_\allowbreak catalogue\_\allowbreak cq\_ledger\_\allowbreak and\_\allowbreak spectator\_cap}, \lean{terminal\_cq\_\allowbreak effect\_\allowbreak expectation\_\allowbreak bound} in \lean{TerminalFieldPreservation.lean} & Complete truncated density table (including all failure records) and effect-expectation bounds in Section~\ref{sup:term-proof}(i). \\
+\lean{ghzVec}, \lean{ghzProj}, \lean{terminal\_ghz\_\allowbreak separable\_\allowbreak ceiling}, \lean{terminal\_five\_\allowbreak operational\_\allowbreak witnesses\_\allowbreak return} in \lean{TerminalFieldPreservation.lean} & Two-stage prefix telescope and five witnesses (1)--(5) transported to \(\mathfrak A_{\rm out}(\Scri)\) via~\eqref{sup:term-tri}. \\
+\lean{terminal\_\allowbreak compensated\_\allowbreak idle\_\allowbreak joint\_\allowbreak bell\_\allowbreak control} in \lean{TerminalFieldPreservation.lean} & Covariant proper-clock fuel compensation~\eqref{sup:term-fuel}--\eqref{sup:term-fuelinv}, zero-mean messenger~\(A_{\rm msg}\), and total-six encoder~\eqref{sup:term-six} (Lemma~\ref{sup:term-idlematch}). \\
+\lean{terminal\_\allowbreak detached\_\allowbreak private\_\allowbreak copy\_\allowbreak commutation}, \lean{detachedPrivateProj}, \lean{downstreamLift} in \lean{TerminalFieldPreservation.lean} & Detached clock-six private-register commutation with \(\mathfrak A_{\rm out}(\Scri)\), public records, and references (Lemma~\ref{sup:term-private}). \\
+\lean{earlyBellProjF}, \lean{earlyBellProjD}, \lean{terminal\_union\_\allowbreak bound\_and\_\allowbreak joint\_\allowbreak decoder\_\allowbreak floors} in \lean{TerminalFieldPreservation.lean} & Cut-three and joint cut-four Bell overlaps, union bound \(1-\mathsf P_F\mathsf P_D\le(1-\mathsf P_F)+(1-\mathsf P_D)\), and decoder calibration. \\
+\lean{terminal\_private\_\allowbreak copy\_bound\_\allowbreak sharp}, \lean{terminal\_field\_\allowbreak master\_\allowbreak return} in \lean{TerminalFieldPreservation.lean} & Sharp \(d\)-dimensional floors~\eqref{sup:term-floors} (\((31-\sqrt{63})/64>\frac13\) for \(d=2\), \((45-\sqrt{93})/64>\frac12\) for \(d=4\)). \\
+\lean{TerminalSixClockProtocol.lean} (\lean{hk}, \lean{h$\delta$}) & Ideal six-clock words, spectator count/occupation parameters, and nonzero-probability GHZ records. \\
+\lean{TerminalDecoderOperator.lean} (\lean{A}, \lean{$\omega$}, \lean{D}, \lean{P}, \lean{R}, \lean{hcommute}, \lean{early}) & Unconditioned state at~\(S_{\rm off}\), normal unital completely positive decoder~\(\Lambda\otimes\mathrm{id}_{\rm ref}\), private projections, and channel~\(\mathsf F\). \\
+\lean{TerminalDecoderFloor.lean} (\lean{hS}, \lean{hsum}, \lean{hq}, \lean{htotal}, \lean{hmarginal}) & Finite-dimensional operator-floor inputs discharged by \lean{TerminalDecoderOperator.lean}. \\
+\bottomrule
+\end{longtable}
+\end{center}

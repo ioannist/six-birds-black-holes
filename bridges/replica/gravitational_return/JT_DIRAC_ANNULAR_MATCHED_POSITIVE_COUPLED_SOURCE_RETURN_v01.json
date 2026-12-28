@@ -1,0 +1,100 @@
+{
+  "actual_Dirac_implantation": {
+    "path": "review/work/P6_REPLICA/JTDiracWeightedSourceImplantation_20261111_v01.md",
+    "sha256": "a5d18347c6c105ba73732c620263b0f640a8d065aaa63513652821f519ab0a69"
+  },
+  "after": "One populated positive microscopic source has the exact physical Dirac EMPTY annular coefficient and a proved leading complete own-normalized coupled TFD/F22 return. New native gap and coercive operator/thermal applicability are earned; marked kernels remain to be tested.",
+  "before": "The fixed-window spectral copula failed the actual Dirac annulus; an actual replacement and its moving-window/bare-field/whole-quantum return were unpaid.",
+  "critical_scope_limits": [
+    "EMPTY connected coefficient and leading full-state return do not determine marked Dirac annuli or correlated OWN-Z12 mixed F22.",
+    "No full-genus mean/remainder; actual finiteD means can have fractional subleading edge terms.",
+    "No uniform joint D(ell) rate, physical finite-S0 map, cutoff removal or global sewing-positive bulk measure.",
+    "Relative marked spin-sewing operation remains typed and unpaid; no NS/R/spin sum inserted or c1 normalization altered.",
+    "Original continuum/Einstein, finite/island/source independence, observer/C4 and all other retained clauses remain."
+  ],
+  "experiment": {
+    "exact_native_gap_algebra": 3,
+    "example": "C=N=b0=beta=gamma=1: target about0.09926033; weighted covariance atell1/2 about0.17549497 andell1/16 about0.10847783. Pure-JT reference about0.02927492. Finiteell quadrature/Riemann error remains visible.",
+    "exit_code": 0,
+    "new_runs": 1,
+    "numerical_scope": "55-digit scalar-kernel refinement/Dirac-versus-pure checks, AFTER the matrix limit; NOT interval certificates, finite-D samples or full JT simulations. Analytic determinant/mode truncation formulas retained. Convergence theorem is analytic.",
+    "result": {
+      "path": "review/work/P6_REPLICA/jt_dirac_weighted_kernel_experiment_20261111_v01.json",
+      "sha256": "671abafcc6a0245e19beade04c8a8c306bde1d8c1ea5c13d6a144ca95cfed1d8"
+    },
+    "scalar_sanity_rows": 8,
+    "source": {
+      "path": "review/work/P6_REPLICA/jt_dirac_weighted_kernel_experiment_20261111_v01.py",
+      "sha256": "8249722c6f79dc5d19b24f7e2561d68e92cfbda71eae85cdcf01b6020507bc60"
+    }
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "target_gain_actual_positive_EMPTY_Dirac_annular_source_match",
+    "target_gain_same_actual_Dirac_factor_fields_and_complete_leading_coupled_quantum_return",
+    "strategy_changing_marked_spin_lift_and_CFH_transport_typing_without_false_global_parity_obstruction"
+  ],
+  "implantation_scope": {
+    "path": "review/work/P6_REPLICA/jt_dirac_weighted_source_implantation_20261111/SCOPE.json",
+    "sha256": "3c6be8428c078505e6d6578f9af918b219f7c0a82550a844413ccaf98d5771f7"
+  },
+  "marked_spin_findings": {
+    "actual_lifts": "Fixed absolute NS does not erase boundary-relative gluing lifts. NS Dehn twist changes one boundary spin lift, stabilizer2Z, bare marked kernel deck character(-1)^p.",
+    "contact_and_CFH": "Physical-to-geometric spin maps transport hopping Ugeom=s2 Uphys s1^-1 and CFH Tgeom=S Tphys S^-1. Word coefficient and bare kernel have compensating characters; bare odd cover cancellation cannot be imposed termwise on physical coupled F22.",
+    "correct_measure_scope": "Unweighted full2b spin-cover integration kills bare odd-odd probes and has EMPTY2A with inherited density. No fitted1/2. Original declared no-spin-sum c1A remains correct at that scope; SW5.9 confirms c1 versus spin-summedc2.",
+    "source_zero": "Every closed odd local thermal word vanishes in an even ordinary source; grading need not be inner. This is not an open spinor or coupled odd\u2297odd trace statement.",
+    "unpaid_original_spin_map": "Actual continuous relative spin-sewing/contact/CFH map on filled replica geometry and the scalar closed-word return still required. No global source no-go or odd-Schmidt projection."
+  },
+  "marked_spin_typing": {
+    "path": "review/work/P6_REPLICA/JTDiracMarkedAnnulusParityAndTwist_20261111_v01.md",
+    "sha256": "962fb45197569b0aa0887ebd70f059e68a31c3520064a5240d55f7eacc4ae257"
+  },
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_independent_reviews": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "next_construction": "Compute the FIRST EVEN MARKED annular test for this SAME actual weighted implanted source: kappa\u00b2 Cov(F(u,v),Z(gamma)), F=tau[e^-uH T_a^* e^-vH T_a], all positive arcs, SAME H in both field heats and own per-source data. Source lane must derive actual canonical-Dirac trace-bin/relative-mark response, including deterministic high-tail cross terms; geometry lane independently derives true two-conjugate-field same-boundary Dirac annulus with correct boundaryparticle/wiggle/twist measure at c1,b0. Compare those actual kernels before higher marked words/F22 expansion. Two fields on one boundary have even relative-spin character, so close this ready test while keeping the original odd CFH/contact spin-sewing map explicit. No arbitrary Gaussian marks, scalarDelta2 replacement, independently redrawn source, or source-averaged normalizer. Empty annulus/source/coercive leading cap are PAID. Full marked topology, correlated OWN Z12, physical S0, genus mean/remainder, b0/global sewing and original finite/island/independence remain.",
+  "novelty": "No literature priority claim. Actual source construction/applicability/composition with established independent laws, at the exact declared scope.",
+  "old_scientific_producers_replayed": 0,
+  "proved_returns": {
+    "actual_bare_field_norm_return": "T_ell,a=Rell T_(ad/2)Rell with contractive Rell=e^[-a(fell(H)-dH/2)]. Local error plus exp(-adR/2) tails gives OPERATOR-NORM heat-field/adjoint convergence; bare unit-flux A unchanged. Actual coupling norm converges with a uniform product bill.",
+    "actual_empty_kernel": "Full fixed-ell covariance sum(m>=1)mW_m p_beta,m p_gamma,m; p=e^(-beta/(C ell\u00b2))I_m(beta/(C ell\u00b2)). Uniform local Fourier O(ell\u00b2), full positive length tail and Riemann passage give the literal Dirac kernel int(b>=b0)bdb Z_D,N(b)T_C(beta,b)T_C(gamma,b), SAME C/beta.",
+    "forced_fluctuation_scale": "Exact Z_(ell,D)=deterministic tail+[1/(D Bcal)]sum_j e^-beta y_j. Therefore kappa=D Bcal is forced, and kappa\u00b2 Cov(actual thermal traces) gives the matched annulus for the SAME family. This scale is not yet a physical area/S0 identification.",
+    "leading_geometric_composition": "Root composes the complete coupled return with the paid independent canonical geometric cap comparison by triangle inequality. Every model uses its own partition. This does not identify the first marked/connected F22 coefficient.",
+    "new_native_applicability": "Dirac sqrtW\u22121 tail exp(-ell*m/2) requires eta<ell/4. New Lraw=1+[cosh(ell/4)-1]/4 meets enlarged zero-free domain and gives ell/2-2eta>0. Former scalar native interval has WRONG sign for this Dirac budget.",
+    "physical_mass_and_coercivity": "Bcal=ell(q;q)_infty\u00b3(1-q)\u00b2; F_C(Lell)=1/Bcal; physical transport Fell(fell(E))=F_C(E) on the window with unchanged canonical tail. Uniform fell(E)>=dE, d=4e^(-4/3)/pi\u00b2, and explicit local CDF/inverse defect.",
+    "positive_finite_law": "Actual measurable Ward-mode push of accepted q-loggas; W_m=1_(ell*m>=b0)Z_D,N(ell*m), fixed before temperatures/replicas. Sorted finite spectra and true mode/edge L2 bills. All same-source draws retained; no random field amplitude or coupling.",
+    "same_OWN_normalized_source": "At fixedell finiteD sorted physical energies on equal tau-mass bins give actual even affiliated H_(ell,D); each coupled source has its OWN interacting Z12. Dfirst thenell yields whole TFD/F22 convergence, uniformly fixed time and positive compact temperatures, preserving physical whole A, odd-odd blocks and original static clock.",
+    "whole_interacting_cap": "Quantitative full L2 cap budget: factorial order tail + n(n+1)eta small-simplex-face loss + finite-trace/local and coercive thermal tails. K,eta,R,ell staged before observations. No bounded global H-displacement or scalar-moment-only inference."
+  },
+  "recorded_utc": "2026-11-11T01:06:23.147209+00:00",
+  "repeated_accepted_reviews": 0,
+  "root_distinct_mathematical_check": "Read complete new law and implantation, inspected only the changed applicability of accepted Ward proof and exact q-density product bounds; checked all new Fourier/whole-tail constants, mass/energy direction and sorting, coercivity, inverse soft-edge bound, half-coercivity norm field factor, free cap Lp/face volumes and OWN-Z denominator. Read complete marked note and Paperclip primary SW2.4.3/5.9; confirmed c1 has no spin sum and c2 is a different operation. Root composed only the same retained law. No new independent reviewer or old review replay.",
+  "root_same_source_composition": {
+    "path": "review/work/P6_REPLICA/JTDiracAnnularMatchedCoupledSourceReturn_20261111_v01.md",
+    "sha256": "b7e743808a6a7c1abde9f27593f82e75fc53d17870e20eb239b7c231b63d7228"
+  },
+  "schema": "jt-Dirac-annular-matched-positive-coupled-source-return-v1",
+  "scope": "Fixed positive boundary heats, finite parameters, SAME actual canonical Dirac factors/marks and fixed physical contact. Matrix D first at fixed ell, thenell->0. EMPTY matching at declared c1 no-spin-sum b>=b0 completion. No full mixed/gravitational/genus claim.",
+  "six_birds_certificate": {
+    "applicability": "New slower Dirac mode tail/native gap; moving physical mass and global coercivity; actual unchanged Dirac heat fields; full small-arc and thermal-tail control; same per-source partitions and factorwise spin dictionary.",
+    "independent_laws": "Accepted positive Ward-mode push and q selection/association/rigidity; actual Dirac annulus; monotone spectral transport and uniform coercivity; functional calculus, compact thermal Lp/Holder and factorial Dyson law.",
+    "original_endpoint": "Same-source full continuum replica/physical mixed return, unchanged original criteria.",
+    "return": "One actual source family simultaneously matches the EMPTY Dirac geometry and leading whole quantum/geometric caps. Marked geometry and full mixed source equation remain unproved."
+  },
+  "source_pins": {
+    "path": "review/execution/P6_JT_DIRAC_ANNULAR_MATCHED_COUPLED_SOURCE_20261111_v01/SOURCE_PINS.json",
+    "sha256": "17bd195b435cd64088a196ddd5ed12a6ae247ea871be7c75b85886bdc83464ba"
+  },
+  "spectral_interface": {
+    "path": "review/work/P6_REPLICA/jt_dirac_weighted_spectral_law_20261111/SPECTRAL_OUTPUT_INTERFACE_v01.json",
+    "sha256": "cbd15a26ef61768d92009bdf786f2d3378a61f080fe5dd4150efbd10cbee0bda"
+  },
+  "status": "root_checked_same_positive_Dirac_source_empty_annular_match_and_complete_leading_coupled_return;original_marked_mixed_geometry_open",
+  "weighted_positive_law": {
+    "path": "review/work/P6_REPLICA/JTDiracWeightedSpectralLaw_20261111_v01.md",
+    "sha256": "9685cee60aaeed70f3bd1c2e2b7329069a8ddac109b604dba926a5d43e8b0602"
+  }
+}

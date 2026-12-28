@@ -1,0 +1,5 @@
+# Store all four large exact certificates (> 20 MB, up to 141 MB) in Git LFS
+certificates/primary_clifford_v1/models.json filter=lfs diff=lfs merge=lfs -text
+certificates/recovery/rank_v1/models.json filter=lfs diff=lfs merge=lfs -text
+certificates/recovery/optimized_v1/models.json filter=lfs diff=lfs merge=lfs -text
+certificates/resolutions_v1/models.json filter=lfs diff=lfs merge=lfs -text

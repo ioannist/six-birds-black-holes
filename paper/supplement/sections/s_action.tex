@@ -1,0 +1,125 @@
+\section{The material action that completes a source}\label{sup:action}
+
+The four-dimensional history and the separate subcritical construction complete their sources in the same
+way. This section proves the common statement. It takes a metric and a known stress, and assumes that one
+symmetric form is positive. Whether the form is positive in a given construction is a separate question.
+
+Let \(M\) be an open subset of \(\mathbb R^4\) with a smooth Lorentzian metric \(g\), and let \(X:M\to O\) be a
+diffeomorphism onto an open set, whose components \(X^a\) are the \emph{labels}. Both constructions have a
+regular centre and a global time, so the labels may be the time and Cartesian coordinates. Let \(T\) be a
+continuous symmetric tensor, the \emph{known stress}, and write
+\(\operatorname{TR}S=S-\frac12(\operatorname{tr}_gS)g\). Put
+\[
+ \mathsf A=\operatorname{Ric}-\operatorname{TR}(\kappa T),\qquad \mathsf K=\mathsf A+Pg
+\]
+with \(P\) a continuous function. Let \(k_{ab}\) and \(P\) also denote the components of \(\mathsf K\) and the function \(P\) as fixed
+functions of the labels, so that \(\mathsf K_{\mu\nu}=k_{ab}(X)\,\partial_\mu X^a\partial_\nu X^b\). They are kept fixed in every variation. The action is
+\begin{equation}\label{sup:action-I}
+ I[g,X]=-\frac1\kappa\int\sqrt{-g}\,\Bigl(\tfrac12k_{ab}(X)\,g^{\mu\nu}\partial_\mu X^a\partial_\nu X^b-P(X)\Bigr)d^4x .
+\end{equation}
+For a variation with compact support the integral is taken over a relatively compact open set that contains the support, so it is
+finite, and the variation does not depend on this set. If \(\mathsf K>0\) then \(k_{ab}\) is positive definite, so this is a sigma model with a positive kinetic form.
+
+\paragraph{Origin of the mechanism.} The core of this action is known. Nojiri, Odintsov and Faraoni consider
+spherically symmetric metrics of the diagonal form
+\(-e^{2\nu(t,r)}dt^2+e^{2\lambda(t,r)}dr^2+r^2d\omega^2\), where \(r\) is the areal radius~\cite[Eq.\
+(2.6)]{nojiri2021searching}. This diagonal form requires that the gradient of \(r\) is spacelike. For
+arbitrary functions \(\nu\) and \(\lambda\), the Einstein equation is solved by two scalar fields identified
+with \(t\) and \(r\), provided that their kinetic coefficients and their potential are suitable functions of
+the fields~\cite[Section III]{nojiri2021searching}. Nashed and Nojiri extended the construction to an
+arbitrary metric and four scalar fields identified with the coordinates~\cite[Eqs.\
+(14)--(20)]{nashed2024general}. In their construction the potential is free, and the metric fixes the
+kinetic coefficients. For \(T=0\), \eqref{sup:action-I} is their model with the multipliers set to zero. With \(A\) and
+\(V\) as in their Eq.\ (14), and with our \(\kappa\) for their \(\kappa^2\),
+\[
+ A_{(ab)}=-\frac{k_{ab}}\kappa,\qquad V=-\frac P\kappa .
+\]
+The first sign is there because their Eq.\ (14) has the kinetic term with the opposite sign. For \(P=0\) the matrix \(k\) is the Ricci
+tensor; up to conventions of sign and normalization this is~\cite[Eq.\ (12)]{katsuragawa2026wormhole}. A known stress is no change of principle either:
+matter is included in the two-field formulas~\cite[Eq.\ (13)]{nashed2024general}, and for four fields its inclusion is called
+straightforward there. That paper also notes, for two fields, that the scalar equations are the Bianchi identities.
+
+Our treatment of the kinetic form differs from that of~\cite{nashed2024general}, where constraints with
+Lagrange multipliers are imposed. The authors of that work study perturbations of the scalar fields on a
+fixed background. They require that the perturbation of a field identified with a spacelike coordinate
+vanishes at infinity in that coordinate, and that the perturbation of the field identified with the timelike
+coordinate vanishes initially. They argue that under
+these conditions the constraints make all the perturbations zero, so that no ghost appears. We do not use this
+argument. They also discuss the mixing with perturbations of the metric,
+and leave a more detailed analysis to future work. Here no constraint is imposed; instead we require
+\(\mathsf K>0\) and use the freedom in \(P\) to satisfy this condition. The condition cannot be satisfied
+for every metric and every known stress, because \(\mathsf K(n,n)=\mathsf A(n,n)\) for a null vector \(n\),
+whatever \(P\) is. The positivity of \(\mathsf K\) therefore has to be proved for each construction. Below
+we prove the label equations in the weak form that is needed here, with an external force and with \(k\) and
+\(P\) only continuous. We also show how a single \(P\) is obtained from local ones.
+
+\begin{proposition}\label{sup:actionprop}
+\begin{enumerate}[label=(\alph*)]
+\item At the given \(g\) and \(X\), the stress of \eqref{sup:action-I} is \(T_X=G/\kappa-T\), where \(G\) is the Einstein tensor. So
+\(G=\kappa(T+T_X)\) at every point.
+\item Suppose \(\nabla^\mu T_{\mu\nu}=J_a\,\partial_\nu X^a\) as distributions. Then for every smooth compactly supported
+variation \(\eta\) of the labels, \(\delta_XI[\eta]=-\langle J_a,\eta^a\rangle\). So the label equations, driven by the
+force \(J\), hold weakly. No derivative of \(k\) or \(P\) is needed.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) With \(\delta\sqrt{-g}=-\frac12\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}\) and \(T_X=-\frac2{\sqrt{-g}}\frac{\delta I}{\delta g^{\mu\nu}}\),
+\[
+ \kappa T_X=\mathsf K-\bigl(\tfrac12\operatorname{tr}\mathsf K-P\bigr)g
+ =\mathsf A+Pg-\bigl(\tfrac12\operatorname{tr}\mathsf A+2P-P\bigr)g=\operatorname{TR}\mathsf A .
+\]
+Trace reversal is an involution in four dimensions, so \(\operatorname{TR}\mathsf A=G-\kappa T\).
+
+(b) Let \(X_s=X+s\eta\). For small \(s\), \(X_s=X\circ\Phi_s\), where \(\Phi_s=X^{-1}\circ(X+s\eta)\) is a smooth family of
+diffeomorphisms equal to the identity off the support of \(\eta\). They map the set of integration to itself. They have velocity \(\mathsf v=(dX)^{-1}\eta\) at \(s=0\).
+Change variables by \(\Phi_s\) in \eqref{sup:action-I}. This gives \(I[g,X\circ\Phi_s]=I[(\Phi_s^{-1})^*g,X]\). In the
+second expression \(k\) and \(P\) are evaluated at the fixed map \(X\), and only the smooth metric varies. So the
+derivative exists for continuous \(k\) and \(P\). The metric variation is \(-\mathcal L_{\mathsf v}g\), so
+\(\delta g^{\mu\nu}=\nabla^\mu\mathsf v^\nu+\nabla^\nu\mathsf v^\mu\), and by the definition of \(T_X\)
+\[
+ \delta_XI[\eta]=-\int\sqrt{-g}\,(T_X)_{\mu\nu}\nabla^\mu\mathsf v^\nu\,d^4x
+ =\langle\nabla^\mu(T_X)_{\mu\nu},\mathsf v^\nu\rangle .
+\]
+By (a) and the contracted Bianchi identity of the smooth metric, \(\nabla^\mu(T_X)_{\mu\nu}=-\nabla^\mu T_{\mu\nu}
+=-J_a\partial_\nu X^a\). Since \(\mathsf v^\nu\partial_\nu X^a=\eta^a\), the claim follows.
+\end{proof}
+
+\begin{lemma}[Gluing]\label{sup:action-glue}
+Suppose \(M\) is covered by open sets \(U_i\) with continuous functions \(P_i\) on \(U_i\) such that \(\mathsf A+P_ig>0\) on
+\(U_i\), for one and the same \(\mathsf A\). Then there is one continuous \(P\) on \(M\) with \(\mathsf A+Pg>0\).
+\end{lemma}
+\begin{proof}
+Take a partition of unity \(\chi_i\) subordinate to the cover, and \(P=\sum\chi_iP_i\). At each point
+\(\mathsf A+Pg=\sum\chi_i(\mathsf A+P_ig)\) is a convex combination of positive forms.
+\end{proof}
+
+\subsection{Correspondence with Lean}\label{sup:action-lean}
+
+The module is \lean{Singularity/MatchedSourceSelected}, with \lean{MatchedSourceLabels}.
+\begin{center}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.58\linewidth}@{}}
+\caption{Correspondence with Lean for Section~\ref{sup:action}.}\\
+\toprule
+Lean & Here \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\emph{Continued.}}\\
+\toprule
+Lean & Here \\
+\midrule
+\endhead
+\lean{D}, \lean{$\mu$} & A compact set containing the supports of \(\eta\) and of its flow, with the coordinate measure \(d^4x\). \\
+\lean{inverse}, \lean{coupling} & \(g^{-1}g=1\), and \(\kappa\ne0\). \\
+\lean{chart}, \lean{back}, \lean{left}, \lean{right} & \(dX\) and its inverse. \\
+\lean{regular}, \lean{dual}, \lean{curvature}, \lean{known}, \lean{weighted} & Continuity of \(g\), \(g^{-1}\), \(\operatorname{Ric}\), \(T\) and the pieces \(\chi_iP_i\) of \(P\). \\
+\lean{regions} & The assumption \(\mathsf K>0\), in the form of Lemma~\ref{sup:action-glue}: a partition of unity \(\chi_i\) (\lean{w}) over ten kinds of patch, a shift \(P_i\) (\lean{p}) on each, and where \(\chi_i>0\) a certificate that \(\mathsf A+P_ig>0\). For the four-dimensional history the certificates
+are established in Section~\ref{sup:source}; here they are an assumption. \\
+\lean{Shoulder.Contract} & A polynomial identity between \(4\times4\) matrices appearing as a parameter of \lean{MatchedSourceSelected.selected} and \lean{MatchedSourceLabels.returned}: on \(l^2-\mathsf c^2=1\) (with \(\mathsf c=g_{\rm opt}^{-1}(n,u)\) and \(l=\sqrt{1+\mathsf c^2}\) on the curvature shell of Section~\ref{sup:src-shell}, Lemma~\ref{sup:src-shelllem}), the contracted curvature of the shell equals its leading form. It is checked by exact code (\texttt{verify: analytic-constants}). \\
+\lean{$\varepsilon$}, \lean{hv}, \lean{hv'}, \lean{hm}, \lean{hm'}, \lean{hw}, \lean{hj}, \lean{hdet} & For \(|s|\le\varepsilon\), the density and the inverse metric of \((\Phi_s^{-1})^*g\), and their \(s\)-derivatives. They are jointly continuous because \(\Phi_s\) and \(g\) are smooth, and \(\delta\sqrt{-g}=-\frac12\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}\). \\
+\lean{hB} & \(\int\sqrt{-g}\,G_{\mu\nu}\nabla^\mu\mathsf v^\nu=0\): integration by parts and the contracted Bianchi identity. \\
+\lean{hJ} & The number \lean{J} is the pairing of \(T\) with this one variation:
+\(-\frac12\int\sqrt{-g}\,T_{\mu\nu}\,\delta g^{\mu\nu}=-\int\sqrt{-g}\,T_{\mu\nu}\nabla^\mu\mathsf v^\nu=\langle\nabla^\mu T_{\mu\nu},\mathsf v^\nu\rangle=\langle J_a,\eta^a\rangle\), by the symmetry of \(T\), the definition of the distributional divergence, and \(\mathsf v^\nu\partial_\nu X^a=\eta^a\). \\
+\bottomrule
+\end{longtable}
+\end{center}

@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "certificates/kill_tests_v1/models.json": "30698e4845209ff18da35cf495c0ebd9d95c24dd749a981b63d8a7d521b102f4"
+  },
+  "sources": {
+    "Makefile": "b1a65cdf97e6ff8e6021617609c984e04ce1a5b351fdc9cc9f6af07d0a9aaaae",
+    "experiments/kill_tests/P5_KILL_EXECUTION_FREEZE_v01.json": "24cec83c2982dfd5d5c3b8b43af831f7ddf59dbfd22d3653258186c9377f5111",
+    "experiments/kill_tests/P5_KILL_INPUTS_AND_EXPECTATIONS_v01.json": "2b8ec9ef570e7a0c34e59bcb40766d35fb1565fcae5717249d31ce945d74c5ec",
+    "experiments/kill_tests/P5_KILL_INPUTS_AND_EXPECTATIONS_v02.json": "ca85f8e00e9639d42776bcd3faf2a1ab2cec9404ff02aee33b89b67852eecb89",
+    "lean/SixBirdsBH/Recovery/NegativeRecovery.lean": "a4e245e04f4e043a5124bd0ae41b25dcd461cbc52e4dc08fa8515c4493cff830",
+    "review/P5_KILL_EXPECTATION_SOURCE_REVIEW_v01.md": "9c9e6124ff9608349b23aa1f8494bff738ffd6a5cfe7837f1996154729c9dea1",
+    "review/P5_KILL_NEGATIVE_SOURCE_REVIEW_v01.md": "033dc78996c65667ab4940b5b055dcb299b6addfb9a0e4d04492317db48e8847",
+    "review/kernel/P5_KILL_NEGATIVE_CANONICAL_20261030T114651Z/RESULT.json": "77f54ee0dd9300b93dc7f7bf59d4f8b8c0b4ba07b5fdc4a9bed106edc4bf799a",
+    "review/kernel/P5_KILL_NEGATIVE_CANONICAL_20261030T114651Z/SOURCES.json": "8f00db12ef09fe12e2fd9ebdd97cb95928a61cf2eade2e8bc46ab3f93bd6eadb",
+    "scripts/check_coherent_models.py": "9734c75b8d718a77e5973a8c58d9119d57e7f6df0deb43667b9e74634b9a8232",
+    "scripts/check_information_models.py": "489d2bf704d563248e694c352dc3386cc10eb04b46e4a0c34ee28f3c8a0a95d2",
+    "scripts/check_kill_expected.py": "9aa23c03fe648ebe0ad844fbc1b0373b57e3d6712252e3610c713528a03b560e",
+    "scripts/check_kill_information.py": "02bdc69d9bdfe2a332b3a2ff0bea33e93e84b2fced98b8624ceee0540a378a89",
+    "scripts/check_kill_tests.py": "f1bc14b1e0d719589c6e129210a2677e0e8b83d7d81261a982c021c0908c6f33",
+    "scripts/check_multiwire_program_models.py": "e0e8a6cc72d7a8543f0589c6d575ccc2f1f820883e8f00b79ddf197c4670fabf",
+    "scripts/check_recorded_instrument_models.py": "36d6130a43195a833017f77bf143c6da540ceb1d19fc224b976682c507740ee7",
+    "scripts/check_recovery_models.py": "fe9be6e98c32a7129996d76a6da0d9bb9b62ae593994f0d024ac328b24bd56c9",
+    "scripts/run_kill_tests.py": "991d0eb5c8421f0dbe32f0a4a8c26fd1d773deec20167c8b00556d71b820ef7c",
+    "src/six_birds_bh/__init__.py": "15b10be2e6920d1f086221fc93d3842b374e5df6743406720ed2eaa35afebf5a",
+    "src/six_birds_bh/adequacy.py": "9f57ebc433f2defee8d630c36b9d982f36384c0ff3d75cbaf1b0581ff6cacfea",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/classical_adequacy.py": "81b85053992477c682b97fb7832548762a0522b62a5aee56c02136354b678df3",
+    "src/six_birds_bh/coherent.py": "fd73e2fa65aa72b4e85992aa0f9a8dcfaab1d625598401ab0d8e3c3b01ce6d81",
+    "src/six_birds_bh/information.py": "835bba11a9a2012d8f6319f88126e46d7029f54c345648b2322dfa0fce12d77c",
+    "src/six_birds_bh/kill_classifier.py": "eb248c7b4d054982efe26f3f16856ec0be87ba4e7fb2521b79a40f2107209d5a",
+    "src/six_birds_bh/kill_information.py": "30af99aab67beadb31e030b5ba59da9dbe4db674c2a4ff8908a236558538d128",
+    "src/six_birds_bh/kill_physics.py": "36ba588f7865dbccbdb1b011d650cc22b1bf37a0d5c4942e28553fc2aff45123",
+    "src/six_birds_bh/multiwire_programs.py": "ed44228636e47a99056f554318975d37eea2ee30c454e4afd937c4a952f37060",
+    "src/six_birds_bh/recorded_instruments.py": "179b52a492698c9027cdf4cc9d54be774d7674398b4ab538ea0a16ef25ec9ec6",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9",
+    "src/six_birds_bh/replacement.py": "27fd7c6efe87df60833d7836f065c7678dc0e332e427aeebe906cf42a79b92e0",
+    "src/six_birds_bh/stabilizer.py": "80bb65b73df3e09e8fc051bbf5f5dcaed5fd87fc549bddc8d971991fe8cbb8bd",
+    "tests/test_kill_tests.py": "f303edf99ce7652d6ce3913d4a251938c34502faa51b1af2eb4736ad132b3ba5"
+  }
+}

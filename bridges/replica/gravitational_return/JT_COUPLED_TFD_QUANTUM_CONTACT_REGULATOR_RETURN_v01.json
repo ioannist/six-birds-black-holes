@@ -1,0 +1,87 @@
+{
+  "after": "Finite-resolution instantaneous decomposable contact is proved incompatible with the exact full-H heat/preparation under the same canonical embedding. A nondecomposable full-gravity spectral regulator has a positive coupled source and explicit own-normalized TFD/F22 return. Transparent geometric cap comparison is still unpaid.",
+  "before": "The full-H heat regulator had no earned exact identification with a finite-resolution matter-only geometric contact. The next comparison topology and source tail were unspecified.",
+  "conditional_resolution_bound": "The collar covariance/mutual-information inequality requires normal finite EVEN-CAR embeddings into the actual two whole-system factors and actual trace-distance/HS defects. A fixed classical saddle supplies neither; no fluctuating-gravity no-go follows.",
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "impact_classification": [
+    "strategy_changing_exact_finite_resolution_regulator_class_obstruction",
+    "direct_actual_source_spectral_regulator_comparison",
+    "enabling_only_for_still_unpaid_original_transparent_geometric_cap_match"
+  ],
+  "input_pins": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "3930d31701e99678c6f9411d63664e79fddf1d6d369b6a8cf1a7737a38bdbeb0"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledCanonicalTFDSource_20261110_v01.md",
+      "sha256": "853dc2d42772135b5d3636a6f9116380ee993a8afcc592f31d6c05585bb12dc2"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDQuenchedContinuation_20261110_v01.md",
+      "sha256": "145d1a1cbeb59c0bcc8246bb0014bb1d62265273008a2d2873fdea16713d34d8"
+    },
+    {
+      "path": "review/work/P6_REPLICA/JTCoupledTFDReplicaGravityReturn_20261110_v01.md",
+      "sha256": "0ba8e1c75cdd65c6f51b1bbe5da54c52cefb43adc6f6dfbbfc53857e5665fae5"
+    },
+    {
+      "path": "review/work/P6_REPLICA/source_selection_JT_Dirac_seam_completion_v01.md",
+      "sha256": "e0885d0b6a03ec4dffd01cbf5534b99f0337fbaa89ca3ea42fd8b2fc06b7d70b"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/JTDiracHeatBound_20261110_v01.md",
+      "sha256": "eca72358bb9fb1ea8df3a7ebab2ef4d8c11a90d7f850cdd75bb4eafd6ed5472d"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/JTDiracFeynmanKacBoundAndAmplitudeRemoval_20261110_v01.md",
+      "sha256": "d760a3a1ec0c92401c5910efe387c1ac98b7a91ba8a8f2dd00858c60792523a6"
+    },
+    {
+      "path": "review/work/P7_EVAPORATION/JTFlatContactAndNestedUVReturn_20261110_v01.md",
+      "sha256": "26bfaa83ea2342416c2f41ee814a5ce2630c217eebe02ba137c54985332fa40e"
+    },
+    {
+      "path": "docs/sources/external/penington_shenker_stanford_yang_1911_11977v2.txt",
+      "sha256": "0caa7a7a092abf72d8c054483fb819972a637855c660053593d8fad5ed1b837b"
+    }
+  ],
+  "new_Lean_proofs": 0,
+  "new_compiler_runs": 0,
+  "new_external_paper_lookups": 0,
+  "new_independent_reviews": 0,
+  "new_original_backlog_row_credit": 0,
+  "new_original_physical_atom_credit": 0,
+  "new_scientific_model_runs": 0,
+  "next_construction": "Construct an independently specified finite-resolution transparent Dirac geometric contact on the actual TWO quantum JT systems, preserving unit flux and fixed physical transmission, and prove its OWN-normalized interacting cap L2 comparison (proof24) in a source-fixed factorwise identification. Full-JT vertex collars/energy bands are now actual compatible regulators; instantaneous matter-only equality is excluded in its declared class. Use the derived spectral tail to return an energy-band comparison to the actual source. Do not impose full unheated/all-state universality or claim canonical collars alone identify the original seam. Connected-topology/shared-source construction is a separate active lane; all original criterion/counts and accepted evidence carry.",
+  "novelty": "No literature novelty claim. Actual fixed-source regulator comparison and scoped obstruction built from standard independent laws.",
+  "old_scientific_producers_replayed": 0,
+  "parent_accepted_source": {
+    "path": "bridges/replica/gravitational_return/JT_COUPLED_CANONICAL_TFD_REPLICA_AND_QUENCHED_RETURN_v01.json",
+    "sha256": "90f3fab1bcbea398a4f8b0e2df2bfe57669625bd44e4e24f79caaa541b2a6976"
+  },
+  "proof": {
+    "path": "review/work/P6_REPLICA/JTCoupledTFDTransparentContactReturn_20261111_v01.md",
+    "sha256": "353f528fd99e533db2ab4a0eec2883afdf079cee18017e0a6a3a5ae48fd57c1a"
+  },
+  "proved_returns": {
+    "actual_covariant_smoothing": "B_a=F_(a/2) B_(a/2) F_(a/2), F_a=exp(-a1H1-a2H2); ||D_i B_a||<=sqrt(8Ci/(e ai))w_(a/2), D_i=p_i-2J_i. Positive closed-form domination, not a formal sum.",
+    "actual_next_sufficient_return": "A factorwise parity-correct geometric cap identification with ||Y_eta(z)-X_a(z)||_2<=e_z sqrt(Z_a) gives own-normalized state<=2e_z and whole F22<=8(e_t+e_tprime). Actual embeddings and cap estimate remain unproved.",
+    "canonical_collar_geometry": "An actual full canonical JT heat collar on both sides of EVERY Dirac vertex gives exactly T_i,a. This carries gravity/matter transfer and absolute cap/NS normalization, but is not by itself the original local transparent seam.",
+    "exact_regulator_obstruction": "For U_n=exp(i n chi_i), ||B_a U_n u||<=(K_i||u||+w_a||D_i u||)/|n|. A nonzero bounded decomposable G preserves ||G U_n u||, so B_a cannot equal G+scalar. Faithful positive Gibbs logarithm returns this to distinct actual normalized preparations. No scalar F22 mismatch or failure of state-specific approximation is inferred.",
+    "own_normalized_comparison": "exp(-beta delta_E)Z_a<=Z_E<=exp(beta delta_E)Z_a. ||Xi_a(t)-Xi_E(t)||<=chi_E(t)=delta_E(|beta/2+it|+beta/2)exp(beta delta_E/2); F22 error<=4(chi_E(t)+chi_E(tprime)); integer P_n error<=2n chi_E(t). No exponential in w_a needed.",
+    "positive_quantum_energy_regulator": "Q_E=1_(H1<=E1)1_(H2<=E2), D_E=Q_E B_a Q_E; ||B_a-D_E||<=delta_E=2w_(a/2)exp[-min(aiEi)/2]. Same full-system factor split, parity, affiliation and finite product-norm bill. Finite canonical trace is not finite Hilbert dimension."
+  },
+  "recorded_utc": "2026-11-11T00:15:58.855783+00:00",
+  "repeated_accepted_reviews": 0,
+  "review_timing": "Original milestone remains open. Root checks new bounded mathematics; accepted parent independent review carries unchanged and is not represented as review of this new proof.",
+  "root_distinct_mathematical_check": "Read complete new proof once. Checked accepted flattening (D_i not p_i), both heat factors, closed domains/modulation, nonzero charge sectors, decomposable class and positive Gibbs-log direction, product Q_E/semigroup tail, relative OWN partition Holder/Duhamel normalization and scalar-invariance, conditional even-CAR/strong-concavity/continuity constants, and exact original cap-return scope. No mathematical repair or new independent reviewer.",
+  "schema": "jt-coupled-TFD-quantum-contact-regulator-return-v1",
+  "scope": "Actual canonical TWO-JT interacting TFD; fixed positive full-H heat widths; whole A=1L union1R; own coupled partition. Exact regulator-class obstruction plus actual full-energy-band source comparison.",
+  "scope_receipt": {
+    "path": "review/work/P6_REPLICA/jt_coupled_tfd_transparent_contact_return_20261111/SCOPE.json",
+    "sha256": "3668b516b7095a19832d1f471e9b26cdf41b55d5c6643494d1822556b3a0f030"
+  },
+  "status": "root_checked_new_scoped_regulator_theorems;original_transparent_geometric_cap_match_unproved"
+}

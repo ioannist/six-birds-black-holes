@@ -1,0 +1,89 @@
+{
+  "id": "JT_TRANSPARENT_LOOP_CONSTRAINED_ENERGY_AND_GLOBAL_AUXILIARY_RETURN",
+  "status": "INDEPENDENTLY_ACCEPTED_ACTUAL_CONSTRAINED_ENERGY_AND_GLOBAL_AUXILIARY_CAR_CLOCK_CONTINUATION_AT_RENORMALIZED_EXPECTATION_LOADED_GRADE",
+  "date": "2026-11-16",
+  "theorem_scope": "For the actual equal-C renormalized JT/physical-u transparent two-chirality CAR loop in the accepted full finite source family, at every actual fixed finite preparation D>=2 choose the existing Lambda-LAST reference gain to put the initial full native SL2 charge in the strict future cone; choose an allowed accepted zero-winding phase approximation and sufficiently large finite auxiliary N LAST. The actual nonzero-flux JT spatial/mixed constraints, trace asymptotics and two opposite chiral seam contacts derive the full asymmetric constrained-energy identity. The actual optical CAR ground and counted negative initial total energy give bounds on the gauge-invariant opening, analysis-frame boost and fixed-frame clock rates, and positive bulk/wire flight delays. The CLOSED auxiliary CAR/clock system therefore continues for every finite physical-u time with the actual complete initial covariance and fixed conserved native Gauss charge. Every attained full-source history restricts to that same auxiliary history; auxiliary finite-u clock/graph breakdown cannot be its first failure. The full original n6/cap1/length16/clock6/DF/Ref/ORIGINAL_E_F consumer carries at its unchanged accepted finite scope.",
+  "energy_identity": "H=C*zbar^2+C*v^2+J3^2/(4C)+N*v/24+H_CAR(v)+v*E_native_red",
+  "source_grade": "Renormalized JT plus actual regulated per-state expectation-loaded native matter and counted correlated CAR Cauchy state, unchanged accepted grade.",
+  "accepted_finite_parent": {
+    "path": "closure/smoothness_adapter/JT_SAME_EXTERIOR_NATIVE_PORT_RETURN_v01.json",
+    "sha256": "5bb02405e0daca4dc7a007d58491fd347796c38e587493dd71281e43dee004f7"
+  },
+  "accepted_parent_review": {
+    "path": "review/P9_JT_SAME_EXTERIOR_RETURN_DELTA_REVIEW_20261116_v01.md",
+    "sha256": "5b9751d526df5f403e408c702763edfec03e3764037d9bb1f8461dcce84237c8"
+  },
+  "native_charge_cone": {
+    "derivation": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/native_initial_charge_cone_return/DERIVATION.md",
+      "sha256": "77c667d28cc2341e40967ad7135b443f758de2e8ef54d663b9a1d49b84b3916a"
+    },
+    "self_pass": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/native_initial_charge_cone_return/SELF_PASS.md",
+      "sha256": "4063ac0e714072bb7c89027138401b0fb766cb6c01453f6926d5cb400a1af53b"
+    },
+    "result": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/native_initial_charge_cone_return/RESULT.md",
+      "sha256": "37f21c837f308d07fbd120adffbb5a537cd8f40a0d2a40a89f27285a3309606c"
+    },
+    "sources": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/native_initial_charge_cone_return/SOURCES.json",
+      "sha256": "af5f5d964097ab0b8f2938889d2ff8c2aee3c5d1a9e144d4421cc5edbde377ca"
+    },
+    "controls": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/native_initial_charge_cone_return/CONTROLS.json",
+      "sha256": "b26c0c6b0e28efdd8873a0f55db020eff98329066345ed0b04a3a81efc553eef"
+    }
+  },
+  "constrained_energy": {
+    "derivation": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/actual_constrained_energy_return/DERIVATION.md",
+      "sha256": "fda823984556974310a8974b92e82cd3acf974db377ac523810396bd211c4000"
+    },
+    "self_pass": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/actual_constrained_energy_return/SELF_PASS.md",
+      "sha256": "ac2297d727de185bced5e430dd8d718b9086efd8263416b31c157990fd61eb52"
+    },
+    "result": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/actual_constrained_energy_return/RESULT.md",
+      "sha256": "37d1bc8d2f6bb12622387aa8fd984091064a1683b842b69d608bc1edfba4b1f7"
+    },
+    "sources": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/actual_constrained_energy_return/SOURCES.json",
+      "sha256": "bbc58abb6a9401dac321b4b00960a1db6394b34971a75378fee38d4bc5d0b406"
+    },
+    "controls": {
+      "path": "review/work/P9_SMOOTHNESS/jt_controlled_escape_realizer_20261115/actual_constrained_energy_return/CONTROLS.json",
+      "sha256": "cedcfeffcc689e313e5c2bb80cb677718a29083fda7cad36578141e069f9c937"
+    }
+  },
+  "root_checks": "Read complete new derivations and distinct self-passes; actual reference action/gain/initial source/Ward anchors inspected. Root proved native initial cone,4 cone/false controls. Reconstructed new nonzero-flux Gauss/energy, optical seam distribution, ground, negative initial ledger, Lorentz boost and retarded continuation argument.15 constructor exact controls pass;11 new source bindings match. One root symbolic check of reduced-energy/asymmetry algebra. No old proof suite or accepted parent review rerun.",
+  "scope_not_proved": [
+    "Actual global native material/reference/quantum Euler development or retirement",
+    "Interior dilaton positivity or an attained geometric/curvature endpoint",
+    "Full original global formation/evaporation or one-ended4D physical geometry",
+    "Whole-radiation/island/entropy-prefix identification",
+    "Four-dimensional/transverse source/state recognition or external C4",
+    "Microscopic autonomous preparation of supplied counted CAR resources or an autonomous linear quantum-gravity channel"
+  ],
+  "novelty": "UNVERIFIED; no literature originality claim",
+  "new_original85_rows": 0,
+  "new_full_physical_duties": 0,
+  "new_accepted_physical_children": 0,
+  "new_model_families": 0,
+  "new_Lean_proofs": 0,
+  "independent_review": {
+    "status": "ACCEPT_COMPLETE_REPORT_READ_AND_INTEGRATED",
+    "report": {
+      "path": "review/P9_JT_GLOBAL_AUXILIARY_ENERGY_REVIEW_20261116_v01.md",
+      "sha256": "7de91edccc9869888e81e92aefd15c4f8f76a81568ce6b855bc9ed2bceb90988"
+    },
+    "owner": "/root/jt_global_auxiliary_energy_acceptance_20261116",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "clean_context": true,
+    "unchanged_parent_proof_reviews_repeated": false
+  },
+  "accepted_utc": "2026-11-16T02:15:01.014285+00:00",
+  "post_review_wording_clarification": "Reviewer section5 explains the known past profiles are evaluated at current clock-dependent arguments. Root made exactly that coupled-ODE wording clarification; no hypothesis, estimate or scope change, and no repeat review."
+}

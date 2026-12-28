@@ -1,0 +1,16 @@
+{
+  "artifacts": {
+    "certificates/quantum_codes_v1/models.json": "6983c11dac69405fc95fa9c9294bb86503ad3b1ed60e0594d2af49365a0d7d0b"
+  },
+  "sources": {
+    "scripts/run_quantum_code_models.py": "55f752b036a7d51a621e67dd97e445919fc4f51ac52a0f6c35f60cdeac853e8e",
+    "src/six_birds_bh/circuits.py": "43392f6af1e87d952552f07048855f24514e1d8cbfd6e78c5a0a85559d7cabd8",
+    "src/six_birds_bh/classical_adequacy.py": "81b85053992477c682b97fb7832548762a0522b62a5aee56c02136354b678df3",
+    "src/six_birds_bh/coherent.py": "fd73e2fa65aa72b4e85992aa0f9a8dcfaab1d625598401ab0d8e3c3b01ce6d81",
+    "src/six_birds_bh/multiwire_programs.py": "ed44228636e47a99056f554318975d37eea2ee30c454e4afd937c4a952f37060",
+    "src/six_birds_bh/quantum_codes.py": "03bd3f5037e81ff87f5b0b67fedfbe5ec9e5d09cd99361e04a97b524ad135e25",
+    "src/six_birds_bh/recorded_instruments.py": "179b52a492698c9027cdf4cc9d54be774d7674398b4ab538ea0a16ef25ec9ec6",
+    "src/six_birds_bh/recovery.py": "3142ff717cda872c83ee1ce1d3e427f350949588f875260f7cd6aeb7b5d026e9",
+    "src/six_birds_bh/stabilizer.py": "80bb65b73df3e09e8fc051bbf5f5dcaed5fd87fc549bddc8d971991fe8cbb8bd"
+  }
+}

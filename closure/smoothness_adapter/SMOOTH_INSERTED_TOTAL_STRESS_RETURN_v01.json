@@ -1,0 +1,70 @@
+{
+  "schema": "smooth-inserted-total-stress-return-v1",
+  "accepted_utc": "2026-11-13T21:27:38.859673+00:00",
+  "status": "ACCEPTED_AT_SELECTED_SMOOTH_REGULATED_SEMICLASSICAL_FULL_SOURCE_FAMILY_GRADE",
+  "atom": "SMOOTH_INSERTED_TOTAL_STRESS",
+  "unchanged_required_payload": "Conserved full source including auxiliary species, walls, guides, receivers, control pumps, measurement branches and actual extraction energy, with matching mass/clock law.",
+  "scope": "Selected finite smooth prescribed-geometry/source FAMILY at regulated PER-STATE semiclassical grade, with actual complete loaded original ratio-reference/body/medium solution, SAME original quantum/input/canonical active Cauchy data, full-footprint complete-output/proper-clock return within original u=1/64000 and actual named allocations, complete same-action metric/dilaton Ward source and matching mass/null/clock equations. No actual global Einstein history, old sharp-hull/source restoration, zero-reference physical handover, automatic distinct raw-Page-source identification, autonomous quantum-gravity channel or4D claim.",
+  "candidate": {
+    "path": "review/work/P9_SMOOTHNESS/relational_source_repair_20261113/SMOOTH_COMPLETE_SOURCE_MILESTONE_CANDIDATE_20261113_v01.json",
+    "sha256": "09187bf11532f381d78d517165da7daed87f09ef1c784eeb9375278aee5b3f29"
+  },
+  "candidate_status_note": "Frozen reviewed candidate retains its pre-final working status; the final local ACCEPT disposition in the pinned review supplies current acceptance.",
+  "proofs": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/relational_source_repair_20261113/SmoothSourceFamilyAndOriginalExperimentReturn_v01.md",
+      "sha256": "4dd1674c4b72d8eca4fbcc05cb411b7f32d09763ad3df19a76bce64bf83325f3"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/relational_source_repair_20261113/quantum_return/SmoothSobolevQuantumSourceContract_v01.md",
+      "sha256": "7afffe56b5a7110a30e27752448263ff43558f9782b30fef2fff0d930c4dd839"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/relational_source_repair_20261113/classical_evolution/actual_loaded_attempt_20261113/SmoothFullLoadedClassicalExistenceAndTracking_v01.md",
+      "sha256": "4369b061a8bc3328d01ebd4d64aac4346f07553f7a53fe5e57595dd264b72a13"
+    }
+  ],
+  "independent_acceptance": {
+    "path": "review/P9_SMOOTH_COMPLETE_SOURCE_ACCEPTANCE_20261113_v01.md",
+    "sha256": "0c7f99a6c775fca43d9e2fdbd0ed991873aa6d60ac79f8a803cb87288fd667e3"
+  },
+  "exact_controls": {
+    "script": {
+      "path": "review/work/P9_SMOOTHNESS/relational_source_repair_20261113/check_smooth_source_return.py",
+      "sha256": "69aff3547d31d6f1866e17481455010c00ceebc37ad05facd08323c932b49297"
+    },
+    "result": {
+      "path": "review/work/P9_SMOOTHNESS/relational_source_repair_20261113/SmoothSourceExactReturnControls_v01.json",
+      "sha256": "fc3f52ec500972e1f6a0f3d52e7d1354d2c2ba61377c57932beb393ef89c7cda"
+    }
+  },
+  "actual_constructed_return": {
+    "family": "Positive finite smoothing of the prescribed geometry with instantiated initial stationary material collar; original proper scales/states and incoming Fock labels retained; independent finite-width positive classical forming measure and exact energy/test-source return.",
+    "quantum": "Smooth spatial source Sobolev bounds, original M8/field number moments, principal coefficient weak time derivative and delayed-state compatibility; no point creation operator or new warm moment.",
+    "loaded_solution": "Global nonsingular identity-extended reference atlas, both principal signs, actual local+finite-rank inverse, uniformly bounded delayed-state approximants, full-horizon bootstrap and undelayed limit with true Dirichlet exterior.",
+    "original_experiment": "Full joint quantum/record/waste/DF/Ref/E_F and actual proper-clock comparison; original implementation+geometry+tracking errors fit unchanged u, uniformly before input/outcome.",
+    "source": "Complete variational metric/dilaton tensor on its actual matter solution, including all bare/cap/contact/pump/quiet/support/extraction/waste energies and induced reference reactions; nablaT=f_r dr.",
+    "mass_clock": "Original regular-sector source-to-mass/null/proper-clock identities apply to the new complete source; finite-width formation has its own flux law. Exact old delta-shell jump and solved Einstein values are not claimed."
+  },
+  "unused_ballast": false,
+  "legacy_sharp_source_qualification": {
+    "path": "closure/smoothness_adapter/SOURCE_FINITE_DENSITY_COVARIANCE_QUALIFICATION_v01.json",
+    "sha256": "a69c75d100b4ae258b255d88aac3efaa61ffbbf496e630f9cce9236a3ba6b737"
+  },
+  "legacy_sharp_application_restored": false,
+  "remaining_required_consumers": [
+    "Constrained physical handover/formation, actual coupled global evaporation/endpoint and late A/F/D worldtube availability for the accepted family",
+    "Actual sharp-source or matching smooth-formation/event/clock identification for every old sharp physical application; readout closeness alone does not supply it",
+    "Whole-field radiation identification and any distinct raw-Page source/readout matching beyond accepted scoped children",
+    "Actual scalar4D/transverse and asserted quantized-support recognition",
+    "Positive external QG-GR C4"
+  ],
+  "proof_grade": "Constructive written mathematics, five exact new algebra controls and ONE independent milestone review plus its local-fix disposition. No new Lean export or complete coupled gravitational trajectory.",
+  "acceptance_reuse": "Accepted unchanged parent evidence carries. One new full review; only two changed paragraphs inspected after local fixes. No repeated old suite/model/build/process review.",
+  "counts": {
+    "new_original85_rows_closed": 0,
+    "new_source_family_duties_closed": 1,
+    "other_full_retained_physical_duties_open": 3
+  },
+  "full_original_goal_complete": false
+}

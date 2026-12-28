@@ -1,0 +1,162 @@
+{
+  "actual_return": {
+    "history": "InitialT_-=vS-65M, actual preTsformationF encoding and laterD input; Ts=vS-9M intermediate only, no vacuum/unknown-F reset; full source yields s2,d4 input-gain/covariance errors for all6ticks.",
+    "joint_error": "e_micro<=(1+1+6+8+14+2+1)/64000=33/64000<1/1000; original7/250 source error paid once; every outcome, native-after-fine word and Ref/EF block retained.",
+    "local_controls": "Actual same-host conserved-q distribution/finite-observer propagation; actual local field/native/readout programme; Lambda conversion and occupied-zero handoffs; finite fixed-word/conditional full-Rabi controller and all quiet tails.",
+    "positive_witness": "P_micro(YES)>1199/1620-7/250-1/1000=7/10+901/81000.",
+    "preparation": "Finite full-graph reference restriction, guarded reservoir, actual continuum-to-cell reset, finite Gaussian/charged-zero supply and retained waste; actual finite-M8 warm resource and full finite energy bill.",
+    "record": "Two actual copies and fixed total-flavour commuting output supply full postqubit/CQ/Ref Pauli instrument, no terminal field-PVM assumption; all copies/private pumps retained through the final comparison.",
+    "source": "Actual same three-router graph at8.51/32/64M; all6finiteedges,11internalports/4externalchannels perrail; actual far orientation; N^8=0 gives fullbandinverse<=16, with all atoms/CCR/IR and common incoming source retained.",
+    "transport": "All6mode CAR transfer handles hot guide/receiver occupations.18early records/54twoflavourwires finish at calibrated error before.19M, processing before.20M<.21M;5late owner registers/15wires reach collector before247M/first248Mrelease."
+  },
+  "full_goal_complete": false,
+  "full_positive_gravitational_recognition_complete": false,
+  "historical_inputs": [
+    {
+      "original_path": "closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+      "snapshot": {
+        "path": "review/execution/P9_MICROSCOPIC_HARDWARE_ACCEPTANCE_20261111_v01/PREVIOUS_INPUTS/closure/smoothness_adapter/RETAINED_OBLIGATIONS.json",
+        "sha256": "88f6845eafd992dbab3114ba27294411ad43bd01d1f7b3a51374bc374f9accea"
+      }
+    },
+    {
+      "original_path": "closure/smoothness_adapter/CONTRACT.json",
+      "snapshot": {
+        "path": "review/execution/P9_MICROSCOPIC_HARDWARE_ACCEPTANCE_20261111_v01/PREVIOUS_INPUTS/closure/smoothness_adapter/CONTRACT.json",
+        "sha256": "f1f505a1dfe3b38adefc1ab7c54ffe2a74b115583a2175d62c14e91b91954678"
+      }
+    },
+    {
+      "original_path": "closure/smoothness_adapter/RESULTS.json",
+      "snapshot": {
+        "path": "review/execution/P9_MICROSCOPIC_HARDWARE_ACCEPTANCE_20261111_v01/PREVIOUS_INPUTS/closure/smoothness_adapter/RESULTS.json",
+        "sha256": "2223115383c3952548fedd7bce42bada25adeca328b92714dc27ca5fd9a81a90"
+      }
+    },
+    {
+      "original_path": "closure/residue.json",
+      "snapshot": {
+        "path": "review/execution/P9_MICROSCOPIC_HARDWARE_ACCEPTANCE_20261111_v01/PREVIOUS_INPUTS/closure/residue.json",
+        "sha256": "1078773a1ea6c8cfd775b72498b8cf4bf7358732e57c2e4404410faeac0ecc3d"
+      }
+    },
+    {
+      "original_path": "docs/plans/THEORY_BACKLOG.json",
+      "snapshot": {
+        "path": "review/execution/P9_MICROSCOPIC_HARDWARE_ACCEPTANCE_20261111_v01/PREVIOUS_INPUTS/docs/plans/THEORY_BACKLOG.json",
+        "sha256": "32cb00e7e6235b4d31285752d116daca5492f893cc1936b5af4b0e049abe78e1"
+      }
+    }
+  ],
+  "independent_acceptance": {
+    "changed_source_input_acceptance": {
+      "path": "review/P9_MICROSCOPIC_FULL_NETWORK_SOURCE_ACCEPTANCE_20261111_v01.md",
+      "sha256": "9c1a0f5a6eaa3af6c130630868005f5d508db2440065bcc7a968e2946a848ad6"
+    },
+    "original_joint_review": {
+      "path": "review/P9_MICROSCOPIC_JOINT_HARDWARE_ACCEPTANCE_20261111_v01.md",
+      "sha256": "e85565206333ccce8202410a0e3f190672d240b18782537c2bd76a6084e1b17e"
+    },
+    "reuse": "One full new joint review plus one same-reviewer changed-input addendum; all unchanged accepted judgments carry, no repeat full review."
+  },
+  "input_status_fields": "Construction-stage zero-credit/unproved fields in frozen candidate inputs are historical, superseded ONLY for this accepted original criterion by these actual reviewed returns. Their proof scopes do not change.",
+  "inputs": [
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_actual_source_quantum_20261111/FullOriginalContextSourceErrorReturn_20261111_v01.md",
+      "sha256": "2ba8dba830ed638edf6d6bfc9583c56f7bbae175c88d62b2bb303a4b27d55034"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_actual_source_quantum_20261111/FULL_ORIGINAL_CONTEXT_SOURCE_INTERFACE_v01.json",
+      "sha256": "c5268657a8a977a5b2ad980ff18ad88840468b36a6bf74be7cf86e84a78920bb"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_one_pass_reset_20261111/ContinuumOnePassResetReturn_20261111_v01.md",
+      "sha256": "b0a8cb1a7bbd6547c985eb1c70f022a2136f20216711b549b8868bde39aa21bf"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_one_pass_reset_20261111/ONE_PASS_RESET_INTERFACE_v01.json",
+      "sha256": "49a0aabaef7473262139a7792fcb9ee0a1752252641f80bfb47978b501bf8f0c"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_finite_preparation_20261111/FinitePreparationReservoirAssembly_20261111_v01.md",
+      "sha256": "84b444d49e715055a3ab6c41fc00dcabf8e8022f82f80ba273024950280508c3"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_finite_preparation_20261111/FINITE_PREPARATION_ASSEMBLY_INTERFACE_v01.json",
+      "sha256": "c7c5c0274a3581f7ed7060b78668d1d5f8c330b8e8a2fb85f39c45a51bb39d83"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_combined_propagation_20261111/LocalQuadratureDistributionAndCombinedPropagation_20261111_v01.md",
+      "sha256": "1eff989c29d684c2beab6bddd8ea8272587e43dafc4fbd3a068be5323ae716a7"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_combined_propagation_20261111/COMBINED_PROPAGATION_INTERFACE_v01.json",
+      "sha256": "c84166303b662d278551cedfb8c5dc27bcc467f40dc024228e6a009a8a274ab0"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_physical_readout_20261111/MicroscopicMaterialRecordReturn_20261111_v01.md",
+      "sha256": "7bad622de85439d16a20091f7e1bfb7542246b5eae8670b992a2839a5d0dae48"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_physical_readout_20261111/MATERIAL_RECORD_INTERFACE_v01.json",
+      "sha256": "d7edea6928ba831367513ec3dbc273fb39c66d9da7d827bfbad8658f0155e2ce"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_record_transport_20261111/MaterialRecordTransportReturn_20261111_v01.md",
+      "sha256": "6ac58a7e30133c3d2820ed13d735dd04757b6782a1eab79563c0e540c14b4097"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_record_transport_20261111/MATERIAL_RECORD_TRANSPORT_INTERFACE_v01.json",
+      "sha256": "b8e80e34b99fbff817ab3c0db7552ce4fb2b236e0f27ba5f211400370641f197"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_full_network_source_20261111/FullNetworkCommonSourceReturn_20261111_v01.md",
+      "sha256": "f19e35146da795f46ac4a538c15d6a66006829e1cdf54d6c1daf499b130cb6fc"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_full_network_source_20261111/FULL_NETWORK_COMMON_SOURCE_INTERFACE_v01.json",
+      "sha256": "a1640e6bcd893cb22663a4e844c2382eebf68e9a81c4b3cf20ac5ea8875295e0"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_joint_consumer_20261111/FullNetworkSourceIntegration_20261111_v01.md",
+      "sha256": "d07f4562e8896b793f823d3aeea73ff18e18392994c77496109a2ab8aae37e23"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_joint_consumer_20261111/JointConsumerAssembly_20261111_v01.md",
+      "sha256": "b3a7777e75bdf86e5a68d85149b539369948e317a297f1c7bd3635a5fbe4c4c4"
+    },
+    {
+      "path": "review/work/P9_SMOOTHNESS/microscopic_joint_consumer_20261111/JOINT_CONSUMER_INTERFACE_v01.json",
+      "sha256": "9a91acd4878664c829abba5c12209fb58c4102727a38505824d04c6d796adc74"
+    }
+  ],
+  "new_Lean_theorem_credit": 0,
+  "new_numerical_physics_runs": 0,
+  "new_original85_row_credit": 0,
+  "new_retained_hardware_atoms_closed": 1,
+  "next_substantive_action": "Hardware is COMPLETE at the accepted regulated source-class/finite-observer grade; carry its proofs and review. Next select the existing coupled formation/inserted total-stress obligation from its actual source equations and failed thin-shell/mixed constraints. Whole-field,4D/transverse, stronger all-hardware observer matching and external positive C4 remain separate. Do not reopen hardware for an unasserted exact-onsite, atomic or COM strengthening; any actually asserted stronger consumer retains its own recognition duty.",
+  "original_obligation": {
+    "consumers": [
+      "P9.EXACT",
+      "P9.APPROX",
+      "P9.RESIDUE",
+      "P9.AUDIT"
+    ],
+    "id": "SMOOTH_MATERIAL_HARDWARE_RETURN",
+    "not_paid_by": "Exact specified finite detector/cell generators, ideal retarded guide laws, or unused error allowance.",
+    "original_reference": "Original proposal3.2(2e),3.3 and consuming Dictionary/observer/global physical readings; stronger asserted clauses only.",
+    "required_payload": "Microscopic finite-speed material/sensor/router realization, preparation, storage, native/readout/deployment/launch calibration with actual errors in the global cap+n ledger."
+  },
+  "original_requirement_not_narrowed": "The sole review checked the original retained payload and the focused addendum explicitly permits its promotion. All stronger separate nodes are preserved; declared exact-onsite/atomic/COM/Einstein conclusions are not inferred.",
+  "recorded_utc": "2026-11-11T21:44:40.875776+00:00",
+  "resource_formula": {
+    "actual_costs": "N includes entire3router graph plus formation/diary/collector/sensor banks. All site counts, amplitudes, trap gaps, time/peak/energy and prep durations are finite constructed formulae; no efficiency or same-cost all-hardware cap1 claim.",
+    "charged_ready": "F=69+|Z_aux|, unknown F/D excluded; programme/handler/work actualfiniteinventory",
+    "cold_bosons": "2N+5F",
+    "purification_and_erasure_waste": "N+5F",
+    "two_flavour_transport_wires": 69
+  },
+  "schema": "bh-original-microscopic-hardware-return-v1",
+  "scope": "Original full f1/n6/cap1/length16 regulated material/source/worldtube instance, all original contexts, arbitrary DF/Ref/ORIGINAL_E_F, every source tick, actual complete-record/postqubit channel and global cap+n errors. Finite-body reset has its proved weak finite-observer causal grade, not onsite non-QND locality. This does not derive coupled gravity/total stress, whole-field radiation identity, atomic/COM/localJT/4D recognition, stronger all-hardware observer ceilings or positive external C4.",
+  "status": "ACCEPTED_ORIGINAL_REGULATED_FINITE_OBSERVER_HARDWARE_RETURN"
+}

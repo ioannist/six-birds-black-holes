@@ -1,0 +1,116 @@
+{
+  "accepted_parent_bindings_sha256": {
+    "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json": "ea093e5619e99abdf57d3ecbe7a6a48a09718f9a0358146c029f4ca9e750959a",
+    "review/execution/P6_REPLICA_BRAIDED_Q_CANONICAL_UV_SOURCE_RETURN_v01.json": "8bcd0a613088bec1364bfa6c8494f181fb307229b7432258bff4ba2a660ced6f",
+    "review/execution/P7_EXTERNAL_OBSERVATION_20261106_P5379_BRAIDED_Q_SOURCE.json": "de70e04c7676877bb7253f0baff73cd9f187d5b7393d29365847335effec7399"
+  },
+  "accepted_parent_reviews_repeated": 0,
+  "accepted_parent_scientific_replays": 0,
+  "accepted_utc": "2026-11-06T05:18:48.491673+00:00",
+  "artifacts_sha256": {
+    "review/P6_REPLICA_BRAIDED_Q_CLOSED_COLLAR_REVIEW_v01.md": "dbdc6b5be93a08905196afd4ba1367bf04dbc44e8694a8e91c61c44a56266b3b",
+    "review/P6_REPLICA_BRAIDED_Q_NATIVE_SEWING_REVIEW_v01.md": "19657be4290a943f290f61cd07a1ead45bc6f3bbbe70122b431a0619d7a90d38",
+    "review/work/P6_REPLICA/BraidedQGravitySewingControls.json": "0d57492088b7364c4e57637b481bff1a8e4379fb0ecd2230e8ee873f640afbcd",
+    "review/work/P6_REPLICA/CanonicalJTBraidedQClosedCollarReturn.md": "d1d26d9b07ee82de70bf4dc730da984ef7acf6dadec09d99c74c52f4ef146020",
+    "review/work/P6_REPLICA/CanonicalJTBraidedQGravitationalSaddleAttempt.md": "a21b864926af4160293fd9f6af6a3d736e129e6eb63e69febf3571fa5e4aca59",
+    "review/work/P6_REPLICA/check_braided_q_gravity_sewing.py": "64fb440a3e6681187623aaa9a977cd172f5dba8ced0c4a464b80a0183ff8c866"
+  },
+  "consumers": [
+    "P6.REPLICA",
+    "P9.TRANSLATION",
+    "P9.RESIDUE"
+  ],
+  "external_observation": {
+    "carried": "P5379; all four named delivery modules absent",
+    "fresh_polls": 0,
+    "new_builds": 0,
+    "new_imports": 0,
+    "sibling_mutations": 0
+  },
+  "final_binding_check": {
+    "accepted_parent_scientific_replays": 0,
+    "checked_utc": "2026-11-06T05:19:16.509426+00:00",
+    "full_goal_complete": false,
+    "helper_terminal_exit_codes": [
+      1,
+      0
+    ],
+    "immutable_pins_checked": 11,
+    "new_bounded_independent_acceptances": 2,
+    "new_focused_helper_invocations": 2,
+    "new_lean_credit": 0,
+    "new_original_row_credit": 0,
+    "original_atom_status": "unproved",
+    "original_statuses_unchanged": true,
+    "status": "PASS"
+  },
+  "focused_check": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 review/work/P6_REPLICA/check_braided_q_gravity_sewing.py --output review/work/P6_REPLICA/BraidedQGravitySewingControls.json",
+    "counts": {
+      "conditional_Jensen_controls": 3,
+      "false_extensions": 3,
+      "infinite_spectator_finite_controls": 21,
+      "native_two_line_cases": 7,
+      "positive_Gaussian_blocks": 4
+    },
+    "diagnostic_repair": "Use eventual orders starting at ceil(1/(2log|x_1|)); the original mathematical exponential-divergence statement is unchanged.",
+    "final_status": "PASS",
+    "first_failure": "Overstrong finite-order assertion even_lower[-1]>even_lower[0] just above the spectral threshold; divergence can follow initial decreasing terms.",
+    "invocations": 2,
+    "limits": "Analytic spectral-sequence sampling, finite floating Gaussian/resolvent/spectator/Jensen controls. Not a full physical q6j kernel/cylinder simulation, certified enclosure or populated compact energy.",
+    "terminal_exit_codes": [
+      1,
+      0
+    ]
+  },
+  "full_goal_complete": false,
+  "goal_status": "active",
+  "independent_review_scopes": {
+    "review/P6_REPLICA_BRAIDED_Q_CLOSED_COLLAR_REVIEW_v01.md": "candidate_acceptance reviewed other-author odd-source/Jensen/compact-bridge note and relevant controls only; own ring and accepted older work excluded.",
+    "review/P6_REPLICA_BRAIDED_Q_NATIVE_SEWING_REVIEW_v01.md": "capture_acceptance reviewed other-author ring/Fredholm/spectator note and relevant controls only; own collar and accepted older work excluded."
+  },
+  "mathematical_repairs": 0,
+  "new_lean_theorem_credit": 0,
+  "new_original_row_credit": 0,
+  "next_construction": "Construct an actual same-source annular/matrix sewing law, beginning with the first unevaluated four-line connected sector and its relative subtractions; control cutoff removal, resummation and the UV/thermal remainder. Any compact collar clock additionally needs the actual source-compatible q-CG/Whittaker intertwiner and matter-only sewing reduction.",
+  "not_proved": [
+    "A full same-source matrix/annular measure, all-m connected sewing, finite-S0/genus or normalized mixed-time cylinder return.",
+    "Actual full-q_B saddle instability inferred from the separate q_B=0 Gaussian-matter Hessian.",
+    "A compact matter generator/intertwiner, actual collar Hagedorn law or geometric suppression of normalized odd states.",
+    "Physical collapse/evaporation/temperature/proper-clock, material observer, source selection/independence or real Einstein black-hole identification.",
+    "The full original retained continuum/gravity atom or either waiting external adapter."
+  ],
+  "original_atom": "REPLICA_CONTINUUM_JT_EINSTEIN",
+  "original_atom_source": "bridges/replica/gravitational_return/RETAINED_OBLIGATIONS.json",
+  "original_atom_status": "unproved",
+  "original_requirements_waived": false,
+  "original_task_scopes": {
+    "accepted": 83,
+    "physical_completion_percentage": null,
+    "statuses_unchanged": true,
+    "total": 85
+  },
+  "parked_unconsumed_auxiliary": "review/work/P6_REPLICA/CanonicalJTPositiveMatrixSaddleObstruction.md: separate q_B=0 calculation, not independently accepted or used to fill this same-q result.",
+  "plan_check": {
+    "command": "make plan-check",
+    "invocations": 1,
+    "output": "PASS: 85 obligations, 4 external nodes, acyclic dependencies.",
+    "status": "PASS",
+    "terminal_exit_code": 0,
+    "tool_chunk_id": "d374df"
+  },
+  "primary_pins_sha256": {
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.pdf": "74f8f1819e214134c0a9463dda95a0b947a7db0edd343b38368caf33f71f541c",
+    "docs/sources/external/jafferis_kolchmeyer_mukhametzhanov_sonner_2209_02131v3.txt": "0b76fb60fca8922d11241f1c4cb9d9868a2a1e0eef3cf508b26cff66f9c80cc9"
+  },
+  "proved_components": {
+    "conditional_escape": "If an actual positive compact generator gives a normalized odd state mean energy <=C, its positive heat contribution is >=exp(-bC). Boundary ADM heat instead has infinite matter Hilbert trace. Energy-five, ordered/Hagedorn and Bose formulas require an unproved source-compatible compact intertwiner and actual sewing.",
+    "odd_state": "Actual grade-two j=1 metric eigenvalue is 1-q^8. A unit raw representative has deformed norm sqrt(1-q^8), while its normalized rank-one Hilbert projection has trace one. Fixed open-word convergence does not supply closed Hilbert-trace continuity across the Bose quotient. No trace-norm limit of those projections is claimed.",
+    "ordinary_ring_failure": "X=T(I+T)^(-1) has x_1=-q^8/(1-q^8). For lambda<log(2)/8 the even terms Tr(X^(2r))/(2r) diverge. The finite Fredholm answer is a specified resummation of this block, not a convergent literal graph sum or a full cylinder.",
+    "spectators": "The actual three-matter |0,m> orthonormal sequence makes log(I+T_1) noncompact. A trace-class isolated crossing does not justify naive higher-grade determinants; connected relative subtraction is required.",
+    "two_line": "For q_B=q^4 and actual physical q-crossing, t_j=(-1)^j q^[4+4j+j(j-1)/2]. T is trace-class and ||T||=q^4<1. Tr log(I+T) has an absolutely convergent T-series, explicit tail bound and resolvent integral at every fixed q<1; it is independent of exterior energies."
+  },
+  "schema": "bh-braided-q-native-sewing-return-v1",
+  "scope": "Written same-q two-line Fredholm/ring result and actual normalized odd-source/closed-Hilbert-trace boundary. This single component also records bounded acceptance and execution provenance; no separate bookkeeping receipt.",
+  "status": "component_accepted"
+}
